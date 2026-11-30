@@ -1,0 +1,130 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Masherr · Tutorial del panel</title><style>@font-face { font-family: "Cond"; src: url(../catalogo/fonts/DejaVuSansCondensed-Bold.ttf); font-weight: 700; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans.ttf); font-weight: 400; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans-Bold.ttf); font-weight: 700; }
+:root { --azul: #17256B; --negro: #08090B; --celeste: #9AA8FF; --gris: #EEF0F4; --tinta: #1A1C22; --texto2: #50566A; --linea: #D9DCE4; --verde: #146C43; --m: 48px; }
+@page { size: 540pt 960pt; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #888; }
+body { font-family: "Texto", sans-serif; color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media print { html, body { background: none; } .hoja { margin: 0 !important; box-shadow: none !important; } }
+.hoja { width: 720px; height: 1280px; position: relative; overflow: hidden; background: #fff; margin: 20px auto; box-shadow: 0 2px 16px rgba(0,0,0,.25); break-after: page; padding: 0 var(--m); }
+.oscura { background: var(--negro); color: #fff; }
+.rayas { position: absolute; background: repeating-linear-gradient(to bottom, currentColor 0 9px, transparent 9px 15px); }
+h1, h2 { font-family: "Cond"; font-weight: 700; }
+.rotulo { font-family: "Cond"; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.oscura .rotulo { color: var(--celeste); }
+.cab { position: absolute; left: var(--m); right: var(--m); top: 34px; height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--azul); }
+.cab img { width: 240px; margin-bottom: 6px; }
+.cab span { font-family: "Cond"; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.pie { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: var(--negro); color: #A9ADB8; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--m); font-size: 17px; }
+.pie b { font-family: "Cond"; color: var(--celeste); font-size: 20px; letter-spacing: .06em; }
+.cuerpo { position: absolute; left: var(--m); right: var(--m); top: 136px; bottom: 76px; }
+h2 { font-size: 48px; line-height: 1.04; margin: 6px 0 14px; color: var(--negro); }
+h2.idea { font-size: 42px; margin-top: 10px; }
+.lead { font-size: 21px; line-height: 1.45; color: var(--texto2); margin-bottom: 16px; }
+.ayuda { font-size: 16px; color: var(--texto2); margin-top: 12px; }
+
+/* tapa */
+.barra { position: absolute; left: var(--m); top: 64px; width: 56px; height: 7px; background: var(--celeste); }
+.sup { position: absolute; left: 124px; top: 57px; font-family: "Cond"; font-size: 19px; letter-spacing: .08em; color: #C9CCD6; }
+.oscura .logo { position: absolute; left: var(--m); top: 150px; width: 480px; }
+.oscura .rayas { color: var(--azul); right: 0; top: 330px; width: 260px; height: 230px; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.eyebrow { position: absolute; left: var(--m); top: 600px; }
+.oscura h1 { position: absolute; left: var(--m); top: 640px; font-size: 76px; line-height: 1.0; }
+.bajada { position: absolute; left: var(--m); right: var(--m); top: 980px; font-size: 24px; line-height: 1.45; color: #B9BDC8; }
+.pie-t { position: absolute; left: var(--m); right: var(--m); bottom: 44px; display: flex; justify-content: space-between; font-size: 19px; color: #9095A3; }
+.pie-t b { font-family: "Cond"; color: var(--celeste); }
+
+/* tablas y bloques */
+.tabla { width: 100%; border-collapse: collapse; font-size: 17px; margin: 8px 0 14px; }
+.tabla th { background: var(--azul); color: #fff; font-family: "Cond"; font-weight: 700; text-align: left; padding: 9px 10px; font-size: 16px; }
+.tabla td { border-bottom: 1px solid var(--linea); padding: 9px 10px; vertical-align: top; line-height: 1.38; }
+.tabla td.pr { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; text-align: right; }
+.estructura td:first-child { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; width: 110px; }
+.cal td { font-size: 14.5px; }
+.cal td b { font-family: "Cond"; color: var(--azul); }
+.cal td.s { font-family: "Cond"; font-size: 16px; color: var(--negro); white-space: nowrap; }
+.ctas { display: grid; gap: 10px; margin: 8px 0 16px; }
+.ctas div { display: flex; gap: 16px; align-items: baseline; border: 2px solid var(--azul); padding: 12px 16px; }
+.ctas b { font-family: "Cond"; color: var(--azul); font-size: 20px; width: 112px; flex: none; }
+.ctas span { font-size: 17px; line-height: 1.4; }
+.nota { background: var(--gris); border-left: 6px solid var(--azul); padding: 14px 16px; font-size: 17px; line-height: 1.45; }
+.nota b { font-family: "Cond"; }
+ol.pasos { list-style: none; counter-reset: p; margin: 4px 0 8px; }
+ol.pasos li { counter-increment: p; position: relative; padding: 0 0 11px 50px; font-size: 18px; line-height: 1.4; }
+ol.pasos li::before { content: counter(p); position: absolute; left: 0; top: -3px; width: 36px; height: 36px; border-radius: 50%; background: var(--azul); color: #fff; font-family: "Cond"; font-size: 19px; display: grid; place-items: center; }
+ol.pasos li b { font-family: "Cond"; color: var(--azul); }
+
+/* índice */
+.indice { list-style: none; border-top: 2px solid var(--negro); }
+.indice li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.indice i { font-style: normal; font-family: "Cond"; color: var(--celeste); font-size: 19px; width: 30px; }
+.indice .t { font-family: "Cond"; font-size: 20px; flex: 1; line-height: 1.2; }
+.indice .c { font-size: 13px; color: var(--texto2); width: 120px; text-align: right; }
+.obj { font-family: "Cond"; font-size: 13px; letter-spacing: .06em; padding: 4px 8px; width: 70px; text-align: center; color: #fff; }
+.web { background: var(--azul); } .local { background: var(--negro); } .ambos { background: var(--verde); }
+
+/* página de idea */
+.meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.chip { font-family: "Cond"; font-size: 14px; letter-spacing: .06em; padding: 4px 10px; color: #fff; }
+.chip.gris { background: var(--gris); color: var(--negro); }
+.gancho { background: var(--negro); color: #fff; padding: 16px 18px; font-size: 19px; line-height: 1.42; margin-bottom: 14px; }
+.gancho b { display: block; font-family: "Cond"; color: var(--celeste); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta { border: 3px solid var(--azul); padding: 14px 16px; font-size: 19px; line-height: 1.4; font-family: "Cond"; color: var(--negro); margin-bottom: 14px; }
+.cta b { display: block; color: var(--azul); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta span { display: block; font-family: "Texto"; font-size: 15px; color: var(--azul); margin-top: 6px; word-break: break-all; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 15.5px; line-height: 1.42; color: var(--texto2); }
+.dos b { display: block; font-family: "Cond"; color: var(--negro); font-size: 17px; margin-bottom: 4px; }
+
+.dos-col { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: start; margin-top: 6px; }
+.pasos-t { list-style: none; counter-reset: p; }
+.pasos-t li { counter-increment: p; position: relative; padding: 0 0 12px 38px; font-size: 16px; line-height: 1.45; }
+.pasos-t li::before { content: counter(p); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--azul); color: #fff; font-family: "Cond"; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.pasos-t b { color: var(--negro); }
+figure { margin: 0; }
+figure img { width: 100%; border: 6px solid var(--negro); border-radius: 22px; display: block; box-shadow: 0 6px 18px rgba(8,9,11,.18); }
+figcaption { font-size: 12px; color: #5A6072; text-align: center; margin-top: 6px; }
+.rutina { list-style: none; border-top: 2px solid var(--negro); }
+.rutina li { padding: 12px 0; border-bottom: 1px solid var(--linea); display: grid; grid-template-columns: 190px 1fr; gap: 12px; }
+.rutina b { font-family: "Cond"; font-size: 18px; color: var(--azul); }
+.rutina span { font-size: 16px; line-height: 1.4; }
+.nota.ojo { border-left-color: #B42318; background: #FDECEA; }
+</style></head><body><section class="hoja oscura"><div class="barra"></div><div class="sup">MASHERR / TUTORIAL</div>
+<img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr máquinas - herramientas"><div class="rayas"></div>
+<div class="eyebrow rotulo">Panel de administración de la web</div>
+<h1>CÓMO USAR<br>EL PANEL DE<br>VENTAS ONLINE.</h1>
+<p class="bajada">Entrar, atender pedidos, cargar ventas, aprobar empresas y seguir las estadísticas. En masherrferreteria.com.ar/admin/</p>
+<div class="pie-t"><span>Ferretería industrial</span><b>@masherrferreteria</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Cómo entrar</span></div>
+<div class="cuerpo"><div class="rotulo">Paso 1</div><h2>ENTRAR AL PANEL.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>Abrí <b>masherrferreteria.com.ar/admin/</b> desde el celular o la computadora. No aparece en el menú de la web: es una dirección privada.</li><li>Ingresá con el <b>email y la contraseña de la cuenta administradora</b> (redesmasherr@gmail.com) y tocá <b>Ingresar</b>.</li><li>Si ya habías iniciado sesión con esa cuenta en la web, entra directo, sin pedir datos.</li><li><b>Consejo:</b> guardalo en favoritos o en la pantalla de inicio del celular (Compartir → Agregar a inicio) para entrar con un toque.</li></ol>
+<figure><img src="img/admin/login.jpg" alt="Pantalla de ingreso del panel."><figcaption>Pantalla de ingreso del panel.</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>02 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Problemas para entrar</span></div>
+<div class="cuerpo"><div class="rotulo">Si algo falla</div><h2>SI NO TE DEJA ENTRAR.</h2>
+<div class="dos-col"><ol class="pasos-t"><li><b>“… no tiene permiso de administrador”:</b> entraste con otra cuenta (por ejemplo, la de un cliente o una personal). Tocá <b>Cerrar sesión</b> y volvé a ingresar con la cuenta administradora.</li><li><b>Olvidaste la contraseña:</b> andá a masherrferreteria.com.ar/cuenta/ → <b>Ingresar</b> → <b>Olvidé mi contraseña</b>. Te llega un mail para elegir una nueva y después volvés a /admin/.</li><li><b>Sumar otro administrador</b> (por ejemplo, Guido): primero esa persona crea su cuenta en la web y confirma el mail. Después se la habilita desde Supabase (lo hace quien administra la web). Por seguridad, cada uno con su propia cuenta: no compartan la contraseña.</li></ol>
+<figure><img src="img/admin/sinpermiso.jpg" alt="Lo que aparece si la cuenta no es administradora."><figcaption>Lo que aparece si la cuenta no es administradora.</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>03 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Resumen</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Resumen</div><h2>EL ESTADO DE LA VENTA ONLINE.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>Arriba están las pestañas: <b>Resumen, Pedidos, Clientes, Empresas y Productos</b>. El número rojo en Pedidos y Empresas avisa lo que falta atender.</li><li><b>Pedidos hoy</b> y <b>Pedidos · 30 días</b> (con la comparación contra el mes anterior).</li><li><b>Sin atender:</b> pedidos que siguen en estado “Nuevo”. Tiene que quedar en 0 al final del día.</li><li><b>Ventas · 30 días</b> y <b>Ticket promedio:</b> se calculan con el <b>monto que ustedes cargan</b> en cada pedido. Si no se carga, no suma.</li><li><b>Conversión:</b> qué porcentaje de los pedidos se concretó (confirmados o entregados).</li><li><b>Clientes registrados</b> y <b>Empresas pendientes</b> de aprobar.</li></ol>
+<figure><img src="img/admin/resumen.jpg" alt="Recuadros del Resumen (datos de ejemplo)."><figcaption>Recuadros del Resumen (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>04 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Gráficos</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Resumen</div><h2>GRÁFICOS Y RANKINGS.</h2>
+<div class="dos-col"><ol class="pasos-t"><li><b>Pedidos por día</b> y <b>Ventas por día</b> de los últimos 30 días. En la computadora, pasando el mouse por una barra ves el valor de ese día.</li><li><b>Productos más pedidos</b> en los últimos 90 días: sirve para saber qué reponer y qué mostrar en redes.</li><li><b>Origen de los pedidos:</b> cuántos vienen de clientes con cuenta y cuántos sin cuenta.</li><li><b>Entrega:</b> cuántos eligen retiro en el local y cuántos envío.</li><li>El botón <b>Actualizar</b> (arriba, al lado de tu email) trae los pedidos nuevos sin salir del panel.</li></ol>
+<figure><img src="img/admin/graficos.jpg" alt="Gráficos del Resumen (datos de ejemplo)."><figcaption>Gráficos del Resumen (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>05 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Pedidos</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Pedidos</div><h2>BUSCAR Y EXPORTAR PEDIDOS.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>Todos los pedidos que llegan desde la web, con o sin cuenta, quedan registrados acá.</li><li><b>Filtros:</b> por estado (Nuevo, Confirmado, Entregado, Cancelado), por fechas <b>Desde / Hasta</b> y un buscador por cliente o producto.</li><li>Debajo de los filtros ves la cantidad de pedidos y el total vendido de lo que estás mirando.</li><li><b>Descargar Excel (CSV):</b> baja los pedidos filtrados para abrirlos en Excel o Google Sheets (fecha, cliente, productos, entrega, pago, factura, estado, monto y nota).</li></ol>
+<figure><img src="img/admin/pedidos.jpg" alt="Filtros de la pestaña Pedidos (datos de ejemplo)."><figcaption>Filtros de la pestaña Pedidos (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>06 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Atender un pedido</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Pedidos</div><h2>ATENDER UN PEDIDO.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>Cada pedido muestra número, fecha, cliente, productos, entrega, pago y factura.</li><li>El botón verde de <b>WhatsApp</b> abre el chat con el cliente para confirmar stock, precio y forma de pago.</li><li>Cuando se cierra la venta: cambiá el <b>Estado</b> a <b>Confirmado</b> y cargá el <b>Monto $</b> final (la web no muestra precios, así que el monto lo cargan ustedes).</li><li>Cuando lo retira o se envía: <b>Entregado</b>. Si no se concreta o era una prueba: <b>Cancelado</b> (no suma en ventas).</li><li><b>Nota interna</b> (solo la ven ustedes): “retira el viernes”, “falta 1 unidad”, etc. Tocá <b>Guardar</b> después de cada cambio.</li></ol>
+<figure><img src="img/admin/pedido.jpg" alt="Un pedido abierto (datos de ejemplo)."><figcaption>Un pedido abierto (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>07 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Clientes</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Clientes</div><h2>CLIENTES REGISTRADOS.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>La lista de personas que crearon su cuenta en la web, con email, teléfono, localidad, fecha de alta, cantidad de pedidos, último pedido y total comprado.</li><li>Sirve para saber quién compra seguido y a quién escribirle con una promo o para la Comunidad Masherr.</li><li>En el celular, la tabla se desliza de costado para ver todas las columnas.</li><li>Son datos personales: usarlos solo para atender y avisar novedades a los clientes, y no compartirlos.</li></ol>
+<figure><img src="img/admin/clientes.jpg" alt="Lista de clientes (datos de ejemplo)."><figcaption>Lista de clientes (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>08 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Empresas</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Empresas</div><h2>APROBAR CUENTAS EMPRESA.</h2>
+<div class="dos-col"><ol class="pasos-t"><li>Acá llegan las solicitudes de cuenta empresa que se hacen desde “Mi cuenta → Empresa”: razón social, CUIT, IVA, rubro, contacto y teléfono.</li><li>En <b>Condiciones / nota para el cliente</b> escribís lo acordado (por ejemplo, “cuenta corriente 30 días”). <b>Esa nota la ve el cliente</b> en su cuenta.</li><li>Tocá <b>Aprobar</b> o <b>Rechazar</b>. Avisale por WhatsApp: el cliente ve el estado cuando entra a su cuenta.</li><li>Las pendientes aparecen con borde amarillo y suman en el número rojo de la pestaña.</li></ol>
+<figure><img src="img/admin/empresas.jpg" alt="Solicitudes de cuenta empresa (datos de ejemplo)."><figcaption>Solicitudes de cuenta empresa (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>09 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Productos</span></div>
+<div class="cuerpo"><div class="rotulo">Pestaña Productos</div><h2>QUÉ SE PIDE Y QUÉ SE GUARDA.</h2>
+<div class="dos-col"><ol class="pasos-t"><li><b>Más pedidos:</b> ranking histórico de productos por unidades pedidas.</li><li><b>Más guardados en favoritos:</b> lo que los clientes con cuenta marcaron con el corazón. Es interés de compra: buenos candidatos para promos y videos.</li><li>Para cambiar productos, fotos o stock no se usa el panel: se edita la planilla de productos y la web se actualiza.</li><li>Al terminar, tocá <b>Salir</b> (sobre todo en una computadora compartida).</li></ol>
+<figure><img src="img/admin/productos.jpg" alt="Rankings de productos (datos de ejemplo)."><figcaption>Rankings de productos (datos de ejemplo).</figcaption></figure></div></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>10 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Rutina</span></div>
+<div class="cuerpo"><div class="rotulo">Para que las estadísticas sirvan</div><h2>LA RUTINA DEL PANEL.</h2>
+<ul class="rutina"><li><b>Al abrir</b><span>Entrar al panel, mirar “Sin atender” y responder por WhatsApp cada pedido nuevo.</span></li><li><b>Al cerrar cada venta</b><span>Estado “Confirmado” + monto final + Guardar.</span></li><li><b>Al entregar</b><span>Estado “Entregado”. Si no se concretó, “Cancelado”.</span></li><li><b>Una vez por semana</b><span>Revisar Empresas pendientes y mirar Productos más pedidos y favoritos para reponer y planificar contenido.</span></li><li><b>Una vez por mes</b><span>Descargar el Excel (CSV) de los pedidos del mes y guardarlo en el Drive de Masherr.</span></li></ul>
+<div class="nota ojo" style="margin-top:16px"><span><b>Importante.</b> Las ventas, el ticket promedio y la conversión dependen de que cada pedido tenga su <b>estado</b> y su <b>monto</b> cargados. Un pedido que queda en “Nuevo” o sin monto no cuenta como venta.</span></div>
+<div class="nota" style="margin-top:10px"><span><b>Seguridad.</b> No compartan la contraseña de la cuenta administradora: cada persona que use el panel tiene que tener su propia cuenta habilitada. Si alguien deja de trabajar en Masherr, se le saca el permiso.</span></div>
+<p class="ayuda" style="margin-top:14px">Las capturas de este tutorial usan datos de ejemplo inventados; en el panel real van a ver los pedidos y clientes de Masherr.</p></div><div class="pie"><span>Masherr · Tutorial del panel de administración</span><b>11 / 11</b></div></section></body></html>

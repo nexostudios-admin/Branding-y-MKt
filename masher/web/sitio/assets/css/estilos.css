@@ -599,14 +599,14 @@ body { background: #fff; }
 .adm-badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: #C8102E; color: #fff; font: 700 12px/1 var(--texto); margin-left: 4px; }
 .adm-sesion { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--texto-2); flex-wrap: wrap; }
 .adm-sesion .boton { min-height: 38px; padding: 6px 14px; font-size: 14px; }
-.adm-tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 18px; }
-@media (min-width: 900px) { .adm-tiles { grid-template-columns: repeat(4, 1fr); } }
-.adm-tile { border: 1px solid var(--linea); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 4px; background: #fff; }
+.adm-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+@media (min-width: 900px) { .adm-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.adm-tile { min-width: 0; border: 1px solid var(--linea); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 4px; background: #fff; }
 .adm-tile .l { font-size: 13px; color: var(--texto-2); }
-.adm-tile b { font-family: var(--titulos); font-size: 30px; line-height: 1.05; color: var(--negro); }
+.adm-tile b { font-family: var(--titulos); font-size: clamp(20px, 6vw, 30px); overflow-wrap: anywhere; line-height: 1.05; color: var(--negro); }
 .adm-tile .s { font-size: 12px; color: var(--texto-2); }
-.adm-grid2 { display: grid; gap: 16px; margin-bottom: 16px; }
-@media (min-width: 1000px) { .adm-grid2 { grid-template-columns: 1fr 1fr; } }
+.adm-grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: 16px; }
+@media (min-width: 1000px) { .adm-grid2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .adm-card { border: 1px solid var(--linea); border-radius: 14px; padding: 18px; background: #fff; min-width: 0; }
 .adm-card h3 { font-size: 18px; margin: 0 0 14px; }
 .adm-card h3 small { font-family: var(--texto); font-weight: 400; font-size: 13px; color: var(--texto-2); margin-left: 6px; }
@@ -640,6 +640,8 @@ body { background: #fff; }
 .adm-pedido .acc { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
 .adm-pedido .acc .boton { min-height: 40px; padding: 8px 16px; font-size: 15px; }
 .adm-pedido .acc input[type=number] { width: 140px; }
+.adm-pedido .acc .crece input, .adm-filtros .crece input { width: 100%; min-width: 0; box-sizing: border-box; }
+@media (max-width: 600px) { .adm-pedido .acc .crece { flex-basis: 100%; } }
 .adm-tabla { overflow-x: auto; border: 1px solid var(--linea); border-radius: 12px; }
 .adm-tabla table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .adm-tabla th, .adm-tabla td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--linea); white-space: nowrap; }
