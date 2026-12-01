@@ -69,14 +69,14 @@
   .inventario b { color: var(--verde); }
 
   /* Audiencia */
-  .metricas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 40px; }
-  .metricas div { padding: 30px; }
-  .metricas .v { font-family: var(--anton); font-size: 84px; line-height: 1; color: var(--tx); }
+  .metricas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 30px; }
+  .metricas div { padding: 24px 28px; }
+  .metricas .v { font-family: var(--anton); font-size: 72px; line-height: 1; color: var(--tx); }
   .metricas .v.ok { color: var(--verde); }
   .metricas .l { font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .12em; text-transform: uppercase; color: var(--tx2); margin-top: 10px; }
   .metricas .n { font-size: 20px; color: var(--mut); margin-top: 6px; }
   .rubros { display: flex; flex-wrap: wrap; gap: 12px; }
-  .rubros span { font-family: var(--cond); font-weight: 700; font-size: 28px; letter-spacing: .06em; text-transform: uppercase; padding: 10px 22px; border: 1.5px solid var(--verde); border-radius: 999px; color: var(--tx); }
+  .rubros span { font-family: var(--cond); font-weight: 700; font-size: 25px; letter-spacing: .06em; text-transform: uppercase; padding: 10px 22px; border: 1.5px solid var(--verde); border-radius: 999px; color: var(--tx); }
 
   /* Paquetes */
   .precios { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 26px; }
@@ -119,6 +119,16 @@
   .contacto .frase { font-family: var(--anton); font-size: 46px; text-transform: uppercase; line-height: 1.05; margin-bottom: 18px; }
   .contacto p { margin: 4px 0; font-size: 25px; color: var(--tx2); }
   .contacto img { width: 260px; }
+
+  /* Concepto */
+  .despues { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 44px; }
+  .despues div { padding: 26px 22px; }
+  .despues small { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); display: block; }
+  .despues b { font-family: var(--anton); font-weight: 400; font-size: 46px; text-transform: uppercase; color: var(--verde); display: block; line-height: 1; margin: 4px 0 10px; }
+  .despues span { font-size: 22px; color: var(--tx2); line-height: 1.4; }
+  .mesa6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 44px; }
+  .mesa6 div { padding: 22px 16px; text-align: center; font-family: var(--anton); font-size: 32px; text-transform: uppercase; line-height: 1.05; }
+  .mesa6 div span { display: block; color: var(--verde); }
 </style>
 </head>
 <body>
@@ -128,36 +138,41 @@
   <img class="logo" src="img/tt-logo.png" alt="Tercer Tiempo">
   <div class="kick">Propuesta comercial · Sponsoreo</div>
   <h1>Tu marca en la <em>mesa</em></h1>
-  <p class="lead">Seis amigos, fútbol, humor y un juego de cierre. Dos horas en vivo, cada semana, desde Nexo Studios.</p>
+  <p class="lead">La charla que viene después: del partido, del laburo, de la reunión. Seis amigos, dos horas en vivo, cada semana.</p>
   <div class="dato">
     <div class="big">+100</div>
     <div class="sub">personas en vivo en cada emisión</div>
   </div>
   <div class="indice">
-    <div><span>01</span>El programa</div>
+    <div><span>01</span>El concepto</div>
     <div><span>02</span>Dónde vive tu marca</div>
     <div><span>03</span>Audiencia</div>
     <div><span>04</span>Paquetes</div>
-    <div><span>05</span>Tercer Tiempo en tu local</div>
+    <div><span>05</span>El tercer tiempo en tu local</div>
     <div><span>06</span>Reporte y condiciones</div>
   </div>
   <div class="pie"><span>Temporada 2026 / 2027</span><img src="img/nexo-studios.png" alt="Nexo Studios"></div>
 </section>
 
-<!-- 2 · El programa -->
+<!-- 2 · El concepto -->
 <section class="pag">
   <img class="marca" src="img/tt-logo.png" alt=""><div class="num">01 / 06</div>
-  <div class="kick">El programa</div>
-  <h2>La sobremesa del <em>fin de semana</em></h2>
-  <p class="lead">Tercer Tiempo no informa ni analiza: es la charla de amigos con la fecha ya jugada. La audiencia no mira de pasada, <b>se queda dos horas, comenta en el chat y vuelve cada semana</b>. Ahí la marca entra en la conversación, no en una tanda que se saltea.</p>
-  <p class="etq">La mesa de seis</p>
-  <div class="mesa">
-    <div class="card"><b>Fede Aguirre</b><span>Conducción, pases y tiempos</span></div>
-    <div class="card"><b>Guido Arrellano</b><span>Co-conducción · el juego de cierre</span></div>
-    <div class="card"><b>Nico Lahargou</b><span>Reels y Titulando con malicia</span></div>
-    <div class="card"><b>Juan Carnez</b><span>La fecha · columna deportiva</span></div>
-    <div class="card"><b>Diego Ojeda</b><span>En la mesa</span></div>
-    <div class="card"><b>Ezequiel Papagol</b><span>Sección Papagol</span></div>
+  <div class="kick">El concepto</div>
+  <h2>Lo mejor pasa <em>después</em></h2>
+  <p class="lead">Tercer Tiempo es un programa de entretenimiento que recrea esa charla que todos conocemos: la que arranca cuando termina lo formal. <b>Ahí se dice lo que de verdad se piensa</b>, se cuentan las anécdotas y se arma el debate.</p>
+  <div class="despues">
+    <div class="card"><small>Después del</small><b>Partido</b><span>La cancha, el resultado y quién erró el gol.</span></div>
+    <div class="card"><small>Después del</small><b>Laburo</b><span>El jefe, la semana y lo que nadie se anima a decir.</span></div>
+    <div class="card"><small>Después de la</small><b>Reunión</b><span>Lo que se habló afuera, que siempre es lo importante.</span></div>
+  </div>
+  <p class="etq">Cada emisión es distinta. Lo fijo es la mesa.</p>
+  <div class="mesa6">
+    <div class="card">Fede<span>Aguirre</span></div>
+    <div class="card">Guido<span>Arrellano</span></div>
+    <div class="card">Nico<span>Lahargou</span></div>
+    <div class="card">Juan<span>Carnez</span></div>
+    <div class="card">Diego<span>Ojeda</span></div>
+    <div class="card">Ezequiel<span>Papagol</span></div>
   </div>
   <p class="etq">Una grabación, cuatro salidas</p>
   <div class="salidas">
@@ -173,16 +188,17 @@
 <section class="pag">
   <img class="marca" src="img/tt-logo.png" alt=""><div class="num">02 / 06</div>
   <div class="kick">Dónde vive tu marca</div>
-  <h2>Cada bloque tiene su <em>momento</em></h2>
+  <h2>Los temas cambian. <em>El ritual no.</em></h2>
+  <p class="lead">Tu marca no depende de una sección: se integra a los momentos que se repiten en cualquier tercer tiempo.</p>
   <div class="bloques">
-    <div class="bloque"><div class="h">Apertura<small>15 min</small></div><div><b>La semana de cada uno</b><p>Logo en la placa de apertura y mosca fija. "Esta semana la mesa la banca…"</p></div></div>
-    <div class="bloque"><div class="h">Fútbol<small>30 min</small></div><div><b>La fecha</b><p>Naming de sección, placa de datos con tu logo y pase en vivo leído por la mesa.</p></div></div>
-    <div class="bloque"><div class="h">Reel<small>15 min</small></div><div><b>Analizando el reel de Nico</b><p>Tu producto en la mesa durante la reacción y pase de cierre del bloque.</p></div></div>
-    <div class="bloque"><div class="h">Secciones<small>27 min</small></div><div><b>Papagol · Furor perfume</b><p>Naming y zócalo de marca. Integración natural para perfumerías, barberías y cuidado personal.</p></div></div>
-    <div class="bloque"><div class="h">Juego<small>25 min</small></div><div><b>El juego de Guido</b><p>Tu marca pone el premio. "La ronda final la paga…" y placa de puntaje con tu logo.</p></div></div>
-    <div class="bloque"><div class="h">Cierre<small>5 min</small></div><div><b>Redes y brindis</b><p>Agradecimiento y llamado a la acción: código de descuento, dirección o WhatsApp.</p></div></div>
+    <div class="bloque"><div class="h">01<small>La llegada</small></div><div><b>"Esta noche la mesa la banca…"</b><p>Logo en la placa de apertura y mosca fija durante las dos horas.</p></div></div>
+    <div class="bloque"><div class="h">02<small>La mesa</small></div><div><b>Lo que se toma y se come</b><p>Tu producto en la mesa, como en cualquier tercer tiempo de verdad.</p></div></div>
+    <div class="bloque"><div class="h">03<small>La ronda</small></div><div><b>Pases en vivo</b><p>Un integrante presenta tu marca con sus palabras, en el tono de la charla.</p></div></div>
+    <div class="bloque"><div class="h">04<small>El tema</small></div><div><b>Un disparador de charla</b><p>Tu marca propone una pregunta o un tema para la mesa. Conversación, no aviso.</p></div></div>
+    <div class="bloque"><div class="h">05<small>El desafío</small></div><div><b>Juegos y dinámicas</b><p>Cuando la noche trae un juego o una apuesta entre amigos, el premio es tuyo.</p></div></div>
+    <div class="bloque"><div class="h">06<small>El brindis</small></div><div><b>El cierre</b><p>Agradecimiento y llamado a la acción: código de descuento, dirección o WhatsApp.</p></div></div>
   </div>
-  <div class="card inventario"><b>Por emisión:</b> hasta 3 pases en vivo, zócalos de marca, placas gráficas y un juego con premio. Vendemos con <b>exclusividad de rubro</b>: dos marcas del mismo rubro no comparten la noche.</div>
+  <div class="card inventario"><b>El formato cambia, el compromiso no:</b> cada emisión cumple los pases y apariciones contratados, sea cual sea el tema de la noche. Vendemos con <b>exclusividad de rubro</b>.</div>
   <div class="pie"><span>Tercer Tiempo · Streaming</span><img src="img/nexo-studios.png" alt=""></div>
 </section>
 
@@ -199,9 +215,9 @@
     <div class="card"><div class="v">30–60K</div><div class="l">Alcance mensual</div><div class="n">Objetivo de clips en redes</div></div>
   </div>
   <p class="etq">Quién mira</p>
-  <p class="lead" style="font-size:30px">Grupos de amigos futboleros, mayormente hombres, de San Martín y zona norte del GBA. Consumen:</p>
+  <p class="lead" style="font-size:30px">Gente que tiene su propio tercer tiempo: el grupo de amigos, los compañeros de trabajo, el equipo del fútbol de los jueves. De San Martín y zona norte del GBA. Consumen:</p>
   <div class="rubros">
-    <span>Bebidas</span><span>Gastronomía</span><span>Deportes</span><span>Cuidado personal</span><span>Tecnología</span><span>Telefonía</span><span>Automotriz</span>
+    <span>Bebidas</span><span>Gastronomía</span><span>Bares y after office</span><span>Deportes y canchas</span><span>Cuidado personal</span><span>Tecnología</span><span>Telefonía</span><span>Automotriz</span>
   </div>
   <div class="pie"><span>Tercer Tiempo · Streaming</span><img src="img/nexo-studios.png" alt=""></div>
 </section>
@@ -220,8 +236,8 @@
     <tr><td>Logo en apertura, cierre y mosca</td><td class="si">Sí</td><td class="si">Sí</td></tr>
     <tr><td>Pases en vivo leídos por la mesa</td><td>2 por emisión</td><td class="si">3 por emisión</td></tr>
     <tr><td>Zócalo de marca con @ o dirección</td><td>1 por emisión</td><td class="si">2 por emisión</td></tr>
-    <tr><td>Naming de sección fija</td><td class="no">—</td><td class="si">Sí</td></tr>
-    <tr><td>Producto en mesa / premio del juego</td><td>Opcional</td><td class="si">Integrado al guion</td></tr>
+    <tr><td>Un momento propio en cada emisión (ej. "El brindis de…")</td><td class="no">—</td><td class="si">Sí</td></tr>
+    <tr><td>Producto en la mesa / premio de dinámicas</td><td>Opcional</td><td class="si">Integrado a la charla</td></tr>
     <tr><td>Mención en clips del programa</td><td>2 clips</td><td class="si">4 clips</td></tr>
     <tr><td>Grabación en tu comercio</td><td class="no">—</td><td class="si">1 jornada</td></tr>
     <tr><td>Reels editados para tus redes</td><td class="no">—</td><td class="si">3 reels</td></tr>
@@ -229,7 +245,7 @@
     <tr><td>Exclusividad de rubro</td><td class="no">—</td><td class="si">Sí</td></tr>
     <tr><td>Reporte mensual de resultados</td><td class="si">Sí</td><td class="si">Sí</td></tr>
   </table>
-  <p class="nota">El Auspicio arranca en $150.000 y suma naming o exclusividad como adicionales. <b>Con más de 400 personas en vivo por mes, son unos $375 por persona que vio tu marca</b>, antes de contar VOD y clips.</p>
+  <p class="nota">El Auspicio arranca en $150.000 y suma un momento propio o exclusividad como adicionales. <b>Con más de 400 personas en vivo por mes, son unos $375 por persona que vio tu marca</b>, antes de contar VOD y clips.</p>
   <div class="pie"><span>Tercer Tiempo · Streaming</span><img src="img/nexo-studios.png" alt=""></div>
 </section>
 
@@ -237,14 +253,14 @@
 <section class="pag">
   <img class="marca" src="img/tt-logo.png" alt=""><div class="num">05 / 06</div>
   <div class="kick">Activación integral</div>
-  <h2>Tercer Tiempo <em>en tu local</em></h2>
-  <p class="lead">Una vez por mes, parte de la mesa va a tu comercio y graba contenido con el tono del programa. Sale en el vivo siguiente y queda para tus redes.</p>
-  <p class="etq">Elegís un formato por mes</p>
+  <h2>El tercer tiempo se muda <em>a tu local</em></h2>
+  <p class="lead">Una vez por mes, la mesa hace su tercer tiempo en tu comercio. Se graba con el tono del programa, sale en el vivo siguiente y queda para tus redes.</p>
+  <p class="etq">Elegís el "después" que mejor te queda</p>
   <div class="formatos">
-    <div class="card"><b>La previa en el local</b><span>La mesa arma la previa o mira el partido en tu bar, cervecería o bodegón.</span></div>
-    <div class="card"><b>El juego sale a la calle</b><span>La consigna de Guido se juega con tus clientes. El ganador se lleva tu premio.</span></div>
-    <div class="card"><b>Titulando con malicia</b><span>La mesa le pone títulos a lo que pasa en tu cocina, tu cancha o tu taller.</span></div>
-    <div class="card"><b>El desafío del producto</b><span>Prueba a ciegas, ranking o reseña: cervezas, hamburguesas, perfumes, celulares.</span></div>
+    <div class="card"><b>Después del partido</b><span>En tu cancha, tu club o tu bar con el partido puesto.</span></div>
+    <div class="card"><b>After office</b><span>En tu bar, cervecería o restaurante, cuando termina el laburo.</span></div>
+    <div class="card"><b>La mesa prueba</b><span>Prueba a ciegas, ranking o reseña de tus productos: cervezas, hamburguesas, perfumes, celulares.</span></div>
+    <div class="card"><b>El desafío con tus clientes</b><span>La mesa juega con la gente del local. El ganador se lleva tu premio.</span></div>
   </div>
   <p class="etq">Qué recibís</p>
   <div class="pasos">
