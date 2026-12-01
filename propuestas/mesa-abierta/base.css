@@ -1,6 +1,6 @@
-/* Café con Pips · Propuesta comercial de proyección (Nexo Studios)
+/* Mesa Abierta · Propuesta comercial de proyección (Nexo Studios)
    Páginas verticales 1080×1920 pensadas para leer en el celular: cuerpo 36–40 px (≈14 px en pantalla).
-   Dos superficies: espresso (oscura) y crema (clara). Motivos: dados, pips, casilleros de tablero, anillos de café. */
+   Dos superficies: espresso (oscura) y crema (clara). Motivos: dados, pips, casilleros de tablero, anillos decorativos. */
 @import url("../cafe-con-pips/fonts/local.css");
 @page { size: 1080px 1920px; margin: 0; }
 :root {
@@ -74,7 +74,7 @@ p { margin: 0; }
 .dado.v { background: var(--verde); } .dado.v i.p { background: #fff; }
 .dado.s { width: 84px; height: 84px; padding: 11px; border-radius: 18px; }
 
-/* Anillo de café decorativo */
+/* Anillo decorativo */
 .anillo { position: absolute; border-radius: 50%; border: 22px solid rgba(232,145,58,.10); pointer-events: none; }
 .anillo::after { content: ""; position: absolute; inset: 40px; border-radius: 50%; border: 6px solid rgba(232,145,58,.08); }
 
