@@ -17,7 +17,7 @@ Cuatro PDF verticales (1080×1920, para leer en el celular) con la propuesta de 
 
 ## Para revisar antes de enviar
 
-- Precios: toman como base las tarifas de la propuesta de producción de Café con Pips (episodio completo $835.000, identidad $350.000, gráfica $300.000). El paquete «Arranque» ($1.260.000) es la suma de identidad + gráfica + piloto con producción + edición. «Proyección» queda a cotizar.
+- Sin precios: el proyecto está en etapa de armado de la estructura del programa. La última página del documento 01 describe qué aporta Nexo, sin valores.
 - Audiencia: usa los rangos conservador/base de Nexo para un programa semanal; la curva mes a mes es una estimación.
 - El logo (`img/logo-mesa-abierta.svg`: la mesa vista desde arriba es un dado, con cinco lugares ocupados y uno libre) es un concepto; se desarrolla en el módulo de identidad.
 - El mapa de «el casillero que nadie ocupa» es una lectura de Nexo, no una medición.
