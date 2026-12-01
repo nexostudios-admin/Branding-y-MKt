@@ -6,7 +6,7 @@ const path = require('path');
   const [entrada, salida, capturas] = process.argv.slice(2);
   const b = await chromium.launch();
   const p = await b.newPage();
-  await p.goto('file://' + path.join(__dirname, entrada));
+  await p.goto('file://' + path.join(__dirname, entrada), { timeout: 300000 });
   await p.evaluate(() => document.fonts.ready);
   const over = await p.$$eval('.cuerpo', cs => cs.map((c, i) => (c.scrollHeight > c.clientHeight + 1 ? `${i + 1} (${c.scrollHeight - c.clientHeight}px)` : null)).filter(Boolean));
   console.log(entrada, '→ páginas que desbordan:', over.length ? over : 'ninguna');
