@@ -5,39 +5,25 @@
 <title>Mesa Abierta · 04 Proyección</title>
 <link href="base.css" rel="stylesheet">
 <style>
-  .temporada { display: grid; grid-template-columns: 130px 1fr; gap: 28px; align-items: start; }
-  .salidas { display: grid; gap: 16px; }
-  .salida { display: grid; grid-template-columns: 150px 1fr; gap: 26px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 24px; padding: 22px 26px; }
-  .salida .n { font-family: var(--sora); font-weight: 800; font-size: 70px; color: var(--ac); line-height: 1; text-align: center; }
-  .salida b { font-family: var(--sora); font-size: 38px; display: block; }
-  .salida span { font-size: 29px; color: var(--tx2); }
-  .ingreso { display: grid; grid-template-columns: 84px 1fr; gap: 26px; padding: 20px 0; border-bottom: 2px solid var(--linea); }
+  .salidas { display: grid; gap: 20px; }
+  .salida { display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 24px; padding: 28px 30px; }
+  .salida .n { font-family: var(--sora); font-weight: 800; font-size: 80px; color: var(--ac); line-height: 1; text-align: center; }
+  .salida b { font-family: var(--sora); font-size: 43px; display: block; }
+  .salida span { font-size: 32px; color: var(--tx2); }
+  .ingreso { display: grid; grid-template-columns: 84px 1fr; gap: 26px; padding: 26px 0; border-bottom: 2px solid var(--linea); }
   .ingreso:last-child { border-bottom: 0; }
-  .ingreso h3 { font-size: 40px; margin: 4px 0 6px; }
-  .ingreso .txt { font-size: 31px; line-height: 1.38; }
-  .nivel-sp { display: flex; flex-direction: column; }
-  .nivel-sp h3 { font-size: 44px; }
-  .nivel-sp .lista li { font-size: 30px; padding: 9px 0 9px 38px; }
-  .nivel-sp .lista li::before { top: 22px; width: 15px; height: 15px; }
+  .ingreso h3 { font-size: 43px; margin: 4px 0 6px; }
+  .ingreso .txt { font-size: 33px; line-height: 1.38; }
+  .nivel-sp { display: flex; flex-direction: column; padding: 32px 36px; }
+  .nivel-sp h3 { font-size: 48px; }
+  .nivel-sp .lista li { font-size: 33px; padding: 12px 0 12px 40px; }
+  .nivel-sp .lista li::before { top: 27px; }
+  .p6 .paso h3 { font-size: 46px; } .p6 .paso .txt { font-size: 35px; } .p6 .paso { padding-bottom: 44px; }
   .pasos { display: grid; gap: 16px; }
-  .pasos .card { display: grid; grid-template-columns: 100px 1fr; gap: 24px; align-items: center; padding: 22px 26px; }
-  .pasos .dado { width: 90px; height: 90px; padding: 12px; border-radius: 18px; }
-  .pasos b { font-family: var(--sora); font-size: 38px; display: block; }
-  .pasos span { font-size: 29px; color: var(--tx2); }
-  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
-  .contacto div { background: var(--card); border: 2px solid var(--linea); border-radius: 18px; padding: 16px 22px; }
-  .contacto .et { margin: 0; font-size: 22px; }
-  .contacto b { display: block; font-family: var(--sora); font-weight: 700; font-size: 30px; }
-  .esc td, .esc th { font-size: 30px; }
-  /* más grande para celular */
-  .salida { padding: 30px 30px; } .salida b { font-size: 44px; } .salida span { font-size: 32px; } .salida .n { font-size: 84px; }
-  .salidas { gap: 20px; }
-  .ingreso { padding: 26px 0; } .ingreso h3 { font-size: 44px; } .ingreso .txt { font-size: 34px; }
-  .nivel-sp h3 { font-size: 48px; } .nivel-sp .lista li { font-size: 34px; padding: 12px 0 12px 40px; } .nivel-sp .lista li::before { top: 28px; }
-  .nivel-sp { padding: 32px 36px; }
-  .p6 .paso h3 { font-size: 46px; } .p6 .paso .txt { font-size: 35px; } .p6 .paso { padding-bottom: 46px; }
-  .pasos .card { padding: 30px 30px; } .pasos b { font-size: 44px; } .pasos span { font-size: 32px; }
-  .pasos .dado { width: 100px; height: 100px; }
+  .pasos .card { display: grid; grid-template-columns: 110px 1fr; gap: 24px; align-items: center; padding: 28px 30px; }
+  .pasos .dado { width: 100px; height: 100px; padding: 13px; border-radius: 20px; }
+  .pasos b { font-family: var(--sora); font-size: 44px; display: block; }
+  .pasos span { font-size: 32px; color: var(--tx2); }
   .esc td, .esc th { font-size: 33px; } .esc th { font-size: 26px; }
 </style>
 </head>
@@ -45,16 +31,16 @@
 
 <!-- 1 · Portada -->
 <section class="pag osc">
-  <div class="anillo" style="width:860px;height:860px;right:-380px;top:140px"></div>
+  <img class="sol-deco" src="img/sol.svg" style="width:860px;right:-380px;top:120px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt="Nexo Studios"><span class="tag">Proyección <b>04 / 04</b></span></div>
   <span class="dado c" data-n="4" style="margin-bottom:40px"></span>
   <div class="kick">Proyección</div>
-  <h1>De una mesa <em>a una red.</em></h1>
-  <p class="lead">Tres temporadas para pasar de un programa en un estudio de San Martín a la cita de juegos de mesa de habla hispana.</p>
+  <h1>De una juntada <em>a una cita.</em></h1>
+  <p class="lead">Tres temporadas para que Mesa Abierta pase de un piloto entre amigos a la cita semanal de entretenimiento en vivo del público hispano.</p>
   <div class="camino">
-    <div class="paso"><div class="casilla on">T1<small>2027</small></div><div><h3>La mesa</h3><p class="txt">El programa se instala: estudio, cita semanal y comunidad fundadora.</p></div></div>
-    <div class="paso"><div class="casilla">T2<small>2027–28</small></div><div><h3>La gira</h3><p class="txt">Bares, clubes y ciudades de España y Latinoamérica conectadas.</p></div></div>
-    <div class="paso"><div class="casilla">T3<small>2028</small></div><div><h3>El juego propio</h3><p class="txt">Un juego co-creado con la comunidad, financiado por ella.</p></div></div>
+    <div class="paso"><div class="casilla on">T1<small>Piloto</small></div><div><h3>La mesa se arma</h3><p class="txt">Doce emisiones, elenco consolidado y primera comunidad.</p></div></div>
+    <div class="paso"><div class="casilla">T2<small>Crecer</small></div><div><h3>La mesa crece</h3><p class="txt">Invitados, marcas aliadas y público de otros países.</p></div></div>
+    <div class="paso"><div class="casilla">T3<small>Salir</small></div><div><h3>La mesa sale</h3><p class="txt">Emisiones con público, torneos y formatos especiales.</p></div></div>
   </div>
   <div class="pie"><span>Nexo Studios × Mesa Abierta</span><span class="pips" data-of="7" data-at="1"></span></div>
 </section>
@@ -63,14 +49,14 @@
 <section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
   <div class="kick">Audiencia · primer año</div>
-  <h2>Cómo crece <em>la mesa.</em></h2>
-  <div class="et">Alcance mensual estimado · escenario base · miles de personas</div>
+  <h2>Cómo puede <em>crecer la mesa.</em></h2>
+  <div class="et">Alcance mensual de referencia · escenario base · miles de personas</div>
   <div class="barras" style="margin-bottom:46px">
-    <div class="barra"><span class="lab">Mes 1</span><div class="t"><div class="f" style="width:10%"></div><span class="val" style="left:calc(10% + 16px)">6</span></div></div>
-    <div class="barra"><span class="lab">Mes 3</span><div class="t"><div class="f" style="width:25%"></div><span class="val" style="left:calc(25% + 16px)">15</span></div></div>
+    <div class="barra"><span class="lab">Mes 1</span><div class="t"><div class="f" style="width:9%"></div><span class="val" style="left:calc(9% + 16px)">5</span></div></div>
+    <div class="barra"><span class="lab">Mes 3 · fin piloto</span><div class="t"><div class="f" style="width:25%"></div><span class="val" style="left:calc(25% + 16px)">15</span></div></div>
     <div class="barra"><span class="lab">Mes 6</span><div class="t"><div class="f" style="width:50%"></div><span class="val" style="left:calc(50% + 16px)">30</span></div></div>
     <div class="barra"><span class="lab">Mes 9</span><div class="t"><div class="f" style="width:75%"></div><span class="val" style="left:calc(75% + 16px)">45</span></div></div>
-    <div class="barra"><span class="lab">Mes 12</span><div class="t"><div class="f" style="width:100%"></div><span class="val" style="right:16px;color:var(--espresso)">60</span></div></div>
+    <div class="barra"><span class="lab">Mes 12</span><div class="t"><div class="f" style="width:100%"></div><span class="val" style="right:16px;color:#fff">60</span></div></div>
   </div>
   <div class="et">Por emisión, con el programa instalado</div>
   <table class="esc">
@@ -82,7 +68,7 @@
       <tr><td><b>Alcance</b><br>por mes</td><td class="n">15–30 mil</td><td class="n">30–60 mil</td></tr>
     </tbody>
   </table>
-  <p class="fuente">Proyección de Nexo para un programa semanal, sin pauta paga. Es una estimación, no un compromiso: se ajusta con los datos reales del primer trimestre.</p>
+  <p class="fuente">Referencias de Nexo para un programa semanal, sin pauta paga. No son resultados garantizados: se ajustan con los datos reales del piloto.</p>
   <div class="pie"><span>Audiencia</span><span class="pips" data-of="7" data-at="2"></span></div>
 </section>
 
@@ -90,63 +76,64 @@
 <section class="pag osc">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
   <div class="kick">Lo que produce un mes</div>
-  <h2>Una grabación, <em>cinco salidas.</em></h2>
-  <p class="lead" style="font-size:36px">Cada emisión se multiplica. Así se ve un mes de Mesa Abierta con el paquete completo.</p>
+  <h2>Un vivo, <em>muchas salidas.</em></h2>
+  <p class="lead" style="font-size:37px">Cada emisión se multiplica en redes. Así se ve un mes de Mesa Abierta.</p>
   <div class="salidas">
-    <div class="salida"><span class="n">4</span><div><b>Vivos</b><span>Donde la comunidad juega con el chat.</span></div></div>
-    <div class="salida"><span class="n">4</span><div><b>Episodios</b><span>Editados, siguen sumando vistas por meses.</span></div></div>
-    <div class="salida"><span class="n">60</span><div><b>Clips verticales</b><span>Los que traen gente nueva todos los días.</span></div></div>
-    <div class="salida"><span class="n">4</span><div><b>Podcasts</b><span>Para escuchar en el viaje o entrenando.</span></div></div>
-    <div class="salida"><span class="n">1</span><div><b>Mesa en gira</b><span>Un bar o club aliado, con su gente.</span></div></div>
+    <div class="salida"><span class="n">4</span><div><b>Vivos</b><span>En YouTube y Kick, con el chat jugando.</span></div></div>
+    <div class="salida"><span class="n">4</span><div><b>Episodios</b><span>Completos en YouTube, siguen sumando vistas.</span></div></div>
+    <div class="salida"><span class="n">30+</span><div><b>Clips verticales</b><span>Uno o más por bloque, cada semana.</span></div></div>
+    <div class="salida"><span class="n">4</span><div><b>Pactos</b><span>La previa que trae de vuelta al público.</span></div></div>
+    <div class="salida"><span class="n">1</span><div><b>Tabla del mes</b><span>Quién va ganando la mesa.</span></div></div>
   </div>
   <div class="sp"></div>
-  <p class="frase" style="font-size:44px">Más de <em>70 piezas al mes</em> que salen de cuatro jornadas de estudio.</p>
-  <div class="pie"><span>Cinco salidas</span><span class="pips" data-of="7" data-at="3"></span></div>
+  <p class="frase" style="font-size:44px">Más de <em>40 piezas al mes</em> que salen de cuatro noches de estudio.</p>
+  <div class="pie"><span>Las salidas</span><span class="pips" data-of="7" data-at="3"></span></div>
 </section>
 
-<!-- 4 · Ingresos -->
+<!-- 4 · Cómo se sostiene -->
 <section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
-  <div class="kick">Modelo de ingresos</div>
-  <h2>Seis formas de <em>sostener la mesa.</em></h2>
+  <div class="kick">Cómo se sostiene</div>
+  <h2>Seis caminos, <em>sin apurarse.</em></h2>
   <div>
-    <div class="ingreso"><span class="dado c s" data-n="1"></span><div><h3>Sponsors</h3><p class="txt">Naming del ciclo o de un bloque, menciones y acciones co-creadas.</p></div></div>
-    <div class="ingreso"><span class="dado c s" data-n="2"></span><div><h3>Editoriales</h3><p class="txt">Lanzamientos en exclusiva, demos en vivo y preventas.</p></div></div>
-    <div class="ingreso"><span class="dado c s" data-n="3"></span><div><h3>Códigos y afiliados</h3><p class="txt">Un porcentaje de cada compra en tiendas aliadas.</p></div></div>
-    <div class="ingreso"><span class="dado c s" data-n="4"></span><div><h3>Membresías</h3><p class="txt">Miembros del canal con beneficios: mesas, voto doble, insignias.</p></div></div>
-    <div class="ingreso"><span class="dado c s" data-n="5"></span><div><h3>Eventos</h3><p class="txt">Entradas a la Gran Partida, torneos y mesas en gira.</p></div></div>
-    <div class="ingreso"><span class="dado c s" data-n="6"></span><div><h3>Merch</h3><p class="txt">Dados, playmat, remera. Primero para la Mesa Fundadora.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="1"></span><div><h3>Patrocinios</h3><p class="txt">Marcas con presencia natural en las secciones, como propone el proyecto.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="2"></span><div><h3>Canjes</h3><p class="txt">Juegos, comida y bebida para la mesa, a cambio de presencia.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="3"></span><div><h3>Membresías</h3><p class="txt">Miembros del canal con beneficios: votos especiales, insignias, contenido extra.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="4"></span><div><h3>Plataformas</h3><p class="txt">Monetización de YouTube y Kick a medida que crece el canal.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="5"></span><div><h3>Eventos</h3><p class="txt">Emisiones con público y torneos con la comunidad.</p></div></div>
+    <div class="ingreso"><span class="dado r s" data-n="6"></span><div><h3>Merch</h3><p class="txt">Dados, remeras y el castigo de La Mesa Manda, en objeto.</p></div></div>
   </div>
-  <div class="pie"><span>Ingresos</span><span class="pips" data-of="7" data-at="4"></span></div>
+  <p class="fuente">Caminos posibles a evaluar después del piloto. El proyecto no plantea resultados económicos garantizados.</p>
+  <div class="pie"><span>Cómo se sostiene</span><span class="pips" data-of="7" data-at="4"></span></div>
 </section>
 
-<!-- 5 · Paquetes para marcas -->
-<section class="pag verde">
+<!-- 5 · Para marcas -->
+<section class="pag cel">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
   <div class="kick">Para marcas</div>
   <h2>Tres lugares <em>en la mesa.</em></h2>
   <div class="stack">
-    <div class="card nivel-sp"><span class="chip">Main sponsor</span><h3>La casa invita</h3><ul class="lista"><li>Naming: «Mesa Abierta, presentado por…»</li><li>Exclusividad de rubro y mención en todo</li><li>Una activación por temporada</li></ul></div>
-    <div class="card nivel-sp"><span class="chip r">Sponsor de bloque</span><h3>Su bloque, su juego</h3><ul class="lista"><li>«La partida» o «Tirada rápida» con su nombre</li><li>Clips con marca y código de descuento</li><li>Reporte mensual de resultados</li></ul></div>
-    <div class="card nivel-sp"><span class="chip g">Partner creativo</span><h3>Canje con valor</h3><ul class="lista"><li>Producto en la mesa: café, snacks, juegos</li><li>Mención y una acción co-creada</li></ul></div>
+    <div class="card nivel-sp"><span class="chip">Main sponsor</span><h3>La casa invita</h3><ul class="lista"><li>Naming: «Mesa Abierta, presentado por…»</li><li>Exclusividad de rubro y mención en todo</li><li>Una acción especial por temporada</li></ul></div>
+    <div class="card nivel-sp"><span class="chip r">Sponsor de sección</span><h3>Su sección, su juego</h3><ul class="lista"><li>«La Gran Partida» o «Desafío Improvisado» con su nombre</li><li>Clips de esa sección con su marca</li><li>Reporte de cada emisión</li></ul></div>
+    <div class="card nivel-sp"><span class="chip g">Aliado de la mesa</span><h3>Canje con presencia</h3><ul class="lista"><li>Producto en la mesa: juegos, snacks, bebidas</li><li>Mención y una acción co-creada</li></ul></div>
   </div>
   <div class="pie"><span>Para marcas</span><span class="pips" data-of="7" data-at="5"></span></div>
 </section>
 
-<!-- 6 · Visión -->
+<!-- 6 · Horizonte -->
 <section class="pag osc p6">
-  <div class="anillo" style="width:720px;height:720px;left:-320px;bottom:-160px"></div>
+  <img class="sol-deco" src="img/sol.svg" style="width:720px;left:-320px;bottom:-200px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
-  <div class="kick">Hacia dónde va</div>
-  <h2>La comunidad <em>diseña su propio juego.</em></h2>
-  <p class="lead" style="font-size:37px">El paso más disruptivo: en la tercera temporada, Mesa Abierta deja de solo mostrar juegos y crea uno con su audiencia.</p>
+  <div class="kick">Horizonte posible</div>
+  <h2>La mesa <em>sale de la pantalla.</em></h2>
+  <p class="lead" style="font-size:37px">Una idea de Nexo para la tercera temporada, cuando el programa ya tenga comunidad propia.</p>
   <div class="camino">
-    <div class="paso"><div class="casilla on">1<small>Idea</small></div><div><h3>El chat propone</h3><p class="txt">Temática, mecánicas y nombre se votan en vivo.</p></div></div>
-    <div class="paso"><div class="casilla on">2<small>Prototipo</small></div><div><h3>Se prueba en la mesa</h3><p class="txt">Cada semana se juega una versión y se ajusta.</p></div></div>
-    <div class="paso"><div class="casilla on">3<small>Campaña</small></div><div><h3>Se financia en comunidad</h3><p class="txt">Preventa o crowdfunding, con una editorial aliada.</p></div></div>
-    <div class="paso"><div class="casilla on">4<small>Mesa</small></div><div><h3>Llega a las casas</h3><p class="txt">Y vuelve al programa, jugado por quienes lo crearon.</p></div></div>
+    <div class="paso"><div class="casilla on">1<small>Vivo</small></div><div><h3>Emisiones con público</h3><p class="txt">La comunidad se sienta alrededor de la mesa.</p></div></div>
+    <div class="paso"><div class="casilla on">2<small>Torneo</small></div><div><h3>La Copa Mesa Abierta</h3><p class="txt">El chat compite contra el elenco, en eliminatorias.</p></div></div>
+    <div class="paso"><div class="casilla on">3<small>Región</small></div><div><h3>Mesas en otros países</h3><p class="txt">Emisiones especiales con elencos invitados de España o México.</p></div></div>
+    <div class="paso"><div class="casilla on">4<small>Juego</small></div><div><h3>El juego de la mesa</h3><p class="txt">Un juego creado con las secciones del programa, junto a una editorial.</p></div></div>
   </div>
-  <div class="pie"><span>La visión</span><span class="pips" data-of="7" data-at="6"></span></div>
+  <div class="pie"><span>Horizonte</span><span class="pips" data-of="7" data-at="6"></span></div>
 </section>
 
 <!-- 7 · Próximos pasos -->
@@ -155,10 +142,10 @@
   <div class="kick">Próximos pasos</div>
   <h2>¿Tiramos <em>los dados?</em></h2>
   <div class="pasos">
-    <div class="card"><span class="dado c" data-n="1"></span><div><b>Reunión de mesa</b><span>Ajustamos formato, día y alcance.</span></div></div>
-    <div class="card"><span class="dado c" data-n="2"></span><div><b>Identidad y piloto</b><span>Seis semanas hasta tener el programa listo.</span></div></div>
-    <div class="card"><span class="dado c" data-n="3"></span><div><b>Estreno</b><span>Primera tirada, con la Mesa Fundadora en el estudio.</span></div></div>
-    <div class="card"><span class="dado r" data-n="6"></span><div><b>Temporada en marcha</b><span>Medimos, reportamos y escalamos.</span></div></div>
+    <div class="card"><span class="dado c" data-n="1"></span><div><b>Reunión de mesa</b><span>Guido, el equipo y Nexo: formato, día y roles.</span></div></div>
+    <div class="card"><span class="dado c" data-n="2"></span><div><b>Elenco y secciones</b><span>Integrantes confirmados y reglas de cada sección.</span></div></div>
+    <div class="card"><span class="dado c" data-n="3"></span><div><b>Ensayo en estudio</b><span>Tiempos, cámaras y gráfica, antes del aire.</span></div></div>
+    <div class="card"><span class="dado r" data-n="6"></span><div><b>Temporada piloto</b><span>Doce emisiones para medir y aprender.</span></div></div>
   </div>
   <div class="contacto">
     <div><span class="et">Dirección General</span><b>Federico Aguirre</b></div>

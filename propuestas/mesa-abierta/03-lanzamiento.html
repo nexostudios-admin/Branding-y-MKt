@@ -6,54 +6,47 @@
 <link href="base.css" rel="stylesheet">
 <style>
   .fase-head { display: grid; grid-template-columns: 170px 1fr; gap: 34px; align-items: center; margin-bottom: 34px; }
-  .fase-head .casilla { width: 170px; height: 160px; font-size: 60px; border-radius: 30px; }
-  .fase-head .casilla small { font-size: 24px; }
-  .fase-head h2 { margin: 0; font-size: 76px; }
+  .fase-head .casilla { width: 170px; height: 160px; font-size: 52px; border-radius: 30px; }
+  .fase-head .casilla small { font-size: 23px; }
+  .fase-head h2 { margin: 0; font-size: 74px; }
   .fase-head .et { margin: 0 0 8px; }
-  .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: auto; }
-  .meta .card { padding: 22px 24px; text-align: left; }
-  .meta b { display: block; font-family: var(--sora); font-weight: 800; font-size: 56px; color: var(--ac); line-height: 1; }
-  .meta span { display: block; font-size: 26px; color: var(--tx2); margin-top: 8px; line-height: 1.3; }
-  .objetivo { font-family: var(--sora); font-weight: 700; font-size: 44px; line-height: 1.2; margin-bottom: 30px; }
+  .objetivo { font-family: var(--sora); font-weight: 700; font-size: 50px; line-height: 1.2; margin-bottom: 36px; }
   .objetivo em { font-style: normal; color: var(--ac); }
-  .semana { display: grid; gap: 14px; }
-  .dia { display: grid; grid-template-columns: 130px 1fr; gap: 24px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 22px; padding: 20px 24px; }
-  .dia .d { font-family: var(--cond); font-weight: 700; font-size: 34px; letter-spacing: .12em; text-transform: uppercase; color: var(--ac); }
-  .dia b { font-family: var(--sora); font-size: 34px; display: block; }
-  .dia span { font-size: 28px; color: var(--tx2); }
-  .dia.vivo { background: var(--caramelo); border-color: var(--caramelo); color: var(--espresso); }
-  .dia.vivo .d { color: var(--espresso); } .dia.vivo span { color: #4a2a0c; }
-  .canal { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; padding: 16px 0; border-bottom: 2px solid var(--linea); }
+  .lista li { font-size: 37px; padding: 18px 0 18px 46px; }
+  .lista li::before { top: 35px; }
+  .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: auto; }
+  .meta .card { padding: 26px 24px; }
+  .meta b { display: block; font-family: var(--sora); font-weight: 800; font-size: 64px; color: var(--ac); line-height: 1; }
+  .meta span { display: block; font-size: 28px; color: var(--tx2); margin-top: 8px; line-height: 1.3; }
+  .semana { display: grid; gap: 16px; }
+  .dia { display: grid; grid-template-columns: 130px 1fr; gap: 24px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 22px; padding: 24px 28px; }
+  .dia .d { font-family: var(--cond); font-weight: 700; font-size: 38px; letter-spacing: .12em; text-transform: uppercase; color: var(--ac); }
+  .dia b { font-family: var(--sora); font-size: 39px; display: block; }
+  .dia span { font-size: 31px; color: var(--tx2); }
+  .dia.vivo { background: var(--sol); border-color: var(--sol); color: var(--noche); }
+  .dia.vivo .d { color: var(--noche); } .dia.vivo span { color: #3d2c04; }
+  .canal { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: baseline; padding: 24px 0; border-bottom: 2px solid var(--linea); }
   .canal:last-child { border-bottom: 0; }
-  .canal b { font-family: var(--sora); font-size: 36px; }
-  .canal span { font-size: 29px; color: var(--tx2); text-align: right; }
-  /* más grande para celular */
-  .objetivo { font-size: 52px; margin-bottom: 40px; }
-  .lista li { font-size: 39px; padding: 20px 0 20px 46px; }
-  .lista li::before { top: 37px; }
-  .meta b { font-size: 70px; } .meta span { font-size: 29px; }
-  .meta .card { padding: 28px 26px; }
-  .dia { padding: 26px 28px; } .dia b { font-size: 40px; } .dia span { font-size: 32px; } .dia .d { font-size: 38px; }
-  .semana { gap: 16px; }
-  .canal { padding: 24px 0; } .canal b { font-size: 42px; } .canal span { font-size: 32px; }
-  .grid2 .big { white-space: nowrap; font-size: 88px; }
+  .canal b { font-family: var(--sora); font-size: 42px; }
+  .canal span { font-size: 31px; color: var(--tx2); text-align: right; }
+  .grid2 .big { white-space: nowrap; font-size: 84px; }
 </style>
 </head>
 <body>
 
 <!-- 1 · Portada -->
 <section class="pag osc">
-  <div class="anillo" style="width:800px;height:800px;right:-380px;top:100px"></div>
+  <img class="sol-deco" src="img/sol.svg" style="width:820px;right:-380px;top:80px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt="Nexo Studios"><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
   <span class="dado c" data-n="3" style="margin-bottom:40px"></span>
   <div class="kick">Plan de lanzamiento</div>
-  <h1>Seis meses, <em>casillero por casillero.</em></h1>
-  <p class="lead">Cuatro fases. Cada una tiene un objetivo, acciones concretas y una meta que se mide antes de avanzar.</p>
+  <h1>Doce emisiones para <em>encontrar la mesa.</em></h1>
+  <p class="lead">La temporada piloto dura tres meses. El objetivo no es la plata: es consolidar el equipo, sostener la producción y construir comunidad.</p>
   <div class="camino">
-    <div class="paso"><div class="casilla on">0<small>Sem −6</small></div><div><h3>Preparar la mesa</h3><p class="txt">Identidad, piloto y aliados.</p></div></div>
-    <div class="paso"><div class="casilla">1<small>Mes 1</small></div><div><h3>Primera tirada</h3><p class="txt">Estreno y ritmo semanal.</p></div></div>
-    <div class="paso"><div class="casilla">2<small>Mes 2–3</small></div><div><h3>La mesa sale de gira</h3><p class="txt">Bares, clubes y torneo del chat.</p></div></div>
-    <div class="paso"><div class="casilla">3<small>Mes 4–6</small></div><div><h3>Red hispana</h3><p class="txt">Otras ciudades y primeras marcas.</p></div></div>
+    <div class="paso"><div class="casilla on">0<small>Sem −6 a −1</small></div><div><h3>Armar la mesa</h3><p class="txt">Elenco, secciones, marca y estudio.</p></div></div>
+    <div class="paso"><div class="casilla">1–4<small>Mes 1</small></div><div><h3>Presentar al elenco</h3><p class="txt">Probar todas las secciones.</p></div></div>
+    <div class="paso"><div class="casilla">5–8<small>Mes 2</small></div><div><h3>Afinar</h3><p class="txt">Quedarse con lo que funciona.</p></div></div>
+    <div class="paso"><div class="casilla">9–12<small>Mes 3</small></div><div><h3>Consolidar</h3><p class="txt">Final de temporada y decisión.</p></div></div>
   </div>
   <div class="pie"><span>Nexo Studios × Mesa Abierta</span><span class="pips" data-of="7" data-at="1"></span></div>
 </section>
@@ -61,98 +54,98 @@
 <!-- 2 · Fase 0 -->
 <section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
-  <div class="fase-head"><div class="casilla on">0<small>Sem −6 a −1</small></div><div><div class="et">Fase 0</div><h2>Preparar la mesa</h2></div></div>
-  <p class="objetivo">Llegar al estreno con <em>marca, piloto y comunidad esperando.</em></p>
+  <div class="fase-head"><div class="casilla on">0<small>Sem −6 a −1</small></div><div><div class="et">Antes del aire</div><h2>Armar la mesa</h2></div></div>
+  <p class="objetivo">Llegar a la primera emisión con <em>química probada y secciones listas.</em></p>
   <ul class="lista">
-    <li><b>Identidad:</b> logo, paleta, gráfica en vivo y plantillas de clips.</li>
-    <li><b>Piloto grabado</b> en el estudio, para ajustar la escaleta y la cámara cenital.</li>
-    <li><b>Mapa de aliados:</b> 30 clubes, bares, tiendas y editoriales para invitar.</li>
-    <li><b>Sistema de fichas:</b> bots en YouTube y Twitch, y reglas de canje.</li>
-    <li><b>Teaser</b> «¿A qué jugamos?» y lista de espera de la Mesa Fundadora.</li>
+    <li><b>Elenco:</b> cuatro o cinco integrantes confirmados y una juntada de prueba.</li>
+    <li><b>Secciones:</b> reglas simples y elementos visuales para cada una.</li>
+    <li><b>Identidad:</b> logo, gráfica en vivo y plantillas de clips.</li>
+    <li><b>Ensayo grabado</b> en el estudio, para medir tiempos y cámaras.</li>
+    <li><b>Canales:</b> YouTube y Kick listos, y un teaser con el elenco.</li>
   </ul>
   <div class="meta">
-    <div class="card"><b>30</b><span>aliados contactados</span></div>
-    <div class="card"><b>100</b><span>en la Mesa Fundadora</span></div>
-    <div class="card"><b>1</b><span>piloto aprobado</span></div>
+    <div class="card"><b>4–5</b><span>integrantes confirmados</span></div>
+    <div class="card"><b>5</b><span>secciones con reglas</span></div>
+    <div class="card"><b>1</b><span>ensayo grabado</span></div>
   </div>
-  <div class="pie"><span>Fase 0</span><span class="pips" data-of="7" data-at="2"></span></div>
+  <div class="pie"><span>Antes del aire</span><span class="pips" data-of="7" data-at="2"></span></div>
 </section>
 
-<!-- 3 · Fase 1 -->
+<!-- 3 · Emisiones 1–4 -->
 <section class="pag osc">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
-  <div class="fase-head"><div class="casilla on">1<small>Mes 1</small></div><div><div class="et">Fase 1</div><h2>Primera tirada</h2></div></div>
-  <p class="objetivo">Estrenar con ruido y <em>fijar la cita semanal.</em></p>
+  <div class="fase-head"><div class="casilla on">1–4<small>Mes 1</small></div><div><div class="et">Emisiones</div><h2>Presentar al elenco</h2></div></div>
+  <p class="objetivo">Que el público <em>conozca a cada integrante</em> y fije el día del programa.</p>
   <ul class="lista">
-    <li><b>Estreno con público:</b> la Mesa Fundadora y los aliados en el estudio.</li>
-    <li><b>Cuatro vivos</b>, mismo día y hora, sin saltear ninguno.</li>
-    <li><b>15 clips por emisión</b> en TikTok, Reels y Shorts.</li>
-    <li><b>Colaboraciones</b> con creadores del nicho que se sienten a la mesa.</li>
-    <li><b>Primer ranking de fichas</b> y el primer juego elegido por el chat.</li>
+    <li><b>Mismo día y hora</b> las cuatro semanas, sin saltear ninguna.</li>
+    <li><b>Un clip de presentación</b> por integrante: quién es y por qué está.</li>
+    <li><b>Las cinco secciones</b> probadas al menos una vez.</li>
+    <li><b>Primer Pacto de la Semana</b>, para que la gente vuelva a ver cómo termina.</li>
+    <li><b>Clips de cada bloque</b> publicados esa misma semana.</li>
   </ul>
   <div class="meta">
-    <div class="card"><b>4</b><span>vivos al aire</span></div>
-    <div class="card"><b>60</b><span>clips publicados</span></div>
-    <div class="card"><b>40+</b><span>personas en vivo por emisión</span></div>
+    <div class="card"><b>4</b><span>emisiones en vivo</span></div>
+    <div class="card"><b>5/5</b><span>secciones probadas</span></div>
+    <div class="card"><b>30+</b><span>clips publicados</span></div>
   </div>
-  <div class="pie"><span>Fase 1</span><span class="pips" data-of="7" data-at="3"></span></div>
+  <div class="pie"><span>Emisiones 1 a 4</span><span class="pips" data-of="7" data-at="3"></span></div>
 </section>
 
-<!-- 4 · Fase 2 -->
+<!-- 4 · Emisiones 5–8 -->
 <section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
-  <div class="fase-head"><div class="casilla on">2<small>Mes 2–3</small></div><div><div class="et">Fase 2</div><h2>La mesa sale de gira</h2></div></div>
-  <p class="objetivo">Llevar el programa <em>a donde ya juega la comunidad.</em></p>
+  <div class="fase-head"><div class="casilla on">5–8<small>Mes 2</small></div><div><div class="et">Emisiones</div><h2>Afinar</h2></div></div>
+  <p class="objetivo">Mirar los datos y <em>quedarse con lo que funciona.</em></p>
   <ul class="lista">
-    <li><b>Una emisión por mes</b> desde un bar de juegos, club o tienda aliada.</li>
-    <li><b>Torneo del chat:</b> eliminatorias en vivo y final en el estudio.</li>
-    <li><b>Primera silla de otra ciudad:</b> un club de España o México conectado.</li>
-    <li><b>Versión podcast</b> en Spotify y YouTube Music.</li>
-    <li><b>Comunidad propia</b> en Discord o WhatsApp para coordinar mesas.</li>
+    <li><b>Retención por sección:</b> qué bloques sostienen al público en YouTube.</li>
+    <li><b>Más chat:</b> votaciones en pantalla y consignas elegidas por la audiencia.</li>
+    <li><b>Primer invitado especial</b> en la silla libre.</li>
+    <li><b>La tabla de la temporada</b> en pantalla: quién va ganando la mesa.</li>
+    <li><b>Primer aliado</b> con presencia natural en una sección.</li>
   </ul>
   <div class="meta">
-    <div class="card"><b>2</b><span>emisiones en gira</span></div>
-    <div class="card"><b>1</b><span>torneo completo</span></div>
-    <div class="card"><b>80+</b><span>personas en vivo por emisión</span></div>
+    <div class="card"><b>1–2</b><span>invitados especiales</span></div>
+    <div class="card"><b>3–4</b><span>secciones fijas elegidas</span></div>
+    <div class="card"><b>1</b><span>marca aliada</span></div>
   </div>
-  <div class="pie"><span>Fase 2</span><span class="pips" data-of="7" data-at="4"></span></div>
+  <div class="pie"><span>Emisiones 5 a 8</span><span class="pips" data-of="7" data-at="4"></span></div>
 </section>
 
-<!-- 5 · Fase 3 -->
-<section class="pag verde">
+<!-- 5 · Emisiones 9–12 -->
+<section class="pag cel">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
-  <div class="fase-head"><div class="casilla on">3<small>Mes 4–6</small></div><div><div class="et">Fase 3</div><h2>Red hispana</h2></div></div>
-  <p class="objetivo">Pasar de programa a <em>punto de encuentro de la región.</em></p>
-  <ul class="lista">
-    <li><b>Corresponsales</b> en tres ciudades: Madrid, Ciudad de México y Bogotá.</li>
-    <li><b>Primer sponsor de bloque:</b> «La partida, presentada por…».</li>
-    <li><b>Lanzamientos en exclusiva</b> con editoriales: el juego se ve primero acá.</li>
-    <li><b>La Gran Partida:</b> evento presencial de cierre de temporada.</li>
-    <li><b>Reporte de temporada</b> para marcas y la próxima negociación.</li>
-  </ul>
-  <div class="meta">
-    <div class="card"><b>3</b><span>ciudades conectadas</span></div>
-    <div class="card"><b>1–2</b><span>marcas a bordo</span></div>
-    <div class="card"><b>1</b><span>evento presencial</span></div>
+  <div class="fase-head"><div class="casilla" style="background:#fff;border-color:#fff;color:var(--noche)">9–12<small style="color:#24456d">Mes 3</small></div><div><div class="et">Emisiones</div><h2>Consolidar</h2></div></div>
+  <p class="objetivo">Cerrar la temporada <em>en alto</em> y decidir la siguiente con datos.</p>
+  <div class="card" style="padding:8px 34px">
+    <ul class="lista">
+      <li><b>La final:</b> la emisión 12 corona al campeón de la tabla y la mesa manda al último.</li>
+      <li><b>Emisión especial</b> con público o con invitados de otro país.</li>
+      <li><b>Lo mejor de la temporada</b> en un compilado para redes.</li>
+      <li><b>Reporte de temporada:</b> audiencia, clips y comunidad, para el equipo y las marcas.</li>
+    </ul>
   </div>
-  <div class="pie"><span>Fase 3</span><span class="pips" data-of="7" data-at="5"></span></div>
+  <div class="meta">
+    <div class="card"><b>12</b><span>emisiones al aire</span></div>
+    <div class="card"><b>1</b><span>campeón de la mesa</span></div>
+    <div class="card"><b>1</b><span>reporte de temporada</span></div>
+  </div>
+  <div class="pie"><span>Emisiones 9 a 12</span><span class="pips" data-of="7" data-at="5"></span></div>
 </section>
 
 <!-- 6 · La semana tipo -->
 <section class="pag osc">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Lanzamiento <b>03 / 04</b></span></div>
   <div class="kick">Calendario de contenido</div>
-  <h2>Una semana <em>en la mesa.</em></h2>
+  <h2>Una semana <em>alrededor de la mesa.</em></h2>
   <div class="semana">
-    <div class="dia"><span class="d">Lun</span><div><b>¿A qué jugamos?</b><span>Encuesta: el chat elige el juego del jueves.</span></div></div>
-    <div class="dia"><span class="d">Mar</span><div><b>Reglas en 60 segundos</b><span>Video corto del juego elegido.</span></div></div>
-    <div class="dia"><span class="d">Mié</span><div><b>Detrás de la mesa</b><span>Stories del armado y los invitados.</span></div></div>
-    <div class="dia vivo"><span class="d">Jue</span><div><b>Vivo · 2 horas</b><span>La emisión de la semana.</span></div></div>
-    <div class="dia"><span class="d">Vie</span><div><b>Los mejores momentos</b><span>Tres clips del vivo.</span></div></div>
-    <div class="dia"><span class="d">Sáb</span><div><b>Mesa en el club</b><span>Clips repartidos y juntada con aliados.</span></div></div>
-    <div class="dia"><span class="d">Dom</span><div><b>Podcast y ranking</b><span>Episodio en audio y top de fichas.</span></div></div>
+    <div class="dia"><span class="d">Lun</span><div><b>El chat decide</b><span>Encuesta: qué juego o qué reto viene.</span></div></div>
+    <div class="dia"><span class="d">Mar</span><div><b>Desafío en un minuto</b><span>El mejor momento del desafío.</span></div></div>
+    <div class="dia"><span class="d">Mié</span><div><b>Detrás de la mesa</b><span>Stories del elenco preparando el vivo.</span></div></div>
+    <div class="dia vivo"><span class="d">Vivo</span><div><b>Mesa Abierta · 2 horas</b><span>En YouTube y Kick. Día a definir.</span></div></div>
+    <div class="dia"><span class="d">+1</span><div><b>La Mesa Manda</b><span>El castigo del perdedor, en vertical.</span></div></div>
+    <div class="dia"><span class="d">+2</span><div><b>Los mejores momentos</b><span>Tres clips del vivo.</span></div></div>
+    <div class="dia"><span class="d">+3</span><div><b>¿Quién gana el Pacto?</b><span>La previa de la semana siguiente.</span></div></div>
   </div>
-  <p class="fuente">El día del vivo es una sugerencia: se define con la grilla del estudio y la del programa.</p>
   <div class="pie"><span>La semana tipo</span><span class="pips" data-of="7" data-at="6"></span></div>
 </section>
 
@@ -162,18 +155,19 @@
   <div class="kick">Dónde vive el programa</div>
   <h2>Cada plataforma, <em>un trabajo.</em></h2>
   <div style="margin-bottom:40px">
-    <div class="canal"><b>YouTube</b><span>El vivo y el episodio</span></div>
-    <div class="canal"><b>Twitch</b><span>Vivo en simultáneo y chat que juega</span></div>
-    <div class="canal"><b>TikTok · Reels · Shorts</b><span>Clips: llegan a gente nueva</span></div>
-    <div class="canal"><b>Spotify</b><span>El podcast</span></div>
-    <div class="canal"><b>Discord o WhatsApp</b><span>La comunidad entre vivos</span></div>
+    <div class="canal"><b>YouTube</b><span>El vivo y el episodio completo</span></div>
+    <div class="canal"><b>Kick</b><span>El vivo en simultáneo</span></div>
+    <div class="canal"><b>TikTok · Shorts</b><span>Clips que traen gente nueva</span></div>
+    <div class="canal"><b>Instagram</b><span>El elenco y la comunidad</span></div>
   </div>
-  <div class="et">Meta del mes 6 · escenario base</div>
+  <div class="et">Metas de referencia al cierre del piloto</div>
   <div class="grid2">
-    <div class="card stat"><div class="big">80–150</div><p class="txt">personas en vivo por emisión</p></div>
-    <div class="card stat"><div class="big">30–60 <small>mil</small></div><p class="txt">de alcance mensual sumando clips</p></div>
+    <div class="card stat"><div class="big">40–80</div><p class="txt">personas en vivo por emisión</p></div>
+    <div class="card stat"><div class="big">15–30 <small>mil</small></div><p class="txt">de alcance mensual sumando clips</p></div>
   </div>
-  <p class="fuente">Metas basadas en las proyecciones de Nexo para un programa semanal. El detalle está en el documento 04, Proyección.</p>
+  <div class="sp"></div>
+  <p class="frase" style="font-size:44px">Primero la mesa, <em>después los números.</em></p>
+  <p class="fuente" style="margin-top:0">Escenario conservador de Nexo para un programa semanal nuevo, sin pauta paga. Son metas para medir, no resultados garantizados.</p>
   <div class="pie"><span>Canales y metas</span><span class="pips" data-of="7" data-at="7"></span></div>
 </section>
 

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
   <!-- Concepto: la mesa vista desde arriba es la cara "6" de un dado.
-       Cinco lugares ocupados y uno libre: la silla para quien mira. -->
-  <rect x="40" y="40" width="320" height="320" rx="72" fill="#0f3b2e"/>
-  <rect x="58" y="58" width="284" height="284" rx="58" fill="none" stroke="#f5ecdd" stroke-width="6" opacity=".35"/>
-  <g fill="#f5ecdd">
+       Cinco lugares ocupados (blancos) y uno libre: un sol, la silla para quien mira. -->
+  <rect x="40" y="40" width="320" height="320" rx="72" fill="#0b1626"/>
+  <rect x="40" y="40" width="320" height="320" rx="72" fill="none" stroke="#74acdf" stroke-width="16"/>
+  <g fill="#ffffff">
     <circle cx="130" cy="120" r="30"/><circle cx="270" cy="120" r="30"/>
     <circle cx="130" cy="200" r="30"/><circle cx="270" cy="200" r="30"/>
     <circle cx="130" cy="280" r="30"/>
   </g>
-  <circle cx="270" cy="280" r="26" fill="none" stroke="#e8913a" stroke-width="10"/>
-  <circle cx="270" cy="280" r="9" fill="#e5483d"/>
+  <path d="M291.9 278.5 L314.0 280.0 L291.9 281.5 Z M291.6 284.2 L304.8 289.3 L290.8 287.2 Z M289.8 289.6 L308.1 302.0 L288.2 292.3 Z M286.6 294.4 L295.5 305.5 L284.4 296.6 Z M282.3 298.2 L292.0 318.1 L279.6 299.8 Z M277.2 300.8 L279.3 314.8 L274.2 301.6 Z M271.5 301.9 L270.0 324.0 L268.5 301.9 Z M265.8 301.6 L260.7 314.8 L262.8 300.8 Z M260.4 299.8 L248.0 318.1 L257.7 298.2 Z M255.6 296.6 L244.5 305.5 L253.4 294.4 Z M251.8 292.3 L231.9 302.0 L250.2 289.6 Z M249.2 287.2 L235.2 289.3 L248.4 284.2 Z M248.1 281.5 L226.0 280.0 L248.1 278.5 Z M248.4 275.8 L235.2 270.7 L249.2 272.8 Z M250.2 270.4 L231.9 258.0 L251.8 267.7 Z M253.4 265.6 L244.5 254.5 L255.6 263.4 Z M257.7 261.8 L248.0 241.9 L260.4 260.2 Z M262.8 259.2 L260.7 245.2 L265.8 258.4 Z M268.5 258.1 L270.0 236.0 L271.5 258.1 Z M274.2 258.4 L279.3 245.2 L277.2 259.2 Z M279.6 260.2 L292.0 241.9 L282.3 261.8 Z M284.4 263.4 L295.5 254.5 L286.6 265.6 Z M288.2 267.7 L308.1 258.0 L289.8 270.4 Z M290.8 272.8 L304.8 270.7 L291.6 275.8 Z" fill="#f6b40e"/>
+  <circle cx="270" cy="280" r="23" fill="#f6b40e"/>
 </svg>

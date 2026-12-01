@@ -13,7 +13,7 @@ const path = require('path');
     const pie = s.querySelector('.pie').getBoundingClientRect();
     let max = 0;
     s.querySelectorAll('*').forEach(e => {
-      if (e.closest('.pie') || e.closest('.top') || e.classList.contains('anillo')) return;
+      if (e.closest('.pie') || e.closest('.top') || e.classList.contains('anillo') || e.classList.contains('sol-deco')) return;
       const q = e.getBoundingClientRect();
       if (q.height) max = Math.max(max, q.bottom - r.top);
     });

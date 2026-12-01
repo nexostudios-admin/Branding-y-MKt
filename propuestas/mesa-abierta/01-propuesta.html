@@ -5,215 +5,209 @@
 <title>Mesa Abierta · 01 Propuesta</title>
 <link href="base.css" rel="stylesheet">
 <style>
-  .logo-cp { width: 280px; margin: 0 0 24px -14px; }
-  .p1 h1 { font-size: 112px; margin-bottom: 28px; }
-  .p1 .lead { margin-bottom: 30px; }
-  .p2 .lead { font-size: 37px; margin-bottom: 30px; }
-  .p2 .card { padding: 26px 32px; }
-  .p2 .frase { font-size: 48px; }
-  .p8 h2 { margin-bottom: 24px; }
-  .p8 .card { padding: 26px 32px; }
-  .p8 .stack { gap: 16px; } .p8 .contacto { margin-top: 20px; } .p8 .pack .txt { font-size: 34px; } .p8 .pack h3 { font-size: 50px; }
+  .logo-ma { width: 250px; margin: 0 0 30px -10px; }
+  .p1 h1 { font-size: 116px; margin-bottom: 28px; }
   .indice { display: grid; gap: 14px; margin-top: auto; }
   .indice > div { display: grid; grid-template-columns: 86px 1fr; gap: 26px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 26px; padding: 16px 24px; }
   .indice b { font-family: var(--sora); font-weight: 700; font-size: 40px; display: block; }
   .indice span { font-size: 30px; color: var(--mut); }
   .indice .dado { width: 86px; height: 86px; padding: 11px; border-radius: 18px; }
-  .indice .act { border-color: var(--caramelo); }
+  .indice .act { border-color: var(--sol); }
 
-  .pilar { display: grid; grid-template-columns: 120px 1fr; gap: 30px; align-items: center; }
-  .arq { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .pilar { display: grid; grid-template-columns: 110px 1fr; gap: 30px; align-items: center; }
+  .pilar .dado { width: 100px; height: 100px; }
+  .pilar { padding: 24px 32px; }
+  .p2 .lead { font-size: 37px; margin-bottom: 30px; }
+  .p2 .idea p { font-size: 39px; }
+  .p2 .stack { gap: 16px; }
+  .idea { background: var(--sol); color: var(--noche); border-radius: 30px; padding: 32px 36px; margin-bottom: 30px; }
+  .idea .et { color: #5a3e05; }
+  .idea p { font-family: var(--sora); font-weight: 700; font-size: 42px; line-height: 1.22; }
+
+  .ficha { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+  .ficha .card { padding: 24px 24px; }
+  .ficha b { display: block; font-family: var(--sora); font-weight: 800; font-size: 44px; line-height: 1.05; color: var(--ac); }
+  .ficha span { display: block; font-size: 27px; color: var(--tx2); margin-top: 10px; line-height: 1.3; }
+  .linea-t { display: grid; grid-template-columns: 10fr 25fr 25fr 25fr 15fr; gap: 6px; margin: 10px 0 14px; }
+  .linea-t div { height: 90px; border-radius: 12px; background: var(--card2); display: flex; align-items: center; justify-content: center; font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .08em; text-transform: uppercase; color: var(--tx); text-align: center; line-height: 1.05; padding: 4px; }
+  .linea-t .a { background: var(--celeste); color: var(--noche); }
+  .linea-t .z { background: var(--sol); color: var(--noche); }
+  .linea-l { display: grid; grid-template-columns: 10fr 25fr 25fr 25fr 15fr; gap: 6px; font-family: var(--cond); font-weight: 700; font-size: 24px; color: var(--mut); text-align: center; margin-bottom: 36px; }
+
+  .seccion { display: grid; grid-template-columns: 84px 1fr; gap: 26px; padding: 22px 0; border-bottom: 2px solid var(--linea); }
+  .seccion:last-of-type { border-bottom: 0; }
+  .seccion h3 { font-size: 40px; margin: 2px 0 6px; }
+  .seccion .txt { font-size: 31px; line-height: 1.36; }
+  .seccion .plus { display: block; margin-top: 8px; font-size: 28px; color: var(--ac); font-weight: 600; }
+
+  .jugada { display: grid; grid-template-columns: 84px 1fr; gap: 26px; align-items: start; padding: 22px 0; border-bottom: 2px solid var(--linea); }
+  .jugada:last-child { border-bottom: 0; }
+  .jugada h3 { font-size: 42px; margin: 4px 0 8px; }
+  .jugada .txt { font-size: 34px; line-height: 1.38; }
+  .jugada { padding: 28px 0 !important; }
+
+  .arq { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   .arq .card { padding: 26px 28px; }
   .arq .dado { width: 72px; height: 72px; padding: 9px; border-radius: 16px; margin-bottom: 14px; }
-  .arq h3 { font-size: 38px; }
-  .arq .txt { font-size: 30px; line-height: 1.38; }
-
-  .ruptura { display: grid; grid-template-columns: 84px 1fr; gap: 26px; align-items: start; padding: 26px 0; border-bottom: 2px solid var(--linea); }
-  .ruptura:last-child { border-bottom: 0; }
-  .ruptura h3 { font-size: 40px; margin: 4px 0 6px; }
-  .ruptura .txt { font-size: 33px; line-height: 1.38; }
-
-  .bloque { display: grid; grid-template-columns: 150px 1fr; gap: 26px; padding: 26px 0; border-bottom: 2px solid var(--linea); }
-  .bloque:last-child { border-bottom: 0; }
-  .bloque .h { font-family: var(--sora); font-weight: 800; font-size: 40px; color: var(--ac); line-height: 1; }
-  .bloque .h small { display: block; font-family: var(--cond); font-size: 25px; letter-spacing: .12em; color: var(--mut); margin-top: 8px; }
-  .bloque h3 { font-size: 44px; margin: 0 0 8px; }
-  .bloque .txt { font-size: 34px; line-height: 1.38; }
-
-  .nivel { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; padding: 24px 0; border-bottom: 2px solid var(--linea); }
-  .nivel:last-child { border-bottom: 0; }
-  .nivel b { font-family: var(--sora); font-size: 38px; display: block; }
-  .nivel span { font-size: 31px; color: var(--tx2); }
-  .nivel .pp { font-family: var(--sora); font-weight: 800; font-size: 34px; color: var(--ac); white-space: nowrap; }
-  .flujo { display: grid; grid-template-columns: 1fr 60px 1fr; align-items: stretch; gap: 0; margin-bottom: 34px; }
-  .flujo .flecha { display: flex; align-items: center; justify-content: center; font-family: var(--sora); font-size: 50px; color: var(--ac); }
-  .flujo .card { padding: 26px 26px; }
-  .flujo .lista li { font-size: 32px; padding: 8px 0 8px 36px; }
-  .flujo .lista li::before { top: 22px; width: 14px; height: 14px; }
+  .arq h3 { font-size: 37px; }
+  .arq .txt { font-size: 30px; line-height: 1.36; }
 
   .paleta { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 30px; }
   .paleta div { border-radius: 18px; height: 150px; display: flex; align-items: flex-end; padding: 12px; font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .08em; text-transform: uppercase; }
-  .marca-demo { display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: center; background: var(--espresso); border-radius: 30px; padding: 34px; color: #f7efe3; margin-bottom: 30px; }
-  .marca-demo img { width: 300px; }
-  .wm { font-family: var(--sora); font-weight: 800; font-size: 82px; line-height: .92; letter-spacing: -.03em; }
-  .wm i { font-style: normal; font-family: var(--cond); font-weight: 600; font-size: 46px; letter-spacing: .1em; color: var(--caramelo); display: block; margin: 8px 0; }
-  .wm em { font-style: normal; color: var(--rojo); }
+  .marca-demo { display: grid; grid-template-columns: 290px 1fr; gap: 34px; align-items: center; background: var(--noche); border-radius: 30px; padding: 34px; color: #fff; margin-bottom: 30px; position: relative; overflow: hidden; }
+  .marca-demo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: linear-gradient(to right, var(--celeste) 0 33%, #fff 33% 66%, var(--celeste) 66%); }
+  .marca-demo img { width: 290px; }
+  .wm { font-family: var(--sora); font-weight: 800; font-size: 84px; line-height: .92; letter-spacing: -.03em; }
+  .wm span { color: var(--celeste); }
+  .wm i { font-style: normal; font-family: var(--cond); font-weight: 600; font-size: 40px; letter-spacing: .1em; color: var(--sol); display: block; margin-top: 14px; }
 
-  .pack { display: flex; flex-direction: column; }
-  .pack .fila { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; border-top: 2px solid var(--linea); padding-top: 16px; margin-top: 16px; }
-  .pack .fila span { font-size: 28px; color: var(--mut); }
-  .pack .v { font-family: var(--sora); font-weight: 800; font-size: 50px; color: var(--ac); white-space: nowrap; }
-  .pack .txt { font-size: 30px; line-height: 1.38; }
-  .pack h3 { font-size: 46px; }
-  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
-  .contacto div { background: var(--card); border: 2px solid var(--linea); border-radius: 18px; padding: 16px 22px; }
-  .contacto .et { margin: 0; font-size: 22px; }
-  .contacto b { display: block; font-family: var(--sora); font-weight: 700; font-size: 30px; }
+  .aporte .card { display: grid; grid-template-columns: 84px 1fr; gap: 24px; align-items: start; padding: 26px 30px; }
+  .aporte h3 { font-size: 42px; }
+  .aporte .txt { font-size: 31px; line-height: 1.36; }
 </style>
 </head>
 <body>
 
 <!-- 1 · Portada -->
 <section class="pag osc p1">
-  <div class="anillo" style="width:900px;height:900px;right:-380px;top:120px"></div>
+  <img class="sol-deco" src="img/sol.svg" style="width:900px;right:-360px;top:60px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt="Nexo Studios"><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <img class="logo-cp" src="img/logo-mesa-abierta.svg" alt="">
-  <div class="kick">Propuesta comercial de proyección</div>
-  <h1>Mesa Abierta.<br><em>La mesa</em> de habla hispana.</h1>
-  <p class="lead">Un streaming de juegos de mesa donde la comunidad no solo mira: elige, vota y se sienta a jugar.</p>
+  <img class="logo-ma" src="img/logo-mesa-abierta.svg" alt="">
+  <div class="kick">Propuesta de Nexo Studios</div>
+  <h1>Mesa Abierta.<br><em>Una juntada</em> convertida en show.</h1>
+  <p class="lead">Estructura, branding y proyección para llevar el programa de Guido y sus amigos al público de habla hispana.</p>
   <div class="indice">
-    <div class="act"><span class="dado c" data-n="1"></span><div><b>La propuesta</b><span>Concepto, formato y branding</span></div></div>
-    <div><span class="dado" data-n="2"></span><div><b>El mercado</b><span>Cómo juega el nicho y quién lo juega</span></div></div>
-    <div><span class="dado" data-n="3"></span><div><b>El lanzamiento</b><span>Seis meses, casillero por casillero</span></div></div>
-    <div><span class="dado" data-n="4"></span><div><b>La proyección</b><span>Audiencia, ingresos y temporadas</span></div></div>
+    <div class="act"><span class="dado c" data-n="1"></span><div><b>El programa</b><span>Concepto, formato, secciones y marca</span></div></div>
+    <div><span class="dado v" data-n="2"></span><div><b>El mercado</b><span>El nicho de juegos de mesa y su público</span></div></div>
+    <div><span class="dado v" data-n="3"></span><div><b>El lanzamiento</b><span>La temporada piloto, emisión por emisión</span></div></div>
+    <div><span class="dado v" data-n="4"></span><div><b>La proyección</b><span>Audiencia, marcas y temporadas</span></div></div>
   </div>
   <div class="pie"><span>Nexo Studios × Mesa Abierta</span><span class="pips" data-of="8" data-at="1"></span></div>
 </section>
 
-<!-- 2 · La idea -->
+<!-- 2 · Concepto -->
 <section class="pag cla p2">
+  <img class="sol-deco" src="img/sol.svg" style="width:700px;right:-300px;bottom:-200px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <div class="kick">La idea</div>
-  <h2>Los juegos de mesa no se miran. <em>Se comparten.</em></h2>
-  <p class="lead">El contenido del nicho está casi todo en inglés y casi todo es reseña: una persona frente a una caja. Mesa Abierta propone lo que dice su nombre: una mesa en vivo, con una silla libre para el que mira.</p>
+  <div class="kick">El concepto</div>
+  <h2>Los juegos son la excusa. <em>Las personas, el show.</em></h2>
+  <p class="lead">Un programa en vivo de entretenimiento, protagonizado por Guido y un grupo de amigos. Competencia, humor, sorpresas y desafíos, con los juegos de mesa como punto de partida.</p>
+  <div class="idea"><div class="et">La idea central</div><p>Que la audiencia vuelva por las personas, las dinámicas y las historias que se arman entre ellas, más allá del juego de turno.</p></div>
   <div class="stack">
-    <div class="card pilar"><span class="dado c" data-n="1"></span><div><h3>Comunidad</h3><p class="txt">Clubes, bares, tiendas y creadores de toda la región, sentados en la misma mesa.</p></div></div>
-    <div class="card pilar"><span class="dado r" data-n="2"></span><div><h3>Juego</h3><p class="txt">Partidas reales con cámara cenital, decisiones del chat y reglas explicadas en dos minutos.</p></div></div>
-    <div class="card pilar"><span class="dado v" data-n="3"></span><div><h3>Sobremesa</h3><p class="txt">La charla de sobremesa: quién diseña, quién edita, quién arma un club en su barrio.</p></div></div>
+    <div class="card pilar"><span class="dado c" data-n="1"></span><div><h3>La química</h3><p class="txt">Rivalidades amistosas y reacciones espontáneas.</p></div></div>
+    <div class="card pilar"><span class="dado r" data-n="2"></span><div><h3>El juego</h3><p class="txt">El punto de partida de cada bloque, nunca el final.</p></div></div>
+    <div class="card pilar"><span class="dado v" data-n="3"></span><div><h3>El vivo</h3><p class="txt">El chat vota, elige consignas y propone retos.</p></div></div>
   </div>
-  <div class="sp"></div>
-  <p class="frase">No es un canal de reseñas.<br>Es <em>la mesa a la que te querés sentar.</em></p>
-  <div class="pie"><span>La idea</span><span class="pips" data-of="8" data-at="2"></span></div>
+  <div class="pie"><span>El concepto</span><span class="pips" data-of="8" data-at="2"></span></div>
 </section>
 
-<!-- 3 · La comunidad -->
+<!-- 3 · Formato -->
 <section class="pag osc">
-  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <div class="kick">Quién se sienta a la mesa</div>
-  <h2>Seis jugadores, <em>una misma comunidad.</em></h2>
-  <p class="lead" style="font-size:36px">Cada perfil tiene su ritual y su forma de llegar al programa. Mesa Abierta le habla a los seis.</p>
-  <div class="arq">
-    <div class="card"><span class="dado c" data-n="1"></span><h3>La estratega</h3><p class="txt">Eurogames de dos horas. Quiere ver jugadas y entender reglas.</p></div>
-    <div class="card"><span class="dado c" data-n="2"></span><h3>El de la previa</h3><p class="txt">Party games con amigos. Busca risas y juegos para el sábado.</p></div>
-    <div class="card"><span class="dado c" data-n="3"></span><h3>La familia</h3><p class="txt">Domingo de mesa con chicos. Quiere juegos que funcionen para todos.</p></div>
-    <div class="card"><span class="dado c" data-n="4"></span><h3>El coleccionista</h3><p class="txt">Sigue Kickstarter y ediciones. Quiere novedades antes que nadie.</p></div>
-    <div class="card"><span class="dado c" data-n="5"></span><h3>La que viene del gamer</h3><p class="txt">Llega desde el videojuego y Twitch. Ya sabe chatear y votar.</p></div>
-    <div class="card"><span class="dado c" data-n="6"></span><h3>El creador</h3><p class="txt">Diseña, ilustra o edita su juego. Necesita vidriera.</p></div>
-  </div>
-  <div class="sp"></div>
-  <p class="txt" style="font-size:32px">Sus lugares: <b style="color:var(--tx)">clubes y mesas abiertas, bares de juegos, tiendas, encuentros y jornadas</b>. Ahí empieza la distribución del programa.</p>
-  <div class="pie"><span>La comunidad</span><span class="pips" data-of="8" data-at="3"></span></div>
-</section>
-
-<!-- 4 · Lo disruptivo -->
-<section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
   <div class="kick">El formato</div>
-  <h2>Cinco reglas que <em>cambian el juego.</em></h2>
-  <div>
-    <div class="ruptura"><span class="dado r s" data-n="1"></span><div><h3>El chat es un jugador</h3><p class="txt">En cada partida, un jugador de la mesa lo maneja el chat: vota la jugada y la mesa la ejecuta.</p></div></div>
-    <div class="ruptura"><span class="dado r s" data-n="2"></span><div><h3>La mesa se ve desde arriba</h3><p class="txt">Cámara cenital sobre el tablero, más tres cámaras a los jugadores. Se entiende la partida sin saber las reglas.</p></div></div>
-    <div class="ruptura"><span class="dado r s" data-n="3"></span><div><h3>La mesa sale de gira</h3><p class="txt">Una emisión por mes desde un bar de juegos, club o tienda. El programa va a donde está la comunidad.</p></div></div>
-    <div class="ruptura"><span class="dado r s" data-n="4"></span><div><h3>Una silla para otra ciudad</h3><p class="txt">Un invitado conectado desde Madrid, Ciudad de México o Bogotá. La mesa habla en español, con todos sus acentos.</p></div></div>
-    <div class="ruptura"><span class="dado r s" data-n="5"></span><div><h3>Las fichas valen</h3><p class="txt">Mirar, participar y traer amigos suma fichas. Con fichas se juega en el estudio, se elige el próximo juego o se canjea merch.</p></div></div>
+  <h2>Un show que <em>nunca es igual.</em></h2>
+  <div class="ficha">
+    <div class="card"><b>1 × semana</b><span>Dos horas en vivo, con grilla flexible</span></div>
+    <div class="card"><b>4 o 5</b><span>Guido y amigos, más invitados especiales</span></div>
+    <div class="card"><b>YouTube</b><span>En vivo, con Kick como complemento</span></div>
   </div>
-  <div class="pie"><span>El formato</span><span class="pips" data-of="8" data-at="4"></span></div>
+  <div class="et">Así se arma una emisión <span class="nexo-idea">Tiempos sugeridos por Nexo</span></div>
+  <div class="linea-t"><div class="a">Aper&shy;tura</div><div>Bloque 1</div><div>Bloque 2</div><div>Bloque 3</div><div class="z">Cierre</div></div>
+  <div class="linea-l"><span>10′</span><span>~30′</span><span>~30′</span><span>~30′</span><span>~20′</span></div>
+  <ul class="lista">
+    <li><b>Bloques rotativos:</b> tres o cuatro secciones por emisión, elegidas entre las cinco del programa.</li>
+    <li><b>Cierre con resultado:</b> un desafío o una consigna para quien perdió.</li>
+    <li><b>Historias que siguen:</b> algunas secciones continúan la semana siguiente.</li>
+    <li><b>Del vivo a las redes:</b> cada bloque deja momentos para Instagram, TikTok y Shorts.</li>
+  </ul>
+  <div class="sp"></div>
+  <p class="frase" style="font-size:46px">No es un canal de reseñas ni una partida de dos horas. <em>Es un show de variedades, en vivo y argentino.</em></p>
+  <div class="pie"><span>El formato</span><span class="pips" data-of="8" data-at="3"></span></div>
 </section>
 
-<!-- 5 · Escaleta -->
-<section class="pag verde">
+<!-- 4 · Secciones -->
+<section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <div class="kick">Escaleta · 2 h en vivo</div>
-  <h2>Una emisión, <em>seis tiradas.</em></h2>
-  <div>
-    <div class="bloque"><div class="h">0:00<small>10 min</small></div><div><h3>Se abre la mesa</h3><p class="txt">Apertura, novedades de la semana y quién se sienta hoy a la mesa.</p></div></div>
-    <div class="bloque"><div class="h">0:10<small>50 min</small></div><div><h3>La partida</h3><p class="txt">El juego central, con cámara cenital. Un asiento lo maneja el chat.</p></div></div>
-    <div class="bloque"><div class="h">1:00<small>15 min</small></div><div><h3>Abrimos la caja</h3><p class="txt">Unboxing y reglas en dos minutos de un juego nuevo o de autor local.</p></div></div>
-    <div class="bloque"><div class="h">1:15<small>15 min</small></div><div><h3>La silla de otra ciudad</h3><p class="txt">Un club, bar o creador conectado desde otro país hispano.</p></div></div>
-    <div class="bloque"><div class="h">1:30<small>20 min</small></div><div><h3>Tirada rápida</h3><p class="txt">Party game o trivia contra el chat. Los que aciertan suman fichas.</p></div></div>
-    <div class="bloque"><div class="h">1:50<small>10 min</small></div><div><h3>Última ronda</h3><p class="txt">Ranking de fichas, el voto por el juego de la semana que viene y cierre.</p></div></div>
-  </div>
-  <div class="pie"><span>La escaleta</span><span class="pips" data-of="8" data-at="5"></span></div>
+  <div class="kick">Las secciones</div>
+  <h2>Juegos, retos <em>y sorpresas.</em></h2>
+  <div class="seccion"><span class="dado c s" data-n="1"></span><div><h3>La Mesa Decide</h3><p class="txt">Cada uno defiende un juego, objeto o idea insólita. La mesa y el chat votan si se queda.</p><span class="plus">+ Nexo: la votación del chat en pantalla, en vivo.</span></div></div>
+  <div class="seccion"><span class="dado c s" data-n="2"></span><div><h3>Desafío Improvisado</h3><p class="txt">Habilidad, creatividad o ingenio con materiales simples, tiempo límite y reglas inesperadas.</p><span class="plus">+ Nexo: pensado para el clip vertical de la semana.</span></div></div>
+  <div class="seccion"><span class="dado c s" data-n="3"></span><div><h3>La Gran Partida</h3><p class="txt">Un juego de mesa como desafío central, con rivalidades, estrategias y variantes especiales.</p><span class="plus">+ Nexo: el espacio natural para una marca o editorial.</span></div></div>
+  <div class="seccion"><span class="dado c s" data-n="4"></span><div><h3>El Pacto de la Semana</h3><p class="txt">Predicciones o apuestas simbólicas que se resuelven en el programa siguiente.</p><span class="plus">+ Nexo: el gancho para volver la semana que viene.</span></div></div>
+  <div class="seccion"><span class="dado c s" data-n="5"></span><div><h3>La Mesa Manda</h3><p class="txt">El cierre: el perdedor o un voluntario cumple una consigna divertida, segura y acordada.</p><span class="plus">+ Nexo: el momento más compartible del programa.</span></div></div>
+  <p class="fuente">Secciones del dossier del proyecto. Son rotativas y sus nombres pueden cambiar con el equipo y la comunidad.</p>
+  <div class="pie"><span>Las secciones</span><span class="pips" data-of="8" data-at="4"></span></div>
 </section>
 
-<!-- 6 · Sistema de fichas -->
+<!-- 5 · Jugadas de Nexo -->
+<section class="pag cel">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
+  <div class="kick">La mirada de Nexo</div>
+  <h2>Cinco jugadas para <em>que el vivo crezca.</em></h2>
+  <div class="card" style="padding:10px 34px">
+    <div class="jugada"><span class="dado r s" data-n="1"></span><div><h3>El chat, un integrante más</h3><p class="txt">Votos en pantalla, consignas del chat y un «retador de la semana» elegido entre quienes comentan.</p></div></div>
+    <div class="jugada"><span class="dado r s" data-n="2"></span><div><h3>La tabla de la temporada</h3><p class="txt">Cada emisión suma puntos. A las doce, la mesa tiene un campeón y un último puesto.</p></div></div>
+    <div class="jugada"><span class="dado r s" data-n="3"></span><div><h3>La silla libre</h3><p class="txt">Un lugar fijo para el invitado sorpresa: un creador, un deportista o alguien del chat.</p></div></div>
+    <div class="jugada"><span class="dado r s" data-n="4"></span><div><h3>Cada bloque, un clip</h3><p class="txt">Las secciones se marcan en vivo para cortarlas en vertical esa misma noche.</p></div></div>
+    <div class="jugada"><span class="dado r s" data-n="5"></span><div><h3>Hablarle a toda la región</h3><p class="txt">Humor argentino que se entiende en todo el mundo hispano, con invitados de otros países.</p></div></div>
+  </div>
+  <div class="pie"><span>La mirada de Nexo</span><span class="pips" data-of="8" data-at="5"></span></div>
+</section>
+
+<!-- 6 · Quién mira -->
 <section class="pag osc">
-  <div class="anillo" style="width:700px;height:700px;left:-320px;bottom:-200px"></div>
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <div class="kick">El sistema de comunidad</div>
-  <h2>Las fichas son <em>la moneda</em> de la mesa.</h2>
-  <p class="lead" style="font-size:36px">Un sistema de puntos con los bots del chat de YouTube y Twitch. Hace que volver tenga premio.</p>
-  <div class="flujo">
-    <div class="card"><div class="et">Se ganan</div><ul class="lista"><li>Ver el vivo</li><li>Acertar en la tirada rápida</li><li>Traer a un amigo</li><li>Ir a una mesa en gira</li></ul></div>
-    <div class="flecha">→</div>
-    <div class="card"><div class="et">Se canjean</div><ul class="lista"><li>Jugar en el estudio</li><li>Elegir el próximo juego</li><li>Dados, playmat o remera</li><li>Entrada a eventos</li></ul></div>
+  <div class="kick">Del otro lado de la mesa</div>
+  <h2>Seis públicos, <em>un mismo vivo.</em></h2>
+  <p class="lead" style="font-size:35px">Mesa Abierta no le habla solo a quien juega juegos de mesa. Le habla a quien quiere pasar dos horas con amigos.</p>
+  <div class="arq">
+    <div class="card"><span class="dado c" data-n="1"></span><h3>El del vivo</h3><p class="txt">Ya mira streaming argentino de charla. Busca personajes.</p></div>
+    <div class="card"><span class="dado c" data-n="2"></span><h3>El de la previa</h3><p class="txt">Juega con amigos el sábado. Quiere ideas y risas.</p></div>
+    <div class="card"><span class="dado c" data-n="3"></span><h3>La jugadora</h3><p class="txt">Conoce los juegos de mesa. Disfruta las estrategias.</p></div>
+    <div class="card"><span class="dado c" data-n="4"></span><h3>El gamer</h3><p class="txt">Viene de Twitch y Kick. Sabe chatear y votar.</p></div>
+    <div class="card"><span class="dado c" data-n="5"></span><h3>El de los clips</h3><p class="txt">Llega por un Short y se queda por el elenco.</p></div>
+    <div class="card"><span class="dado c" data-n="6"></span><h3>El de afuera</h3><p class="txt">Habla español en otro país y descubre el vivo argentino.</p></div>
   </div>
-  <div class="et">Niveles</div>
-  <div>
-    <div class="nivel"><div><b>Meeple</b><span>Recién llegado al chat</span></div><span class="pp">0</span></div>
-    <div class="nivel"><div><b>Jugador</b><span>Vota la jugada del chat</span></div><span class="pp">500</span></div>
-    <div class="nivel"><div><b>Veterano</b><span>Entra al sorteo de la silla en el estudio</span></div><span class="pp">2.000</span></div>
-    <div class="nivel"><div><b>Mesa Fundadora</b><span>Los primeros 100: nombre en los créditos, para siempre</span></div><span class="pp">Top 100</span></div>
-  </div>
-  <div class="pie"><span>Las fichas</span><span class="pips" data-of="8" data-at="6"></span></div>
+  <div class="pie"><span>La audiencia</span><span class="pips" data-of="8" data-at="6"></span></div>
 </section>
 
 <!-- 7 · Branding -->
 <section class="pag cla">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
   <div class="kick">Branding</div>
-  <h2>Siempre queda <em>una silla libre.</em></h2>
+  <h2>Celeste, blanco <em>y un sol en la mesa.</em></h2>
   <div class="marca-demo">
     <img src="img/logo-mesa-abierta.svg" alt="">
-    <div class="wm">MESA<br><span style="color:var(--caramelo)">ABIERTA</span><em>.</em><i>Hay lugar para vos</i></div>
+    <div class="wm">MESA<br><span>ABIERTA</span><i>Siempre hay lugar</i></div>
   </div>
-  <div class="et">Paleta de la mesa</div>
+  <div class="et">Paleta</div>
   <div class="paleta">
-    <div style="background:#150e09;color:#f5ecdd">Madera</div>
-    <div style="background:#f5ecdd;color:#150e09;border:2px solid #e0cfb5">Papel</div>
-    <div style="background:#e8913a;color:#150e09">Ámbar</div>
-    <div style="background:#e5483d;color:#fff">Dado rojo</div>
-    <div style="background:#0f3b2e;color:#f5ecdd">Paño</div>
+    <div style="background:#0b1626;color:#fff">Noche</div>
+    <div style="background:#74acdf;color:#0b1626">Celeste</div>
+    <div style="background:#ffffff;color:#0b1626;border:2px solid #d3e2f2">Blanco</div>
+    <div style="background:#f6b40e;color:#0b1626">Sol</div>
+    <div style="background:#1f6fb5;color:#fff">Cielo</div>
   </div>
   <ul class="lista">
-    <li><b>Voz:</b> cercana, con humor de sobremesa, sin jerga que deje afuera.</li>
-    <li><b>Idea:</b> la mesa vista desde arriba es un dado: cinco lugares ocupados y uno libre, el tuyo.</li>
-    <li><b>Sistema:</b> dados, casilleros y fichas en mosca, zócalos y clips.</li>
-    <li><b>Aplicaciones:</b> dados, playmat, remera y stickers para la Mesa Fundadora.</li>
+    <li><b>Idea:</b> la mesa vista desde arriba es un dado. Cinco lugares ocupados y uno libre: un sol, el lugar de quien mira.</li>
+    <li><b>Tono:</b> humor libre, cargadas y competencia sana, como dice el proyecto.</li>
+    <li><b>Sistema:</b> dados, casilleros y la franja celeste y blanca en mosca, zócalos y clips.</li>
   </ul>
-  <p class="fuente">Concepto inicial de Nexo. Logo, paleta y manual se desarrollan en el módulo de identidad visual.</p>
+  <p class="fuente">Concepto inicial de Nexo para conversar. La identidad final se desarrolla en equipo.</p>
   <div class="pie"><span>Branding</span><span class="pips" data-of="8" data-at="7"></span></div>
 </section>
 
-<!-- 8 · Lo que ofrece Nexo -->
-<section class="pag osc p8">
+<!-- 8 · Lo que aporta Nexo -->
+<section class="pag osc">
+  <img class="sol-deco" src="img/sol.svg" style="width:700px;left:-300px;bottom:-240px" alt="">
   <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Propuesta <b>01 / 04</b></span></div>
-  <div class="kick">Lo que ofrece Nexo</div>
-  <h2>Tres frentes, <em>una misma casa.</em></h2>
-  <div class="stack">
-    <div class="card pack"><span class="chip">Antes del estreno</span><h3>Identidad y piloto</h3><p class="txt">Identidad y manual digital, gráfica en vivo, y un piloto grabado para ajustar la escaleta y la cámara cenital.</p></div>
-    <div class="card pack"><span class="chip r">Cada semana</span><h3>Producción del programa</h3><p class="txt">Estudio, técnica y producción del vivo, edición del episodio, clips verticales y versión podcast.</p></div>
-    <div class="card pack"><span class="chip g">Durante la temporada</span><h3>Crecimiento y comunidad</h3><p class="txt">Estrategia de redes, community management, sistema de fichas, alianzas con clubes y editoriales, y reporte mensual.</p></div>
+  <div class="kick">Lo que aporta Nexo</div>
+  <h2>Construir el show <em>en equipo.</em></h2>
+  <div class="stack aporte">
+    <div class="card"><span class="dado c s" data-n="1"></span><div><h3>Desarrollo creativo</h3><p class="txt">Identidad visual, gráfica en vivo, puesta en escena e interacción con el chat.</p></div></div>
+    <div class="card"><span class="dado c s" data-n="2"></span><div><h3>Producción</h3><p class="txt">Estudio, cámaras, sonido y realización del vivo, con preparación previa de cada sección.</p></div></div>
+    <div class="card"><span class="dado c s" data-n="3"></span><div><h3>Clips y redes</h3><p class="txt">Edición vertical de cada bloque para Instagram, TikTok y Shorts.</p></div></div>
+    <div class="card"><span class="dado c s" data-n="4"></span><div><h3>Proyección</h3><p class="txt">Estrategia para el público hispano, comunidad y búsqueda de marcas aliadas.</p></div></div>
   </div>
   <div class="contacto">
     <div><span class="et">Dirección General</span><b>Federico Aguirre</b></div>
@@ -221,8 +215,6 @@
     <div><span class="et">Estudio</span><b>H. Yrigoyen 4716, San Martín</b></div>
     <div><span class="et">Instagram</span><b>@nexo.studios.ar</b></div>
   </div>
-  <div class="sp"></div>
-  <p class="frase" style="font-size:46px">Se piensa, se graba y se publica <em>sin salir de la casa.</em></p>
   <div class="pie"><span>Nexo Studios · Historias que conectan</span><span class="pips" data-of="8" data-at="8"></span></div>
 </section>
 
