@@ -1,0 +1,161 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Masherr · Presentación corporativa</title><style>@font-face { font-family: "Cond"; src: url(../catalogo/fonts/DejaVuSansCondensed-Bold.ttf); font-weight: 700; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans.ttf); font-weight: 400; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans-Bold.ttf); font-weight: 700; }
+:root { --azul: #17256B; --negro: #08090B; --celeste: #9AA8FF; --gris: #EEF0F4; --tinta: #1A1C22; --texto2: #50566A; --linea: #D9DCE4; --verde: #146C43; --m: 48px; }
+@page { size: 540pt 960pt; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #888; }
+body { font-family: "Texto", sans-serif; color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media print { html, body { background: none; } .hoja { margin: 0 !important; box-shadow: none !important; } }
+.hoja { width: 720px; height: 1280px; position: relative; overflow: hidden; background: #fff; margin: 20px auto; box-shadow: 0 2px 16px rgba(0,0,0,.25); break-after: page; padding: 0 var(--m); }
+.oscura { background: var(--negro); color: #fff; }
+.rayas { position: absolute; background: repeating-linear-gradient(to bottom, currentColor 0 9px, transparent 9px 15px); }
+h1, h2 { font-family: "Cond"; font-weight: 700; }
+.rotulo { font-family: "Cond"; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.oscura .rotulo { color: var(--celeste); }
+.cab { position: absolute; left: var(--m); right: var(--m); top: 34px; height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--azul); }
+.cab img { width: 240px; margin-bottom: 6px; }
+.cab span { font-family: "Cond"; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.pie { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: var(--negro); color: #A9ADB8; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--m); font-size: 17px; }
+.pie b { font-family: "Cond"; color: var(--celeste); font-size: 20px; letter-spacing: .06em; }
+.cuerpo { position: absolute; left: var(--m); right: var(--m); top: 136px; bottom: 76px; }
+h2 { font-size: 48px; line-height: 1.04; margin: 6px 0 14px; color: var(--negro); }
+h2.idea { font-size: 42px; margin-top: 10px; }
+.lead { font-size: 21px; line-height: 1.45; color: var(--texto2); margin-bottom: 16px; }
+.ayuda { font-size: 16px; color: var(--texto2); margin-top: 12px; }
+
+/* tapa */
+.barra { position: absolute; left: var(--m); top: 64px; width: 56px; height: 7px; background: var(--celeste); }
+.sup { position: absolute; left: 124px; top: 57px; font-family: "Cond"; font-size: 19px; letter-spacing: .08em; color: #C9CCD6; }
+.oscura .logo { position: absolute; left: var(--m); top: 150px; width: 480px; }
+.oscura .rayas { color: var(--azul); right: 0; top: 330px; width: 260px; height: 230px; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.eyebrow { position: absolute; left: var(--m); top: 600px; }
+.oscura h1 { position: absolute; left: var(--m); top: 640px; font-size: 76px; line-height: 1.0; }
+.bajada { position: absolute; left: var(--m); right: var(--m); top: 980px; font-size: 24px; line-height: 1.45; color: #B9BDC8; }
+.pie-t { position: absolute; left: var(--m); right: var(--m); bottom: 44px; display: flex; justify-content: space-between; font-size: 19px; color: #9095A3; }
+.pie-t b { font-family: "Cond"; color: var(--celeste); }
+
+/* tablas y bloques */
+.tabla { width: 100%; border-collapse: collapse; font-size: 17px; margin: 8px 0 14px; }
+.tabla th { background: var(--azul); color: #fff; font-family: "Cond"; font-weight: 700; text-align: left; padding: 9px 10px; font-size: 16px; }
+.tabla td { border-bottom: 1px solid var(--linea); padding: 9px 10px; vertical-align: top; line-height: 1.38; }
+.tabla td.pr { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; text-align: right; }
+.estructura td:first-child { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; width: 110px; }
+.cal td { font-size: 14.5px; }
+.cal td b { font-family: "Cond"; color: var(--azul); }
+.cal td.s { font-family: "Cond"; font-size: 16px; color: var(--negro); white-space: nowrap; }
+.ctas { display: grid; gap: 10px; margin: 8px 0 16px; }
+.ctas div { display: flex; gap: 16px; align-items: baseline; border: 2px solid var(--azul); padding: 12px 16px; }
+.ctas b { font-family: "Cond"; color: var(--azul); font-size: 20px; width: 112px; flex: none; }
+.ctas span { font-size: 17px; line-height: 1.4; }
+.nota { background: var(--gris); border-left: 6px solid var(--azul); padding: 14px 16px; font-size: 17px; line-height: 1.45; }
+.nota b { font-family: "Cond"; }
+ol.pasos { list-style: none; counter-reset: p; margin: 4px 0 8px; }
+ol.pasos li { counter-increment: p; position: relative; padding: 0 0 11px 50px; font-size: 18px; line-height: 1.4; }
+ol.pasos li::before { content: counter(p); position: absolute; left: 0; top: -3px; width: 36px; height: 36px; border-radius: 50%; background: var(--azul); color: #fff; font-family: "Cond"; font-size: 19px; display: grid; place-items: center; }
+ol.pasos li b { font-family: "Cond"; color: var(--azul); }
+
+/* índice */
+.indice { list-style: none; border-top: 2px solid var(--negro); }
+.indice li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.indice i { font-style: normal; font-family: "Cond"; color: var(--celeste); font-size: 19px; width: 30px; }
+.indice .t { font-family: "Cond"; font-size: 20px; flex: 1; line-height: 1.2; }
+.indice .c { font-size: 13px; color: var(--texto2); width: 120px; text-align: right; }
+.obj { font-family: "Cond"; font-size: 13px; letter-spacing: .06em; padding: 4px 8px; width: 70px; text-align: center; color: #fff; }
+.web { background: var(--azul); } .local { background: var(--negro); } .ambos { background: var(--verde); }
+
+/* página de idea */
+.meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.chip { font-family: "Cond"; font-size: 14px; letter-spacing: .06em; padding: 4px 10px; color: #fff; }
+.chip.gris { background: var(--gris); color: var(--negro); }
+.gancho { background: var(--negro); color: #fff; padding: 16px 18px; font-size: 19px; line-height: 1.42; margin-bottom: 14px; }
+.gancho b { display: block; font-family: "Cond"; color: var(--celeste); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta { border: 3px solid var(--azul); padding: 14px 16px; font-size: 19px; line-height: 1.4; font-family: "Cond"; color: var(--negro); margin-bottom: 14px; }
+.cta b { display: block; color: var(--azul); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta span { display: block; font-family: "Texto"; font-size: 15px; color: var(--azul); margin-top: 6px; word-break: break-all; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 15.5px; line-height: 1.42; color: var(--texto2); }
+.dos b { display: block; font-family: "Cond"; color: var(--negro); font-size: 17px; margin-bottom: 4px; }
+
+mark { background: #FFE58A; color: inherit; padding: 0 3px; }
+.lead { font-size: 17px; line-height: 1.5; margin: 6px 0 10px; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0; }
+.cifras div { background: var(--azul); color: #fff; padding: 16px 14px; border-radius: 4px; }
+.cifras b { display: block; font-family: "Cond"; font-size: 30px; line-height: 1.05; color: var(--celeste); }
+.cifras span { font-size: 13px; line-height: 1.35; }
+.ficha2 { display: grid; gap: 8px; margin-top: 8px; }
+.ficha2 div { background: var(--gris); padding: 10px 14px; font-size: 15px; line-height: 1.4; }
+.ficha2 b { display: block; font-family: "Cond"; color: var(--azul); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.serv { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+.serv div, .cons div { border-top: 4px solid var(--azul); background: var(--gris); padding: 12px 14px; }
+.serv b, .cons b { display: block; font-family: "Cond"; font-size: 19px; color: var(--negro); margin-bottom: 4px; }
+.serv span, .cons span { font-size: 14.5px; line-height: 1.45; }
+.cons { display: grid; gap: 10px; margin-top: 8px; }
+.check { list-style: none; } .check li { position: relative; padding: 0 0 10px 30px; font-size: 16px; line-height: 1.45; }
+.check li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; background: var(--azul); color: #fff; border-radius: 50%;
+  font-size: 13px; display: flex; align-items: center; justify-content: center; }
+.datos { width: 100%; border-collapse: collapse; font-size: 15px; }
+.datos th, .datos td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.datos th { width: 46%; font-family: "Cond"; color: var(--azul); font-weight: normal; }
+.cat { margin-bottom: 18px; } .cat h3 { font-family: "Cond"; font-size: 26px; text-transform: uppercase; margin: 4px 0 4px; }
+.cat p { font-size: 15px; line-height: 1.45; color: #3A4052; margin-bottom: 10px; }
+.grilla { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.grilla figure { margin: 0; } .grilla img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border: 1px solid var(--linea); }
+.grilla figcaption { font-size: 10.5px; line-height: 1.3; color: #3A4052; margin-top: 4px; }
+.marcas { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.marcas li { border: 1px solid var(--linea); padding: 14px 8px; text-align: center; font-family: "Cond"; font-size: 18px; color: var(--azul); }
+.flujo { list-style: none; counter-reset: f; margin-top: 6px; }
+.flujo li { counter-increment: f; position: relative; padding: 12px 0 12px 54px; border-bottom: 1px solid var(--linea); }
+.flujo li::before { content: counter(f); position: absolute; left: 0; top: 10px; width: 38px; height: 38px; background: var(--azul); color: #fff;
+  font-family: "Cond"; font-size: 20px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+.flujo b { display: block; font-family: "Cond"; font-size: 19px; } .flujo span { font-size: 15px; line-height: 1.45; }
+.qrs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; }
+.qrs figure { margin: 0; text-align: center; border: 1px solid var(--linea); padding: 16px; }
+.qrs img { width: 170px; height: 170px; } .qrs figcaption { font-size: 13px; color: #3A4052; margin-top: 8px; }
+.qrs figcaption b { display: block; font-family: "Cond"; font-size: 17px; color: var(--azul); }
+</style></head><body><section class="hoja oscura"><div class="barra"></div><div class="sup">MASHERR / PRESENTACIÓN CORPORATIVA</div>
+<img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr máquinas - herramientas"><div class="rayas"></div>
+<div class="eyebrow rotulo">Empresas · Industria · Sector público</div>
+<h1>TU PROVEEDOR<br>INDUSTRIAL EN<br>SAN MARTÍN.</h1>
+<p class="bajada">Herramientas, máquinas e insumos para industrias, talleres, obras y organismos públicos. Proveedores del Estado nacional y provincial.</p>
+<div class="pie-t"><span>masherrferreteria.com.ar</span><b>WhatsApp 11 3182-6166</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Quiénes somos</span></div>
+<div class="cuerpo"><div class="rotulo">Quiénes somos</div><h2>FERRETERÍA INDUSTRIAL MASHERR.</h2>
+<p class="lead">Somos una ferretería industrial de Villa Lynch, partido de San Martín, que abastece a industrias, talleres, empresas constructoras, profesionales y organismos públicos.</p>
+<p class="lead">Trabajamos con las principales marcas del mercado y con un equipo que asesora antes de comprar: la herramienta correcta para cada trabajo, con la cantidad y el plazo que el cliente necesita.</p>
+<div class="cifras">
+  <div><b>400+</b><span>productos de marcas líderes publicados en la web</span></div>
+  <div><b>55</b><span>marcas con las que trabajamos</span></div>
+  <div><b>Nación<br>y Provincia</b><span>proveedores del Estado</span></div>
+</div>
+<div class="ficha2">
+  <div><b>Dirección</b>Calle 38 (ex Hipólito Yrigoyen) 4335, Villa Lynch, San Martín, Buenos Aires</div>
+  <div><b>Horario</b>Lunes a viernes de 8 a 12 y de 14 a 17 · Sábados de 8 a 12:30</div>
+  <div><b>Contacto</b>WhatsApp 11 3182-6166 · Teléfono 011 4752-5210</div>
+  <div><b>Web</b>masherrferreteria.com.ar</div>
+</div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>02 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Empresas e industria</span></div>
+<div class="cuerpo"><div class="rotulo">Empresas e industria</div><h2>CÓMO TRABAJAMOS CON EMPRESAS.</h2>
+<div class="serv"><div><b>Cotización por lista</b><span>Nos mandan el listado de productos y cantidades por WhatsApp, por mail o desde la web, y respondemos con disponibilidad y cotización.</span></div><div><b>Cuenta empresa</b><span>Alta con razón social y CUIT, historial de pedidos y condiciones comerciales acordadas para cada cliente.</span></div><div><b>Facturación</b><span>Factura en cada operación, con los datos de la empresa cargados una sola vez.</span></div><div><b>Entrega o retiro</b><span>Pedidos preparados para retirar en el local o envío a planta, obra o depósito (se coordina en cada caso).</span></div><div><b>Reposición de insumos</b><span>Discos, electrodos, bulonería, lubricantes y consumibles para que la producción no se frene. Pedidos repetitivos con un toque desde la web.</span></div><div><b>Asesoramiento técnico</b><span>Recomendamos la herramienta y el insumo adecuados para cada tarea, con alternativas de distintas marcas y equivalencias.</span></div></div>
+<div class="nota" style="margin-top:14px"><span><b>Para quién:</b> industrias metalúrgicas, talleres mecánicos y de mantenimiento, herrerías, empresas constructoras, contratistas, instaladores y comercios del rubro.</span></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>03 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Sector público</span></div>
+<div class="cuerpo"><div class="rotulo">Sector público</div><h2>PROVEEDORES DEL ESTADO.</h2>
+<ul class="check"><li>Somos proveedores del Estado nacional y del Estado de la provincia de Buenos Aires.</li><li>Cotizamos para compras directas, contrataciones y licitaciones, respetando las especificaciones técnicas de cada pliego.</li><li>Ofrecemos marcas reconocidas y, cuando el pliego lo permite, alternativas equivalentes con su ficha técnica.</li><li>Entregamos en dependencias y organismos, con remito y factura, y coordinamos plazos con el área de compras.</li><li>Abastecemos a áreas de mantenimiento, servicios generales, obras, talleres y escuelas técnicas.</li></ul>
+<div class="rotulo" style="margin-top:14px">Datos para organismos</div>
+<table class="datos"><tr><th>CUIT</th><td><mark>completar</mark></td></tr><tr><th>Condición frente al IVA</th><td><mark>completar</mark></td></tr><tr><th>Registro de proveedores · Nación</th><td><mark>N.º de inscripción en el SIPRO / COMPR.AR</mark></td></tr><tr><th>Registro de proveedores · Provincia de Buenos Aires</th><td><mark>N.º de inscripción en el registro provincial</mark></td></tr><tr><th>Email para órdenes de compra</th><td><mark>completar</mark></td></tr></table>
+<p class="ayuda" style="margin-top:10px">Documentación fiscal y de inscripción disponible para presentar en cada contratación.</p></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>04 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Qué ofrecemos</span></div>
+<div class="cuerpo"><div class="rotulo">Qué ofrecemos</div><div class="cat"><h3>Herramientas eléctricas</h3><p>Amoladoras de 115 a 230 mm, rotomartillos SDS Plus y SDS Max, taladros percutores, sierras circulares, caladoras y sensitivas, amoladoras de banco y rectas.</p><div class="grilla"><figure><img src="img/corporativa/electricas-0.webp" alt=""><figcaption>Amoladora Angular 180mm. - 2200W. - DWE491 DeWalt</figcaption></figure><figure><img src="img/corporativa/electricas-1.webp" alt=""><figcaption>Rotomartillo Bosch Professional GBH 2-26 DRE azul con 800W de potencia 220V</figcaption></figure><figure><img src="img/corporativa/electricas-2.webp" alt=""><figcaption>Taladro Bosch Con Percusión Gsb 13 Re 750W 13MM Caja Cartón</figcaption></figure><figure><img src="img/corporativa/electricas-3.webp" alt=""><figcaption>Sierra sensitiva 2200W. - 14&quot; - NEMES062200 Nebraska</figcaption></figure></div></div><div class="cat"><h3>Inalámbricas a batería</h3><p>Líneas completas Milwaukee M12 y M18 FUEL: taladros, llaves de impacto, amoladoras, remachadoras, iluminación de obra y baterías compatibles entre sí.</p><div class="grilla"><figure><img src="img/corporativa/inalambricas-0.webp" alt=""><figcaption>Combo Taladro Atornillador Impacto 18v Milwaukee 2691-259a</figcaption></figure><figure><img src="img/corporativa/inalambricas-1.webp" alt=""><figcaption>Llave De Impacto M18 Fuel De 1/2 Milwaukee 2962-20 Color Rojo</figcaption></figure><figure><img src="img/corporativa/inalambricas-2.webp" alt=""><figcaption>Torre Reflector Led Milwaukee Dual M18 2131-20 S/bat S/carga Rojo Blanco Frío</figcaption></figure><figure><img src="img/corporativa/inalambricas-3.webp" alt=""><figcaption>Kit Taladro Percutor, Atornillador y Amoladora Brushless Emtop EMTECKL202564</figcaption></figure></div></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>05 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Qué ofrecemos</span></div>
+<div class="cuerpo"><div class="rotulo">Qué ofrecemos</div><div class="cat"><h3>Soldadura, compresores y máquinas</h3><p>Soldadoras inverter Pegaso y Braber, máscaras fotosensibles, compresores de 25 a 100 litros y herramientas neumáticas Bremen.</p><div class="grilla"><figure><img src="img/corporativa/soldadura-0.webp" alt=""><figcaption>Soldadora Inverter SI C250 PRO Pegaso</figcaption></figure><figure><img src="img/corporativa/soldadura-1.webp" alt=""><figcaption>Soldadora Inverter SI 160 PRO Pegaso</figcaption></figure><figure><img src="img/corporativa/soldadura-2.webp" alt=""><figcaption>Compresor de aire 100lts. - 3HP - 220V. - 50/60Hz. Foxtter</figcaption></figure><figure><img src="img/corporativa/soldadura-3.webp" alt=""><figcaption>Mascara fotosensible p/soldador EDGE-500S Foxtter</figcaption></figure></div></div><div class="cat"><h3>Discos, mechas y accesorios</h3><p>Discos de corte y flap, mechas para metal, hormigón y madera, sierras copa bimetálicas, puntas de impacto y accesorios para cada máquina.</p><div class="grilla"><figure><img src="img/corporativa/abrasivos-0.webp" alt=""><figcaption>Pack x 5 discos de corte de acero 115 x 1,0 x 22,23 - A 60 T BF Bosch</figcaption></figure><figure><img src="img/corporativa/abrasivos-1.webp" alt=""><figcaption>Disco Flap Ø 115 mm - Grano 40 - Y115AP40-10 Pegaso</figcaption></figure><figure><img src="img/corporativa/abrasivos-2.webp" alt=""><figcaption>Juego de Mechas Bremen x 25PZS 6498</figcaption></figure><figure><img src="img/corporativa/abrasivos-3.webp" alt=""><figcaption>Juego Sierras Copa Bimetalicas 15 Piezas Milwaukee 4922-4175</figcaption></figure></div></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>06 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Qué ofrecemos</span></div>
+<div class="cuerpo"><div class="rotulo">Qué ofrecemos</div><div class="cat"><h3>Fijaciones y anclajes</h3><p>Línea Fischer: anclajes químicos y mecánicos, bulones de expansión, tornillos para hormigón y tarugos para cada tipo de pared.</p><div class="grilla"><figure><img src="img/corporativa/fijaciones-0.webp" alt=""><figcaption>Anclaje químico FIS SB</figcaption></figure><figure><img src="img/corporativa/fijaciones-1.webp" alt=""><figcaption>Bulon de Expansion Fwa 10 x 95</figcaption></figure><figure><img src="img/corporativa/fijaciones-2.webp" alt=""><figcaption>Tarugo Fischer Universal Sx 8</figcaption></figure><figure><img src="img/corporativa/fijaciones-3.webp" alt=""><figcaption>Tornillo de hormigón FBS II US</figcaption></figure></div></div><div class="cat"><h3>Herramientas manuales y medición</h3><p>Juegos de llaves y tubos, destornilladores aislados 1000 V, medidores láser, niveles, cintas métricas y escuadras.</p><div class="grilla"><figure><img src="img/corporativa/manuales-0.webp" alt=""><figcaption>Juego de herramientas mecanicas 150pzas. - R99150 Stanley</figcaption></figure><figure><img src="img/corporativa/manuales-1.webp" alt=""><figcaption>Medidor de distancia laser 100mt. - EMDL1520 Emtop</figcaption></figure><figure><img src="img/corporativa/manuales-2.webp" alt=""><figcaption>Nivel de aluminio profesional 1200mm. - 7709 Bremen</figcaption></figure><figure><img src="img/corporativa/manuales-3.webp" alt=""><figcaption>Juego de destornilladores 6pzas. Aislado 1000V. PH+PL - ESSTJS061 Emtop</figcaption></figure></div></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>07 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Qué ofrecemos</span></div>
+<div class="cuerpo"><div class="rotulo">Qué ofrecemos</div><div class="cat"><h3>Almacenamiento y trabajo en obra</h3><p>Sistemas Packout de Milwaukee, cajas y mochilas, cajas metálicas y plásticas, escaleras y equipamiento para obra.</p><div class="grilla"><figure><img src="img/corporativa/almacenamiento-0.webp" alt=""><figcaption>Carro de Herramientas Modular Packout – 3 Módulos Milwaukee</figcaption></figure><figure><img src="img/corporativa/almacenamiento-1.webp" alt=""><figcaption>Mochila Reforzada Milwaukee Packout 4822-8301 48 Bolsillos C Rojo</figcaption></figure><figure><img src="img/corporativa/almacenamiento-2.webp" alt=""><figcaption>Caja de herramientas plastica 19&quot; - 16-013 Stanley</figcaption></figure><figure><img src="img/corporativa/almacenamiento-3.webp" alt=""><figcaption>Escalera Multiproposito 4 x 4 NEEM0404 Nebraska</figcaption></figure></div></div><div class="cat"><h3>Limpieza, mantenimiento y adhesivos</h3><p>Hidrolavadoras, aspiradoras de sólidos y líquidos, lubricantes WD-40, adhesivos de contacto y espumas.</p><div class="grilla"><figure><img src="img/corporativa/limpieza-0.webp" alt=""><figcaption>Hidrolavadora 1500W. - 120BAR - K3 Black Edition Karcher</figcaption></figure><figure><img src="img/corporativa/limpieza-1.webp" alt=""><figcaption>Aspiradora 1200W. - 40lts. Solidos y liquidos NEAS351200 Nebraska</figcaption></figure><figure><img src="img/corporativa/limpieza-2.webp" alt=""><figcaption>Lubricante multiuso WD-40 x 311grs. WD-40</figcaption></figure><figure><img src="img/corporativa/limpieza-3.webp" alt=""><figcaption>Adhesivo de contacto x 4lt. Fortex</figcaption></figure></div></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>08 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Consumibles</span></div>
+<div class="cuerpo"><div class="rotulo">Insumos de producción y mantenimiento</div><h2>CONSUMIBLES.</h2>
+<p class="lead">Lo que una planta usa todos los días y no puede faltar. Trabajamos por cantidad y armamos pedidos de reposición.</p>
+<div class="cons"><div><b>Soldadura</b><span>Electrodos punta azul Conarco y Esab, electrodos para inoxidable y fundición, alambre MIG 0,8 y 0,9 mm con y sin gas, en rollos de 5, 15 y 18 kg.</span></div><div><b>Abrasivos</b><span>Discos de corte y desbaste de 115 a 400 mm y piedras abrasivas grises y de widia de 150 a 250 mm, en distintos granos.</span></div><div><b>Bulonería</b><span>Bulones de hierro, acero y acero inoxidable; Allen cabeza cilíndrica, botón y fresada; carroceros; autoperforantes punta mecha y punta aguja; varillas roscadas; tuercas métricas, en pulgadas y autofrenantes; clavos.</span></div><div><b>Adhesivos y selladores</b><span>Cianoacrilatos y traba roscas, fijadores de bujes, siliconas comunes, acéticas, neutras y de alta temperatura, poliuretano PU40 y selladores para zinguería.</span></div><div><b>Izaje y amarre</b><span>Cable de acero 6×19+1 en varias medidas, sogas de polipropileno y nylon, alambre galvanizado y de fardo.</span></div></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>09 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Marcas</span></div>
+<div class="cuerpo"><div class="rotulo">Marcas</div><h2>TRABAJAMOS CON LAS MARCAS LÍDERES.</h2>
+<ul class="marcas"><li>Milwaukee</li><li>Bosch</li><li>DeWalt</li><li>Stanley</li><li>Bremen</li><li>Fischer</li><li>Bahco</li><li>Kärcher</li><li>Black+Decker</li><li>Dremel</li><li>Esab · Conarco</li><li>Pegaso</li><li>Foxtter</li><li>Nebraska</li><li>Emtop</li><li>Aliafor</li><li>Braber</li><li>Lusqtoff</li><li>WD-40</li><li>Fortex</li><li>Evel</li><li>Lara</li><li>Dorf</li><li>Wembley</li><li>Isard</li><li>Venturo</li></ul>
+<p class="lead" style="margin-top:14px">Y muchas más. Si una marca o un modelo no está en el listado, lo conseguimos o proponemos una alternativa equivalente.</p></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>10 / 12</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Cómo pedir</span></div>
+<div class="cuerpo"><div class="rotulo">Cómo pedir</div><h2>DE LA LISTA A LA ENTREGA.</h2>
+<ol class="flujo"><li><b>Mandanos el pedido</b><span>Por WhatsApp, por teléfono o desde masherrferreteria.com.ar/empresas con productos, cantidades y plazo.</span></li><li><b>Cotizamos</b><span>Confirmamos disponibilidad, precio, forma de pago y plazo de entrega.</span></li><li><b>Preparamos</b><span>Armamos el pedido completo y emitimos la factura.</span></li><li><b>Entregamos</b><span>Retiro en el local o entrega en planta, obra u organismo.</span></li></ol>
+<div class="qrs"><figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAAD4AQAAAADpqhamAAABfUlEQVR4nOWZS5LDIBBDn1K+/5U1C9GQzCI7wDGxXcZogYD+qInM19/rO/zz+IXSMKobuffu5jd//hhAyHIZg1y9u/ktmD8Cg2VAVhqtdze/hbgFoPasH38zLpCoZVg//h78ogUAjJFAbQV8C36zcdzfn1fr3c1vNq6R/0VPe33+2/nNx9UunCUA2yQe3IHfXDy2HoN3vnEWAfv59o/dVU/ffI8l2c1vgf+LUjzv/q8o4t38Fux/8/e27eUIjmPs5rcClxL6FTOI9cNB+jdln5FL/ZQOvge/efgFFor6c0t6XQM/3/9fLenHB/6r/+fXv4UnAYicAaT+1wH+X2GfKJ9qtQxwQvy3yIa345/yAusE/78S81MHjaNAygd281tX/6mCgOvRAfY/Kv1W8HgURCf4/zj/jd2rVNBN+C2Yf9X+lvvcsxwH+P/VW47D1x0l+Hj7H7h62ZNz4Eih+/Cbg7+f/5L/PlSfJ9T/V8/6n68mCB5v/2/nv1vG343/AXG/yKOob0KAAAAAAElFTkSuQmCC" alt=""><figcaption><b>Pedidos para empresas</b>masherrferreteria.com.ar/empresas</figcaption></figure>
+<figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAAD4AQAAAADpqhamAAABeUlEQVR4nOWZOXbEMAxDP/Lm/ldGCoiSkyKdRMf2bBZRGBRXcWT+vL7+hv89/kG5MSCcj6e0m99+/TGAQLYYOzCl3fwO6I/AoGF6ObaPtJvfaTwbobbnn8Y/14XLFVZS7OZ3Qv/SNr/ClmvVzW83flH+52tIu/ntt//0dQGykvxL2s3vgP2jqk2c3lfZ4+0fve2hsl07QYTd/HbjMlX3mRnQqi6ond8pPD6gdEHJAUL34bcLn94+KoBH7+tEwuP9v3p91/01F7wq/rMExikgGaCb335cMDreZEBbOQXYr4j/mQJWJLws/k0Vflf9n31wN78DeM0/nG+LvAHfgd92XMPgCIQS/4Y3xP8HsEb/Z3EpAwg93v/XqEPE4tUIJwC6+e23f016PVsAa+zLC+r/mv9m6G1ZKwM83//X/Bc5s99qhdAN+J3Qvy4t61db3M7vpP6e46/xH4DeUf/noVdW5b8agt6B30789/x3jMPmCbib37n63/P8bvwb6ifuc4Lc0mwAAAAASUVORK5CYII=" alt=""><figcaption><b>WhatsApp de ventas</b>11 3182-6166</figcaption></figure></div></div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>11 / 12</b></div></section><section class="hoja oscura"><div class="barra"></div><div class="sup">MASHERR / CONTACTO</div>
+<img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr"><div class="rayas"></div>
+<div class="eyebrow rotulo">Hablemos de tu próximo pedido</div>
+<h1>ESCRIBINOS Y<br>ARMAMOS TU<br>PEDIDO.</h1>
+<p class="bajada">WhatsApp 11 3182-6166 · Teléfono 011 4752-5210<br>Calle 38 (ex Hipólito Yrigoyen) 4335, Villa Lynch, San Martín<br>Lunes a viernes de 8 a 12 y de 14 a 17 · Sábados de 8 a 12:30</p>
+<div class="pie-t"><span>masherrferreteria.com.ar</span><b>@masherrferreteria</b></div></section></body></html>
