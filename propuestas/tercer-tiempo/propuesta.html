@@ -164,6 +164,23 @@
   .p9 .cierre .c { margin-top: 40px; display: grid; grid-template-columns: 1fr 280px; align-items: end; }
   .p9 .cierre .c p { font-family: var(--mono); font-size: 22px; line-height: 1.7; text-transform: uppercase; }
   .p9 .cierre .c img { width: 280px; }
+
+  /* Todo en fondo negro: las páginas que eran papel o verde pasan a negro y el verde queda como acento */
+  .papel, .verde { background: var(--negro); color: #f3f3ee; --tinta: #f3f3ee; }
+  .p2 .texto strong, .p9 .t span { color: var(--negro); }
+  .p2 .kick, .p5 .exc { color: var(--verde); }
+  .p3 .t { color: var(--verde); }
+  .p3 .cancha, .p3 .cancha::before, .p3 .cancha::after, .p3 .area { border-color: rgba(243,243,238,.35) !important; }
+  .p3 .j .d { background: var(--verde); color: var(--negro); }
+  .p3 .j b { background: var(--negro); }
+  .p3 .j span { background: var(--verde); color: var(--negro); }
+  .p5 .row:nth-child(3) { color: var(--negro); }
+  .p5 .sello { color: var(--verde); border-color: var(--verde); }
+  .p5 .sello::before { border-color: var(--verde); }
+  .p6 .cien { color: var(--verde); }
+  .p6 .l1 span { background: var(--verde); color: var(--negro); }
+  .p6 .dato b { color: var(--verde); }
+  .p9 .cierre { border-top: 2px solid #3a3c37; margin: 0 var(--m); padding-left: 0; padding-right: 0; }
 </style>
 </head>
 <body>
