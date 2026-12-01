@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Somos Shop Arg · Propuesta comercial 2027</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Propuesta comercial Somos Shop Arg: 2 páginas A4, misma línea que el Mapa Comercial SCS 2027 (negro, rojo, blanco). */
+  @page { size: A4; margin: 0; }
+  :root {
+    --rojo: #d71f2b; --rojo-suave: #fdeeee; --negro: #17181c; --tx: #17181c; --tx2: #4a4e57; --mut: #7b808a; --linea: #e3e5ea;
+    --sora: "Sora", "Inter", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --inter: "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; font-family: var(--inter); color: var(--tx); background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pag { width: 210mm; height: 297mm; position: relative; overflow: hidden; break-after: page; padding: 13mm 14mm 0; }
+  .pag:last-child { break-after: auto; }
+  .pag::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3.2mm; background: var(--rojo); }
+
+  /* Cabecera */
+  .cab { display: flex; align-items: center; gap: 6mm; margin-bottom: 5mm; }
+  .cab img { width: 27mm; height: 27mm; border-radius: 3mm; display: block; }
+  .cab h1 { font-family: var(--sora); font-weight: 800; font-size: 21pt; line-height: 1.08; margin: 0 0 2mm; letter-spacing: -.01em; }
+  .cab h1 span { color: var(--rojo); display: block; }
+  .cab .sub { font-family: var(--cond); font-weight: 700; font-size: 11pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); }
+  .cab .sub b { color: var(--rojo); }
+
+  .lead { font-size: 10.2pt; line-height: 1.46; color: var(--tx2); margin: 0 0 4.5mm; }
+  .lead b { color: var(--tx); }
+
+  .barra { background: var(--negro); color: #fff; border-radius: 2.5mm; text-align: center; padding: 3mm; font-family: var(--sora); font-weight: 700; font-size: 9.5pt; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 4.5mm; }
+  .titulo { font-family: var(--sora); font-weight: 800; font-size: 10pt; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 3mm; display: flex; align-items: center; gap: 3mm; }
+  .titulo::before { content: ""; width: 7mm; height: 1mm; background: var(--rojo); }
+
+  /* Por qué */
+  .porque { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm; margin-bottom: 4.5mm; }
+  .pq { border: 1px solid var(--linea); border-radius: 2.5mm; padding: 3.5mm 4mm; }
+  .pq b { font-family: var(--sora); font-weight: 700; font-size: 9.6pt; display: block; margin-bottom: 1.2mm; }
+  .pq span { font-size: 8.4pt; line-height: 1.42; color: var(--tx2); display: block; }
+
+  /* Planes */
+  .planes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm; margin-bottom: 4.5mm; }
+  .plan { border: 1px solid var(--linea); border-radius: 3mm; overflow: hidden; display: flex; flex-direction: column; }
+  .plan .nom { background: var(--negro); color: #fff; text-align: center; padding: 3.2mm 2mm; font-family: var(--sora); font-weight: 700; font-size: 10pt; letter-spacing: .06em; text-transform: uppercase; }
+  .plan.dest { border-color: var(--rojo); border-width: 1.5px; }
+  .plan.dest .nom { background: var(--rojo); }
+  .plan .tag { font-family: var(--cond); font-weight: 700; font-size: 8.5pt; letter-spacing: .12em; display: block; opacity: .85; margin-top: .6mm; }
+  .plan .cuerpo { padding: 3.5mm 4mm 4mm; display: flex; flex-direction: column; flex: 1; }
+  .precio { text-align: center; color: var(--rojo); font-family: var(--sora); font-weight: 800; font-size: 15pt; line-height: 1.1; }
+  .precio small { display: block; font-family: var(--inter); font-weight: 500; font-size: 8pt; color: var(--mut); margin-top: .8mm; }
+  .comision { text-align: center; font-family: var(--sora); font-weight: 700; font-size: 9.6pt; margin: 1.6mm 0 3mm; padding-bottom: 3mm; border-bottom: 1px solid var(--linea); }
+  .plan ul { list-style: none; margin: 0 0 3mm; padding: 0; flex: 1; }
+  .plan li { position: relative; padding: 0 0 0 3.6mm; font-size: 8.3pt; line-height: 1.4; color: var(--tx2); margin-bottom: 1.6mm; }
+  .plan li::before { content: ""; position: absolute; left: 0; top: 1.5mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--rojo); }
+  .plan li b { color: var(--tx); }
+  .ideal { background: var(--rojo-suave); color: var(--rojo); border-radius: 2mm; text-align: center; padding: 2.2mm; font-family: var(--sora); font-weight: 700; font-size: 7.8pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.35; }
+
+  /* Evaluación */
+  .eval { display: flex; align-items: center; gap: 5mm; background: var(--rojo-suave); border-radius: 3mm; padding: 4mm 5mm; margin-bottom: 5mm; }
+  .eval .chip { background: var(--rojo); color: #fff; border-radius: 2mm; padding: 2.6mm 4mm; text-align: center; font-family: var(--sora); font-weight: 800; font-size: 11pt; white-space: nowrap; }
+  .eval .chip small { display: block; font-family: var(--inter); font-weight: 500; font-size: 7pt; opacity: .9; }
+  .eval b { font-family: var(--sora); font-weight: 700; font-size: 9.6pt; display: block; }
+  .eval b span { color: var(--rojo); }
+  .eval p { margin: 1mm 0 0; font-size: 8.3pt; line-height: 1.42; color: var(--tx2); }
+
+  /* Pie */
+  .pie { position: absolute; left: 14mm; right: 14mm; bottom: 9mm; }
+  .pie .contacto { background: var(--negro); color: #fff; border-radius: 2.5mm; text-align: center; padding: 3.2mm; font-family: var(--sora); font-weight: 700; font-size: 9pt; letter-spacing: .02em; }
+  .pie .contacto i { font-style: normal; opacity: .5; margin: 0 3mm; }
+  .pie .legal { text-align: center; font-size: 6.8pt; color: var(--mut); margin-top: 2mm; }
+
+  /* Página 2 */
+  .pasos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5mm; margin-bottom: 5mm; }
+  .paso { text-align: center; position: relative; }
+  .paso .n { width: 9mm; height: 9mm; border-radius: 50%; background: var(--rojo); color: #fff; font-family: var(--sora); font-weight: 800; font-size: 10pt; display: flex; align-items: center; justify-content: center; margin: 0 auto 2mm; }
+  .paso:not(:last-child)::after { content: "→"; position: absolute; right: -2.6mm; top: 2mm; color: var(--rojo); font-weight: 700; font-size: 10pt; }
+  .paso b { font-family: var(--sora); font-weight: 700; font-size: 8.6pt; display: block; margin-bottom: 1mm; }
+  .paso span { font-size: 7.6pt; line-height: 1.38; color: var(--tx2); display: block; }
+
+  .rubros { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5mm; margin-bottom: 4.5mm; }
+  .rubro { border: 1px solid var(--linea); border-radius: 2.5mm; padding: 3mm; }
+  .rubro b { font-family: var(--sora); font-weight: 700; font-size: 8.6pt; display: block; margin-bottom: 1mm; }
+  .rubro span { font-size: 7.6pt; line-height: 1.38; color: var(--tx2); display: block; }
+
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-bottom: 4mm; }
+  .caja { border: 1px solid var(--linea); border-radius: 3mm; padding: 4mm 4.5mm; }
+  .caja h3 { font-family: var(--sora); font-weight: 800; font-size: 9pt; letter-spacing: .05em; text-transform: uppercase; margin: 0 0 2.5mm; }
+  .caja h3 span { color: var(--rojo); }
+  .caja ul { list-style: none; margin: 0; padding: 0; }
+  .caja li { position: relative; padding-left: 3.6mm; font-size: 8.1pt; line-height: 1.42; color: var(--tx2); margin-bottom: 1.4mm; }
+  .caja li::before { content: ""; position: absolute; left: 0; top: 1.5mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--rojo); }
+  .check li::before { content: "☐"; background: none; width: auto; height: auto; top: 0; color: var(--rojo); font-size: 8pt; }
+  .check li { padding-left: 4.4mm; }
+
+  .condiciones { font-size: 7.9pt; line-height: 1.5; color: var(--tx2); margin: 0 0 6mm; columns: 2; column-gap: 6mm; }
+  .condiciones p { margin: 0 0 1.6mm; break-inside: avoid; }
+  .condiciones b { color: var(--tx); }
+
+  .cierre { background: var(--negro); color: #fff; border-radius: 3mm; padding: 4.5mm 6mm; margin-top: 5mm; display: flex; align-items: center; justify-content: space-between; gap: 6mm; }
+  .cierre b { font-family: var(--sora); font-weight: 800; font-size: 13pt; display: block; line-height: 1.2; }
+  .cierre b span { color: #ff5a63; }
+  .cierre p { margin: 1.5mm 0 0; font-size: 8.4pt; line-height: 1.45; color: #c9ccd3; }
+  .cierre .cta { background: var(--rojo); border-radius: 2mm; padding: 3mm 4.5mm; font-family: var(--sora); font-weight: 700; font-size: 9pt; white-space: nowrap; text-align: center; }
+  .cierre .cta small { display: block; font-family: var(--inter); font-weight: 500; font-size: 7.4pt; opacity: .9; margin-top: .6mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ PÁGINA 1 · LA PROPUESTA ============ -->
+<section class="pag">
+  <div class="cab">
+    <img src="img/scs-negro.png" alt="Somos Como Somos">
+    <div>
+      <h1>TU MARCA ARGENTINA,<span>EN LA ISLA DE IBIZA</span></h1>
+      <div class="sub"><b>Somos Shop Arg</b> &nbsp;|&nbsp; Propuesta comercial 2027 &nbsp;|&nbsp; Ibiza</div>
+    </div>
+  </div>
+
+  <p class="lead"><b>Somos Shop Arg es la tienda online de Somos Como Somos</b>: productos argentinos para la comunidad que vive, trabaja y veranea en Ibiza. Publicamos tu catálogo en nuestro ecommerce, lo difundimos en nuestro canal y redes, y lo hacemos llegar a la mesa de quienes extrañan el sabor de casa. Y también de quienes lo quieren conocer.</p>
+
+  <div class="titulo">Por qué vender con nosotros</div>
+  <div class="porque">
+    <div class="pq"><b>Una comunidad que ya te busca</b><span>Argentinos y latinos radicados en la isla, más el turismo de temporada. Un público que conoce tu producto y no lo encuentra en el súper.</span></div>
+    <div class="pq"><b>Medio propio, no solo una tienda</b><span>Canal Somos Como Somos en YouTube, Instagram @scs__play, programas en vivo y transmisiones SCS SPORT para contar tu marca.</span></div>
+    <div class="pq"><b>Base en Ibiza</b><span>Stock y entrega local en la isla, atención en español y red de Puntos Aliados: negocios de la comunidad que ya trabajan con nosotros.</span></div>
+  </div>
+
+  <div class="barra">Elegí cómo querés vender en Ibiza</div>
+  <div class="planes">
+    <div class="plan">
+      <div class="nom">Vitrina<span class="tag">TU CATÁLOGO ONLINE</span></div>
+      <div class="cuerpo">
+        <div class="precio">60 € + IVA<small>/ mes</small></div>
+        <div class="comision">+ 10 % sobre ventas</div>
+        <ul>
+          <li><b>Hasta 10 productos</b> publicados en la tienda</li>
+          <li>Fichas, textos y precios en euros</li>
+          <li>Cobro online y atención al cliente</li>
+          <li>La marca (o su distribuidor en España) <b>envía cada pedido</b></li>
+          <li>1 publicación al mes en @scs__play</li>
+        </ul>
+        <div class="ideal">Marcas que ya tienen<br>stock en Europa</div>
+      </div>
+    </div>
+    <div class="plan dest">
+      <div class="nom">Shop Completo<span class="tag">NOSOTROS NOS ENCARGAMOS</span></div>
+      <div class="cuerpo">
+        <div class="precio">120 € + IVA<small>/ mes</small></div>
+        <div class="comision">+ 20 % sobre ventas</div>
+        <ul>
+          <li><b>Catálogo sin límite</b> de productos</li>
+          <li><b>Stock en consignación</b> guardado en Ibiza</li>
+          <li>Preparación, <b>entrega en la isla</b> y cobro</li>
+          <li>Liquidación y reporte de ventas mensual</li>
+          <li>2 publicaciones al mes + ficha de Punto Aliado</li>
+        </ul>
+        <div class="ideal">Vender en Ibiza<br>sin estar en Ibiza</div>
+      </div>
+    </div>
+    <div class="plan">
+      <div class="nom">Lanzamiento<span class="tag">SHOP + ENTRETENIMIENTO</span></div>
+      <div class="cuerpo">
+        <div class="precio">280 € + IVA<small>/ mes</small></div>
+        <div class="comision">+ 20 % sobre ventas</div>
+        <ul>
+          <li><b>Todo Shop Completo</b></li>
+          <li><b>+ Patrocinio Entretenimiento</b>: 1 mención semanal en directo y zócalo animado con logo</li>
+          <li>Destacado «Sponsors» en Instagram</li>
+          <li><b>Ahorrás 20 € / mes</b> frente a contratarlos por separado</li>
+        </ul>
+        <div class="ideal">Más alcance<br>para salir fuerte</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="eval">
+    <div class="chip">90 € + IVA<small>pago único</small></div>
+    <div>
+      <b>¿Primero querés saber si tu producto funciona en Ibiza? <span>EVALUACIÓN INICIAL</span></b>
+      <p>Revisamos catálogo, precio final en euros, márgenes y requisitos para entrar a la UE. Te decimos qué conviene llevar y con qué plan. <b style="display:inline;font-size:inherit">Incluida</b> para patrocinadores Entretenimiento e Integral, y se descuenta del primer mes si contratás.</p>
+    </div>
+  </div>
+
+  <div class="pie">
+    <div class="contacto">somoscomosomos.com<i>|</i>@scs__play<i>|</i>scsplaycanal@gmail.com<i>|</i>602 694 513</div>
+    <div class="legal">Precios mensuales + IVA. La comisión se calcula sobre el precio de venta sin IVA. Envíos internacionales, importación y producción audiovisual no incluidos.</div>
+  </div>
+</section>
+
+<!-- ============ PÁGINA 2 · CÓMO FUNCIONA ============ -->
+<section class="pag">
+  <div class="cab">
+    <img src="img/scs-negro.png" alt="Somos Como Somos">
+    <div>
+      <h1>DE ARGENTINA<span>A LA PUERTA DE CASA</span></h1>
+      <div class="sub"><b>Somos Shop Arg</b> &nbsp;|&nbsp; Cómo funciona</div>
+    </div>
+  </div>
+
+  <div class="barra">Cinco pasos para empezar a vender</div>
+  <div class="pasos">
+    <div class="paso"><div class="n">1</div><b>Evaluamos</b><span>Catálogo, precios y requisitos de entrada a la UE.</span></div>
+    <div class="paso"><div class="n">2</div><b>Elegís tu plan</b><span>Firmamos el acuerdo y definimos el precio de venta.</span></div>
+    <div class="paso"><div class="n">3</div><b>Llega el stock</b><span>Vía tu importador o distribuidor a Ibiza (o a España en Vitrina).</span></div>
+    <div class="paso"><div class="n">4</div><b>Publicamos y vendemos</b><span>Tienda online, redes, directos y Puntos Aliados.</span></div>
+    <div class="paso"><div class="n">5</div><b>Cobrás</b><span>Liquidación mensual con el detalle de cada venta.</span></div>
+  </div>
+
+  <div class="titulo">Qué productos buscamos</div>
+  <div class="rubros">
+    <div class="rubro"><b>Almacén</b><span>Yerba, dulce de leche, alfajores, galletitas, conservas, especias.</span></div>
+    <div class="rubro"><b>Bebidas</b><span>Vinos, aperitivos, fernet y bebidas típicas.</span></div>
+    <div class="rubro"><b>Mate</b><span>Mates, bombillas, termos, materas y sets de regalo.</span></div>
+    <div class="rubro"><b>Diseño</b><span>Cuero, textiles, platería, deco y artesanías.</span></div>
+    <div class="rubro"><b>Cuidado</b><span>Cosmética natural y cuidado personal.</span></div>
+  </div>
+
+  <div class="dos">
+    <div class="caja">
+      <h3>Lo que hace <span>Somos Shop Arg</span></h3>
+      <ul>
+        <li>Publica y mantiene tus productos en la tienda online.</li>
+        <li>Cobra al cliente, atiende consultas y gestiona devoluciones.</li>
+        <li>En Shop Completo: guarda el stock en Ibiza, prepara y entrega cada pedido en la isla.</li>
+        <li>Difunde tu marca en @scs__play y, según el plan, en los directos del canal.</li>
+        <li>Te envía un reporte mensual de ventas, stock y consultas.</li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>Lo que aporta <span>tu marca</span></h3>
+      <ul>
+        <li>Productos que cumplen la normativa europea: etiquetado en español, registro sanitario y documentación de importación.</li>
+        <li>Envío del stock hasta Ibiza (o España en Vitrina) a través de tu importador o distribuidor.</li>
+        <li>Fotos, descripciones y precio mayorista o de consignación actualizados.</li>
+        <li>Reposición a tiempo y aviso de cambios de precio o de producto.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="dos">
+    <div class="caja check">
+      <h3>Para activar tu tienda</h3>
+      <ul>
+        <li>Catálogo con precios y lista de productos para empezar</li>
+        <li>Logo en alta calidad y fotos de producto</li>
+        <li>Fichas técnicas, ingredientes y fechas de vencimiento</li>
+        <li>Datos fiscales y del importador o distribuidor en la UE</li>
+        <li>Acuerdo firmado y primer pago confirmado</li>
+      </ul>
+    </div>
+    <div class="caja">
+      <h3>Condiciones</h3>
+      <ul>
+        <li><b>Duración inicial: 3 meses.</b> Después, renovación mensual; baja por escrito con 15 días de antelación.</li>
+        <li>Liquidación de ventas a mes vencido, dentro de los primeros 10 días.</li>
+        <li>El precio de venta al público se acuerda con la marca.</li>
+        <li>Stock en consignación: al terminar, el que no se vendió se devuelve a cargo de la marca.</li>
+        <li>La tienda no garantiza un volumen de ventas determinado.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cierre">
+    <div>
+      <b>Tu producto ya tiene público en Ibiza.<br><span>Falta que lo encuentre.</span></b>
+      <p>Escribinos, te pedimos el catálogo y en una semana tenés la evaluación inicial.</p>
+    </div>
+    <div class="cta">scsplaycanal@gmail.com<small>WhatsApp 602 694 513</small></div>
+  </div>
+
+  <div class="pie">
+    <div class="legal">SOMOS COMO SOMOS PLAY S.L. · NIF B21707302 · Ignacio Wallis 21, Ibiza &nbsp;·&nbsp; Diferentes raíces. Una misma comunidad.</div>
+  </div>
+</section>
+
+</body>
+</html>
