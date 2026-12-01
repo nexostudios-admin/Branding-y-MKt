@@ -132,3 +132,17 @@ th.n { text-align: right; padding-right: 0; }
 .contacto div { background: var(--card); border: 2px solid var(--linea); border-radius: 18px; padding: 16px 22px; }
 .contacto .et { margin: 0; font-size: 22px; }
 .contacto b { display: block; font-family: var(--sora); font-weight: 700; font-size: 30px; }
+
+/* Página de cierre: autoría y equipo */
+.cierre .logo-cierre { width: 220px; margin-bottom: 34px; }
+.cierre h1 { font-size: 104px; margin-bottom: 26px; }
+.cierre .autor { background: var(--sol); color: var(--noche); border-radius: 30px; padding: 30px 36px; margin-bottom: 40px; }
+.cierre .autor .et { color: #5a3e05; margin-bottom: 6px; }
+.cierre .autor b { display: block; font-family: var(--sora); font-weight: 800; font-size: 64px; line-height: 1.05; letter-spacing: -.02em; }
+.cierre .autor span { display: block; font-size: 32px; margin-top: 8px; color: #3d2c04; }
+.cierre .equipo { display: grid; gap: 18px; margin-bottom: 18px; }
+.cierre .persona { background: var(--card); border: 2px solid var(--linea); border-radius: 26px; padding: 26px 32px; }
+.cierre .persona .et { margin-bottom: 6px; color: var(--celeste); }
+.cierre .persona b { display: block; font-family: var(--sora); font-weight: 700; font-size: 46px; line-height: 1.1; }
+.cierre .persona span { display: block; font-size: 34px; color: var(--tx2); margin-top: 8px; }
+.cierre .contacto { margin-top: 0; }
