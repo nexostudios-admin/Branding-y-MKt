@@ -1,0 +1,112 @@
+/* Café con Pips · Propuesta comercial de proyección (Nexo Studios)
+   Páginas verticales 1080×1920 pensadas para leer en el celular: cuerpo 36–40 px (≈14 px en pantalla).
+   Dos superficies: espresso (oscura) y crema (clara). Motivos: dados, pips, casilleros de tablero, anillos de café. */
+@import url("../cafe-con-pips/fonts/local.css");
+@page { size: 1080px 1920px; margin: 0; }
+:root {
+  --caramelo: #e8913a; --rojo: #e5483d; --verde: #2f9a76; --azul: #3d7bff; --crema: #f5ecdd; --espresso: #150e09;
+  --sora: "Sora", "Inter", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --inter: "Inter", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; font-family: var(--inter); background: #000; }
+.pag { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; padding: 170px 80px 150px; display: flex; flex-direction: column; }
+.pag:last-child { break-after: auto; }
+.osc { --bg: var(--espresso); --card: #22170f; --card2: #2c1f15; --linea: #3a2a1d; --tx: #f7efe3; --tx2: #dccbb5; --mut: #a8927a; --ac: var(--caramelo); color: var(--tx);
+       background: radial-gradient(900px 800px at 100% 0%, rgba(47,154,118,.22), transparent 62%), radial-gradient(900px 700px at 0% 100%, rgba(232,145,58,.18), transparent 60%), var(--bg); }
+.cla { --bg: var(--crema); --card: #fffaf2; --card2: #efe2cd; --linea: #e0cfb5; --tx: #1c130c; --tx2: #4a3a2c; --mut: #8a7560; --ac: #b8621a; color: var(--tx);
+       background: radial-gradient(900px 700px at 0% 0%, rgba(232,145,58,.18), transparent 60%), radial-gradient(800px 700px at 100% 100%, rgba(47,154,118,.12), transparent 60%), var(--bg); }
+.verde { --bg: #0f3b2e; --card: #154a3a; --card2: #1b5644; --linea: #2c6a55; --tx: #f3efe4; --tx2: #cfe3d8; --mut: #8fb9a6; --ac: #f2b25c; color: var(--tx);
+         background: radial-gradient(1000px 800px at 50% 30%, #17604a, transparent 70%), var(--bg); }
+
+/* Cabecera y pie */
+.top { position: absolute; left: 80px; right: 80px; top: 60px; display: flex; justify-content: space-between; align-items: center; }
+.top img { width: 150px; }
+.cla .top img { background: var(--espresso); padding: 10px 14px; border-radius: 10px; width: 176px; }
+.top .tag { font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); display: flex; gap: 14px; align-items: center; }
+.top .tag b { color: var(--tx); background: var(--card2); border-radius: 30px; padding: 6px 16px; letter-spacing: .1em; }
+.pie { position: absolute; left: 80px; right: 80px; bottom: 56px; display: flex; justify-content: space-between; align-items: center; border-top: 2px solid var(--linea); padding-top: 18px;
+       font-family: var(--cond); font-weight: 700; font-size: 24px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+.pie .pips { display: flex; gap: 8px; }
+.pie .pips i { width: 12px; height: 12px; border-radius: 50%; background: var(--linea); }
+.pie .pips i.on { background: var(--ac); }
+
+/* Tipografía */
+.kick { font-family: var(--cond); font-weight: 700; font-size: 32px; letter-spacing: .2em; text-transform: uppercase; color: var(--ac); display: flex; align-items: center; gap: 16px; margin: 0 0 24px; }
+.kick::before { content: ""; width: 22px; height: 22px; border-radius: 50%; background: var(--rojo); box-shadow: 34px 0 0 var(--ac); margin-right: 34px; }
+h1 { font-family: var(--sora); font-weight: 800; font-size: 124px; line-height: .96; letter-spacing: -.03em; margin: 0 0 36px; }
+h2 { font-family: var(--sora); font-weight: 800; font-size: 86px; line-height: 1; letter-spacing: -.025em; margin: 0 0 30px; }
+h3 { font-family: var(--sora); font-weight: 700; font-size: 46px; line-height: 1.08; margin: 0 0 12px; letter-spacing: -.01em; }
+h2 em, h1 em { font-style: normal; color: var(--ac); }
+p { margin: 0; }
+.lead { font-size: 40px; line-height: 1.42; color: var(--tx2); margin: 0 0 40px; }
+.txt { font-size: 36px; line-height: 1.45; color: var(--tx2); }
+.et { font-family: var(--cond); font-weight: 700; font-size: 28px; letter-spacing: .18em; text-transform: uppercase; color: var(--mut); margin: 0 0 14px; }
+.fuente { font-size: 23px; line-height: 1.4; color: var(--mut); margin-top: auto; padding-top: 20px; }
+.fuente b { color: var(--tx2); font-weight: 600; }
+.sp { flex: 1; }
+
+/* Tarjetas */
+.card { background: var(--card); border: 2px solid var(--linea); border-radius: 30px; padding: 34px 38px; }
+.card .txt { font-size: 34px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.stack { display: grid; gap: 22px; }
+.chip { display: inline-block; font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: #1a0f06; background: var(--caramelo); border-radius: 10px; padding: 6px 16px; margin-bottom: 16px; align-self: flex-start; }
+.chip.r { background: var(--rojo); color: #fff; } .chip.g { background: var(--verde); color: #fff; } .chip.a { background: var(--azul); color: #fff; }
+
+/* Lista con pip */
+.lista { list-style: none; margin: 0; padding: 0; }
+.lista li { position: relative; padding: 14px 0 14px 44px; font-size: 36px; line-height: 1.4; border-bottom: 2px solid var(--linea); }
+.lista li:last-child { border-bottom: 0; }
+.lista li::before { content: ""; position: absolute; left: 4px; top: 30px; width: 18px; height: 18px; border-radius: 50%; background: var(--rojo); }
+.lista li b { font-weight: 700; color: var(--tx); }
+
+/* Número grande */
+.big { font-family: var(--sora); font-weight: 800; font-size: 96px; line-height: 1; letter-spacing: -.03em; color: var(--ac); }
+.big small { font-size: 44px; letter-spacing: 0; }
+.stat .txt { margin-top: 10px; font-size: 32px; line-height: 1.38; }
+
+/* Dados (pips) */
+.dado { display: inline-grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); width: 120px; height: 120px; padding: 16px; border-radius: 26px; background: var(--tx); flex: none; }
+.dado i { width: 100%; height: 100%; border-radius: 50%; transform: scale(.72); }
+.dado i.p { background: var(--bg); }
+.dado.c { background: var(--caramelo); } .dado.c i.p { background: var(--espresso); }
+.dado.r { background: var(--rojo); } .dado.r i.p { background: #fff; }
+.dado.v { background: var(--verde); } .dado.v i.p { background: #fff; }
+.dado.s { width: 84px; height: 84px; padding: 11px; border-radius: 18px; }
+
+/* Anillo de café decorativo */
+.anillo { position: absolute; border-radius: 50%; border: 22px solid rgba(232,145,58,.10); pointer-events: none; }
+.anillo::after { content: ""; position: absolute; inset: 40px; border-radius: 50%; border: 6px solid rgba(232,145,58,.08); }
+
+/* Casilleros de tablero */
+.camino { display: grid; gap: 0; position: relative; }
+.paso { display: grid; grid-template-columns: 130px 1fr; gap: 28px; align-items: start; position: relative; padding-bottom: 30px; }
+.paso::before { content: ""; position: absolute; left: 63px; top: 120px; bottom: 0; width: 6px; background: repeating-linear-gradient(to bottom, var(--linea) 0 16px, transparent 16px 28px); }
+.paso:last-child::before { display: none; }
+.casilla { width: 130px; height: 120px; border-radius: 24px; background: var(--card2); border: 3px solid var(--linea); display: flex; flex-direction: column; align-items: center; justify-content: center;
+           font-family: var(--sora); font-weight: 800; font-size: 44px; color: var(--ac); line-height: 1; }
+.casilla small { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .12em; color: var(--mut); margin-top: 6px; text-transform: uppercase; }
+.casilla.on { background: var(--caramelo); border-color: var(--caramelo); color: var(--espresso); }
+.casilla.on small { color: #5a3510; }
+.paso h3 { font-size: 42px; margin-top: 6px; }
+.paso .txt { font-size: 33px; }
+
+/* Barras simples (una serie) */
+.barras { display: grid; gap: 22px; }
+.barra { display: grid; grid-template-columns: 250px 1fr; gap: 20px; align-items: center; }
+.barra .lab { font-family: var(--cond); font-weight: 700; font-size: 30px; letter-spacing: .08em; text-transform: uppercase; color: var(--tx2); }
+.barra .t { position: relative; height: 62px; background: var(--card2); border-radius: 4px; }
+.barra .f { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ac); border-radius: 0 4px 4px 0; }
+.barra .val { position: absolute; top: 50%; transform: translateY(-50%); font-family: var(--sora); font-weight: 800; font-size: 32px; color: var(--tx); white-space: nowrap; }
+
+/* Tablas */
+table { width: 100%; border-collapse: collapse; font-size: 32px; }
+th { text-align: left; font-family: var(--cond); font-weight: 700; font-size: 25px; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); padding: 0 12px 14px 0; border-bottom: 3px solid var(--linea); }
+td { padding: 18px 12px 18px 0; border-bottom: 2px solid var(--linea); vertical-align: top; line-height: 1.3; color: var(--tx2); }
+td b { color: var(--tx); font-family: var(--sora); font-weight: 700; }
+td.n { font-family: var(--sora); font-weight: 800; color: var(--ac); white-space: nowrap; text-align: right; padding-right: 0; }
+th.n { text-align: right; padding-right: 0; }
+
+/* Cita / frase fuerte */
+.frase { font-family: var(--sora); font-weight: 700; font-size: 52px; line-height: 1.18; letter-spacing: -.015em; border-left: 10px solid var(--rojo); padding-left: 34px; }
+.frase em { font-style: normal; color: var(--ac); }

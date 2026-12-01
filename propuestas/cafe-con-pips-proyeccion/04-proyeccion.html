@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Café con Pips · 04 Proyección</title>
+<link href="base.css" rel="stylesheet">
+<style>
+  .temporada { display: grid; grid-template-columns: 130px 1fr; gap: 28px; align-items: start; }
+  .salidas { display: grid; gap: 16px; }
+  .salida { display: grid; grid-template-columns: 150px 1fr; gap: 26px; align-items: center; background: var(--card); border: 2px solid var(--linea); border-radius: 24px; padding: 22px 26px; }
+  .salida .n { font-family: var(--sora); font-weight: 800; font-size: 70px; color: var(--ac); line-height: 1; text-align: center; }
+  .salida b { font-family: var(--sora); font-size: 38px; display: block; }
+  .salida span { font-size: 29px; color: var(--tx2); }
+  .ingreso { display: grid; grid-template-columns: 84px 1fr; gap: 26px; padding: 20px 0; border-bottom: 2px solid var(--linea); }
+  .ingreso:last-child { border-bottom: 0; }
+  .ingreso h3 { font-size: 40px; margin: 4px 0 6px; }
+  .ingreso .txt { font-size: 31px; line-height: 1.38; }
+  .nivel-sp { display: flex; flex-direction: column; }
+  .nivel-sp h3 { font-size: 44px; }
+  .nivel-sp .lista li { font-size: 30px; padding: 9px 0 9px 38px; }
+  .nivel-sp .lista li::before { top: 22px; width: 15px; height: 15px; }
+  .pasos { display: grid; gap: 16px; }
+  .pasos .card { display: grid; grid-template-columns: 100px 1fr; gap: 24px; align-items: center; padding: 22px 26px; }
+  .pasos .dado { width: 90px; height: 90px; padding: 12px; border-radius: 18px; }
+  .pasos b { font-family: var(--sora); font-size: 38px; display: block; }
+  .pasos span { font-size: 29px; color: var(--tx2); }
+  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 26px; }
+  .contacto div { background: var(--card); border: 2px solid var(--linea); border-radius: 18px; padding: 16px 22px; }
+  .contacto .et { margin: 0; font-size: 22px; }
+  .contacto b { display: block; font-family: var(--sora); font-weight: 700; font-size: 30px; }
+  .esc td, .esc th { font-size: 30px; }
+  /* más grande para celular */
+  .salida { padding: 30px 30px; } .salida b { font-size: 44px; } .salida span { font-size: 32px; } .salida .n { font-size: 84px; }
+  .salidas { gap: 20px; }
+  .ingreso { padding: 26px 0; } .ingreso h3 { font-size: 44px; } .ingreso .txt { font-size: 34px; }
+  .nivel-sp h3 { font-size: 48px; } .nivel-sp .lista li { font-size: 34px; padding: 12px 0 12px 40px; } .nivel-sp .lista li::before { top: 28px; }
+  .nivel-sp { padding: 32px 36px; }
+  .p6 .paso h3 { font-size: 46px; } .p6 .paso .txt { font-size: 35px; } .p6 .paso { padding-bottom: 46px; }
+  .pasos .card { padding: 30px 30px; } .pasos b { font-size: 44px; } .pasos span { font-size: 32px; }
+  .pasos .dado { width: 100px; height: 100px; }
+  .esc td, .esc th { font-size: 33px; } .esc th { font-size: 26px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<section class="pag osc">
+  <div class="anillo" style="width:860px;height:860px;right:-380px;top:140px"></div>
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt="Nexo Studios"><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <span class="dado c" data-n="4" style="margin-bottom:40px"></span>
+  <div class="kick">Proyección</div>
+  <h1>De una mesa <em>a una red.</em></h1>
+  <p class="lead">Tres temporadas para pasar de un programa en un estudio de San Martín a la cita de juegos de mesa de habla hispana.</p>
+  <div class="camino">
+    <div class="paso"><div class="casilla on">T1<small>2027</small></div><div><h3>La mesa</h3><p class="txt">El programa se instala: estudio, cita semanal y comunidad fundadora.</p></div></div>
+    <div class="paso"><div class="casilla">T2<small>2027–28</small></div><div><h3>La gira</h3><p class="txt">Bares, clubes y ciudades de España y Latinoamérica conectadas.</p></div></div>
+    <div class="paso"><div class="casilla">T3<small>2028</small></div><div><h3>El juego propio</h3><p class="txt">Un juego co-creado con la comunidad, financiado por ella.</p></div></div>
+  </div>
+  <div class="pie"><span>Nexo Studios × Café con Pips</span><span class="pips" data-of="7" data-at="1"></span></div>
+</section>
+
+<!-- 2 · Audiencia -->
+<section class="pag cla">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Audiencia · primer año</div>
+  <h2>Cómo crece <em>la mesa.</em></h2>
+  <div class="et">Alcance mensual estimado · escenario base · miles de personas</div>
+  <div class="barras" style="margin-bottom:46px">
+    <div class="barra"><span class="lab">Mes 1</span><div class="t"><div class="f" style="width:10%"></div><span class="val" style="left:calc(10% + 16px)">6</span></div></div>
+    <div class="barra"><span class="lab">Mes 3</span><div class="t"><div class="f" style="width:25%"></div><span class="val" style="left:calc(25% + 16px)">15</span></div></div>
+    <div class="barra"><span class="lab">Mes 6</span><div class="t"><div class="f" style="width:50%"></div><span class="val" style="left:calc(50% + 16px)">30</span></div></div>
+    <div class="barra"><span class="lab">Mes 9</span><div class="t"><div class="f" style="width:75%"></div><span class="val" style="left:calc(75% + 16px)">45</span></div></div>
+    <div class="barra"><span class="lab">Mes 12</span><div class="t"><div class="f" style="width:100%"></div><span class="val" style="right:16px;color:var(--espresso)">60</span></div></div>
+  </div>
+  <div class="et">Por emisión, con el programa instalado</div>
+  <table class="esc">
+    <thead><tr><th>Indicador</th><th class="n">Conservador</th><th class="n">Base</th></tr></thead>
+    <tbody>
+      <tr><td><b>En vivo</b><br>personas a la vez</td><td class="n">40–80</td><td class="n">80–150</td></tr>
+      <tr><td><b>Episodio</b><br>vistas a 30 días</td><td class="n">400–800</td><td class="n">800–1.500</td></tr>
+      <tr><td><b>Clips</b><br>alcance por emisión</td><td class="n">3–7 mil</td><td class="n">7–15 mil</td></tr>
+      <tr><td><b>Alcance</b><br>por mes</td><td class="n">15–30 mil</td><td class="n">30–60 mil</td></tr>
+    </tbody>
+  </table>
+  <p class="fuente">Proyección de Nexo para un programa semanal, sin pauta paga. Es una estimación, no un compromiso: se ajusta con los datos reales del primer trimestre.</p>
+  <div class="pie"><span>Audiencia</span><span class="pips" data-of="7" data-at="2"></span></div>
+</section>
+
+<!-- 3 · Salidas -->
+<section class="pag osc">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Lo que produce un mes</div>
+  <h2>Una grabación, <em>cinco salidas.</em></h2>
+  <p class="lead" style="font-size:36px">Cada emisión se multiplica. Así se ve un mes de Café con Pips con el paquete completo.</p>
+  <div class="salidas">
+    <div class="salida"><span class="n">4</span><div><b>Vivos</b><span>Donde la comunidad juega con el chat.</span></div></div>
+    <div class="salida"><span class="n">4</span><div><b>Episodios</b><span>Editados, siguen sumando vistas por meses.</span></div></div>
+    <div class="salida"><span class="n">60</span><div><b>Clips verticales</b><span>Los que traen gente nueva todos los días.</span></div></div>
+    <div class="salida"><span class="n">4</span><div><b>Podcasts</b><span>Para escuchar en el viaje o entrenando.</span></div></div>
+    <div class="salida"><span class="n">1</span><div><b>Mesa en gira</b><span>Un bar o club aliado, con su gente.</span></div></div>
+  </div>
+  <div class="sp"></div>
+  <p class="frase" style="font-size:44px">Más de <em>70 piezas al mes</em> que salen de cuatro jornadas de estudio.</p>
+  <div class="pie"><span>Cinco salidas</span><span class="pips" data-of="7" data-at="3"></span></div>
+</section>
+
+<!-- 4 · Ingresos -->
+<section class="pag cla">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Modelo de ingresos</div>
+  <h2>Seis formas de <em>sostener la mesa.</em></h2>
+  <div>
+    <div class="ingreso"><span class="dado c s" data-n="1"></span><div><h3>Sponsors</h3><p class="txt">Naming del ciclo o de un bloque, menciones y acciones co-creadas.</p></div></div>
+    <div class="ingreso"><span class="dado c s" data-n="2"></span><div><h3>Editoriales</h3><p class="txt">Lanzamientos en exclusiva, demos en vivo y preventas.</p></div></div>
+    <div class="ingreso"><span class="dado c s" data-n="3"></span><div><h3>Códigos y afiliados</h3><p class="txt">Un porcentaje de cada compra en tiendas aliadas.</p></div></div>
+    <div class="ingreso"><span class="dado c s" data-n="4"></span><div><h3>Membresías</h3><p class="txt">Miembros del canal con beneficios: mesas, voto doble, insignias.</p></div></div>
+    <div class="ingreso"><span class="dado c s" data-n="5"></span><div><h3>Eventos</h3><p class="txt">Entradas a la Gran Partida, torneos y mesas en gira.</p></div></div>
+    <div class="ingreso"><span class="dado c s" data-n="6"></span><div><h3>Merch</h3><p class="txt">Taza, dados, playmat. Primero para la Mesa Fundadora.</p></div></div>
+  </div>
+  <div class="pie"><span>Ingresos</span><span class="pips" data-of="7" data-at="4"></span></div>
+</section>
+
+<!-- 5 · Paquetes para marcas -->
+<section class="pag verde">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Para marcas</div>
+  <h2>Tres lugares <em>en la mesa.</em></h2>
+  <div class="stack">
+    <div class="card nivel-sp"><span class="chip">Main sponsor</span><h3>La casa invita</h3><ul class="lista"><li>Naming: «Café con Pips, presentado por…»</li><li>Exclusividad de rubro y mención en todo</li><li>Una activación por temporada</li></ul></div>
+    <div class="card nivel-sp"><span class="chip r">Sponsor de bloque</span><h3>Su bloque, su juego</h3><ul class="lista"><li>«La partida» o «Tirada rápida» con su nombre</li><li>Clips con marca y código de descuento</li><li>Reporte mensual de resultados</li></ul></div>
+    <div class="card nivel-sp"><span class="chip g">Partner creativo</span><h3>Canje con valor</h3><ul class="lista"><li>Producto en la mesa: café, snacks, juegos</li><li>Mención y una acción co-creada</li></ul></div>
+  </div>
+  <p class="fuente">Valores a convenir según temporada y alcance.</p>
+  <div class="pie"><span>Para marcas</span><span class="pips" data-of="7" data-at="5"></span></div>
+</section>
+
+<!-- 6 · Visión -->
+<section class="pag osc p6">
+  <div class="anillo" style="width:720px;height:720px;left:-320px;bottom:-160px"></div>
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Hacia dónde va</div>
+  <h2>La comunidad <em>diseña su propio juego.</em></h2>
+  <p class="lead" style="font-size:37px">El paso más disruptivo: en la tercera temporada, Café con Pips deja de solo mostrar juegos y crea uno con su audiencia.</p>
+  <div class="camino">
+    <div class="paso"><div class="casilla on">1<small>Idea</small></div><div><h3>El chat propone</h3><p class="txt">Temática, mecánicas y nombre se votan en vivo.</p></div></div>
+    <div class="paso"><div class="casilla on">2<small>Prototipo</small></div><div><h3>Se prueba en la mesa</h3><p class="txt">Cada semana se juega una versión y se ajusta.</p></div></div>
+    <div class="paso"><div class="casilla on">3<small>Campaña</small></div><div><h3>Se financia en comunidad</h3><p class="txt">Preventa o crowdfunding, con una editorial aliada.</p></div></div>
+    <div class="paso"><div class="casilla on">4<small>Mesa</small></div><div><h3>Llega a las casas</h3><p class="txt">Y vuelve al programa, jugado por quienes lo crearon.</p></div></div>
+  </div>
+  <div class="pie"><span>La visión</span><span class="pips" data-of="7" data-at="6"></span></div>
+</section>
+
+<!-- 7 · Próximos pasos -->
+<section class="pag cla">
+  <div class="top"><img src="../cafe-con-pips/img/nexo.png" alt=""><span class="tag">Proyección <b>04 / 04</b></span></div>
+  <div class="kick">Próximos pasos</div>
+  <h2>¿Tiramos <em>los dados?</em></h2>
+  <div class="pasos">
+    <div class="card"><span class="dado c" data-n="1"></span><div><b>Reunión de mesa</b><span>Ajustamos formato, día y alcance.</span></div></div>
+    <div class="card"><span class="dado c" data-n="2"></span><div><b>Identidad y piloto</b><span>Seis semanas hasta tener el programa listo.</span></div></div>
+    <div class="card"><span class="dado c" data-n="3"></span><div><b>Estreno</b><span>Primera tirada, con la Mesa Fundadora en el estudio.</span></div></div>
+    <div class="card"><span class="dado r" data-n="6"></span><div><b>Temporada en marcha</b><span>Medimos, reportamos y escalamos.</span></div></div>
+  </div>
+  <div class="contacto">
+    <div><span class="et">Dirección General</span><b>Federico Aguirre</b></div>
+    <div><span class="et">WhatsApp</span><b>+54 9 11 8107-2749</b></div>
+    <div><span class="et">Estudio</span><b>H. Yrigoyen 4716, San Martín</b></div>
+    <div><span class="et">Instagram</span><b>@nexo.studios.ar</b></div>
+  </div>
+  <div class="pie"><span>Nexo Studios · Historias que conectan</span><span class="pips" data-of="7" data-at="7"></span></div>
+</section>
+
+<script src="dados.js"></script>
+</body>
+</html>
