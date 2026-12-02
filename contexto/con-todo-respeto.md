@@ -1,0 +1,64 @@
+# Contexto: Con Todo Respeto (plan de 60 días en YouTube)
+
+Resumen de referencia armado a partir de dos PDFs (nov. 2026), guardados en `propuestas/con-todo-respeto/`:
+
+- `Plan_60_dias_Con_Todo_Respeto_YouTube.pdf`: documento completo (19 págs.), preparado para Mica y el equipo de Nexo Studios.
+- `Con_Todo_Respeto_Plan_60_Dias_Resumen_Meet.pdf`: resumen en 5 slides para la reunión de arranque.
+
+## Qué es
+
+- **Programa:** "Con Todo Respeto", ciclo de entrevistas conducido por **Andrea Rincón** (domingos en **El Nueve / Canal 9**, según prensa). Entrevistas con confesiones fuertes: adicciones, traumas, fama, amor.
+- **Canal de YouTube:** "CON TODO RESPETO", handle `@contodorespeto-p6z` (handle poco memorable; propuesta: cambiarlo a algo como `@ContodoRespetoOK` o `@ContodoRespetoTV`, verificar disponibilidad).
+- **Punto de partida (dato informado, sin verificar):** ~1.300 suscriptores · IG de Andrea 1,4 M · IG del programa 15,7 K.
+- **Objetivo:** 4.000 (base) / 6.000 (optimista) suscriptores al día 60 → +45 a +80 netos por día.
+- **Segundo objetivo:** rejuvenecer la audiencia (45–70 → 18–40) y terminar con un **piloto del nuevo formato con un streamer grabado en Nexo Studios** (semana 7, estreno semana 8), como prueba de concepto para vender a productores comerciales.
+- **Condición crítica:** Andrea publica al menos 4 Stories con link + 1 Reel en colaboración por semana. Sin eso, el escenario realista baja a 2.500–3.000.
+- **Sin derechos confirmados por escrito con Canal 9 no se publica el archivo ni los crudos.**
+
+## Los 7 motores
+
+1. **Canal listo (días 1–7):** handle, banner, descripción, tráiler, playlists, marca de agua, pantallas finales.
+2. **Fábrica de Shorts/Reels/TikToks:** 2–3 clips verticales por día (120–150 en 60 días), 25–50 s, gancho en 2 s. Tipos: la confesión, la pregunta incómoda, el quiebre, la frase bomba, Andrea cuenta, inédito.
+3. **Re-edición de largos:** "Versión YouTube" (25–40 min), "Lo que no salió al aire" (8–15 min, con crudos), compilados temáticos (12–20 min). 3 largos por semana (mar, jue, dom).
+4. **Andrea e Instagram:** 4–6 Stories con link/semana, 1–2 Reels en colaboración, link en bio, Story destacada, canal de difusión, vivo cada 15 días.
+5. **Puente con streamers:** lista de 30 (Olga, Luzu TV, Blender, Gelatina, Vorterix, Twitch/Kick/YouTube), Andrea invitada en 3–4 programas, clips cruzados, reacciones, piloto en semana 7.
+6. **TikTok y Facebook:** abrir TikTok del programa; Facebook para la audiencia 45–70.
+7. **Comunidad y retención:** responder la primera hora, encuestas, comentario fijado, pauta opcional (Argentina 18–40).
+
+## Hitos de suscriptores (base / optimista)
+
+| Semana | Foco | Meta acumulada |
+|---|---|---|
+| S1 · días 1–7 | Cimientos | 1.450 / 1.550 |
+| S2 · días 8–14 | Encender la fábrica | 1.850 / 2.150 |
+| S3 · días 15–21 | Formato ganador | 2.200 / 2.600 |
+| S4 · días 22–30 | Primera ola de colaboraciones | 2.600 / 3.300 |
+| S5 · días 31–37 | Escalar lo que funciona | 2.950 / 3.900 |
+| S6 · días 38–44 | Segunda ola + preproducción del piloto | 3.300 / 4.500 |
+| S7 · días 45–51 | Grabación del piloto en Nexo | 3.650 / 5.100 |
+| S8 · días 52–57 | Lanzamiento del piloto | 3.900 / 5.700 |
+| S9 · días 58–60 | Cierre y empaquetado | 4.000 / 6.000 |
+
+**Plan B:** si al día 30 hay menos de 2.300, duplicar Stories de Andrea + vivo semanal, activar pauta, acción de comunidad, pedir a invitados del archivo que compartan, adelantar el piloto a la semana 5.
+
+## KPIs clave
+
+Suscriptores netos +45/+80 por día · CTR largos 5–8% · retención a 30 s >65% · duración media 35–45% · Shorts vistos vs. deslizados >70% · clics de Stories 1–3% · audiencia 18–34 +10 puntos · cumplimiento de grilla 95%.
+Regla de 72 h: CTR < 3% → cambiar título y miniatura. Si algo duplica el promedio → 3–5 piezas más esa semana.
+
+## Equipo y presupuesto
+
+- Seis áreas: Dirección · Archivo y postproducción · Diseño y marca · Redes y comunidad · Alianzas y booking · Datos, legal y comercial.
+- **Equipo mínimo (5):** productor/a ejecutivo/a + contenidos, editor/a de largos (también miniaturas), 2 editores/as de verticales (uno loguea archivo), CM + copy/SEO.
+- **Herramientas:** USD 100–250/mes + USD 300–800 de pauta opcional en 60 días. No incluye equipo humano, producción ni derechos.
+
+## Entregables del día 60 (para productores comerciales)
+
+Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edición Streamers" · piloto publicado con métricas a 7 días · opciones comerciales · tarifario orientativo.
+
+## Pendientes / a validar
+
+- Cifras de suscriptores e IG son datos informados, no verificados (YouTube e IG bloquean la lectura automática).
+- Derechos del archivo y crudos con Canal 9: sin verificar.
+- Las tasas de conversión, CTR y retención son referencias de mercado, no datos del canal.
+- Nombrar responsable del piloto y del paquete comercial; definir presupuesto total antes del arranque.
