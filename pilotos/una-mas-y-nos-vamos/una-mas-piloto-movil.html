@@ -159,6 +159,12 @@
   .chk b { color: var(--tinta); font-weight: 600; }
   .cierre-neon { position: absolute; left: 0; right: 0; bottom: 14mm; text-align: center; }
   .cierre-neon .neon { font-size: 30pt; }
+  /* Campos para completar dentro de la tira */
+  .campos { margin: 2.2mm 0 .4mm; display: grid; gap: 1.6mm; }
+  .campos div { display: grid; grid-template-columns: 13mm 1fr; align-items: end; gap: 2mm; height: 5.4mm; }
+  .campos span { font-family: var(--disp); font-weight: 700; font-size: 6.4pt; letter-spacing: .2em; text-transform: uppercase; color: var(--sepia); padding-bottom: .4mm; }
+  .campos i { border-bottom: .7pt dashed #a8956c; height: 100%; }
+  .campos.una { margin-top: 1.4mm; }
 </style>
 </head>
 <body>
@@ -192,17 +198,17 @@
 <section class="hoja">
   <div class="cab"><img src="img/nexo.png" alt=""><span>La lista</span></div>
   <div class="h1">Diez fichas,<br>una década.</div>
-  <p class="bajada">El orden de la noche. El color de cada tira es el género; las rayadas las decide el chat.</p>
-  <div class="sel" style="--c:var(--rojo)"><span class="n">01</span><div><div class="t">Intros de la noche</div><div class="a">Medley de apertura</div></div><span class="m">00:00<small>A1</small></span></div>
-  <div class="sel" style="--c:var(--rojo)"><span class="n">02</span><div><div class="t">De música ligera</div><div class="a">Soda Stereo · 1990</div></div><span class="m">05:00<small>A2</small></span></div>
-  <div class="sel" style="--c:var(--azul)"><span class="n">03</span><div><div class="t">Piel morena</div><div class="a">Thalía · 1995</div></div><span class="m">08:30<small>A2</small></span></div>
-  <div class="sel" style="--c:var(--oro)"><span class="n">04</span><div><div class="t">Corazón partido</div><div class="a">Alejandro Sanz · 1997</div></div><span class="m">12:00<small>A2</small></span></div>
+  <p class="bajada">El orden de la noche. El color de cada tira es el género; las rayadas las decide el chat. Los temas se completan en el ensayo.</p>
+  <div class="sel" style="--c:var(--rojo)"><span class="n">01</span><div><div class="t">Medley de apertura</div><div class="a">Adelanto de la noche</div></div><span class="m">00:00<small>A1</small></span></div>
+  <div class="sel" style="--c:var(--rojo)"><span class="n">02</span><div><div class="t">Rock latino</div><div class="a">Tema a definir</div></div><span class="m">05:00<small>A2</small></span></div>
+  <div class="sel" style="--c:var(--azul)"><span class="n">03</span><div><div class="t">Pop</div><div class="a">Tema a definir</div></div><span class="m">08:30<small>A2</small></span></div>
+  <div class="sel" style="--c:var(--oro)"><span class="n">04</span><div><div class="t">Melódico</div><div class="a">Tema a definir</div></div><span class="m">12:00<small>A2</small></span></div>
   <div class="sel chat"><span class="n">05</span><div><div class="t">La que gane</div><div class="a">Encuesta del chat</div></div><span class="m">15:00<small>A3</small></span></div>
   <div class="sel chat"><span class="n">06</span><div><div class="t">Pedido de la carta</div><div class="a">Carta de reserva</div></div><span class="m">20:00<small>A3</small></span></div>
-  <div class="sel mix" style="--c:var(--rojo);--c2:var(--azul)"><span class="n">07</span><div><div class="t">Matador × María</div><div class="a">Cadillacs × Ricky Martin</div></div><span class="m">24:00<small>B1</small></span></div>
-  <div class="sel mix" style="--c:var(--rojo);--c2:var(--oro)"><span class="n">08</span><div><div class="t">Clavado en un bar × No podrás</div><div class="a">Maná × Cristian Castro</div></div><span class="m">29:00<small>B1</small></span></div>
-  <div class="sel" style="--c:var(--oro)"><span class="n">09</span><div><div class="t">La soledad</div><div class="a">Laura Pausini · 1994</div></div><span class="m">33:00<small>B2</small></span></div>
-  <div class="sel" style="--c:var(--rojo)"><span class="n">10</span><div><div class="t">Lamento boliviano</div><div class="a">Enanitos Verdes · 1994</div></div><span class="m">41:00<small>B3</small></span></div>
+  <div class="sel mix" style="--c:var(--rojo);--c2:var(--azul)"><span class="n">07</span><div><div class="t">Mashup rock × pop</div><div class="a">Dos temas a definir</div></div><span class="m">24:00<small>B1</small></span></div>
+  <div class="sel mix" style="--c:var(--rojo);--c2:var(--oro)"><span class="n">08</span><div><div class="t">Mashup rock × melódico</div><div class="a">Dos temas a definir</div></div><span class="m">29:00<small>B1</small></span></div>
+  <div class="sel" style="--c:var(--oro)"><span class="n">09</span><div><div class="t">La dedicatoria</div><div class="a">Melódico · tema a definir</div></div><span class="m">33:00<small>B2</small></span></div>
+  <div class="sel" style="--c:var(--rojo)"><span class="n">10</span><div><div class="t">Una más y nos vamos</div><div class="a">El cierre · tema a definir</div></div><span class="m">41:00<small>B3</small></span></div>
   <div class="ley"><span style="--c:var(--rojo)"><i></i>Rock latino</span><span style="--c:var(--azul)"><i></i>Pop</span><span style="--c:var(--oro)"><i></i>Melódico</span><span><i class="chat"></i>Chat</span></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>02 / 09</span></div>
 </section>
@@ -218,7 +224,7 @@
     </div>
     <div class="tramos">
       <div class="tramo" style="--m:5;--c:var(--azul)"><span class="k">A1</span><span class="dur">5′</span><b>Prendé la rockola</b><span>Medley y presentación</span><div class="discos"><i></i></div></div>
-      <div class="tramo" style="--m:10;--c:var(--azul)"><span class="k">A2</span><span class="dur">10′</span><b>Viaje por los 90</b><span>Un año y un género por ficha</span><div class="discos"><i></i><i></i><i></i></div></div>
+      <div class="tramo" style="--m:10;--c:var(--azul)"><span class="k">A2</span><span class="dur">10′</span><b>Viaje por los 90</b><span>Un género por ficha</span><div class="discos"><i></i><i></i><i></i></div></div>
       <div class="tramo" style="--m:9;--c:var(--azul)"><span class="k">A3</span><span class="dur">9′</span><b>La ficha del chat</b><span>Encuesta y pedido de la carta</span><div class="discos"><i></i><i></i></div></div>
       <div class="tramo" style="--m:9;--c:var(--rojo)"><span class="k">B1</span><span class="dur">9′</span><b>Mashup imposible</b><span>El chat adivina los dos temas</span><div class="discos"><i></i><i></i></div></div>
       <div class="tramo" style="--m:8;--c:var(--rojo)"><span class="k">B2</span><span class="dur">8′</span><b>Lado B · Dedicatoria</b><span>Piano y una voz</span><div class="discos"><i></i></div></div>
@@ -229,7 +235,7 @@
 </section>
 
 <!-- 04 · PRE + A1 -->
-<section class="hoja" style="--c:var(--azul)">
+<section class="hoja">
   <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A</span></div>
   <div class="bloque" style="--c:var(--azul)">
     <span class="cod">A1</span>
@@ -239,18 +245,18 @@
     <p>Arranca con música, sin saludar. Recién después del medley, la presentación.</p>
   </div>
   <div class="sub-rot"><span class="rot">Antes de salir · −15:00</span></div>
-  <ul class="pasos"><li>Prueba de piano y de las tres voces con la ficha 10 entera.</li><li>Se abre la encuesta de la ficha 05 en las redes de Nexo.</li><li>Placa de espera con la rockola y cuenta regresiva.</li></ul>
+  <ul class="pasos"><li>Prueba de piano y de las tres voces con el tema del cierre entero.</li><li>Se abre la encuesta de la ficha 05 en las redes de Nexo.</li><li>Placa de espera con la rockola y cuenta regresiva.</li></ul>
   <div class="tira mix" style="--c:var(--rojo);--c2:var(--oro)">
     <div class="meta"><span><b>Ficha 01</b> · Medley</span><span>Los tres géneros</span></div>
-    <div class="t">Intros de la noche</div>
-    <div class="a">Soda · Thalía · Sanz · Enanitos Verdes</div>
+    <div class="t">Medley de apertura</div>
+    <div class="a">Un pedacito de los temas de la noche</div>
   </div>
   <div class="reloj" style="--c:var(--rojo);--c2:var(--oro)">
     <div class="seg"><div></div><div></div><div></div><div></div></div>
-    <div class="lab"><span><b>0:00</b>Riff de Soda</span><span><b>0:15</b>Piel morena</span><span><b>0:45</b>Corazón partido</span><span><b>1:15</b>“Borracho y loco”… y corta</span></div>
+    <div class="lab"><span><b>0:00</b>Intro de la ficha 02</span><span><b>0:15</b>Ficha 03</span><span><b>0:45</b>Ficha 04</span><span><b>1:15</b>Estribillo del cierre… y corta</span></div>
   </div>
   <div class="sub-rot"><span class="rot">Después del medley</span></div>
-  <div class="guion">
+  <div class="guion" style="--c:var(--azul)">
     <div class="linea-g">Esto es Una más y nos vamos. Hoy la rockola está cargada con fichas de los 90.</div>
     <div class="linea-g acc">Cada uno se presenta con “el tema de los 90 que me sé de memoria”.</div>
     <div class="linea-g">La encuesta está abierta: el tema que gane suena en un rato.</div>
@@ -267,17 +273,17 @@
     <div class="lado">Lado A · Bloque central</div>
     <h2>Viaje por los 90</h2>
     <div class="hr">05:00<i>→</i>15:00<i>·</i>10 MIN<i>·</i>FICHAS 02–04</div>
-    <p>Tres fichas, tres años, tres géneros. Cada uno presenta una con un dato corto.</p>
+    <p>Tres fichas, tres géneros. Mejor si son de años distintos de la década. Cada uno presenta una con un dato corto.</p>
   </div>
 
-  <div class="tira" style="--c:var(--rojo)"><div class="meta"><span><b>Ficha 02</b> · 1990</span><span>Rock latino</span></div><div class="t">De música ligera</div><div class="a">Soda Stereo</div></div>
-  <dl class="info" style="--c:var(--rojo)"><dt>Versión</dt><dd><b>Balada de piano.</b></dd><dt>Dato</dt><dd>De Canción animal (1990). Cerró el último concierto de Soda, en River, en 1997.</dd><dt>Canta</dt><dd class="linea"></dd></dl>
+  <div class="tira" style="--c:var(--rojo)"><div class="meta"><span><b>Ficha 02</b> · Año ____</span><span>Rock latino</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--rojo)"><dt>Versión</dt><dd><b>Balada de piano:</b> el rock, desarmado y lento.</dd><dt>Dato</dt><dd class="linea"></dd><dt>Canta</dt><dd class="linea"></dd></dl>
 
-  <div class="tira" style="--c:var(--azul)"><div class="meta"><span><b>Ficha 03</b> · 1995</span><span>Pop</span></div><div class="t">Piel morena</div><div class="a">Thalía</div></div>
-  <dl class="info" style="--c:var(--azul)"><dt>Versión</dt><dd><b>Bolero lento</b> que explota en el estribillo.</dd><dt>Dato</dt><dd>Abría En éxtasis (1995), el disco que la llevó de las novelas a las radios.</dd><dt>Canta</dt><dd class="linea"></dd></dl>
+  <div class="tira" style="--c:var(--azul)"><div class="meta"><span><b>Ficha 03</b> · Año ____</span><span>Pop</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--azul)"><dt>Versión</dt><dd><b>Bolero lento</b> que explota en el estribillo.</dd><dt>Dato</dt><dd class="linea"></dd><dt>Canta</dt><dd class="linea"></dd></dl>
 
-  <div class="tira" style="--c:var(--oro)"><div class="meta"><span><b>Ficha 04</b> · 1997</span><span>Melódico</span></div><div class="t">Corazón partido</div><div class="a">Alejandro Sanz</div></div>
-  <dl class="info" style="--c:var(--oro)"><dt>Versión</dt><dd><b>A tres voces,</b> con palmas.</dd><dt>Dato</dt><dd>Del disco Más (1997), uno de los más vendidos de la historia en España.</dd><dt>Canta</dt><dd class="linea"></dd></dl>
+  <div class="tira" style="--c:var(--oro)"><div class="meta"><span><b>Ficha 04</b> · Año ____</span><span>Melódico</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--oro)"><dt>Versión</dt><dd><b>A tres voces,</b> con palmas.</dd><dt>Dato</dt><dd class="linea"></dd><dt>Canta</dt><dd class="linea"></dd></dl>
 
   <div class="tec"><span>Técnica</span><div>Zócalo por ficha: número, tema, artista y año · cenital del piano en cada intro.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>05 / 09</span></div>
@@ -293,10 +299,10 @@
     <div class="hr">15:00<i>→</i>24:00<i>·</i>9 MIN<i>·</i>FICHAS 05–06</div>
     <p>Se cierra la encuesta y suena la ganadora. Después, el chat pide de la carta.</p>
   </div>
-  <div class="sub-rot"><span class="rot">Ficha 05 · Encuesta, una por género</span></div>
-  <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span><b>Opción 1</b> · 1992</span><span>Rock latino</span></div><div class="t">Oye mi amor</div><div class="a">Maná</div></div>
-  <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span><b>Opción 2</b> · 1995</span><span>Pop</span></div><div class="t">Estoy aquí</div><div class="a">Shakira</div></div>
-  <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span><b>Opción 3</b> · 1992</span><span>Melódico</span></div><div class="t">No sé tú</div><div class="a">Luis Miguel</div></div>
+  <div class="sub-rot"><span class="rot">Ficha 05 · Encuesta, una opción por género</span></div>
+  <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span><b>Opción 1</b></span><span>Rock latino</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+  <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span><b>Opción 2</b></span><span>Pop</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+  <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span><b>Opción 3</b></span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
   <p class="bajada" style="margin:2.4mm 0 5mm">Se ensayan las tres. Las dos que pierden pasan a la carta de reserva.</p>
   <div class="sub-rot"><span class="rot">Ficha 06 · Pedido de la carta</span></div>
   <ul class="pasos" style="--c:var(--azul)"><li>Se muestra la carta de reserva en pantalla (página 09) y el chat elige.</li><li>Si piden algo fuera de la carta y el piano se lo anima, va. Si sale mal, se ríe y se sigue.</li></ul>
@@ -316,17 +322,17 @@
     <p>Suena solo la intro y el chat arriesga cuáles son. Después, el tema entero.</p>
   </div>
 
-  <div class="tira mix" style="--c:var(--rojo);--c2:var(--azul)"><div class="meta"><span><b>Ficha 07</b> · 1993 × 1995</span><span>Rock × Pop</span></div><div class="t">Matador <em>×</em> María</div><div class="a">Los Fabulosos Cadillacs × Ricky Martin</div></div>
+  <div class="tira mix" style="--c:var(--rojo);--c2:var(--azul)"><div class="meta"><span><b>Ficha 07</b> · Mashup</span><span>Rock × Pop</span></div><div class="campos"><div><span>Tema A</span><i></i></div><div><span>Tema B</span><i></i></div></div></div>
   <div class="reloj" style="--c:var(--rojo);--c2:var(--azul)"><div class="seg"><div></div><div></div><div></div><div></div></div>
-    <div class="lab"><span><b>0:00</b>Ritmo de Matador</span><span><b>0:15</b>Matador</span><span><b>0:45</b>Entra María</span><span><b>1:15</b>“¡Un, dos, tres!”</span></div></div>
-  <dl class="info" style="--c:var(--rojo)"><dt>Por qué</dt><dd>Las dos van con la mano izquierda marcando el ritmo latino: el cruce sale solo.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
+    <div class="lab"><span><b>0:00</b>Ritmo del tema A</span><span><b>0:15</b>Tema A</span><span><b>0:45</b>Entra el tema B</span><span><b>1:15</b>Los dos juntos</span></div></div>
+  <dl class="info" style="--c:var(--rojo)"><dt>Clave</dt><dd>Dos temas con el <b>mismo ritmo</b>: así el cruce sale solo en el piano.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
 
-  <div class="tira mix" style="--c:var(--rojo);--c2:var(--oro)"><div class="meta"><span><b>Ficha 08</b> · 1997 × 1992</span><span>Rock × Melódico</span></div><div class="t">Clavado en un bar <em>×</em> No podrás</div><div class="a">Maná × Cristian Castro</div></div>
+  <div class="tira mix" style="--c:var(--rojo);--c2:var(--oro)"><div class="meta"><span><b>Ficha 08</b> · Mashup</span><span>Rock × Melódico</span></div><div class="campos"><div><span>Tema A</span><i></i></div><div><span>Tema B</span><i></i></div></div></div>
   <div class="reloj" style="--c:var(--rojo);--c2:var(--oro)"><div class="seg"><div></div><div></div><div></div><div></div></div>
-    <div class="lab"><span><b>0:00</b>Piano lento</span><span><b>0:15</b>Clavado en un bar</span><span><b>0:45</b>Entra No podrás</span><span><b>1:15</b>Las tres voces</span></div></div>
-  <dl class="info" style="--c:var(--rojo)"><dt>Por qué</dt><dd>Las dos hablan de alguien que no puede olvidar: una en el bar, la otra en la balada.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
+    <div class="lab"><span><b>0:00</b>Piano lento</span><span><b>0:15</b>Tema A</span><span><b>0:45</b>Entra el tema B</span><span><b>1:15</b>Las tres voces</span></div></div>
+  <dl class="info" style="--c:var(--rojo)"><dt>Clave</dt><dd>Dos temas que <b>hablen de lo mismo</b> desde lugares distintos.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
 
-  <div class="tec"><span>Ojo</span><div>Las tonalidades se ajustan en el ensayo. Si un cruce no cierra, se cambia por otro par de la carta. Placa “¿Adivinás el mashup?”.</div></div>
+  <div class="tec"><span>Ojo</span><div>Las tonalidades se ajustan en el ensayo. Si un cruce no cierra, se cambia por otro par. Placa “¿Adivinás el mashup?”.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>07 / 09</span></div>
 </section>
 
@@ -340,8 +346,8 @@
     <div class="hr">33:00<i>→</i>41:00<i>·</i>8 MIN<i>·</i>FICHA 09</div>
     <p>Se lee una dedicatoria del chat o de los mensajes: a quién va y por qué.</p>
   </div>
-  <div class="tira" style="--c:var(--oro)"><div class="meta"><span><b>Ficha 09</b> · 1994</span><span>Melódico</span></div><div class="t">La soledad</div><div class="a">Laura Pausini</div></div>
-  <dl class="info" style="--c:var(--oro)"><dt>Versión</dt><dd><b>Solo piano y una voz.</b></dd><dt>Dato</dt><dd>Versión en castellano de La solitudine, con la que ganó en Sanremo en 1993.</dd><dt>Si no</dt><dd>Si la dedicatoria pide otro tema, sale de la carta. Si no llega ninguna, se dedica a alguien de los tres.</dd></dl>
+  <div class="tira" style="--c:var(--oro)"><div class="meta"><span><b>Ficha 09</b> · Año ____</span><span>Melódico</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--oro)"><dt>Versión</dt><dd><b>Solo piano y una voz.</b></dd><dt>Si no</dt><dd>Si la dedicatoria pide otro tema, sale de la carta. Si no llega ninguna, se dedica a alguien de los tres.</dd></dl>
 
   <div class="bloque" style="--c:var(--rojo);margin-top:3mm">
     <span class="cod">B3</span>
@@ -350,8 +356,8 @@
     <div class="hr">41:00<i>→</i>45:00<i>·</i>4 MIN<i>·</i>FICHA 10</div>
   </div>
   <div class="guion" style="--c:var(--rojo)"><div class="linea-g">Saludos, gracias y la promesa de otra década… hasta que uno de los tres dice: <b>“Una más y nos vamos.”</b></div></div>
-  <div class="tira" style="--c:var(--rojo)"><div class="meta"><span><b>Ficha 10</b> · 1994</span><span>Rock latino</span></div><div class="t">Lamento boliviano</div><div class="a">Enanitos Verdes</div></div>
-  <dl class="info" style="--c:var(--rojo)"><dt>Versión</dt><dd><b>Las tres voces;</b> el chat canta “borracho y loco”, la frase que quedó colgada en el medley.</dd><dt>Frase</dt><dd class="linea"></dd></dl>
+  <div class="tira" style="--c:var(--rojo)"><div class="meta"><span><b>Ficha 10</b> · El cierre</span><span>Para cantar todos</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--rojo)"><dt>Clave</dt><dd>Un tema con <b>estribillo que el chat cante entero</b>. Es el que queda colgado al final del medley.</dd><dt>Frase</dt><dd class="linea"></dd></dl>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>08 / 09</span></div>
 </section>
 
@@ -359,22 +365,21 @@
 <section class="hoja">
   <div class="cab"><img src="img/nexo.png" alt=""><span>Anexos</span></div>
   <div class="h1" style="font-size:18pt">Carta de reserva</div>
-  <p class="bajada">Para la ficha 06 y para cambiar cualquier tema que no cierre.</p>
+  <p class="bajada">Para la ficha 06 y para cambiar cualquier tema que no cierre. Dos por género, ya ensayados.</p>
   <div class="carta">
-    <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span>1994</span><span>Rock</span></div><div class="t">Mariposa Tecknicolor</div><div class="a">Fito Páez</div></div>
-    <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span>1993</span><span>Rock</span></div><div class="t">Sin documentos</div><div class="a">Los Rodríguez</div></div>
-    <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span>1996</span><span>Rock</span></div><div class="t">La flaca</div><div class="a">Jarabe de Palo</div></div>
-    <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span>1998</span><span>Pop</span></div><div class="t">Ciega, sordomuda</div><div class="a">Shakira</div></div>
-    <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span>1995</span><span>Pop</span></div><div class="t">Experiencia religiosa</div><div class="a">Enrique Iglesias</div></div>
-    <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span>1998</span><span>Melódico</span></div><div class="t">Dejaría todo</div><div class="a">Chayanne</div></div>
+    <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span>R1</span><span>Rock</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span>R2</span><span>Rock</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span>P1</span><span>Pop</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span>P2</span><span>Pop</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span>M1</span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span>M2</span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
   </div>
-  <p class="bajada" style="margin-top:-1.4mm">+ las dos opciones que pierdan la encuesta, ya ensayadas.</p>
+  <p class="bajada" style="margin-top:-1.4mm">+ las dos opciones que pierdan la encuesta.</p>
   <div class="h1" style="font-size:18pt;margin-top:4mm">Antes del sábado</div>
   <ul class="chk">
+    <li><span><b>Elegir los temas</b> de cada ficha, la encuesta y la carta.</span></li>
     <li><span><b>Roles:</b> quién toca el piano, quién canta cada ficha y quién dice la frase final.</span></li>
-    <li><span><b>Tonalidades</b> de cada ficha, sobre todo los mashups.</span></li>
-    <li><span><b>Cronometrar</b> cada ficha: ninguna pasa de 1:30.</span></li>
-    <li><span><b>Ensayar</b> las tres de la encuesta y la carta.</span></li>
+    <li><span><b>Tonalidades</b> y <b>cronómetro:</b> ninguna ficha pasa de 1:30.</span></li>
     <li><span><b>Horario y salida:</b> si se graba, encuesta, pedidos y dedicatoria van con mensajes preparados.</span></li>
     <li><span><b>Gráfica y clips:</b> zócalos por ficha, placas, y marcar el inicio de cada ficha para los reels.</span></li>
   </ul>
