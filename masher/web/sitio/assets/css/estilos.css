@@ -648,3 +648,12 @@ body { background: #fff; }
 .adm-tabla th { background: var(--gris); font-family: var(--titulos); font-weight: 700; position: sticky; top: 0; }
 .adm-tabla .num { text-align: right; font-variant-numeric: tabular-nums; }
 .riel-bajada { margin: -6px 0 14px; max-width: 720px; }
+/* Empresas: recepción de presupuestos */
+.canales { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+@media (min-width: 768px) { .canales { grid-template-columns: repeat(4, 1fr); } }
+.canales li { background: var(--gris); border-top: 4px solid var(--azul); border-radius: 0 0 14px 14px; padding: 18px; }
+.canales b { font-family: var(--titulos); font-size: 20px; display: block; margin-bottom: 6px; }
+.canales span { color: var(--texto-2); }
+@media (min-width: 768px) { .pasos.pasos-4 { grid-template-columns: repeat(4, 1fr); } }
+html { scroll-behavior: smooth; }
+#pedir-presupuesto { scroll-margin-top: 140px; }

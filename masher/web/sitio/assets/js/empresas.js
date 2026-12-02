@@ -16,10 +16,10 @@
     });
     if (primero) { primero.focus(); return; }
     const d = Object.fromEntries(new FormData(f));
-    const t = ['Hola Masherr, quiero pedir una cotización para empresa:', '',
+    const t = ['Hola Masherr, quiero pedir un presupuesto para empresa:', '',
       `Nombre: ${d.nombre}`, d.empresa && `Empresa: ${d.empresa}`, d.cuit && `CUIT: ${d.cuit}`, d.email && `Email: ${d.email}`, '',
       `Tarea a resolver: ${d.tarea}`, '', 'Productos y cantidades:', d.productos, '',
-      d.plazo && `Plazo: ${d.plazo}`, `Entrega: ${d.entrega}`].filter(x => x !== undefined && x !== '').join('\n');
+      d.plazo && `Plazo: ${d.plazo}`, `Entrega: ${d.entrega}`, d.destino && `Lugar de entrega: ${d.destino}`].filter(x => x !== undefined && x !== '').join('\n');
     window.open(window.M.wa(t), '_blank', 'noopener');
   });
 })();

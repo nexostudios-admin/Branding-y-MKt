@@ -671,10 +671,39 @@ pagina('carrito/index.html', 'Carrito · Masherr', 'Revisá tu pedido y envialo 
 empresas = f"""
 <section class="hero oscuro" style="padding-bottom:56px" aria-labelledby="t-emp">
   <div class="rayas" aria-hidden="true"></div>
-  <div class="contenedor"><p class="rotulo">Empresas, industria y obra</p><h1 id="t-emp" style="font-size:clamp(36px,7vw,64px)">Contanos qué tenés que resolver.</h1>
-    <p class="bajada">Completá el pedido y te respondemos por WhatsApp con disponibilidad y cotización. Cada cotización se confirma según stock y condiciones vigentes.</p></div>
+  <div class="contenedor"><p class="rotulo">Empresas, industria y sector público</p><h1 id="t-emp" style="font-size:clamp(36px,7vw,64px)">Presupuestos para empresas, con envío a toda la Argentina.</h1>
+    <p class="bajada">Recibimos tu lista de productos, tu planilla o el pliego de la compra y te enviamos un presupuesto con disponibilidad, marcas y plazo de entrega.</p>
+    <p style="margin-top:20px"><a class="boton claro" href="#pedir-presupuesto">Pedir presupuesto</a></p></div>
 </section>
-<section class="seccion"><div class="contenedor" style="max-width:860px">
+<section class="seccion" aria-labelledby="t-recep"><div class="contenedor">
+  <p class="rotulo">Recepción de presupuestos</p>
+  <h2 class="titulo-seccion" id="t-recep">Mandanos el pedido como lo tengas.</h2>
+  <p class="bajada" style="max-width:760px">No hace falta que cargues producto por producto: tomamos tu pedido en el formato que use tu empresa y lo convertimos en un presupuesto.</p>
+  <ul class="canales">
+    <li><b>Formulario</b><span>Completá el formulario de esta página con los productos y las cantidades.</span></li>
+    <li><b>Planilla o lista</b><span>Excel, PDF o una foto de la lista escrita: la mandás por WhatsApp y la pasamos nosotros.</span></li>
+    <li><b>Pliego o solicitud</b><span>Para organismos públicos: pliegos de licitación, compras directas y solicitudes de cotización.</span></li>
+    <li><b>Códigos y marcas</b><span>Si tenés códigos de fabricante o marcas definidas, cotizamos exacto. Si no, proponemos alternativas equivalentes.</span></li>
+  </ul>
+</div></section>
+<section class="seccion suave" aria-labelledby="t-proc"><div class="contenedor">
+  <p class="rotulo">Cómo trabajamos</p><h2 class="titulo-seccion" id="t-proc">Del pedido a la entrega.</h2>
+  <ol class="pasos pasos-4">
+    <li><b>Recibimos</b><p>Tu lista, planilla o pliego, con cantidades, plazo y lugar de entrega.</p></li>
+    <li><b>Presupuestamos</b><p>Disponibilidad, marcas, alternativas equivalentes y plazo, con los datos de facturación de tu empresa.</p></li>
+    <li><b>Confirmás</b><p>Aprobás el presupuesto, acordamos la forma de pago y emitimos la factura.</p></li>
+    <li><b>Despachamos</b><p>Retiro en Villa Lynch o envío a tu planta, obra u organismo en cualquier provincia.</p></li>
+  </ol>
+</div></section>
+<section class="seccion azul banda" aria-labelledby="t-pais"><div class="rayas" aria-hidden="true"></div><div class="contenedor">
+  <div><p class="rotulo">Envíos</p><h2 class="titulo-seccion" id="t-pais">Llegamos a toda la Argentina.</h2>
+  <p class="bajada">Despachamos a todas las provincias por transporte o expreso, o con la logística de tu empresa. El medio y el costo del envío se coordinan en cada presupuesto. En San Martín y alrededores también podés retirar en el local.</p>
+  <p class="bajada" style="margin-top:8px">Somos proveedores del Estado nacional y provincial.</p></div>
+  <a class="boton claro" href="#pedir-presupuesto">Pedir presupuesto</a>
+</div></section>
+<section class="seccion" id="pedir-presupuesto" aria-labelledby="t-form"><div class="contenedor" style="max-width:860px">
+  <p class="rotulo">Pedido de presupuesto</p><h2 class="titulo-seccion" id="t-form">Completá tu pedido.</h2>
+  <p class="bajada" style="margin-bottom:20px">Te respondemos por WhatsApp con el presupuesto. Cada presupuesto se confirma según stock y condiciones vigentes.</p>
   <form id="form-empresas" class="form-grid dos" novalidate>
     <div class="campo"><label for="emp-nombre">Nombre y apellido *</label><input id="emp-nombre" name="nombre" autocomplete="name" required></div>
     <div class="campo"><label for="emp-empresa">Empresa</label><input id="emp-empresa" name="empresa" autocomplete="organization"></div>
@@ -683,12 +712,13 @@ empresas = f"""
     <div class="campo entero"><label for="emp-tarea">¿Qué tarea o trabajo tienen que resolver? *</label><textarea id="emp-tarea" name="tarea" required aria-describedby="emp-tarea-ayuda"></textarea><span class="ayuda" id="emp-tarea-ayuda">Ej.: mantenimiento de planta, corte de perfiles, obra en seco.</span></div>
     <div class="campo entero"><label for="emp-productos">Productos y cantidades *</label><textarea id="emp-productos" name="productos" required aria-describedby="emp-prod-ayuda"></textarea><span class="ayuda" id="emp-prod-ayuda">Uno por línea. Ej.: 20 discos de corte 115 mm.</span></div>
     <div class="campo"><label for="emp-plazo">¿Para cuándo lo necesitás?</label><input id="emp-plazo" name="plazo" placeholder="Ej.: esta semana"></div>
-    <div class="campo"><label for="emp-entrega">Entrega</label><select id="emp-entrega" name="entrega"><option>Retiro en el local</option><option>Envío (a coordinar)</option></select></div>
+    <div class="campo"><label for="emp-entrega">Entrega</label><select id="emp-entrega" name="entrega"><option>Retiro en el local</option><option>Envío en San Martín y alrededores</option><option>Envío al interior del país</option></select></div>
+    <div class="campo entero"><label for="emp-destino">Lugar de entrega (localidad y provincia)</label><input id="emp-destino" name="destino" placeholder="Ej.: Rafaela, Santa Fe"></div>
     <div class="entero"><button class="boton wa" type="submit">{ic('whatsapp')}Enviar consulta por WhatsApp</button>
       <p class="ayuda" style="margin-top:10px">Se abre WhatsApp con tu consulta armada. No guardamos estos datos en la web.</p></div>
   </form>
 </div></section>"""
-pagina('empresas/index.html', 'Empresas · Masherr', 'Cotizaciones para empresas, industria y obra. Contanos la tarea, los productos y el plazo.', empresas, actual='empresas/', scripts=['empresas.js'])
+pagina('empresas/index.html', 'Presupuestos para empresas con envío a toda la Argentina · Masherr', 'Recepción de presupuestos para empresas, industria y organismos públicos. Mandanos tu lista o pliego: cotizamos y despachamos a todo el país.', empresas, actual='empresas/', scripts=['empresas.js'])
 
 # ---------------------------------------------------------------- Nosotros
 nosotros = f"""
