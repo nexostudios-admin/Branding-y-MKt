@@ -28,7 +28,13 @@
 
   /* Marco */
   .cab { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3mm; border-bottom: .6pt solid var(--tinta); }
-  .cab img { width: 15mm; display: block; }
+  .logo { display: inline-flex; flex-direction: column; width: 15mm; color: var(--tinta); }
+  .logo img { width: 100%; display: block; }
+  .logo .st { display: flex; align-items: center; gap: .9mm; margin-top: .55mm; }
+  .logo .st i { flex: 1; height: .45pt; background: currentColor; }
+  .logo .st b { font-size: 3.3pt; font-weight: 700; letter-spacing: .5em; margin-right: -.5em; text-transform: uppercase; line-height: 1; }
+  .logo.bl { color: #fff; }
+  .portada .marca .logo .st b { font-size: 4.2pt; }
   .cab span { font-size: 6.2pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
   .cab span em { font-style: normal; color: var(--rojo); }
   .folio { position: absolute; left: 7.5mm; right: 7.5mm; bottom: 6mm; display: flex; justify-content: space-between; font-size: 6pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
@@ -88,8 +94,9 @@
   /* PORTADA */
   .portada { padding: 0; }
   .portada .foto { position: absolute; left: 0; right: 0; top: 0; height: 114mm; background: #0b0c12 url(img/rockola.jpg) center 22% / cover no-repeat; }
-  .portada .marca { position: absolute; left: 7.5mm; top: 7mm; z-index: 2; background: var(--papel); padding: 2mm 2.6mm; }
-  .portada .marca img { width: 15mm; display: block; }
+  .portada .marca { position: absolute; left: 7.5mm; top: 7.5mm; z-index: 2; }
+  .portada .marca .logo { width: 19mm; }
+  .portada .foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,0) 22%); }
   .portada .tag { position: absolute; right: 7.5mm; top: 8.6mm; z-index: 2; font-size: 6pt; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
   .portada .txt { position: absolute; left: 7.5mm; right: 7.5mm; top: 121mm; }
   .portada .k { font-size: 6.4pt; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo); }
@@ -148,7 +155,7 @@
 <!-- 01 · PORTADA -->
 <section class="hoja portada">
   <div class="foto"></div>
-  <div class="marca"><img src="img/nexo.png" alt="Nexo Studios"></div>
+  <div class="marca"><span class="logo bl"><img src="img/nexo-blanco.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span></div>
   <div class="tag">Escaleta · Piloto 01</div>
   <div class="txt">
     <div class="k">Una más y nos vamos</div>
@@ -170,7 +177,7 @@
 
 <!-- 02 · LA LISTA -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>La <em>lista</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>La <em>lista</em></span></div>
   <div class="h1">Diez fichas,<br>de los 90<br>al <span>2000</span>.</div>
   <p class="lead">El orden de la noche. Los temas se eligen en el ensayo.</p>
   <div class="lado"><b>Lado A</b><span class="rot">00:00 — 24:00</span></div>
@@ -190,7 +197,7 @@
 
 <!-- 03 · EL DISCO -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Mapa de <em>la noche</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Mapa de <em>la noche</em></span></div>
   <div class="h1">Un disco,<br>dos <span>lados</span>.</div>
   <svg viewBox="0 0 200 200" class="vinilo" aria-hidden="true">
 <defs><radialGradient id="d" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1d1d20"/><stop offset="1" stop-color="#0a0a0b"/></radialGradient>
@@ -216,7 +223,7 @@
 
 <!-- 04 · A1 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A · <em>Apertura</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Apertura</em></span></div>
   <div class="ap"><div class="cod">A<span>1</span></div><div class="min"><b>5′</b><span>Ficha 01</span></div></div>
   <h2>Prendé la rockola</h2>
   <div class="hr"><span>00:00 — 05:00</span><span>Medley y presentación</span></div>
@@ -239,7 +246,7 @@
 
 <!-- 05 · A2 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A · <em>Bloque central</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Bloque central</em></span></div>
   <div class="ap"><div class="cod">A<span>2</span></div><div class="min"><b>10′</b><span>Fichas 02–04</span></div></div>
   <h2>Viaje por los 90</h2>
   <div class="hr"><span>05:00 — 15:00</span><span>Un género por ficha</span></div>
@@ -262,7 +269,7 @@
 
 <!-- 06 · A3 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A · <em>Interacción</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Interacción</em></span></div>
   <div class="ap"><div class="cod">A<span>3</span></div><div class="min"><b>9′</b><span>Fichas 05–06</span></div></div>
   <h2>La ficha del chat</h2>
   <div class="hr"><span>15:00 — 24:00</span><span>Encuesta y pedido</span></div>
@@ -284,7 +291,7 @@
 
 <!-- 07 · B1 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado B · <em>Mashup</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Mashup</em></span></div>
   <div class="ap"><div class="cod">B<span>1</span></div><div class="min"><b>9′</b><span>Fichas 07–08</span></div></div>
   <h2>Mashup imposible</h2>
   <div class="hr"><span>24:00 — 33:00</span><span>El chat adivina</span></div>
@@ -303,7 +310,7 @@
 
 <!-- 08 · B2 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado B · <em>Dedicatoria</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Dedicatoria</em></span></div>
   <div class="ap"><div class="cod">B<span>2</span></div><div class="min"><b>8′</b><span>Ficha 09</span></div></div>
   <h2>Para vos, con drama</h2>
   <div class="hr"><span>33:00 — 41:00</span><span>Cortina de novela</span></div>
@@ -321,7 +328,7 @@
 
 <!-- 09 · B3 -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado B · <em>Cierre</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Cierre</em></span></div>
   <div class="ap"><div class="cod">B<span>3</span></div><div class="min"><b>4′</b><span>Ficha 10</span></div></div>
   <h2>Una más y nos vamos</h2>
   <div class="hr"><span>41:00 — 45:00</span><span>Para cantar todos</span></div>
@@ -337,7 +344,7 @@
 
 <!-- 10 · ANEXOS -->
 <section class="hoja">
-  <div class="cab"><img src="img/nexo.png" alt=""><span><em>Anexos</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span><em>Anexos</em></span></div>
   <div class="h1" style="font-size:21pt;margin-top:7mm">Carta de reserva</div>
   <p class="lead" style="margin-bottom:1mm">Dos por género, ensayados, más las que pierdan la encuesta.</p>
   <div class="carta">
