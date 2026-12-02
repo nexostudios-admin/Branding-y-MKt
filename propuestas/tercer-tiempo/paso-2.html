@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tercer Tiempo · Paso 2</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Tercer Tiempo · Paso 2: kit de bienvenida para la marca que eligió plan.
+     Mismo sistema que la propuesta: negro, verde de acento, Anton + Plex Mono + Inter, 9:16. */
+  @page { size: 1080px 1920px; margin: 0; }
+  :root { --verde: #3ff02a; --negro: #0a0b0a; --blanco: #f3f3ee; --gris: #8d8f86; --linea: #3a3c37;
+          --anton: "Anton", sans-serif; --mono: "Plex Mono", monospace; --inter: "Inter", sans-serif; --m: 72px; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--inter); background: var(--negro); color: var(--blanco); }
+  .pag { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; background: var(--negro); }
+  .pag:last-child { break-after: auto; }
+  .pag::before { content: ""; position: absolute; inset: 0; background: url(img/grano.png); opacity: .55; mix-blend-mode: overlay; pointer-events: none; z-index: 50; }
+  .cab { position: absolute; left: var(--m); right: var(--m); top: 56px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 19px; text-transform: uppercase; letter-spacing: .04em; z-index: 5; }
+  .cab span:nth-child(2) { opacity: .55; }
+  .pie { position: absolute; left: var(--m); right: var(--m); bottom: 48px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 17px; text-transform: uppercase; opacity: .7; }
+  .grito { font-family: var(--anton); font-weight: 400; text-transform: uppercase; line-height: .88; }
+  .kick { font-family: var(--mono); font-size: 22px; text-transform: uppercase; color: var(--verde); }
+  .hueco { color: transparent; -webkit-text-stroke: 2.5px var(--blanco); }
+  em { font-style: normal; color: var(--verde); }
+
+  /* 01 · PORTADA */
+  .p1 .dos { position: absolute; right: -60px; top: 120px; font-family: var(--anton); font-size: 1500px; line-height: .8; color: transparent; -webkit-text-stroke: 3px rgba(63,240,42,.5); }
+  .p1 .logo { position: absolute; left: var(--m); top: 170px; width: 380px; }
+  .p1 .kick { position: absolute; left: var(--m); top: 900px; }
+  .p1 .t { position: absolute; left: var(--m); top: 950px; font-size: 190px; }
+  .p1 .bajada { position: absolute; left: var(--m); width: 640px; top: 1420px; font-size: 30px; line-height: 1.4; color: #c9cbc2; }
+  .p1 .sello { position: absolute; right: 90px; top: 1430px; width: 250px; height: 250px; border: 4px solid var(--verde); border-radius: 50%; transform: rotate(10deg); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--anton); font-size: 36px; line-height: 1; text-transform: uppercase; color: var(--verde); }
+  .p1 .sello::before { content: ""; position: absolute; inset: 9px; border: 2px solid var(--verde); border-radius: 50%; }
+
+  /* 02 · ELEGISTE — dos camisetas */
+  .p2 .t { position: absolute; left: var(--m); top: 150px; font-size: 170px; }
+  .p2 .sub { position: absolute; left: var(--m); top: 470px; width: 760px; font-size: 28px; line-height: 1.42; color: #c9cbc2; }
+  .plan { position: absolute; top: 640px; width: 450px; }
+  .plan.a { left: var(--m); } .plan.b { right: var(--m); }
+  .plan svg { display: block; width: 450px; height: 400px; }
+  .plan .num { position: absolute; left: 0; right: 0; top: 120px; text-align: center; font-family: var(--anton); font-size: 170px; line-height: 1; color: var(--negro); }
+  .plan .dorso { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-family: var(--anton); font-size: 34px; text-transform: uppercase; color: var(--negro); }
+  .plan.a .num, .plan.a .dorso { color: var(--blanco); }
+  .plan h3 { font-family: var(--anton); font-weight: 400; font-size: 64px; text-transform: uppercase; line-height: .95; margin-top: 22px; }
+  .plan .precio { font-family: var(--mono); font-size: 22px; text-transform: uppercase; color: var(--verde); margin: 10px 0 18px; }
+  .plan ul { list-style: none; border-top: 2px solid var(--linea); }
+  .plan li { font-size: 21px; line-height: 1.3; padding: 11px 0; border-bottom: 1px solid var(--linea); color: #d4d6cd; }
+  .plan li b { color: var(--blanco); font-weight: 600; }
+
+  /* 03 · PRIMEROS 15 DÍAS — línea de tiempo */
+  .p3 .t { position: absolute; left: var(--m); top: 150px; font-size: 150px; }
+  .p3 .sub { position: absolute; left: var(--m); top: 470px; width: 760px; font-size: 28px; line-height: 1.42; color: #c9cbc2; }
+  .p3 .linea { position: absolute; left: 190px; top: 640px; bottom: 170px; width: 3px; background: var(--linea); }
+  .p3 .paso { position: absolute; left: var(--m); right: var(--m); display: grid; grid-template-columns: 118px 50px 1fr; align-items: start; }
+  .p3 .paso .dia { font-family: var(--mono); font-size: 20px; text-transform: uppercase; color: var(--gris); padding-top: 14px; }
+  .p3 .paso .dot { width: 28px; height: 28px; margin: 12px 0 0 6px; border-radius: 50%; background: var(--negro); border: 3px solid var(--verde); position: relative; z-index: 2; }
+  .p3 .paso.on .dot { background: var(--verde); }
+  .p3 .paso b { font-family: var(--anton); font-weight: 400; font-size: 54px; text-transform: uppercase; line-height: 1; display: block; }
+  .p3 .paso p { font-size: 22px; line-height: 1.4; color: #c9cbc2; margin-top: 6px; max-width: 700px; }
+  .p3 .paso .tag { display: inline-block; font-family: var(--mono); font-size: 16px; text-transform: uppercase; background: var(--verde); color: var(--negro); padding: 3px 10px; margin-top: 10px; }
+
+  /* 04 · QUÉ NECESITAMOS — checklist estilo planilla */
+  .p4 .t { position: absolute; left: var(--m); top: 150px; font-size: 150px; }
+  .p4 .sub { position: absolute; left: var(--m); top: 470px; width: 780px; font-size: 28px; line-height: 1.42; color: #c9cbc2; }
+  .p4 .lista { position: absolute; left: var(--m); right: var(--m); top: 640px; border-top: 3px solid var(--blanco); }
+  .p4 .it { display: grid; grid-template-columns: 70px 1fr 220px; align-items: center; padding: 26px 0; border-bottom: 1.5px solid var(--linea); }
+  .p4 .box { width: 40px; height: 40px; border: 3px solid var(--verde); }
+  .p4 .it b { font-family: var(--anton); font-weight: 400; font-size: 40px; text-transform: uppercase; line-height: 1; display: block; }
+  .p4 .it span { font-size: 20px; color: var(--gris); display: block; margin-top: 4px; }
+  .p4 .it i { font-style: normal; font-family: var(--mono); font-size: 16px; text-transform: uppercase; text-align: right; color: var(--verde); }
+  .p4 .nota { position: absolute; left: var(--m); right: var(--m); bottom: 130px; font-family: var(--mono); font-size: 20px; line-height: 1.55; text-transform: uppercase; color: var(--verde); }
+
+  /* 05 · LA MESA VISITANTE — la planilla del partido */
+  .p5 .t { position: absolute; left: var(--m); top: 150px; font-size: 168px; }
+  .p5 .sub { position: absolute; left: var(--m); top: 650px; width: 800px; font-size: 28px; line-height: 1.42; color: #c9cbc2; }
+  .p5 .planilla { position: absolute; left: var(--m); right: var(--m); top: 820px; border: 3px solid var(--blanco); }
+  .p5 .planilla .h { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 3px solid var(--blanco); }
+  .p5 .planilla .h div { padding: 18px 22px; font-family: var(--mono); font-size: 18px; text-transform: uppercase; }
+  .p5 .planilla .h div + div { border-left: 3px solid var(--blanco); }
+  .p5 .planilla .h b { display: block; font-family: var(--anton); font-weight: 400; font-size: 44px; margin-top: 4px; }
+  .p5 .fila { display: grid; grid-template-columns: 150px 1fr; border-bottom: 1.5px solid var(--linea); }
+  .p5 .fila:last-child { border-bottom: 0; }
+  .p5 .fila .min { font-family: var(--anton); font-size: 48px; color: var(--verde); padding: 18px 22px; border-right: 1.5px solid var(--linea); }
+  .p5 .fila div { padding: 18px 22px; }
+  .p5 .fila b { font-family: var(--anton); font-weight: 400; font-size: 38px; text-transform: uppercase; display: block; line-height: 1; }
+  .p5 .fila span { font-size: 21px; color: #c9cbc2; display: block; margin-top: 6px; line-height: 1.35; }
+
+  /* 06 · REGLAS DE LA CASA */
+  .p6 .t { position: absolute; left: var(--m); top: 150px; font-size: 168px; }
+  .p6 .reglas { position: absolute; left: var(--m); right: var(--m); top: 560px; }
+  .p6 .r { display: grid; grid-template-columns: 170px 1fr; padding: 40px 0; border-top: 2px solid var(--linea); }
+  .p6 .r .n { font-family: var(--anton); font-size: 110px; line-height: .8; color: transparent; -webkit-text-stroke: 2px var(--verde); }
+  .p6 .r b { font-family: var(--anton); font-weight: 400; font-size: 50px; text-transform: uppercase; line-height: 1; display: block; }
+  .p6 .r span { font-size: 23px; line-height: 1.42; color: #c9cbc2; display: block; margin-top: 8px; }
+
+  /* 07 · CIERRE */
+  .p7 .q { position: absolute; left: var(--m); right: var(--m); top: 200px; font-size: 220px; }
+  .p7 .firma { position: absolute; left: var(--m); right: var(--m); top: 1080px; border-top: 3px solid var(--blanco); display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding-top: 24px; }
+  .p7 .firma h4 { font-family: var(--mono); font-weight: 600; font-size: 20px; text-transform: uppercase; color: var(--verde); margin-bottom: 10px; }
+  .p7 .firma p { font-family: var(--mono); font-size: 22px; line-height: 1.7; text-transform: uppercase; }
+  .p7 .logo { position: absolute; right: var(--m); bottom: 150px; width: 380px; }
+  .p7 .nexo { position: absolute; left: var(--m); bottom: 165px; height: 46px; }
+</style>
+</head>
+<body>
+
+<!-- 01 · PORTADA -->
+<section class="pag p1">
+  <div class="dos">2</div>
+  <div class="cab"><span>Tercer Tiempo</span><span>Paso 2 · Bienvenida</span><span>01</span></div>
+  <img class="logo" src="img/tt-logo.png" alt="Tercer Tiempo">
+  <p class="kick">Paso 2 — Ya elegiste</p>
+  <h1 class="grito t">Ya estás<br>en la <em>mesa.</em></h1>
+  <p class="bajada">Esta es la guía para arrancar: qué elegiste, qué pasa en los próximos 15 días y qué necesitamos de tu lado para salir al aire.</p>
+  <div class="sello">Bienvenido<br>al equipo</div>
+  <div class="pie"><span>Temporada 26/27</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 02 · TU PLAN -->
+<section class="pag p2">
+  <div class="cab"><span>Tercer Tiempo</span><span>Tu plan</span><span>02</span></div>
+  <h2 class="grito t">Tu<br><span class="hueco">camiseta</span></h2>
+  <p class="sub">Dos formas de jugar con nosotros. Las dos salen todas las semanas y traen un reporte cada mes.</p>
+
+  <div class="plan a">
+    <svg viewBox="0 0 450 400"><path d="M150 20 L95 40 L10 110 L60 185 L105 150 L105 390 L345 390 L345 150 L390 185 L440 110 L355 40 L300 20 Q225 70 150 20 Z" fill="none" stroke="#f3f3ee" stroke-width="4"/></svg>
+    <div class="dorso">La Ronda</div><div class="num">15</div>
+    <h3>La Ronda</h3>
+    <p class="precio">$150.000 por mes · 4 noches</p>
+    <ul>
+      <li><b>Tu marca paga la ronda</b> cada noche: logo en apertura y mosca fija</li>
+      <li><b>2 pases en vivo</b> por noche, con las palabras de la mesa</li>
+      <li><b>1 zócalo</b> con tu @ o dirección por noche</li>
+      <li><b>2 clips</b> al mes con mención</li>
+      <li>Código de descuento y <b>reporte mensual</b></li>
+    </ul>
+  </div>
+
+  <div class="plan b">
+    <svg viewBox="0 0 450 400"><path d="M150 20 L95 40 L10 110 L60 185 L105 150 L105 390 L345 390 L345 150 L390 185 L440 110 L355 40 L300 20 Q225 70 150 20 Z" fill="#3ff02a"/></svg>
+    <div class="dorso">Visitante</div><div class="num">30</div>
+    <h3>La Mesa<br>Visitante</h3>
+    <p class="precio">$300.000 por mes · 4 noches</p>
+    <ul>
+      <li><b>Todo lo de La Ronda</b>, con 3 pases y 2 zócalos por noche</li>
+      <li><b>La mesa juega de visitante</b>: 1 jornada al mes en tu local</li>
+      <li><b>3 reels</b> editados para tus redes</li>
+      <li><b>Un momento propio</b> con tu nombre en cada noche</li>
+      <li><b>Exclusividad</b> de rubro y 4 clips al mes</li>
+    </ul>
+  </div>
+  <div class="pie"><span>El número de la camiseta es el precio, en miles</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 03 · LOS PRIMEROS 15 DÍAS -->
+<section class="pag p3">
+  <div class="cab"><span>Tercer Tiempo</span><span>Cómo arrancamos</span><span>03</span></div>
+  <h2 class="grito t">De la firma<br><em>al aire.</em></h2>
+  <p class="sub">Desde que confirmás hasta tu primera noche en la mesa pasan unos 15 días. Así se juega cada etapa.</p>
+  <div class="linea"></div>
+  <div class="paso on" style="top:650px"><span class="dia">Día 0</span><span class="dot"></span><div><b>Confirmás y pagás</b><p>Firmamos el acuerdo y abonás el primer mes. Te asignamos una persona de contacto en Nexo.</p></div></div>
+  <div class="paso" style="top:850px"><span class="dia">Día 1–3</span><span class="dot"></span><div><b>Nos pasás tu material</b><p>Logo, colores, redes, código de descuento y producto para la mesa. La lista está en la página siguiente.</p></div></div>
+  <div class="paso" style="top:1050px"><span class="dia">Día 4–7</span><span class="dot"></span><div><b>Armamos tus piezas</b><p>Placa de apertura, mosca, zócalos y la guía de los pases. Te las mandamos para aprobar.</p></div></div>
+  <div class="paso" style="top:1250px"><span class="dia">Día 8–12</span><span class="dot"></span><div><b>Grabamos en tu local</b><p>Coordinamos la fecha y la mesa sale de visitante a tu comercio.</p><span class="tag">Solo La Mesa Visitante</span></div></div>
+  <div class="paso on" style="top:1490px"><span class="dia">Día 15</span><span class="dot"></span><div><b>Tu primera noche</b><p>Salís al aire con la mesa. El reporte del mes te llega el día 5 del mes siguiente.</p></div></div>
+  <div class="pie"><span>Aprobás cada pieza antes de que salga</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 04 · QUÉ NECESITAMOS -->
+<section class="pag p4">
+  <div class="cab"><span>Tercer Tiempo</span><span>Tu material</span><span>04</span></div>
+  <h2 class="grito t">Lo que traés<br><span class="hueco">a la mesa</span></h2>
+  <p class="sub">Con esto armamos todo. Mandalo por WhatsApp o por mail, como te quede más cómodo.</p>
+  <div class="lista">
+    <div class="it"><span class="box"></span><div><b>Logo</b><span>PNG con fondo transparente o vector (SVG, AI, PDF)</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>Colores y tipografía</b><span>Si tenés manual de marca, mejor</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>Redes, dirección y WhatsApp</b><span>Lo que querés que diga tu zócalo</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>Código de descuento</b><span>Por ejemplo, TERCERTIEMPO10</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>3 cosas que hay que saber</b><span>De tu marca, para que la mesa hable con sus palabras</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>Producto o premio</b><span>Para la mesa y para los juegos de la noche</span></div><i>Los dos planes</i></div>
+    <div class="it"><span class="box"></span><div><b>Fecha y lugar</b><span>Dos opciones de día para grabar en tu local</span></div><i>Mesa Visitante</i></div>
+  </div>
+  <p class="nota">Lo que la mesa dice no se lee de un papel: le damos los datos y lo cuentan a su manera. Ahí está la gracia.</p>
+  <div class="pie"><span>Checklist · días 1 a 3</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 05 · LA MESA VISITANTE -->
+<section class="pag p5">
+  <div class="cab"><span>Tercer Tiempo</span><span>La Mesa Visitante</span><span>05</span></div>
+  <h2 class="grito t">La mesa<br>juega de<br><em>visitante.</em></h2>
+  <p class="sub">Una vez por mes, parte de la mesa va a tu local y hace su tercer tiempo ahí. Esta es la planilla del día.</p>
+  <div class="planilla">
+    <div class="h"><div>Local<b>Tu comercio</b></div><div>Visitante<b>Tercer Tiempo</b></div></div>
+    <div class="fila"><span class="min">0'</span><div><b>Llegamos</b><span>2 o 3 integrantes de la mesa y la cámara de Nexo.</span></div></div>
+    <div class="fila"><span class="min">20'</span><div><b>Armado</b><span>Elegimos el rincón, probamos luz y sonido. Tu local sigue abierto.</span></div></div>
+    <div class="fila"><span class="min">30'</span><div><b>Se juega</b><span>Hasta 2 horas con el formato que elegiste: después del partido, after office, la mesa prueba o el desafío con tus clientes.</span></div></div>
+    <div class="fila"><span class="min">+7</span><div><b>Días de edición</b><span>Te mandamos 3 reels para aprobar y la pieza de 3' que sale en el vivo.</span></div></div>
+  </div>
+  <div class="pie"><span>Se coordina con 10 días de anticipación</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 06 · REGLAS DE LA CASA -->
+<section class="pag p6">
+  <div class="cab"><span>Tercer Tiempo</span><span>Reglas de la casa</span><span>06</span></div>
+  <h2 class="grito t">Reglas<br>de la <em>casa.</em></h2>
+  <div class="reglas">
+    <div class="r"><span class="n">1</span><div><b>La mesa habla a su manera</b><span>Tu marca entra en la charla con el tono del programa. Nada de leer un aviso.</span></div></div>
+    <div class="r"><span class="n">2</span><div><b>Aprobás antes de que salga</b><span>Cada pieza gráfica y cada reel pasa por vos. Respondés en 48 horas.</span></div></div>
+    <div class="r"><span class="n">3</span><div><b>Lo pactado se cumple</b><span>Si una noche no hay programa, tus pases se reponen en la siguiente.</span></div></div>
+    <div class="r"><span class="n">4</span><div><b>Cambios con tiempo</b><span>Un cambio de texto o de promo, hasta 48 horas antes de la noche.</span></div></div>
+    <div class="r"><span class="n">5</span><div><b>Bullying con códigos</b><span>Hay chistes, pero siempre con respeto. Tu marca nunca queda expuesta.</span></div></div>
+  </div>
+  <div class="pie"><span>Así jugamos</span><span>Nexo Studios</span></div>
+</section>
+
+<!-- 07 · CIERRE -->
+<section class="pag p7">
+  <div class="cab"><span>Tercer Tiempo</span><span>Nos vemos</span><span>07</span></div>
+  <h2 class="grito q">Nos<br>vemos<br>en la<br><em>mesa.</em></h2>
+  <div class="firma">
+    <div><h4>Tu contacto</h4><p>WhatsApp +54 9 11 6745-1909<br>@nexo.studios.ar<br>nexostudios.com.ar</p></div>
+    <div><h4>El estudio</h4><p>Hipólito Yrigoyen 4716<br>San Martín, Bs. As.</p></div>
+  </div>
+  <img class="nexo" src="img/nexo-studios.png" alt="Nexo Studios">
+  <img class="logo" src="img/tt-logo.png" alt="Tercer Tiempo">
+</section>
+
+</body>
+</html>
