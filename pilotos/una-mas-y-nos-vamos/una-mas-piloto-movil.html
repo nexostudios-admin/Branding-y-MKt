@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una más y nos vamos · Escaleta piloto</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Página de celular, una columna. Identidad del programa: fondo noche, neón rojo y azul de la rockola. */
+  @page { size: 100mm 222mm; margin: 0; }
+  :root {
+    --bg: #07090f; --card: #10151f; --linea: #232b3a; --tx: #eef1f6; --tx2: #c3cad6; --mut: #8b95a6;
+    --rojo: #ff3b3b; --azul: #4f8cff; --oro: #e7b24a; --vio: #b04dff; --verde: #2fbf71; --pre: #8b95a6;
+    --sora: "Sora", "Inter", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --txt: "Inter", system-ui, sans-serif; --script: "Yellowtail", cursive;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--tx); }
+  body { font-family: var(--txt); font-size: 10pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 100mm; min-height: 222mm; padding: 6mm 5.5mm 7mm; break-after: page; position: relative;
+          background: radial-gradient(70mm 60mm at 0 0, rgba(79,140,255,.14), transparent 70%), radial-gradient(70mm 60mm at 100% 100%, rgba(255,59,59,.12), transparent 70%), var(--bg); }
+  .hoja:last-child { break-after: auto; }
+  @media screen { body { background: #000; } .hoja { margin: 0 auto 12px; } }
+  .keep { break-inside: avoid; }
+  .lbl { font-family: var(--cond); font-size: 8pt; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); font-weight: 700; }
+  .neon { font-family: var(--script); font-weight: 400; color: #ffd9d2;
+          text-shadow: 0 0 2px #fff, 0 0 6px var(--rojo), 0 0 14px var(--rojo), 0 0 28px rgba(255,59,59,.7); }
+
+  /* Portada */
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .top img { width: 70px; }
+  .top span { font-family: var(--cond); font-weight: 700; font-size: 8pt; letter-spacing: .14em; color: var(--azul); text-align: right; text-transform: uppercase; line-height: 1.25; }
+  .arte { margin: 4mm -5.5mm 0; height: 88mm; background: url(img/rockola.jpg) center 28% / cover no-repeat; position: relative; }
+  .arte::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--bg) 0, transparent 12%, transparent 70%, var(--bg) 100%); }
+  .eje { text-align: center; margin: -3mm 0 2mm; position: relative; z-index: 1; }
+  .eje .neon { font-size: 40pt; line-height: 1; }
+  .eje div { font-family: var(--cond); font-weight: 700; font-size: 9pt; letter-spacing: .2em; text-transform: uppercase; color: var(--tx2); margin-top: 1mm; }
+  .eje div b { color: var(--azul); }
+  .sub { font-size: 9.6pt; color: var(--tx2); margin: 0 0 3mm; }
+  .ficha { border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; background: var(--card); }
+  .ficha div { display: flex; justify-content: space-between; gap: 10px; padding: 5px 10px; border-bottom: 1px solid var(--linea); align-items: baseline; }
+  .ficha div:last-child { border-bottom: 0; }
+  .ficha b { font-family: var(--sora); font-weight: 600; text-align: right; font-size: 9.4pt; }
+  .ficha b.p { color: var(--oro); }
+
+  h2 { font-family: var(--sora); font-weight: 800; font-size: 15pt; line-height: 1.1; margin: 2mm 0 3mm; letter-spacing: -.01em; break-after: avoid; }
+  h2 small { display: block; font-family: var(--cond); font-weight: 700; font-size: 8pt; letter-spacing: .18em; text-transform: uppercase; color: var(--rojo); margin-bottom: 1mm; }
+  .cab { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3mm; }
+  .cab img { width: 54px; }
+  .cab span { font-family: var(--cond); font-weight: 700; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); }
+
+  /* Lista de la noche */
+  .lista { border: 2px solid var(--rojo); border-radius: 90px 90px 10px 10px; padding: 10mm 3mm 3mm; box-shadow: 0 0 0 3px rgba(79,140,255,.22), 0 0 18px rgba(255,59,59,.3); background: rgba(16,21,31,.7); }
+  .lista .tit { text-align: center; margin-bottom: 3mm; }
+  .lista .tit .neon { font-size: 24pt; line-height: 1; }
+  .sel { display: grid; grid-template-columns: 22px 1fr 34px; gap: 6px; align-items: center; padding: 4px 7px; margin-bottom: 3px;
+         background: linear-gradient(90deg, #fff6e3, #f1dfb8); color: #1b1408; border-radius: 5px; border-left: 4px solid var(--c); }
+  .sel .k { font-family: var(--sora); font-weight: 800; font-size: 9pt; color: var(--c); }
+  .sel b { font-family: var(--sora); font-weight: 700; font-size: 9pt; display: block; line-height: 1.15; }
+  .sel span { font-size: 7.6pt; color: #6a5a3a; display: block; line-height: 1.2; }
+  .sel .t { text-align: right; font-family: var(--cond); font-weight: 700; font-size: 8.5pt; color: #6a5a3a; }
+  .gen { display: flex; gap: 6px; justify-content: center; margin-top: 3mm; flex-wrap: wrap; }
+  .gen span { font-family: var(--cond); font-weight: 700; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; border-radius: 20px; padding: 2px 9px; border: 1px solid var(--linea); color: var(--tx2); }
+  .gen i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; vertical-align: 0; }
+  .nota { font-size: 8.8pt; color: var(--tx2); border-left: 3px solid var(--oro); padding-left: 8px; margin: 3mm 0 0; }
+
+  /* Bloques */
+  .bh { border-top: 4px solid var(--c); background: var(--card); border-radius: 8px 8px 0 0; padding: 7px 10px 8px; break-after: avoid; }
+  .bh .tag { display: inline-block; font-family: var(--sora); font-weight: 800; font-size: 7.5pt; color: #fff; background: var(--c); border-radius: 4px; padding: 1px 6px; margin-right: 6px; vertical-align: 2px; }
+  .bh .ti { font-family: var(--sora); font-weight: 800; font-size: 13pt; }
+  .bh .hr { font-family: var(--cond); font-weight: 700; font-size: 9.5pt; letter-spacing: .06em; margin-top: 3px; color: var(--tx2); }
+  .bh .hr em { font-style: normal; color: var(--mut); margin-left: 8px; }
+  .bh .ob { font-size: 9.2pt; margin-top: 4px; color: var(--tx2); }
+  .sec { padding: 6px 1px 1px; }
+  .sec ul { margin: 2px 0 0; padding-left: 15px; }
+  .sec li { margin: 2px 0; color: var(--tx2); font-size: 9.2pt; }
+  .q { border: 1px solid var(--linea); border-left: 3px solid var(--c); border-radius: 6px; padding: 5px 8px; margin: 4px 0; font-size: 9.4pt; break-inside: avoid; }
+  .tec { border-top: 1px solid var(--linea); margin-top: 6px; padding-top: 5px; font-size: 8.6pt; color: var(--tx2); }
+  .tec b { font-family: var(--cond); font-size: 8pt; letter-spacing: .14em; color: var(--mut); margin-right: 4px; }
+  .esp { margin-top: 5mm; }
+
+  /* Ficha de tema */
+  .tema { background: #fff6e3; color: #1b1408; border-radius: 8px; padding: 7px 9px 7px; margin: 5px 0; border-left: 5px solid var(--c); break-inside: avoid; }
+  .tema .h { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+  .tema .n { font-family: var(--sora); font-weight: 800; font-size: 8pt; color: var(--c); letter-spacing: .04em; }
+  .tema .g { font-family: var(--cond); font-weight: 700; font-size: 7.6pt; letter-spacing: .12em; text-transform: uppercase; color: #8a7650; }
+  .tema .s { font-family: var(--sora); font-weight: 700; font-size: 10.6pt; line-height: 1.15; margin: 2px 0 0; }
+  .tema .a { font-size: 8.6pt; color: #6a5a3a; }
+  .tema .x { font-family: var(--sora); font-weight: 800; color: var(--rojo); margin: 1px 0; font-size: 9pt; }
+  .tema .plan { display: grid; grid-template-columns: 15fr 30fr 30fr 15fr; gap: 2px; margin: 5px 0 4px; }
+  .tema .plan div { background: #f0e2c2; border-radius: 3px; padding: 2px 4px; font-size: 7pt; line-height: 1.2; }
+  .tema .plan div b { display: block; font-family: var(--cond); font-weight: 700; font-size: 7pt; letter-spacing: .08em; color: #8a7650; text-transform: uppercase; }
+  .tema .dato { font-size: 8.4pt; color: #3d3220; border-top: 1px dashed #d8c69f; padding-top: 3px; margin-top: 2px; }
+  .tema .dato b { font-family: var(--cond); letter-spacing: .1em; font-size: 7.6pt; color: #8a7650; margin-right: 3px; }
+  .tema .voz { font-size: 8.2pt; color: #6a5a3a; margin-top: 2px; }
+
+  /* Anexos */
+  .carta { border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; background: var(--card); display: grid; grid-template-columns: 1fr 1fr; }
+  .carta div:nth-child(odd) { border-right: 1px solid var(--linea); }
+  .carta div { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding: 5px 10px; border-bottom: 1px solid var(--linea); align-items: baseline; }
+  .carta div:last-child { border-bottom: 0; }
+  .carta b { font-weight: 600; font-size: 9.4pt; }
+  .carta span { color: var(--mut); font-size: 8.4pt; }
+  .carta em { font-style: normal; font-family: var(--cond); font-weight: 700; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; color: var(--c); }
+  .chk { border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; background: var(--card); }
+  .chk .c { display: grid; grid-template-columns: 18px 1fr; gap: 4px; padding: 5px 10px; border-top: 1px solid var(--linea); font-size: 9.2pt; break-inside: avoid; color: var(--tx2); }
+  .chk .c:first-child { border-top: 0; }
+  .chk .c i { width: 12px; height: 12px; border: 1.5px solid var(--mut); border-radius: 3px; display: inline-block; margin-top: 2px; }
+  .chk .c b { color: var(--tx); }
+  .final { text-align: center; margin-top: 3mm; }
+  .final .neon { font-size: 26pt; }
+  .foot { text-align: center; color: var(--mut); font-size: 7.6pt; margin-top: 3mm; font-family: var(--cond); letter-spacing: .12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<section class="hoja">
+  <div class="top"><img src="img/nexo.png" alt="Nexo Studios"><span>Escaleta de contenido<br>Programa piloto</span></div>
+  <div class="arte"></div>
+  <div class="eje"><span class="neon">Noche de los 90</span><div><b>Pop</b> · <b>Rock latino</b> · <b>Melódico</b></div></div>
+  <p class="sub">Primer piloto de la rockola en vivo. Diez fichas de la década del 90, todas al piano, ninguna de más de minuto y medio. Seba, Fede y Karito al frente.</p>
+  <div class="ficha">
+    <div><span class="lbl">Fecha</span><b>Sábado 5/12</b></div>
+    <div><span class="lbl">Horario</span><b class="p">A confirmar</b></div>
+    <div><span class="lbl">Duración</span><b>45 min · 10 fichas</b></div>
+    <div><span class="lbl">Lugar</span><b>Nexo Studios · Live set</b></div>
+    <div><span class="lbl">Al frente</span><b>Seba · Fede · Karito</b></div>
+    <div><span class="lbl">Eje</span><b>Los 90</b></div>
+  </div>
+</section>
+
+<!-- LISTA -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Una más y nos vamos · Piloto</span></div>
+  <h2><small>El programa de un vistazo</small>La lista de la noche</h2>
+  <div class="lista">
+    <div class="tit"><span class="neon">Rockola 90</span></div>
+    <div class="sel" style="--c:var(--rojo)"><span class="k">01</span><div><b>Intros de la noche</b><span>Medley de apertura · A1</span></div><span class="t">00:00</span></div>
+    <div class="sel" style="--c:var(--azul)"><span class="k">02</span><div><b>De música ligera</b><span>Soda Stereo · 1990 · A2</span></div><span class="t">05:00</span></div>
+    <div class="sel" style="--c:var(--azul)"><span class="k">03</span><div><b>Piel morena</b><span>Thalía · 1995 · A2</span></div><span class="t">08:30</span></div>
+    <div class="sel" style="--c:var(--azul)"><span class="k">04</span><div><b>Corazón partido</b><span>Alejandro Sanz · 1997 · A2</span></div><span class="t">12:00</span></div>
+    <div class="sel" style="--c:var(--oro)"><span class="k">05</span><div><b>La que gane la encuesta</b><span>El chat vota · A3</span></div><span class="t">15:00</span></div>
+    <div class="sel" style="--c:var(--oro)"><span class="k">06</span><div><b>Pedido de la carta</b><span>Carta de reserva · A3</span></div><span class="t">20:00</span></div>
+    <div class="sel" style="--c:var(--vio)"><span class="k">07</span><div><b>Matador × María</b><span>Mashup · B1</span></div><span class="t">24:00</span></div>
+    <div class="sel" style="--c:var(--vio)"><span class="k">08</span><div><b>Clavado en un bar × No podrás</b><span>Mashup · B1</span></div><span class="t">29:00</span></div>
+    <div class="sel" style="--c:var(--verde)"><span class="k">09</span><div><b>La soledad</b><span>Laura Pausini · 1994 · B2</span></div><span class="t">33:00</span></div>
+    <div class="sel" style="--c:var(--rojo)"><span class="k">10</span><div><b>Lamento boliviano</b><span>Enanitos Verdes · 1994 · B3</span></div><span class="t">41:00</span></div>
+  </div>
+  <div class="gen"><span><i style="background:var(--rojo)"></i>Rock latino</span><span><i style="background:var(--azul)"></i>Pop</span><span><i style="background:var(--oro)"></i>Melódico</span></div>
+  <p class="nota">Las fichas 05 y 06 dependen del chat. Si el programa viene largo, se cae la 06 o la 08 y quedan 8. Minutos desde que arranca el vivo.</p>
+</section>
+
+<!-- PRE + A1 -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A</span></div>
+  <div class="bh" style="--c:var(--pre)"><span class="tag">PRE</span><span class="ti">Antes de salir</span><div class="hr">−15:00</div></div>
+  <div class="sec" style="--c:var(--pre)">
+    <ul><li>Prueba de piano y de las tres voces, con la ficha 10 entera (es la que canta el chat).</li><li>Se abre la encuesta de la ficha 05 en las redes de Nexo.</li><li>Placa de espera con la rockola y cuenta regresiva.</li></ul>
+  </div>
+
+  <div class="bh esp" style="--c:var(--rojo)"><span class="tag">A1</span><span class="ti">Prendé la rockola</span><div class="hr">00:00 – 05:00<em>5 min · ficha 01</em></div><div class="ob">Arranca con música, sin saludar. Después, presentación y eje de la noche.</div></div>
+  <div class="sec" style="--c:var(--rojo)">
+    <div class="tema" style="--c:var(--rojo)">
+      <div class="h"><span class="n">FICHA 01</span><span class="g">Medley · los tres géneros</span></div>
+      <div class="s">Intros de la noche</div>
+      <div class="a">De música ligera → Piel morena → Corazón partido → Lamento boliviano</div>
+      <div class="plan"><div><b>0:00</b>Riff de Soda</div><div><b>0:15</b>Piel morena</div><div><b>0:45</b>Corazón partido</div><div><b>1:15</b>"Borracho y loco"</div></div>
+      <div class="dato"><b>IDEA</b>Un adelanto de lo que va a sonar: la última frase queda en el aire y se promete para el final.</div>
+    </div>
+    <span class="lbl">Después del medley</span>
+    <div class="q" style="--c:var(--rojo)">"Esto es Una más y nos vamos. Hoy la rockola está cargada con fichas de los 90: pop, rock latino y melódico."</div>
+    <div class="q" style="--c:var(--rojo)">Cada uno se presenta con su tema de los 90: "el que me sé de memoria".</div>
+    <div class="q" style="--c:var(--rojo)">"La encuesta está abierta: el tema que gane suena en un rato."</div>
+    <div class="tec"><b>TÉCNICA</b>Intro del programa · zócalos de Seba, Fede y Karito · placa "Noche de los 90" · encuesta en pantalla.</div>
+  </div>
+</section>
+
+<!-- A2 -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A</span></div>
+  <div class="bh" style="--c:var(--azul)"><span class="tag">A2</span><span class="ti">Viaje por los 90</span><div class="hr">05:00 – 15:00<em>10 min · fichas 02 a 04</em></div><div class="ob">Tres fichas, tres años y tres géneros. Cada uno presenta una con un dato corto.</div></div>
+  <div class="sec" style="--c:var(--azul)">
+    <div class="tema" style="--c:var(--azul)">
+      <div class="h"><span class="n">FICHA 02 · 1990</span><span class="g">Rock latino</span></div>
+      <div class="s">De música ligera</div><div class="a">Soda Stereo</div>
+      <div class="x">Cambio de estilo: balada de piano</div>
+      <div class="dato"><b>DATO</b>Salió en Canción animal (1990) y fue la que cerró el último concierto de Soda, en River, en 1997.</div>
+      <div class="voz">Presenta y canta: ________</div>
+    </div>
+    <div class="tema" style="--c:var(--azul)">
+      <div class="h"><span class="n">FICHA 03 · 1995</span><span class="g">Pop</span></div>
+      <div class="s">Piel morena</div><div class="a">Thalía</div>
+      <div class="x">Cambio de estilo: bolero lento, que explota en el estribillo</div>
+      <div class="dato"><b>DATO</b>Abría En éxtasis (1995), el disco que llevó a Thalía de las novelas a las radios de toda Latinoamérica.</div>
+      <div class="voz">Presenta y canta: ________</div>
+    </div>
+    <div class="tema" style="--c:var(--azul)">
+      <div class="h"><span class="n">FICHA 04 · 1997</span><span class="g">Melódico</span></div>
+      <div class="s">Corazón partido</div><div class="a">Alejandro Sanz</div>
+      <div class="x">A tres voces, con palmas</div>
+      <div class="dato"><b>DATO</b>Es del disco Más (1997), uno de los más vendidos de la historia en España.</div>
+      <div class="voz">Presenta y canta: ________</div>
+    </div>
+    <div class="tec"><b>TÉCNICA</b>Zócalo por ficha: número, tema, artista y año · plano cenital del piano en las intros.</div>
+  </div>
+</section>
+
+<!-- A3 -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado A</span></div>
+  <div class="bh" style="--c:var(--oro)"><span class="tag">A3</span><span class="ti">La ficha del chat</span><div class="hr">15:00 – 24:00<em>9 min · fichas 05 y 06</em></div><div class="ob">Se cierra la encuesta y suena la ganadora. Después, el chat pide de la carta.</div></div>
+  <div class="sec" style="--c:var(--oro)">
+    <span class="lbl">Encuesta · ficha 05 · una por género</span>
+    <div class="tema" style="--c:var(--oro)">
+      <div class="h"><span class="n">OPCIÓN 1</span><span class="g">Rock latino · 1992</span></div>
+      <div class="s">Oye mi amor</div><div class="a">Maná · ¿Dónde jugarán los niños?</div>
+    </div>
+    <div class="tema" style="--c:var(--oro)">
+      <div class="h"><span class="n">OPCIÓN 2</span><span class="g">Pop · 1995</span></div>
+      <div class="s">Estoy aquí</div><div class="a">Shakira · Pies descalzos</div>
+    </div>
+    <div class="tema" style="--c:var(--oro)">
+      <div class="h"><span class="n">OPCIÓN 3</span><span class="g">Melódico · 1992</span></div>
+      <div class="s">No sé tú</div><div class="a">Luis Miguel · Romance</div>
+    </div>
+    <p class="nota" style="margin:2mm 0 3mm">Las tres se ensayan. Las dos que pierden pasan a la carta de reserva.</p>
+    <span class="lbl">Ficha 06 · pedido de la carta</span>
+    <ul><li>Se muestra la carta de reserva en pantalla (ver anexo) y el chat elige.</li><li>Si piden algo fuera de la carta y el piano se lo anima, va. Si sale mal, se ríe y se sigue.</li></ul>
+    <div class="q" style="--c:var(--oro)">"¿Qué tema de los 90 te sabés entero sin haberlo estudiado nunca?"</div>
+    <div class="tec"><b>TÉCNICA</b>Resultado de la encuesta en pantalla · placa con la carta de reserva · lectura de mensajes del chat.</div>
+  </div>
+</section>
+
+<!-- B1 -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado B</span></div>
+  <div class="bh" style="--c:var(--vio)"><span class="tag">B1</span><span class="ti">Mashup imposible</span><div class="hr">24:00 – 33:00<em>9 min · fichas 07 y 08</em></div><div class="ob">Dos canciones de los 90 que no tienen nada que ver, en un mismo tema.</div></div>
+  <div class="sec" style="--c:var(--vio)">
+    <span class="lbl">Cómo se juega</span>
+    <ul><li>Suena solo la intro y el chat arriesga cuáles son las dos.</li><li>Después se toca entera: minuto y medio.</li></ul>
+    <div class="tema" style="--c:var(--vio)">
+      <div class="h"><span class="n">FICHA 07</span><span class="g">Rock latino × Pop</span></div>
+      <div class="s">Matador <span style="color:var(--rojo)">×</span> Un, dos, tres, María</div>
+      <div class="a">Los Fabulosos Cadillacs (1993) × Ricky Martin (1995)</div>
+      <div class="plan"><div><b>0:00</b>Ritmo de Matador</div><div><b>0:15</b>Matador</div><div><b>0:45</b>Entra María</div><div><b>1:15</b>"¡Un, dos, tres!"</div></div>
+      <div class="dato"><b>POR QUÉ</b>Las dos se tocan con la mano izquierda marcando el ritmo latino: el cruce sale solo.</div>
+      <div class="voz">Voces: ________</div>
+    </div>
+    <div class="tema" style="--c:var(--vio)">
+      <div class="h"><span class="n">FICHA 08</span><span class="g">Rock latino × Melódico</span></div>
+      <div class="s">Clavado en un bar <span style="color:var(--rojo)">×</span> No podrás</div>
+      <div class="a">Maná (1997) × Cristian Castro (1992)</div>
+      <div class="plan"><div><b>0:00</b>Piano lento</div><div><b>0:15</b>Clavado en un bar</div><div><b>0:45</b>Entra No podrás</div><div><b>1:15</b>Las tres voces</div></div>
+      <div class="dato"><b>POR QUÉ</b>Las dos hablan de alguien que no puede olvidar: una en el bar y la otra en la balada.</div>
+      <div class="voz">Voces: ________</div>
+    </div>
+    <p class="nota">Las tonalidades se ajustan en el ensayo. Si un cruce no cierra, se cambia por otro par de la carta.</p>
+    <div class="tec"><b>TÉCNICA</b>Placa "¿Adivinás el mashup?" · revelar los dos temas en el zócalo.</div>
+  </div>
+</section>
+
+<!-- B2 + B3 -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Lado B</span></div>
+  <div class="bh" style="--c:var(--verde)"><span class="tag">B2</span><span class="ti">Lado B · Dedicatoria</span><div class="hr">33:00 – 41:00<em>8 min · ficha 09</em></div><div class="ob">Se lee una dedicatoria del chat o de los mensajes: a quién va y por qué.</div></div>
+  <div class="sec" style="--c:var(--verde)">
+    <div class="tema" style="--c:var(--verde)">
+      <div class="h"><span class="n">FICHA 09 · 1994</span><span class="g">Melódico</span></div>
+      <div class="s">La soledad</div><div class="a">Laura Pausini</div>
+      <div class="x">Solo piano y una voz</div>
+      <div class="dato"><b>DATO</b>Es la versión en castellano de La solitudine, la canción con la que ganó Sanremo en 1993.</div>
+      <div class="voz">Canta: ________</div>
+    </div>
+    <ul><li>Si la dedicatoria pide otro tema, se elige de la carta.</li><li>Si no llega ninguna, se dedica a alguien de los tres.</li></ul>
+  </div>
+
+  <div class="bh esp" style="--c:var(--rojo)"><span class="tag">B3</span><span class="ti">Una más y nos vamos</span><div class="hr">41:00 – 45:00<em>4 min · ficha 10</em></div><div class="ob">Parece que termina. Alguien dice la frase y suena la última.</div></div>
+  <div class="sec" style="--c:var(--rojo)">
+    <div class="q" style="--c:var(--rojo)">Saludos, gracias y un adelanto: "la próxima, otra década". Hasta que alguien de los tres dice: <b>"Una más y nos vamos."</b></div>
+    <div class="tema" style="--c:var(--rojo)">
+      <div class="h"><span class="n">FICHA 10 · 1994</span><span class="g">Rock latino</span></div>
+      <div class="s">Lamento boliviano</div><div class="a">Enanitos Verdes</div>
+      <div class="x">Las tres voces, el chat canta "borracho y loco"</div>
+      <div class="dato"><b>DATO</b>Del disco Big Bang (1994) de los Enanitos Verdes, banda de Mendoza. Es la frase que quedó colgada en el medley del principio.</div>
+      <div class="voz">Dice la frase: ________</div>
+    </div>
+    <div class="tec"><b>TÉCNICA</b>Plano general del set · placa final con redes de Nexo · créditos sobre la última ficha.</div>
+  </div>
+</section>
+
+<!-- ANEXOS -->
+<section class="hoja">
+  <div class="cab"><img src="img/nexo.png" alt=""><span>Anexos</span></div>
+  <h2><small>Para la ficha 06 y cambios</small>Carta de reserva</h2>
+  <div class="carta">
+    <div><span><b>Mariposa Tecknicolor</b><br>Fito Páez · 1994</span><em style="--c:var(--rojo)">Rock</em></div>
+    <div><span><b>Sin documentos</b><br>Los Rodríguez · 1993</span><em style="--c:var(--rojo)">Rock</em></div>
+    <div><span><b>La flaca</b><br>Jarabe de Palo · 1996</span><em style="--c:var(--rojo)">Rock</em></div>
+    <div><span><b>Ciega, sordomuda</b><br>Shakira · 1998</span><em style="--c:var(--azul)">Pop</em></div>
+    <div><span><b>Experiencia religiosa</b><br>Enrique Iglesias · 1995</span><em style="--c:var(--azul)">Pop</em></div>
+    <div><span><b>Dejaría todo</b><br>Chayanne · 1998</span><em style="--c:var(--oro)">Melódico</em></div>
+    <div><span><b>+ las 2 que pierden la encuesta</b><br>Ya ensayadas</span><em style="--c:var(--oro)">Mix</em></div>
+  </div>
+
+  <h2 style="margin-top:5mm"><small>Antes del sábado</small>Checklist</h2>
+  <div class="chk">
+    <div class="c"><i></i><span><b>Repartir roles:</b> quién toca el piano, quién canta cada ficha y quién dice la frase final.</span></div>
+    <div class="c"><i></i><span><b>Tonalidades</b> de cada ficha para las tres voces, sobre todo los mashups.</span></div>
+    <div class="c"><i></i><span><b>Cronometrar</b> cada ficha: ninguna pasa de 1:30.</span></div>
+    <div class="c"><i></i><span><b>Ensayar las 3 de la encuesta</b> y la carta de reserva.</span></div>
+    <div class="c"><i></i><span><b>Confirmar</b> horario y si el piloto sale en vivo o se graba. Si se graba: encuesta, pedidos y dedicatoria con mensajes preparados.</span></div>
+    <div class="c"><i></i><span><b>Gráfica:</b> zócalos por ficha, placa de encuesta, carta de reserva y placa final.</span></div>
+    <div class="c"><i></i><span><b>Clips:</b> marcar el inicio de cada ficha para cortar los reels.</span></div>
+  </div>
+  <div class="final"><span class="neon">¿Una más?</span></div>
+  <div class="foot">Nexo Studios · San Martín · @nexo.studios.ar</div>
+</section>
+
+</body>
+</html>

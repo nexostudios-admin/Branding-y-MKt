@@ -8,6 +8,7 @@ Resumen de referencia armado a partir de los PDFs y piezas gráficas entregadas 
 > - Pequeños Grandes Sabios, piloto 2: grabado, sin público ni transmisión en vivo. Conduce Julián Barreiro, mesa de 2 nenas y 2 nenes, fecha a confirmar (`pilotos/pgs/`).
 > - El Motivo: sale los **miércoles** por Somos Como Somos (horario a confirmar). Piloto grabado el mar 6/10, 19–20 h (el piloto y el programa duran **1 hora**), sale por Somos Como Somos. Paula conectada en vivo desde Bogotá como co-conductora: no hay invitado desde Bogotá, ella hace parte de las preguntas (5 bloques: apertura, El motivo, caja de herramientas, El motivo de la calle y cierre; sin bloque Bogotá ni preguntas de la gente). Invitado: Fede Aguirre. La caja de herramientas es una página online: pública con la caja de cada invitado, y con modos `#control` y `#salida` para la transmisión (`caja-de-herramientas/`). El cierre suma "¿Qué le dirías a tu yo del pasado y a tu yo del futuro?" después de "¿Cuál es tu motivo?".
 > - Exitosa Yo y Sex and the Baires: pilotos esta semana (datos pendientes).
+> - Una más y nos vamos: rockola en vivo con piano, reversiones y mashups (8–10 temas de máx. 1:30, 45 min propuestos). Al frente Seba, Fede y Karito (roles a definir). Piloto sáb 5/12/2026, horario a confirmar, eje "Noche de los 90" (pop, rock latino y melódico). Esquema en `propuestas/una-mas-y-nos-vamos/`, escaleta en `pilotos/una-mas-y-nos-vamos/`.
 > - Las escaletas de piloto van en `pilotos/`, en formato para celular.
 
 ## Nexo Studios
