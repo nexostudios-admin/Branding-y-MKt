@@ -647,3 +647,4 @@ body { background: #fff; }
 .adm-tabla th, .adm-tabla td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--linea); white-space: nowrap; }
 .adm-tabla th { background: var(--gris); font-family: var(--titulos); font-weight: 700; position: sticky; top: 0; }
 .adm-tabla .num { text-align: right; font-variant-numeric: tabular-nums; }
+.riel-bajada { margin: -6px 0 14px; max-width: 720px; }

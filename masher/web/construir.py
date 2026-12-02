@@ -122,6 +122,8 @@ if FUENTE and not os.environ.get('PLANILLA_CSV'):
     _amp = f"https://docs.google.com/spreadsheets/d/{CFG['planilla_ampliada_id']}/export?format=csv" if CFG.get('planilla_ampliada_id') else ''
     _local = str(AQUI / 'planilla' / 'catalogo_ampliado.csv')
     FUENTE = [FUENTE, (_amp, _local) if _amp else _local]
+    # Consumibles e insumos (lista armada con Masherr): planilla/consumibles.csv
+    if (AQUI / 'planilla' / 'consumibles.csv').exists(): FUENTE.append(str(AQUI / 'planilla' / 'consumibles.csv'))
 elif '|' in FUENTE:  # pruebas locales: PLANILLA_CSV="principal.csv|ampliada.csv"
     FUENTE = FUENTE.split('|')
 if FUENTE:
@@ -309,13 +311,13 @@ def pagina(ruta, titulo, desc, cuerpo, actual='', jsonld=None, scripts=(), index
     <input id="q-movil" name="q" type="search" placeholder="Buscá productos o marcas" autocomplete="off"><button type="submit" aria-label="Buscar">{ic('buscar')}</button></div></form></div>
   <nav class="nav-cat" aria-label="Categorías"><div class="contenedor nav-fila">
     <div class="megamenu"><button class="mm-boton" type="button" aria-expanded="false" data-mm>{ic('menu')}Categorías</button>
-      <div class="mm-panel"><ul>{''.join(f'<li><a href="{r}categoria/{c[0]}/"><b>{e(c[1])}</b><span>{e(c[2])}</span></a></li>' for c in cats_usadas)}</ul>
+      <div class="mm-panel"><ul>{''.join(f'<li><a href="{r}categoria/{c[0]}/"><b>{e(c[1])}</b><span>{e(c[2])}</span></a></li>' for c in cats_usadas)}<li><a href="{r}consumibles/"><b>Consumibles e insumos</b><span>Electrodos, abrasivos, bulonería, selladores</span></a></li></ul>
       <a class="mm-todo" href="{r}tienda/">Ver toda la tienda {ic('flecha')}</a></div></div>
     <div class="nav-links">{''.join(f'<a href="{r}categoria/{c[0]}/">{e(c[1])}</a>' for c in [x for x in cats_usadas if x[0] in ('herramientas-electricas', 'maquinas', 'medicion', 'accesorios')])}</div>
     <div class="nav-der"><a href="{r}empresas/"{' aria-current="page"' if actual == 'empresas/' else ''}>{ic('empresa')}Empresas</a><a href="{r}nosotros/"{' aria-current="page"' if actual == 'nosotros/' else ''}>Nosotros</a></div>
   </div></nav>
   <nav id="menu-movil" class="menu-movil" aria-label="Menú"><div class="contenedor">
-    <p class="mm-titulo">Categorías</p>{''.join(f'<a href="{r}categoria/{c[0]}/">{e(c[1])}</a>' for c in cats_usadas)}
+    <p class="mm-titulo">Categorías</p>{''.join(f'<a href="{r}categoria/{c[0]}/">{e(c[1])}</a>' for c in cats_usadas)}<a href="{r}consumibles/">Consumibles e insumos</a>
     <p class="mm-titulo">Masherr</p><a href="{r}tienda/">Toda la tienda</a><a href="{r}cuenta/">Mi cuenta</a><a href="{r}empresas/">Empresas</a><a href="{r}nosotros/">Nosotros</a><a href="{r}comunidad/">Comunidad</a><a href="#contacto">Contacto</a>
   </div></nav>
 </header>
@@ -428,7 +430,7 @@ def bloque_redes(r):
 </section>"""
 
 # ---------------------------------------------------------------- Limpiar y copiar
-for sub in ['tienda', 'producto', 'categoria', 'carrito', 'empresas', 'nosotros', 'ferreteria-san-martin', 'comunidad', 'cuenta', 'admin', 'data']:  # img/ se conserva como caché
+for sub in ['tienda', 'producto', 'categoria', 'carrito', 'empresas', 'nosotros', 'ferreteria-san-martin', 'comunidad', 'cuenta', 'admin', 'consumibles', 'data']:  # img/ se conserva como caché
     shutil.rmtree(SITIO / sub, ignore_errors=True)
 (SITIO / 'data').mkdir(parents=True)
 
@@ -460,6 +462,29 @@ def riel(slug, titulo, r=''):
     return f"""<section class="seccion-riel" aria-labelledby="t-{slug}"><div class="contenedor">
   <div class="cabeza-riel"><h2 id="t-{slug}">{e(titulo)}</h2><a href="{r}categoria/{slug}/">Ver todo {ic('flecha')}</a>
     <div class="riel-nav"><button type="button" data-riel="-1" aria-label="Anteriores">{ic('anterior')}</button><button type="button" data-riel="1" aria-label="Siguientes">{ic('siguiente')}</button></div></div>
+  <ul class="riel">{''.join(f'<li>{tarjeta(p, r)}</li>' for p in lista)}</ul></div></section>"""
+
+# Consumibles e insumos: los de planilla/consumibles.csv + insumos ya publicados (discos, flap, lubricantes, tarugos, mechas…)
+import csv as _csv
+_CONS_CSV = AQUI / 'planilla' / 'consumibles.csv'
+CONS_NOMBRES = {norm(f['Producto']) for f in _csv.DictReader(open(_CONS_CSV, encoding='utf-8'))} if _CONS_CSV.exists() else set()
+_CONS_PAL = ['disco', 'flap', 'electrodo', 'wd-40', 'lubricante', 'tarugo', 'mecha', 'broca', 'puntas', 'anclaje', 'ampolla', 'espuma', 'adhesivo']
+def es_consumible(p):
+    n = norm(p['nombre'])
+    return n in CONS_NOMBRES or any(k in n for k in _CONS_PAL)
+consumibles = [p for p in productos if es_consumible(p) and p['imgs'] and not p.get('_sinfoto')]
+consumibles.sort(key=lambda p: (norm(p['nombre']) not in CONS_NOMBRES, not p['disponible']))
+def riel_consumibles(r=''):
+    vistos, lista, resto = set(), [], []
+    for p in consumibles:
+        clave = p['imgs'][0]  # una tarjeta por familia/foto primero
+        (resto if clave in vistos else lista).append(p); vistos.add(clave)
+    lista = (lista + resto)[:14]
+    if len(lista) < 4: return ''
+    return f"""<section class="seccion-riel consumibles-riel" aria-labelledby="t-consumibles"><div class="contenedor">
+  <div class="cabeza-riel"><h2 id="t-consumibles">Consumibles e insumos</h2><a href="{r}consumibles/">Ver todos {ic('flecha')}</a>
+    <div class="riel-nav"><button type="button" data-riel="-1" aria-label="Anteriores">{ic('anterior')}</button><button type="button" data-riel="1" aria-label="Siguientes">{ic('siguiente')}</button></div></div>
+  <p class="bajada riel-bajada">Electrodos, alambres, discos y piedras, bulonería, adhesivos y selladores para que tu taller o tu planta no se frene.</p>
   <ul class="riel">{''.join(f'<li>{tarjeta(p, r)}</li>' for p in lista)}</ul></div></section>"""
 
 def foto_cat(slug):
@@ -500,6 +525,7 @@ inicio = f"""
   <div class="cabeza-riel"><h2 id="t-cat">Comprá por categoría</h2><a href="tienda/">Ver toda la tienda {ic('flecha')}</a></div>
   <ul class="grilla-cat2">{''.join(f'<li><a class="cat2" href="categoria/{c[0]}/"><span class="cat2-foto">{foto_cat(c[0])}</span><b>{e(c[1])}</b><span>{conteo[c[0]]} productos</span></a></li>' for c in cats_usadas)}</ul>
 </div></section>
+{riel_consumibles()}
 {riel('herramientas-electricas', 'Herramientas eléctricas')}
 {riel('maquinas', 'Soldadura y compresores')}
 <section class="seccion-duo"><div class="contenedor duo">
@@ -738,6 +764,27 @@ for slug, nombre, bajada in cats_usadas:
             {'@type': 'ListItem', 'position': 3, 'name': nombre}]}]}
     pagina(f'categoria/{slug}/index.html', f'{nombre} en San Martín · Masherr', f'{bajada}. {len(lista)} productos en Masherr, ferretería industrial de Villa Lynch, San Martín. Comprá online o en el local.', cuerpo, actual='tienda/', jsonld=ld)
 
+# ---------------------------------------------------------------- Consumibles e insumos
+if consumibles:
+    r = '../'
+    _fams = []
+    for f in ['Soldadura', 'Abrasivos', 'Bulonería y fijaciones', 'Adhesivos y selladores', 'Izaje y amarre']: _fams.append(f)
+    cuerpo = f"""
+<div class="contenedor">
+  <nav class="migas" aria-label="Ruta"><ol><li><a href="{r}">Inicio</a></li><li><a href="{r}tienda/">Tienda</a></li><li aria-current="page">Consumibles e insumos</li></ol></nav>
+  <div class="tienda-cab"><h1>Consumibles e insumos industriales</h1>
+    <p class="bajada">Electrodos y alambres de soldadura, discos y piedras abrasivas, bulonería, tornillos y tuercas, cianoacrilatos, traba roscas, siliconas y selladores, cable de acero y sogas. Abastecemos a talleres, industrias y organismos públicos: armamos pedidos por cantidad y de reposición.</p></div>
+  <section class="seccion" style="padding-top:8px" aria-label="Productos"><ul class="grilla-prod">{''.join(f'<li>{tarjeta(p, r)}</li>' for p in consumibles)}</ul></section>
+</div>
+<section class="seccion azul banda"><div class="rayas" aria-hidden="true"></div><div class="contenedor">
+  <div><p class="rotulo">Empresas</p><h2 class="titulo-seccion">¿Necesitás reponer insumos por cantidad?</h2>
+  <p class="bajada">Mandanos tu lista con medidas y cantidades y te cotizamos el pedido completo.</p></div>
+  <a class="boton claro" href="{r}empresas/">Pedido para empresas</a>
+</div></section>"""
+    pagina('consumibles/index.html', 'Consumibles e insumos industriales en San Martín · Masherr',
+           f'Electrodos, alambres MIG, discos abrasivos, bulonería, adhesivos y selladores: {len(consumibles)} consumibles en Masherr, ferretería industrial de Villa Lynch, San Martín.',
+           cuerpo, actual='tienda/')
+
 # ---------------------------------------------------------------- Ferretería en San Martín (búsqueda local)
 PREGUNTAS = [
  ('¿Dónde queda Masherr?', f"En {CFG['direccion']}, Villa Lynch, partido de General San Martín, provincia de Buenos Aires."),
@@ -812,7 +859,7 @@ pagina('404.html', 'Página no encontrada · Masherr', 'No encontramos esta pág
 <p><a class="boton" href="/tienda/">Ir a la tienda</a></p></div></section>""", indexar=False)
 if CFG['dominio']:
     d = CFG['dominio'].rstrip('/')
-    urls = ['', 'ferreteria-san-martin/', 'comunidad/', 'tienda/', 'empresas/', 'nosotros/'] + [f'categoria/{c[0]}/' for c in cats_usadas] + [f'producto/{p["slug"]}/' for p in productos]
+    urls = ['', 'ferreteria-san-martin/', 'comunidad/', 'tienda/', 'empresas/', 'nosotros/', 'consumibles/'] + [f'categoria/{c[0]}/' for c in cats_usadas] + [f'producto/{p["slug"]}/' for p in productos]
     (SITIO / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{d}/{u}</loc></url>\n' for u in urls) + '</urlset>\n')
     (SITIO / 'robots.txt').write_text(f'User-agent: *\nDisallow: /carrito/\nDisallow: /cuenta/\nDisallow: /admin/\nSitemap: {d}/sitemap.xml\n')
 (SITIO / 'manifest.webmanifest').write_text(json.dumps({'name': 'Masherr Ferretería Industrial', 'short_name': 'Masherr', 'start_url': './', 'display': 'browser',
