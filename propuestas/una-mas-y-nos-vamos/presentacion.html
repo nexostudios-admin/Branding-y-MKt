@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Una más y nos vamos · Esquema del programa</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Formato de las propuestas de Nexo: páginas verticales 9:16 (1080×1920), Sora + Barlow Condensed + Inter.
+     Acento del programa: neón rojo y azul de la rockola, títulos en Yellowtail. */
+  @page { size: 1080px 1920px; margin: 0; }
+  :root {
+    --azul: #3d7bff; --rojo: #ff3b3b; --oro: #e7b24a; --neon: #ff4a3d; --neonA: #4f8cff;
+    --sora: "Sora", "Inter", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --inter: "Inter", system-ui, sans-serif; --script: "Yellowtail", cursive;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; font-family: var(--inter); background: #05070b; }
+  .pag { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; padding: 160px 84px 140px; }
+  .pag:last-child { break-after: auto; }
+  .oscura { --bg: #05070b; --card: #0e131b; --linea: #222a37; --tx: #eef1f6; --tx2: #c3cad6; --mut: #8b95a6; --acento: #5b95ff; color: var(--tx);
+            background: radial-gradient(900px 700px at 0% 0%, rgba(61,123,255,.16), transparent 60%), radial-gradient(800px 600px at 100% 100%, rgba(255,59,59,.12), transparent 60%), var(--bg); }
+  .clara { --bg: #f3f5f9; --card: #ffffff; --linea: #dfe4ec; --tx: #0b0f17; --tx2: #2f3846; --mut: #6b7484; --acento: #1d5fe0; color: var(--tx);
+           background: radial-gradient(900px 600px at 100% 0%, rgba(61,123,255,.10), transparent 60%), radial-gradient(700px 500px at 0% 100%, rgba(255,59,59,.07), transparent 60%), var(--bg); }
+  .marca { position: absolute; left: 84px; top: 58px; width: 130px; }
+  .clara .marca { background: #05070b; padding: 10px 14px; border-radius: 10px; width: 158px; top: 48px; }
+  .num { position: absolute; right: 84px; top: 70px; font-family: var(--cond); font-weight: 700; font-size: 24px; letter-spacing: .14em; color: var(--mut); }
+  .pie { position: absolute; left: 84px; right: 84px; bottom: 58px; display: flex; justify-content: space-between; border-top: 1px solid var(--linea); padding-top: 16px;
+         font-family: var(--cond); font-weight: 700; font-size: 20px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+  .kick { font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .2em; text-transform: uppercase; color: var(--acento); display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .kick::before { content: ""; width: 44px; height: 3px; background: var(--rojo); }
+  h2 { font-family: var(--sora); font-weight: 800; font-size: 70px; line-height: 1.02; letter-spacing: -.02em; margin: 0 0 24px; }
+  .lead { font-size: 32px; line-height: 1.46; color: var(--tx2); margin: 0 0 34px; }
+  .neon { font-family: var(--script); font-weight: 400; color: #ffd9d2; letter-spacing: 0;
+          text-shadow: 0 0 4px #fff, 0 0 12px var(--neon), 0 0 26px var(--neon), 0 0 54px rgba(255,74,61,.85), 0 0 90px rgba(255,74,61,.5); }
+  .neon-a { color: #dbe7ff; text-shadow: 0 0 4px #fff, 0 0 12px var(--neonA), 0 0 28px var(--neonA), 0 0 60px rgba(79,140,255,.7); }
+  .clara .neon { color: #e5261c; text-shadow: 0 0 10px rgba(255,59,59,.35), 0 0 26px rgba(255,59,59,.18); }
+  .et { font-family: var(--cond); font-weight: 700; font-size: 24px; letter-spacing: .18em; text-transform: uppercase; color: var(--mut); margin: 6px 0 12px; }
+
+  /* 1 · Portada */
+  .portada { padding: 0; }
+  .portada .arte { position: absolute; inset: 0 0 auto 0; height: 1180px; background: url(img/rockola.jpg) center 30% / cover no-repeat; }
+  .portada .arte::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.55) 0%, transparent 14%, transparent 62%, #05070b 100%); }
+  .portada .marca { z-index: 2; width: 150px; }
+  .portada .num { z-index: 2; color: #c3cad6; }
+  .portada .cuerpo { position: absolute; left: 84px; right: 84px; top: 1150px; }
+  .portada h1 { font-family: var(--sora); font-weight: 800; font-size: 76px; line-height: 1; letter-spacing: -.02em; margin: 0 0 22px; }
+  .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+  .trio div { background: var(--card); border: 1px solid var(--linea); border-radius: 18px; padding: 18px 22px 20px; text-align: center; }
+  .trio .neon { font-size: 70px; line-height: 1.1; display: block; }
+  .trio span { font-family: var(--cond); font-weight: 700; font-size: 21px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+
+  /* 2 · La idea */
+  .reglas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 8px 0 34px; }
+  .regla { background: var(--card); border: 1px solid var(--linea); border-radius: 20px; padding: 24px 26px; }
+  .regla .g { font-family: var(--sora); font-weight: 800; font-size: 64px; line-height: 1; color: var(--rojo); letter-spacing: -.02em; }
+  .regla .g small { font-size: 30px; color: var(--tx2); font-weight: 700; margin-left: 6px; }
+  .regla b { display: block; font-family: var(--sora); font-weight: 700; font-size: 28px; margin: 10px 0 4px; }
+  .regla span { font-size: 23px; line-height: 1.4; color: var(--tx2); }
+  .ficha { border-top: 1px solid var(--linea); }
+  .ficha div { display: flex; justify-content: space-between; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--linea); align-items: baseline; }
+  .ficha span { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+  .ficha b { font-family: var(--sora); font-weight: 600; font-size: 27px; text-align: right; }
+  .ficha b em { font-style: normal; color: var(--oro); font-family: var(--cond); font-size: 21px; letter-spacing: .12em; text-transform: uppercase; margin-left: 10px; }
+
+  /* 3 · Lista de la rockola */
+  .rockola { border: 3px solid var(--rojo); border-radius: 300px 300px 26px 26px; padding: 90px 40px 40px; position: relative;
+             box-shadow: 0 0 0 6px rgba(79,140,255,.25), 0 0 40px rgba(255,59,59,.35), inset 0 0 40px rgba(255,59,59,.12); background: rgba(14,19,27,.7); }
+  .rockola .cab { text-align: center; margin-bottom: 26px; }
+  .rockola .cab .neon { font-size: 96px; line-height: 1; }
+  .rockola .cab div { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .22em; text-transform: uppercase; color: var(--mut); margin-top: 10px; }
+  .sel { display: grid; grid-template-columns: 92px 1fr 104px; gap: 14px; align-items: center; padding: 24px 22px; margin-bottom: 14px;
+         background: linear-gradient(90deg, #fff6e3, #f3e2bd); color: #1b1408; border-radius: 10px; border-left: 8px solid var(--c, var(--rojo)); }
+  .sel .k { font-family: var(--sora); font-weight: 800; font-size: 30px; color: var(--c, var(--rojo)); }
+  .sel b { font-family: var(--sora); font-weight: 700; font-size: 32px; display: block; line-height: 1.15; }
+  .sel span { font-size: 23px; color: #6a5a3a; }
+  .sel .t { text-align: right; font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .06em; }
+  .sel .t small { display: block; font-size: 18px; color: #8a7650; letter-spacing: .14em; }
+  .nota { font-size: 23px; line-height: 1.45; color: var(--tx2); margin: 24px 0 0; border-left: 4px solid var(--oro); padding-left: 18px; }
+
+  /* Bloques */
+  .blq { background: var(--card); border: 1px solid var(--linea); border-radius: 24px; padding: 30px 32px 28px; margin-bottom: 24px; border-top: 6px solid var(--c, var(--rojo)); }
+  .blq .h { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+  .blq .k { font-family: var(--cond); font-weight: 700; font-size: 23px; letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
+  .blq .min { font-family: var(--cond); font-weight: 700; font-size: 25px; letter-spacing: .08em; color: var(--mut); white-space: nowrap; }
+  .blq h3 { font-family: var(--sora); font-weight: 800; font-size: 44px; line-height: 1.04; letter-spacing: -.01em; margin: 6px 0 12px; }
+  .blq p { font-size: 24px; line-height: 1.45; color: var(--tx2); margin: 0 0 10px; }
+  .blq ul { margin: 0; padding: 0; list-style: none; }
+  .blq li { position: relative; padding: 6px 0 6px 28px; font-size: 23px; line-height: 1.4; color: var(--tx); }
+  .blq li::before { content: ""; position: absolute; left: 2px; top: 17px; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+  .temas { display: inline-flex; gap: 8px; margin-top: 10px; }
+  .temas i { width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle, var(--c) 0 22%, #111 23% 100%); box-shadow: 0 0 0 2px #2a2f38; }
+  .clara .temas i { box-shadow: 0 0 0 2px #cfd5df; }
+  .temas em { font-style: normal; font-family: var(--cond); font-weight: 700; font-size: 23px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); align-self: center; margin-left: 6px; }
+
+  /* Anatomía de un tema */
+  .barra { display: grid; grid-template-columns: 15fr 30fr 30fr 15fr; height: 150px; border-radius: 16px; overflow: hidden; margin: 18px 0 14px; }
+  .barra div { display: flex; flex-direction: column; justify-content: center; padding: 0 16px; color: #fff; }
+  .barra b { font-family: var(--sora); font-weight: 700; font-size: 25px; line-height: 1.1; }
+  .barra span { font-family: var(--cond); font-weight: 700; font-size: 20px; letter-spacing: .1em; opacity: .85; }
+  .reloj { display: grid; grid-template-columns: 15fr 30fr 30fr 15fr; font-family: var(--cond); font-weight: 700; font-size: 21px; color: var(--mut); letter-spacing: .08em; margin-bottom: 30px; }
+  .pasos { display: grid; gap: 14px; margin-bottom: 36px; }
+  .paso { display: grid; grid-template-columns: 70px 1fr; gap: 14px; background: var(--card); border: 1px solid var(--linea); border-radius: 18px; padding: 26px 26px; }
+  .paso .n { font-family: var(--sora); font-weight: 800; font-size: 40px; color: var(--c); line-height: 1; }
+  .paso b { font-family: var(--sora); font-weight: 700; font-size: 27px; display: block; margin-bottom: 4px; }
+  .paso span { font-size: 22px; line-height: 1.42; color: var(--tx2); }
+  .cruces { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .cruce { border: 2px dashed var(--linea); border-radius: 16px; padding: 18px 22px; }
+  .cruce b { font-family: var(--sora); font-weight: 700; font-size: 26px; display: block; }
+  .cruce b i { font-style: normal; color: var(--rojo); margin: 0 8px; }
+  .cruce span { font-size: 21px; color: var(--mut); line-height: 1.35; }
+
+  /* Chat y salidas */
+  .chat { display: grid; gap: 14px; margin-bottom: 36px; }
+  .msg { display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: start; background: var(--card); border: 1px solid var(--linea); border-radius: 20px; padding: 26px 26px; }
+  .msg .ic { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-family: var(--sora); font-weight: 800; font-size: 26px; color: #fff; background: var(--c); }
+  .msg b { font-family: var(--sora); font-weight: 700; font-size: 28px; display: block; margin-bottom: 4px; }
+  .msg span { font-size: 22px; line-height: 1.42; color: var(--tx2); }
+  .salidas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .salida { background: var(--card); border: 1px solid var(--linea); border-radius: 16px; padding: 24px 24px; }
+  .salida b { font-family: var(--sora); font-weight: 700; font-size: 28px; }
+  .salida b i { font-style: normal; color: var(--rojo); margin-right: 10px; }
+  .salida span { display: block; font-size: 22px; color: var(--tx2); margin-top: 4px; line-height: 1.38; }
+
+  /* Equipo y pendientes */
+  .equipo { display: grid; gap: 14px; margin-bottom: 36px; }
+  .persona { display: grid; grid-template-columns: 220px 1fr; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--linea); border-radius: 20px; padding: 18px 26px; }
+  .persona .neon { font-size: 66px; line-height: 1.05; }
+  .persona b { font-family: var(--sora); font-weight: 700; font-size: 26px; display: block; }
+  .persona span { font-size: 22px; color: var(--tx2); line-height: 1.4; }
+  .pend { list-style: none; margin: 0 0 30px; padding: 0; }
+  .pend li { display: grid; grid-template-columns: 40px 1fr; gap: 10px; padding: 13px 0; border-bottom: 1px solid var(--linea); font-size: 24px; line-height: 1.38; color: var(--tx2); }
+  .pend li i { width: 26px; height: 26px; border: 3px solid var(--mut); border-radius: 6px; margin-top: 3px; }
+  .pend li b { color: var(--tx); }
+  .contacto { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .contacto div { background: var(--card); border: 1px solid var(--linea); border-radius: 14px; padding: 14px 20px; }
+  .contacto .et { margin: 0; font-size: 19px; }
+  .contacto b { display: block; font-family: var(--sora); font-weight: 700; font-size: 26px; margin-top: 2px; }
+  .final { text-align: center; margin-top: 46px; }
+  .final .neon { font-size: 92px; line-height: 1; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada (oscura) -->
+<section class="pag oscura portada">
+  <div class="arte"></div>
+  <img class="marca" src="img/nexo.png" alt="Nexo Studios"><span class="num">01 / 08</span>
+  <div class="cuerpo">
+    <div class="kick">Nexo Studios · Streaming musical en vivo</div>
+    <h1>La rockola en vivo,<br>con piano y tres voces.</h1>
+    <p class="lead" style="margin:0">Canciones de todas las épocas, reversionadas al piano y cruzadas en mashups. Entre 8 y 10 temas por programa, ninguno de más de minuto y medio.</p>
+    <div class="trio">
+      <div><b class="neon">Seba</b><span>Al frente</span></div>
+      <div><b class="neon">Fede</b><span>Al frente</span></div>
+      <div><b class="neon">Karito</b><span>Al frente</span></div>
+    </div>
+  </div>
+  <div class="pie"><span>Una más y nos vamos</span><span>Esquema del programa</span></div>
+</section>
+
+<!-- 2 · La idea (clara) -->
+<section class="pag clara">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">02 / 08</span>
+  <div class="kick">La idea</div>
+  <h2>Ponés una ficha y suena otra época.</h2>
+  <p class="lead">El programa funciona como una rockola: cada tema es una ficha. El piano está en el centro del set y desde ahí Seba, Fede y Karito viajan de un tango a un hit de ayer, los cruzan y los dejan sonando en minuto y medio. El nombre es la promesa del final: siempre queda <b>una más</b>.</p>
+  <div class="reglas">
+    <div class="regla"><div class="g">8–10<small>temas</small></div><b>Por programa</b><span>8 es el piso del guion; 9 y 10 se suman si el vivo da.</span></div>
+    <div class="regla"><div class="g">1:30<small>máx.</small></div><b>Por tema</b><span>Nadie canta un tema entero: se va al estribillo y se cruza.</span></div>
+    <div class="regla"><div class="g">1<small>piano</small></div><b>El centro del set</b><span>Todo se reversiona desde el piano, sin pistas grabadas.</span></div>
+    <div class="regla"><div class="g">∞<small>épocas</small></div><b>Mashups</b><span>Una canción de los 60 puede terminar en una de hoy.</span></div>
+  </div>
+  <div class="et">Ficha del programa</div>
+  <div class="ficha">
+    <div><span>Formato</span><b>Streaming musical en vivo</b></div>
+    <div><span>Duración</span><b>45 min<em>Propuesta</em></b></div>
+    <div><span>Al frente</span><b>Seba · Fede · Karito</b></div>
+    <div><span>Música en vivo</span><b>12 a 15 min por programa</b></div>
+    <div><span>Lugar</span><b>Nexo Studios · sector Live set</b></div>
+    <div><span>Día y horario</span><b>A definir</b></div>
+  </div>
+  <div class="pie"><span>La idea</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 3 · Lista de la rockola (oscura) -->
+<section class="pag oscura">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">03 / 08</span>
+  <div class="kick">El programa de un vistazo</div>
+  <div class="rockola">
+    <div class="cab"><span class="neon">La lista de la rockola</span><div>6 bloques · 10 fichas · 45 minutos</div></div>
+    <div class="sel" style="--c:#ff3b3b"><span class="k">A1</span><div><b>Prendé la rockola</b><span>Apertura con mashup</span></div><span class="t">00:00<small>1 tema</small></span></div>
+    <div class="sel" style="--c:#3d7bff"><span class="k">A2</span><div><b>Viaje en el tiempo</b><span>Una década por tema</span></div><span class="t">05:00<small>3 temas</small></span></div>
+    <div class="sel" style="--c:#e7b24a"><span class="k">A3</span><div><b>La ficha del chat</b><span>El chat vota, el piano toca</span></div><span class="t">15:00<small>2 temas</small></span></div>
+    <div class="sel" style="--c:#b04dff"><span class="k">B1</span><div><b>Mashup imposible</b><span>Dos épocas en un tema</span></div><span class="t">24:00<small>2 temas</small></span></div>
+    <div class="sel" style="--c:#2fbf71"><span class="k">B2</span><div><b>Lado B</b><span>Dedicatoria de la gente</span></div><span class="t">33:00<small>1 tema</small></span></div>
+    <div class="sel" style="--c:#ff3b3b"><span class="k">B3</span><div><b>Una más y nos vamos</b><span>El cierre que pide el chat</span></div><span class="t">39:00<small>1 tema</small></span></div>
+  </div>
+  <p class="nota">Lado A abre y calienta; Lado B juega con la gente y cierra. Si el programa viene largo, A3 y B1 bajan a un tema cada uno y quedan las 8 fichas del piso.</p>
+  <div class="pie"><span>La lista de la rockola</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 4 · Lado A (clara) -->
+<section class="pag clara">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">04 / 08</span>
+  <div class="kick">Lado A</div>
+  <h2>Abrir, viajar y dejar votar.</h2>
+  <div class="blq" style="--c:#ff3b3b">
+    <div class="h"><span class="k">A1 · Apertura</span><span class="min">00:00 – 05:00 · 5 min</span></div>
+    <h3>Prendé la rockola</h3>
+    <p>Arranca con música, sin saludar: un mashup corto de los temas que van a sonar en el programa. Después, los tres se presentan y anuncian el eje del día.</p>
+    <ul><li>El eje puede ser una década, un género o una palabra ("lluvia", "despedidas", "bailar").</li><li>Se lanza la encuesta del bloque A3.</li></ul>
+    <div class="temas"><i></i><em>1 tema</em></div>
+  </div>
+  <div class="blq" style="--c:#3d7bff">
+    <div class="h"><span class="k">A2 · Bloque central</span><span class="min">05:00 – 15:00 · 10 min</span></div>
+    <h3>Viaje en el tiempo</h3>
+    <p>Tres fichas, tres décadas distintas. Antes de cada tema, un dato corto del año: qué pasaba, quién la cantaba, dónde sonaba.</p>
+    <ul><li>Cada uno de los tres elige una ficha y la presenta.</li><li>El piano cambia de estilo con la época: ragtime, balada, pop.</li></ul>
+    <div class="temas"><i></i><i></i><i></i><em>3 temas</em></div>
+  </div>
+  <div class="blq" style="--c:#e7b24a">
+    <div class="h"><span class="k">A3 · Interacción</span><span class="min">15:00 – 24:00 · 9 min</span></div>
+    <h3>La ficha del chat</h3>
+    <p>La encuesta de la apertura se cierra: de tres opciones, suena la ganadora. La segunda ficha es un pedido libre del chat que se arma en el momento.</p>
+    <ul><li>Lo improvisado es parte del show: si sale mal, se ríe y se sigue.</li></ul>
+    <div class="temas"><i></i><i></i><em>2 temas</em></div>
+  </div>
+  <div class="pie"><span>Lado A</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 5 · Lado B (oscura) -->
+<section class="pag oscura">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">05 / 08</span>
+  <div class="kick">Lado B</div>
+  <h2>Cruzar, dedicar y pedir una más.</h2>
+  <div class="blq" style="--c:#b04dff">
+    <div class="h"><span class="k">B1 · Mashup</span><span class="min">24:00 – 33:00 · 9 min</span></div>
+    <h3>Mashup imposible</h3>
+    <p>Dos canciones que no tienen nada que ver, separadas por décadas, en un mismo tema. Es el bloque que más se recorta para redes.</p>
+    <ul><li>Antes de tocar: "¿Adivinan cuáles son?" Se toca solo la intro y el chat arriesga.</li><li>El segundo mashup puede ser una propuesta del chat de la semana anterior.</li></ul>
+    <div class="temas"><i></i><i></i><em>2 temas</em></div>
+  </div>
+  <div class="blq" style="--c:#2fbf71">
+    <div class="h"><span class="k">B2 · Dedicatoria</span><span class="min">33:00 – 39:00 · 6 min</span></div>
+    <h3>Lado B</h3>
+    <p>Se lee una dedicatoria que llegó por mensaje o por el chat: a quién va, por qué esa canción. Se toca más lenta y más íntima, solo piano y una voz.</p>
+    <div class="temas"><i></i><em>1 tema</em></div>
+  </div>
+  <div class="blq" style="--c:#ff3b3b">
+    <div class="h"><span class="k">B3 · Cierre</span><span class="min">39:00 – 45:00 · 6 min</span></div>
+    <h3>Una más y nos vamos</h3>
+    <p>Parece que termina: saludos, la ficha de la semana que viene. Entonces alguien dice la frase del programa y suena la última, la que más pidió el chat.</p>
+    <ul><li>La frase "una más y nos vamos" la dice siempre uno de los tres, nunca la misma persona dos semanas seguidas.</li></ul>
+    <div class="temas"><i></i><em>1 tema · cierre</em></div>
+  </div>
+  <div class="pie"><span>Lado B</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 6 · Anatomía de un tema (clara) -->
+<section class="pag clara">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">06 / 08</span>
+  <div class="kick">Cómo se arma cada ficha</div>
+  <h2>Minuto y medio, en cuatro partes.</h2>
+  <p class="lead">Todas las fichas siguen la misma forma. Así cada tema entra justo en el tiempo y sale listo para cortar como clip.</p>
+  <div class="barra">
+    <div style="background:#ff3b3b"><b>Intro</b><span>PIANO</span></div>
+    <div style="background:#3d7bff"><b>Tema A</b><span>ESTRIBILLO</span></div>
+    <div style="background:#b04dff"><b>El cruce</b><span>TEMA B O CAMBIO</span></div>
+    <div style="background:#e7b24a;color:#1a1205"><b>Remate</b><span>FINAL</span></div>
+  </div>
+  <div class="reloj"><span>0:00</span><span>0:15</span><span>0:45</span><span>1:15 → 1:30</span></div>
+  <div class="pasos">
+    <div class="paso" style="--c:#ff3b3b"><span class="n">01</span><div><b>Intro de piano · 15 s</b><span>Unos acordes que ya dejan adivinar el tema. Es el gancho del clip.</span></div></div>
+    <div class="paso" style="--c:#3d7bff"><span class="n">02</span><div><b>Tema A · 30 s</b><span>Directo a la parte que todos conocen: estribillo o la estrofa más famosa.</span></div></div>
+    <div class="paso" style="--c:#b04dff"><span class="n">03</span><div><b>El cruce · 30 s</b><span>Entra la segunda canción, o la misma en otro estilo: tango, bolero, balada.</span></div></div>
+    <div class="paso" style="--c:#e7b24a"><span class="n">04</span><div><b>Remate · 15 s</b><span>Las tres voces juntas y un final cerrado. Sin fade.</span></div></div>
+  </div>
+  <div class="et">Ideas de cruces</div>
+  <div class="cruces">
+    <div class="cruce"><b>Tango<i>×</i>Reggaetón</b><span>La milonga con un hit de hoy.</span></div>
+    <div class="cruce"><b>Bolero<i>×</i>Rock nacional</b><span>Lo romántico que se pone duro.</span></div>
+    <div class="cruce"><b>Cumbia<i>×</i>Balada 80s</b><span>Lo que se baila contra lo que se llora.</span></div>
+    <div class="cruce"><b>Folklore<i>×</i>Pop actual</b><span>Una zamba que termina en el chart.</span></div>
+  </div>
+  <div class="pie"><span>Cómo se arma cada ficha</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 7 · Chat y salidas (oscura) -->
+<section class="pag oscura">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">07 / 08</span>
+  <div class="kick">La gente elige</div>
+  <h2>El chat también pone fichas.</h2>
+  <div class="chat">
+    <div class="msg" style="--c:#e7b24a"><span class="ic">01</span><div><b>Encuesta de apertura</b><span>Tres temas posibles para A3. Se abre en A1 y se cierra a los 15 minutos.</span></div></div>
+    <div class="msg" style="--c:#3d7bff"><span class="ic">02</span><div><b>Pedido libre</b><span>Lo que pide el chat en el momento, si el piano se lo anima.</span></div></div>
+    <div class="msg" style="--c:#b04dff"><span class="ic">03</span><div><b>Adiviná el mashup</b><span>Suena la intro de B1 y el chat arriesga cuáles son las dos canciones.</span></div></div>
+    <div class="msg" style="--c:#2fbf71"><span class="ic">04</span><div><b>Dedicatorias</b><span>Llegan por mensaje durante la semana o en el chat del vivo.</span></div></div>
+    <div class="msg" style="--c:#ff3b3b"><span class="ic">05</span><div><b>La última</b><span>El tema más pedido de la noche es el de "una más y nos vamos".</span></div></div>
+  </div>
+  <div class="kick">Una grabación, cuatro salidas</div>
+  <div class="salidas">
+    <div class="salida"><b><i>01</i>Vivo</b><span>El programa entero, 45 min, en streaming.</span></div>
+    <div class="salida"><b><i>02</i>VOD</b><span>Queda en el canal con capítulos por ficha.</span></div>
+    <div class="salida"><b><i>03</i>Clips 9:16</b><span>Cada ficha dura 1:30: es un reel tal cual sale.</span></div>
+    <div class="salida"><b><i>04</i>Audio</b><span>La lista de la noche, como podcast o playlist.</span></div>
+  </div>
+  <div class="pie"><span>La gente elige</span><span>Una más y nos vamos</span></div>
+</section>
+
+<!-- 8 · Equipo y pendientes (clara) -->
+<section class="pag clara">
+  <img class="marca" src="img/nexo.png" alt=""><span class="num">08 / 08</span>
+  <div class="kick">Al frente</div>
+  <h2>Tres voces y un piano.</h2>
+  <div class="equipo">
+    <div class="persona"><span class="neon">Seba</span><div><b>Rol a definir</b><span>Piano, voz o conducción: se reparte en el ensayo.</span></div></div>
+    <div class="persona"><span class="neon">Fede</span><div><b>Rol a definir</b><span>Piano, voz o conducción: se reparte en el ensayo.</span></div></div>
+    <div class="persona"><span class="neon">Karito</span><div><b>Rol a definir</b><span>Piano, voz o conducción: se reparte en el ensayo.</span></div></div>
+  </div>
+  <div class="et">Falta definir</div>
+  <ul class="pend">
+    <li><i></i><span><b>Logo final.</b> La rockola de neón es la referencia; se ajusta con la marca Nexo.</span></li>
+    <li><i></i><span><b>Quién toca el piano</b> y cómo se reparten las voces y la conducción.</span></li>
+    <li><i></i><span><b>Día, horario y canal</b> de emisión.</span></li>
+    <li><i></i><span><b>Duración:</b> 45 min es la propuesta; se puede estirar a 60 con más charla.</span></li>
+    <li><i></i><span><b>Derechos</b> de las versiones para el VOD y los clips en cada plataforma.</span></li>
+    <li><i></i><span><b>Ensayo general</b> y piloto en el sector Live set.</span></li>
+  </ul>
+  <div class="contacto">
+    <div><span class="et">Estudio</span><b>Hipólito Yrigoyen 4716</b></div>
+    <div><span class="et">Instagram</span><b>@nexo.studios.ar</b></div>
+    <div><span class="et">WhatsApp</span><b>+54 9 11 6745-1909</b></div>
+    <div><span class="et">Web</span><b>nexostudios.com.ar</b></div>
+  </div>
+  <div class="final"><span class="neon">¿Una más?</span></div>
+  <div class="pie"><span>Una más y nos vamos</span><span>Nexo Studios · San Martín</span></div>
+</section>
+
+</body>
+</html>
