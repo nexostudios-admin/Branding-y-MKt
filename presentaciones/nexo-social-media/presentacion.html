@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Nexo Social Media — Presentación de servicios</title>
+<link href="assets/fonts/local.css" rel="stylesheet">
+<style>
+  @page { size: 90mm 160mm; margin: 0; }
+  :root {
+    --bg:#050505; --card:#101010; --edge:#262626; --ink:#f5f5f5; --muted:#a3a3a3; --silver:#cfcfcf;
+    --red:#e3121b; --red2:#ff3b41;
+    --tit:"Space Grotesk","Inter",sans-serif; --mono:"Orbitron","Inter",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); }
+  body { font-family:Inter, sans-serif; font-size:11.5pt; line-height:1.4; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+
+  .slide { width:90mm; height:160mm; padding:11mm 7mm 13mm; position:relative; overflow:hidden; break-after:page; display:flex; flex-direction:column;
+    background: radial-gradient(110% 50% at 100% 0%, rgba(227,18,27,.13), transparent 60%), var(--bg); }
+  .slide:last-child { break-after:auto; }
+  /* corte rojo diagonal, como la X del logo */
+  .cut { position:absolute; width:0.9mm; height:60mm; right:9mm; top:-14mm; transform:rotate(36deg); background:linear-gradient(180deg, transparent, var(--red2) 35%, var(--red) 70%, transparent); box-shadow:0 0 3mm rgba(227,18,27,.6); }
+  .foot { position:absolute; left:7mm; right:7mm; bottom:4.5mm; display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:6.3pt; letter-spacing:.16em; color:var(--muted); }
+  .foot b { color:var(--ink); font-weight:700; }
+  .foot i { font-style:normal; color:var(--red2); }
+
+  .tag { font-family:var(--mono); font-size:7.3pt; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--red2); }
+  h1, h2 { font-family:var(--tit); font-weight:700; margin:0; letter-spacing:-.015em; }
+  h2 { font-size:24pt; line-height:1.03; margin:4pt 0 10pt; }
+  h2 em { font-style:normal; color:var(--red2); }
+  p { margin:0 0 8pt; }
+  .lead { font-size:12.5pt; color:var(--silver); }
+  .muted { color:var(--muted); font-size:9.8pt; }
+
+  /* número de área gigante, en contorno */
+  .big { position:absolute; right:5mm; bottom:9mm; font-family:var(--mono); font-weight:800; font-size:96pt; line-height:1; color:transparent; -webkit-text-stroke:1.1pt rgba(255,255,255,.10); letter-spacing:-.04em; }
+
+  .svc { border-top:1px solid var(--edge); padding:7pt 0 7pt; position:relative; z-index:1; }
+  .svc:last-of-type { border-bottom:1px solid var(--edge); }
+  .svc h3 { font-family:var(--tit); font-weight:700; font-size:13.5pt; margin:0 0 2pt; display:flex; gap:6pt; align-items:baseline; }
+  .svc h3 span { font-family:var(--mono); font-size:7.5pt; color:var(--red2); font-weight:800; letter-spacing:.08em; }
+  .svc p { margin:0 0 4pt; font-size:10pt; color:var(--silver); line-height:1.38; }
+  .chips { display:flex; flex-wrap:wrap; gap:3pt; }
+  .chips span { font-family:var(--mono); font-size:6.2pt; letter-spacing:.1em; text-transform:uppercase; border:1px solid rgba(255,59,65,.55); border-radius:2pt; padding:2pt 5pt; color:var(--ink); }
+
+  /* portada */
+  .cover { background: radial-gradient(80% 45% at 50% 34%, rgba(227,18,27,.26), transparent 65%), #000; align-items:center; text-align:center; padding-top:16mm; }
+  .cover .logo { width:56mm; height:56mm; border-radius:50%; box-shadow:0 0 10mm rgba(227,18,27,.35); }
+  .cover h1 { font-size:30pt; line-height:1; margin:9mm 0 6pt; }
+  .cover h1 em { font-style:normal; color:var(--red2); }
+  .cover .sub { font-family:var(--mono); font-size:7pt; letter-spacing:.24em; text-transform:uppercase; color:var(--silver); }
+  .cover .bar { width:18mm; height:.8mm; background:var(--red); margin:7mm auto 6mm; }
+  .cover .areas { font-family:var(--mono); font-size:6.6pt; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); margin-top:auto; margin-bottom:-4mm; line-height:2; }
+
+  /* manifiesto */
+  .manifesto { font-family:var(--tit); font-weight:700; font-size:30pt; line-height:1.0; letter-spacing:-.02em; margin:6mm 0 8mm; }
+  .manifesto em { font-style:normal; color:var(--red2); display:block; }
+
+  /* índice */
+  .idx { display:grid; grid-template-columns:13mm 1fr; border-top:1px solid var(--edge); padding:6.5pt 0; align-items:baseline; }
+  .idx:last-of-type { border-bottom:1px solid var(--edge); }
+  .idx .n { font-family:var(--mono); font-weight:800; font-size:15pt; color:var(--red2); }
+  .idx b { font-family:var(--tit); font-size:14.5pt; display:block; }
+  .idx span { font-size:9.3pt; color:var(--muted); }
+
+  /* diferencial */
+  .outs { display:grid; grid-template-columns:1fr 1fr; gap:5pt; margin:4pt 0 9pt; }
+  .out { background:var(--card); border:1px solid var(--edge); border-radius:7pt; padding:7pt 8pt; }
+  .out b { font-family:var(--tit); font-size:13pt; display:block; }
+  .out span { font-size:8.8pt; color:var(--muted); }
+  .one { font-family:var(--tit); font-weight:700; font-size:15pt; line-height:1.1; margin:2pt 0 7pt; }
+  .one em { font-style:normal; color:var(--red2); }
+
+  /* proceso */
+  .step { display:grid; grid-template-columns:11mm 1fr; gap:0 2mm; position:relative; padding-bottom:9pt; }
+  .step .dot { width:8mm; height:8mm; border-radius:50%; border:1.2pt solid var(--red); display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-weight:800; font-size:8pt; color:var(--ink); background:#000; position:relative; z-index:1; }
+  .step:not(:last-child)::before { content:""; position:absolute; left:4mm; top:8mm; bottom:0; width:1px; background:linear-gradient(180deg,var(--red),rgba(227,18,27,.15)); }
+  .step b { font-family:var(--tit); font-size:13pt; display:block; margin-top:1pt; }
+  .step span { font-size:9.6pt; color:var(--muted); }
+
+  /* equipo */
+  .roles { display:grid; grid-template-columns:1fr 1fr; gap:4.5pt; }
+  .role { border:1px solid var(--edge); border-left:2.5pt solid var(--red); border-radius:5pt; padding:5pt 7pt; background:var(--card); }
+  .role b { font-family:var(--tit); font-size:9.8pt; display:block; line-height:1.15; }
+  .role span { font-size:7.8pt; color:var(--muted); line-height:1.25; display:block; margin-top:1pt; }
+
+  /* contacto */
+  .contact { background: radial-gradient(90% 45% at 50% 0%, rgba(227,18,27,.32), transparent 65%), #000; }
+  .contact .logo { width:30mm; height:30mm; border-radius:50%; align-self:center; margin:0 0 6mm; box-shadow:0 0 6mm rgba(227,18,27,.35); }
+  .person { border-top:1px solid var(--edge); padding:6pt 0; }
+  .person b { font-family:var(--tit); font-size:15pt; }
+  .person b { display:block; line-height:1.15; }
+  .person span { font-family:var(--mono); font-size:6.4pt; letter-spacing:.14em; text-transform:uppercase; color:var(--red2); }
+  .data { margin-top:auto; border-top:1px solid var(--red); padding-top:7pt; font-size:10pt; line-height:1.7; }
+  .data div { display:flex; justify-content:space-between; }
+  .data span { font-family:var(--mono); font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- 01 PORTADA -->
+<section class="slide cover">
+  <img class="logo" src="assets/nexo-sm-circulo.png" alt="Nexo Social Media">
+  <h1>Contenido que <em>conecta.</em><br>Marcas que <em>venden.</em></h1>
+  <div class="sub">Un sector de Nexo Studios</div>
+  <div class="bar"></div>
+  <div class="areas">Estrategia · Marca · Contenido<br>Pauta · Web</div>
+</section>
+
+<!-- 02 QUIÉNES SOMOS -->
+<section class="slide">
+  <div class="cut"></div>
+  <div class="tag">Quiénes somos</div>
+  <div class="manifesto">No hacemos posteos.<em>Construimos marcas.</em></div>
+  <p class="lead">Nexo Social Media es el sector de Nexo Studios que lleva el contenido de una marca a resultados concretos: contactos, ventas y comunidad.</p>
+  <p class="muted">Estrategia, diseño, producción, pauta y web en un solo equipo, con un plan madre de 6 a 12 meses que ordena cada canal.</p>
+</section>
+
+<!-- 03 DIFERENCIAL -->
+<section class="slide">
+  <div class="cut"></div>
+  <div class="tag">Nuestro diferencial</div>
+  <h2>Tenemos <em>estudio propio.</em></h2>
+  <p class="lead">Producimos, grabamos y editamos en la misma casa: un centro integral de contenido en San Martín, Buenos Aires.</p>
+  <div class="one">Una grabación, <em>cuatro salidas.</em></div>
+  <div class="outs">
+    <div class="out"><b>Vivo</b><span>Streaming en directo</span></div>
+    <div class="out"><b>VOD</b><span>El programa completo</span></div>
+    <div class="out"><b>Clips</b><span>Reels y shorts</span></div>
+    <div class="out"><b>Podcast</b><span>Audio en plataformas</span></div>
+  </div>
+  <p class="muted">Sets de conducción, entrevistas y live set de música.</p>
+</section>
+
+<!-- 04 ÍNDICE -->
+<section class="slide">
+  <div class="cut"></div>
+  <div class="tag">Servicios</div>
+  <h2>Todo lo que tu marca necesita, <em>en un solo equipo.</em></h2>
+  <div class="idx"><span class="n">01</span><div><b>Estrategia</b><span>Plan comercial, comunicación y puesta a punto</span></div></div>
+  <div class="idx"><span class="n">02</span><div><b>Marca</b><span>Branding, diseño gráfico y copywriting</span></div></div>
+  <div class="idx"><span class="n">03</span><div><b>Contenido</b><span>Rodaje, edición, calendario y gestión</span></div></div>
+  <div class="idx"><span class="n">04</span><div><b>Pauta y CRM</b><span>Meta Ads, Google Ads y email marketing</span></div></div>
+  <div class="idx"><span class="n">05</span><div><b>Web</b><span>Sitios, tiendas y mantenimiento</span></div></div>
+</section>
+
+<!-- 05 ESTRATEGIA -->
+<section class="slide">
+  <div class="cut"></div><div class="big">01</div>
+  <div class="tag">Área 01</div>
+  <h2>Estrategia</h2>
+  <div class="svc"><h3><span>01</span>Estrategia y objetivos comerciales</h3>
+    <p>Plan de marketing de 6 a 12 meses con proyección de inversión y de resultados.</p>
+    <div class="chips"><span>Plan 6–12 meses</span><span>Inversión</span><span>Contactos</span><span>Facturación</span></div></div>
+  <div class="svc"><h3><span>02</span>Dirección de contenido</h3>
+    <p>Alineamos lo que la marca dice en el orgánico con lo que dice en la pauta.</p>
+    <div class="chips"><span>Orgánico</span><span>Publicitario</span></div></div>
+  <div class="svc"><h3><span>03</span>Puesta a punto de cuentas</h3>
+    <p>Bio, link de WhatsApp, destacadas, cuenta publicitaria y Business Manager.</p>
+    <div class="chips"><span>Perfil</span><span>WhatsApp</span><span>BM</span></div></div>
+</section>
+
+<!-- 06 MARCA -->
+<section class="slide">
+  <div class="cut"></div><div class="big">02</div>
+  <div class="tag">Área 02</div>
+  <h2>Marca</h2>
+  <div class="svc"><h3><span>04</span>Branding y manual de marca</h3>
+    <p>Identidad, logo, paleta, tipografías, tono de voz y manual en PDF con plantillas.</p>
+    <div class="chips"><span>Identidad</span><span>Manual</span><span>Plantillas</span></div></div>
+  <div class="svc"><h3><span>05</span>Diseño gráfico</h3>
+    <p>Piezas estáticas para el perfil orgánico y para la pauta, con o sin IA.</p>
+    <div class="chips"><span>Orgánico</span><span>Publicitario</span><span>Con o sin IA</span></div></div>
+  <div class="svc"><h3><span>06</span>Copywriting</h3>
+    <p>Guiones y textos para las piezas y la comunicación de la marca.</p>
+    <div class="chips"><span>Guiones</span><span>Textos</span></div></div>
+</section>
+
+<!-- 07 CONTENIDO -->
+<section class="slide">
+  <div class="cut"></div><div class="big">03</div>
+  <div class="tag">Área 03</div>
+  <h2>Contenido</h2>
+  <div class="svc"><h3><span>07</span>Filmmaking y fotografía</h3>
+    <p>Jornada de 4 a 6 horas con videógrafo, fotógrafo y plan de rodaje, en CABA y provincia.</p>
+    <div class="chips"><span>Video</span><span>Foto</span><span>Plan de rodaje</span></div></div>
+  <div class="svc"><h3><span>08</span>Edición de video</h3>
+    <p>Reels y videos para orgánico y pauta, con IA o de forma manual.</p>
+    <div class="chips"><span>Reels</span><span>Pauta</span></div></div>
+  <div class="svc"><h3><span>09</span>Calendario y gestión de redes</h3>
+    <p>Calendario mensual, publicación, mensajes, comunidad y reporte de resultados.</p>
+    <div class="chips"><span>Calendario</span><span>Publicación</span><span>Reporte</span></div></div>
+</section>
+
+<!-- 08 PAUTA -->
+<section class="slide">
+  <div class="cut"></div><div class="big">04</div>
+  <div class="tag">Área 04</div>
+  <h2>Pauta y CRM</h2>
+  <div class="svc"><h3><span>10</span>Meta Ads</h3>
+    <p>Campañas de perfil, interacción, mensajes, catálogo y ventas, con retargeting.</p>
+    <div class="chips"><span>Conversión</span><span>Catálogo DPA</span><span>Ventas</span></div></div>
+  <div class="svc"><h3><span>11</span>Google Ads</h3>
+    <p>Búsqueda, YouTube y Google Maps para posicionar la marca y el sitio.</p>
+    <div class="chips"><span>Búsqueda</span><span>YouTube</span><span>Maps</span></div></div>
+  <div class="svc"><h3><span>12</span>Email marketing</h3>
+    <p>Bienvenida, newsletter, venta cruzada y reactivación para vender otra vez.</p>
+    <div class="chips"><span>Fidelización</span><span>Recurrencia</span></div></div>
+</section>
+
+<!-- 09 WEB -->
+<section class="slide">
+  <div class="cut"></div><div class="big">05</div>
+  <div class="tag">Área 05</div>
+  <h2>Web</h2>
+  <div class="svc"><h3><span>13</span>Diseño y desarrollo web</h3>
+    <p>Sitios institucionales en WordPress y tiendas en Tiendanube pensadas para convertir.</p>
+    <div class="chips"><span>WordPress</span><span>Tiendanube</span></div></div>
+  <div class="svc"><h3><span>14</span>Ecommerce</h3>
+    <p>Catálogo, medios de pago, envíos e integración con Instagram Shopping.</p>
+    <div class="chips"><span>Catálogo</span><span>Pagos</span><span>Envíos</span></div></div>
+  <div class="svc"><h3><span>15</span>Mantenimiento web</h3>
+    <p>Banners, plugins y apps de cross-sell, upsell y reseñas, mes a mes.</p>
+    <div class="chips"><span>Banners</span><span>Apps</span><span>Conversión</span></div></div>
+</section>
+
+<!-- 10 PROCESO -->
+<section class="slide">
+  <div class="cut"></div>
+  <div class="tag">Cómo trabajamos</div>
+  <h2>Del plan a los <em>resultados.</em></h2>
+  <div class="step"><div class="dot">1</div><div><b>Diagnóstico</b><span>Entendemos la marca, el público y la cuenta.</span></div></div>
+  <div class="step"><div class="dot">2</div><div><b>Plan madre</b><span>Objetivos y plan de 6 a 12 meses.</span></div></div>
+  <div class="step"><div class="dot">3</div><div><b>Producción</b><span>Marca, rodaje, diseño y edición.</span></div></div>
+  <div class="step"><div class="dot">4</div><div><b>Activación</b><span>Publicación, pauta, email y web.</span></div></div>
+  <div class="step"><div class="dot">5</div><div><b>Medición</b><span>Reporte mensual y ajustes.</span></div></div>
+</section>
+
+<!-- 11 EQUIPO -->
+<section class="slide">
+  <div class="cut"></div>
+  <div class="tag">El equipo</div>
+  <h2>Un especialista <em>por canal.</em></h2>
+  <div class="roles">
+    <div class="role"><b>Project Manager</b><span>Estrategia y objetivos</span></div>
+    <div class="role"><b>Dirección de contenido</b><span>Orgánico y pauta</span></div>
+    <div class="role"><b>Meta Ads</b><span>Estrategia y pauta</span></div>
+    <div class="role"><b>Google Ads</b><span>Estrategia y pauta</span></div>
+    <div class="role"><b>Email marketing</b><span>Fidelización</span></div>
+    <div class="role"><b>Calendarizador</b><span>Calendario y subida</span></div>
+    <div class="role"><b>Diseño y desarrollo web</b><span>Sitios y tiendas</span></div>
+    <div class="role"><b>Diseño gráfico</b><span>Piezas estáticas</span></div>
+    <div class="role"><b>Editor de video</b><span>Orgánico y pauta</span></div>
+    <div class="role"><b>Copywriter</b><span>Guiones y textos</span></div>
+    <div class="role"><b>Filmmaker</b><span>Jornadas de rodaje</span></div>
+    <div class="role"><b>Fotógrafo</b><span>Fotografía de marca</span></div>
+  </div>
+</section>
+
+<!-- 12 CONTACTO -->
+<section class="slide contact">
+  <img class="logo" src="assets/nexo-sm-circulo.png" alt="Nexo Social Media">
+  <div class="tag" style="text-align:center">Contacto</div>
+  <h2 style="text-align:center">Hablemos de <em>tu marca.</em></h2>
+  <div class="person"><b>Fabricio Ortega</b><span>Producción general</span></div>
+  <div class="person"><b>Nicolás Lahargou</b><span>Dirección general</span></div>
+  <div class="person"><b>Federico Aguirre</b><span>Dirección general</span></div>
+  <div class="data">
+    <div><span>WhatsApp</span>+54 9 11 6745-1909</div>
+    <div><span>Instagram</span>@nexo.studios.ar</div>
+    <div><span>Web</span>nexostudios.com.ar</div>
+    <div><span>Estudio</span>H. Yrigoyen 4716, San Martín</div>
+  </div>
+</section>
+
+<script>
+  const s = [...document.querySelectorAll('.slide')];
+  s.forEach((el, i) => { if (!i) return; const f = document.createElement('div'); f.className = 'foot';
+    f.innerHTML = '<span><b>NEXO</b> <i>/</i> SOCIAL MEDIA</span><span>' + String(i + 1).padStart(2, '0') + ' <i>/</i> ' + String(s.length).padStart(2, '0') + '</span>'; el.appendChild(f); });
+</script>
+</body>
+</html>
