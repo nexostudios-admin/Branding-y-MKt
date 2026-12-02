@@ -657,3 +657,38 @@ body { background: #fff; }
 @media (min-width: 768px) { .pasos.pasos-4 { grid-template-columns: repeat(4, 1fr); } }
 html { scroll-behavior: smooth; }
 #pedir-presupuesto { scroll-margin-top: 140px; }
+/* Empresas que confían en Masherr */
+.clientes-sec { position: relative; overflow: hidden; padding-bottom: 64px; }
+.clientes-sec .rayas { opacity: .5; }
+.cli-cab { display: grid; gap: 24px; align-items: end; position: relative; }
+@media (min-width: 900px) { .cli-cab { grid-template-columns: 1.4fr 1fr; } }
+.cli-cab .titulo-seccion { color: #fff; margin: 0; }
+.cli-datos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cli-datos div { border-top: 3px solid var(--celeste, #9AAEFF); padding-top: 12px; }
+.cli-datos b { display: block; font-family: var(--titulos); font-size: clamp(26px, 4vw, 40px); line-height: 1.05; color: #fff; }
+.cli-datos span { color: #B9BDC8; font-size: 14px; }
+.cli-tipos { list-style: none; padding: 0; margin: 22px 0 30px; display: flex; flex-wrap: wrap; gap: 8px; position: relative; }
+.cli-tipos li { border: 1px solid #3A4060; color: #D7DAE6; border-radius: 999px; padding: 6px 14px; font-size: 13px; }
+.cli-marquesina { display: grid; gap: 14px; position: relative;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.cli-fila { display: flex; width: max-content; }
+.cli-pista { list-style: none; margin: 0; padding: 0 7px; display: flex; gap: 14px; animation: cli-desliza 46s linear infinite; }
+.cli-fila.inv .cli-pista { animation-direction: reverse; animation-duration: 52s; }
+.cli-marquesina:hover .cli-pista { animation-play-state: paused; }
+@keyframes cli-desliza { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+.cli { flex: none; width: 260px; display: flex; align-items: center; gap: 14px; background: #fff; border-radius: 16px; padding: 14px 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.25); transition: transform .25s ease, box-shadow .25s ease; }
+.cli:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+.cli-vis { width: 56px; height: 56px; flex: none; display: grid; place-items: center; }
+.cli-vis img { max-width: 56px; max-height: 56px; object-fit: contain; }
+.cli-mono { width: 56px; height: 56px; border-radius: 14px; background: var(--azul); color: #fff; font-family: var(--titulos); font-size: 21px; letter-spacing: .02em;
+  display: grid; place-items: center; position: relative; overflow: hidden; }
+.cli-mono::after { content: ""; position: absolute; right: -8px; top: 6px; width: 34px; height: 44px; opacity: .35;
+  background: repeating-linear-gradient(to bottom, var(--celeste, #9AAEFF) 0 3px, transparent 3px 7px); transform: skewX(-18deg); }
+.cli-txt { min-width: 0; }
+.cli-txt b { display: block; font-family: var(--titulos); font-size: 16px; line-height: 1.2; color: var(--negro); }
+.cli-txt span { font-size: 12px; color: var(--texto-2); text-transform: uppercase; letter-spacing: .06em; }
+@media (prefers-reduced-motion: reduce) {
+  .cli-marquesina { -webkit-mask-image: none; mask-image: none; padding: 0 16px; }
+  .cli-fila { width: auto; } .cli-pista { animation: none; flex-wrap: wrap; justify-content: center; }
+  .cli-pista[aria-hidden="true"] { display: none; } }

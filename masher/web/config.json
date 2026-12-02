@@ -70,5 +70,76 @@
   "supabase": {
     "url": "https://clfvtjizmuyhytehytxh.supabase.co",
     "key": "sb_publishable_oBBW35FzOZwabAyGDgwAnA_69wEp6hx"
-  }
+  },
+  "_ayuda_clientes": "Empresas que confían en Masherr. Si se agrega un logo en sitio/img/clientes/<slug>.png (o .svg, .webp), se muestra en lugar de las iniciales. Usar logos solo con permiso de cada empresa.",
+  "clientes": [
+    {
+      "nombre": "Puma Sports",
+      "tipo": "Industria"
+    },
+    {
+      "nombre": "Universidad Nacional de San Martín",
+      "corto": "UNSAM",
+      "tipo": "Educación"
+    },
+    {
+      "nombre": "Andpatelec SRL",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Laboratorios Bernabó",
+      "tipo": "Industria"
+    },
+    {
+      "nombre": "Municipalidad de General San Martín",
+      "corto": "Municipalidad de San Martín",
+      "tipo": "Sector público"
+    },
+    {
+      "nombre": "Industrial Textil Argentina",
+      "corto": "Arciel",
+      "tipo": "Industria"
+    },
+    {
+      "nombre": "Air Clear S.A.",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Constructora Karpos",
+      "tipo": "Construcción"
+    },
+    {
+      "nombre": "Overcon Constructora",
+      "tipo": "Construcción"
+    },
+    {
+      "nombre": "Soafra",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Treos",
+      "tipo": "Automotor"
+    },
+    {
+      "nombre": "C.F.V. S.A.S.",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Diebold Nixdorf Argentina S.A.",
+      "corto": "Diebold Nixdorf",
+      "tipo": "Tecnología"
+    },
+    {
+      "nombre": "Mehcco S.A.",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Q Electric S.A.",
+      "tipo": "Empresa"
+    },
+    {
+      "nombre": "Maxge SRL",
+      "tipo": "Empresa"
+    }
+  ]
 }

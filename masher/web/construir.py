@@ -474,6 +474,28 @@ def es_consumible(p):
     return n in CONS_NOMBRES or any(k in n for k in _CONS_PAL)
 consumibles = [p for p in productos if es_consumible(p) and p['imgs'] and not p.get('_sinfoto')]
 consumibles.sort(key=lambda p: (norm(p['nombre']) not in CONS_NOMBRES, not p['disponible']))
+# ---------------------------------------------------------------- Empresas que confían en Masherr
+def _slug(t): return re.sub(r'[^a-z0-9]+', '-', norm(t)).strip('-')
+def _iniciales(t):
+    ws = [w for w in re.findall(r"[A-Za-zÁÉÍÓÚÑáéíóúñ]+", t) if w.lower() not in ('de', 'del', 'la', 'sa', 'srl', 'sas', 's', 'a', 'r', 'l')]
+    return (ws[0][0] + (ws[1][0] if len(ws) > 1 else ws[0][1:2])).upper() if ws else '·'
+def _cliente(c, r):
+    sl = _slug(c['nombre']); logo = next((f'img/clientes/{sl}.{x}' for x in ('svg', 'png', 'webp') if (SITIO / 'img' / 'clientes' / f'{sl}.{x}').exists()), None)
+    vis = f'<img src="{r}{logo}" alt="{e(c["nombre"])}" loading="lazy">' if logo else f'<span class="cli-mono" aria-hidden="true">{_iniciales(c.get("corto") or c["nombre"])}</span>'
+    return f'<li class="cli"><div class="cli-vis">{vis}</div><div class="cli-txt"><b>{e(c.get("corto") or c["nombre"])}</b><span>{e(c.get("tipo", ""))}</span></div></li>'
+def clientes_html(r='', id_t='t-clientes'):
+    cl = CFG.get('clientes') or []
+    if len(cl) < 4: return ''
+    mitad = (len(cl) + 1) // 2
+    fila = lambda xs, inv: f'<div class="cli-fila{" inv" if inv else ""}"><ul class="cli-pista">{"".join(_cliente(c, r) for c in xs)}</ul><ul class="cli-pista" aria-hidden="true">{"".join(_cliente(c, r) for c in xs)}</ul></div>'
+    tipos = [t for t in ['Industria', 'Sector público', 'Construcción', 'Educación', 'Tecnología', 'Automotor'] if any(c.get('tipo') == t for c in cl)]
+    return f"""<section class="seccion clientes-sec oscuro" aria-labelledby="{id_t}"><div class="rayas" aria-hidden="true"></div><div class="contenedor">
+  <div class="cli-cab"><div><p class="rotulo">Clientes</p><h2 class="titulo-seccion" id="{id_t}">Empresas e instituciones que ya confían en nosotros.</h2></div>
+    <div class="cli-datos"><div><b>{len(cl)}+</b><span>empresas e instituciones</span></div><div><b>Nación y Provincia</b><span>proveedores del Estado</span></div></div></div>
+  <ul class="cli-tipos">{''.join(f'<li>{e(t)}</li>' for t in tipos)}</ul>
+</div>
+<div class="cli-marquesina" role="list" aria-label="Empresas que confían en Masherr">{fila(cl[:mitad], False)}{fila(cl[mitad:], True)}</div></section>"""
+
 def riel_consumibles(r=''):
     vistos, lista, resto = set(), [], []
     for p in consumibles:
@@ -539,6 +561,7 @@ inicio = f"""
   <ul class="marcas">{''.join(f'<li><a href="tienda/?marca={__import__("urllib.parse").parse.quote(m)}">{e(m)}</a></li>' for m in MARCAS_TOP)}</ul>
 </div></section>
 {riel('agua-jardin', 'Agua, limpieza y jardín')}
+{clientes_html()}
 <section class="seccion resenas-sec oscuro" aria-labelledby="t-res"><div class="rayas" aria-hidden="true"></div><div class="contenedor resenas">
   <div class="nota-google"><b class="num">4,7</b><span class="estrellas">{ESTRELLAS}</span><span>131 opiniones en Google</span></div>
   <div><p class="rotulo">Lo que dicen de nosotros</p><h2 id="t-res" class="cita">“Se tomaron el tiempo para buscar la que yo necesitaba.”</h2><p class="bajada">— Lorena, reseña en Google</p>
@@ -675,6 +698,7 @@ empresas = f"""
     <p class="bajada">Recibimos tu lista de productos, tu planilla o el pliego de la compra y te enviamos un presupuesto con disponibilidad, marcas y plazo de entrega.</p>
     <p style="margin-top:20px"><a class="boton claro" href="#pedir-presupuesto">Pedir presupuesto</a></p></div>
 </section>
+{clientes_html('../', 't-clientes-emp')}
 <section class="seccion" aria-labelledby="t-recep"><div class="contenedor">
   <p class="rotulo">Recepción de presupuestos</p>
   <h2 class="titulo-seccion" id="t-recep">Mandanos el pedido como lo tengas.</h2>
