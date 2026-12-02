@@ -63,6 +63,12 @@ Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edi
 - Las tasas de conversión, CTR y retención son referencias de mercado, no datos del canal.
 - Nombrar responsable del piloto y del paquete comercial; definir presupuesto total antes del arranque.
 
-## Campaña de lanzamiento, temporada 2027 (borrador v1, dic. 2026)
+## Campaña de lanzamiento, temporada 2027 (borrador v2, dic. 2026)
 
-En `pilotos/con-todo-respeto/` (HTML para celular + PDF). Temporada 2027 solo para YouTube y Kick, con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte." El hilo de toda la campaña es el bip de censura, que en cada pieza falla. Seis cortos de 45–60 s para grabar en una jornada en Nexo: Corte comercial, No preguntar, El chat, Interrogatorio, Espejo y Plano secuencia. Pendiente: referencias de Talo Silveira (Pocket Film), fecha de estreno y lectura con Andrea.
+En `pilotos/con-todo-respeto/` (HTML para celular + PDF; capturas de referencia en `referencias/`). Temporada 2027 solo para YouTube y Kick, con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
+
+- **Referencias de estilo:** Pocket Films (@pocket_films, Talo Silveyra y Diego Cipolla: cortos de ficción de un minuto, de género, con cámara de cine) y Rocco Romano (actor y director creativo, ficción para redes).
+- **Formato:** 6 micro películas de 50–60 s, cada una de un género, con Andrea actuando. El anuncio llega en el giro final. El hilo es el bip de censura, que en cada pieza falla.
+- **Piezas:** 01 Al aire (terror) · 02 Crudo (misterio) · 03 Notificaciones (thriller) · 04 Interrogatorio (noir) · 05 Espejo (drama) · 06 Detrás (plano secuencia por los decorados, Andrea como ella misma).
+- **Rodaje:** 1 jornada larga en Nexo, 4 sets (tele, entrevistas, camarín, archivo). Hace falta cámara de cine: las PTZ no sirven para esto.
+- **Pendiente:** fecha de estreno, lectura con Andrea, si dirige Pocket Films y si la silueta de la 04 es un doble o un creador real.
