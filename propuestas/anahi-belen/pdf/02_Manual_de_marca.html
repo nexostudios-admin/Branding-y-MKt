@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Anahí Belén · 02 · Manual de marca</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+@page { size: A4; margin: 0; }
+:root{
+  --carbon:#151214; --carbon2:#221D20; --hueso:#F4EEE7; --nude:#E6CFC0; --arena:#C9A992;
+  --moca:#6B4A3F; --fram:#C8325A; --fram2:#F2B8C6; --gris:#8C8085;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#555}
+body{font-family:Inter,sans-serif;color:var(--carbon);font-size:9.4pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:var(--hueso);padding:18mm 16mm 16mm}
+.dark{background:var(--carbon);color:var(--hueso)}
+.nude{background:var(--nude)}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.92}
+.serif{font-family:'Playfair Display',serif}
+.it{font-family:'Playfair Display',serif;font-style:italic}
+.script{font-family:Allura,cursive;font-weight:400}
+.kick{font-size:7.4pt;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--fram)}
+.dark .kick{color:var(--fram2)}
+h1.t{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:44pt;line-height:.9;margin:4mm 0 3mm}
+h1.t em{font-family:'Playfair Display',serif;font-style:italic;text-transform:none;font-weight:400;color:var(--fram)}
+.dark h1.t em{color:var(--fram2)}
+h3{font-size:10.5pt;font-weight:700;margin-bottom:1.5mm}
+.lead{font-size:11pt;line-height:1.5;max-width:150mm}
+.muted{color:var(--gris)}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:6.8pt;letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+.num{position:absolute;right:16mm;top:12mm;font-family:Anton,sans-serif;font-size:10pt;color:var(--gris)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
+.card{background:#fff;border-radius:3mm;padding:5mm}
+.dark .card{background:var(--carbon2)}
+.tag{display:inline-block;font-size:6.8pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:1mm 2.4mm;border-radius:10mm;background:var(--fram);color:#fff}
+.rule{height:.3mm;background:currentColor;opacity:.18;margin:5mm 0}
+ul.b{list-style:none}
+ul.b li{padding-left:4mm;position:relative;margin-bottom:1.4mm}
+ul.b li:before{content:"";position:absolute;left:0;top:1.9mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--fram)}
+table{width:100%;border-collapse:collapse;font-size:8.4pt}
+th{text-align:left;font-size:6.8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-weight:600;padding:2mm 2mm;border-bottom:.4mm solid var(--carbon)}
+td{padding:2.2mm 2mm;border-bottom:.2mm solid rgba(0,0,0,.12);vertical-align:top}
+.dark td{border-color:rgba(255,255,255,.12)} .dark th{border-color:var(--hueso)}
+/* reel mockups */
+.reel{aspect-ratio:9/16;border-radius:2.5mm;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:3mm}
+.reel .v{position:absolute;left:2.5mm;bottom:2mm;font-size:7pt;font-weight:700}
+.r1{background:radial-gradient(circle at 60% 30%,#5b4a48,#151214 70%)}
+.r2{background:linear-gradient(160deg,#E6CFC0,#C9A992)}
+.r3{background:radial-gradient(circle at 40% 70%,#3a2a6b,#120f1f 70%)}
+.r4{background:linear-gradient(180deg,#F2B8C6,#C8325A)}
+.r5{background:radial-gradient(circle at 50% 20%,#7c6a5f,#2a2224 75%)}
+.r6{background:linear-gradient(180deg,#8fb4c9,#d9c3ae)}
+.ov{font-size:6.6pt;line-height:1.3;font-weight:500;max-width:85%}
+.swatch{height:30mm;border-radius:3mm;padding:3mm;display:flex;flex-direction:column;justify-content:flex-end;font-size:7.4pt}
+.pill{display:inline-block;border:.3mm solid currentColor;border-radius:10mm;padding:.8mm 2.6mm;font-size:7pt;margin:0 1mm 1.2mm 0}
+.big{font-family:Anton,sans-serif;font-size:30pt;line-height:1}
+.step{display:grid;grid-template-columns:14mm 1fr;gap:3mm;margin-bottom:4mm}
+.step .n{font-family:Anton,sans-serif;font-size:22pt;color:var(--fram);line-height:1}
+.dark .step .n{color:var(--fram2)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:1.4mm}
+.cal div{background:#fff;border-radius:1.6mm;padding:1.6mm;min-height:20mm;font-size:6.6pt;line-height:1.25}
+.cal b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:9pt;margin-bottom:.8mm}
+.cal .h{background:none;min-height:auto;padding:0 0 1mm;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:6.4pt;color:var(--gris)}
+.c-m{border-left:1.2mm solid var(--fram)} .c-e{border-left:1.2mm solid var(--moca)} .c-c{border-left:1.2mm solid var(--arena)} .c-l{border-left:1.2mm solid #7a8fa6} .c-s{border-left:1.2mm solid var(--carbon)}
+.c-x{background:transparent!important;border:.3mm dashed #bbb}
+.dot{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;vertical-align:-.3mm;margin-right:1.2mm}
+.field{border-bottom:.3mm solid rgba(0,0,0,.35);height:7mm;margin-bottom:1mm}
+.check li{list-style:none;padding-left:6mm;position:relative;margin-bottom:1.6mm}
+.check li:before{content:"";position:absolute;left:0;top:.6mm;width:3mm;height:3mm;border:.35mm solid currentColor;border-radius:.6mm}
+</style>
+</head>
+<body>
+<!-- 1 PORTADA -->
+<section class="page dark" style="padding:0">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 75% 20%,#4a2a33 0%,transparent 55%),radial-gradient(ellipse at 10% 90%,#3a2a24 0%,transparent 50%)"></div>
+  <div style="position:absolute;left:16mm;top:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.25em;text-transform:uppercase;opacity:.7"><span>Anahí Belén · 02 · Manual de marca</span><span>Dic 2026</span></div>
+  <div style="position:absolute;left:14mm;top:58mm;font-family:Anton;font-size:118pt;line-height:.82;text-transform:uppercase;color:var(--hueso)">Manual<br>de<br><span style="color:var(--fram)">marca.</span></div>
+  <div class="script" style="position:absolute;right:16mm;top:150mm;font-size:64pt;color:var(--fram2);transform:rotate(-6deg)">Anahí Belén</div>
+  <div style="position:absolute;left:16mm;bottom:40mm;width:120mm">
+    <div class="it" style="font-size:16pt;line-height:1.3">Concepto, voz, firma, color, tipografía y dirección de arte de <b style="font-style:normal">@anahi.belen17</b></div>
+  </div>
+  <div style="position:absolute;left:16mm;right:16mm;bottom:16mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;opacity:.6"><span>Referencias: @karolnesbik · @jullbianchi</span><span>Nexo Studios</span></div>
+</section>
+
+
+<!-- 7 CONCEPTO -->
+<section class="page dark">
+  <span class="num">02</span>
+  <div class="kick">02 · Manual de marca</div>
+  <h1 class="t" style="font-size:58pt">Fuerte por<br>dentro, se nota<br><em>por fuera.</em></h1>
+  <p class="lead" style="margin-top:4mm">El concepto une a las dos referencias. De Karol toma <b>el mensaje que te ordena la cabeza</b>; de Juli, <b>el cuerpo y la vida que resultan de ser constante</b>. Anahí no vende un cuerpo: vende la disciplina tranquila que lo construye.</p>
+  <div class="grid2" style="margin-top:9mm">
+    <div class="card"><div class="kick">Propósito</div><p style="margin-top:2mm;font-size:10.5pt" class="it">Que entrenar deje de ser castigo y se vuelva la forma en que te cuidás.</p></div>
+    <div class="card"><div class="kick">Promesa</div><p style="margin-top:2mm;font-size:10.5pt" class="it">Si me seguís, vas a entrenar con más ganas y con menos culpa.</p></div>
+  </div>
+  <h3 style="margin-top:8mm">Posicionamiento</h3>
+  <p>Para <b>mujeres de 18 a 35</b> que arrancan y abandonan el gimnasio, Anahí es <b>la amiga constante</b> que entrena de verdad, explica simple y habla de lo que pasa en la cabeza. A diferencia de las cuentas que solo muestran resultados, <b>muestra el proceso</b> y te invita a hacerlo con ella.</p>
+  <h3 style="margin-top:6mm">Arquetipo: la Compañera con algo de Heroína</h3>
+  <p>Cercana, real, de igual a igual (Compañera), con la determinación de quien se pone metas y las cumple (Heroína). Nunca la gurú que mira desde arriba.</p>
+  <div style="margin-top:6mm">
+    <span class="pill">Constante</span><span class="pill">Real</span><span class="pill">Cálida</span><span class="pill">Disciplinada</span><span class="pill">Con propósito</span><span class="pill">Femenina y fuerte</span>
+  </div>
+  <div class="foot"><span>Concepto</span><span>Manual de marca</span></div>
+</section>
+
+
+<!-- 8 VOZ -->
+<section class="page">
+  <span class="num">03</span>
+  <div class="kick">02 · Manual de marca</div>
+  <h1 class="t">Tono de <em>voz</em></h1>
+  <p class="lead">Habla como le hablaría a una amiga en el vestuario: voseo argentino, frases cortas, primera persona. Primero la emoción, después el dato.</p>
+  <table style="margin-top:7mm">
+    <tr><th style="width:26%">Es</th><th style="width:26%">No es</th><th>Ejemplo</th></tr>
+    <tr><td><b>Cercana</b></td><td>Condescendiente</td><td class="it">"Yo también falté tres semanas. Volví igual."</td></tr>
+    <tr><td><b>Directa</b></td><td>Agresiva</td><td class="it">"No necesitás ganas. Necesitás un horario."</td></tr>
+    <tr><td><b>Con propósito</b></td><td>Predicadora</td><td class="it">"Entreno para agradecer el cuerpo que tengo, no para odiarlo."</td></tr>
+    <tr><td><b>Simple</b></td><td>Técnica de más</td><td class="it">"Bajá como si te sentaras en una silla que está lejos."</td></tr>
+    <tr><td><b>Honesta</b></td><td>Perfecta</td><td class="it">"Hoy entrené mal. Pero entrené."</td></tr>
+  </table>
+  <div class="grid2" style="margin-top:9mm">
+    <div class="card">
+      <h3>Palabras de la marca</h3>
+      <span class="pill">constancia</span><span class="pill">proceso</span><span class="pill">volver</span><span class="pill">elegirte</span><span class="pill">hecho, no perfecto</span><span class="pill">juntas</span><span class="pill">cuidarte</span><span class="pill">día 1</span>
+    </div>
+    <div class="card">
+      <h3>Palabras prohibidas</h3>
+      <span class="pill" style="color:var(--gris)">quemar</span><span class="pill" style="color:var(--gris)">culpa</span><span class="pill" style="color:var(--gris)">cuerpo de verano</span><span class="pill" style="color:var(--gris)">sin excusas</span><span class="pill" style="color:var(--gris)">detox</span><span class="pill" style="color:var(--gris)">perfecta</span>
+    </div>
+  </div>
+  <div class="card" style="margin-top:6mm;background:var(--carbon);color:var(--hueso)">
+    <div class="kick" style="color:var(--fram2)">Firma verbal</div>
+    <p class="it" style="font-size:16pt;margin-top:2mm">"Hecho, no perfecto."</p>
+    <p style="margin-top:2mm">Cierra captions, nombra la serie insignia y es el hashtag propio: <b>#HechoNoPerfecto</b>.</p>
+  </div>
+  <div class="foot"><span>Voz</span><span>Manual de marca</span></div>
+</section>
+
+
+<!-- 9 FIRMA -->
+<section class="page">
+  <span class="num">04</span>
+  <div class="kick">02 · Manual de marca</div>
+  <h1 class="t">La <em>firma</em></h1>
+  <p class="lead">La marca personal no necesita isotipo: necesita una firma que se reconozca en una portada de reel y en una remera. Dos piezas: la firma manuscrita y el bloque tipográfico.</p>
+  <div style="background:var(--carbon);border-radius:3mm;height:62mm;margin-top:7mm;display:flex;align-items:center;justify-content:center;position:relative">
+    <span class="script" style="font-size:72pt;color:var(--hueso)">Anahí Belén</span>
+    <span style="position:absolute;bottom:5mm;font-size:7pt;letter-spacing:.4em;color:var(--fram2);text-transform:uppercase">Fitness · Lifestyle · Mentalidad</span>
+  </div>
+  <div class="grid3" style="margin-top:5mm">
+    <div style="background:var(--hueso);border:.3mm solid #ddd;border-radius:3mm;height:36mm;display:flex;align-items:center;justify-content:center"><span class="script" style="font-size:34pt;color:var(--carbon)">Anahí</span></div>
+    <div style="background:var(--fram);border-radius:3mm;height:36mm;display:flex;align-items:center;justify-content:center;flex-direction:column"><span class="anton" style="font-size:24pt;color:#fff">ANAHÍ</span><span class="it" style="color:#fff;font-size:11pt">belén</span></div>
+    <div style="background:var(--nude);border-radius:3mm;height:36mm;display:flex;align-items:center;justify-content:center"><span class="anton" style="font-size:18pt;color:var(--carbon);text-align:center">Hecho,<br><span style="color:var(--fram)">no perfecto</span></span></div>
+  </div>
+  <div class="grid3" style="margin-top:2mm;font-size:7.4pt" >
+    <p class="muted">Firma corta: sobre fotos, marca de agua, stickers.</p>
+    <p class="muted">Bloque: portadas, merch, presentaciones a marcas.</p>
+    <p class="muted">Sello de la serie insignia.</p>
+  </div>
+  <div class="grid2" style="margin-top:8mm">
+    <div><h3>Sí</h3><ul class="b"><li>Firma en hueso sobre fondo oscuro o en carbón sobre claro.</li><li>Dejar aire alrededor: el alto de la "A" como margen mínimo.</li><li>Tamaño mínimo en reel: 1/4 del ancho de pantalla.</li></ul></div>
+    <div><h3>No</h3><ul class="b"><li>Deformar, rotar más de 8° o agregar sombras.</li><li>Ponerla sobre fondos con mucho detalle sin una sombra suave detrás.</li><li>Usar frambuesa sobre frambuesa o firma sobre la cara.</li></ul></div>
+  </div>
+  <div class="foot"><span>Firma</span><span>Tipos: Allura · Anton · Playfair Display</span></div>
+</section>
+
+
+<!-- 10 COLOR Y TIPO -->
+<section class="page">
+  <span class="num">05</span>
+  <div class="kick">02 · Manual de marca</div>
+  <h1 class="t">Color y <em>tipografía</em></h1>
+  <p class="lead">Base oscura y cálida como el gimnasio de Karol, piel y tierra como los looks que más funcionan, y un solo acento para lo que importa.</p>
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:2mm;margin-top:7mm">
+    <div class="swatch" style="background:var(--carbon);color:#fff"><b>Carbón</b>#151214<br>Fondo principal · 40%</div>
+    <div class="swatch" style="background:var(--hueso);border:.3mm solid #ddd"><b>Hueso</b>#F4EEE7<br>25%</div>
+    <div class="swatch" style="background:var(--nude)"><b>Nude</b>#E6CFC0<br>15%</div>
+    <div class="swatch" style="background:var(--moca);color:#fff"><b>Moca</b>#6B4A3F<br>10%</div>
+    <div class="swatch" style="background:var(--fram);color:#fff"><b>Frambuesa</b>#C8325A<br>Acento 7%</div>
+    <div class="swatch" style="background:var(--fram2)"><b>Rosa</b>#F2B8C6<br>3%</div>
+  </div>
+  <p class="muted" style="margin-top:2mm;font-size:7.4pt">La frambuesa se usa solo para una palabra clave, un número o un llamado a la acción. Nunca como fondo de un reel completo, salvo la serie insignia.</p>
+  <div style="margin-top:9mm;display:grid;grid-template-columns:1fr 1.3fr;gap:6mm;align-items:start">
+    <div class="card" style="background:var(--carbon);color:var(--hueso)"><div class="anton" style="font-size:48pt">Aa</div><b>Anton</b><p style="font-size:8pt;opacity:.75">Títulos, portadas, números de serie. Siempre en mayúscula.</p></div>
+    <div class="card"><div class="anton" style="font-size:26pt">DÍA 12 DE 30</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Portada · Anton 100% · interletrado +1%</p></div>
+    <div class="card"><div class="it" style="font-size:44pt">Aa</div><b>Playfair Display Itálica</b><p style="font-size:8pt;color:var(--gris)">Palabra emocional dentro de un título, citas, subtítulos.</p></div>
+    <div class="card"><div class="it" style="font-size:18pt;line-height:1.2">"Hoy entrené mal. <span style="color:var(--fram)">Pero entrené.</span>"</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Frase sobre b-roll · Playfair itálica</p></div>
+    <div class="card"><div style="font-size:40pt;font-weight:600">Aa</div><b>Inter</b><p style="font-size:8pt;color:var(--gris)">Subtítulos de reel, textos de carrusel, captions en pantalla.</p></div>
+    <div class="card"><div style="font-size:10pt;font-weight:600;line-height:1.4">Bajá lento, 3 segundos.<br>Subí con fuerza, 1 segundo.</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Subtítulos · Inter SemiBold, blanco con sombra suave</p></div>
+  </div>
+  <div class="foot"><span>Color y tipografía</span><span>Las tres fuentes son gratuitas (Google Fonts)</span></div>
+</section>
+
+
+<!-- 11 DIRECCIÓN DE ARTE -->
+<section class="page dark">
+  <span class="num">06</span>
+  <div class="kick">02 · Manual de marca</div>
+  <h1 class="t">Dirección <em>de arte</em></h1>
+  <p class="lead">Tres climas visuales, uno por cada tipo de contenido. Así la grilla se ve variada pero siempre de la misma marca.</p>
+  <div class="grid3" style="margin-top:7mm">
+    <div>
+      <div class="reel r1" style="height:78mm;aspect-ratio:auto"><span class="it" style="font-size:13pt;line-height:1.2">"No necesitás ganas.<br><span style="color:var(--fram2)">Necesitás un horario."</span></span></div>
+      <h3 style="margin-top:3mm">Gym oscuro · mensaje</h3>
+      <p style="font-size:8pt;opacity:.8">Luz cálida de arriba o de costado, ropa negra o tierra, plano medio. Movimiento lento, cámara fija o con trípode. Frase al centro.</p>
+    </div>
+    <div>
+      <div class="reel r2" style="height:78mm;aspect-ratio:auto;color:var(--carbon)"><span class="anton" style="font-size:20pt">3 errores<br>en tu<br><span style="color:var(--fram)">hip thrust</span></span></div>
+      <h3 style="margin-top:3mm">Luz natural · educativo</h3>
+      <p style="font-size:8pt;opacity:.8">Gimnasio con ventanas o casa con pared lisa. Plano entero para ver la técnica. Título en Anton en el tercio superior.</p>
+    </div>
+    <div>
+      <div class="reel r6" style="height:78mm;aspect-ratio:auto"><span class="script" style="font-size:28pt">un domingo<br>conmigo</span></div>
+      <h3 style="margin-top:3mm">Exterior · lifestyle</h3>
+      <p style="font-size:8pt;opacity:.8">Hora dorada, plazas, rambla, escapadas. Plano abierto, Anahí chica en el cuadro. Título en firma manuscrita.</p>
+    </div>
+  </div>
+  <div class="rule"></div>
+  <div class="grid2">
+    <div><h3>Reglas de pantalla</h3><ul class="b"><li>Todo texto adentro de la zona segura: 14% libre arriba y 22% libre abajo (ahí van los botones de Instagram).</li><li>Máximo 12 palabras por pantalla.</li><li>Subtítulos siempre: el 80% mira sin sonido.</li><li>Portada con título legible en la grilla (recorte 3:4).</li></ul></div>
+    <div><h3>Vestuario y set</h3><ul class="b"><li>Base de prendas lisas negras, nude, moca y un toque rosa.</li><li>Logos de marcas solo cuando hay acuerdo.</li><li>Un "rincón de marca" fijo en casa (pared lisa + afiche de la serie) como el calendario de Karol.</li></ul></div>
+  </div>
+  <div class="foot"><span>Dirección de arte</span><span>Manual de marca</span></div>
+</section>
+
+</body>
+</html>

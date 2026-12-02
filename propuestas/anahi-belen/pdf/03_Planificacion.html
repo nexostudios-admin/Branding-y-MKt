@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Anahí Belén · 03 · Planificación</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+@page { size: A4; margin: 0; }
+:root{
+  --carbon:#151214; --carbon2:#221D20; --hueso:#F4EEE7; --nude:#E6CFC0; --arena:#C9A992;
+  --moca:#6B4A3F; --fram:#C8325A; --fram2:#F2B8C6; --gris:#8C8085;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#555}
+body{font-family:Inter,sans-serif;color:var(--carbon);font-size:9.4pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:var(--hueso);padding:18mm 16mm 16mm}
+.dark{background:var(--carbon);color:var(--hueso)}
+.nude{background:var(--nude)}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.92}
+.serif{font-family:'Playfair Display',serif}
+.it{font-family:'Playfair Display',serif;font-style:italic}
+.script{font-family:Allura,cursive;font-weight:400}
+.kick{font-size:7.4pt;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--fram)}
+.dark .kick{color:var(--fram2)}
+h1.t{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:44pt;line-height:.9;margin:4mm 0 3mm}
+h1.t em{font-family:'Playfair Display',serif;font-style:italic;text-transform:none;font-weight:400;color:var(--fram)}
+.dark h1.t em{color:var(--fram2)}
+h3{font-size:10.5pt;font-weight:700;margin-bottom:1.5mm}
+.lead{font-size:11pt;line-height:1.5;max-width:150mm}
+.muted{color:var(--gris)}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:6.8pt;letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+.num{position:absolute;right:16mm;top:12mm;font-family:Anton,sans-serif;font-size:10pt;color:var(--gris)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm}
+.card{background:#fff;border-radius:3mm;padding:5mm}
+.dark .card{background:var(--carbon2)}
+.tag{display:inline-block;font-size:6.8pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:1mm 2.4mm;border-radius:10mm;background:var(--fram);color:#fff}
+.rule{height:.3mm;background:currentColor;opacity:.18;margin:5mm 0}
+ul.b{list-style:none}
+ul.b li{padding-left:4mm;position:relative;margin-bottom:1.4mm}
+ul.b li:before{content:"";position:absolute;left:0;top:1.9mm;width:1.6mm;height:1.6mm;border-radius:50%;background:var(--fram)}
+table{width:100%;border-collapse:collapse;font-size:8.4pt}
+th{text-align:left;font-size:6.8pt;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);font-weight:600;padding:2mm 2mm;border-bottom:.4mm solid var(--carbon)}
+td{padding:2.2mm 2mm;border-bottom:.2mm solid rgba(0,0,0,.12);vertical-align:top}
+.dark td{border-color:rgba(255,255,255,.12)} .dark th{border-color:var(--hueso)}
+/* reel mockups */
+.reel{aspect-ratio:9/16;border-radius:2.5mm;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:3mm}
+.reel .v{position:absolute;left:2.5mm;bottom:2mm;font-size:7pt;font-weight:700}
+.r1{background:radial-gradient(circle at 60% 30%,#5b4a48,#151214 70%)}
+.r2{background:linear-gradient(160deg,#E6CFC0,#C9A992)}
+.r3{background:radial-gradient(circle at 40% 70%,#3a2a6b,#120f1f 70%)}
+.r4{background:linear-gradient(180deg,#F2B8C6,#C8325A)}
+.r5{background:radial-gradient(circle at 50% 20%,#7c6a5f,#2a2224 75%)}
+.r6{background:linear-gradient(180deg,#8fb4c9,#d9c3ae)}
+.ov{font-size:6.6pt;line-height:1.3;font-weight:500;max-width:85%}
+.swatch{height:30mm;border-radius:3mm;padding:3mm;display:flex;flex-direction:column;justify-content:flex-end;font-size:7.4pt}
+.pill{display:inline-block;border:.3mm solid currentColor;border-radius:10mm;padding:.8mm 2.6mm;font-size:7pt;margin:0 1mm 1.2mm 0}
+.big{font-family:Anton,sans-serif;font-size:30pt;line-height:1}
+.step{display:grid;grid-template-columns:14mm 1fr;gap:3mm;margin-bottom:4mm}
+.step .n{font-family:Anton,sans-serif;font-size:22pt;color:var(--fram);line-height:1}
+.dark .step .n{color:var(--fram2)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:1.4mm}
+.cal div{background:#fff;border-radius:1.6mm;padding:1.6mm;min-height:20mm;font-size:6.6pt;line-height:1.25}
+.cal b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:9pt;margin-bottom:.8mm}
+.cal .h{background:none;min-height:auto;padding:0 0 1mm;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:6.4pt;color:var(--gris)}
+.c-m{border-left:1.2mm solid var(--fram)} .c-e{border-left:1.2mm solid var(--moca)} .c-c{border-left:1.2mm solid var(--arena)} .c-l{border-left:1.2mm solid #7a8fa6} .c-s{border-left:1.2mm solid var(--carbon)}
+.c-x{background:transparent!important;border:.3mm dashed #bbb}
+.dot{display:inline-block;width:2.4mm;height:2.4mm;border-radius:50%;vertical-align:-.3mm;margin-right:1.2mm}
+.field{border-bottom:.3mm solid rgba(0,0,0,.35);height:7mm;margin-bottom:1mm}
+.check li{list-style:none;padding-left:6mm;position:relative;margin-bottom:1.6mm}
+.check li:before{content:"";position:absolute;left:0;top:.6mm;width:3mm;height:3mm;border:.35mm solid currentColor;border-radius:.6mm}
+</style>
+</head>
+<body>
+<!-- 1 PORTADA -->
+<section class="page dark" style="padding:0">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 75% 20%,#4a2a33 0%,transparent 55%),radial-gradient(ellipse at 10% 90%,#3a2a24 0%,transparent 50%)"></div>
+  <div style="position:absolute;left:16mm;top:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.25em;text-transform:uppercase;opacity:.7"><span>Anahí Belén · 03 · Planificación</span><span>Dic 2026</span></div>
+  <div style="position:absolute;left:14mm;top:58mm;font-family:Anton;font-size:118pt;line-height:.82;text-transform:uppercase;color:var(--hueso)">Mapa<br>viral y<br><span style="color:var(--fram)">plan.</span></div>
+  <div class="script" style="position:absolute;right:16mm;top:150mm;font-size:64pt;color:var(--fram2);transform:rotate(-6deg)">Anahí Belén</div>
+  <div style="position:absolute;left:16mm;bottom:40mm;width:120mm">
+    <div class="it" style="font-size:16pt;line-height:1.3">Mapa viral, pilares, formatos, hooks, serie insignia y plan de 90 días de <b style="font-style:normal">@anahi.belen17</b></div>
+  </div>
+  <div style="position:absolute;left:16mm;right:16mm;bottom:16mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;opacity:.6"><span>Referencias: @karolnesbik · @jullbianchi</span><span>Nexo Studios</span></div>
+</section>
+
+
+<!-- 12 MAPA VIRAL -->
+<section class="page">
+  <span class="num">02</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Mapa <em>viral</em></h1>
+  <p class="lead">Un reel se vuelve viral cuando pasa cuatro filtros seguidos. Cada contenido del plan se diseña para un objetivo final: que lo compartan, lo guarden, lo comenten o te sigan.</p>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:8mm">
+    <div style="background:var(--carbon);color:#fff;border-radius:3mm;padding:4mm"><div class="anton" style="font-size:20pt;color:var(--fram2)">0–2 s</div><b>Freno</b><p style="font-size:7.8pt;opacity:.8;margin-top:1mm">Imagen en movimiento + texto que interpela. Si no frena el dedo, no existe.</p></div>
+    <div style="background:var(--moca);color:#fff;border-radius:3mm;padding:4mm"><div class="anton" style="font-size:20pt">2–8 s</div><b>Retención</b><p style="font-size:7.8pt;opacity:.8;margin-top:1mm">Abrir una pregunta que se cierra al final. Cortes cada 1,5–2 s.</p></div>
+    <div style="background:var(--arena);border-radius:3mm;padding:4mm"><div class="anton" style="font-size:20pt">8–20 s</div><b>Emoción o valor</b><p style="font-size:7.8pt;margin-top:1mm">Identificación ("soy yo") o utilidad ("lo necesito"). Una idea por reel.</p></div>
+    <div style="background:var(--fram);color:#fff;border-radius:3mm;padding:4mm"><div class="anton" style="font-size:20pt">Final</div><b>Acción</b><p style="font-size:7.8pt;opacity:.9;margin-top:1mm">Loop al inicio o pedido concreto: "mandáselo a…", "guardalo para…".</p></div>
+  </div>
+  <h3 style="margin-top:9mm">Los cuatro gatillos y qué los activa</h3>
+  <table>
+    <tr><th>Gatillo</th><th>Lo que siente quien mira</th><th>Formato que lo activa</th><th>Pedido final</th></tr>
+    <tr><td><span class="dot" style="background:var(--fram)"></span><b>Compartir</b></td><td>"Esto dice quién soy" / "esto es para ella"</td><td>Frase de identidad sobre b-roll</td><td class="it">"Mandáselo a tu compañera de gym"</td></tr>
+    <tr><td><span class="dot" style="background:var(--moca)"></span><b>Guardar</b></td><td>"Lo voy a necesitar"</td><td>Rutina, tips, errores, carrusel</td><td class="it">"Guardalo para tu próximo día de pierna"</td></tr>
+    <tr><td><span class="dot" style="background:var(--arena)"></span><b>Comentar</b></td><td>"Tengo algo para decir"</td><td>Opinión, pregunta abierta, "¿vos qué hacés?"</td><td class="it">"Contame en una palabra…"</td></tr>
+    <tr><td><span class="dot" style="background:var(--carbon)"></span><b>Seguir</b></td><td>"Quiero ver cómo sigue"</td><td>Serie numerada, storytime en partes</td><td class="it">"Mañana, día 13"</td></tr>
+  </table>
+  <div class="card" style="margin-top:7mm"><b>Fórmula de identidad</b> (la que llevó a Karol a 81–94 mil): <span class="it" style="font-size:11pt">"Me convertí en la que <u>[hábito admirable]</u> porque <u>[motivo profundo]</u>."</span> Ejemplo: <span class="it">"Me convertí en la que entrena a las 6 porque a la noche ya no me elijo."</span></div>
+  <div class="foot"><span>Mapa viral</span><span>Planificación</span></div>
+</section>
+
+
+<!-- 13 MATRIZ -->
+<section class="page dark">
+  <span class="num">03</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Matriz <em>crecer · fidelizar · vender</em></h1>
+  <p class="lead">Cada contenido tiene un trabajo. Si todos buscan vistas, la cuenta crece pero no vende; si todos venden, no crece. Esta es la mezcla.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin-top:8mm">
+    <div class="card" style="border-top:1.5mm solid var(--fram)"><div class="big">50%</div><div class="kick" style="margin:1mm 0 3mm">Crecer</div><p style="font-size:8.2pt">Llegar a quien no te conoce. Frases de identidad, tendencias de audio, humor de gym, reels cortos de 6 a 12 s.</p><p style="margin-top:3mm;font-size:7.6pt;opacity:.7">Mide: alcance a no seguidores, compartidos.</p></div>
+    <div class="card" style="border-top:1.5mm solid var(--arena)"><div class="big">35%</div><div class="kick" style="margin:1mm 0 3mm;color:var(--arena)">Fidelizar</div><p style="font-size:8.2pt">Que la que te encontró se quede. Serie insignia, storytime, rutinas, detrás de escena, respuestas a comentarios.</p><p style="margin-top:3mm;font-size:7.6pt;opacity:.7">Mide: guardados, comentarios, respuestas a historias.</p></div>
+    <div class="card" style="border-top:1.5mm solid #7a8fa6"><div class="big">15%</div><div class="kick" style="margin:1mm 0 3mm;color:#a9bccc">Vender</div><p style="font-size:8.2pt">Convertir. Testimonios, antes y después de alumnas, reel de "cómo trabajo", colaboraciones con marcas integradas a la historia.</p><p style="margin-top:3mm;font-size:7.6pt;opacity:.7">Mide: clics en link, DMs con palabra clave.</p></div>
+  </div>
+  <h3 style="margin-top:10mm">El recorrido de una seguidora</h3>
+  <div style="display:flex;align-items:stretch;gap:2mm;margin-top:3mm;font-size:8pt">
+    <div class="card" style="flex:1"><b>1. Me encuentra</b><br>Reel de frase que le compartió una amiga.</div>
+    <div class="card" style="flex:1"><b>2. Me sigue</b><br>Ve la grilla: entiende qué hago y que hay una serie.</div>
+    <div class="card" style="flex:1"><b>3. Me guarda</b><br>Usa mis rutinas. Empieza a confiar.</div>
+    <div class="card" style="flex:1"><b>4. Me escribe</b><br>Comenta una palabra clave y recibe la guía gratis por DM.</div>
+    <div class="card" style="flex:1;background:var(--fram)"><b>5. Me compra</b><br>Plan, coaching o código de marca.</div>
+  </div>
+  <div class="foot"><span>Matriz de objetivos</span><span>Planificación</span></div>
+</section>
+
+
+<!-- 14 PILARES -->
+<section class="page">
+  <span class="num">04</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Cinco <em>pilares</em></h1>
+  <p class="lead">Los temas de los que habla la marca. Cada semana tiene que tocar al menos cuatro.</p>
+  <div style="margin-top:7mm;display:grid;gap:3mm">
+    <div class="card c-m" style="display:grid;grid-template-columns:42mm 1fr 30mm;gap:4mm;align-items:center"><div><div class="anton" style="font-size:16pt">Mentalidad</div><span class="muted">30% · de Karol</span></div><p>Frases de identidad, disciplina, propósito y (si es parte de su vida) fe. Gimnasio oscuro, texto al centro.</p><span class="tag">Compartir</span></div>
+    <div class="card c-e" style="display:grid;grid-template-columns:42mm 1fr 30mm;gap:4mm;align-items:center"><div><div class="anton" style="font-size:16pt">Educativo</div><span class="muted">25% · de Juli</span></div><p>Rutinas de 4–5 ejercicios, errores de técnica, cómo armar una semana, qué comer antes de entrenar.</p><span class="tag" style="background:var(--moca)">Guardar</span></div>
+    <div class="card c-c" style="display:grid;grid-template-columns:42mm 1fr 30mm;gap:4mm;align-items:center"><div><div class="anton" style="font-size:16pt">Proceso</div><span class="muted">20% · serie</span></div><p>Serie insignia "Hecho, no perfecto", progresos reales, días malos, check-ins mensuales.</p><span class="tag" style="background:var(--carbon)">Seguir</span></div>
+    <div class="card c-l" style="display:grid;grid-template-columns:42mm 1fr 30mm;gap:4mm;align-items:center"><div><div class="anton" style="font-size:16pt">Lifestyle</div><span class="muted">15% · de Juli</span></div><p>Un día conmigo, outfits de entrenamiento, escapadas, comida real, rutina de mañana.</p><span class="tag" style="background:#7a8fa6">Comentar</span></div>
+    <div class="card c-s" style="display:grid;grid-template-columns:42mm 1fr 30mm;gap:4mm;align-items:center"><div><div class="anton" style="font-size:16pt">Comunidad</div><span class="muted">10% · de ambas</span></div><p>Entrenar con amigas, encuentros, respuestas a preguntas, historias de seguidoras, colaboraciones.</p><span class="tag" style="background:var(--arena);color:var(--carbon)">Vender</span></div>
+  </div>
+  <div class="card" style="margin-top:6mm;background:var(--carbon);color:var(--hueso)"><b>Mezcla ganadora:</b> los mejores reels cruzan dos pilares. Mentalidad + Comunidad: <span class="it">"Rodeate de amigas que te esperan en el gym."</span> Educativo + Proceso: <span class="it">"Día 9: lo que corregí de mi sentadilla."</span></div>
+  <div class="foot"><span>Pilares</span><span>Planificación</span></div>
+</section>
+
+
+<!-- 15 FORMATOS -->
+<section class="page">
+  <span class="num">05</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Seis <em>formatos</em> fijos</h1>
+  <p class="lead">Recetas repetibles. Cuantos menos formatos, más rápido se produce y más reconocible es la cuenta.</p>
+  <table style="margin-top:6mm">
+    <tr><th style="width:22%">Formato</th><th style="width:12%">Duración</th><th>Estructura</th><th style="width:16%">Pilar</th></tr>
+    <tr><td><b>F1 · La frase</b></td><td>6–10 s</td><td>B-roll entrenando en gimnasio oscuro. Una frase de identidad al centro, Playfair itálica. Audio en tendencia, bajo. Loop limpio.</td><td>Mentalidad</td></tr>
+    <tr><td><b>F2 · La rutina</b></td><td>20–35 s</td><td>Título "4 ejercicios para…" (0–2 s). Un ejercicio cada 5 s con series y repeticiones en pantalla. Cierre: "guardalo".</td><td>Educativo</td></tr>
+    <tr><td><b>F3 · El error</b></td><td>15–25 s</td><td>"Si hacés esto en tu ___, frená." Muestra mal (cruz roja) → muestra bien (tilde) → por qué, en una línea.</td><td>Educativo</td></tr>
+    <tr><td><b>F4 · Día X de 30</b></td><td>10–20 s</td><td>Abre en el afiche de la serie tachando el día. Un aprendizaje del día en cámara o en texto. "Mañana, día X+1".</td><td>Proceso</td></tr>
+    <tr><td><b>F5 · Te cuento</b></td><td>30–50 s</td><td>A cámara, sentada en el gym (como los storytimes de Karol). Arranca con el final: "Dejé el gym 4 veces. Esta es la quinta." Subtítulos palabra por palabra.</td><td>Proceso · Comunidad</td></tr>
+    <tr><td><b>F6 · Un día conmigo</b></td><td>20–40 s</td><td>Mini vlog en 12–15 clips de 2 s: despertar, comida, gym, salida. Título en firma manuscrita. Voz en off o texto.</td><td>Lifestyle</td></tr>
+    <tr><td><b>C · Carrusel</b></td><td>6–8 placas</td><td>Placa 1 = promesa grande en Anton. 2–7 = una idea por placa. Última = resumen + "guardalo". Fondos hueso y carbón alternados.</td><td>Educativo</td></tr>
+  </table>
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:2.4mm;margin-top:7mm">
+    <div class="reel r1"><span class="it" style="font-size:8pt">"Hoy entrené mal. Pero entrené."</span><span class="v">F1</span></div>
+    <div class="reel r2" style="color:var(--carbon)"><span class="anton" style="font-size:10pt">4 ejercicios para glúteo</span><span class="v" style="color:var(--carbon)">F2</span></div>
+    <div class="reel r5"><span class="anton" style="font-size:9pt">Si hacés esto en tu sentadilla, <span style="color:var(--fram2)">frená</span></span><span class="v">F3</span></div>
+    <div class="reel r4"><span class="anton" style="font-size:16pt">Día 12<br><span style="font-size:9pt">de 30</span></span><span class="v">F4</span></div>
+    <div class="reel r1"><span class="ov">Dejé el gym 4 veces. Esta es la quinta.</span><span class="v">F5</span></div>
+    <div class="reel r6"><span class="script" style="font-size:15pt">un día conmigo</span><span class="v">F6</span></div>
+  </div>
+  <div class="foot"><span>Formatos</span><span>Planificación</span></div>
+</section>
+
+
+<!-- 16 HOOKS -->
+<section class="page dark">
+  <span class="num">06</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Banco de <em>hooks</em></h1>
+  <p class="lead">30 primeras frases listas para usar. Se completan los espacios y se graban en tanda.</p>
+  <div class="grid2" style="margin-top:6mm;gap:4mm 8mm;font-size:8.4pt">
+    <div>
+      <div class="kick">Identidad · F1</div>
+      <ol style="padding-left:5mm;margin:2mm 0 4mm">
+        <li>Me convertí en la que ___ porque ___.</li>
+        <li>Rodeate de amigas que te esperan en el gym.</li>
+        <li>No necesitás ganas. Necesitás un horario.</li>
+        <li>Hoy entrené mal. Pero entrené.</li>
+        <li>Entreno para agradecerle a mi cuerpo, no para castigarlo.</li>
+        <li>La versión de mí que viene me lo va a agradecer.</li>
+        <li>Nadie me aplaude a las 7 de la mañana. Igual vengo.</li>
+        <li>Si estás leyendo esto, hoy te toca entrenar.</li>
+      </ol>
+      <div class="kick">Educativo · F2 / F3 / Carrusel</div>
+      <ol start="9" style="padding-left:5mm;margin:2mm 0 4mm">
+        <li>Si hacés esto en tu ___, frená.</li>
+        <li>4 ejercicios para ___ que no estás haciendo.</li>
+        <li>El error que te frena en ___ (y cómo lo arreglé).</li>
+        <li>Así armo mi semana si solo tengo 3 días.</li>
+        <li>Lo que como antes de entrenar a la mañana.</li>
+        <li>Guardá esto para tu próximo día de pierna.</li>
+        <li>Rutina para tu primer día en el gym, sin vergüenza.</li>
+        <li>Lo que nadie te explica de ___.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="kick">Proceso · F4 / F5</div>
+      <ol start="17" style="padding-left:5mm;margin:2mm 0 4mm">
+        <li>Dejé el gym 4 veces. Esta es la quinta.</li>
+        <li>Día ___ de 30 y esto es lo que cambió.</li>
+        <li>Lo que nadie ve de mis días de entrenamiento.</li>
+        <li>Hace un año no podía ___. Hoy…</li>
+        <li>Te cuento por qué casi dejo todo esta semana.</li>
+        <li>Primer mes entrenando en serio: honestamente…</li>
+      </ol>
+      <div class="kick">Lifestyle / Comunidad · F6</div>
+      <ol start="23" style="padding-left:5mm;margin:2mm 0 4mm">
+        <li>Un domingo conmigo, versión real.</li>
+        <li>POV: tu amiga te arrastra al gym y ahora no podés parar.</li>
+        <li>Lo que llevo en mi bolso del gym.</li>
+        <li>3 outfits para entrenar con lo que ya tenés.</li>
+        <li>Mi rutina de mañana para no fallarme.</li>
+        <li>Contame en una palabra por qué entrenás.</li>
+        <li>Respondo lo que más me preguntan.</li>
+        <li>Mandáselo a la amiga que entrena con vos.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="foot"><span>Hooks</span><span>Planificación</span></div>
+</section>
+
+
+<!-- 17 SERIE INSIGNIA -->
+<section class="page" style="background:var(--fram);color:#fff">
+  <span class="num" style="color:#fff;opacity:.7">07</span>
+  <div class="kick" style="color:#fff;opacity:.8">03 · Serie insignia</div>
+  <h1 class="t" style="font-size:66pt">Hecho,<br>no <em style="color:var(--carbon)">perfecto.</em></h1>
+  <p class="lead">30 días, un reel por día hábil. Inspirada en "Hazlo por 28 días" de Karol, pero con un giro: el reto no es entrenar perfecto, es <b>no cortar la racha</b>, aunque sea con 10 minutos.</p>
+  <div class="grid2" style="margin-top:8mm">
+    <div>
+      <h3>Mecánica</h3>
+      <ul class="b" style="--x:1"><li>Afiche de 30 casilleros en la pared de casa, con la firma. Cada reel arranca tachando el día.</li><li>Día 1: reel de presentación + invitación a sumarse.</li><li>Las que se suman comentan "ADENTRO" y reciben el afiche imprimible por DM.</li><li>Días 7, 14, 21 y 30: check-in a cámara con lo aprendido.</li><li>Día 30: carrusel con capturas de las seguidoras que terminaron.</li></ul>
+    </div>
+    <div>
+      <h3>Por qué funciona</h3>
+      <ul class="b"><li>La numeración genera hábito de volver (el piso estable de 40 mil de Karol).</li><li>La palabra clave "ADENTRO" arma una lista de interesadas para vender después.</li><li>Produce prueba social real para el plan pago.</li><li>Se repite cada trimestre con otra temporada.</li></ul>
+    </div>
+  </div>
+  <div style="margin-top:8mm;background:var(--hueso);color:var(--carbon);border-radius:3mm;padding:5mm">
+    <div style="display:flex;justify-content:space-between;align-items:end;margin-bottom:3mm"><span class="anton" style="font-size:14pt">Afiche · 30 días</span><span class="script" style="font-size:20pt">Anahí</span></div>
+    <div style="display:grid;grid-template-columns:repeat(10,1fr);gap:1.4mm">
+      <div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--carbon);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">✕</div><div style="background:var(--fram);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">7</div>
+      <div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">8</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">9</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">10</div>
+      <div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">11</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">12</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">13</div><div style="border:.6mm solid var(--fram);aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:var(--fram)">14</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">15</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">16</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">17</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">18</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">19</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">20</div>
+      <div style="border:.6mm solid var(--fram);aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:var(--fram)">21</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">22</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">23</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">24</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">25</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">26</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">27</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">28</div><div style="border:.3mm solid #ccc;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton;color:#aaa">29</div><div style="background:var(--fram);color:#fff;aspect-ratio:1;border-radius:1mm;display:flex;align-items:center;justify-content:center;font-family:Anton">30</div>
+    </div>
+    <p style="font-size:7.2pt;margin-top:2.5mm" class="muted">Marcados en frambuesa: días de check-in a cámara (7, 14, 21) y cierre (30).</p>
+  </div>
+  <div class="foot" style="color:#fff;opacity:.7"><span>Serie insignia</span><span>#HechoNoPerfecto</span></div>
+</section>
+
+
+<!-- 18 PLAN 90 DÍAS -->
+<section class="page">
+  <span class="num">08</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Plan de <em>90 días</em></h1>
+  <p class="lead">Tres fases de un mes. Cada una tiene un objetivo, una frecuencia y una meta que se mide contra la línea de base de la pág. "Punto de partida" del PDF 01 Corporativo.</p>
+  <div style="margin-top:7mm;display:grid;gap:4mm">
+    <div class="card" style="display:grid;grid-template-columns:34mm 1fr;gap:5mm;border-left:2mm solid var(--carbon)">
+      <div><div class="anton" style="font-size:26pt">Mes 1</div><div class="it" style="font-size:12pt">Fundación</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Enero</p></div>
+      <div><ul class="b"><li>Optimizar bio, foto, destacadas y 3 fijados (PDF 04, "Perfil optimizado").</li><li>4 reels + 1 carrusel por semana, historias todos los días.</li><li>Testear los 6 formatos: al menos 2 reels de cada uno.</li><li>Grabar el banco de b-roll del gimnasio (30 clips).</li></ul><p style="margin-top:2mm"><b>Meta:</b> vistas promedio por reel +30% · identificar los 2 formatos ganadores.</p></div>
+    </div>
+    <div class="card" style="display:grid;grid-template-columns:34mm 1fr;gap:5mm;border-left:2mm solid var(--fram)">
+      <div><div class="anton" style="font-size:26pt;color:var(--fram)">Mes 2</div><div class="it" style="font-size:12pt">La serie</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Febrero</p></div>
+      <div><ul class="b"><li>Lanzar "Hecho, no perfecto" (30 días). 5 reels de la serie + 2 reels de crecimiento por semana.</li><li>Palabra clave "ADENTRO" con respuesta automática por DM.</li><li>Primera colaboración: reel con amiga o con otra creadora chica.</li><li>Duplicar los formatos ganadores del mes 1.</li></ul><p style="margin-top:2mm"><b>Meta:</b> +25% de seguidores · 150 personas en la lista "ADENTRO".</p></div>
+    </div>
+    <div class="card" style="display:grid;grid-template-columns:34mm 1fr;gap:5mm;border-left:2mm solid #7a8fa6">
+      <div><div class="anton" style="font-size:26pt;color:#7a8fa6">Mes 3</div><div class="it" style="font-size:12pt">Monetizar</div><p class="muted" style="font-size:7.4pt;margin-top:1mm">Marzo</p></div>
+      <div><ul class="b"><li>Lanzar el primer producto: guía o plan de 4 semanas (PDF 04, "Escalera de monetización").</li><li>Reels de testimonio de las que terminaron la serie.</li><li>Armar el media kit con los números de los meses 1 y 2.</li><li>Contactar 10 marcas locales (ropa deportiva, suplementos, gimnasios).</li></ul><p style="margin-top:2mm"><b>Meta:</b> primeras 10 ventas · 1 marca con acuerdo de canje o pago.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Plan de 90 días</span><span>Ene · Feb · Mar 2027</span></div>
+</section>
+
+
+<!-- 19 SEMANA TIPO + MES -->
+<section class="page">
+  <span class="num">09</span>
+  <div class="kick">03 · Planificación</div>
+  <h1 class="t">Calendario · <em>mes 1</em></h1>
+  <p class="lead">Semana tipo de 5 publicaciones en el feed. Los fines de semana son solo historias. Publicar a la hora con más seguidores activos (PDF 01 Corporativo, "Punto de partida"); si no se sabe, probar 12:30 y 20:30.</p>
+  <div style="margin:5mm 0 3mm;font-size:7.4pt">
+    <span class="dot" style="background:var(--fram)"></span>Mentalidad &nbsp; <span class="dot" style="background:var(--moca)"></span>Educativo &nbsp; <span class="dot" style="background:var(--arena)"></span>Proceso &nbsp; <span class="dot" style="background:#7a8fa6"></span>Lifestyle &nbsp; <span class="dot" style="background:var(--carbon)"></span>Comunidad
+  </div>
+  <div class="cal">
+    <div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div><div class="h">Dom</div>
+    <div class="c-m"><b>S1</b>F1 · "No necesitás ganas, necesitás un horario"</div><div class="c-e">F2 · Rutina de glúteo para arrancar</div><div class="c-c">F5 · "Dejé el gym 4 veces"</div><div class="c-e">Carrusel · Cómo armar tu semana en 3 días</div><div class="c-l">F6 · Un viernes conmigo</div><div class="c-x">Historias · encuesta</div><div class="c-x">Historias · plan de la semana</div>
+    <div class="c-m"><b>S2</b>F1 · "Me convertí en la que…"</div><div class="c-e">F3 · Error en la sentadilla</div><div class="c-s">F1 · "Rodeate de amigas que te esperan"</div><div class="c-e">F2 · 4 ejercicios de espalda</div><div class="c-l">F6 · Lo que llevo en mi bolso</div><div class="c-x">Historias · caja de preguntas</div><div class="c-x">Historias · respuestas</div>
+    <div class="c-m"><b>S3</b>F1 · "Hoy entrené mal. Pero entrené."</div><div class="c-e">Carrusel · Qué como antes de entrenar</div><div class="c-c">F5 · Mi primer mes entrenando en serio</div><div class="c-e">F3 · Error en el hip thrust</div><div class="c-s">F5 · Respondo lo que más me preguntan</div><div class="c-x">Historias · detrás de escena</div><div class="c-x">Historias · adelanto serie</div>
+    <div class="c-m"><b>S4</b>F1 · Formato ganador del mes</div><div class="c-e">F2 · Rutina de pierna completa</div><div class="c-l">F6 · Un domingo conmigo</div><div class="c-c">F4 · Teaser: "El lunes empieza…"</div><div class="c-fram c-c" style="background:var(--fram);color:#fff;border:none">F4 · Día 0: presentación de la serie</div><div class="c-x">Historias · cuenta regresiva</div><div class="c-x">Revisión mensual</div>
+  </div>
+  <div class="grid2" style="margin-top:6mm">
+    <div class="card"><h3>Historias todos los días</h3><p style="font-size:8pt">3 a 7 por día: 1 de entrenamiento, 1 personal, 1 interactiva (encuesta, pregunta, quiz). Compartir cada reel nuevo con un sticker de "nuevo post".</p></div>
+    <div class="card"><h3>Regla del 24/7</h3><p style="font-size:8pt">Responder todos los comentarios en la primera hora y todos los DMs en 24 h. Los primeros 60 minutos definen el alcance.</p></div>
+  </div>
+  <div class="foot"><span>Calendario</span><span>Mes 1 · Fundación</span></div>
+</section>
+
+</body>
+</html>
