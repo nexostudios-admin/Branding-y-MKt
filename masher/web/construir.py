@@ -481,7 +481,9 @@ def _iniciales(t):
     return (ws[0][0] + (ws[1][0] if len(ws) > 1 else ws[0][1:2])).upper() if ws else '·'
 def _cliente(c, r):
     sl = _slug(c['nombre']); logo = next((f'img/clientes/{sl}.{x}' for x in ('svg', 'png', 'webp') if (SITIO / 'img' / 'clientes' / f'{sl}.{x}').exists()), None)
-    vis = f'<img src="{r}{logo}" alt="{e(c["nombre"])}" loading="lazy">' if logo else f'<span class="cli-mono" aria-hidden="true">{_iniciales(c.get("corto") or c["nombre"])}</span>'
+    if logo:
+        return f'<li class="cli con-logo" title="{e(c["nombre"])}"><div class="cli-logo"><img src="{r}{logo}" alt="{e(c["nombre"])}" loading="lazy"></div><span>{e(c.get("tipo", ""))}</span></li>'
+    vis = f'<span class="cli-mono" aria-hidden="true">{_iniciales(c.get("corto") or c["nombre"])}</span>'
     return f'<li class="cli"><div class="cli-vis">{vis}</div><div class="cli-txt"><b>{e(c.get("corto") or c["nombre"])}</b><span>{e(c.get("tipo", ""))}</span></div></li>'
 def clientes_html(r='', id_t='t-clientes'):
     cl = CFG.get('clientes') or []
