@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Con Todo Respeto 2027 · Campaña de lanzamiento</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Página de celular, una columna. Identidad del plan de 60 días: negro + rojo. Anton + Barlow Condensed + Inter. */
+  @page { size: 100mm 222mm; margin: 6mm 5.5mm 7mm; }
+  :root {
+    --ink: #16161b; --mut: #60646f; --line: #e4e4e8; --soft: #f5f4f2; --neg: #1c1b20; --rojo: #d7263d; --rojo-s: #fdecee;
+    --tit: "Anton", "Arial Black", sans-serif; --bc: "Barlow Condensed", "Arial Narrow", sans-serif; --txt: "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--ink); }
+  body { font-family: var(--txt); font-size: 10.2pt; line-height: 1.4; }
+  @media screen { body { max-width: 440px; margin: 0 auto; padding: 16px; } }
+  .break { break-before: page; }
+  .keep { break-inside: avoid; }
+  p { margin: 0 0 6px; }
+
+  /* Portada */
+  .cover { background: var(--neg); color: #fff; border-radius: 10px; padding: 14px 14px 16px; border-top: 6px solid var(--rojo); }
+  .cover .k { font-family: var(--bc); font-weight: 700; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: #cfcfd6; }
+  .cover h1 { font-family: var(--tit); font-weight: 400; font-size: 30pt; line-height: .98; margin: 14px 0 4px; letter-spacing: .01em; text-transform: uppercase; }
+  .cover h1 span { color: var(--rojo); }
+  .cover .bip { display: inline-block; margin-top: 8px; font-family: var(--bc); font-weight: 700; font-size: 11pt; letter-spacing: .12em; text-transform: uppercase; background: var(--rojo); padding: 2px 8px; border-radius: 3px; }
+  .cover p { color: #d6d6dc; font-size: 10pt; margin: 10px 0 0; }
+  .ficha { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 10px; }
+  .ficha div { display: flex; justify-content: space-between; gap: 10px; padding: 6px 10px; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .ficha div:last-child { border-bottom: 0; }
+  .ficha span { color: var(--mut); font-size: 9pt; white-space: nowrap; }
+  .ficha b { font-weight: 600; text-align: right; font-size: 9.6pt; }
+  .nota { background: var(--rojo-s); border-left: 4px solid var(--rojo); border-radius: 6px; padding: 8px 10px; margin-top: 10px; font-size: 9.4pt; }
+  .nota b { color: var(--rojo); }
+  .nota ul { margin: 4px 0 0; padding-left: 16px; }
+
+  h2 { font-family: var(--tit); font-weight: 400; font-size: 17pt; text-transform: uppercase; letter-spacing: .01em; margin: 4px 0 8px; break-after: avoid; line-height: 1.05; }
+  h2::after { content: ""; display: block; width: 44px; height: 3px; background: var(--rojo); margin-top: 5px; }
+  h2.sp { margin-top: 16px; }
+  h3 { font-family: var(--bc); font-weight: 700; font-size: 12pt; text-transform: uppercase; letter-spacing: .05em; margin: 12px 0 5px; break-after: avoid; }
+  .sub { font-size: 9.6pt; color: #3a3a40; margin: 0 0 8px; }
+  .lbl { font-family: var(--bc); font-weight: 700; font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); }
+
+  /* Concepto */
+  .claim { background: var(--neg); color: #fff; border-radius: 8px; padding: 12px; text-align: center; margin: 8px 0; }
+  .claim .big { font-family: var(--tit); font-size: 19pt; line-height: 1.05; text-transform: uppercase; }
+  .claim .big span { color: var(--rojo); }
+  .claim .sm { font-family: var(--bc); font-weight: 600; font-size: 10pt; letter-spacing: .1em; text-transform: uppercase; color: #cfcfd6; margin-top: 6px; }
+  .reglas { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .regla { display: grid; grid-template-columns: 26px 1fr; gap: 6px; padding: 7px 10px; border-bottom: 1px solid var(--line); break-inside: avoid; }
+  .regla:last-child { border-bottom: 0; }
+  .regla .i { font-family: var(--tit); color: var(--rojo); font-size: 11pt; }
+  .regla b { display: block; font-weight: 600; }
+  .regla span { color: #3a3a40; font-size: 9.4pt; }
+
+  /* Resumen de piezas */
+  .list { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .row { display: grid; grid-template-columns: 30px 1fr 40px; gap: 6px; align-items: center; padding: 7px 10px; border-bottom: 1px solid var(--line); break-inside: avoid; }
+  .row:last-child { border-bottom: 0; }
+  .row .n { font-family: var(--tit); color: var(--rojo); font-size: 13pt; }
+  .row b { display: block; font-weight: 600; }
+  .row span { color: var(--mut); font-size: 8.8pt; }
+  .row .d { text-align: right; font-family: var(--bc); font-weight: 700; font-size: 10pt; }
+
+  /* Guiones */
+  .gh { background: var(--neg); color: #fff; border-radius: 8px 8px 0 0; padding: 9px 11px 10px; border-top: 5px solid var(--rojo); break-after: avoid; }
+  .gh .top { display: flex; justify-content: space-between; align-items: baseline; font-family: var(--bc); font-weight: 700; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: #cfcfd6; }
+  .gh .top b { color: var(--rojo); font-size: 10pt; }
+  .gh .ti { font-family: var(--tit); font-size: 20pt; line-height: 1; text-transform: uppercase; margin: 5px 0 6px; }
+  .gh .idea { font-size: 9.6pt; color: #e2e2e6; }
+  .gh .gancho { margin-top: 7px; font-size: 9.4pt; color: #fff; border-left: 3px solid var(--rojo); padding-left: 7px; }
+  .meta { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 8px 8px; overflow: hidden; margin-bottom: 8px; }
+  .meta div { padding: 6px 9px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 9pt; }
+  .meta div:nth-child(2n) { border-right: 0; }
+  .meta div:nth-last-child(-n+2) { border-bottom: 0; }
+  .meta b { display: block; font-weight: 600; font-size: 9.4pt; }
+  .sh { display: grid; grid-template-columns: 40px 1fr; gap: 7px; padding: 7px 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+  .sh .t { font-family: var(--bc); font-weight: 700; font-size: 10pt; color: var(--rojo); padding-top: 1px; }
+  .sh .pl { font-family: var(--bc); font-weight: 700; font-size: 9.6pt; letter-spacing: .06em; text-transform: uppercase; }
+  .sh p { margin: 2px 0 0; font-size: 9.6pt; }
+  .sh .dl { display: block; background: var(--soft); border-left: 3px solid var(--ink); border-radius: 4px; padding: 4px 8px; margin: 4px 0 0; font-size: 10pt; }
+  .sh .dl i { font-style: normal; font-family: var(--bc); font-weight: 700; font-size: 8.5pt; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); display: block; }
+  .sh .so { display: block; color: var(--mut); font-size: 8.8pt; margin-top: 3px; }
+  .sh .so::before { content: "♪ "; color: var(--rojo); }
+  .actua { background: var(--soft); border-radius: 6px; padding: 7px 10px; margin: 8px 0 4px; font-size: 9.3pt; break-inside: avoid; }
+  .actua b { font-family: var(--bc); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 8.5pt; color: var(--rojo); display: block; }
+  .actua ul { margin: 3px 0 0; padding-left: 16px; }
+
+  /* Tablas simples */
+  .hz { display: grid; grid-template-columns: 54px 1fr; gap: 6px; padding: 6px 10px; border-bottom: 1px solid var(--line); break-inside: avoid; font-size: 9.4pt; }
+  .hz:last-child { border-bottom: 0; }
+  .hz .i { font-family: var(--bc); font-weight: 700; font-size: 10pt; color: var(--rojo); }
+  .hz b { font-weight: 600; }
+  .hz em { font-style: normal; color: var(--mut); display: block; font-size: 8.8pt; }
+  .fase { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin-bottom: 7px; break-inside: avoid; }
+  .fase .h { display: flex; justify-content: space-between; align-items: baseline; }
+  .fase .h b { font-family: var(--bc); font-weight: 700; font-size: 11.5pt; text-transform: uppercase; letter-spacing: .04em; }
+  .fase .h span { font-family: var(--bc); font-weight: 700; color: var(--rojo); font-size: 9.5pt; }
+  .fase ul { margin: 4px 0 0; padding-left: 16px; font-size: 9.4pt; }
+  .fase li { margin: 2px 0; }
+  ul.std { margin: 3px 0 8px; padding-left: 16px; font-size: 9.6pt; }
+  ul.std li { margin: 3px 0; }
+
+  .chk .h { display: flex; justify-content: space-between; padding: 6px 10px; background: var(--neg); color: #fff; font-family: var(--bc); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 9pt; }
+  .chk .c { display: grid; grid-template-columns: 18px 1fr; gap: 6px; padding: 6px 10px; border-bottom: 1px solid var(--line); font-size: 9.4pt; break-inside: avoid; }
+  .chk .c:last-child { border-bottom: 0; }
+  .chk i { width: 12px; height: 12px; border: 1.5px solid var(--ink); border-radius: 3px; margin-top: 3px; }
+  .chk em { font-style: normal; color: var(--mut); font-size: 8.6pt; display: block; }
+
+  .card { background: var(--neg); color: #fff; border-radius: 8px; padding: 12px; text-align: center; break-inside: avoid; margin: 6px 0; }
+  .card .a { font-family: var(--tit); font-size: 18pt; text-transform: uppercase; line-height: 1; }
+  .card .b { font-family: var(--bc); font-weight: 700; font-size: 11pt; letter-spacing: .12em; text-transform: uppercase; color: var(--rojo); margin-top: 5px; }
+  .card .c { font-family: var(--bc); font-weight: 600; font-size: 9.5pt; letter-spacing: .1em; text-transform: uppercase; color: #cfcfd6; margin-top: 4px; }
+  .foot { margin-top: 14px; text-align: center; color: var(--mut); font-size: 8pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<div class="cover">
+  <div class="k">Nexo Studios × Con Todo Respeto</div>
+  <h1>Temporada<br>2027<br><span>sin censura</span></h1>
+  <div class="bip">Solo en YouTube y Kick</div>
+  <p>Campaña de lanzamiento: plan de trabajo y 6 guiones cinematográficos de 45 a 60 segundos, para grabar en Nexo Studios con Andrea Rincón.</p>
+</div>
+
+<div class="ficha">
+  <div><span>Conduce</span><b>Andrea Rincón</b></div>
+  <div><span>Temporada</span><b>2027 · streamers, youtubers y creadores</b></div>
+  <div><span>Salida</span><b>YouTube y Kick (+ IG y TikTok)</b></div>
+  <div><span>Piezas</span><b>6 cortos de 45–60 s + versiones de 15 s</b></div>
+  <div><span>Extra</span><b>Tráiler de temporada 16:9 (90 s)</b></div>
+  <div><span>Rodaje</span><b>1 jornada en Nexo Studios</b></div>
+  <div><span>Estado</span><b>Borrador v1</b></div>
+</div>
+
+<div class="nota">
+  <b>Pendiente para la v2:</b>
+  <ul>
+    <li>Las referencias de Talo Silveira (Pocket Film): ajusto el tono, los planos y el ritmo cuando las vea.</li>
+    <li>Fecha de estreno de la temporada (todo el plan cuenta para atrás desde ese día).</li>
+    <li>Repasar los guiones con Andrea: sobre todo lo que toca su historia personal.</li>
+  </ul>
+</div>
+
+<!-- CONCEPTO -->
+<h2 class="break">La idea</h2>
+<p class="sub">Andrea viene de la tele, donde todo tiene tanda, minuto a minuto y una voz en la cucaracha que dice "cortá". La temporada 2027 es lo contrario: entrevistas largas con la gente que manda en internet, sin corte y sin pauta de lo que no se pregunta.</p>
+
+<div class="claim">
+  <div class="big">La tele cortaba.<br><span>Acá no hay corte.</span></div>
+  <div class="sm">Con Todo Respeto · Temporada 2027 · Sin censura</div>
+</div>
+
+<h3>El hilo de toda la campaña: el bip</h3>
+<p class="sub">Cada pieza tiene el bip de censura de la tele, y en cada una el bip falla: Andrea lo apaga, lo interrumpe o lo ignora. Al final de la campaña el público ya sabe que, cuando suena el bip, viene lo que la tele no mostraba.</p>
+
+<h3>Reglas de las 6 piezas</h3>
+<div class="reglas">
+  <div class="regla"><span class="i">1</span><div><b>Gancho en los primeros 2 segundos</b><span>Arranca en el conflicto: una frase cortada, un comentario, una pregunta incómoda. Nunca con logo ni presentación.</span></div></div>
+  <div class="regla"><span class="i">2</span><div><b>Andrea actúa, no presenta</b><span>Cada pieza es una escena con personaje, silencio y giro. Aprovecha que es actriz: miradas, pausas, cambios de registro.</span></div></div>
+  <div class="regla"><span class="i">3</span><div><b>Lenguaje de cine</b><span>Luz con contraste, lentes fijos, movimiento de cámara con motivo, cámara lenta y diseño de sonido. Nada de luz plana de estudio, salvo cuando la pieza quiere parecer "tele".</span></div></div>
+  <div class="regla"><span class="i">4</span><div><b>Pensado para el celular</b><span>Encuadre 9:16 primero. Subtítulos quemados, porque mucha gente mira sin sonido.</span></div></div>
+  <div class="regla"><span class="i">5</span><div><b>Cierre igual en todas</b><span>Placa final de 3 s (abajo). Así la serie se reconoce en el feed.</span></div></div>
+  <div class="regla"><span class="i">6</span><div><b>"Sin censura" es una promesa editorial</b><span>Sin tanda, sin preguntas prohibidas, sin cortes. No es contenido que rompa las normas de YouTube o Kick: si una entrevista lo pide, se marca con restricción de edad.</span></div></div>
+</div>
+
+<h3>Placa final (3 s, igual en todas)</h3>
+<div class="card">
+  <div class="a">Con Todo Respeto</div>
+  <div class="b">Temporada 2027 · Sin censura</div>
+  <div class="c">Solo en YouTube y Kick · Estreno [fecha]</div>
+</div>
+<p class="sub">Fondo negro. Arranca un bip y se corta en seco a la mitad; en ese corte aparece el logo. Logos de YouTube y Kick según las guías de marca de cada plataforma.</p>
+
+<!-- RESUMEN -->
+<h2 class="break">Las 6 piezas</h2>
+<p class="sub">En orden de publicación. La duración es la de la versión larga; cada una tiene además un corte de 15 s.</p>
+<div class="list">
+  <div class="row"><span class="n">01</span><div><b>Corte comercial</b><span>La tele le corta la frase. Se levanta y se va del set.</span></div><span class="d">60 s</span></div>
+  <div class="row"><span class="n">02</span><div><b>No preguntar</b><span>Tacha la lista de preguntas prohibidas y la rompe.</span></div><span class="d">45 s</span></div>
+  <div class="row"><span class="n">03</span><div><b>El chat</b><span>Los comentarios de odio, proyectados en su cara.</span></div><span class="d">45 s</span></div>
+  <div class="row"><span class="n">04</span><div><b>Interrogatorio</b><span>Un streamer en silueta. Sin bip. ¿Quién es?</span></div><span class="d">60 s</span></div>
+  <div class="row"><span class="n">05</span><div><b>Espejo</b><span>La Andrea de la tele contra la Andrea 2027.</span></div><span class="d">50 s</span></div>
+  <div class="row"><span class="n">06</span><div><b>Plano secuencia</b><span>El manifiesto, en una sola toma, del camarín al set.</span></div><span class="d">60 s</span></div>
+</div>
+
+<h3>Sets dentro de Nexo</h3>
+<ul class="std">
+  <li><b>A · Set "de tele":</b> el escritorio de conducción vestido como un noticiero o magazine genérico. Luz plana y blanca a propósito. Piezas 01 y 02.</li>
+  <li><b>B · Sector entrevistas:</b> los dos sillones y la mesa baja, oscuro, con una sola luz cálida. Es el set de la temporada nueva. Piezas 01, 03, 04 y final de la 06.</li>
+  <li><b>C · Camarín:</b> espejo con luces (real o armado en un rincón del estudio). Piezas 05 y comienzo de la 06.</li>
+</ul>
+
+<!-- GUION 01 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>01 · 60 s</b></div>
+  <div class="ti">Corte comercial</div>
+  <div class="idea">Andrea arranca a conducir como en la tele. Va a decir algo fuerte y la cortan. Se saca la cucaracha, se levanta y camina hasta el set nuevo.</div>
+  <div class="gancho"><b>Gancho:</b> "Hoy mi invitado me va a contar algo que nunca…" ¡BIP!</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Sets</span><b>A → B</b></div>
+  <div><span class="lbl">Vestuario</span><b>Look "tele"</b></div>
+  <div><span class="lbl">Cámara</span><b>Dolly + gimbal</b></div>
+  <div><span class="lbl">Elenco</span><b>Andrea + voz en off</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Plano detalle · cartel "AL AIRE"</span><p>Se prende el cartel rojo.</p><span class="so">Zumbido de tubo. Cortina musical de noticiero, genérica.</span></div></div>
+<div class="sh"><span class="t">0:02</span><div><span class="pl">Plano medio frontal · luz plana de tele</span><p>Andrea, sonrisa de conductora, postura perfecta.</p><span class="dl"><i>Andrea</i>Buenas noches. Hoy mi invitado me va a contar algo que nunca le contó a nad—</span><span class="so">¡BIP! largo, tapa la palabra.</span></div></div>
+<div class="sh"><span class="t">0:08</span><div><span class="pl">Inserto · monitor de retorno</span><p>Placa "VOLVEMOS EN INSTANTES".</p><span class="dl"><i>Productor (off, por la cucaracha)</i>Andrea, eso no. Pasamos a la nota de cocina.</span></div></div>
+<div class="sh"><span class="t">0:13</span><div><span class="pl">Primer plano · dolly in lento</span><p>La sonrisa se le va apagando. Silencio total. Se lleva la mano al oído y se saca la cucaracha.</p><span class="so">Se corta la música. Solo el zumbido.</span></div></div>
+<div class="sh"><span class="t">0:20</span><div><span class="pl">Plano general · contrapicado · la cámara se aleja</span><p>Andrea se levanta. La cámara retrocede y deja ver que el set "de tele" es un decorado en medio de Nexo: cables, trípodes, el estudio a oscuras.</p></div></div>
+<div class="sh"><span class="t">0:28</span><div><span class="pl">Gimbal · la sigue de espaldas</span><p>Camina por el estudio oscuro. Al pasar, apaga con la mano el cartel "AL AIRE". Adelante, al fondo: dos sillones con una sola luz cálida desde arriba.</p><span class="so">Tacos en el piso. Entra un pulso grave.</span></div></div>
+<div class="sh"><span class="t">0:42</span><div><span class="pl">Plano general simétrico · set B</span><p>Se sienta en uno de los sillones. El otro, vacío.</p></div></div>
+<div class="sh"><span class="t">0:47</span><div><span class="pl">Primer plano · luz de cine, contraste fuerte</span><p>Mira a cámara.</p><span class="dl"><i>Andrea</i>En la tele me cortaban. (pausa) Acá no hay corte. Ni tanda. Ni nota de cocina.</span></div></div>
+<div class="sh"><span class="t">0:57</span><div><span class="pl">Placa final</span><p>Bip que se corta a la mitad · logo · "Solo en YouTube y Kick".</p></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>En la primera parte, "conductora de tele" un poco exagerada: sonrisa de manual, voz de presentación.</li><li>El cambio se cuenta sin palabras: del enojo contenido a la calma. Sacarse la cucaracha es el momento de la pieza.</li><li>Corte de 15 s: 0:02–0:13 + 0:47–0:57 + placa.</li></ul></div>
+
+<!-- GUION 02 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>02 · 45 s</b></div>
+  <div class="ti">No preguntar</div>
+  <div class="idea">La hoja de "temas prohibidos" que le daba la tele. Andrea los tacha uno por uno al ritmo de la música y la rompe.</div>
+  <div class="gancho"><b>Gancho:</b> cenital de una hoja que dice "NO PREGUNTAR" y el sonido de un fibrón que se destapa.</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Set</span><b>A (escritorio)</b></div>
+  <div><span class="lbl">Vestuario</span><b>Look "tele"</b></div>
+  <div><span class="lbl">Cámara</span><b>Cenital + 120 fps</b></div>
+  <div><span class="lbl">Arte</span><b>Hoja, carpeta, fibrón rojo</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Cenital · hoja sobre el escritorio</span><p>Membrete de canal genérico. Título: "PAUTA · NO PREGUNTAR". Entra la mano de Andrea con un fibrón rojo.</p><span class="so">Clic del fibrón. Arranca una base de percusión.</span></div></div>
+<div class="sh"><span class="t">0:03</span><div><span class="pl">Montaje rítmico · cenital + primer plano</span><p>Cada tema se tacha en un golpe de la música. Entre tachón y tachón, primer plano de Andrea leyendo: una ceja, media sonrisa, una mirada a cámara.</p><span class="dl"><i>En la hoja</i>Cuánto ganás ✗ · Drogas ✗ · Salud mental ✗ · Tus ex ✗ · Por qué te cancelaron ✗ · Lo que pasó en ese vivo ✗</span><span class="so">Un golpe por tachón, cada vez más fuerte.</span></div></div>
+<div class="sh"><span class="t">0:25</span><div><span class="pl">Plano medio · cámara quieta</span><p>Levanta la hoja, la mira por última vez y la rompe en dos mirando a cámara.</p><span class="so">Se corta la música en seco. Solo el papel.</span></div></div>
+<div class="sh"><span class="t">0:29</span><div><span class="pl">Cámara lenta (120 fps)</span><p>Los pedazos caen hacia la lente.</p></div></div>
+<div class="sh"><span class="t">0:34</span><div><span class="pl">Primer plano</span><span class="dl"><i>Andrea</i>Esa era la lista de lo que no se pregunta. (pausa) Ahora es la pauta.</span></div></div>
+<div class="sh"><span class="t">0:42</span><div><span class="pl">Placa final</span></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>Cada tachón con una reacción distinta: aburrimiento, ironía, "esta sí".</li><li>Los temas de la lista se definen con ella. Si alguno la toca de cerca, puede ser el último y el más largo.</li><li>Corte de 15 s: tachones en montaje rápido + rotura + frase final.</li></ul></div>
+
+<!-- GUION 03 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>03 · 45 s</b></div>
+  <div class="ti">El chat</div>
+  <div class="idea">El público de internet desconfía de Andrea en YouTube. Ella lee los comentarios en silencio y les contesta con una invitación.</div>
+  <div class="gancho"><b>Gancho:</b> "¿Andrea Rincón en YouTube? jajaja", proyectado sobre su cara.</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Set</span><b>B, oscuro</b></div>
+  <div><span class="lbl">Vestuario</span><b>Look 2027</b></div>
+  <div><span class="lbl">Cámara</span><b>Fija + POV celular</b></div>
+  <div><span class="lbl">Arte</span><b>Proyector o pantalla LED</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Primer plano · solo la luz del proyector</span><p>Un comentario proyectado le cruza la cara.</p><span class="dl"><i>Comentario</i>¿Andrea Rincón en YouTube? jajaja</span><span class="so">Notificaciones que se aceleran.</span></div></div>
+<div class="sh"><span class="t">0:03</span><div><span class="pl">Primeros planos · detalle de los ojos con el reflejo del texto</span><p>Los comentarios pasan cada vez más rápido. Andrea no se mueve; solo microgestos.</p><span class="dl"><i>Comentarios</i>boomer · volvé a la tele · ¿quién es? · se viene cringe · no dura dos programas · que entreviste a mi abuela</span><span class="so">Voces distintas, robóticas, leyendo cada comentario y encimándose.</span></div></div>
+<div class="sh"><span class="t">0:15</span><div><span class="pl">Primer plano · cámara quieta</span><p>Silencio. Media sonrisa de costado. Agarra el celular.</p></div></div>
+<div class="sh"><span class="t">0:18</span><div><span class="pl">Plano detalle POV · pantalla del celular</span><p>Escribe en el chat: "Vengan a decírmelo en la cara." Toca "Enviar".</p></div></div>
+<div class="sh"><span class="t">0:24</span><div><span class="pl">Plano general simétrico</span><p>Se apaga el proyector y entra la luz cálida del set. Dos sillones, uno vacío. Andrea señala la silla con la mano.</p><span class="dl"><i>Andrea</i>Streamers, youtubers, creadores. (pausa) La silla está libre.</span></div></div>
+<div class="sh"><span class="t">0:42</span><div><span class="pl">Placa final</span></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>Casi todo es actuación muda: cada comentario le pega distinto, pero nunca se quiebra del todo.</li><li>Los comentarios los escribe el equipo: no se usan comentarios ni nombres de usuarios reales.</li><li>Corte de 15 s: 0:00–0:08 + 0:18–0:30 + placa.</li></ul></div>
+
+<!-- GUION 04 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>04 · 60 s</b></div>
+  <div class="ti">Interrogatorio</div>
+  <div class="idea">Estética de policial negro: un invitado en silueta, con auriculares gamer y luces RGB. Andrea pregunta lo que nadie le pregunta a un streamer. Cuando suena el bip, ella lo apaga.</div>
+  <div class="gancho"><b>Gancho:</b> "¿Cuánto facturaste el mes pasado?", sobre un celular que vibra boca abajo.</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Set</span><b>B con humo</b></div>
+  <div><span class="lbl">Vestuario</span><b>Look 2027</b></div>
+  <div><span class="lbl">Cámara</span><b>Cenital + plano/contraplano</b></div>
+  <div><span class="lbl">Elenco</span><b>Andrea + doble en silueta</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Cenital · mesa con lámpara colgante que se balancea</span><p>Un celular vibra boca abajo.</p><span class="dl"><i>Andrea (en off)</i>¿Cuánto facturaste el mes pasado?</span></div></div>
+<div class="sh"><span class="t">0:03</span><div><span class="pl">Plano y contraplano</span><p>Andrea con luz dura de costado, frente a la silueta a contraluz: capucha, auriculares, el brillo RGB en el borde. Una pregunta por corte.</p><span class="dl"><i>Andrea</i>¿Cuántas horas llevás sin dormir? · ¿Tus seguidores te conocen de verdad? · ¿Alguna vez fingiste estar bien en un vivo?</span><span class="so">Un golpe grave en cada corte.</span></div></div>
+<div class="sh"><span class="t">0:15</span><div><span class="pl">Primer plano de la silueta</span><p>Toma aire para contestar. Empieza a sonar el bip.</p><span class="so">¡BIP…</span></div></div>
+<div class="sh"><span class="t">0:18</span><div><span class="pl">Plano detalle · mano de Andrea</span><p>Aprieta un botón de la consola sobre la mesa. El bip se corta.</p></div></div>
+<div class="sh"><span class="t">0:20</span><div><span class="pl">Primer plano de Andrea</span><span class="dl"><i>Andrea</i>Acá no hay bip. (pausa) Contestá.</span></div></div>
+<div class="sh"><span class="t">0:26</span><div><span class="pl">Cambio de foco · de la silueta a los auriculares RGB</span><p>La silueta se inclina despacio hacia la luz… y corte a negro justo antes de que se le vea la cara.</p><span class="so">Silencio.</span></div></div>
+<div class="sh"><span class="t">0:40</span><div><span class="pl">Primer plano · Andrea, casi en susurro</span><span class="dl"><i>Andrea</i>Este año vienen ellos. (pausa) Y acá no hay cámara atrás de la cual esconderse.</span></div></div>
+<div class="sh"><span class="t">0:52</span><div><span class="pl">Placa final + texto</span><p>"¿Quién es? Comentalo."</p></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>Registro de detective, frío y paciente. No levanta la voz en ningún momento.</li><li>La silueta es un doble, no un invitado real: deja abierta la pregunta "¿quién es?" para los comentarios. Cuando se confirme el primer invitado, se puede grabar una versión con la cara a la vista como revelación.</li><li>Corte de 15 s: 0:00–0:03 + 0:15–0:26 + placa.</li></ul></div>
+
+<!-- GUION 05 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>05 · 50 s</b></div>
+  <div class="ti">Espejo</div>
+  <div class="idea">Dos Andreas en el mismo plano: la de la tele (impecable, peinado de estudio) y la de 2027 (más cruda, con campera). Una habla en el espejo y la otra contesta. Es la pieza para lucirse como actriz.</div>
+  <div class="gancho"><b>Gancho:</b> "¿Vos estás segura?", dicho por su propio reflejo.</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Set</span><b>C (camarín)</b></div>
+  <div><span class="lbl">Vestuario</span><b>Los dos looks</b></div>
+  <div><span class="lbl">Cámara</span><b>Fija, bloqueada</b></div>
+  <div><span class="lbl">Técnica</span><b>Dos tomas compuestas</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Plano medio · Andrea 2027 frente al espejo · reflejo con look "tele"</span><p>El reflejo no hace lo mismo que ella: la mira de arriba abajo.</p><span class="dl"><i>Andrea tele (reflejo)</i>¿Vos estás segura? Allá no hay guion, no hay productor, no hay red.</span></div></div>
+<div class="sh"><span class="t">0:07</span><div><span class="pl">Mismo plano</span><span class="dl"><i>Andrea 2027</i>Por eso.</span></div></div>
+<div class="sh"><span class="t">0:10</span><div><span class="pl">Primer plano del reflejo</span><span class="dl"><i>Andrea tele</i>Te van a destrozar en los comentarios.</span></div></div>
+<div class="sh"><span class="t">0:14</span><div><span class="pl">Primer plano de Andrea 2027</span><span class="dl"><i>Andrea 2027</i>Que comenten. Así crece el canal.</span></div></div>
+<div class="sh"><span class="t">0:19</span><div><span class="pl">Plano medio · dolly in muy lento</span><span class="dl"><i>Andrea tele</i>¿Y si te preguntan lo que no querés contestar?</span><span class="so">Bip lejano que empieza y no termina.</span></div></div>
+<div class="sh"><span class="t">0:25</span><div><span class="pl">Primer plano de Andrea 2027 · pausa larga</span><span class="dl"><i>Andrea 2027</i>Contesto.</span></div></div>
+<div class="sh"><span class="t">0:32</span><div><span class="pl">Plano medio</span><p>Apaga las luces del espejo. En el reflejo ya no está la Andrea de la tele: queda solo ella.</p><span class="so">Clic del interruptor. Negro.</span></div></div>
+<div class="sh"><span class="t">0:47</span><div><span class="pl">Placa final</span></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>Dos personajes: la de la tele, condescendiente y con miedo; la de 2027, tranquila, de pocas palabras.</li><li>Primero se graba todo el lado "tele" (con una lectora que le da el pie), después cambio de look, y se graba el lado 2027 con la cámara sin tocar. Por eso la cámara no se mueve en el almuerzo.</li><li>Corte de 15 s: 0:19–0:40 + placa.</li></ul></div>
+
+<!-- GUION 06 -->
+<div class="break"></div>
+<div class="gh">
+  <div class="top"><span>Pieza</span><b>06 · 60 s</b></div>
+  <div class="ti">Plano secuencia</div>
+  <div class="idea">El manifiesto de la temporada, en una sola toma: Andrea sale del camarín, cruza Nexo mientras el equipo arma y se sienta en el set nuevo. Es la última pieza antes del estreno.</div>
+  <div class="gancho"><b>Gancho:</b> "Años de tele. Aprendí cuánto dura una tanda y qué preguntas no se hacen."</div>
+</div>
+<div class="meta">
+  <div><span class="lbl">Sets</span><b>C → pasillo → B</b></div>
+  <div><span class="lbl">Vestuario</span><b>Look 2027</b></div>
+  <div><span class="lbl">Cámara</span><b>Gimbal, 1 toma</b></div>
+  <div><span class="lbl">Elenco</span><b>Andrea + equipo de Nexo</b></div>
+</div>
+
+<div class="sh"><span class="t">0:00</span><div><span class="pl">Primer plano en el espejo del camarín</span><p>Se saca las pestañas postizas y las deja en la mesa.</p><span class="dl"><i>Andrea</i>Años de tele. Aprendí dónde está la cámara, cuánto dura una tanda y qué preguntas no se hacen. (pausa) Bueno. Me olvidé de todo.</span></div></div>
+<div class="sh"><span class="t">0:12</span><div><span class="pl">Gimbal · retrocede delante de ella por el pasillo</span><p>Camina hacia cámara. Pasan técnicos con cables y alguien prueba un micrófono.</p><span class="dl"><i>Andrea</i>Este año me siento con los que la tele no entiende: streamers, youtubers, gente que armó su canal desde una pieza.</span></div></div>
+<div class="sh"><span class="t">0:25</span><div><span class="pl">Entra al estudio · la cámara la rodea</span><p>Un asistente le ofrece una cucaracha. Ella la rechaza con la mano, sin mirar.</p><span class="dl"><i>Andrea</i>Sin tanda. Sin minuto a minuto. Sin nadie en el oído diciéndome "cortá".</span></div></div>
+<div class="sh"><span class="t">0:38</span><div><span class="pl">Llega al set B · la cámara se adelanta y la espera en el sillón</span><span class="dl"><i>Andrea</i>Vamos a hablar de plata, de fama, de lo que no se ve en el vivo.</span></div></div>
+<div class="sh"><span class="t">0:47</span><div><span class="pl">Se sienta · la cámara frena en primer plano</span><span class="dl"><i>Andrea</i>Con todo respeto… (pausa, mira a cámara) pero sin censura.</span></div></div>
+<div class="sh"><span class="t">0:56</span><div><span class="pl">Placa final con fecha de estreno</span></div></div>
+
+<div class="actua"><b>Para Andrea</b><ul><li>Tono de charla, no de discurso: como si le contara a alguien que camina al lado.</li><li>Ensayar 3 o 4 veces con el equipo antes de grabar y hacer de 6 a 8 tomas. Plan de respaldo: un corte escondido al cruzar la puerta del estudio (paneo rápido), por si no sale entera.</li><li>Corte de 15 s: 0:38–0:56 + placa.</li></ul></div>
+
+<!-- PLAN DE TRABAJO -->
+<h2 class="break">Plan de trabajo</h2>
+<p class="sub">Unas 7 semanas, contadas para atrás desde el estreno de la temporada (día E). Si la fecha está más cerca, se acortan la preproducción y la campaña, no el rodaje.</p>
+
+<div class="fase"><div class="h"><b>1 · Idea y guiones</b><span>Semana 1 · E−49</span></div><ul>
+  <li>Ver las referencias de Pocket Film y ajustar los guiones (v2).</li>
+  <li>Reunión creativa con Andrea: leer los 6 guiones, definir la lista de la pieza 02 y lo que no quiere tocar.</li>
+  <li>Aprobar el claim, la placa final y la fecha de estreno.</li>
+  <li>Confirmar el canal de Kick (abrir o verificar) y el handle de YouTube.</li>
+</ul></div>
+
+<div class="fase"><div class="h"><b>2 · Preproducción</b><span>Semana 2 · E−42</span></div><ul>
+  <li>Cerrar el equipo técnico y el equipo de cámara de cine.</li>
+  <li>Recorrida por Nexo con dirección y fotografía: dónde va cada set, el pasillo del plano secuencia y la salida de humo.</li>
+  <li>Arte: decorado "de tele", cartel AL AIRE, hoja NO PREGUNTAR, lámpara colgante, espejo con luces, consola con botón.</li>
+  <li>Vestuario y maquillaje: look "tele" y look 2027.</li>
+  <li>Elegir el doble para la silueta y una lectora para la pieza 05.</li>
+  <li>Escribir los comentarios de la pieza 03 y los textos en pantalla.</li>
+  <li>Plan de rodaje firmado y cesiones de imagen del doble y del equipo que sale en cámara.</li>
+</ul></div>
+
+<div class="fase"><div class="h"><b>3 · Rodaje</b><span>Semana 3 · E−35</span></div><ul>
+  <li>1 jornada de 10 h en Nexo (orden abajo). Dejar un día de reserva en la misma semana.</li>
+  <li>Fotos fijas el mismo día para miniaturas, portadas y prensa.</li>
+  <li>Detrás de escena con el celular: es contenido extra para la campaña.</li>
+</ul></div>
+
+<div class="fase"><div class="h"><b>4 · Postproducción</b><span>Semanas 3–4 · E−32 a E−22</span></div><ul>
+  <li>Armado de las 6 piezas, color, diseño de sonido (el bip) y subtítulos.</li>
+  <li>Versiones: 9:16 largo, 9:16 de 15 s y tráiler 16:9 de 90 s.</li>
+  <li>Aprobación de Andrea y de dirección. Máximo dos rondas de cambios.</li>
+</ul></div>
+
+<div class="fase"><div class="h"><b>5 · Campaña</b><span>Semanas 4–7 · E−21 a E</span></div><ul>
+  <li>Una pieza cada 3 o 4 días (calendario en la página siguiente).</li>
+  <li>Medir cada pieza a las 24 h y a las 72 h; reforzar la que mejor funcione con pauta o una Story extra.</li>
+</ul></div>
+
+<h2 class="break">Jornada de rodaje</h2>
+<p class="sub">Ordenada por set y por vestuario para no cambiar de look más de una vez. Horas contadas desde la llegada de Andrea.</p>
+<div class="list">
+  <div class="hz"><span class="i">−2:00</span><span><b>Armado técnico</b><em>Luces del set A y del set B, cámara, monitor y sonido.</em></span></div>
+  <div class="hz"><span class="i">0:00</span><span><b>Andrea: maquillaje y peinado · look "tele"</b><em>Ensayo de la pieza 01 con un doble de luz.</em></span></div>
+  <div class="hz"><span class="i">1:00</span><span><b>Pieza 01 · Corte comercial</b><em>Set A y recorrido hasta el set B.</em></span></div>
+  <div class="hz"><span class="i">2:30</span><span><b>Pieza 02 · No preguntar</b><em>Los cenitales de la hoja se pueden hacer después con un doble de manos.</em></span></div>
+  <div class="hz"><span class="i">3:30</span><span><b>Pieza 05 · Espejo, lado "tele"</b><em>Cámara bloqueada y posición marcada en el piso.</em></span></div>
+  <div class="hz"><span class="i">4:15</span><span><b>Almuerzo + cambio a look 2027</b><em>La cámara de la pieza 05 no se toca.</em></span></div>
+  <div class="hz"><span class="i">5:00</span><span><b>Pieza 05 · Espejo, lado 2027</b></span></div>
+  <div class="hz"><span class="i">5:45</span><span><b>Pieza 06 · Plano secuencia</b><em>Ensayos con todo el equipo + 6 a 8 tomas.</em></span></div>
+  <div class="hz"><span class="i">7:00</span><span><b>Pieza 03 · El chat</b><em>Proyector o pantalla LED, estudio a oscuras.</em></span></div>
+  <div class="hz"><span class="i">8:00</span><span><b>Pieza 04 · Interrogatorio</b><em>Al final porque lleva humo. Doble en silueta.</em></span></div>
+  <div class="hz"><span class="i">9:15</span><span><b>Insertos, fotos fijas y detrás de escena</b></span></div>
+  <div class="hz"><span class="i">10:00</span><span><b>Fin de rodaje</b><em>Copia de seguridad del material antes de desarmar.</em></span></div>
+</div>
+
+<h3>Equipo técnico para el look de cine</h3>
+<p class="sub">Las cámaras PTZ de Nexo sirven para el vivo, no para esta campaña. Hace falta equipo de cámara de cine (alquilado o del equipo de Pocket Film, a confirmar).</p>
+<ul class="std">
+  <li><b>Cámara:</b> de cine o mirrorless que grabe 4K en perfil log, con cámara lenta a 120 fps.</li>
+  <li><b>Lentes:</b> fijos y luminosos (por ejemplo 24, 35, 50 y 85 mm) para fondos desenfocados.</li>
+  <li><b>Movimiento:</b> gimbal para la pieza 01 y el plano secuencia; slider o dolly para los acercamientos lentos; brazo para el cenital.</li>
+  <li><b>Luz:</b> 2 luces fuertes con difusor, tubos RGB, lámpara colgante en cuadro, máquina de humo y banderas para recortar.</li>
+  <li><b>Arte:</b> proyector o pantalla LED para la pieza 03, espejo con luces para la 05.</li>
+  <li><b>Sonido:</b> micrófono de caña + corbatero inalámbrico. Los bips y golpes se agregan en post.</li>
+  <li><b>Encuadre:</b> monitor con guía 9:16 marcada. Si se graba en horizontal, dejar aire para recortar el vertical y el tráiler 16:9.</li>
+</ul>
+
+<h3>Roles</h3>
+<div class="list">
+  <div class="hz"><span class="i">Dirección</span><span><b>Dirección y guion</b><em>A definir: ¿Pocket Film?</em></span></div>
+  <div class="hz"><span class="i">Foto</span><span><b>Dirección de fotografía + foquista</b><em>A definir</em></span></div>
+  <div class="hz"><span class="i">Luz</span><span><b>Gaffer + asistente</b><em>A definir</em></span></div>
+  <div class="hz"><span class="i">Sonido</span><span><b>Sonidista</b><em>A definir</em></span></div>
+  <div class="hz"><span class="i">Arte</span><span><b>Arte + vestuario + maquillaje</b><em>A definir</em></span></div>
+  <div class="hz"><span class="i">Prod.</span><span><b>Producción en Nexo</b><em>Estudio, horarios, catering y cesiones de imagen</em></span></div>
+  <div class="hz"><span class="i">Técnica</span><span><b>Técnica de Nexo</b><em>Electricidad, piso y apoyo en el armado</em></span></div>
+  <div class="hz"><span class="i">Post</span><span><b>Edición, color y sonido</b><em>A definir</em></span></div>
+</div>
+
+<!-- LANZAMIENTO -->
+<h2 class="break">Calendario de la campaña</h2>
+<p class="sub">Tres semanas de piezas hasta el estreno. Las Stories de Andrea y los Reels en colaboración siguen las reglas del plan de 60 días.</p>
+<div class="list">
+  <div class="hz"><span class="i">E−21</span><span><b>01 · Corte comercial</b><em>El anuncio. YouTube Shorts + Reel en colaboración con Andrea + TikTok + clip en Kick. Andrea lo comparte en Stories.</em></span></div>
+  <div class="hz"><span class="i">E−18</span><span><b>02 · No preguntar</b><em>Encuesta en la Comunidad de YouTube: "¿Qué pregunta no te animás a hacerle a tu streamer favorito?"</em></span></div>
+  <div class="hz"><span class="i">E−14</span><span><b>03 · El chat</b><em>Fijar un comentario que invite a "decírselo en la cara".</em></span></div>
+  <div class="hz"><span class="i">E−10</span><span><b>04 · Interrogatorio</b><em>"¿Quién es?" Responder comentarios con pistas, sin confirmar.</em></span></div>
+  <div class="hz"><span class="i">E−7</span><span><b>05 · Espejo</b><em>Se sube el tráiler 16:9 como tráiler del canal. Cuenta regresiva en Stories de Andrea.</em></span></div>
+  <div class="hz"><span class="i">E−3</span><span><b>06 · Plano secuencia</b><em>Con la fecha y hora del estreno. Recordatorio de estreno en YouTube.</em></span></div>
+  <div class="hz"><span class="i">E−1</span><span><b>Vivo de Andrea en Kick</b><em>Corto, para presentar el canal y dar la fecha. Se recorta en clips.</em></span></div>
+  <div class="hz"><span class="i">E</span><span><b>Estreno de la temporada 2027</b><em>Primer episodio en YouTube; vivo o repetición en Kick.</em></span></div>
+</div>
+<p class="sub" style="margin-top:6px">Los cortes de 15 s se publican entre pieza y pieza para mantener 1 o 2 publicaciones por día.</p>
+
+<h3>Qué se entrega por pieza</h3>
+<ul class="std">
+  <li>Master vertical 9:16 (1080 × 1920) con subtítulos quemados.</li>
+  <li>Corte de 15 s.</li>
+  <li>Portada para Reels y miniatura de Short.</li>
+  <li>Texto para YouTube, IG, TikTok y Kick, con #ConTodoRespeto.</li>
+  <li>Además: tráiler de temporada 16:9 de 90 s con material de las 6 piezas.</li>
+</ul>
+
+<h3>Cómo medimos la campaña</h3>
+<ul class="std">
+  <li>Vistas y % de "visto vs. deslizado" de cada Short (meta: más de 70%).</li>
+  <li>Suscriptores ganados por pieza en YouTube y seguidores nuevos en Kick.</li>
+  <li>Comentarios por pieza, sobre todo en la 03 y la 04, que piden respuesta.</li>
+  <li>Clics desde las Stories de Andrea.</li>
+  <li>La pieza que mejor funcione marca el tono de los clips de la temporada.</li>
+</ul>
+
+<h2 class="break">Antes de grabar</h2>
+<div class="list chk">
+  <div class="h"><span>Checklist</span><span>0 / 12</span></div>
+  <div class="c"><i></i><span>Referencias de Pocket Film vistas y guiones v2 aprobados<em>Dirección</em></span></div>
+  <div class="c"><i></i><span>Guiones leídos y aprobados por Andrea<em>Producción ejecutiva</em></span></div>
+  <div class="c"><i></i><span>Fecha de estreno confirmada<em>Producción ejecutiva</em></span></div>
+  <div class="c"><i></i><span>Canal de Kick abierto o verificado; handle de YouTube definido<em>Redes</em></span></div>
+  <div class="c"><i></i><span>Equipo de cámara de cine y luces confirmado<em>Dirección de fotografía</em></span></div>
+  <div class="c"><i></i><span>Arte listo: decorado de tele, cartel AL AIRE, hoja, lámpara, espejo, consola<em>Arte</em></span></div>
+  <div class="c"><i></i><span>Proyector o pantalla LED probado en el estudio oscuro<em>Técnica</em></span></div>
+  <div class="c"><i></i><span>Humo autorizado por el estudio (detectores y ventilación)<em>Producción en Nexo</em></span></div>
+  <div class="c"><i></i><span>Looks "tele" y 2027 aprobados<em>Vestuario y maquillaje</em></span></div>
+  <div class="c"><i></i><span>Doble en silueta y lectora confirmados, con cesión firmada<em>Producción</em></span></div>
+  <div class="c"><i></i><span>Música con licencia para la campaña<em>Post</em></span></div>
+  <div class="c"><i></i><span>Plan de rodaje enviado a todo el equipo<em>Producción</em></span></div>
+</div>
+
+<div class="foot">Con Todo Respeto · Temporada 2027 · Sin censura<br>Campaña de lanzamiento · Nexo Studios · Borrador v1</div>
+</body>
+</html>

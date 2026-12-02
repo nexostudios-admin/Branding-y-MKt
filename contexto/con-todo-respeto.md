@@ -62,3 +62,7 @@ Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edi
 - Derechos del archivo y crudos con Canal 9: sin verificar.
 - Las tasas de conversión, CTR y retención son referencias de mercado, no datos del canal.
 - Nombrar responsable del piloto y del paquete comercial; definir presupuesto total antes del arranque.
+
+## Campaña de lanzamiento, temporada 2027 (borrador v1, dic. 2026)
+
+En `pilotos/con-todo-respeto/` (HTML para celular + PDF). Temporada 2027 solo para YouTube y Kick, con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte." El hilo de toda la campaña es el bip de censura, que en cada pieza falla. Seis cortos de 45–60 s para grabar en una jornada en Nexo: Corte comercial, No preguntar, El chat, Interrogatorio, Espejo y Plano secuencia. Pendiente: referencias de Talo Silveira (Pocket Film), fecha de estreno y lectura con Andrea.
