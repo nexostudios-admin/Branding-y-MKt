@@ -486,15 +486,19 @@ def _cliente(c, r):
 def clientes_html(r='', id_t='t-clientes'):
     cl = CFG.get('clientes') or []
     if len(cl) < 4: return ''
-    mitad = (len(cl) + 1) // 2
-    fila = lambda xs, inv: f'<div class="cli-fila{" inv" if inv else ""}"><ul class="cli-pista">{"".join(_cliente(c, r) for c in xs)}</ul><ul class="cli-pista" aria-hidden="true">{"".join(_cliente(c, r) for c in xs)}</ul></div>'
-    tipos = [t for t in ['Industria', 'Sector público', 'Construcción', 'Educación', 'Tecnología', 'Automotor'] if any(c.get('tipo') == t for c in cl)]
+    nf = 1 if len(cl) < 8 else 2 if len(cl) < 30 else 3
+    filas = [cl[i::nf] for i in range(nf)]  # reparte alternando para mezclar rubros
+    def fila(xs, inv):
+        dur = max(30, round(len(xs) * 3.2))  # misma velocidad aunque cambie la cantidad
+        st = f' style="--dur:{dur}s"'
+        return f'<div class="cli-fila{" inv" if inv else ""}"{st}><ul class="cli-pista">{"".join(_cliente(c, r) for c in xs)}</ul><ul class="cli-pista" aria-hidden="true">{"".join(_cliente(c, r) for c in xs)}</ul></div>'
+    tipos = [t for t in ['Industria', 'Sector público', 'Construcción', 'Automotor', 'Comercio', 'Logística', 'Ingeniería', 'Educación', 'Tecnología', 'Institución'] if any(c.get('tipo') == t for c in cl)]
     return f"""<section class="seccion clientes-sec oscuro" aria-labelledby="{id_t}"><div class="rayas" aria-hidden="true"></div><div class="contenedor">
   <div class="cli-cab"><div><p class="rotulo">Clientes</p><h2 class="titulo-seccion" id="{id_t}">Empresas e instituciones que ya confían en nosotros.</h2></div>
     <div class="cli-datos"><div><b>{len(cl)}+</b><span>empresas e instituciones</span></div><div><b>Nación y Provincia</b><span>proveedores del Estado</span></div></div></div>
   <ul class="cli-tipos">{''.join(f'<li>{e(t)}</li>' for t in tipos)}</ul>
 </div>
-<div class="cli-marquesina" role="list" aria-label="Empresas que confían en Masherr">{fila(cl[:mitad], False)}{fila(cl[mitad:], True)}</div></section>"""
+<div class="cli-marquesina" role="list" aria-label="Empresas que confían en Masherr">{''.join(fila(f, k % 2 == 1) for k, f in enumerate(filas))}</div></section>"""
 
 def riel_consumibles(r=''):
     vistos, lista, resto = set(), [], []
