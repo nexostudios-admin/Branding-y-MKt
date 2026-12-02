@@ -96,3 +96,5 @@
 @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 400; src: url(playfair-normal.woff2) format('woff2'); }
 @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 700; src: url(playfair-normal.woff2) format('woff2'); }
 @font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 900; src: url(playfair-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 800; src: url(inter-800.woff2) format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 900; src: url(inter-900.woff2) format('woff2'); }
