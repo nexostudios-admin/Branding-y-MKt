@@ -84,3 +84,9 @@
   font-display: swap;
   src: url(yellowtail.woff2) format('woff2');
 }
+
+@font-face { font-family: 'Barlow Condensed'; font-style: italic; font-weight: 700; src: url(barlowcondensed-700i.woff2) format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 800; src: url(barlowcondensed-800.woff2) format('woff2'); }
+@font-face { font-family: 'Courier Prime'; font-style: italic; font-weight: 400; src: url(courierprime-400i.woff2) format('woff2'); }
+@font-face { font-family: 'Courier Prime'; font-style: normal; font-weight: 400; src: url(courierprime-400.woff2) format('woff2'); }
+@font-face { font-family: 'Courier Prime'; font-style: normal; font-weight: 700; src: url(courierprime-700.woff2) format('woff2'); }
