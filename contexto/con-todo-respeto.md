@@ -63,9 +63,9 @@ Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edi
 - Las tasas de conversión, CTR y retención son referencias de mercado, no datos del canal.
 - Nombrar responsable del piloto y del paquete comercial; definir presupuesto total antes del arranque.
 
-## Campaña de lanzamiento, temporada 2027 (borrador v2, dic. 2026)
+## Campaña de lanzamiento, temporada 2027 (borrador v3, dic. 2026)
 
-En `pilotos/con-todo-respeto/` (HTML para celular + PDF; capturas de referencia en `referencias/`). Temporada 2027 solo para YouTube y Kick, con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
+En `pilotos/con-todo-respeto/` (HTML para celular + PDF, diseño cinematográfico con páginas fijas: el PDF se genera con `pilotos/render-paginado.js`; capturas de referencia en `referencias/`). Temporada 2027 **solo en YouTube** (Kick quedó afuera en la v3; IG y TikTok son vidriera con link al canal), con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
 
 - **Referencias de estilo:** Pocket Films (@pocket_films, Talo Silveyra y Diego Cipolla: cortos de ficción de un minuto, de género, con cámara de cine) y Rocco Romano (actor y director creativo, ficción para redes).
 - **Formato:** 6 micro películas de 50–60 s, cada una de un género, con Andrea actuando. El anuncio llega en el giro final. El hilo es el bip de censura, que en cada pieza falla.
