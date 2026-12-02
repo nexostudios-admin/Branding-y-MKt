@@ -8,13 +8,13 @@
 <style>
   /* Sistema gráfico del programa
      · Formato celular 100 × 222 mm, grilla de 6 mm de margen, folio fijo al pie.
-     · Paleta reducida: noche, papel y tres tintas. Cada tinta es un género: rojo = rock latino, azul = pop, oro = melódico.
+     · Paleta reducida: noche, papel y tres tintas. Cada tinta es un género: rojo = rock latino, azul = pop, oro = melódico, rosa = novela.
      · Tipos: Barlow Condensed (display y rótulos), Sora (títulos), Inter (texto), Courier Prime (tiras de rockola), Yellowtail (neón). */
   @page { size: 100mm 222mm; margin: 0; }
   :root {
     --noche: #0b0c12; --noche2: #12141c; --filete: #262a36; --tinta: #f3eee5; --tinta2: #b9bcc6; --gris: #7d8291;
     --papel: #f4e9d2; --papel2: #e9dbbd; --sepia: #6f5d3e; --cafe: #2a2117;
-    --rojo: #ff3d2e; --azul: #3f7bff; --oro: #f2b544;
+    --rojo: #ff3d2e; --azul: #3f7bff; --oro: #f2b544; --rosa: #ff4fa3;
     --disp: "Barlow Condensed", "Arial Narrow", sans-serif; --sora: "Sora", "Inter", sans-serif; --txt: "Inter", system-ui, sans-serif;
     --mono: "Courier Prime", "Courier New", monospace; --script: "Yellowtail", cursive;
   }
@@ -105,7 +105,8 @@
   .portada .titulo { text-align: center; }
   .portada .titulo .k { font-family: var(--disp); font-weight: 700; font-size: 7pt; letter-spacing: .34em; text-transform: uppercase; color: var(--tinta2); }
   .portada .titulo .neon { display: block; font-size: 42pt; line-height: 1.05; margin: 1mm 0 2.5mm; }
-  .generos { display: flex; justify-content: center; gap: 4mm; font-family: var(--disp); font-weight: 700; font-size: 7.4pt; letter-spacing: .22em; text-transform: uppercase; }
+  .extra { font-family: var(--mono); font-style: italic; font-size: 7.6pt; color: var(--tinta2); margin-top: 2mm; }
+  .generos { display: flex; justify-content: center; gap: 3mm; font-family: var(--disp); font-weight: 700; font-size: 7.4pt; letter-spacing: .22em; text-transform: uppercase; }
   .generos span { display: inline-flex; align-items: center; gap: 1.4mm; }
   .generos i { width: 2mm; height: 2mm; border-radius: 50%; background: var(--c); box-shadow: 0 0 4px var(--c); }
   .ticket { display: grid; grid-template-columns: 1fr 1fr 1fr; margin: 6mm 0 4mm; border-top: .5pt solid var(--filete); border-bottom: .5pt solid var(--filete); }
@@ -177,7 +178,8 @@
     <div class="titulo">
       <div class="k">Esta noche en la rockola</div>
       <span class="neon">Noche de los 90</span>
-      <div class="generos"><span style="--c:var(--azul)"><i></i>Pop</span><span style="--c:var(--rojo)"><i></i>Rock latino</span><span style="--c:var(--oro)"><i></i>Melódico</span></div>
+      <div class="generos"><span style="--c:var(--azul)"><i></i>Pop</span><span style="--c:var(--rojo)"><i></i>Rock latino</span><span style="--c:var(--oro)"><i></i>Melódico</span><span style="--c:var(--rosa)"><i></i>Novela</span></div>
+      <div class="extra">+ cortinas de novela 90 y 2000 · AR y MX</div>
     </div>
     <div class="ticket">
       <div><b>SÁB 05.12</b><span>Piloto</span></div>
@@ -197,8 +199,8 @@
 <!-- 02 · LA LISTA -->
 <section class="hoja">
   <div class="cab"><img src="img/nexo.png" alt=""><span>La lista</span></div>
-  <div class="h1">Diez fichas,<br>una década.</div>
-  <p class="bajada">El orden de la noche. El color de cada tira es el género; las rayadas las decide el chat. Los temas se completan en el ensayo.</p>
+  <div class="h1">Diez fichas,<br>de los 90 al 2000.</div>
+  <p class="bajada">El orden de la noche. El color de cada tira es el género; las rayadas las decide el chat. Novela: cortinas de los 90 y 2000, de Argentina y México.</p>
   <div class="sel" style="--c:var(--rojo)"><span class="n">01</span><div><div class="t">Medley de apertura</div><div class="a">Adelanto de la noche</div></div><span class="m">00:00<small>A1</small></span></div>
   <div class="sel" style="--c:var(--rojo)"><span class="n">02</span><div><div class="t">Rock latino</div><div class="a">Tema a definir</div></div><span class="m">05:00<small>A2</small></span></div>
   <div class="sel" style="--c:var(--azul)"><span class="n">03</span><div><div class="t">Pop</div><div class="a">Tema a definir</div></div><span class="m">08:30<small>A2</small></span></div>
@@ -206,10 +208,10 @@
   <div class="sel chat"><span class="n">05</span><div><div class="t">La que gane</div><div class="a">Encuesta del chat</div></div><span class="m">15:00<small>A3</small></span></div>
   <div class="sel chat"><span class="n">06</span><div><div class="t">Pedido de la carta</div><div class="a">Carta de reserva</div></div><span class="m">20:00<small>A3</small></span></div>
   <div class="sel mix" style="--c:var(--rojo);--c2:var(--azul)"><span class="n">07</span><div><div class="t">Mashup rock × pop</div><div class="a">Dos temas a definir</div></div><span class="m">24:00<small>B1</small></span></div>
-  <div class="sel mix" style="--c:var(--rojo);--c2:var(--oro)"><span class="n">08</span><div><div class="t">Mashup rock × melódico</div><div class="a">Dos temas a definir</div></div><span class="m">29:00<small>B1</small></span></div>
-  <div class="sel" style="--c:var(--oro)"><span class="n">09</span><div><div class="t">La dedicatoria</div><div class="a">Melódico · tema a definir</div></div><span class="m">33:00<small>B2</small></span></div>
+  <div class="sel mix" style="--c:var(--rosa);--c2:var(--rosa)"><span class="n">08</span><div><div class="t">Mashup novela AR × MX</div><div class="a">Dos cortinas a definir</div></div><span class="m">29:00<small>B1</small></span></div>
+  <div class="sel" style="--c:var(--rosa)"><span class="n">09</span><div><div class="t">La dedicatoria</div><div class="a">Novela · tema a definir</div></div><span class="m">33:00<small>B2</small></span></div>
   <div class="sel" style="--c:var(--rojo)"><span class="n">10</span><div><div class="t">Una más y nos vamos</div><div class="a">El cierre · tema a definir</div></div><span class="m">41:00<small>B3</small></span></div>
-  <div class="ley"><span style="--c:var(--rojo)"><i></i>Rock latino</span><span style="--c:var(--azul)"><i></i>Pop</span><span style="--c:var(--oro)"><i></i>Melódico</span><span><i class="chat"></i>Chat</span></div>
+  <div class="ley"><span style="--c:var(--rojo)"><i></i>Rock latino</span><span style="--c:var(--azul)"><i></i>Pop</span><span style="--c:var(--oro)"><i></i>Melódico</span><span style="--c:var(--rosa)"><i></i>Novela</span><span><i class="chat"></i>Chat</span></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>02 / 09</span></div>
 </section>
 
@@ -226,8 +228,8 @@
       <div class="tramo" style="--m:5;--c:var(--azul)"><span class="k">A1</span><span class="dur">5′</span><b>Prendé la rockola</b><span>Medley y presentación</span><div class="discos"><i></i></div></div>
       <div class="tramo" style="--m:10;--c:var(--azul)"><span class="k">A2</span><span class="dur">10′</span><b>Viaje por los 90</b><span>Un género por ficha</span><div class="discos"><i></i><i></i><i></i></div></div>
       <div class="tramo" style="--m:9;--c:var(--azul)"><span class="k">A3</span><span class="dur">9′</span><b>La ficha del chat</b><span>Encuesta y pedido de la carta</span><div class="discos"><i></i><i></i></div></div>
-      <div class="tramo" style="--m:9;--c:var(--rojo)"><span class="k">B1</span><span class="dur">9′</span><b>Mashup imposible</b><span>El chat adivina los dos temas</span><div class="discos"><i></i><i></i></div></div>
-      <div class="tramo" style="--m:8;--c:var(--rojo)"><span class="k">B2</span><span class="dur">8′</span><b>Lado B · Dedicatoria</b><span>Piano y una voz</span><div class="discos"><i></i></div></div>
+      <div class="tramo" style="--m:9;--c:var(--rojo)"><span class="k">B1</span><span class="dur">9′</span><b>Mashup imposible</b><span>Rock × pop y novela AR × MX</span><div class="discos"><i></i><i></i></div></div>
+      <div class="tramo" style="--m:8;--c:var(--rojo)"><span class="k">B2</span><span class="dur">8′</span><b>Lado B · Dedicatoria</b><span>Una cortina de novela</span><div class="discos"><i></i></div></div>
       <div class="tramo" style="--m:4;--c:var(--rojo)"><span class="k">B3</span><span class="dur">4′</span><b>Una más y nos vamos</b><div class="discos"><i></i></div></div>
     </div>
   </div>
@@ -257,7 +259,7 @@
   </div>
   <div class="sub-rot"><span class="rot">Después del medley</span></div>
   <div class="guion" style="--c:var(--azul)">
-    <div class="linea-g">Esto es Una más y nos vamos. Hoy la rockola está cargada con fichas de los 90.</div>
+    <div class="linea-g">Esto es Una más y nos vamos. Hoy la rockola está cargada con fichas de los 90 y cortinas de novela.</div>
     <div class="linea-g acc">Cada uno se presenta con “el tema de los 90 que me sé de memoria”.</div>
     <div class="linea-g">La encuesta está abierta: el tema que gane suena en un rato.</div>
   </div>
@@ -303,7 +305,8 @@
   <div class="tira chica" style="--c:var(--rojo)"><div class="meta"><span><b>Opción 1</b></span><span>Rock latino</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
   <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span><b>Opción 2</b></span><span>Pop</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
   <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span><b>Opción 3</b></span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
-  <p class="bajada" style="margin:2.4mm 0 5mm">Se ensayan las tres. Las dos que pierden pasan a la carta de reserva.</p>
+  <div class="tira chica" style="--c:var(--rosa)"><div class="meta"><span><b>Opción 4</b></span><span>Novela</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+  <p class="bajada" style="margin:2mm 0 4mm">Se ensayan las cuatro. Las que pierden pasan a la carta de reserva.</p>
   <div class="sub-rot"><span class="rot">Ficha 06 · Pedido de la carta</span></div>
   <ul class="pasos" style="--c:var(--azul)"><li>Se muestra la carta de reserva en pantalla (página 09) y el chat elige.</li><li>Si piden algo fuera de la carta y el piano se lo anima, va. Si sale mal, se ríe y se sigue.</li></ul>
   <div class="guion" style="--c:var(--azul)"><div class="linea-g">¿Qué tema de los 90 te sabés entero sin haberlo estudiado nunca?</div></div>
@@ -327,10 +330,10 @@
     <div class="lab"><span><b>0:00</b>Ritmo del tema A</span><span><b>0:15</b>Tema A</span><span><b>0:45</b>Entra el tema B</span><span><b>1:15</b>Los dos juntos</span></div></div>
   <dl class="info" style="--c:var(--rojo)"><dt>Clave</dt><dd>Dos temas con el <b>mismo ritmo</b>: así el cruce sale solo en el piano.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
 
-  <div class="tira mix" style="--c:var(--rojo);--c2:var(--oro)"><div class="meta"><span><b>Ficha 08</b> · Mashup</span><span>Rock × Melódico</span></div><div class="campos"><div><span>Tema A</span><i></i></div><div><span>Tema B</span><i></i></div></div></div>
-  <div class="reloj" style="--c:var(--rojo);--c2:var(--oro)"><div class="seg"><div></div><div></div><div></div><div></div></div>
-    <div class="lab"><span><b>0:00</b>Piano lento</span><span><b>0:15</b>Tema A</span><span><b>0:45</b>Entra el tema B</span><span><b>1:15</b>Las tres voces</span></div></div>
-  <dl class="info" style="--c:var(--rojo)"><dt>Clave</dt><dd>Dos temas que <b>hablen de lo mismo</b> desde lugares distintos.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
+  <div class="tira mix" style="--c:var(--rosa);--c2:var(--rosa)"><div class="meta"><span><b>Ficha 08</b> · Mashup</span><span>Novela AR × MX</span></div><div class="campos"><div><span>Argentina</span><i></i></div><div><span>México</span><i></i></div></div></div>
+  <div class="reloj" style="--c:var(--rosa);--c2:var(--rosa)"><div class="seg"><div></div><div></div><div></div><div></div></div>
+    <div class="lab"><span><b>0:00</b>Piano dramático</span><span><b>0:15</b>Cortina argentina</span><span><b>0:45</b>Entra la mexicana</span><span><b>1:15</b>Las tres voces</span></div></div>
+  <dl class="info" style="--c:var(--rosa)"><dt>Clave</dt><dd>Dos cortinas que <b>todos reconozcan</b> en los primeros acordes. El chat adivina también <b>de qué novela</b> son.</dd><dt>Voces</dt><dd class="linea"></dd></dl>
 
   <div class="tec"><span>Ojo</span><div>Las tonalidades se ajustan en el ensayo. Si un cruce no cierra, se cambia por otro par. Placa “¿Adivinás el mashup?”.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto 05.12</span><span>07 / 09</span></div>
@@ -344,10 +347,10 @@
     <div class="lado">Lado B · Dedicatoria</div>
     <h2>Lado B</h2>
     <div class="hr">33:00<i>→</i>41:00<i>·</i>8 MIN<i>·</i>FICHA 09</div>
-    <p>Se lee una dedicatoria del chat o de los mensajes: a quién va y por qué.</p>
+    <p>Una dedicatoria del chat, con la cortina de una novela de los 90 o 2000.</p>
   </div>
-  <div class="tira" style="--c:var(--oro)"><div class="meta"><span><b>Ficha 09</b> · Año ____</span><span>Melódico</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Artista</span><i></i></div></div></div>
-  <dl class="info" style="--c:var(--oro)"><dt>Versión</dt><dd><b>Solo piano y una voz.</b></dd><dt>Si no</dt><dd>Si la dedicatoria pide otro tema, sale de la carta. Si no llega ninguna, se dedica a alguien de los tres.</dd></dl>
+  <div class="tira" style="--c:var(--rosa)"><div class="meta"><span><b>Ficha 09</b> · Año ____</span><span>Novela · AR / MX</span></div><div class="campos"><div><span>Tema</span><i></i></div><div><span>Novela</span><i></i></div></div></div>
+  <dl class="info" style="--c:var(--rosa)"><dt>Versión</dt><dd><b>Solo piano y una voz,</b> con todo el drama.</dd><dt>Juego</dt><dd>Antes de cantar: “¿De qué novela era?”. Si no llega dedicatoria, se dedica a alguien de los tres.</dd></dl>
 
   <div class="bloque" style="--c:var(--rojo);margin-top:3mm">
     <span class="cod">B3</span>
@@ -373,11 +376,13 @@
     <div class="tira chica" style="--c:var(--azul)"><div class="meta"><span>P2</span><span>Pop</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
     <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span>M1</span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
     <div class="tira chica" style="--c:var(--oro)"><div class="meta"><span>M2</span><span>Melódico</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--rosa)"><div class="meta"><span>N1</span><span>Novela AR</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
+    <div class="tira chica" style="--c:var(--rosa)"><div class="meta"><span>N2</span><span>Novela MX</span></div><div class="campos una"><div><span>Tema</span><i></i></div></div></div>
   </div>
-  <p class="bajada" style="margin-top:-1.4mm">+ las dos opciones que pierdan la encuesta.</p>
+  <p class="bajada" style="margin-top:-1.4mm">+ las opciones que pierdan la encuesta.</p>
   <div class="h1" style="font-size:18pt;margin-top:4mm">Antes del sábado</div>
   <ul class="chk">
-    <li><span><b>Elegir los temas</b> de cada ficha, la encuesta y la carta.</span></li>
+    <li><span><b>Elegir los temas</b> de cada ficha, la encuesta y la carta, con las cortinas de novela de Argentina y México.</span></li>
     <li><span><b>Roles:</b> quién toca el piano, quién canta cada ficha y quién dice la frase final.</span></li>
     <li><span><b>Tonalidades</b> y <b>cronómetro:</b> ninguna ficha pasa de 1:30.</span></li>
     <li><span><b>Horario y salida:</b> si se graba, encuesta, pedidos y dedicatoria van con mensajes preparados.</span></li>
