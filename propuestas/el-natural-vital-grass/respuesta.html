@@ -2,10 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Vital Grass · Propuesta de pago</title>
+<title>Vital Grass · Respuesta y propuesta de pago</title>
 <link href="fonts/local.css" rel="stylesheet">
 <style>
-  /* Anexo de 2 páginas a la propuesta de social media de El Natural Vital Grass (nov. 2026).
+  /* Respuesta de 4 páginas a la propuesta de social media de El Natural Vital Grass (nov. 2026).
      Mismo lenguaje que el PDF original: vertical 9:16, negro, verde, Orbitron + Space Grotesk + Inter. */
   @page { size: 1080px 1920px; margin: 0; }
   :root {
@@ -69,13 +69,76 @@
   .pie { position: absolute; left: 80px; right: 80px; bottom: 70px; display: flex; justify-content: space-between; align-items: center; }
   .pie img { width: 170px; }
   .pie span { font-family: var(--orb); font-weight: 500; font-size: 24px; letter-spacing: .14em; color: var(--tx2); }
+
+  /* Portada */
+  .portada .logo { width: 700px; margin: -20px 0 60px -20px; display: block; }
+  .portada h1 { font-size: 128px; line-height: 1; margin-bottom: 34px; }
+  .portada hr { border: 0; height: 2px; background: linear-gradient(to right, var(--verde2), transparent); margin: 0 0 40px; }
+  .claim { font-family: var(--sg); font-weight: 500; font-size: 42px; color: var(--verde); margin: 0 0 30px; }
+  .portada .lead { font-size: 36px; }
+  .resumen3 { display: grid; gap: 16px; margin-top: 10px; }
+  .resumen3 div { background: var(--card); border: 1.5px solid var(--linea); border-left: 8px solid var(--verde2); border-radius: 20px; padding: 22px 28px; display: flex; justify-content: space-between; align-items: baseline; }
+  .resumen3 b { font-family: var(--sg); font-weight: 700; font-size: 34px; }
+  .resumen3 span { font-family: var(--sg); font-weight: 700; font-size: 34px; color: var(--verde); }
+  .firma { position: absolute; left: 80px; bottom: 150px; font-family: var(--orb); font-weight: 500; font-size: 26px; letter-spacing: .16em; line-height: 1.6; color: var(--mut); text-transform: uppercase; }
+
+  /* Servicios */
+  .serv { display: grid; grid-template-columns: 1fr auto; gap: 4px 20px; padding: 22px 0; border-top: 1px solid var(--linea); }
+  .serv:last-of-type { border-bottom: 1px solid var(--linea); }
+  .serv b { font-family: var(--sg); font-weight: 700; font-size: 36px; }
+  .serv em { font-style: normal; font-family: var(--sg); font-weight: 700; font-size: 36px; color: var(--verde); text-align: right; white-space: nowrap; }
+  .serv em small { font-size: 24px; color: var(--tx2); font-weight: 500; }
+  .serv span { grid-column: 1 / -1; font-size: 25px; line-height: 1.4; color: var(--mut); }
+  .serv.opc b, .serv.opc em { color: var(--tx2); }
+  .total { margin-top: 30px; background: linear-gradient(135deg, #1a5a2a, #0b2a14); border: 2px solid var(--verde2); border-radius: 26px; padding: 28px 36px; }
+  .total .l { display: flex; justify-content: space-between; align-items: baseline; font-family: var(--sg); font-weight: 700; font-size: 40px; }
+  .total p { margin: 8px 0 0; font-size: 26px; color: #dcefdc; }
+  .crono { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 30px; }
+  .crono div { border: 1.5px solid var(--linea); border-radius: 18px; padding: 18px 20px; font-size: 23px; line-height: 1.35; color: var(--tx2); }
+  .crono b { display: block; font-family: var(--orb); font-weight: 500; font-size: 18px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
+<!-- Página 1 · Portada -->
+<section class="pag portada">
+  <img class="logo" src="img/nexo-portada.png" alt="Nexo Social Media">
+  <div class="kick">Respuesta a la propuesta</div>
+  <h1>El Natural Vital Grass</h1>
+  <hr>
+  <p class="claim">Volver a la tierra es volver a vos.</p>
+  <p class="lead">Gracias por la respuesta. Sumamos el canje que nos ofrecieron y armamos un esquema mixto para arrancar:</p>
+  <div class="resumen3">
+    <div><b>Efectivo</b><span>40% al inicio</span></div>
+    <div><b>Canje Vital Grass y Tostado</b><span>hasta 30%</span></div>
+    <div><b>Comisión Instagram</b><span>10% ventas</span></div>
+  </div>
+  <div class="firma">Diciembre 2026<br>Benja Ortega · Mica Liporacci</div>
+  <div class="pie"><span></span><span>01 / 04</span></div>
+</section>
+
+<!-- Página 2 · Servicios -->
+<section class="pag">
+  <div class="kick">Qué incluye</div>
+  <h1>Los mismos módulos de la propuesta</h1>
+  <p class="lead">No cambia el trabajo: cambia la forma de pago.</p>
+  <div class="serv"><b>Branding y manual de marca</b><em>$400.000</em><span>Benja · pago único · workshop, logo, paleta, etiqueta, manual y plantillas.</span></div>
+  <div class="serv"><b>Puesta a punto de la cuenta</b><em>$150.000</em><span>Mica · pago único · bio, WhatsApp, destacadas, cuenta publicitaria y BM.</span></div>
+  <div class="serv"><b>Contenido semanal</b><em>$900.000<small>/mes</small></em><span>Benja · 5 reels + 2 diseños por semana, unas 28 piezas al mes.</span></div>
+  <div class="serv"><b>Gestión de redes</b><em>$500.000<small>/mes</small></em><span>Mica · calendario, publicación, historias, mensajes y reporte mensual.</span></div>
+  <div class="serv opc"><b>Ecommerce · opcional</b><em>$350.000</em><span>Liberty · catálogo, pagos y envíos. No incluye dominio.</span></div>
+  <div class="total"><div class="l"><span>Inicio $550.000</span><span>Mensual $1.400.000</span></div><p>La pauta paga se presupuesta aparte.</p></div>
+  <div class="crono">
+    <div><b>Semanas 1–4</b>Workshop, identidad, manual y puesta a punto.</div>
+    <div><b>Mes 2</b>Lanzamiento: arrancan contenido y gestión.</div>
+    <div><b>Mes 3 +</b>Reporte mensual, ajustes y revisión del esquema.</div>
+  </div>
+  <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>02 / 04</span></div>
+</section>
+
 <!-- Página 1 · Esquema de pago -->
 <section class="pag">
-  <div class="kick">Propuesta de pago · Anexo</div>
+  <div class="kick">Propuesta de pago</div>
   <h1>Un esquema mixto para arrancar juntos</h1>
   <p class="lead">Sumamos el <b>canje en productos de Vital Grass y Tostado</b> que nos ofrecieron, con una parte en efectivo y una comisión por ventas.</p>
 
@@ -99,7 +162,7 @@
     <div class="fila"><i class="c3"></i><div><b>Canje en producto</b><span>A precio de lista · se retira dentro del mes</span></div><em>$420.000<small>30%</small></em></div>
   </div>
 
-  <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>11 / 12</span></div>
+  <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>03 / 04</span></div>
 </section>
 
 <!-- Página 2 · Variable y condiciones -->
@@ -132,7 +195,7 @@
     <p>Confirmamos el anticipo de $220.000, nos dan acceso a Instagram y agendamos el workshop.</p>
   </div>
 
-  <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>12 / 12</span></div>
+  <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>04 / 04</span></div>
 </section>
 
 </body>
