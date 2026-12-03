@@ -1,9 +1,11 @@
 # Foro de Tercer Tiempo: cómo subir una historia al muro
 
-La web pública vive en la carpeta `docs/` y se sirve con GitHub Pages.
+La web está online en https://nexostudios-admin.github.io/Branding-y-MKt/ y se publica desde la rama `gh-pages` del repositorio.
+
+Atajo para editar las historias: https://github.com/nexostudios-admin/Branding-y-MKt/edit/gh-pages/historias.json
 
 1. Llega una historia por WhatsApp (empieza con "HISTORIA PARA TERCER TIEMPO").
-2. Si respeta las reglas (sin nombres reales de terceros, sin datos personales, sin agresiones), abrí `docs/historias.json` en GitHub y tocá el lápiz para editar.
+2. Si respeta las reglas (sin nombres reales de terceros, sin datos personales, sin agresiones), abrí el atajo de arriba (o `historias.json` en la rama `gh-pages`).
 3. Agregá un bloque al principio de la lista, copiando este formato:
 
 ```json
