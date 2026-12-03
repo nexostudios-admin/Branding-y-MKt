@@ -1,0 +1,307 @@
+<title>Historias del Tercer Tiempo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: el foro de un programa de streaming, ruidoso pero legible
+   IDEA la pared del vestuario / el bar después del partido, donde cada uno deja su anécdota
+   PICTURE el muro de historias mismo: tarjetas con titular gritado y reacciones de la mesa
+   COLOUR negro de estudio, tinta blanca, verde neón Tercer Tiempo como único acento
+   TYPE Anton para titulares, Inter para leer, Plex Mono para datos chicos (sistema del programa)
+   LAYOUT laptop: título y contador a la izquierda, formulario a la derecha; abajo filtros y muro en columnas. Teléfono: título, formulario, muro */
+:root{color-scheme:dark;--bg:#0a0b0a;--panel:#131512;--line:#2b2e29;--ink:#f3f3ee;--mute:#9a9d93;--verde:#3ff02a;--negro:#0a0b0a}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase}
+header.band{padding-block:18px;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header .tt{height:54px;width:auto}
+header .nexo{height:26px;width:auto}
+header .by{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.top.band{padding-block:clamp(28px,5vw,64px)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:start}
+h1{font-size:clamp(52px,8vw,108px);line-height:.9;margin:0 0 20px;letter-spacing:-.005em}
+h1 span{color:var(--verde)}
+.lead{font-size:18px;color:#c9cbc2;max-width:34em;margin:0 0 26px}
+.despues{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:clamp(26px,3.2vw,40px);line-height:1;margin:0 0 30px}
+.despues span{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.despues span:nth-child(2n){color:var(--ink);-webkit-text-stroke:0}
+.stats{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.stats b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--verde)}
+.stats span{font-size:13px;color:var(--mute)}
+form{background:var(--panel);border:1px solid var(--line);padding:24px;position:relative}
+form::before{content:"";position:absolute;left:-1px;top:-1px;width:64px;height:6px;background:var(--verde)}
+form h2{font-size:34px;line-height:1;margin:0 0 4px}
+form .sub{font-size:14px;color:var(--mute);margin:0 0 18px}
+label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+input,textarea,select{width:100%;font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:12px 14px;border-radius:0}
+textarea{min-height:150px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--verde);outline-offset:-1px;border-color:var(--verde)}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 14px/1 Inter,sans-serif;color:var(--ink);background:transparent;border:1px solid var(--line);padding:11px 14px;cursor:pointer;min-height:44px}
+.chip:hover{border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--verde);color:var(--negro);border-color:var(--verde)}
+.count{font-size:12px;color:var(--mute);text-align:right;margin-top:4px}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
+.legal{font-size:13px;color:var(--mute);max-width:26em;margin:0}
+button.go{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;background:var(--verde);color:var(--negro);border:0;padding:14px 26px;cursor:pointer;min-height:48px}
+button.go:hover{filter:brightness(1.08)}
+button.go:disabled{opacity:.45;cursor:not-allowed}
+.msg{font-size:14px;margin:12px 0 0;min-height:1.2em}
+.msg.ok{color:var(--verde)}
+.msg.err{color:#ff7a6b}
+.alt{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--mute)}
+.alt a{color:var(--verde)}
+.bar.band{padding-block:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e100e}
+.bar .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.bar .cats .chip{min-height:40px;padding:9px 12px;font-size:13px}
+.sort{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.muro.band{padding-block:32px 72px}
+.estado{color:var(--mute);font-size:15px;padding:24px 0}
+.grid{columns:3 320px;column-gap:20px}
+.card{break-inside:avoid;margin:0 0 20px;background:var(--panel);border:1px solid var(--line);padding:20px 20px 14px;display:block}
+.card .meta{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.02em}
+.card .meta .c{color:var(--verde)}
+.card h3{font-size:30px;line-height:.98;margin:10px 0 10px;overflow-wrap:anywhere}
+.card p{margin:0 0 12px;color:#d6d8cf;white-space:pre-wrap;overflow-wrap:anywhere}
+.card .firma{font-size:13px;color:var(--mute);margin:0 0 12px}
+.card.mesa{border-color:var(--verde)}
+.card.mesa .firma{color:var(--verde)}
+.reac{display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}
+.reac button{font:600 12px/1 "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--ink);background:transparent;border:1px solid var(--line);padding:9px 10px;cursor:pointer;min-height:38px}
+.reac button b{color:var(--verde);margin-left:6px}
+.reac button[aria-pressed=true]{background:var(--verde);color:var(--negro);border-color:var(--verde)}
+.reac button[aria-pressed=true] b{color:var(--negro)}
+.reac button:disabled{cursor:default;opacity:.7}
+.quitar{margin-left:auto;font:12px "IBM Plex Mono",monospace;color:var(--mute);background:none;border:0;text-decoration:underline;cursor:pointer;padding:9px 0}
+footer.band{padding-block:36px;border-top:1px solid var(--line);background:#070807}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
+footer a{color:var(--ink)}
+@media(max-width:860px){.top .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header .tt{height:44px}header .by span{display:none}form{padding:18px}.card h3{font-size:26px}}
+@media(prefers-reduced-motion:no-preference){.card.nuevo{animation:in .5s ease-out}@keyframes in{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}}
+</style>
+
+<header class="band"><div class="wrap">
+  <img class="tt" src="img/tt-logo.png" alt="Tercer Tiempo">
+  <div class="by"><span>Un espacio de</span><img class="nexo" src="img/nexo.png" alt="Nexo Studios"></div>
+</div></header>
+
+<section class="top band"><div class="wrap">
+  <div>
+    <h1 class="anton">Lo que pasó después, <span>se cuenta acá.</span></h1>
+    <div class="despues anton"><span>Después del partido</span><span>Del laburo</span><span>De la juntada</span><span>De la reunión</span></div>
+    <p class="lead">El foro de Tercer Tiempo. Dejá tu anécdota de forma anónima: la cancha, el after, el asado, la fiesta de fin de año. Las mejores las lee la mesa en el vivo.</p>
+    <div class="stats">
+      <div><b id="nHist">0</b><span>historias contadas</span></div>
+      <div><b id="nReac">0</b><span>reacciones</span></div>
+    </div>
+  </div>
+
+  <form id="f" novalidate>
+    <h2 class="anton">Contá la tuya</h2>
+    <p class="sub">No pedimos tu nombre. No se muestra quién la escribió.</p>
+    <label>¿Después de qué?</label>
+    <div class="cats" id="fCats"></div>
+    <label for="titulo">El titular</label>
+    <input id="titulo" maxlength="80" placeholder="Ej.: Perdimos 9 a 0 y el árbitro casi llora" autocomplete="off">
+    <label for="texto">La historia</label>
+    <textarea id="texto" maxlength="1200" placeholder="Contala como en la mesa: qué pasó, quiénes estaban (sin nombres reales) y cómo terminó."></textarea>
+    <div class="count"><span id="cnt">0</span>/1200</div>
+    <label for="apodo">Firmá como (opcional)</label>
+    <input id="apodo" maxlength="30" placeholder="Anónimo" autocomplete="off">
+    <div class="row">
+      <p class="legal">Sin nombres reales de terceros, datos personales ni agresiones. Nexo puede quitar lo que no respete eso.</p>
+      <button class="go" id="enviar" type="submit">Publicar</button>
+    </div>
+    <p class="msg" id="msg" role="status"></p>
+    <p class="alt" id="alt" hidden>¿No podés publicar desde acá? <a id="wa" href="https://wa.me/5491167451909">Mandala por WhatsApp</a> al +54 9 11 6745-1909 y la subimos nosotros.</p>
+  </form>
+</div></section>
+
+<section class="bar band"><div class="wrap">
+  <div class="cats" id="filtros"></div>
+  <div class="sort"><span>Ordenar:</span>
+    <button class="chip" id="sNuevas" aria-pressed="true" type="button">Nuevas</button>
+    <button class="chip" id="sTop" aria-pressed="false" type="button">Más reacciones</button>
+  </div>
+</div></section>
+
+<main class="muro band"><div class="wrap">
+  <p class="estado" id="estado">Cargando historias…</p>
+  <div class="grid" id="grid"></div>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <img src="img/nexo.png" alt="Nexo Studios" style="height:30px;width:auto">
+  <span>Tercer Tiempo, en vivo desde Nexo Studios · Hipólito Yrigoyen 4716, San Martín · <a href="https://www.instagram.com/nexo.studios.ar/">@nexo.studios.ar</a></span>
+</div></footer>
+
+<script>
+{
+const CATS = [
+  {k:'partido', t:'Después del partido'},
+  {k:'laburo', t:'Después del laburo'},
+  {k:'juntada', t:'Después de la juntada'},
+  {k:'reunion', t:'Después de la reunión'},
+  {k:'otro', t:'Otro después'}
+];
+const REAC = [{k:'risa', t:'Jajaja'}, {k:'mepaso', t:'Me pasó'}, {k:'aguante', t:'Aguante'}];
+const catName = k => (CATS.find(c => c.k === k) || CATS[4]).t;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const st = {cat:'partido', filtro:'todas', orden:'nuevas', historias:{}, reacciones:{}, uid:null, db:null, puedeEscribir:null, moderador:false, cargado:false, vistos:new Set()};
+
+// Chips del formulario y de los filtros
+$('fCats').innerHTML = CATS.map(c => `<button type="button" class="chip" data-k="${c.k}" aria-pressed="${c.k===st.cat}">${c.t}</button>`).join('');
+$('filtros').innerHTML = [{k:'todas', t:'Todas'}, ...CATS].map(c => `<button type="button" class="chip" data-k="${c.k}" aria-pressed="${c.k===st.filtro}">${c.t}</button>`).join('');
+$('fCats').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.cat = b.dataset.k; [...$('fCats').children].forEach(x => x.setAttribute('aria-pressed', x === b)); });
+$('filtros').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.filtro = b.dataset.k; [...$('filtros').children].forEach(x => x.setAttribute('aria-pressed', x === b)); render(); });
+$('sNuevas').onclick = () => { st.orden = 'nuevas'; $('sNuevas').setAttribute('aria-pressed', true); $('sTop').setAttribute('aria-pressed', false); render(); };
+$('sTop').onclick = () => { st.orden = 'top'; $('sTop').setAttribute('aria-pressed', true); $('sNuevas').setAttribute('aria-pressed', false); render(); };
+$('texto').addEventListener('input', () => { $('cnt').textContent = $('texto').value.length; });
+
+function waLink() {
+  const t = `Historia para Tercer Tiempo (${catName(st.cat)})\n\n${$('titulo').value}\n\n${$('texto').value}`;
+  $('wa').href = 'https://wa.me/5491167451909?text=' + encodeURIComponent(t);
+}
+['titulo', 'texto'].forEach(id => $(id).addEventListener('input', waLink));
+
+function lista() {
+  const out = [];
+  for (const [owner, d] of Object.entries(st.historias)) {
+    for (const h of (Array.isArray(d.items) ? d.items : [])) {
+      if (!h || typeof h.id !== 'string') continue;
+      out.push({...h, owner, key: owner + '~' + h.id});
+    }
+  }
+  return out;
+}
+function conteos() {
+  const c = {};
+  for (const [quien, d] of Object.entries(st.reacciones)) {
+    const r = d && typeof d.r === 'object' ? d.r : {};
+    for (const [key, arr] of Object.entries(r)) {
+      if (!Array.isArray(arr)) continue;
+      c[key] = c[key] || {risa:0, mepaso:0, aguante:0, mias:[]};
+      for (const k of arr) if (k in c[key] && k !== 'mias') c[key][k]++;
+      if (quien === st.uid) c[key].mias = arr;
+    }
+  }
+  return c;
+}
+
+function render() {
+  const todas = lista();
+  const cs = conteos();
+  const total = k => { const x = cs[k]; return x ? x.risa + x.mepaso + x.aguante : 0; };
+  $('nHist').textContent = todas.length;
+  $('nReac').textContent = Object.values(cs).reduce((a, x) => a + x.risa + x.mepaso + x.aguante, 0);
+  let v = st.filtro === 'todas' ? todas : todas.filter(h => h.cat === st.filtro);
+  v.sort(st.orden === 'top' ? (a, b) => total(b.key) - total(a.key) || (b.t || 0) - (a.t || 0) : (a, b) => (b.t || 0) - (a.t || 0));
+  if (!st.cargado) return;
+  $('estado').hidden = v.length > 0;
+  if (!v.length) $('estado').textContent = todas.length ? 'Todavía no hay historias de este tipo. Contá la primera.' : 'Todavía no hay historias. La mesa espera la primera: contá la tuya arriba.';
+  $('grid').innerHTML = v.map(h => {
+    const x = cs[h.key] || {risa:0, mepaso:0, aguante:0, mias:[]};
+    const mia = h.owner === st.uid;
+    const fecha = h.t ? new Date(h.t).toLocaleDateString('es-AR', {day:'numeric', month:'short'}) : '';
+    const nuevo = !st.vistos.has(h.key) && st.vistos.size ? ' nuevo' : '';
+    return `<article class="card${h.mesa ? ' mesa' : ''}${nuevo}">
+      <div class="meta mono"><span class="c">${esc(catName(h.cat))}</span><span>${esc(fecha)}</span></div>
+      <h3 class="anton">${esc(h.titulo)}</h3>
+      <p>${esc(h.texto)}</p>
+      <div class="firma mono">${h.mesa ? 'Contada en la mesa · vivo de Tercer Tiempo' : '— ' + esc(h.apodo || 'Anónimo')}</div>
+      <div class="reac">${REAC.map(r => `<button type="button" data-key="${esc(h.key)}" data-r="${r.k}" aria-pressed="${x.mias.includes(r.k)}" ${st.puedeEscribir === false ? 'disabled' : ''}>${r.t}<b>${x[r.k]}</b></button>`).join('')}
+        ${(mia || st.moderador) ? `<button type="button" class="quitar" data-quitar="${esc(h.key)}">${mia ? 'Borrar' : 'Quitar'}</button>` : ''}
+      </div></article>`;
+  }).join('');
+  todas.forEach(h => st.vistos.add(h.key));
+}
+
+// Reacciones: cada persona guarda las suyas en reacciones/<su id>
+let ocupadoR = false;
+$('grid').addEventListener('click', async e => {
+  const q = e.target.closest('[data-quitar]');
+  if (q) return quitar(q.dataset.quitar);
+  const b = e.target.closest('button[data-r]');
+  if (!b || !st.db || !st.uid || ocupadoR) return;
+  const key = b.dataset.key, r = b.dataset.r;
+  const actual = st.reacciones[st.uid] && typeof st.reacciones[st.uid].r === 'object' ? st.reacciones[st.uid].r : {};
+  const nuevo = JSON.parse(JSON.stringify(actual));
+  const arr = Array.isArray(nuevo[key]) ? nuevo[key] : [];
+  nuevo[key] = arr.includes(r) ? arr.filter(k => k !== r) : [...arr, r];
+  if (!nuevo[key].length) delete nuevo[key];
+  ocupadoR = true;
+  try { await st.db.doc('reacciones/' + st.uid).set({r: nuevo}); }
+  catch (err) { if (err && err.code === 'invalid_argument') { st.puedeEscribir = false; render(); } }
+  finally { ocupadoR = false; }
+});
+
+async function quitar(key) {
+  const [owner, id] = key.split('~');
+  const d = st.historias[owner];
+  if (!d || !st.db) return;
+  const b = document.querySelector(`[data-quitar="${CSS.escape(key)}"]`);
+  if (b && b.dataset.seguro !== '1') { b.dataset.seguro = '1'; b.textContent = '¿Seguro? Tocá de nuevo'; return; }
+  const items = (Array.isArray(d.items) ? d.items : []).filter(h => h.id !== id);
+  try { await st.db.doc('historias/' + owner).set({items}); }
+  catch { if (b) b.textContent = 'No se pudo quitar'; }
+}
+
+// Publicar: cada persona guarda sus historias en historias/<su id>
+let enviando = false;
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = $('msg');
+  const titulo = $('titulo').value.trim(), texto = $('texto').value.trim(), apodo = $('apodo').value.trim();
+  msg.className = 'msg';
+  if (titulo.length < 4) { msg.textContent = 'Poné un titular, aunque sea corto.'; msg.classList.add('err'); return; }
+  if (texto.length < 20) { msg.textContent = 'Contá un poco más: al menos un par de oraciones.'; msg.classList.add('err'); return; }
+  if (!st.db || !st.uid || st.puedeEscribir === false) { msg.textContent = 'Desde esta cuenta no se puede publicar. Mandala por WhatsApp y la subimos.'; msg.classList.add('err'); $('alt').hidden = false; waLink(); return; }
+  if (enviando) return;
+  const mias = Array.isArray(st.historias[st.uid]?.items) ? st.historias[st.uid].items : [];
+  if (mias.length >= 20) { msg.textContent = 'Ya contaste 20 historias. Borrá alguna para sumar otra.'; msg.classList.add('err'); return; }
+  enviando = true; $('enviar').disabled = true; msg.textContent = 'Publicando…';
+  const h = {id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), cat: st.cat, titulo, texto, apodo, t: Date.now()};
+  try {
+    await st.db.doc('historias/' + st.uid).set({items: [...mias.map(x => ({...x})), h]});
+    msg.textContent = 'Listo, tu historia ya está en el muro.'; msg.classList.add('ok');
+    $('titulo').value = ''; $('texto').value = ''; $('cnt').textContent = '0';
+  } catch (err) {
+    msg.classList.add('err');
+    if (err && err.code === 'invalid_argument') { st.puedeEscribir = false; msg.textContent = 'Desde esta cuenta no se puede publicar. Mandala por WhatsApp y la subimos.'; $('alt').hidden = false; waLink(); render(); }
+    else if (err && err.code === 'quota_exceeded') msg.textContent = 'El foro está lleno por ahora. Avisale a Nexo.';
+    else msg.textContent = 'No se pudo publicar. Probá de nuevo en un rato.';
+  } finally { enviando = false; $('enviar').disabled = false; }
+});
+
+(async () => {
+  const timer = setTimeout(() => { if (!st.cargado) $('estado').textContent = 'Las historias tardan en cargar. Si sigue así, recargá la página más tarde.'; }, 10000);
+  const db = await claude.use('db');
+  const user = await claude.use('user');
+  if (!db) { clearTimeout(timer); $('estado').textContent = 'El muro se abre en claude.ai. Mientras tanto, podés mandar tu historia por WhatsApp.'; $('alt').hidden = false; waLink(); return; }
+  st.db = db;
+  if (user) {
+    st.uid = await user.id();
+    const w = await user.can('data.write');
+    st.puedeEscribir = w === false ? false : (st.uid ? w : false);
+    st.moderador = (await user.canEdit()) || (await user.isOwner());
+  }
+  if (st.puedeEscribir === false) { $('alt').hidden = false; waLink(); }
+  const listo = () => { if (!st.cargado) { st.cargado = true; clearTimeout(timer); } render(); };
+  db.collection('historias').onSnapshot(s => {
+    st.historias = {}; s.docs.forEach(d => { st.historias[d.id] = d.data() || {}; });
+    if (!s.metadata.fromCache) listo(); else render();
+  }, () => { clearTimeout(timer); st.cargado = true; $('estado').hidden = false; $('estado').textContent = 'No pudimos cargar el muro. Probá más tarde.'; });
+  db.collection('reacciones').onSnapshot(s => {
+    st.reacciones = {}; s.docs.forEach(d => { st.reacciones[d.id] = d.data() || {}; });
+    render();
+  }, () => {});
+})();
+}
+</script>
