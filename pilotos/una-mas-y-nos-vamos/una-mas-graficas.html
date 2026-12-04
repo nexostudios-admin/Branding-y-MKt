@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una más y nos vamos · Paquete gráfico</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Pedido de gráfica para la diseñadora. Mismo sistema que la escaleta y el guion técnico (blanco, tinta, rojo + azul del logo). Los bocetos viven en cuadros 16:9 y se dimensionan en cqw para que 100cqw = 1920 px. */
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --papel: #fbfaf7; --tinta: #111; --tinta2: #4a4a4a; --gris: #8c8a85; --filete: #e4e1da; --filete2: #cfcbc2; --suave: #f2efe8;
+    --rojo: #e3261b; --azul: #1f63c6; --neonR: #ff3b2f; --neonA: #3d8bff; --negro: #0b0c12; --cromo: #b9bcc2;
+    --sans: "Inter", system-ui, sans-serif; --cond: "Barlow Condensed", "Inter", sans-serif; --script: "Yellowtail", cursive; --serif: "Playfair Display", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--papel); color: var(--tinta); }
+  body { font-family: var(--sans); font-size: 8pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-variant-numeric: lining-nums tabular-nums; }
+  @media screen { body { background: #ddd; } .hoja { margin: 0 auto 14px; } }
+  .hoja { width: 297mm; height: 210mm; padding: 10mm 12mm 0; position: relative; overflow: hidden; break-after: page; background: var(--papel); }
+  .hoja:last-child { break-after: auto; }
+
+  .logo { display: inline-flex; flex-direction: column; width: 20mm; color: var(--tinta); }
+  .logo img { width: 100%; display: block; }
+  .logo .st { display: flex; align-items: center; gap: 1.1mm; margin-top: .7mm; }
+  .logo .st i { flex: 1; height: .5pt; background: currentColor; }
+  .logo .st b { font-size: 4.2pt; font-weight: 700; letter-spacing: .5em; margin-right: -.5em; text-transform: uppercase; line-height: 1; }
+  .cab { display: flex; justify-content: space-between; align-items: center; padding-bottom: 3.4mm; border-bottom: 1.2pt solid; border-image: linear-gradient(90deg, var(--rojo) 0 50%, var(--azul) 50% 100%) 1; }
+  .cab > span { font-size: 6.8pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+  .cab em { font-style: normal; color: var(--rojo); }
+  .folio { position: absolute; left: 12mm; right: 12mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 6.4pt; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
+  .folio b { color: var(--tinta); }
+  .rot { font-size: 6.2pt; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
+  .rot.r { color: var(--rojo); }
+  h1 { font-weight: 900; font-size: 46pt; line-height: .9; letter-spacing: -.055em; margin: 0; }
+  h1 span, h2 span { color: var(--rojo); }
+  h2 { font-weight: 800; font-size: 24pt; line-height: 1; letter-spacing: -.04em; margin: 7mm 0 2mm; }
+  .bajada { font-size: 10pt; line-height: 1.45; color: var(--tinta2); margin: 0 0 5mm; max-width: 190mm; }
+  h3 { font-weight: 800; font-size: 11.5pt; letter-spacing: -.02em; margin: 0 0 2mm; padding-top: 2.2mm; border-top: .7pt solid var(--tinta); display: flex; justify-content: space-between; align-items: baseline; }
+  p { margin: 0 0 2mm; }
+  .txt { font-size: 8.4pt; line-height: 1.45; color: var(--tinta2); }
+  .txt b { color: var(--tinta); }
+  .chip { display: inline-block; font-size: 5.8pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: .7mm 1.6mm; border: .7pt solid currentColor; color: var(--rojo); vertical-align: 1px; }
+  .chip.n { color: var(--gris); }
+
+  /* Portada */
+  .port { display: grid; grid-template-columns: 1.1fr 1fr; gap: 14mm; margin-top: 9mm; }
+  .port .marca-prog { display: block; width: 84mm; margin: 0 0 5mm -2mm; }
+  .port .lead { font-size: 11.5pt; line-height: 1.5; color: var(--tinta2); margin: 5mm 0 6mm; max-width: 125mm; }
+  .datos { display: grid; grid-template-columns: repeat(4, 1fr); border-top: .7pt solid var(--tinta); border-bottom: .7pt solid var(--tinta); }
+  .datos div { padding: 3mm 0; }
+  .datos div + div { padding-left: 4mm; border-left: .6pt solid var(--filete2); }
+  .datos b { display: block; font-weight: 800; font-size: 15pt; letter-spacing: -.03em; line-height: 1.1; }
+  .indice { list-style: none; margin: 0; padding: 0; counter-reset: i; }
+  .indice li { display: grid; grid-template-columns: 9mm 1fr auto; padding: 2.4mm 0; border-bottom: .6pt solid var(--filete); font-size: 9.4pt; counter-increment: i; align-items: baseline; }
+  .indice li::before { content: counter(i, decimal-leading-zero); font-weight: 800; font-size: 7.6pt; color: var(--rojo); }
+  .indice li b { font-weight: 700; }
+  .indice li span { font-size: 7.6pt; color: var(--gris); }
+  .contacto { margin-top: 5mm; background: var(--suave); padding: 3.4mm 4mm; font-size: 8.4pt; line-height: 1.5; color: var(--tinta2); }
+  .contacto b { color: var(--tinta); }
+
+  /* Identidad */
+  .id { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 9mm; margin-top: 4mm; }
+  .caja-logo { height: 46mm; display: grid; place-items: center; background: radial-gradient(70% 70% at 50% 50%, #fff, #ecebe6); }
+  .caja-logo img { width: 70mm; }
+  .reg { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 3mm; }
+  .reg div { height: 26mm; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6mm; position: relative; }
+  .reg .ok { background: #fff; outline: .6pt solid var(--filete); }
+  .reg .no { background: var(--negro); }
+  .reg img { width: 27mm; }
+  .reg small { font-size: 5.6pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gris); }
+  .reg .no small { color: #ff6a5f; }
+  .pal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4mm; }
+  .pal div { height: 21mm; padding: 2mm; display: flex; flex-direction: column; justify-content: flex-end; font-size: 6.6pt; line-height: 1.3; color: #fff; }
+  .pal div b { font-size: 8pt; }
+  .pal .cl { color: var(--tinta); outline: .6pt solid var(--filete); }
+  .tipo { padding: 2.6mm 0; border-bottom: .6pt solid var(--filete); }
+  .tipo .m { line-height: 1; }
+  .tipo small { display: block; font-size: 7pt; color: var(--gris); margin-top: 1.2mm; }
+  .recursos { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 2mm; }
+  .recursos div { height: 15mm; background: var(--negro); position: relative; display: flex; align-items: flex-end; padding: 1.6mm 2mm; }
+  .recursos small { font-size: 5.8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #cfd3da; position: relative; z-index: 1; }
+
+  /* Cuadros 16:9 */
+  .fr { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; container-type: inline-size; background:
+        radial-gradient(28% 40% at 16% 30%, rgba(227,38,27,.28), transparent 70%),
+        radial-gradient(30% 40% at 84% 26%, rgba(31,99,198,.30), transparent 70%),
+        radial-gradient(60% 45% at 50% 105%, rgba(255,220,180,.16), transparent 70%),
+        linear-gradient(180deg, #22232b 0%, #121319 100%); }
+  .fr::before { content: ""; position: absolute; left: 22%; right: 22%; bottom: 0; height: 52%; background:
+        radial-gradient(9% 22% at 25% 30%, #2d2e37 60%, transparent 62%), radial-gradient(9% 22% at 50% 26%, #2d2e37 60%, transparent 62%), radial-gradient(9% 22% at 75% 30%, #2d2e37 60%, transparent 62%),
+        radial-gradient(16% 70% at 25% 100%, #262730 60%, transparent 62%), radial-gradient(16% 72% at 50% 100%, #262730 60%, transparent 62%), radial-gradient(16% 70% at 75% 100%, #262730 60%, transparent 62%); }
+  .fr .cam { position: absolute; left: 1.6cqw; top: 1.4cqw; font-size: 1.1cqw; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.35); }
+  .fr.claro { background: radial-gradient(70% 70% at 50% 50%, #ffffff 0, #e7e5df 100%); }
+  .fr.claro::before { display: none; }
+  .seg { position: absolute; inset: 5% 5% 5% 5%; border: .12cqw dashed rgba(255,255,255,.35); }
+  .pie-fr { display: flex; justify-content: space-between; gap: 3mm; margin-top: 1.8mm; font-size: 7.4pt; line-height: 1.4; color: var(--tinta2); }
+  .pie-fr b { color: var(--tinta); }
+
+  /* Zócalo A · Bloque rockola */
+  .zA { position: absolute; left: 5cqw; bottom: 8cqw; display: flex; align-items: flex-end; transform: rotate(-1.5deg); transform-origin: left bottom; }
+  .zA img { height: 8.4cqw; margin-right: -1.4cqw; position: relative; z-index: 2; filter: drop-shadow(0 .4cqw .8cqw rgba(0,0,0,.5)); }
+  .zA .blk { background: var(--negro); padding: .9cqw 2.4cqw 1cqw 2.6cqw; border-radius: .7cqw; border-top: .22cqw solid var(--neonA); border-bottom: .3cqw solid var(--neonR);
+             box-shadow: 0 .5cqw 1.8cqw rgba(255,59,47,.45), 0 -.3cqw 1.4cqw rgba(61,139,255,.35); }
+  .zA b { display: block; font-family: var(--cond); font-weight: 800; font-size: 3.5cqw; line-height: .95; letter-spacing: .01em; text-transform: uppercase; color: #fff; }
+  .zA span { display: block; font-weight: 600; font-size: 1.45cqw; color: #ff6a5f; margin-top: .3cqw; }
+  .zA .sub { color: #cfd3da; font-weight: 500; }
+
+  /* Zócalo B · Editorial */
+  .zB { position: absolute; left: 5cqw; bottom: 8cqw; display: flex; background: #fbfaf7; box-shadow: 0 .6cqw 2cqw rgba(0,0,0,.35); }
+  .zB i { width: .7cqw; background: linear-gradient(180deg, var(--rojo) 0 50%, var(--azul) 50% 100%); }
+  .zB div { padding: 1.1cqw 2.4cqw 1.2cqw 1.8cqw; }
+  .zB small { display: block; font-size: .95cqw; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--rojo); }
+  .zB b { display: block; font-weight: 800; font-size: 2.7cqw; letter-spacing: -.035em; line-height: 1.05; color: var(--tinta); margin-top: .3cqw; }
+  .zB span { display: block; font-size: 1.35cqw; color: var(--tinta2); margin-top: .2cqw; }
+
+  /* Zócalo C · Neón */
+  .zC { position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(0deg, rgba(5,6,10,.85), transparent); }
+  .zC div { position: absolute; left: 5cqw; bottom: 7cqw; }
+  .zC b { display: block; font-family: var(--script); font-weight: 400; font-size: 5cqw; line-height: 1; color: #fff3f1; text-shadow: 0 0 .3cqw #ff8a80, 0 0 1cqw var(--neonR), 0 0 2.4cqw var(--neonR); }
+  .zC i { display: block; width: 22cqw; height: .25cqw; margin: .6cqw 0 .7cqw; background: #cfe2ff; box-shadow: 0 0 .5cqw var(--neonA), 0 0 1.4cqw var(--neonA); border-radius: 1cqw; }
+  .zC span { font-family: var(--cond); font-weight: 700; font-size: 1.6cqw; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
+
+  /* Ficha (G6) */
+  .ficha { position: absolute; left: 5cqw; bottom: 8cqw; display: flex; align-items: stretch; transform: rotate(-1.5deg); transform-origin: left bottom; }
+  .ficha .num { background: var(--neonR); color: #fff; font-family: var(--cond); font-weight: 800; font-size: 4.4cqw; line-height: 1; padding: 1.1cqw 1.4cqw; display: flex; align-items: center; border-radius: .7cqw 0 0 .7cqw; box-shadow: 0 .5cqw 1.8cqw rgba(255,59,47,.5); }
+  .ficha .blk { background: var(--negro); padding: 1cqw 2.4cqw 1.1cqw 1.8cqw; border-radius: 0 .7cqw .7cqw 0; border-top: .22cqw solid var(--neonA); border-bottom: .3cqw solid var(--neonR); }
+  .ficha small { display: block; font-size: .95cqw; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #8fb6ff; }
+  .ficha b { display: block; font-family: var(--cond); font-weight: 800; font-size: 3.6cqw; line-height: .95; text-transform: uppercase; color: #fff; margin-top: .2cqw; }
+  .ficha span { display: block; font-size: 1.4cqw; color: #cfd3da; margin-top: .3cqw; }
+
+  /* Efeméride (G12) */
+  .efe { position: absolute; right: 5cqw; top: 9cqw; width: 30cqw; background: rgba(11,12,18,.92); border-left: .5cqw solid var(--neonR); padding: 1.6cqw 2cqw 1.8cqw; box-shadow: 0 0 2cqw rgba(0,0,0,.4); }
+  .efe small { display: block; font-size: 1cqw; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: #ff6a5f; }
+  .efe b { display: block; font-family: var(--cond); font-weight: 800; font-size: 7cqw; line-height: .9; color: #fff; margin: .4cqw 0 .3cqw; }
+  .efe em { display: block; font-style: normal; font-weight: 700; font-size: 1.55cqw; color: #fff; }
+  .efe span { display: block; font-size: 1.25cqw; line-height: 1.35; color: #cfd3da; margin-top: .6cqw; padding-top: .6cqw; border-top: .1cqw solid rgba(255,255,255,.18); }
+
+  /* Sorteo (G9 · G10) */
+  .sorteo { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: flex; justify-content: center; gap: 2cqw; }
+  .sorteo div { width: 19cqw; height: 25cqw; background: var(--negro); border: .25cqw solid #3a3d48; border-radius: 1cqw; display: grid; place-items: center; font-family: var(--cond); font-weight: 800; font-size: 3.4cqw; text-transform: uppercase; color: #6c707c; }
+  .sorteo div.on { color: #fff; border-color: var(--neonR); box-shadow: 0 0 2.4cqw rgba(255,59,47,.6), inset 0 0 1.6cqw rgba(255,59,47,.25); transform: translateY(-1.4cqw); }
+  .sorteo-t { position: absolute; left: 0; right: 0; top: 5cqw; text-align: center; font-family: var(--cond); font-weight: 800; font-size: 2.4cqw; letter-spacing: .1em; text-transform: uppercase; color: #8fb6ff; }
+
+  /* Banda de pregunta (G7 · G8 · G11) */
+  .banda { position: absolute; left: 50%; top: 7cqw; transform: translateX(-50%) rotate(-1.5deg); white-space: nowrap; background: var(--negro); padding: 1.1cqw 3cqw 1.2cqw; border-radius: .7cqw; border-top: .22cqw solid var(--neonA); border-bottom: .3cqw solid var(--neonR); box-shadow: 0 .5cqw 1.8cqw rgba(255,59,47,.45); font-family: var(--cond); font-weight: 800; font-size: 3.4cqw; text-transform: uppercase; color: #fff; }
+  .banda.grande { font-size: 5cqw; top: 50%; transform: translate(-50%, -50%) rotate(-2deg); }
+  .banda q { quotes: none; }
+
+  /* Recuerdo (G5) */
+  .rec { position: absolute; right: 5cqw; bottom: 8cqw; max-width: 42cqw; background: #fbfaf7; padding: 1.4cqw 2.2cqw 1.6cqw; border-left: .6cqw solid var(--rojo); box-shadow: 0 .6cqw 2cqw rgba(0,0,0,.35); }
+  .rec b { display: block; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 2.2cqw; line-height: 1.25; color: var(--tinta); }
+  .rec span { display: block; font-size: 1.05cqw; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo); margin-top: .8cqw; }
+
+  /* Etiqueta de eje (G4) */
+  .eje { position: absolute; left: 5cqw; top: 5cqw; display: flex; align-items: center; gap: 1cqw; background: var(--negro); padding: .7cqw 1.6cqw; border-radius: 5cqw; border: .15cqw solid var(--neonA); box-shadow: 0 0 1.2cqw rgba(61,139,255,.45); font-family: var(--cond); font-weight: 700; font-size: 1.6cqw; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+  .eje i { width: 1cqw; height: 1cqw; border-radius: 50%; background: var(--neonR); box-shadow: 0 0 .8cqw var(--neonR); }
+
+  /* Moscas */
+  .moscas { position: absolute; right: 3.2cqw; top: 3cqw; }
+  .m1 img { height: 8.6cqw; display: block; filter: drop-shadow(0 .3cqw .6cqw rgba(0,0,0,.5)); }
+  .m2 { background: rgba(251,250,247,.92); padding: .5cqw .8cqw; border-radius: .6cqw; }
+  .m2 img { width: 13cqw; display: block; }
+  .m3 { display: flex; align-items: center; gap: .7cqw; background: var(--negro); padding: .5cqw 1.4cqw .5cqw .6cqw; border-radius: 4cqw; border-top: .15cqw solid var(--neonA); border-bottom: .2cqw solid var(--neonR); box-shadow: 0 0 1.2cqw rgba(255,59,47,.35); }
+  .m3 img { height: 3.6cqw; }
+  .m3 b { font-family: var(--cond); font-weight: 800; font-size: 1.7cqw; line-height: .9; text-transform: uppercase; color: #fff; }
+  .mosca-gr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6mm; margin-top: 3mm; }
+  .aisl { height: 30mm; display: grid; place-items: center; background: radial-gradient(70% 70% at 50% 50%, #ffffff, #ecebe6); margin-bottom: 2.4mm; container-type: inline-size; }
+  .aisl.osc { background: #17181f; }
+  .aisl .m1 img { height: 24mm; }
+  .aisl .m2 img { width: 34mm; }
+  .aisl .m2 { padding: 1.6mm 2.4mm; border-radius: 2mm; outline: .6pt solid var(--filete); }
+  .aisl .m3 { padding: 1.6mm 4mm 1.6mm 2mm; gap: 2mm; border-radius: 20mm; border-top-width: .5mm; border-bottom-width: .6mm; }
+  .aisl .m3 img { height: 11mm; }
+  .aisl .m3 b { font-size: 12pt; }
+  .spon { position: absolute; right: 3.2cqw; top: 13.2cqw; font-size: .95cqw; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.8); text-align: right; }
+  .spon b { display: block; margin-top: .3cqw; width: 12cqw; height: 3.4cqw; border: .12cqw dashed rgba(255,255,255,.5); margin-left: auto; font-size: .9cqw; color: rgba(255,255,255,.5); display: grid; place-items: center; }
+
+  /* Pantalla completa (G1 · G2 · G15) */
+  .full { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .full img { width: 46cqw; }
+  .full .t { font-family: var(--cond); font-weight: 800; font-size: 3cqw; text-transform: uppercase; color: var(--tinta); margin-top: 1.4cqw; letter-spacing: .02em; }
+  .full .t span { color: var(--rojo); }
+  .full .reloj { font-family: var(--cond); font-weight: 800; font-size: 6cqw; line-height: 1; color: var(--tinta); margin-top: .4cqw; }
+  .full .k { font-size: 1.1cqw; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--gris); margin-top: 1.6cqw; }
+  .full .linea { position: absolute; left: 0; right: 0; bottom: 0; height: .8cqw; background: linear-gradient(90deg, var(--rojo) 0 50%, var(--azul) 50% 100%); }
+  .full .cred { display: grid; grid-template-columns: repeat(4, auto); gap: .5cqw 3cqw; margin-top: 2cqw; font-size: 1.1cqw; color: var(--tinta2); text-align: left; }
+  .full .cred b { display: block; font-size: 1.35cqw; color: var(--tinta); }
+  .full .redes { margin-top: 1.8cqw; font-size: 1.3cqw; font-weight: 700; color: var(--rojo); letter-spacing: .02em; }
+  .full .nexo { position: absolute; left: 3cqw; top: 3cqw; width: 9cqw; }
+
+  /* Grillas */
+  .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7mm; }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+  .prop { margin-top: 3mm; }
+  .prop h3 .chip { font-size: 5.4pt; }
+  .prop .txt { margin-top: 2mm; }
+  .zoom { position: relative; height: 36mm; overflow: hidden; margin-top: 2mm; }
+  .zoom .fr { position: absolute; width: 250%; left: -3%; bottom: -6mm; }
+  .zoom > small { position: absolute; right: 1.6mm; top: 1.4mm; z-index: 3; font-size: 5.6pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+  .fam { grid-template-columns: 112mm 112mm; justify-content: space-between; row-gap: 3mm; }
+
+  /* Lista de piezas */
+  .piezas { width: 100%; border-collapse: collapse; margin-top: 3mm; table-layout: fixed; }
+  .piezas th { text-align: left; font-size: 5.8pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); padding: 0 2mm 1.6mm 0; border-bottom: .7pt solid var(--tinta); }
+  .piezas td { padding: 1.55mm 2mm 1.55mm 0; border-bottom: .6pt solid var(--filete); vertical-align: top; font-size: 7.4pt; line-height: 1.32; color: var(--tinta2); }
+  .piezas td:first-child { font-weight: 800; color: var(--rojo); font-size: 8pt; }
+  .piezas td b { color: var(--tinta); }
+  .piezas tr.ya td { background: #fdf0ee; }
+  .pr { font-size: 5.6pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  .pr.s { color: var(--rojo); }
+  .pr.d { color: var(--gris); }
+
+  /* Especificaciones */
+  .esp { width: 100%; border-collapse: collapse; }
+  .esp td { padding: 2.2mm 0; border-bottom: .6pt solid var(--filete); vertical-align: top; font-size: 8.4pt; line-height: 1.4; color: var(--tinta2); }
+  .esp td:first-child { width: 38mm; font-weight: 700; color: var(--tinta); }
+  .esp code { font-family: "Courier Prime", monospace; font-size: 8.2pt; color: var(--tinta); background: var(--suave); padding: .2mm 1mm; }
+  .chk { list-style: none; margin: 0; padding: 0; }
+  .chk li { display: grid; grid-template-columns: 6mm 1fr; padding: 2.1mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.4pt; line-height: 1.35; color: var(--tinta2); }
+  .chk li::before { content: ""; width: 2.8mm; height: 2.8mm; border: .9pt solid var(--tinta); margin-top: .3mm; }
+  .chk b { color: var(--tinta); }
+  .negro { background: var(--tinta); color: #fff; padding: 4mm 5mm; margin-top: 5mm; }
+  .negro h3 { border-top: 0; padding-top: 0; color: #fff; }
+  .negro div { display: grid; grid-template-columns: 7mm 1fr; padding: 1.9mm 0; font-size: 8.4pt; line-height: 1.35; color: #dcd9d2; border-top: .6pt solid #333; }
+  .negro div b { color: #ff6a5f; font-weight: 800; }
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Paquete gráfico · <em>Pedido de diseño</em></span></div>
+  <div class="port">
+    <div>
+      <img class="marca-prog" src="img/logo-una-mas.png" alt="Una más y nos vamos">
+      <div class="rot r" style="margin-bottom:3mm">Para Mili · Diseño gráfico</div>
+      <h1>Paquete<br><span>gráfico</span>.</h1>
+      <p class="lead">Todo lo que tiene que salir en pantalla en Una más y nos vamos: zócalos, mosca, placas y pantallas completas. Los bocetos son una guía de estilo; el diseño final es tuyo.</p>
+      <div class="datos">
+        <div><b>Sáb 05.12</b><span class="rot">Rodaje piloto</span></div>
+        <div><b>13 h</b><span class="rot">Nexo Studios</span></div>
+        <div><b>1920×1080</b><span class="rot">16:9 · 30 fps</span></div>
+        <div><b>15 piezas</b><span class="rot">G1 a G15</span></div>
+      </div>
+    </div>
+    <div>
+      <h3>Qué hay en este pedido <span class="rot">Índice</span></h3>
+      <ol class="indice">
+        <li><b>Identidad</b><span>Logo, colores, tipografía</span></li>
+        <li><b>Zócalos · tres propuestas</b><span>Para elegir una</span></li>
+        <li><b>Familia de zócalos</b><span>Conductores, ficha, dedicatoria</span></li>
+        <li><b>Mosca</b><span>Tres propuestas + lugar de sponsor</span></li>
+        <li><b>Placas sobre cámara</b><span>Efeméride, sorteo, preguntas</span></li>
+        <li><b>Pantallas completas</b><span>Espera, intro, cierre</span></li>
+        <li><b>Lista completa de piezas</b><span>Con los textos exactos</span></li>
+        <li><b>Especificaciones y entrega</b><span>Formatos y nombres de archivo</span></li>
+      </ol>
+      <div class="contacto"><b>Prioridad:</b> las piezas marcadas “Para el sábado” son las que se usan en el rodaje del piloto; el resto puede llegar después. <b>Formatos y carga en el switch:</b> Néstor Mago (operaciones). <b>Aprobación:</b> Benjamin Ortega (producción general).</div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>01 / 09</span></div>
+</section>
+
+<!-- 2 · IDENTIDAD -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>01 · <em>Identidad</em></span></div>
+  <h2>De dónde sale <span>todo</span>.</h2>
+  <p class="bajada">El logo manda: rockola de cromo con neón rojo y azul, y el nombre en bloque negro, condensado y apenas inclinado. Las piezas toman esos tres recursos: bloque negro, filo de neón y cromo.</p>
+  <div class="id">
+    <div>
+      <h3>Logo <span class="rot">Definitivo</span></h3>
+      <div class="caja-logo"><img src="img/logo-una-mas.png" alt=""></div>
+      <div class="reg">
+        <div class="ok"><img src="img/logo-una-mas.png" alt=""><small>Sobre claro · sí</small></div>
+        <div class="no"><img src="img/rockola-icono.png" alt="" style="width:auto;height:15mm"><small>Oscuro · solo rockola</small></div>
+      </div>
+      <p class="txt" style="margin-top:3mm">El logo completo tiene sombra y bordes pensados para fondo blanco. <b>Sobre cámara u oscuro conviene una versión adaptada</b> o la rockola sola. Si podés, armá una versión vectorial limpia.</p>
+    </div>
+    <div>
+      <h3>Colores <span class="rot">Del logo</span></h3>
+      <div class="pal">
+        <div style="background:#e3261b"><b>Rojo neón</b>#E3261B · brillo #FF3B2F</div>
+        <div style="background:#1f63c6"><b>Azul neón</b>#1F63C6 · brillo #3D8BFF</div>
+        <div style="background:#0b0c12"><b>Negro bloque</b>#0B0C12</div>
+        <div style="background:linear-gradient(135deg,#eceef1,#9da1a8 55%,#e6e8eb)" class="cl"><b>Cromo</b>#B9BCC2</div>
+        <div style="background:#fbfaf7" class="cl"><b>Blanco papel</b>#FBFAF7</div>
+        <div style="background:#111" ><b>Tinta</b>#111111</div>
+      </div>
+      <h3 style="margin-top:5mm">Recursos <span class="rot">Para repetir</span></h3>
+      <div class="recursos">
+        <div><i style="position:absolute;left:3mm;right:3mm;top:5mm;height:.9mm;background:#ffe3e0;box-shadow:0 0 1.4mm #ff3b2f,0 0 4mm #ff3b2f;border-radius:1mm"></i><small>Filo de neón rojo</small></div>
+        <div><i style="position:absolute;left:3mm;right:3mm;top:5mm;height:.9mm;background:#dbe8ff;box-shadow:0 0 1.4mm #3d8bff,0 0 4mm #3d8bff;border-radius:1mm"></i><small>Filo de neón azul</small></div>
+      </div>
+    </div>
+    <div>
+      <h3>Tipografía <span class="rot">Propuesta</span></h3>
+      <div class="tipo"><div class="m" style="font-family:var(--cond);font-weight:800;font-size:22pt;text-transform:uppercase">Una más y nos vamos</div><small><b style="color:var(--tinta)">Barlow Condensed ExtraBold</b> · nombres y títulos, en mayúscula, como el logo</small></div>
+      <div class="tipo"><div class="m" style="font-weight:700;font-size:14pt;letter-spacing:-.02em">@karitovolpeok · 1992</div><small><b style="color:var(--tinta)">Inter</b> · datos, @, años, textos chicos</small></div>
+      <div class="tipo"><div class="m" style="font-family:var(--script);font-size:22pt;color:var(--rojo)">¿Una más?</div><small><b style="color:var(--tinta)">Yellowtail</b> · solo para acentos de neón, nunca para leer</small></div>
+      <div class="tipo"><div class="m" style="font-family:var(--serif);font-style:italic;font-size:13pt">¿A qué te recuerda esta canción?</div><small><b style="color:var(--tinta)">Playfair Display itálica</b> · solo para las preguntas y los recuerdos</small></div>
+      <p class="txt" style="margin-top:3mm">Todas son gratuitas (Google Fonts). Si preferís otra condensada más parecida a la del logo, adelante.</p>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>02 / 09</span></div>
+</section>
+
+<!-- 3 · ZÓCALOS · PROPUESTAS -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>02 · <em>Zócalos</em></span></div>
+  <h2>Tres caminos para <span>el zócalo</span>.</h2>
+  <p class="bajada">Mismo dato en las tres: nombre y @ de quien habla. Elegimos uno y con ese se arma toda la familia (página siguiente).</p>
+  <div class="g3">
+    <div class="prop">
+      <h3>A · Bloque rockola <span class="chip">Recomendada</span></h3>
+      <div class="fr"><span class="cam">C4 · primer plano</span><div class="zA"><img src="img/rockola-icono.png" alt=""><div class="blk"><b>Karito Bustos</b><span>@karitovolpeok</span></div></div></div>
+      <div class="zoom"><small>Detalle</small><div class="fr"><span class="cam">C4 · primer plano</span><div class="zA"><img src="img/rockola-icono.png" alt=""><div class="blk"><b>Karito Bustos</b><span>@karitovolpeok</span></div></div></div></div>
+      <p class="txt"><b>La más fiel al logo.</b> Bloque negro inclinado, filo azul arriba y rojo abajo, y la rockola asomando. Se reconoce aunque no se lea.</p>
+    </div>
+    <div class="prop">
+      <h3>B · Editorial <span class="chip n">Sobria</span></h3>
+      <div class="fr"><span class="cam">C4 · primer plano</span><div class="zB"><i></i><div><small>Una más y nos vamos</small><b>Karito Bustos</b><span>@karitovolpeok</span></div></div></div>
+      <div class="zoom"><small>Detalle</small><div class="fr"><span class="cam">C4 · primer plano</span><div class="zB"><i></i><div><small>Una más y nos vamos</small><b>Karito Bustos</b><span>@karitovolpeok</span></div></div></div></div>
+      <p class="txt"><b>Limpia y muy legible.</b> Tarjeta blanca con la barra roja y azul. Combina con la escaleta, pero tiene menos personalidad de programa.</p>
+    </div>
+    <div class="prop">
+      <h3>C · Neón <span class="chip n">Show</span></h3>
+      <div class="fr"><span class="cam">C4 · primer plano</span><div class="zC"><div><b>Karito Bustos</b><i></i><span>@karitovolpeok</span></div></div></div>
+      <div class="zoom"><small>Detalle</small><div class="fr"><span class="cam">C4 · primer plano</span><div class="zC"><div><b>Karito Bustos</b><i></i><span>@karitovolpeok</span></div></div></div></div>
+      <p class="txt"><b>La más de noche.</b> Nombre en letra de tubo de neón, sin caja. Lindo animado (se prende), pero cuesta leerlo en celular.</p>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:4mm">
+    <p class="txt"><b>Animación sugerida:</b> el bloque entra de izquierda en 0,4 s, el filo de neón se prende con un parpadeo corto y el @ aparece 0,2 s después. Salida en 0,3 s. Dura 6 s en pantalla.</p>
+    <p class="txt"><b>Ubicación:</b> abajo a la izquierda, dentro del área segura (margen de 96 px a los lados y 54 px arriba y abajo). Nunca tapa la boca de quien habla en el plano C4.</p>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>03 / 09</span></div>
+</section>
+
+<!-- 4 · FAMILIA DE ZÓCALOS -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>03 · <em>Familia de zócalos</em></span></div>
+  <h2 style="display:flex;justify-content:space-between;align-items:baseline">Una familia, cuatro usos.<span class="rot" style="letter-spacing:.16em">Mostrado con la propuesta A · se adapta a la elegida</span></h2>
+  <div class="g2 fam">
+    <div class="prop" style="margin-top:0">
+      <div class="fr"><span class="cam">G3 · Zócalo de conductor ×3</span><div class="zA"><img src="img/rockola-icono.png" alt=""><div class="blk"><b>Sebas Molina</b><span>@sebastianmolinaokey</span></div></div></div>
+      <div class="pie-fr"><span><b>G3 · Conductores.</b> Karito Bustos @karitovolpeok · Sebas Molina @sebastianmolinaokey · Fede Aguirre @fedeaguirreshow</span><span class="pr s">Para el sábado</span></div>
+    </div>
+    <div class="prop" style="margin-top:0">
+      <div class="fr"><span class="cam">G6 · Ficha de canción ×10</span><div class="ficha"><div class="num">02</div><div class="blk"><small>Ficha · Melódico</small><b>Ángel</b><span>Jon Secada</span></div></div></div>
+      <div class="pie-fr"><span><b>G6 · Ficha.</b> Número, tema y artista de cada canción. El número es el gancho visual del programa.</span><span class="pr s">Para el sábado</span></div>
+    </div>
+    <div class="prop" style="margin-top:0">
+      <div class="fr"><span class="cam">G13 · Dedicatoria</span><div class="zA"><img src="img/rockola-icono.png" alt=""><div class="blk"><b>Para mamá</b><span class="sub">Dedica Fede · “Tu recuerdo”</span></div></div></div>
+      <div class="pie-fr"><span><b>G13 · Dedicatoria.</b> Para quién, quién la dedica y la canción. Texto editable en el momento.</span><span class="pr d">Deseable</span></div>
+    </div>
+    <div class="prop" style="margin-top:0">
+      <div class="fr"><span class="cam">Zócalo de sponsor</span><div class="zA"><img src="img/rockola-icono.png" alt=""><div class="blk"><b>Esta ficha la trae</b><span class="sub">Logo de la marca · ____________</span></div></div></div>
+      <div class="pie-fr"><span><b>Sponsor.</b> Misma pieza con lugar para el logo de una marca (“Esta ficha la trae…”). Para ofrecer en la propuesta comercial.</span><span class="pr d">Después</span></div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>04 / 09</span></div>
+</section>
+
+<!-- 5 · MOSCA -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>04 · <em>Mosca</em></span></div>
+  <h2>La mosca, <span>siempre arriba</span>.</h2>
+  <p class="bajada">Va fija arriba a la derecha durante todo el programa (G14). Tiene que leerse chica y no competir con la imagen.</p>
+  <div class="mosca-gr">
+    <div>
+      <h3>1 · La rockola sola <span class="chip">Recomendada</span></h3>
+      <div class="aisl osc"><div class="m1"><img src="img/rockola-icono.png" alt=""></div></div>
+      <div class="fr"><span class="cam">C1 · general</span><div class="moscas m1"><img src="img/rockola-icono.png" alt=""></div></div>
+      <p class="txt" style="margin-top:2mm"><b>Ícono puro.</b> Es la parte del logo que mejor funciona chica y sobre oscuro. Ideal si el nombre ya aparece en zócalos y placas.</p>
+    </div>
+    <div>
+      <h3>2 · Logo completo <span class="chip n">Directa</span></h3>
+      <div class="aisl"><div class="m2"><img src="img/logo-una-mas.png" alt=""></div></div>
+      <div class="fr"><span class="cam">C1 · general</span><div class="moscas m2"><img src="img/logo-una-mas.png" alt=""></div></div>
+      <p class="txt" style="margin-top:2mm"><b>Logo entero sobre placa clara.</b> Se lee el nombre, pero a este tamaño el texto queda muy chico y la placa pesa.</p>
+    </div>
+    <div>
+      <h3>3 · Pastilla <span class="chip n">Compacta</span></h3>
+      <div class="aisl osc"><div class="m3"><img src="img/rockola-icono.png" alt=""><b>Una más<br>y nos vamos</b></div></div>
+      <div class="fr"><span class="cam">C1 · general</span><div class="moscas m3"><img src="img/rockola-icono.png" alt=""><b>Una más<br>y nos vamos</b></div></div>
+      <p class="txt" style="margin-top:2mm"><b>Rockola + nombre en pastilla negra</b> con los filos de neón. Lee bien chica y sirve como sello en los clips para redes.</p>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:4mm">
+    <p class="txt"><b>Tamaño y lugar:</b> entre 160 y 220 px de alto, a 60 px del borde derecho y 54 px del superior. 85–90 % de opacidad. Una animación corta (el neón parpadea) cada 10 minutos es un plus, no obligatorio.</p>
+    <p class="txt"><b>Variante con sponsor (después):</b> debajo de la mosca, un espacio “Presentado por” con el logo de la marca, del mismo ancho. Se prende solo en los bloques que compre la marca.</p>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>05 / 09</span></div>
+</section>
+
+<!-- 6 · PLACAS SOBRE CÁMARA -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>05 · <em>Placas sobre cámara</em></span></div>
+  <h2>Las placas <span>del juego</span>.</h2>
+  <p class="bajada" style="margin-bottom:3mm">Van encima de la imagen, con transparencia. Mismo lenguaje: bloque negro, filo de neón y condensada en mayúscula.</p>
+  <div class="g3" style="row-gap:3mm">
+    <div>
+      <div class="fr"><span class="cam">G12 · Efeméride ×9</span><div class="efe"><small>Efeméride</small><b>1992</b><em>“Otro día más sin verte”</em><span>N.º 1 en Billboard latino. El disco ganó el Grammy 1993.</span></div></div>
+      <div class="pie-fr"><span><b>G12 · Efeméride.</b> Año, disco y logro. 8 s antes de cada ficha.</span><span class="pr s">Sábado</span></div>
+    </div>
+    <div>
+      <div class="fr"><span class="cam">G9 · Sorteo de estilo</span><div class="sorteo-t">“Mientes” suena en…</div><div class="sorteo"><div>Balada</div><div class="on">Bolero</div><div>Cumbia</div></div></div>
+      <div class="pie-fr"><span><b>G9 · G10 · Sorteo.</b> Tres opciones; se prende la que sale. G10: Karito / Sebas / Fede.</span><span class="pr s">Sábado</span></div>
+    </div>
+    <div>
+      <div class="fr"><span class="cam">G11 · Adivinanza</span><div class="banda grande">¿Adivinás cuál es?</div></div>
+      <div class="pie-fr"><span><b>G11 · ¿Adivinás cuál es?</b> Mientras suena solo la intro de los duetos.</span><span class="pr d">Deseable</span></div>
+    </div>
+    <div>
+      <div class="fr"><span class="cam">G7 · G8 · Pregunta</span><div class="banda">¿A qué te recuerda esta canción?</div></div>
+      <div class="pie-fr"><span><b>G7 · G8 · Preguntas.</b> “¿A qué te recuerda esta canción, esta melodía o esta frase?” y “¿Qué estabas haciendo cuando escuchaste esta canción?”</span><span class="pr d">Deseable</span></div>
+    </div>
+    <div>
+      <div class="fr"><span class="cam">G5 · Recuerdo</span><div class="rec"><b>“La escuchaba en el auto de mi viejo, camino a la costa.”</b><span>Sebas · Ficha 03</span></div></div>
+      <div class="pie-fr"><span><b>G5 · Recuerdo.</b> Frase destacada de lo que cuentan los tres. Texto editable.</span><span class="pr d">Deseable</span></div>
+    </div>
+    <div>
+      <div class="fr"><span class="cam">G4 · Eje del día</span><div class="eje"><i></i>Noche de los 90 y los 2000</div></div>
+      <div class="pie-fr"><span><b>G4 · Eje del día.</b> Etiqueta arriba a la izquierda, cambia en cada programa.</span><span class="pr d">Deseable</span></div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>06 / 09</span></div>
+</section>
+
+<!-- 7 · PANTALLAS COMPLETAS -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>06 · <em>Pantallas completas</em></span></div>
+  <h2>Abrir y <span>cerrar</span>.</h2>
+  <p class="bajada" style="margin-bottom:3mm">Las únicas piezas a pantalla completa. Fondo claro para que el logo luzca como fue diseñado; el filo rojo y azul abajo las une con el resto.</p>
+  <div class="g3">
+    <div>
+      <div class="fr claro"><img class="nexo" src="img/nexo-negro.png" alt="" style="position:absolute;left:3cqw;top:3cqw;width:9cqw"><div class="full"><img src="img/logo-una-mas.png" alt=""><div class="k">Empezamos en</div><div class="reloj">04:59</div></div><div class="full" style="pointer-events:none"><div class="linea"></div></div></div>
+      <div class="pie-fr"><span><b>G1 · Espera.</b> Logo y cuenta regresiva de 5 min, con música de espera. Loop.</span><span class="pr d">Deseable</span></div>
+    </div>
+    <div>
+      <div class="fr claro"><div class="full"><img src="img/logo-una-mas.png" alt=""><div class="t">Noche de los <span>90</span> y los <span>2000</span></div></div><div class="full"><div class="linea"></div></div></div>
+      <div class="pie-fr"><span><b>G2 · Intro.</b> 10 s: la rockola se prende (neón que parpadea) y aparece el nombre. Con la cortina de apertura.</span><span class="pr s">Sábado</span></div>
+    </div>
+    <div>
+      <div class="fr claro"><div class="full" style="justify-content:flex-start;padding-top:5cqw"><img src="img/logo-una-mas.png" alt="" style="width:30cqw"><div class="cred">
+        <div>Producción general<b>Benjamin Ortega</b></div><div>Producción ejecutiva<b>Nexo Studios</b></div><div>Operaciones<b>Néstor Mago</b></div><div>Sonido, mix y master<b>Larry</b></div></div>
+        <div class="redes">@karitovolpeok · @sebastianmolinaokey · @fedeaguirreshow · @nexo.studios.ar</div></div><div class="full"><div class="linea"></div></div></div>
+      <div class="pie-fr"><span><b>G15 · Placa final.</b> Logo, créditos, redes de los tres y de Nexo.</span><span class="pr s">Sábado</span></div>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:5mm">
+    <p class="txt"><b>Cortinas animadas (si da el tiempo):</b> una transición corta de 1 s con la rockola o el filo de neón barriendo la pantalla, para pasar de un bloque a otro (A1 → A2, etc.). Se usa como “tanda” entre secciones.</p>
+    <p class="txt"><b>Para redes (después):</b> versión vertical 1080×1920 de la placa final y de la ficha, para los clips de 1:30 de cada canción.</p>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>07 / 09</span></div>
+</section>
+
+<!-- 8 · LISTA COMPLETA -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>07 · <em>Lista completa</em></span></div>
+  <table class="piezas">
+    <colgroup><col style="width:11mm"><col style="width:36mm"><col style="width:27mm"><col><col style="width:29mm"><col style="width:22mm"></colgroup>
+    <tr><th>Código</th><th>Pieza</th><th>Tipo</th><th>Textos exactos</th><th>Formato</th><th>Cuándo</th></tr>
+    <tr><td>G1</td><td><b>Espera</b></td><td>Pantalla completa</td><td>Logo · “Empezamos en” · cuenta regresiva 05:00</td><td>MOV en loop</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr class="ya"><td>G2</td><td><b>Intro</b></td><td>Pantalla completa</td><td>Logo · “Noche de los 90 y los 2000”</td><td>MOV 10 s</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr class="ya"><td>G3</td><td><b>Zócalo conductor ×3</b></td><td>Zócalo</td><td>Karito Bustos @karitovolpeok · Sebas Molina @sebastianmolinaokey · Fede Aguirre @fedeaguirreshow</td><td>MOV con alfa o PNG</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr><td>G4</td><td><b>Eje del día</b></td><td>Etiqueta</td><td>Noche de los 90 y los 2000 (editable)</td><td>PNG con alfa</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr><td>G5</td><td><b>Recuerdo</b></td><td>Placa</td><td>Frase + nombre · ficha (plantilla editable)</td><td>Plantilla</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr class="ya"><td>G6</td><td><b>Ficha ×10</b></td><td>Zócalo grande</td><td>01 Medley de apertura · 02 Ángel, Jon Secada · 03 Alguien la vio partir, Diego Torres · 04 No hace falta que lo digas, Alejandro Lerner · 05 Mientes, Camila · 06 El amor de mi vida, Ricky Martin · 07 Fuiste tú, Ricardo Arjona ft. Gaby Moreno · 08 ¿Por qué hablamos?, Ricardo Arjona · 09 Tu recuerdo, Ricky Martin · 10 Tal vez mañana brille el sol, JAF</td><td>MOV con alfa o PNG</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr><td>G7</td><td><b>Pregunta 1</b></td><td>Banda</td><td>¿A qué te recuerda esta canción, esta melodía o esta frase?</td><td>PNG con alfa</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr><td>G8</td><td><b>Pregunta 2</b></td><td>Banda</td><td>¿Qué estabas haciendo cuando escuchaste esta canción?</td><td>PNG con alfa</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr class="ya"><td>G9</td><td><b>Sorteo de estilo</b></td><td>Placa</td><td>“Mientes” suena en… · Balada · Bolero · Cumbia (3 versiones, una prendida cada una)</td><td>PNG con alfa ×4</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr class="ya"><td>G10</td><td><b>Sorteo de voz</b></td><td>Placa</td><td>¿Quién canta “El amor de mi vida”? · Karito · Sebas · Fede</td><td>PNG con alfa ×4</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr><td>G11</td><td><b>Adivinanza</b></td><td>Banda</td><td>¿Adivinás cuál es?</td><td>PNG con alfa</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr class="ya"><td>G12</td><td><b>Efeméride ×9</b></td><td>Placa lateral</td><td>Año · disco · logro de cada tema (datos en la escaleta, págs. 11 y 12)</td><td>Plantilla + PNG</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr><td>G13</td><td><b>Dedicatoria</b></td><td>Zócalo</td><td>Para ____ · Dedica ____ · “Tu recuerdo”</td><td>Plantilla</td><td><span class="pr d">Deseable</span></td></tr>
+    <tr class="ya"><td>G14</td><td><b>Mosca</b></td><td>Fija</td><td>Rockola (o la versión elegida)</td><td>PNG con alfa</td><td><span class="pr s">Para el sábado</span></td></tr>
+    <tr class="ya"><td>G15</td><td><b>Placa final</b></td><td>Pantalla completa</td><td>Logo · Producción general Benjamin Ortega · Producción ejecutiva Nexo Studios · Operaciones Néstor Mago · Sonido, mix y master Larry · @ de los tres · @nexo.studios.ar</td><td>PNG o MOV</td><td><span class="pr s">Para el sábado</span></td></tr>
+  </table>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>08 / 09</span></div>
+</section>
+
+<!-- 9 · ESPECIFICACIONES Y ENTREGA -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>08 · <em>Especificaciones y entrega</em></span></div>
+  <div class="g2" style="margin-top:6mm;grid-template-columns:1.15fr 1fr;gap:12mm">
+    <div>
+      <h3>Especificaciones <span class="rot">Confirmar con Néstor</span></h3>
+      <table class="esp">
+        <tr><td>Resolución</td><td>1920×1080 px, 16:9. Todo dentro del área segura: 96 px a los lados, 54 px arriba y abajo.</td></tr>
+        <tr><td>Cuadros por segundo</td><td>30 fps (a confirmar con operaciones).</td></tr>
+        <tr><td>Piezas fijas</td><td>PNG de 32 bits con transparencia, a tamaño de pantalla completa (1920×1080), con la pieza ya en su lugar.</td></tr>
+        <tr><td>Piezas animadas</td><td>MOV ProRes 4444 con canal alfa. Si el software del switch lo pide, también WebM con alfa.</td></tr>
+        <tr><td>Duraciones</td><td>Entrada 0,4 s · salida 0,3 s. Zócalos 6 s · ficha 6 s · efeméride 8 s · intro 10 s.</td></tr>
+        <tr><td>Plantillas editables</td><td>G5, G12 y G13 cambian en cada programa: entregar el archivo abierto (After Effects, Photoshop o Figma) con las fuentes.</td></tr>
+        <tr><td>Nombres de archivo</td><td><code>UMNV_G03_zocalo_karito.mov</code> · <code>UMNV_G06_ficha_02.png</code> · <code>UMNV_G12_efemeride_02.png</code></td></tr>
+        <tr><td>Entrega</td><td>Una carpeta compartida con subcarpetas por código (G01 a G15) y una con los editables.</td></tr>
+      </table>
+    </div>
+    <div>
+      <h3>Pasos <span class="rot">Ida y vuelta</span></h3>
+      <ul class="chk">
+        <li><span><b>Elegir el camino</b> del zócalo (A, B o C) y de la mosca (1, 2 o 3).</span></li>
+        <li><span><b>Primero lo del sábado:</b> G2, G3, G6, G9, G10, G12, G14 y G15.</span></li>
+        <li><span><b>Prueba en el switch</b> con Néstor antes del rodaje: lectura en pantalla y en celular.</span></li>
+        <li><span><b>Revisión final</b> de textos y @ con Benjamin.</span></li>
+        <li><span><b>Después del piloto:</b> el resto de las placas, cortinas, versión vertical y las piezas de sponsor.</span></li>
+      </ul>
+      <div class="negro">
+        <h3>Para tener en cuenta</h3>
+        <div><b>01</b><span>El logo completo es para fondo claro; sobre cámara, rockola sola o versión adaptada.</span></div>
+        <div><b>02</b><span>Los clips se ven mucho en celular: textos grandes y en pocas palabras.</span></div>
+        <div><b>03</b><span>Piloto grabado: no hay chat ni WhatsApp en pantalla.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Paquete gráfico</span><span>09 / 09</span></div>
+</section>
+
+</body>
+</html>
