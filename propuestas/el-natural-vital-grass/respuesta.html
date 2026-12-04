@@ -2,10 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Vital Grass · Respuesta y propuesta de pago</title>
+<title>Vital Grass · Respuesta por etapas</title>
 <link href="fonts/local.css" rel="stylesheet">
 <style>
-  /* Respuesta de 4 páginas a la propuesta de social media de El Natural Vital Grass (nov. 2026).
+  /* Respuesta por etapas en 4 páginas a la propuesta de social media de El Natural Vital Grass (nov. 2026).
      Mismo lenguaje que el PDF original: vertical 9:16, negro, verde, Orbitron + Space Grotesk + Inter. */
   @page { size: 1080px 1920px; margin: 0; }
   :root {
@@ -96,6 +96,26 @@
   .crono { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 30px; }
   .crono div { border: 1.5px solid var(--linea); border-radius: 18px; padding: 18px 20px; font-size: 23px; line-height: 1.35; color: var(--tx2); }
   .crono b { display: block; font-family: var(--orb); font-weight: 500; font-size: 18px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 8px; }
+
+  /* Etapas */
+  .etapa { background: var(--card); border: 1.5px solid var(--linea); border-left: 8px solid var(--verde2); border-radius: 24px; padding: 26px 32px 18px; margin-bottom: 22px; }
+  .etapa.top { background: linear-gradient(135deg, #17502a, #0b2412); border-color: var(--verde2); }
+  .etapa .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .etapa .n { font-family: var(--orb); font-weight: 500; font-size: 20px; letter-spacing: .2em; text-transform: uppercase; color: var(--verde); }
+  .etapa .cuando { font-family: var(--orb); font-weight: 500; font-size: 18px; letter-spacing: .14em; text-transform: uppercase; color: var(--tx2); }
+  .etapa h2 { font-family: var(--sg); font-weight: 700; font-size: 42px; margin: 6px 0 4px; }
+  .etapa .precio { font-family: var(--sg); font-weight: 700; font-size: 32px; color: var(--verde); margin-bottom: 12px; }
+  .etapa .precio small { font-size: 22px; color: var(--tx2); font-weight: 500; }
+  .etapa ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 26px; }
+  .etapa li { position: relative; padding-left: 22px; font-size: 22.5px; line-height: 1.34; color: var(--tx2); margin-bottom: 9px; break-inside: avoid; }
+  .etapa li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 9px; height: 9px; border-radius: 50%; background: var(--verde2); }
+  .p3 .bloque { padding: 24px 32px 8px; margin-bottom: 22px; }
+  .p3 .bloque-top b { font-size: 34px; } .p3 .bloque-top .monto { font-size: 38px; }
+  .p3 .barra { height: 16px; margin: 12px 0 10px; }
+  .p3 .fila { padding: 10px 0; } .p3 .fila b { font-size: 27px; } .p3 .fila em { font-size: 31px; }
+  .p3 .n { font-family: var(--orb); font-weight: 500; font-size: 18px; letter-spacing: .2em; text-transform: uppercase; color: var(--verde); display: block; margin-bottom: 4px; }
+  .leyenda { display: flex; gap: 26px; font-size: 23px; color: var(--tx2); margin: -16px 0 26px; }
+  .leyenda i { display: inline-block; width: 16px; height: 16px; border-radius: 4px; margin-right: 8px; vertical-align: -2px; }
 </style>
 </head>
 <body>
@@ -107,69 +127,108 @@
   <h1>El Natural Vital Grass</h1>
   <hr>
   <p class="claim">Volver a la tierra es volver a vos.</p>
-  <p class="lead">Gracias por la respuesta. Sumamos el canje que nos ofrecieron y armamos un esquema mixto para arrancar:</p>
+  <p class="lead">Gracias por la respuesta. Armamos el trabajo en <b>3 etapas</b>: arrancamos por lo esencial y sumamos cada etapa cuando la marca la necesite.</p>
   <div class="resumen3">
-    <div><b>Efectivo</b><span>40% al inicio</span></div>
-    <div><b>Canje Vital Grass y Tostado</b><span>hasta 30%</span></div>
-    <div><b>Comisión Instagram</b><span>10% ventas</span></div>
+    <div><b>1 · Branding y optimización</b><span>$550.000</span></div>
+    <div><b>2 · Estrategia y contenido</b><span>$900.000/mes</span></div>
+    <div><b>3 · Gestión total y Meta</b><span>+$500.000/mes</span></div>
   </div>
   <div class="firma">Diciembre 2026<br>Benja Ortega · Mica Liporacci</div>
   <div class="pie"><span></span><span>01 / 04</span></div>
 </section>
 
-<!-- Página 2 · Servicios -->
+<!-- Página 2 · Las 3 etapas -->
 <section class="pag">
-  <div class="kick">Qué incluye</div>
-  <h1>Los mismos módulos de la propuesta</h1>
-  <p class="lead">No cambia el trabajo: cambia la forma de pago.</p>
-  <div class="serv"><b>Branding y manual de marca</b><em>$400.000</em><span>Benja · pago único · workshop, logo, paleta, etiqueta, manual y plantillas.</span></div>
-  <div class="serv"><b>Puesta a punto de la cuenta</b><em>$150.000</em><span>Mica · pago único · bio, WhatsApp, destacadas, cuenta publicitaria y BM.</span></div>
-  <div class="serv"><b>Contenido semanal</b><em>$900.000<small>/mes</small></em><span>Benja · 5 reels + 2 diseños por semana, unas 28 piezas al mes.</span></div>
-  <div class="serv"><b>Gestión de redes</b><em>$500.000<small>/mes</small></em><span>Mica · calendario, publicación, historias, mensajes y reporte mensual.</span></div>
-  <div class="serv opc"><b>Ecommerce · opcional</b><em>$350.000</em><span>Liberty · catálogo, pagos y envíos. No incluye dominio.</span></div>
-  <div class="total"><div class="l"><span>Inicio $550.000</span><span>Mensual $1.400.000</span></div><p>La pauta paga se presupuesta aparte.</p></div>
-  <div class="crono">
-    <div><b>Semanas 1–4</b>Workshop, identidad, manual y puesta a punto.</div>
-    <div><b>Mes 2</b>Lanzamiento: arrancan contenido y gestión.</div>
-    <div><b>Mes 3 +</b>Reporte mensual, ajustes y revisión del esquema.</div>
+  <div class="kick">Plan por etapas</div>
+  <h1>Paso a paso, según lo que necesiten</h1>
+
+  <div class="etapa">
+    <div class="cab"><span class="n">Etapa 1</span><span class="cuando">Semanas 1 a 4</span></div>
+    <h2>Branding y optimización</h2>
+    <div class="precio">$550.000 <small>· pago único</small></div>
+    <ul>
+      <li>Workshop de marca con los fundadores.</li>
+      <li>Nombre de uso, claim, logo e isotipo.</li>
+      <li>Paleta, tipografías y estilo visual.</li>
+      <li>Etiqueta, cartel de feria y sticker con QR.</li>
+      <li>Manual de marca y plantillas en Canva.</li>
+      <li>Bio, link a WhatsApp y destacadas.</li>
+      <li>Cuenta publicitaria y Business Manager.</li>
+    </ul>
   </div>
+
+  <div class="etapa">
+    <div class="cab"><span class="n">Etapa 2</span><span class="cuando">Desde el mes 2</span></div>
+    <h2>Estrategia y contenido</h2>
+    <div class="precio">$900.000 <small>/ mes</small></div>
+    <ul>
+      <li>Estrategia y plan mensual de contenido.</li>
+      <li>Pilares: ritual, origen, comunidad, saber y oferta.</li>
+      <li>5 reels + 2 diseños por semana (unas 28 piezas al mes).</li>
+      <li>Rodaje y edición incluidos.</li>
+      <li>Código de descuento para medir ventas.</li>
+    </ul>
+  </div>
+
+  <div class="etapa top">
+    <div class="cab"><span class="n">Etapa 3</span><span class="cuando">Cuando la cuenta esté lista</span></div>
+    <h2>Gestión total y Meta</h2>
+    <div class="precio">+$500.000 <small>/ mes · total $1.400.000</small></div>
+    <ul>
+      <li>Publicación, historias del día a día y ferias.</li>
+      <li>Comentarios y mensajes; ventas al WhatsApp.</li>
+      <li>Campañas en Meta Ads: armado y optimización.</li>
+      <li>Colaboraciones con perfiles afines.</li>
+      <li>Reporte mensual de resultados.</li>
+    </ul>
+  </div>
+
+  <p class="nota">La inversión en pauta se paga directo a Meta. El ecommerce (Liberty, $350.000, opcional) se puede sumar en cualquier etapa.</p>
   <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>02 / 04</span></div>
 </section>
 
-<!-- Página 1 · Esquema de pago -->
-<section class="pag">
+<!-- Página 3 · Pago por etapa -->
+<section class="pag p3">
   <div class="kick">Propuesta de pago</div>
-  <h1>Un esquema mixto para arrancar juntos</h1>
-  <p class="lead">Sumamos el <b>canje en productos de Vital Grass y Tostado</b> que nos ofrecieron, con una parte en efectivo y una comisión por ventas.</p>
+  <h1>Cómo se paga cada etapa</h1>
+  <p class="lead">Efectivo con plazo a 45 días y canje en productos de <b>Vital Grass y Tostado</b>.</p>
+  <div class="leyenda"><span><i class="c1"></i>Efectivo al inicio</span><span><i class="c2"></i>Efectivo a 45 días</span><span><i class="c3"></i>Canje</span></div>
 
-  <div class="et">Etapa inicial · pago único</div>
   <div class="bloque">
-    <div class="bloque-top"><b>Branding + Puesta a punto</b><span class="monto">$550.000</span></div>
-    <div class="sub">Semanas 1 a 4 · workshop, identidad, manual y cuenta lista.</div>
+    <span class="n">Etapa 1 · pago único</span>
+    <div class="bloque-top"><b>Branding y optimización</b><span class="monto">$550.000</span></div>
     <div class="barra"><span class="c1" style="width:40%"></span><span class="c2" style="width:32.7%"></span><span class="c3" style="width:27.3%"></span></div>
-    <div class="fila"><i class="c1"></i><div><b>Anticipo al arrancar</b><span>Efectivo · agendamos el workshop</span></div><em>$220.000<small>40%</small></em></div>
-    <div class="fila"><i class="c2"></i><div><b>Saldo a 45 días</b><span>Efectivo · desde el inicio del trabajo</span></div><em>$180.000<small>33%</small></em></div>
-    <div class="fila"><i class="c3"></i><div><b>Canje en producto</b><span>Vital Grass y Tostado · durante el mes 1</span></div><em>$150.000<small>27%</small></em></div>
+    <div class="fila"><i class="c1"></i><div><b>Anticipo al arrancar</b></div><em>$220.000<small>40%</small></em></div>
+    <div class="fila"><i class="c2"></i><div><b>Saldo a 45 días</b></div><em>$180.000<small>33%</small></em></div>
+    <div class="fila"><i class="c3"></i><div><b>Canje durante el mes 1</b></div><em>$150.000<small>27%</small></em></div>
   </div>
 
-  <div class="et">Etapa mensual · desde el mes 2</div>
   <div class="bloque">
-    <div class="bloque-top"><b>Contenido + Gestión</b><span class="monto">$1.400.000<small>/mes</small></span></div>
-    <div class="sub">28 piezas al mes, publicación, comunidad y reporte.</div>
+    <span class="n">Etapa 2 · mensual</span>
+    <div class="bloque-top"><b>Estrategia y contenido</b><span class="monto">$900.000<small>/mes</small></span></div>
     <div class="barra"><span class="c1" style="width:35%"></span><span class="c2" style="width:35%"></span><span class="c3" style="width:30%"></span></div>
-    <div class="fila"><i class="c1"></i><div><b>Efectivo al inicio del mes</b><span>Mitad del efectivo mensual</span></div><em>$490.000<small>35%</small></em></div>
-    <div class="fila"><i class="c2"></i><div><b>Efectivo a 45 días</b><span>La otra mitad del efectivo</span></div><em>$490.000<small>35%</small></em></div>
-    <div class="fila"><i class="c3"></i><div><b>Canje en producto</b><span>A precio de lista · se retira dentro del mes</span></div><em>$420.000<small>30%</small></em></div>
+    <div class="fila"><i class="c1"></i><div><b>Al inicio del mes</b></div><em>$315.000<small>35%</small></em></div>
+    <div class="fila"><i class="c2"></i><div><b>A 45 días</b></div><em>$315.000<small>35%</small></em></div>
+    <div class="fila"><i class="c3"></i><div><b>Canje dentro del mes</b></div><em>$270.000<small>30%</small></em></div>
+  </div>
+
+  <div class="bloque">
+    <span class="n">Etapa 2 + 3 · mensual</span>
+    <div class="bloque-top"><b>Gestión total y Meta</b><span class="monto">$1.400.000<small>/mes</small></span></div>
+    <div class="barra"><span class="c1" style="width:35%"></span><span class="c2" style="width:35%"></span><span class="c3" style="width:30%"></span></div>
+    <div class="fila"><i class="c1"></i><div><b>Al inicio del mes</b></div><em>$490.000<small>35%</small></em></div>
+    <div class="fila"><i class="c2"></i><div><b>A 45 días</b></div><em>$490.000<small>35%</small></em></div>
+    <div class="fila"><i class="c3"></i><div><b>Canje dentro del mes</b></div><em>$420.000<small>30%</small></em></div>
   </div>
 
   <div class="pie"><img src="img/nexo-pie.png" alt="Nexo Social Media"><span>03 / 04</span></div>
 </section>
 
-<!-- Página 2 · Variable y condiciones -->
+<!-- Página 4 · Variable y condiciones -->
 <section class="pag">
   <div class="kick">Variable y condiciones</div>
   <h1>Crecemos con sus ventas</h1>
-  <p class="lead">Además del fijo, proponemos una comisión por las ventas que lleguen desde Instagram. Así los dos apuntamos a lo mismo: <b>que la cuenta venda.</b></p>
+  <p class="lead">Desde la Etapa 2, además del fijo, una comisión por lo que venda Instagram. Así los dos apuntamos a lo mismo: <b>que la cuenta venda.</b></p>
 
   <div class="comision">
     <div class="grande"><strong>10%</strong><span>de las ventas que entren por Instagram</span></div>
@@ -183,15 +242,14 @@
 
   <div class="et">Condiciones</div>
   <ul class="lista">
-    <li>El producto se valúa a <b>precio de lista</b>.</li>
-    <li>El producto para rodajes y contenido lo ponen ustedes <span>· no se descuenta del canje.</span></li>
-    <li>El canje no se acumula más allá de <b>2 meses</b>.</li>
-    <li>La pauta paga se presupuesta aparte <span>· como en la propuesta.</span></li>
-    <li><b>Revisión a los 90 días:</b> con 3 meses medidos, si las ventas acompañan, podemos subir la comisión y bajar el fijo.</li>
+    <li>Cada etapa se activa con su anticipo; la siguiente se suma <b>cuando la anterior está andando</b>.</li>
+    <li>El canje se valúa a <b>precio de lista</b> y no se acumula más de <b>2 meses</b>.</li>
+    <li>El producto para rodajes lo ponen ustedes <span>· no se descuenta del canje.</span></li>
+    <li><b>Revisión a los 90 días:</b> si las ventas acompañan, podemos subir la comisión y bajar el fijo.</li>
   </ul>
 
   <div class="cierre">
-    <b>¿Arrancamos?</b>
+    <b>¿Arrancamos por la Etapa 1?</b>
     <p>Confirmamos el anticipo de $220.000, nos dan acceso a Instagram y agendamos el workshop.</p>
   </div>
 
