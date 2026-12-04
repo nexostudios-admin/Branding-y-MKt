@@ -157,6 +157,15 @@
   .fechas span { font-weight: 800; font-size: 7pt; color: var(--rojo); }
   .fechas b { font-weight: 600; font-size: 8.6pt; }
   .fechas em { font-style: normal; font-weight: 700; font-size: 8.6pt; }
+  .ef { display: grid; grid-template-columns: 7mm 1fr; padding: 3mm 0; border-bottom: .6pt solid var(--filete); }
+  .ef .n { font-weight: 800; font-size: 7.4pt; color: var(--rojo); padding-top: .5mm; }
+  .et { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; }
+  .et b { font-weight: 800; font-size: 10.5pt; letter-spacing: -.015em; }
+  .et em { font-style: normal; font-weight: 800; font-size: 10.5pt; color: var(--rojo); font-variant-numeric: lining-nums tabular-nums; }
+  .ea { font-size: 7.6pt; color: var(--tinta2); margin: .3mm 0 .5mm; }
+  .ea i { font-style: normal; font-weight: 700; color: var(--tinta); }
+  .ef p { margin: 0; font-size: 7.6pt; line-height: 1.42; color: var(--tinta2); }
+  .cf { display: inline-block; margin-left: 1.2mm; font-size: 5.6pt; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--rojo); }
   .cierre { position: absolute; left: 0; right: 0; bottom: 0; height: 46mm; background: var(--tinta); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; }
   .cierre .neon { font-family: var(--script); font-size: 30pt; line-height: 1; color: #ffe4de; text-shadow: 0 0 2px #fff, 0 0 8px var(--rojo), 0 0 20px var(--rojo), 0 0 40px rgba(227,38,27,.6); }
   .cierre .pie { font-size: 6pt; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #9a9890; margin-top: 4mm; }
@@ -191,20 +200,20 @@
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>La <em>lista</em></span></div>
   <div class="h1">Diez fichas,<br>de los 90<br>al <span>2000</span>.</div>
-  <p class="lead">El orden de la noche. Cada tema se presenta con su fecha de lanzamiento.</p>
+  <p class="lead">El orden de la noche. Cada tema arranca con su efeméride.</p>
   <div class="lado"><b>Lado A</b><span class="rot">00:00 — 24:00</span></div>
   <div class="tr" style="--c:var(--rock)"><span class="n">01</span><div class="t">Medley de apertura<span class="g" style="--c:var(--rock)"><i></i>Adelanto de la noche</span></div><span class="m">00:00</span></div>
   <div class="tr" style="--c:var(--mel)"><span class="n">02</span><div class="t">Ángel<span class="g" style="--c:var(--mel)"><i></i>Jon Secada</span></div><span class="m">05:00</span></div>
   <div class="tr" style="--c:var(--pop)"><span class="n">03</span><div class="t">Alguien la vio partir<span class="g" style="--c:var(--pop)"><i></i>Diego Torres</span></div><span class="m">08:30</span></div>
-  <div class="tr" style="--c:var(--mel)"><span class="n">04</span><div class="t">No hace falta<span class="g" style="--c:var(--mel)"><i></i>Alejandro Lerner</span></div><span class="m">12:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">04</span><div class="t">No hace falta que lo digas<span class="g" style="--c:var(--mel)"><i></i>Alejandro Lerner</span></div><span class="m">12:00</span></div>
   <div class="tr" style="--c:var(--pop)"><span class="n">05</span><div class="t">Mientes<span class="g" style="--c:var(--pop)"><i></i>Camila · el chat vota el estilo</span></div><span class="m">15:00</span></div>
-  <div class="tr" style="--c:var(--mel);margin-bottom:3mm"><span class="n">06</span><div class="t">Amor de mi vida<span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · el chat elige la voz</span></div><span class="m">20:00</span></div>
+  <div class="tr" style="--c:var(--mel);margin-bottom:3mm"><span class="n">06</span><div class="t">El amor de mi vida<span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · el chat elige la voz</span></div><span class="m">20:00</span></div>
   <div class="lado"><b>Lado B</b><span class="rot">24:00 — 45:00</span></div>
   <div class="tr" style="--c:var(--mel)"><span class="n">07</span><div class="t">Fuiste tú<span class="g" style="--c:var(--mel)"><i></i>Ricardo Arjona ft. Gaby Moreno · dueto</span></div><span class="m">24:00</span></div>
-  <div class="tr" style="--c:var(--mel)"><span class="n">08</span><div class="t">¿Por qué hablamos?<span class="g" style="--c:var(--mel)"><i></i>Ricardo Arjona · dueto</span></div><span class="m">29:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">08</span><div class="t">¿Por qué hablamos?<span class="g" style="--c:var(--mel)"><i></i>Arjona con Ednita Nazario · dueto</span></div><span class="m">29:00</span></div>
   <div class="tr" style="--c:var(--mel)"><span class="n">09</span><div class="t">Tu recuerdo<span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · dedicatoria</span></div><span class="m">33:00</span></div>
   <div class="tr" style="--c:var(--rock)"><span class="n">10</span><div class="t">Tal vez mañana brille el sol<span class="g" style="--c:var(--rock)"><i></i>JAF · el cierre</span></div><span class="m">41:00</span></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>02 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>02 / 13</span></div>
 </section>
 
 <!-- 03 · LA CASA -->
@@ -214,7 +223,7 @@
   <p class="lead" style="margin-bottom:4mm">La identidad del programa son los recuerdos que despierta cada tema. Esta es la pregunta que vuelve en toda la noche:</p>
   <div class="cita" style="font-size:15pt;margin-bottom:5mm">¿A qué te recuerda esta canción, esta melodía o esta frase?</div>
   <ol class="pasos">
-    <li><span><b>Cada ficha se presenta con su fecha de lanzamiento.</b></span></li>
+    <li><span><b>Cada ficha arranca con su efeméride:</b> fecha, disco y si fue oro o platino.</span></li>
     <li><span><b>La otra pregunta:</b> “¿Qué estabas haciendo cuando escuchaste esta canción?”</span></li>
     <li><span><b>Sentido de pertenencia:</b> música, arte y mostrar a los músicos.</span></li>
     <li><span><b>No se habla de política.</b> Tampoco se leen mensajes que la traigan.</span></li>
@@ -226,7 +235,7 @@
     <div><b>Fede Aguirre</b><span>@fedeaguirreshow</span></div>
   </div>
   <div class="wa"><span class="rot">Recuerdos, pedidos y dedicatorias</span><b>Por el chat del vivo</b></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>03 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>03 / 13</span></div>
 </section>
 
 <!-- 04 · EL DISCO -->
@@ -252,7 +261,7 @@
   </div>
   <div class="sub" style="margin-top:5mm"><span class="rot r">Cómo se arma cada ficha</span><span class="rot">1:30 máx.</span></div>
   <div class="anat"><div class="seg"><div><b>Intro</b>Piano · 15″</div><div><b>Tema</b>El estribillo · 30″</div><div><b>Cruce</b>Otro tema u otro estilo · 30″</div><div><b>Remate</b>Tres voces · 15″</div></div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>04 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>04 / 13</span></div>
 </section>
 
 <!-- 05 · A1 -->
@@ -275,7 +284,7 @@
   <div class="accion">Se presentan Karito, Sebas y Fede, cada uno con “la canción que me sé de memoria”.</div>
   <div class="cita">La encuesta está abierta, y el chat también: escríbannos qué les recuerda cada canción.</div>
   <div class="tec"><span>Antes</span><div>Prueba de piano y voces con el cierre · encuesta de estilo abierta en redes · placa de espera · zócalos con nombre y @.</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>05 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>05 / 13</span></div>
 </section>
 
 <!-- 06 · A2 -->
@@ -284,24 +293,24 @@
   <div class="ap"><div class="cod">A<span>2</span></div><div class="min"><b>10′</b><span>Fichas 02–04</span></div></div>
   <h2>Viaje en el tiempo</h2>
   <div class="hr"><span>05:00 — 15:00</span><span>Tres temas, tres voces</span></div>
-  <p class="intro">Cada uno presenta una con su fecha de lanzamiento. Después: “¿A qué te recuerda esta canción?”.</p>
+  <p class="intro">Cada uno presenta una con su efeméride. Después: “¿A qué te recuerda?”.</p>
   <div class="ficha" style="--c:var(--mel)"><span class="n">02</span><div>
     <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 1992</span></div>
     <div class="tit">Ángel</div><div class="art">Jon Secada</div>
     <div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> balada de piano que crece a tres voces.</div></div></div>
+    <div class="nota"><b>Versión:</b> balada que crece a tres voces.</div></div></div>
   <div class="ficha" style="--c:var(--pop)"><span class="n">03</span><div>
-    <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado ____</span></div>
+    <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado 1992</span></div>
     <div class="tit">Alguien la vio partir</div><div class="art">Diego Torres</div>
     <div class="campo"><span>Canta</span><i></i></div>
     <div class="nota"><b>Versión:</b> medio tiempo, con palmas.</div></div></div>
   <div class="ficha" style="--c:var(--mel)"><span class="n">04</span><div>
-    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado ____</span></div>
-    <div class="tit">No hace falta</div><div class="art">Alejandro Lerner</div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 1984</span></div>
+    <div class="tit">No hace falta que lo digas</div><div class="art">Alejandro Lerner</div>
     <div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> piano y una voz; los otros dos armonizan el estribillo.</div></div></div>
-  <div class="tec"><span>Técnica</span><div>Placa por ficha: número, tema, artista y fecha de lanzamiento · plano de las manos en cada intro.</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>06 / 11</span></div>
+    <div class="nota"><b>Versión:</b> piano y una voz; los otros, coros.</div></div></div>
+  <div class="tec"><span>Técnica</span><div>Placa de efeméride por ficha: año, disco y logro · plano de las manos en cada intro.</div></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>06 / 13</span></div>
 </section>
 
 <!-- 07 · A3 -->
@@ -312,16 +321,16 @@
   <div class="hr"><span>15:00 — 24:00</span><span>El chat decide cómo</span></div>
   <p class="intro">Los temas ya están; el chat decide cómo suenan y quién los canta.</p>
   <div class="ficha" style="--c:var(--pop)"><span class="n">05</span><div>
-    <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado 2010</span></div>
+    <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado 2009</span></div>
     <div class="tit">Mientes</div><div class="art">Camila</div>
     <div class="nota" style="margin-top:1.4mm"><b>El chat vota el estilo:</b> balada, bolero o cumbia. Se ensayan las tres.</div></div></div>
   <div class="ficha" style="--c:var(--mel)"><span class="n">06</span><div>
-    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado ____</span></div>
-    <div class="tit">Amor de mi vida</div><div class="art">Ricky Martin</div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 1992</span></div>
+    <div class="tit">El amor de mi vida</div><div class="art">Ricky Martin</div>
     <div class="nota" style="margin-top:1.4mm"><b>El chat elige quién la canta:</b> Karito, Sebas o Fede.</div></div></div>
   <div class="cita" style="margin-top:2mm">¿Qué estabas haciendo cuando escuchaste esta canción?</div>
   <div class="tec"><span>Técnica</span><div>Encuesta de estilo y votación de voz en pantalla · lectura del chat (solo nombre de pila).</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>07 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>07 / 13</span></div>
 </section>
 
 <!-- 08 · B1 -->
@@ -338,11 +347,11 @@
     <div class="nota"><b>Clave:</b> la parte de Gaby Moreno la toma Karito o se reparte.</div></div></div>
   <div class="ficha" style="--c:var(--mel)"><span class="n">08</span><div>
     <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Dueto</span><span class="rot">Lanzado ____</span></div>
-    <div class="tit">¿Por qué hablamos?</div><div class="art">Ricardo Arjona</div>
+    <div class="tit">¿Por qué hablamos?</div><div class="art">Ricardo Arjona · original con Ednita Nazario</div>
     <div class="campo"><span>Voz 1</span><i></i></div><div class="campo"><span>Voz 2</span><i></i></div>
     <div class="nota"><b>Remate:</b> en el último estribillo vuelve “Fuiste tú” y se cruzan las dos.</div></div></div>
   <div class="tec"><span>Ojo</span><div>Tonos de los duetos según quién canta, a definir en el ensayo. Placa “¿Adivinás cuál es?”.</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>08 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>08 / 13</span></div>
 </section>
 
 <!-- 09 · B2 -->
@@ -354,14 +363,14 @@
   <p class="intro">Se lee una dedicatoria que llegó al chat: a quién va y por qué.</p>
   <div class="ficha" style="--c:var(--mel)"><span class="n">09</span><div>
     <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 2006</span></div>
-    <div class="tit">Tu recuerdo</div><div class="art">Ricky Martin</div>
+    <div class="tit">Tu recuerdo</div><div class="art">Ricky Martin con La Mari</div>
     <div class="campo"><span>Canta</span><i></i></div>
     <div class="nota"><b>Versión:</b> solo piano y una voz.</div></div></div>
   <div class="sub"><span class="rot r">La pregunta</span><span class="rot">Después de cantar</span></div>
   <div class="cita" style="font-size:16pt;border:0;padding:0">¿A qué te recuerda esta canción?</div>
   <div class="accion">Si no llega dedicatoria, se dedica a alguien de los tres.</div>
   <div class="tec"><span>Técnica</span><div>Luz baja y cálida · plano cerrado de la voz · placa con la dedicatoria.</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>09 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>09 / 13</span></div>
 </section>
 
 <!-- 10 · B3 -->
@@ -373,32 +382,50 @@
   <p class="intro">Parece que termina: saludos, gracias y la promesa de otra noche…</p>
   <div class="cita" style="font-size:15pt;margin-bottom:6mm">…hasta que uno de los tres dice: “Una más y nos vamos.”</div>
   <div class="ficha" style="--c:var(--rock)"><span class="n">10</span><div>
-    <div class="top"><span class="g" style="--c:var(--rock)"><i></i>Rock nacional</span><span class="rot">Lanzado ____</span></div>
+    <div class="top"><span class="g" style="--c:var(--rock)"><i></i>Rock nacional</span><span class="rot">Lanzado 1992</span></div>
     <div class="tit">Tal vez mañana brille el sol</div><div class="art">JAF</div>
     <div class="campo"><span>Frase</span><i></i></div>
     <div class="nota"><b>Clave:</b> los tres y el chat. Es la frase que quedó colgada al final del medley.</div></div></div>
   <div class="tec"><span>Técnica</span><div>Plano general · créditos sobre la última ficha · placa final con las redes de los tres y de Nexo.</div></div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>10 / 11</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>10 / 13</span></div>
 </section>
 
-<!-- 11 · ANEXOS -->
+<!-- 11 · EFEMÉRIDES -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Segmento · <em>Efeméride</em></span></div>
+  <div class="h1" style="font-size:24pt;margin-top:6mm">La <span>efeméride</span></div>
+  <p class="lead" style="margin-bottom:3mm">Antes de cada canción, en placa y en boca de quien la presenta: cuándo salió, en qué disco y qué logró.</p>
+  <div class="efs">
+    <div class="ef"><span class="n">02</span><div><div class="et"><b>Ángel</b><em>1992</em></div><div class="ea">Jon Secada · <i>Otro día más sin verte</i></div><p>N.º 1 en el ranking latino de Billboard. El disco ganó el Grammy 1993 al mejor álbum de pop latino.</p></div></div>
+    <div class="ef"><span class="n">03</span><div><div class="et"><b>Alguien la vio partir</b><em>1992</em></div><div class="ea">Diego Torres · <i>Diego Torres</i>, su primer disco</div><p>Multiplatino en Argentina: más de 200.000 copias en 1992.<span class="cf">A confirmar: Cuántos platinos</span></p></div></div>
+    <div class="ef"><span class="n">04</span><div><div class="et"><b>No hace falta que lo digas</b><em>1984</em></div><div class="ea">Alejandro Lerner · <i>Lernertres</i></div><p>Uno de sus primeros grandes hits. En 2022 la regrabó con Mau y Ricky.<span class="cf">A confirmar: Título exacto</span></p></div></div>
+    <div class="ef"><span class="n">05</span><div><div class="et"><b>Mientes</b><em>2009</em></div><div class="ea">Camila · <i>Dejarte de amar</i> (2010)</div><p>El disco fue diamante en México: más de 300.000 copias. La escribieron Mario Domm y Mónica Vélez.</p></div></div>
+    <div class="ef"><span class="n">06</span><div><div class="et"><b>El amor de mi vida</b><em>1992</em></div><div class="ea">Ricky Martin · <i>Ricky Martin</i> (1991), su primer disco solista</div><p>Top 10 en el ranking latino de Billboard. Antes la había grabado Eddie Sierra.</p></div></div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>11 / 13</span></div>
+</section>
+
+<!-- 12 · EFEMÉRIDES (2) -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Segmento · <em>Efeméride</em></span></div>
+  <div class="efs" style="margin-top:8mm">
+    <div class="ef"><span class="n">07</span><div><div class="et"><b>Fuiste tú</b><em>2012</em></div><div class="ea">Ricardo Arjona ft. Gaby Moreno · <i>Independiente</i> (2011)</div><p>N.º 1 en Latin Pop de Billboard y nominada a Grabación del Año en los Latin Grammy. El video pasó los 1.000 millones de vistas. El disco: 2× platino en México y platino en Argentina.</p></div></div>
+    <div class="ef"><span class="n">08</span><div><div class="et"><b>¿Por qué hablamos?</b><em>____</em></div><div class="ea">Ricardo Arjona con Ednita Nazario · ____</div><p>Dueto original con la puertorriqueña Ednita Nazario.<span class="cf">A confirmar: Año y disco</span></p></div></div>
+    <div class="ef"><span class="n">09</span><div><div class="et"><b>Tu recuerdo</b><em>2006</em></div><div class="ea">Ricky Martin con La Mari · <i>MTV Unplugged</i></div><p>Tres semanas N.º 1 en el ranking latino de Billboard y cuádruple platino en México. Nominada a Grabación del Año en los Latin Grammy.</p></div></div>
+    <div class="ef"><span class="n">10</span><div><div class="et"><b>Tal vez mañana brille el sol</b><em>1992</em></div><div class="ea">JAF · <i>Me voy para el sur</i></div><p>El himno rockero de JAF, para cantar todos.<span class="cf">A confirmar: Certificación</span></p></div></div>
+  </div>
+  <div class="sub" style="margin-top:5mm"><span class="rot r">Así se dice al aire</span><span class="rot">20 segundos</span></div>
+  <div class="cita" style="font-size:12pt">Salió en 1992, en “Otro día más sin verte”. Llegó al número uno en Billboard y el disco se llevó un Grammy. ¿A qué te recuerda?</div>
+  <div class="tec"><span>Técnica</span><div>Placa G12 de 8 segundos con año, disco y logro · lugar para “Efeméride presentada por ___” cuando haya sponsor.</div></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>12 / 13</span></div>
+</section>
+
+<!-- 13 · ANEXOS -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span><em>Anexos</em></span></div>
-  <div class="h1" style="font-size:21pt;margin-top:7mm">Fechas de lanzamiento</div>
-  <p class="lead" style="margin-bottom:1mm">Completar y verificar antes de decirlas al aire.</p>
-  <div class="fechas">
-    <div><span>02</span><b>Ángel</b><em>1992</em></div>
-    <div><span>03</span><b>Alguien la vio partir</b><em>____</em></div>
-    <div><span>04</span><b>No hace falta</b><em>____</em></div>
-    <div><span>05</span><b>Mientes</b><em>2010</em></div>
-    <div><span>06</span><b>Amor de mi vida</b><em>____</em></div>
-    <div><span>07</span><b>Fuiste tú</b><em>2012</em></div>
-    <div><span>08</span><b>¿Por qué hablamos?</b><em>____</em></div>
-    <div><span>09</span><b>Tu recuerdo</b><em>2006</em></div>
-    <div><span>10</span><b>Tal vez mañana brille el sol</b><em>____</em></div>
-  </div>
-  <div class="h1" style="font-size:21pt;margin-top:5mm">Antes del sábado</div>
+  <div class="h1" style="font-size:21pt;margin-top:7mm">Antes del sábado</div>
   <ul class="chk">
+    <li><span><b>Confirmar los datos</b> marcados “a confirmar” en la efeméride.</span></li>
     <li><span><b>Repartir voces</b> de cada ficha y de los dos duetos.</span></li>
     <li><span><b>Ensayar Mientes</b> en balada, bolero y cumbia.</span></li>
     <li><span><b>Tonos y cronómetro:</b> ninguna ficha pasa de 1:30.</span></li>
