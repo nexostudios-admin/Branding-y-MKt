@@ -100,7 +100,7 @@
   .portada .tag { position: absolute; right: 7.5mm; top: 8.6mm; z-index: 2; font-size: 6pt; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fff; }
   .portada .txt { position: absolute; left: 7.5mm; right: 7.5mm; top: 121mm; }
   .portada .k { font-size: 6.4pt; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo); }
-  .portada h1 { font-weight: 900; font-size: 38pt; line-height: .9; letter-spacing: -.055em; margin: 2.4mm 0 3.2mm; }
+  .portada h1 { font-weight: 900; font-size: 32pt; line-height: .9; letter-spacing: -.055em; margin: 2.4mm 0 3.2mm; }
   .portada h1 span { color: var(--rojo); }
   .portada .bajada { font-size: 9.4pt; line-height: 1.45; color: var(--tinta2); margin: 0 0 5mm; max-width: 80mm; }
   .datos { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: .6pt solid var(--tinta); border-bottom: .6pt solid var(--tinta); }
@@ -151,6 +151,12 @@
   .wa { position: absolute; left: 7.5mm; right: 7.5mm; bottom: 13mm; background: var(--tinta); color: #fff; padding: 3.4mm 4mm; display: flex; flex-direction: column; gap: .6mm; }
   .wa .rot { color: #a9a69e; }
   .wa b { font-weight: 800; font-size: 15pt; letter-spacing: -.02em; }
+  .tit { font-weight: 800; font-size: 12.5pt; line-height: 1.1; letter-spacing: -.025em; }
+  .art { font-size: 8.4pt; color: var(--tinta2); margin: .6mm 0 .4mm; }
+  .fechas div { display: grid; grid-template-columns: 7mm 1fr auto; align-items: baseline; padding: 1.7mm 0; border-bottom: .6pt solid var(--filete); }
+  .fechas span { font-weight: 800; font-size: 7pt; color: var(--rojo); }
+  .fechas b { font-weight: 600; font-size: 8.6pt; }
+  .fechas em { font-style: normal; font-weight: 700; font-size: 8.6pt; }
   .cierre { position: absolute; left: 0; right: 0; bottom: 0; height: 46mm; background: var(--tinta); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; }
   .cierre .neon { font-family: var(--script); font-size: 30pt; line-height: 1; color: #ffe4de; text-shadow: 0 0 2px #fff, 0 0 8px var(--rojo), 0 0 20px var(--rojo), 0 0 40px rgba(227,38,27,.6); }
   .cierre .pie { font-size: 6pt; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #9a9890; margin-top: 4mm; }
@@ -165,8 +171,8 @@
   <div class="tag">Escaleta · Piloto 01</div>
   <div class="txt">
     <div class="k">Una más y nos vamos</div>
-    <h1>Noche de<br>los <span>90</span></h1>
-    <p class="bajada">Pop, rock latino y melódico de los 90, con cortinas de novela de los 90 y 2000 de Argentina y México.</p>
+    <h1>Noche de<br>los <span>90</span> y<br>los <span>2000</span></h1>
+    <p class="bajada">Nueve baladas y clásicos de los 90 y los 2000, reversionados al piano.</p>
     <div class="datos">
       <div><b>05.12</b><span class="rot">Sábado</span></div>
       <div><b>45 min</b><span class="rot">Duración</span></div>
@@ -185,19 +191,19 @@
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>La <em>lista</em></span></div>
   <div class="h1">Diez fichas,<br>de los 90<br>al <span>2000</span>.</div>
-  <p class="lead">El orden de la noche. Los temas se eligen en el ensayo.</p>
+  <p class="lead">El orden de la noche. Cada tema se presenta con su fecha de lanzamiento.</p>
   <div class="lado"><b>Lado A</b><span class="rot">00:00 — 24:00</span></div>
-  <div class="tr" style="--c:var(--rock)"><span class="n">01</span><div class="t">Medley de apertura<span class="g" style="--c:var(--rock);--c2:var(--nov)"><i></i><i></i>Los cuatro géneros</span></div><span class="m">00:00</span></div>
-  <div class="tr" style="--c:var(--rock)"><span class="n">02</span><div class="t">Viaje por los 90<span class="g" style="--c:var(--rock)"><i></i>Rock latino</span></div><span class="m">05:00</span></div>
-  <div class="tr" style="--c:var(--pop)"><span class="n">03</span><div class="t">Viaje por los 90<span class="g" style="--c:var(--pop)"><i></i>Pop</span></div><span class="m">08:30</span></div>
-  <div class="tr" style="--c:var(--mel)"><span class="n">04</span><div class="t">Viaje por los 90<span class="g" style="--c:var(--mel)"><i></i>Melódico</span></div><span class="m">12:00</span></div>
-  <div class="tr"><span class="n">05</span><div class="t">La que gane la encuesta<span class="g chat"><i></i>Elige el chat</span></div><span class="m">15:00</span></div>
-  <div class="tr" style="margin-bottom:3mm"><span class="n">06</span><div class="t">Pedido de la carta<span class="g chat"><i></i>Elige el chat</span></div><span class="m">20:00</span></div>
+  <div class="tr" style="--c:var(--rock)"><span class="n">01</span><div class="t">Medley de apertura<span class="g" style="--c:var(--rock)"><i></i>Adelanto de la noche</span></div><span class="m">00:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">02</span><div class="t">Ángel<span class="g" style="--c:var(--mel)"><i></i>Jon Secada</span></div><span class="m">05:00</span></div>
+  <div class="tr" style="--c:var(--pop)"><span class="n">03</span><div class="t">Alguien la vio partir<span class="g" style="--c:var(--pop)"><i></i>Diego Torres</span></div><span class="m">08:30</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">04</span><div class="t">No hace falta<span class="g" style="--c:var(--mel)"><i></i>Alejandro Lerner</span></div><span class="m">12:00</span></div>
+  <div class="tr" style="--c:var(--pop)"><span class="n">05</span><div class="t">Mientes<span class="g" style="--c:var(--pop)"><i></i>Camila · el chat vota el estilo</span></div><span class="m">15:00</span></div>
+  <div class="tr" style="--c:var(--mel);margin-bottom:3mm"><span class="n">06</span><div class="t">Amor de mi vida<span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · el chat elige la voz</span></div><span class="m">20:00</span></div>
   <div class="lado"><b>Lado B</b><span class="rot">24:00 — 45:00</span></div>
-  <div class="tr" style="--c:var(--pop)"><span class="n">07</span><div class="t">Mashup imposible<span class="g" style="--c:var(--rock);--c2:var(--pop)"><i></i><i></i>Rock × pop</span></div><span class="m">24:00</span></div>
-  <div class="tr" style="--c:var(--nov)"><span class="n">08</span><div class="t">Mashup de novelas<span class="g" style="--c:var(--nov)"><i></i>Argentina × México</span></div><span class="m">29:00</span></div>
-  <div class="tr" style="--c:var(--nov)"><span class="n">09</span><div class="t">La dedicatoria<span class="g" style="--c:var(--nov)"><i></i>Cortina de novela</span></div><span class="m">33:00</span></div>
-  <div class="tr" style="--c:var(--rock)"><span class="n">10</span><div class="t">Una más y nos vamos<span class="g" style="--c:var(--rock)"><i></i>El cierre</span></div><span class="m">41:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">07</span><div class="t">Fuiste tú<span class="g" style="--c:var(--mel)"><i></i>Ricardo Arjona ft. Gaby Moreno · dueto</span></div><span class="m">24:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">08</span><div class="t">¿Por qué hablamos?<span class="g" style="--c:var(--mel)"><i></i>Ricardo Arjona · dueto</span></div><span class="m">29:00</span></div>
+  <div class="tr" style="--c:var(--mel)"><span class="n">09</span><div class="t">Tu recuerdo<span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · dedicatoria</span></div><span class="m">33:00</span></div>
+  <div class="tr" style="--c:var(--rock)"><span class="n">10</span><div class="t">Tal vez mañana brille el sol<span class="g" style="--c:var(--rock)"><i></i>JAF · el cierre</span></div><span class="m">41:00</span></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>02 / 11</span></div>
 </section>
 
@@ -238,8 +244,8 @@
 <circle cx="100" cy="100" r="2.4" fill="#fbfaf7"/></svg>
   <div class="leyenda">
     <div style="--c:var(--tinta)"><span class="k">A1</span><span class="t">Prendé la rockola</span><span class="m">5′</span></div>
-    <div style="--c:var(--rojo)"><span class="k">B1</span><span class="t">Mashup imposible</span><span class="m">9′</span></div>
-    <div style="--c:var(--tinta)"><span class="k">A2</span><span class="t">Viaje por los 90</span><span class="m">10′</span></div>
+    <div style="--c:var(--rojo)"><span class="k">B1</span><span class="t">A dos voces</span><span class="m">9′</span></div>
+    <div style="--c:var(--tinta)"><span class="k">A2</span><span class="t">Viaje en el tiempo</span><span class="m">10′</span></div>
     <div style="--c:var(--rojo)"><span class="k">B2</span><span class="t">Dedicatoria</span><span class="m">8′</span></div>
     <div style="--c:var(--tinta)"><span class="k">A3</span><span class="t">La ficha del chat</span><span class="m">9′</span></div>
     <div style="--c:var(--rojo)"><span class="k">B3</span><span class="t">Una más y nos vamos</span><span class="m">4′</span></div>
@@ -249,145 +255,154 @@
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>04 / 11</span></div>
 </section>
 
-<!-- 04 · A1 -->
+<!-- 05 · A1 -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Apertura</em></span></div>
   <div class="ap"><div class="cod">A<span>1</span></div><div class="min"><b>5′</b><span>Ficha 01</span></div></div>
   <h2>Prendé la rockola</h2>
   <div class="hr"><span>00:00 — 05:00</span><span>Medley y presentación</span></div>
   <p class="intro">Arranca con música, sin saludar. Recién después del medley, la presentación.</p>
-  <div class="ficha" style="--c:var(--rock);--c2:var(--nov)">
+  <div class="ficha" style="--c:var(--rock);--c2:var(--mel)">
     <span class="n">01</span>
     <div>
-      <div class="top"><span class="g" style="--c:var(--rock);--c2:var(--nov)"><i></i><i></i>Medley · los cuatro géneros</span><span class="rot">1:30</span></div>
+      <div class="top"><span class="g" style="--c:var(--rock);--c2:var(--mel)"><i></i><i></i>Medley · adelanto de la noche</span><span class="rot">1:30</span></div>
       <div class="reloj"><div class="seg"><div></div><div></div><div></div><div></div></div>
-        <div class="lab"><span><b>0:00</b>Intro de la 02</span><span><b>0:15</b>Ficha 03</span><span><b>0:45</b>Ficha 04 y una novela</span><span><b>1:15</b>El cierre, y corta</span></div></div>
+        <div class="lab"><span><b>0:00</b>Intro de Ángel</span><span><b>0:15</b>Mientes</span><span><b>0:45</b>Fuiste tú</span><span><b>1:15</b>“Tal vez mañana…” y corta</span></div></div>
     </div>
   </div>
   <div class="sub" style="margin-top:2mm"><span class="rot r">Después del medley</span><span class="rot">Guion</span></div>
-  <div class="cita">Esto es Una más y nos vamos. Hoy la rockola está cargada con los 90 y cortinas de novela.</div>
-  <div class="accion">Se presentan Karito, Sebas y Fede, cada uno con “el tema de los 90 que me sé de memoria”.</div>
+  <div class="cita">Esto es Una más y nos vamos. Hoy la rockola viene cargada de baladas de los 90 y los 2000.</div>
+  <div class="accion">Se presentan Karito, Sebas y Fede, cada uno con “la canción que me sé de memoria”.</div>
   <div class="cita">La encuesta está abierta, y el WhatsApp también: <span style="font-family:var(--sans);font-style:normal;font-weight:700;font-size:10.4pt;white-space:nowrap">11-7343-4292</span>.</div>
-  <div class="tec"><span>Antes</span><div>Prueba de piano y voces con el cierre · encuesta abierta en redes · placa de espera con cuenta regresiva · zócalos con nombre y @ de cada uno.</div></div>
+  <div class="tec"><span>Antes</span><div>Prueba de piano y voces con el cierre · encuesta de estilo abierta en redes · placa de espera · zócalos con nombre y @.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>05 / 11</span></div>
 </section>
 
-<!-- 05 · A2 -->
+<!-- 06 · A2 -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Bloque central</em></span></div>
   <div class="ap"><div class="cod">A<span>2</span></div><div class="min"><b>10′</b><span>Fichas 02–04</span></div></div>
-  <h2>Viaje por los 90</h2>
-  <div class="hr"><span>05:00 — 15:00</span><span>Un género por ficha</span></div>
-  <p class="intro">Cada ficha se presenta con su fecha de lanzamiento. Después: “¿A qué te recuerda esta canción?”.</p>
-  <div class="ficha" style="--c:var(--rock)"><span class="n">02</span><div>
-    <div class="top"><span class="g" style="--c:var(--rock)"><i></i>Rock latino</span><span class="rot">Lanzado ____</span></div>
-    <div class="campo"><span>Tema</span><i></i></div><div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> balada de piano, el rock desarmado.</div></div></div>
+  <h2>Viaje en el tiempo</h2>
+  <div class="hr"><span>05:00 — 15:00</span><span>Tres temas, tres voces</span></div>
+  <p class="intro">Cada uno presenta una con su fecha de lanzamiento. Después: “¿A qué te recuerda esta canción?”.</p>
+  <div class="ficha" style="--c:var(--mel)"><span class="n">02</span><div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 1992</span></div>
+    <div class="tit">Ángel</div><div class="art">Jon Secada</div>
+    <div class="campo"><span>Canta</span><i></i></div>
+    <div class="nota"><b>Versión:</b> balada de piano que crece a tres voces.</div></div></div>
   <div class="ficha" style="--c:var(--pop)"><span class="n">03</span><div>
     <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado ____</span></div>
-    <div class="campo"><span>Tema</span><i></i></div><div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> bolero lento que explota en el estribillo.</div></div></div>
+    <div class="tit">Alguien la vio partir</div><div class="art">Diego Torres</div>
+    <div class="campo"><span>Canta</span><i></i></div>
+    <div class="nota"><b>Versión:</b> medio tiempo, con palmas.</div></div></div>
   <div class="ficha" style="--c:var(--mel)"><span class="n">04</span><div>
     <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado ____</span></div>
-    <div class="campo"><span>Tema</span><i></i></div><div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> a tres voces, con palmas.</div></div></div>
+    <div class="tit">No hace falta</div><div class="art">Alejandro Lerner</div>
+    <div class="campo"><span>Canta</span><i></i></div>
+    <div class="nota"><b>Versión:</b> piano y una voz; los otros dos armonizan el estribillo.</div></div></div>
   <div class="tec"><span>Técnica</span><div>Placa por ficha: número, tema, artista y fecha de lanzamiento · plano de las manos en cada intro.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>06 / 11</span></div>
 </section>
 
-<!-- 06 · A3 -->
+<!-- 07 · A3 -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado A · <em>Interacción</em></span></div>
   <div class="ap"><div class="cod">A<span>3</span></div><div class="min"><b>9′</b><span>Fichas 05–06</span></div></div>
   <h2>La ficha del chat</h2>
-  <div class="hr"><span>15:00 — 24:00</span><span>Encuesta y pedido</span></div>
-  <p class="intro">Se cierra la encuesta y suena la ganadora. Después, el chat pide de la carta.</p>
-  <div class="ficha"><span class="n">05</span><div>
-    <div class="top"><span class="g chat"><i></i>Encuesta · una opción por género</span></div>
-    <div class="campo" style="grid-template-columns:21mm 1fr"><span class="g" style="--c:var(--rock)"><i></i>Rock</span><i></i></div>
-    <div class="campo" style="grid-template-columns:21mm 1fr"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><i></i></div>
-    <div class="campo" style="grid-template-columns:21mm 1fr"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><i></i></div>
-    <div class="campo" style="grid-template-columns:21mm 1fr"><span class="g" style="--c:var(--nov)"><i></i>Novela</span><i></i></div>
-    <div class="nota">Se ensayan las cuatro. Las que pierden pasan a la carta.</div></div></div>
-  <div class="ficha"><span class="n">06</span><div>
-    <div class="top"><span class="g chat"><i></i>Pedido de la carta</span></div>
-    <div class="nota" style="margin-top:0">La carta se muestra en pantalla y el chat elige. Si piden algo fuera de la carta y el piano se anima, va. Si sale mal, se ríe y se sigue.</div></div></div>
-  <div class="cita" style="margin-top:1mm">¿Qué estabas haciendo cuando escuchaste esta canción?</div>
-  <div class="tec"><span>Técnica</span><div>Resultado de la encuesta · placa con la carta · lectura del chat y del WhatsApp (solo nombre de pila).</div></div>
+  <div class="hr"><span>15:00 — 24:00</span><span>El chat decide cómo</span></div>
+  <p class="intro">Los temas ya están; el chat decide cómo suenan y quién los canta.</p>
+  <div class="ficha" style="--c:var(--pop)"><span class="n">05</span><div>
+    <div class="top"><span class="g" style="--c:var(--pop)"><i></i>Pop</span><span class="rot">Lanzado 2010</span></div>
+    <div class="tit">Mientes</div><div class="art">Camila</div>
+    <div class="nota" style="margin-top:1.4mm"><b>El chat vota el estilo:</b> balada, bolero o cumbia. Se ensayan las tres.</div></div></div>
+  <div class="ficha" style="--c:var(--mel)"><span class="n">06</span><div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado ____</span></div>
+    <div class="tit">Amor de mi vida</div><div class="art">Ricky Martin</div>
+    <div class="nota" style="margin-top:1.4mm"><b>El chat elige quién la canta:</b> Karito, Sebas o Fede.</div></div></div>
+  <div class="cita" style="margin-top:2mm">¿Qué estabas haciendo cuando escuchaste esta canción?</div>
+  <div class="tec"><span>Técnica</span><div>Encuesta de estilo y votación de voz en pantalla · lectura del chat y del WhatsApp (solo nombre de pila).</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>07 / 11</span></div>
 </section>
 
-<!-- 07 · B1 -->
+<!-- 08 · B1 -->
 <section class="hoja">
-  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Mashup</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Duetos</em></span></div>
   <div class="ap"><div class="cod">B<span>1</span></div><div class="min"><b>9′</b><span>Fichas 07–08</span></div></div>
-  <h2>Mashup imposible</h2>
-  <div class="hr"><span>24:00 — 33:00</span><span>El chat adivina</span></div>
-  <p class="intro">Suena solo la intro y el chat arriesga cuáles son. Después, el tema entero.</p>
-  <div class="ficha" style="--c:var(--pop);--c2:var(--pop)"><span class="n">07</span><div>
-    <div class="top"><span class="g" style="--c:var(--rock);--c2:var(--pop)"><i></i><i></i>Rock × pop</span><span class="rot">1:30</span></div>
-    <div class="campo"><span>Tema A</span><i></i></div><div class="campo"><span>Tema B</span><i></i></div>
-    <div class="nota"><b>Clave:</b> dos temas con el mismo ritmo, así el cruce sale solo.</div></div></div>
-  <div class="ficha" style="--c:var(--nov)"><span class="n">08</span><div>
-    <div class="top"><span class="g" style="--c:var(--nov)"><i></i>Novelas · AR × MX</span><span class="rot">1:30</span></div>
-    <div class="campo"><span>Argentina</span><i></i></div><div class="campo"><span>México</span><i></i></div>
-    <div class="nota"><b>Clave:</b> cortinas que se reconozcan al primer acorde. El chat adivina también de qué novela son.</div></div></div>
-  <div class="tec"><span>Ojo</span><div>Las tonalidades se ajustan en el ensayo; si un cruce no cierra, se cambia. Placa “¿Adivinás el mashup?”.</div></div>
+  <h2>A dos voces</h2>
+  <div class="hr"><span>24:00 — 33:00</span><span>Arjona y Arjona</span></div>
+  <p class="intro">Dos duetos de Arjona. Suena solo la intro y el chat adivina cuál es. Cantan dos; el tercero hace los coros.</p>
+  <div class="ficha" style="--c:var(--mel)"><span class="n">07</span><div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Dueto</span><span class="rot">Lanzado 2012</span></div>
+    <div class="tit">Fuiste tú</div><div class="art">Ricardo Arjona ft. Gaby Moreno</div>
+    <div class="campo"><span>Voz 1</span><i></i></div><div class="campo"><span>Voz 2</span><i></i></div>
+    <div class="nota"><b>Clave:</b> la parte de Gaby Moreno la toma Karito o se reparte.</div></div></div>
+  <div class="ficha" style="--c:var(--mel)"><span class="n">08</span><div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Dueto</span><span class="rot">Lanzado ____</span></div>
+    <div class="tit">¿Por qué hablamos?</div><div class="art">Ricardo Arjona</div>
+    <div class="campo"><span>Voz 1</span><i></i></div><div class="campo"><span>Voz 2</span><i></i></div>
+    <div class="nota"><b>Remate:</b> en el último estribillo vuelve “Fuiste tú” y se cruzan las dos.</div></div></div>
+  <div class="tec"><span>Ojo</span><div>Tonos de los duetos según quién canta, a definir en el ensayo. Placa “¿Adivinás cuál es?”.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>08 / 11</span></div>
 </section>
 
-<!-- 08 · B2 -->
+<!-- 09 · B2 -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Dedicatoria</em></span></div>
   <div class="ap"><div class="cod">B<span>2</span></div><div class="min"><b>8′</b><span>Ficha 09</span></div></div>
-  <h2>Para vos, con drama</h2>
-  <div class="hr"><span>33:00 — 41:00</span><span>Cortina de novela</span></div>
-  <p class="intro">Se lee una dedicatoria que llegó al WhatsApp o al chat: a quién va y por qué. Suena con la cortina de una novela.</p>
-  <div class="ficha" style="--c:var(--nov)"><span class="n">09</span><div>
-    <div class="top"><span class="g" style="--c:var(--nov)"><i></i>Novela · AR / MX</span><span class="rot">Lanzado ____</span></div>
-    <div class="campo"><span>Tema</span><i></i></div><div class="campo"><span>Novela</span><i></i></div><div class="campo"><span>Canta</span><i></i></div>
-    <div class="nota"><b>Versión:</b> solo piano y una voz, con todo el drama.</div></div></div>
-  <div class="sub"><span class="rot r">El juego</span><span class="rot">Antes de cantar</span></div>
-  <div class="cita" style="font-size:17pt;border:0;padding:0">¿De qué novela era?</div>
+  <h2>Para vos</h2>
+  <div class="hr"><span>33:00 — 41:00</span><span>La dedicatoria</span></div>
+  <p class="intro">Se lee una dedicatoria que llegó al WhatsApp o al chat: a quién va y por qué.</p>
+  <div class="ficha" style="--c:var(--mel)"><span class="n">09</span><div>
+    <div class="top"><span class="g" style="--c:var(--mel)"><i></i>Melódico</span><span class="rot">Lanzado 2006</span></div>
+    <div class="tit">Tu recuerdo</div><div class="art">Ricky Martin</div>
+    <div class="campo"><span>Canta</span><i></i></div>
+    <div class="nota"><b>Versión:</b> solo piano y una voz.</div></div></div>
+  <div class="sub"><span class="rot r">La pregunta</span><span class="rot">Después de cantar</span></div>
+  <div class="cita" style="font-size:16pt;border:0;padding:0">¿A qué te recuerda esta canción?</div>
   <div class="accion">Si no llega dedicatoria, se dedica a alguien de los tres.</div>
   <div class="tec"><span>Técnica</span><div>Luz baja y cálida · plano cerrado de la voz · placa con la dedicatoria.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>09 / 11</span></div>
 </section>
 
-<!-- 09 · B3 -->
+<!-- 10 · B3 -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Lado B · <em>Cierre</em></span></div>
   <div class="ap"><div class="cod">B<span>3</span></div><div class="min"><b>4′</b><span>Ficha 10</span></div></div>
   <h2>Una más y nos vamos</h2>
   <div class="hr"><span>41:00 — 45:00</span><span>Para cantar todos</span></div>
-  <p class="intro">Parece que termina: saludos, gracias y la promesa de otra década…</p>
+  <p class="intro">Parece que termina: saludos, gracias y la promesa de otra noche…</p>
   <div class="cita" style="font-size:15pt;margin-bottom:6mm">…hasta que uno de los tres dice: “Una más y nos vamos.”</div>
   <div class="ficha" style="--c:var(--rock)"><span class="n">10</span><div>
-    <div class="top"><span class="g" style="--c:var(--rock)"><i></i>El cierre</span><span class="rot">Lanzado ____</span></div>
-    <div class="campo"><span>Tema</span><i></i></div><div class="campo"><span>Frase</span><i></i></div>
-    <div class="nota"><b>Clave:</b> un estribillo que el chat cante entero. Es el que quedó colgado al final del medley.</div></div></div>
+    <div class="top"><span class="g" style="--c:var(--rock)"><i></i>Rock nacional</span><span class="rot">Lanzado ____</span></div>
+    <div class="tit">Tal vez mañana brille el sol</div><div class="art">JAF</div>
+    <div class="campo"><span>Frase</span><i></i></div>
+    <div class="nota"><b>Clave:</b> los tres y el chat. Es la frase que quedó colgada al final del medley.</div></div></div>
   <div class="tec"><span>Técnica</span><div>Plano general · créditos sobre la última ficha · placa final con las redes de los tres y el WhatsApp.</div></div>
   <div class="folio"><span><b>Una más y nos vamos</b> · Piloto</span><span>10 / 11</span></div>
 </section>
 
-<!-- 10 · ANEXOS -->
+<!-- 11 · ANEXOS -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span><em>Anexos</em></span></div>
-  <div class="h1" style="font-size:21pt;margin-top:7mm">Carta de reserva</div>
-  <p class="lead" style="margin-bottom:1mm">Dos por género, ensayados, más las que pierdan la encuesta.</p>
-  <div class="carta">
-    <div><span class="g" style="--c:var(--rock)"><i></i>Rock latino</span></div><div><span class="g" style="--c:var(--rock)"><i></i>Rock latino</span></div>
-    <div><span class="g" style="--c:var(--pop)"><i></i>Pop</span></div><div><span class="g" style="--c:var(--pop)"><i></i>Pop</span></div>
-    <div><span class="g" style="--c:var(--mel)"><i></i>Melódico</span></div><div><span class="g" style="--c:var(--mel)"><i></i>Melódico</span></div>
-    <div><span class="g" style="--c:var(--nov)"><i></i>Novela · AR</span></div><div><span class="g" style="--c:var(--nov)"><i></i>Novela · MX</span></div>
+  <div class="h1" style="font-size:21pt;margin-top:7mm">Fechas de lanzamiento</div>
+  <p class="lead" style="margin-bottom:1mm">Completar y verificar antes de decirlas al aire.</p>
+  <div class="fechas">
+    <div><span>02</span><b>Ángel</b><em>1992</em></div>
+    <div><span>03</span><b>Alguien la vio partir</b><em>____</em></div>
+    <div><span>04</span><b>No hace falta</b><em>____</em></div>
+    <div><span>05</span><b>Mientes</b><em>2010</em></div>
+    <div><span>06</span><b>Amor de mi vida</b><em>____</em></div>
+    <div><span>07</span><b>Fuiste tú</b><em>2012</em></div>
+    <div><span>08</span><b>¿Por qué hablamos?</b><em>____</em></div>
+    <div><span>09</span><b>Tu recuerdo</b><em>2006</em></div>
+    <div><span>10</span><b>Tal vez mañana brille el sol</b><em>____</em></div>
   </div>
-  <div class="h1" style="font-size:21pt;margin-top:6mm">Antes del sábado</div>
+  <div class="h1" style="font-size:21pt;margin-top:5mm">Antes del sábado</div>
   <ul class="chk">
-    <li><span><b>Elegir los temas</b> de cada ficha, la encuesta y la carta.</span></li>
-    <li><span><b>Repartir roles:</b> quién toca, quién canta y quién dice la frase.</span></li>
+    <li><span><b>Repartir voces</b> de cada ficha y de los dos duetos.</span></li>
+    <li><span><b>Ensayar Mientes</b> en balada, bolero y cumbia.</span></li>
     <li><span><b>Tonos y cronómetro:</b> ninguna ficha pasa de 1:30.</span></li>
     <li><span><b>Confirmar horario y salida.</b> Si se graba, mensajes preparados.</span></li>
-    <li><span><b>Anotar la fecha de lanzamiento</b> de cada tema elegido.</span></li>
   </ul>
   <div class="cierre"><span class="neon">¿Una más?</span><span class="pie">WhatsApp 11-7343-4292 · @nexo.studios.ar</span></div>
 </section>
