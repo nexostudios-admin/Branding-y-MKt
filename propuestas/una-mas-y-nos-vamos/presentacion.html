@@ -37,10 +37,11 @@
 
   /* 1 · Portada */
   .portada { padding: 0; }
-  .portada .arte { position: absolute; inset: 0 0 auto 0; height: 1180px; background: url(img/rockola.jpg) center 30% / cover no-repeat; }
-  .portada .arte::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,7,11,.55) 0%, transparent 14%, transparent 62%, #05070b 100%); }
-  .portada .marca { z-index: 2; width: 150px; }
-  .portada .num { z-index: 2; color: #c3cad6; }
+  .portada .arte { position: absolute; inset: 0 0 auto 0; height: 1080px; background: radial-gradient(70% 55% at 50% 55%, #ffffff 0, #e9e7e2 100%); }
+  .portada .arte img { position: absolute; left: 50%; top: 56%; width: 900px; transform: translate(-50%, -50%); }
+  .portada .arte::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: linear-gradient(90deg, #e3261b 0 50%, #1f63c6 50% 100%); box-shadow: 0 0 40px rgba(227,38,27,.55); }
+  .portada .marca { z-index: 2; width: 158px; background: #05070b; padding: 10px 14px; border-radius: 10px; top: 48px; }
+  .portada .num { z-index: 2; color: #3a3f49; }
   .portada .cuerpo { position: absolute; left: 84px; right: 84px; top: 1150px; }
   .portada h1 { font-family: var(--sora); font-weight: 800; font-size: 76px; line-height: 1; letter-spacing: -.02em; margin: 0 0 22px; }
   .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
@@ -142,7 +143,7 @@
 
 <!-- 1 · Portada (oscura) -->
 <section class="pag oscura portada">
-  <div class="arte"></div>
+  <div class="arte"><img src="img/logo-una-mas.png" alt="Una más y nos vamos"></div>
   <img class="marca" src="img/nexo.png" alt="Nexo Studios"><span class="num">01 / 08</span>
   <div class="cuerpo">
     <div class="kick">Nexo Studios · Streaming musical en vivo</div>
