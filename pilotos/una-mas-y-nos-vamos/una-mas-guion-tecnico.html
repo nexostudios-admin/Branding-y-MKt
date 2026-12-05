@@ -98,28 +98,71 @@
   .reglas h3 { border-top: 0; padding-top: 0; color: #fff; }
   .reglas div { display: grid; grid-template-columns: 7mm 1fr; padding: 2mm 0; font-size: 8.8pt; line-height: 1.35; color: #dcd9d2; border-top: .6pt solid #333; }
   .reglas div b { color: #ff6a5f; font-weight: 800; }
+
+  /* Fichas de canción */
+  .tc-cab { display: grid; grid-template-columns: 26mm 1fr auto; align-items: end; gap: 5mm; margin: 5mm 0 4mm; padding-bottom: 4mm; border-bottom: .7pt solid var(--tinta); }
+  .tc-cab .nro { font-weight: 900; font-size: 64pt; line-height: .8; letter-spacing: -.06em; color: var(--rojo); }
+  .tc-cab h2 { margin: 0; font-size: 28pt; }
+  .tc-cab .art { font-size: 11pt; color: var(--tinta2); margin-top: 1.6mm; }
+  .tc-cab .chips { display: flex; gap: 2mm; flex-wrap: wrap; justify-content: flex-end; max-width: 95mm; }
+  .tc-cab .chips span { font-size: 6.4pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 1.2mm 2.2mm; border: .7pt solid var(--tinta); }
+  .tc-cab .chips span.r { background: var(--rojo); border-color: var(--rojo); color: #fff; }
+  .tres3 { display: grid; grid-template-columns: .95fr 1.15fr 1.05fr; gap: 9mm; }
+  .ft { width: 100%; border-collapse: collapse; }
+  .ft td { padding: 1.8mm 0; border-bottom: .6pt solid var(--filete); vertical-align: top; font-size: 8.4pt; line-height: 1.35; }
+  .ft td:first-child { width: 27mm; font-size: 6.2pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gris); padding-top: 2.2mm; }
+  .ft td.p { color: var(--rojo); }
+  .vers { list-style: none; margin: 0; padding: 0; }
+  .vers li { padding: 1.5mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.2pt; display: flex; justify-content: space-between; gap: 3mm; }
+  .vers li b { font-weight: 800; color: var(--rojo); }
+  .cur { list-style: none; margin: 0; padding: 0; }
+  .cur li { display: grid; grid-template-columns: 5mm 1fr; padding: 1.7mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.4pt; line-height: 1.38; color: var(--tinta2); }
+  .cur li::before { content: ""; width: 1.8mm; height: 1.8mm; background: var(--rojo); margin-top: 1.3mm; }
+  .aire { background: var(--suave); padding: 4mm 4.6mm; border-left: 1.2mm solid var(--rojo); }
+  .aire .rot { display: block; margin-bottom: 1.6mm; }
+  .aire p { font-family: var(--serif); font-style: italic; font-size: 10.4pt; line-height: 1.38; margin: 0; color: var(--tinta); }
+  .preg { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+  .preg li { display: grid; grid-template-columns: 6mm 1fr; padding: 1.25mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.6pt; line-height: 1.35; counter-increment: q; }
+  .preg li::before { content: counter(q, decimal-leading-zero); font-weight: 800; font-size: 7pt; color: var(--rojo); padding-top: .3mm; }
+  .trv { background: var(--tinta); color: #fff; padding: 2.6mm 3.6mm; margin-top: 2.6mm; }
+  .trv .rot { color: #ff6a5f; display: block; margin-bottom: 1.4mm; }
+  .trv b { display: block; font-size: 9pt; line-height: 1.3; margin-bottom: 1.6mm; }
+  .trv div { font-size: 8.2pt; color: #cfccc4; line-height: 1.5; }
+  .trv div i { font-style: normal; color: #ff6a5f; font-weight: 800; }
+  /* Resumen */
+  .res { width: 100%; border-collapse: collapse; margin-top: 2mm; }
+  .res th { text-align: left; font-size: 5.8pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); padding: 0 2mm 1.6mm 0; border-bottom: .7pt solid var(--tinta); }
+  .res td { padding: 2.3mm 2mm 2.3mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.8pt; vertical-align: baseline; }
+  .res td:first-child { font-weight: 900; color: var(--rojo); width: 8mm; }
+  .res td b { font-weight: 800; }
+  .datos2 { list-style: none; margin: 0; padding: 0; columns: 1; }
+  .datos2 li { display: grid; grid-template-columns: 5mm 1fr; padding: 1.55mm 0; border-bottom: .6pt solid var(--filete); font-size: 8.2pt; line-height: 1.35; color: var(--tinta2); }
+  .datos2 li::before { content: ""; width: 1.8mm; height: 1.8mm; background: var(--rojo); margin-top: 1.2mm; }
+  .trivias { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .trivias .trv { margin-top: 0; }
 </style>
 </head>
 <body>
+
 
 <!-- 1 · PORTADA Y EQUIPO -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Guion técnico · <em>Piloto 01</em></span></div>
   <div class="port">
     <div>
-      <img class="marca-prog" src="img/logo-una-mas.png" alt="Una más y nos vamos"><div class="rot r" style="margin-bottom:3mm">Piloto 01 · Noche de los 90 y los 2000</div>
+      <img class="marca-prog" src="img/logo-una-mas.png" alt="Una más y nos vamos"><div class="rot r" style="margin-bottom:3mm">Piloto 01 · Cinco canciones, tres países</div>
       <h1>Guion<br><span>técnico</span>.</h1>
-      <p class="lead">Minuto a minuto para el control: cámaras, sonido, gráfica y luces. Va con la escaleta de contenido del piloto: nueve temas más el medley de apertura.</p>
+      <p class="lead">Minuto a minuto para el control: cámaras, sonido, gráfica y luces. Cinco canciones de Argentina, Guatemala y México, con la información musical para conducción y producción.</p>
       <div class="datos">
         <div><b>Sáb 05.12</b><span class="rot">Piloto</span></div>
         <div><b>45 min</b><span class="rot">Grabado</span></div>
-        <div><b>10 fichas</b><span class="rot">1:30 máx.</span></div>
+        <div><b>5 temas</b><span class="rot">1:30 máx.</span></div>
         <div><b>13 h</b><span class="rot">Rodaje · Nexo Studios</span></div>
       </div>
       <div class="ley">
         <div><b>C1–C4</b>Cámaras</div>
         <div><b>PB</b>Playback desde PC</div>
-        <div><b>G1–G15</b>Gráfica / placas</div>
+        <div><b>G1–G16</b>Gráfica / placas</div>
         <div><b>L1–L4</b>Looks de luz</div>
       </div>
     </div>
@@ -143,8 +186,9 @@
       </table>
     </div>
   </div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>01 / 05</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>01 / 11</span></div>
 </section>
+
 
 <!-- 2 · RECURSOS -->
 <section class="hoja">
@@ -185,114 +229,276 @@
       <div class="nota"><b>Stream Deck XL:</b> una tecla por cámara (C1–C4), una por placa (G1–G15), una por look (L1–L4) y una para cada PB.</div>
     </div>
   </div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>02 / 05</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>02 / 11</span></div>
 </section>
 
-<!-- 3 · RUNDOWN LADO A -->
+
+<!-- 3 · MINUTO A MINUTO (1) -->
 <section class="hoja">
-  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Minuto a minuto · <em>Lado A</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Minuto a minuto · <em>1 de 2</em></span></div>
   <table class="rd">
-    <colgroup><col style="width:15mm"><col style="width:11mm"><col style="width:68mm"><col style="width:46mm"><col style="width:36mm"><col style="width:51mm"><col></colgroup>
+    <colgroup><col style="width:15mm"><col style="width:11mm"><col style="width:74mm"><col style="width:44mm"><col style="width:34mm"><col style="width:49mm"><col></colgroup>
     <tr><th>TC</th><th>Dur.</th><th>Qué pasa</th><th>Cámara</th><th>Audio</th><th>Gráfica</th><th>Luz</th></tr>
-    <tr class="hito"><td class="tc">−15:00</td><td class="du">10′</td><td class="q"><b>Prueba</b> de piano y voces con la ficha 10.</td><td><span class="cam">C1</span> chequeo de encuadres y presets</td><td>Line check 1–9 · talkback</td><td><span class="gc">G1</span> espera + cuenta regresiva</td><td>Trabajo → L1</td></tr>
-    <tr class="hito"><td class="tc">−05:00</td><td class="du">5′</td><td class="q">Sobres del sorteo y dedicatoria listos en el set.</td><td>—</td><td>PB música de espera</td><td><span class="gc">G1</span></td><td>L1</td></tr>
-    <tr class="blq"><td colspan="7"><span>A1</span> · Prendé la rockola · 00:00 — 05:00 · 00:00 = 13:00 h, arranca el rodaje</td></tr>
+    <tr class="hito"><td class="tc">−15:00</td><td class="du">10′</td><td class="q"><b>Prueba</b> de piano y voces con “Cómo te voy a olvidar”.</td><td><span class="cam">C1</span> chequeo de encuadres y presets</td><td>Line check 1–9 · talkback</td><td><span class="gc">G1</span> espera + cuenta regresiva</td><td>Trabajo → L1</td></tr>
+    <tr class="hito"><td class="tc">−05:00</td><td class="du">5′</td><td class="q">Conductores en posición. Fichas de canción en mano.</td><td>—</td><td>PB música de espera</td><td><span class="gc">G1</span></td><td>L1</td></tr>
+    <tr class="blq"><td colspan="7"><span>A1</span> · Prendé la rockola · 00:00 — 04:00 · 00:00 = 13:00 h, arranca el rodaje</td></tr>
     <tr><td class="tc">00:00</td><td class="du">0:10</td><td class="q">Intro del programa.</td><td><span class="cam">C1</span> P1</td><td>PB cortina de apertura</td><td><span class="gc">G2</span> logo del programa</td><td>L1</td></tr>
-    <tr class="fic"><td class="tc">00:10</td><td class="du">1:30</td><td class="q"><b>Ficha 01 · Medley</b><span class="g" style="--c:var(--rock)"><i></i>4 temas</span></td><td><span class="cam">C2</span> manos → <span class="cam">C3</span> P1 → <span class="cam">C4</span> a quien canta</td><td>Piano + 3 voces</td><td><span class="gc">G6</span> Ficha 01 · <span class="gc">G14</span> mosca</td><td>L1, corte seco</td></tr>
-    <tr><td class="tc">01:40</td><td class="du">3:20</td><td class="q">Presentación de los tres y de la noche.</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G3</span> zócalos con @ · <span class="gc">G4</span> · <span class="gc">G9</span></td><td>L2</td></tr>
-    <tr class="blq"><td colspan="7"><span>A2</span> · Viaje en el tiempo · 05:00 — 15:00</td></tr>
-    <tr><td class="tc">05:00</td><td class="du">0:30</td><td class="q">Efeméride de la 02: <b>año, disco y logro</b>.</td><td><span class="cam">C4</span> a quien presenta</td><td>Voz</td><td><span class="gc">G12</span> efeméride · <span class="gc">G6</span> Ficha 02</td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">05:30</td><td class="du">1:30</td><td class="q"><b>Ficha 02 · Ángel</b><span class="g" style="--c:var(--mel)"><i></i>Jon Secada · 1992</span></td><td><span class="cam">C2</span> P1 en la intro → <span class="cam">C4</span></td><td>Piano + 3 voces</td><td><span class="gc">G14</span></td><td>L1</td></tr>
-    <tr><td class="tc">07:00</td><td class="du">1:30</td><td class="q">“¿A qué te recuerda esta canción?”</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G7</span> la pregunta</td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">08:30</td><td class="du">2:00</td><td class="q"><b>Ficha 03 · Alguien la vio partir</b><span class="g" style="--c:var(--pop)"><i></i>Diego Torres · 1992</span></td><td><span class="cam">C4</span> → <span class="cam">C2</span> → <span class="cam">C3</span></td><td>Piano + voces + ch 6</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 03</td><td>L2 → L1</td></tr>
-    <tr><td class="tc">10:30</td><td class="du">1:30</td><td class="q">Recuerdos de la 03: “¿Qué estabas haciendo cuando la escuchaste?”</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G8</span></td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">12:00</td><td class="du">2:00</td><td class="q"><b>Ficha 04 · No hace falta que lo digas</b><span class="g" style="--c:var(--mel)"><i></i>Lerner · 1984</span></td><td><span class="cam">C4</span> → <span class="cam">C2</span> → <span class="cam">C3</span> P1</td><td>Piano + 1 voz + armonías</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 04</td><td>L2 → L1</td></tr>
-    <tr><td class="tc">14:00</td><td class="du">1:00</td><td class="q">Recuerdos de la 04 y pase al sorteo.</td><td><span class="cam">C3</span></td><td>Voces</td><td><span class="gc">G9</span></td><td>L2</td></tr>
-    <tr class="blq"><td colspan="7"><span>A3</span> · La ficha de la suerte · 15:00 — 24:00</td></tr>
-    <tr><td class="tc">15:00</td><td class="du">0:30</td><td class="q">Resultado: “Mientes” en balada, bolero o cumbia.</td><td><span class="cam">C1</span> P2</td><td>Voces</td><td><span class="gc">G9</span> resultado</td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">15:30</td><td class="du">1:30</td><td class="q"><b>Ficha 05 · Mientes</b><span class="g" style="--c:var(--pop)"><i></i>Camila · 2009</span></td><td><span class="cam">C2</span> → <span class="cam">C4</span></td><td>Piano + voces</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 05</td><td>L1</td></tr>
-    <tr><td class="tc">17:00</td><td class="du">3:00</td><td class="q">“¿Qué estabas haciendo cuando la escuchaste?”</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G8</span> la pregunta · <span class="gc">G5</span></td><td>L2</td></tr>
-    <tr><td class="tc">20:00</td><td class="du">0:30</td><td class="q">Sorteo: quién canta la 06.</td><td><span class="cam">C1</span> P2</td><td>Voces</td><td><span class="gc">G10</span> sorteo de voz</td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">20:30</td><td class="du">1:30</td><td class="q"><b>Ficha 06 · El amor de mi vida</b><span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · 1992</span></td><td><span class="cam">C2</span> → <span class="cam">C4</span> a quien canta</td><td>Piano + 1 voz</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 06</td><td>L1</td></tr>
-    <tr><td class="tc">22:00</td><td class="du">2:00</td><td class="q">Mostrar a los músicos: cómo se armó la versión.</td><td><span class="cam">C2</span> P1 / P2</td><td>Piano solo, demo</td><td><span class="gc">G14</span></td><td>L2</td></tr>
+    <tr><td class="tc">00:10</td><td class="du">1:30</td><td class="q"><b>Medley de apertura</b><span class="g" style="--c:var(--rock)"><i></i>un pedacito de cada una de las 5</span></td><td><span class="cam">C2</span> manos → <span class="cam">C3</span> P1 → <span class="cam">C4</span></td><td>Piano + 3 voces</td><td><span class="gc">G14</span> mosca</td><td>L1, corte seco</td></tr>
+    <tr><td class="tc">01:40</td><td class="du">2:20</td><td class="q">Presentación de los tres. “Hoy: cinco canciones, tres países y muchos amores.”</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G3</span> zócalos con @ · <span class="gc">G4</span></td><td>L2</td></tr>
+    <tr class="blq"><td colspan="7"><span>B1</span> · No me arrepiento de este amor · 04:00 — 12:00</td></tr>
+    <tr><td class="tc">04:00</td><td class="du">0:45</td><td class="q">Presentación al aire de la 01 (texto en su ficha, pág. 5).</td><td><span class="cam">C4</span> a quien presenta</td><td>Voz</td><td><span class="gc">G12</span> efeméride 1994</td><td>L2</td></tr>
+    <tr class="fic"><td class="tc">04:45</td><td class="du">1:30</td><td class="q"><b>Ficha 01 · No me arrepiento de este amor</b><span class="g" style="--c:var(--rock)"><i></i>Gilda · 1994</span></td><td><span class="cam">C2</span> manos → <span class="cam">C4</span> → <span class="cam">C3</span> P1</td><td>Piano + voces</td><td><span class="gc">G6</span> 01 · <span class="gc">G14</span></td><td>L1</td></tr>
+    <tr><td class="tc">06:15</td><td class="du">3:00</td><td class="q">Preguntas para la mesa: los tres responden y se cruzan.</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G7</span> pregunta en pantalla</td><td>L2</td></tr>
+    <tr><td class="tc">09:15</td><td class="du">1:15</td><td class="q">Historia y curiosidades: dos datos de la ficha.</td><td><span class="cam">C3</span> · <span class="cam">C2</span> piano de fondo</td><td>Voces + piano bajo</td><td><span class="gc">G5</span> dato</td><td>L2</td></tr>
+    <tr><td class="tc">10:30</td><td class="du">1:30</td><td class="q"><b>Trivia 1 y 2</b>: uno pregunta, los otros dos responden.</td><td><span class="cam">C1</span> P2 · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G16</span> pregunta → respuesta</td><td>L2</td></tr>
+    <tr class="blq"><td colspan="7"><span>B2</span> · Fuiste tú · 12:00 — 20:00</td></tr>
+    <tr><td class="tc">12:00</td><td class="du">0:45</td><td class="q">Presentación al aire de la 02 (texto en su ficha, pág. 6).</td><td><span class="cam">C4</span> a quien presenta</td><td>Voz</td><td><span class="gc">G12</span> efeméride 2012</td><td>L2</td></tr>
+    <tr class="fic"><td class="tc">12:45</td><td class="du">1:30</td><td class="q"><b>Ficha 02 · Fuiste tú</b><span class="g" style="--c:var(--mel)"><i></i>Arjona y Gaby Moreno · 2012</span></td><td><span class="cam">C2</span> manos → <span class="cam">C4</span> → <span class="cam">C3</span> P1</td><td>Piano + voces</td><td><span class="gc">G6</span> 02 · <span class="gc">G14</span></td><td>L1</td></tr>
+    <tr><td class="tc">14:15</td><td class="du">3:00</td><td class="q">Preguntas para la mesa: los tres responden y se cruzan.</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G7</span> pregunta en pantalla</td><td>L2</td></tr>
+    <tr><td class="tc">17:15</td><td class="du">1:15</td><td class="q">Historia y curiosidades: dos datos de la ficha.</td><td><span class="cam">C3</span> · <span class="cam">C2</span> piano de fondo</td><td>Voces + piano bajo</td><td><span class="gc">G5</span> dato</td><td>L2</td></tr>
+    <tr><td class="tc">18:30</td><td class="du">1:30</td><td class="q"><b>Trivia 3</b>: uno pregunta, los otros dos responden.</td><td><span class="cam">C1</span> P2 · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G16</span> pregunta → respuesta</td><td>L2</td></tr>
   </table>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>03 / 05</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>03 / 11</span></div>
 </section>
 
-<!-- 4 · RUNDOWN LADO B -->
+<!-- 4 · MINUTO A MINUTO (2) -->
 <section class="hoja">
-  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Minuto a minuto · <em>Lado B</em></span></div>
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Minuto a minuto · <em>2 de 2</em></span></div>
   <table class="rd">
-    <colgroup><col style="width:15mm"><col style="width:11mm"><col style="width:68mm"><col style="width:46mm"><col style="width:36mm"><col style="width:51mm"><col></colgroup>
+    <colgroup><col style="width:15mm"><col style="width:11mm"><col style="width:74mm"><col style="width:44mm"><col style="width:34mm"><col style="width:49mm"><col></colgroup>
     <tr><th>TC</th><th>Dur.</th><th>Qué pasa</th><th>Cámara</th><th>Audio</th><th>Gráfica</th><th>Luz</th></tr>
-    <tr class="blq"><td colspan="7"><span>B1</span> · A dos voces · 24:00 — 33:00</td></tr>
-    <tr><td class="tc">24:00</td><td class="du">0:15</td><td class="q">Suena solo la intro del primer dueto.</td><td><span class="cam">C2</span> P1 manos</td><td>Piano</td><td><span class="gc">G11</span> ¿Adivinás cuál es?</td><td>L1</td></tr>
-    <tr><td class="tc">24:15</td><td class="du">1:45</td><td class="q">Los otros dos arriesgan cuál es.</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G11</span> · <span class="gc">G5</span></td><td>L2</td></tr>
-    <tr class="fic"><td class="tc">26:00</td><td class="du">1:30</td><td class="q"><b>Ficha 07 · Fuiste tú</b><span class="g" style="--c:var(--mel)"><i></i>Arjona ft. Gaby Moreno · 2012</span> · dueto</td><td><span class="cam">C3</span> P2 los dos → <span class="cam">C4</span> a cada voz</td><td>Piano + 2 voces + coro</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 07</td><td>L1</td></tr>
-    <tr><td class="tc">27:30</td><td class="du">1:30</td><td class="q">Quién acertó · recuerdos.</td><td><span class="cam">C3</span></td><td>Voces</td><td><span class="gc">G5</span></td><td>L2</td></tr>
-    <tr><td class="tc">29:00</td><td class="du">0:30</td><td class="q">Intro del segundo dueto: “¿Adivinás cuál es?”</td><td><span class="cam">C2</span> P1</td><td>Piano</td><td><span class="gc">G11</span></td><td>L1</td></tr>
-    <tr class="fic"><td class="tc">29:30</td><td class="du">1:30</td><td class="q"><b>Ficha 08 · ¿Por qué hablamos?</b><span class="g" style="--c:var(--mel)"><i></i>Arjona con Ednita Nazario</span> · dueto; vuelve “Fuiste tú” en el final</td><td><span class="cam">C4</span> → <span class="cam">C3</span> P1 en el cruce</td><td>Piano + 2 voces + coro</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 08</td><td>L1</td></tr>
-    <tr><td class="tc">31:00</td><td class="du">2:00</td><td class="q">Quién acertó · recuerdos de los dos temas.</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G5</span> · <span class="gc">G7</span></td><td>L2</td></tr>
-    <tr class="blq"><td colspan="7"><span>B2</span> · Para vos · 33:00 — 41:00</td></tr>
-    <tr><td class="tc">33:00</td><td class="du">1:30</td><td class="q">Uno de los tres dedica la canción: a quién y por qué.</td><td><span class="cam">C4</span> primer plano de quien lee</td><td>Voz</td><td><span class="gc">G13</span> dedicatoria</td><td>L2 → L3</td></tr>
-    <tr><td class="tc">34:30</td><td class="du">0:30</td><td class="q">Efeméride de “Tu recuerdo”.</td><td><span class="cam">C3</span> P1</td><td>Voces</td><td><span class="gc">G12</span> efeméride · <span class="gc">G6</span> 09</td><td>L3</td></tr>
-    <tr class="fic"><td class="tc">35:00</td><td class="du">1:30</td><td class="q"><b>Ficha 09 · Tu recuerdo</b><span class="g" style="--c:var(--mel)"><i></i>Ricky Martin · 2006</span> · solo piano y una voz</td><td><span class="cam">C4</span> cerrado ↔ <span class="cam">C2</span> manos</td><td>Piano + 1 voz</td><td><span class="gc">G13</span> dedicatoria</td><td>L3</td></tr>
-    <tr><td class="tc">36:30</td><td class="du">4:30</td><td class="q">“¿A qué te recuerda esta canción?” Recuerdos entre los tres.</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G7</span> · <span class="gc">G5</span></td><td>L2</td></tr>
-    <tr class="blq"><td colspan="7"><span>B3</span> · Una más y nos vamos · 41:00 — 45:00</td></tr>
-    <tr><td class="tc">41:00</td><td class="du">1:00</td><td class="q">Despedida que parece final: saludos y gracias.</td><td><span class="cam">C1</span> P1</td><td>Voces</td><td><span class="gc">G3</span> los tres con @</td><td>L2</td></tr>
-    <tr class="hito"><td class="tc">42:00</td><td class="du">0:15</td><td class="q"><b>“Una más y nos vamos.”</b></td><td><span class="cam">C4</span> a quien la dice</td><td>Voz</td><td>—</td><td>Golpe a L4</td></tr>
-    <tr class="fic"><td class="tc">42:15</td><td class="du">1:30</td><td class="q"><b>Ficha 10 · Tal vez mañana brille el sol</b><span class="g" style="--c:var(--rock)"><i></i>JAF · para cantar todos</span></td><td><span class="cam">C1</span> P1 → <span class="cam">C3</span> P1 → <span class="cam">C1</span></td><td>Piano + 3 voces + ch 6</td><td><span class="gc">G12</span> · <span class="gc">G6</span> 10 · créditos</td><td>L4</td></tr>
-    <tr><td class="tc">43:45</td><td class="du">1:15</td><td class="q">Créditos y salida.</td><td><span class="cam">C1</span> P1, abriendo</td><td>PB cortina de salida</td><td><span class="gc">G15</span> placa final</td><td>L4 → fundido</td></tr>
+    <tr class="blq"><td colspan="7"><span>B3</span> · Conmigo te gustó · 20:00 — 28:00</td></tr>
+    <tr><td class="tc">20:00</td><td class="du">0:45</td><td class="q">Presentación al aire de la 03 (texto en su ficha, pág. 7).</td><td><span class="cam">C4</span> a quien presenta</td><td>Voz</td><td><span class="gc">G12</span> efeméride 1997</td><td>L2</td></tr>
+    <tr class="fic"><td class="tc">20:45</td><td class="du">1:30</td><td class="q"><b>Ficha 03 · Conmigo te gustó</b><span class="g" style="--c:var(--pop)"><i></i>Grupo Trinidad · Leo Mattioli · 1997</span></td><td><span class="cam">C2</span> manos → <span class="cam">C4</span> → <span class="cam">C3</span> P1</td><td>Piano + voces</td><td><span class="gc">G6</span> 03 · <span class="gc">G14</span></td><td>L1</td></tr>
+    <tr><td class="tc">22:15</td><td class="du">3:00</td><td class="q">Preguntas para la mesa: los tres responden y se cruzan.</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G7</span> pregunta en pantalla</td><td>L2</td></tr>
+    <tr><td class="tc">25:15</td><td class="du">1:15</td><td class="q">Historia y curiosidades: dos datos de la ficha.</td><td><span class="cam">C3</span> · <span class="cam">C2</span> piano de fondo</td><td>Voces + piano bajo</td><td><span class="gc">G5</span> dato</td><td>L2</td></tr>
+    <tr><td class="tc">26:30</td><td class="du">1:30</td><td class="q"><b>Trivia 4</b>: uno pregunta, los otros dos responden.</td><td><span class="cam">C1</span> P2 · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G16</span> pregunta → respuesta</td><td>L2</td></tr>
+    <tr class="blq"><td colspan="7"><span>B4</span> · Nada es para siempre · 28:00 — 36:00</td></tr>
+    <tr><td class="tc">28:00</td><td class="du">0:45</td><td class="q">Presentación al aire de la 04 (texto en su ficha, pág. 8).</td><td><span class="cam">C4</span> a quien presenta</td><td>Voz</td><td><span class="gc">G12</span> efeméride 1995</td><td>L2</td></tr>
+    <tr class="fic"><td class="tc">28:45</td><td class="du">1:30</td><td class="q"><b>Ficha 04 · Nada es para siempre</b><span class="g" style="--c:var(--mel)"><i></i>Fabiana Cantilo · 1995</span></td><td><span class="cam">C2</span> manos → <span class="cam">C4</span> → <span class="cam">C3</span> P1</td><td>Piano + voces</td><td><span class="gc">G6</span> 04 · <span class="gc">G14</span></td><td>L1</td></tr>
+    <tr><td class="tc">30:15</td><td class="du">3:00</td><td class="q">Preguntas para la mesa: los tres responden y se cruzan.</td><td><span class="cam">C3</span> P1 · <span class="cam">C4</span> a quien habla</td><td>3 voces habladas</td><td><span class="gc">G7</span> pregunta en pantalla</td><td>L2</td></tr>
+    <tr><td class="tc">33:15</td><td class="du">1:15</td><td class="q">Historia y curiosidades: dos datos de la ficha.</td><td><span class="cam">C3</span> · <span class="cam">C2</span> piano de fondo</td><td>Voces + piano bajo</td><td><span class="gc">G5</span> dato</td><td>L2</td></tr>
+    <tr><td class="tc">34:30</td><td class="du">1:30</td><td class="q">“¿Qué canción del rock nacional les trae un recuerdo?”</td><td><span class="cam">C3</span> P1</td><td>Voces</td><td><span class="gc">G8</span></td><td>L2</td></tr>
+    <tr class="blq"><td colspan="7"><span>B5</span> · Una más y nos vamos · 36:00 — 45:00</td></tr>
+    <tr><td class="tc">36:00</td><td class="du">1:00</td><td class="q">Despedida que parece final: saludos y gracias.</td><td><span class="cam">C1</span> P1</td><td>Voces</td><td><span class="gc">G3</span> los tres con @</td><td>L2</td></tr>
+    <tr class="hito"><td class="tc">37:00</td><td class="du">0:15</td><td class="q"><b>“Una más y nos vamos.”</b></td><td><span class="cam">C4</span> a quien la dice</td><td>Voz</td><td>—</td><td>Golpe a L4</td></tr>
+    <tr><td class="tc">37:15</td><td class="du">0:45</td><td class="q">Presentación al aire de la 05 (pág. 9): “cumple 30 años en 2026”.</td><td><span class="cam">C4</span></td><td>Voz</td><td><span class="gc">G12</span> efeméride 1996</td><td>L4</td></tr>
+    <tr class="fic"><td class="tc">38:00</td><td class="du">1:30</td><td class="q"><b>Ficha 05 · Cómo te voy a olvidar</b><span class="g" style="--c:var(--rock)"><i></i>Los Ángeles Azules · 1996 · para bailar todos</span></td><td><span class="cam">C1</span> P1 → <span class="cam">C3</span> P1 → <span class="cam">C1</span></td><td>Piano + 3 voces + ch 6</td><td><span class="gc">G6</span> 05</td><td>L4</td></tr>
+    <tr><td class="tc">39:30</td><td class="du">3:00</td><td class="q">Preguntas para la mesa de la 05.</td><td><span class="cam">C3</span> · <span class="cam">C4</span></td><td>Voces</td><td><span class="gc">G7</span></td><td>L2</td></tr>
+    <tr><td class="tc">42:30</td><td class="du">1:00</td><td class="q">Datos del repertorio: “la más antigua, la más nueva, tres países”.</td><td><span class="cam">C3</span> P1</td><td>Voces</td><td><span class="gc">G5</span> dato</td><td>L2</td></tr>
+    <tr><td class="tc">43:30</td><td class="du">1:30</td><td class="q">Créditos y salida.</td><td><span class="cam">C1</span> P1, abriendo</td><td>PB cortina de salida</td><td><span class="gc">G15</span> placa final</td><td>L4 → fundido</td></tr>
     <tr class="hito"><td class="tc">45:00</td><td class="du">—</td><td class="q"><b>Fuera del aire.</b> Se cierra la grabación.</td><td>—</td><td>—</td><td>—</td><td>Trabajo</td></tr>
   </table>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>04 / 05</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>04 / 11</span></div>
 </section>
 
-<!-- 5 · GRÁFICA Y CHECKLIST -->
+<!-- 5 · FICHA 01 -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Ficha 01 · <em>Información musical</em></span></div>
+  <div class="tc-cab"><div class="nro">01</div><div><h2>No me arrepiento de este amor</h2><div class="art">Gilda</div></div><div class="chips"><span class="r">1994</span><span class="">Argentina</span><span class="">Cumbia argentina</span><span class="">32 años</span></div></div>
+  <div class="tres3">
+    <div>
+      <h3>Ficha técnica <span class="rot">Producción</span></h3>
+      <table class="ft"><tr><td>Intérprete</td><td>Gilda (Miriam Alejandra Bianchi)</td></tr><tr><td>Lanzamiento</td><td>1994</td></tr><tr><td>Álbum</td><td>Pasito a pasito con… Gilda</td></tr><tr><td>Autora</td><td>Gilda</td></tr><tr><td>Género</td><td>Cumbia argentina</td></tr><tr><td>País</td><td>Argentina</td></tr><tr><td>Antigüedad</td><td>32 años</td></tr></table>
+      <h3 style="margin-top:4mm">Versiones <span class="rot">Destacadas</span></h3>
+      <ul class="vers"><li><span>Gilda</span><b>1994</b></li><li><span>Attaque 77</span><b>1998</b></li><li><span>Natalia Oreiro</span><b>2016</b></li><li><span>Leo García</span><b>—</b></li><li><span>Feli Colina</span><b>—</b></li></ul>
+    </div>
+    <div>
+      <h3>Historia y curiosidades <span class="rot">Para contar</span></h3>
+      <ul class="cur"><li><span>Antes de dedicarse a la música, Gilda era maestra jardinera.</span></li><li><span>Habla de haber amado intensamente, aunque ese amor terminara causando dolor.</span></li><li><span>Uno de los mayores clásicos de la música tropical argentina.</span></li><li><span>Gilda murió el 7 de septiembre de 1996, a los 34 años, en un accidente de tránsito.</span></li><li><span>En 2016 se estrenó la película «Gilda, no me arrepiento de este amor», con Natalia Oreiro.</span></li><li><span>Trascendió la cumbia: llegó al rock nacional, las fiestas, los karaokes y las tribunas.</span></li><li><span>Attaque 77 la versionó en 1998 para su disco «Otras canciones».</span></li></ul>
+    </div>
+    <div>
+      <div class="aire"><span class="rot r">Presentación para decir al aire</span><p>Este tema nació en 1994, pasó por la bailanta, el rock, las canchas de fútbol y hasta llegó al cine. Una canción que seguimos cantando 32 años después y que conocen distintas generaciones.</p></div>
+      <h3 style="margin-top:4mm">Preguntas para la mesa <span class="rot">Los tres</span></h3>
+      <ol class="preg"><li><span>¿De qué amor no te arrepentís?</span></li><li><span>¿Volverías a vivir una relación sabiendo cómo termina?</span></li><li><span>¿Existe algún amor que repetirías aunque te haya hecho sufrir?</span></li><li><span>¿Gilda o Attaque 77?</span></li><li><span>¿A quién le dedicarías esta canción?</span></li></ol>
+      <div class="trv"><span class="rot">Trivia 1 · respuesta en rojo</span><b>¿Qué banda de rock argentino versionó «No me arrepiento de este amor» en 1998?</b><div>A. Los Piojos · B. Soda Stereo · <i>C. Attaque 77</i></div></div><div class="trv"><span class="rot">Trivia 2 · respuesta en rojo</span><b>¿Qué profesión tenía Gilda antes de dedicarse a la música?</b><div>A. Enfermera · <i>B. Maestra jardinera</i> · C. Abogada</div></div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>05 / 11</span></div>
+</section>
+<!-- 6 · FICHA 02 -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Ficha 02 · <em>Información musical</em></span></div>
+  <div class="tc-cab"><div class="nro">02</div><div><h2>Fuiste tú</h2><div class="art">Ricardo Arjona y Gaby Moreno</div></div><div class="chips"><span class="r">2012</span><span class="">Guatemala</span><span class="">Pop latino · balada</span><span class="">14 años</span></div></div>
+  <div class="tres3">
+    <div>
+      <h3>Ficha técnica <span class="rot">Producción</span></h3>
+      <table class="ft"><tr><td>Intérpretes</td><td>Ricardo Arjona y Gaby Moreno</td></tr><tr><td>Álbum</td><td>Independiente (2011)</td></tr><tr><td>Sencillo</td><td>7 de febrero de 2012</td></tr><tr><td>Autor</td><td>Ricardo Arjona</td></tr><tr><td>Género</td><td>Pop latino / balada romántica</td></tr><tr><td>País</td><td>Guatemala</td></tr><tr><td>Antigüedad</td><td>14 años como sencillo</td></tr></table>
+      <h3 style="margin-top:4mm">Versiones <span class="rot">Destacadas</span></h3>
+      <ul class="vers"><li><span>Arjona y Gaby Moreno</span><b>2011</b></li><li><span>Acústica en vivo, «Hecho a la Antigua»</span><b>2021</b></li></ul>
+    </div>
+    <div>
+      <h3>Historia y curiosidades <span class="rot">Para contar</span></h3>
+      <ul class="cur"><li><span>Arjona y Gaby Moreno son guatemaltecos.</span></li><li><span>Segundo sencillo del álbum «Independiente».</span></li><li><span>Es una conversación: dos personas cuentan su versión de la misma separación.</span></li><li><span>Cada uno tiene su propia lectura de lo que salió mal.</span></li><li><span>El videoclip se grabó en Guatemala: lago de Atitlán, Antigua Guatemala y Tikal.</span></li><li><span>En 2012 tuvo dos nominaciones al Latin Grammy: Canción del Año y Grabación del Año.</span></li><li><span>En 2021 volvieron a cantarla juntos en «Hecho a la Antigua».</span></li><li><span>Una de las más elegidas para cantar a dúo en karaokes.</span></li></ul>
+    </div>
+    <div>
+      <div class="aire"><span class="rot r">Presentación para decir al aire</span><p>Si alguna vez discutieron con una pareja sobre quién tuvo la culpa de la separación, esta canción les va a resultar bastante familiar. Dos personas, dos versiones de la misma historia y una relación que llegó a su fin.</p></div>
+      <h3 style="margin-top:4mm">Preguntas para la mesa <span class="rot">Los tres</span></h3>
+      <ol class="preg"><li><span>¿En una separación siempre hay un culpable?</span></li><li><span>¿Quién suele terminar las relaciones?</span></li><li><span>¿Alguna vez te responsabilizaron por una separación injustamente?</span></li><li><span>¿Se puede terminar una relación estando todavía enamorado?</span></li><li><span>¿Con quién cantarías este tema?</span></li><li><span>¿Alguna vez le dedicaste esta canción a alguien?</span></li></ol>
+      <div class="trv"><span class="rot">Trivia 3 · respuesta en rojo</span><b>¿De qué país son Ricardo Arjona y Gaby Moreno?</b><div><i>A. Guatemala</i> · B. México · C. Colombia</div></div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>06 / 11</span></div>
+</section>
+<!-- 7 · FICHA 03 -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Ficha 03 · <em>Información musical</em></span></div>
+  <div class="tc-cab"><div class="nro">03</div><div><h2>Conmigo te gustó</h2><div class="art">Grupo Trinidad · Leo Mattioli</div></div><div class="chips"><span class="r">1997</span><span class="">Argentina</span><span class="">Cumbia santafesina</span><span class="">29 años</span></div></div>
+  <div class="tres3">
+    <div>
+      <h3>Ficha técnica <span class="rot">Producción</span></h3>
+      <table class="ft"><tr><td>Intérprete</td><td>Grupo Trinidad, con Leo Mattioli</td></tr><tr><td>Cantante</td><td>Leonardo Guillermo Mattioli</td></tr><tr><td>Publicación</td><td>1997</td></tr><tr><td>Álbum</td><td>Más románticos que nunca</td></tr><tr><td>Género</td><td>Cumbia santafesina romántica</td></tr><tr><td>País</td><td>Argentina</td></tr><tr><td>Antigüedad</td><td>29 años</td></tr><tr><td>Autoría</td><td><span style="color:var(--rojo)">Pendiente de confirmar por producción</span></td></tr></table>
+      <h3 style="margin-top:4mm">Versiones <span class="rot">Destacadas</span></h3>
+      <ul class="vers"><li><span>Grupo Trinidad con Leo Mattioli</span><b>1997</b></li><li><span>Leo Mattioli, en vivo</span><b>—</b></li><li><span>Nico Mattioli y La Repandilla</span><b>2024</b></li></ul>
+    </div>
+    <div>
+      <h3>Historia y curiosidades <span class="rot">Para contar</span></h3>
+      <ul class="cur"><li><span>Es de la etapa de Leo como cantante de Grupo Trinidad, antes de su carrera solista.</span></li><li><span>Le decían «El León Santafesino».</span></li><li><span>Uno de los grandes referentes de la cumbia romántica argentina.</span></li><li><span>Sus canciones hablaban sin vueltas de pasión, deseo, infidelidades y amores prohibidos.</span></li><li><span>Leo Mattioli murió el 7 de agosto de 2011, a los 38 años.</span></li><li><span>En 2024 su hijo, Nico Mattioli, grabó una nueva versión con La Repandilla.</span></li><li><span>Sigue sonando en fiestas, reuniones y karaokes.</span></li></ul>
+    </div>
+    <div>
+      <div class="aire"><span class="rot r">Presentación para decir al aire</span><p>Nos vamos a Santa Fe, a 1997, cuando Leo Mattioli todavía cantaba con Trinidad. Una canción que habla de esos encuentros que dejan huella. Casi tres décadas después, su propio hijo sigue haciendo bailar a la gente con este clásico.</p></div>
+      <h3 style="margin-top:4mm">Preguntas para la mesa <span class="rot">Los tres</span></h3>
+      <ol class="preg"><li><span>¿Se puede estar enamorado de una persona y sentir deseo por otra?</span></li><li><span>¿Hay personas que son imposibles de olvidar?</span></li><li><span>¿Qué pesa más en una relación: el amor o la química?</span></li><li><span>¿Perdonarías una infidelidad?</span></li><li><span>¿Alguna vez tuviste un amor prohibido?</span></li><li><span>¿Quién más creció escuchando a Leo Mattioli?</span></li><li><span>¿Cuál es la mejor canción del León Santafesino?</span></li></ol>
+      <div class="trv"><span class="rot">Trivia 4 · respuesta en rojo</span><b>¿En qué grupo cantaba Leo Mattioli antes de ser solista?</b><div>A. Amar Azul · <i>B. Grupo Trinidad</i> · C. Ráfaga</div></div>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>07 / 11</span></div>
+</section>
+<!-- 8 · FICHA 04 -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Ficha 04 · <em>Información musical</em></span></div>
+  <div class="tc-cab"><div class="nro">04</div><div><h2>Nada es para siempre</h2><div class="art">Fabiana Cantilo</div></div><div class="chips"><span class="r">1995</span><span class="">Argentina</span><span class="">Rock nacional · balada</span><span class="">31 años</span></div></div>
+  <div class="tres3">
+    <div>
+      <h3>Ficha técnica <span class="rot">Producción</span></h3>
+      <table class="ft"><tr><td>Intérprete</td><td>Fabiana Cantilo</td></tr><tr><td>Lanzamiento</td><td>1995</td></tr><tr><td>Álbum</td><td>Sol en Cinco</td></tr><tr><td>Autor</td><td>Fito Páez</td></tr><tr><td>Producción</td><td>Pedro Aznar</td></tr><tr><td>Género</td><td>Rock nacional / balada</td></tr><tr><td>País</td><td>Argentina</td></tr><tr><td>Antigüedad</td><td>31 años</td></tr></table>
+      <h3 style="margin-top:4mm">Versiones <span class="rot">Destacadas</span></h3>
+      <ul class="vers"><li><span>Fabiana Cantilo</span><b>1995</b></li><li><span>Forever Radio Edit</span><b>1997</b></li><li><span>Con Hilda Lizarazu y Daniela Herrero</span><b>2005</b></li><li><span>Con Fito Páez, en vivo</span><b>—</b></li></ul>
+    </div>
+    <div>
+      <h3>Historia y curiosidades <span class="rot">Para contar</span></h3>
+      <ul class="cur"><li><span>La escribió Fito Páez, que también fue pareja de Fabiana Cantilo.</span></li><li><span>Fabiana es una de las voces femeninas más importantes del rock argentino.</span></li><li><span>Habla del paso del tiempo, los cambios, las pérdidas y la necesidad de seguir.</span></li><li><span>En 2005 la volvió a grabar con Hilda Lizarazu y Daniela Herrero: tres generaciones del rock nacional.</span></li><li><span>También existe una versión dance.</span></li><li><span>Fabiana y Fito la cantaron juntos en vivo.</span></li></ul>
+    </div>
+    <div>
+      <div class="aire"><span class="rot r">Presentación para decir al aire</span><p>Una canción escrita por Fito Páez e interpretada por Fabiana Cantilo. Un clásico del rock nacional que nos recuerda que la vida cambia, las relaciones cambian y que muchas veces hay que aprender a soltar.</p></div>
+      <h3 style="margin-top:4mm">Preguntas para la mesa <span class="rot">Los tres</span></h3>
+      <ol class="preg"><li><span>¿Creen en el amor para toda la vida?</span></li><li><span>¿Existe algo que realmente sea para siempre?</span></li><li><span>¿Qué les costó más soltar en la vida?</span></li><li><span>¿Se puede volver a empezar después de muchos años de pareja?</span></li><li><span>¿Se puede ser amigo de un ex?</span></li><li><span>¿Qué canción del rock nacional les trae inmediatamente un recuerdo?</span></li></ol>
+      
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>08 / 11</span></div>
+</section>
+<!-- 9 · FICHA 05 -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Ficha 05 · <em>Información musical</em></span></div>
+  <div class="tc-cab"><div class="nro">05</div><div><h2>Cómo te voy a olvidar</h2><div class="art">Los Ángeles Azules</div></div><div class="chips"><span class="r">1996</span><span class="">México</span><span class="">Cumbia sonidera</span><span class="">30 años · el cierre</span></div></div>
+  <div class="tres3">
+    <div>
+      <h3>Ficha técnica <span class="rot">Producción</span></h3>
+      <table class="ft"><tr><td>Intérprete</td><td>Los Ángeles Azules</td></tr><tr><td>Lanzamiento</td><td>1996</td></tr><tr><td>Álbum</td><td>Inolvidables</td></tr><tr><td>Autor</td><td>Jorge Mejía Avante</td></tr><tr><td>Voz original</td><td>Carlos Becies</td></tr><tr><td>Género</td><td>Cumbia sonidera mexicana</td></tr><tr><td>País</td><td>México</td></tr><tr><td>Antigüedad</td><td>30 años: los cumple en 2026</td></tr></table>
+      <h3 style="margin-top:4mm">Versiones <span class="rot">Destacadas</span></h3>
+      <ul class="vers"><li><span>Los Ángeles Azules</span><b>1996</b></li><li><span>Con Kinky</span><b>2013</b></li><li><span>Con Vicentico, «De Buenos Aires para el mundo»</span><b>2020</b></li></ul>
+    </div>
+    <div>
+      <h3>Historia y curiosidades <span class="rot">Para contar</span></h3>
+      <ul class="cur"><li><span>Los Ángeles Azules nacieron en Iztapalapa, Ciudad de México.</span></li><li><span>La banda es de la familia Mejía Avante.</span></li><li><span>Es de desamor, pero se volvió un clásico de fiestas, cumpleaños y casamientos.</span></li><li><span>En 2013 grabaron una nueva versión con el grupo mexicano Kinky.</span></li><li><span>En 2020, con Vicentico, cantante de Los Fabulosos Cadillacs: cumbia mexicana y rock argentino.</span></li><li><span>Con colaboraciones de todos los géneros llegaron a nuevas generaciones.</span></li></ul>
+    </div>
+    <div>
+      <div class="aire"><span class="rot r">Presentación para decir al aire</span><p>Hay canciones que tienen una letra tristísima, pero que apenas empiezan a sonar hacen bailar a todo el mundo. Este clásico mexicano cumple 30 años en 2026 y sigue funcionando en cualquier fiesta. Ideal para cerrar una noche diciendo: una más y nos vamos.</p></div>
+      <h3 style="margin-top:4mm">Preguntas para la mesa <span class="rot">Los tres</span></h3>
+      <ol class="preg"><li><span>¿El tiempo realmente ayuda a olvidar a alguien?</span></li><li><span>¿Cuánto tiempo tardaron en superar a un ex?</span></li><li><span>¿Hay personas que nunca se olvidan?</span></li><li><span>¿Qué canción les recuerda a alguien en particular?</span></li><li><span>¿Borran las fotos de sus ex o las conservan?</span></li><li><span>¿Se puede olvidar un amor con otro amor?</span></li><li><span>¿A quién le dedicarían este tema? No hace falta dar nombres.</span></li></ol>
+      
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>09 / 11</span></div>
+</section>
+
+<!-- 10 · RESUMEN -->
+<section class="hoja">
+  <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Resumen · <em>para los conductores</em></span></div>
+  <div class="dos" style="margin-top:6mm;grid-template-columns:1.05fr 1fr;gap:11mm">
+    <div>
+      <h3>Resumen rápido <span class="rot">Orden del programa</span></h3>
+      <table class="res">
+        <tr><th></th><th>Canción</th><th>Intérprete</th><th>Año</th><th>País</th><th>Años</th></tr>
+        <tr><td>01</td><td><b>No me arrepiento de este amor</b></td><td>Gilda</td><td>1994</td><td>Argentina</td><td>32</td></tr>
+        <tr><td>02</td><td><b>Fuiste tú</b></td><td>Arjona y Gaby Moreno</td><td>2012*</td><td>Guatemala</td><td>14</td></tr>
+        <tr><td>03</td><td><b>Conmigo te gustó</b></td><td>Grupo Trinidad · Leo Mattioli</td><td>1997</td><td>Argentina</td><td>29</td></tr>
+        <tr><td>04</td><td><b>Nada es para siempre</b></td><td>Fabiana Cantilo</td><td>1995</td><td>Argentina</td><td>31</td></tr>
+        <tr><td>05</td><td><b>Cómo te voy a olvidar</b></td><td>Los Ángeles Azules</td><td>1996</td><td>México</td><td>30</td></tr>
+      </table>
+      <p class="rot" style="margin-top:2mm">* Como sencillo. El álbum «Independiente» es de 2011.</p>
+      <h3 style="margin-top:5mm">Trivia para jugar entre los tres <span class="rot">Sin chat en el piloto</span></h3>
+      <div class="trivias">
+        <div class="trv"><span class="rot">Trivia 1 · respuesta en rojo</span><b>¿Qué banda de rock argentino versionó «No me arrepiento de este amor» en 1998?</b><div>A. Los Piojos · B. Soda Stereo · <i>C. Attaque 77</i></div></div>
+        <div class="trv"><span class="rot">Trivia 2 · respuesta en rojo</span><b>¿Qué profesión tenía Gilda antes de dedicarse a la música?</b><div>A. Enfermera · <i>B. Maestra jardinera</i> · C. Abogada</div></div>
+        <div class="trv"><span class="rot">Trivia 3 · respuesta en rojo</span><b>¿De qué país son Ricardo Arjona y Gaby Moreno?</b><div><i>A. Guatemala</i> · B. México · C. Colombia</div></div>
+        <div class="trv"><span class="rot">Trivia 4 · respuesta en rojo</span><b>¿En qué grupo cantaba Leo Mattioli antes de ser solista?</b><div>A. Amar Azul · <i>B. Grupo Trinidad</i> · C. Ráfaga</div></div>
+      </div>
+    </div>
+    <div>
+      <h3>Datos curiosos <span class="rot">Para tirar en cualquier momento</span></h3>
+      <ul class="datos2">
+        <li><span>Cuatro de las cinco son de los 90 (tomando la versión de Fabiana Cantilo).</span></li>
+        <li><span>La más antigua es «No me arrepiento de este amor»; la más reciente, «Fuiste tú».</span></li>
+        <li><span>El repertorio recorre tres países: Argentina, Guatemala y México.</span></li>
+        <li><span>Gilda y Leo Mattioli, dos referentes de la música tropical argentina que murieron jóvenes y siguen vigentes.</span></li>
+        <li><span>«No me arrepiento de este amor» le dio nombre a una película biográfica.</span></li>
+        <li><span>«Fuiste tú» tuvo dos nominaciones a los Latin Grammy.</span></li>
+        <li><span>«Conmigo te gustó» fue reversionada por el hijo de Leo Mattioli.</span></li>
+        <li><span>«Nada es para siempre», en la versión de Fabiana Cantilo, la escribió Fito Páez.</span></li>
+        <li><span>«Cómo te voy a olvidar» cumple 30 años en 2026.</span></li>
+        <li><span>Cinco estilos: cumbia argentina, cumbia santafesina, cumbia mexicana, rock nacional y pop latino.</span></li>
+        <li><span>El hilo de todas: el amor, el deseo, la separación y los recuerdos.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>10 / 11</span></div>
+</section>
+
+<!-- 11 · GRÁFICA Y CHECKLIST -->
 <section class="hoja">
   <div class="cab"><span class="logo"><img src="img/nexo-negro.png" alt="Nexo Studios"><span class="st"><i></i><b>Studios</b><i></i></span></span><span>Gráfica · <em>Checklist</em></span></div>
   <h2>Placas <span>y control</span>.</h2>
   <div class="dos">
     <div>
-      <h3>Gráfica <span class="rot">15 piezas</span></h3>
-      <table class="rec gcl" style="column-count:1">
+      <h3>Gráfica <span class="rot">Códigos del paquete gráfico</span></h3>
+      <table class="rec gcl">
         <tr><td>G1</td><td><b>Espera</b> con la rockola y cuenta regresiva</td></tr>
         <tr><td>G2</td><td><b>Intro</b> con el logo del programa</td></tr>
         <tr><td>G3</td><td><b>Zócalos</b>: Karito Bustos @karitovolpeok · Sebas Molina @sebastianmolinaokey · Fede Aguirre @fedeaguirreshow</td></tr>
-        <tr><td>G4</td><td><b>Noche de los 90 y los 2000</b>: el eje del día</td></tr>
-        <tr><td>G5</td><td><b>Recuerdo</b>: frase destacada de lo que cuentan los tres</td></tr>
-        <tr><td>G6</td><td><b>Ficha</b> (plantilla ×10): número, tema, artista y fecha de lanzamiento</td></tr>
-        <tr><td>G7</td><td><b>“¿A qué te recuerda esta canción, esta melodía o esta frase?”</b></td></tr>
-        <tr><td>G8</td><td><b>“¿Qué estabas haciendo cuando escuchaste esta canción?”</b></td></tr>
-        <tr><td>G9</td><td><b>Sorteo de estilo</b> para “Mientes”: balada, bolero o cumbia</td></tr>
-        <tr><td>G10</td><td><b>Sorteo de voz</b>: ¿quién canta “El amor de mi vida”?</td></tr>
-        <tr><td>G11</td><td><b>¿Adivinás cuál es?</b> para los duetos</td></tr>
-        <tr><td>G12</td><td><b>Efeméride</b> (plantilla ×9): año, disco y certificación; 8 s antes de cada ficha</td></tr>
-        <tr><td>G13</td><td><b>Dedicatoria</b>: de quién y para quién</td></tr>
+        <tr><td>G4</td><td><b>Eje del día</b>: “Cinco canciones, tres países”</td></tr>
+        <tr><td>G5</td><td><b>Dato curioso</b> (plantilla editable)</td></tr>
+        <tr><td>G6</td><td><b>Ficha ×5</b>: número, tema e intérprete</td></tr>
+        <tr><td>G7</td><td><b>Pregunta para la mesa</b> (plantilla editable)</td></tr>
+        <tr><td>G8</td><td><b>“¿Qué canción del rock nacional les trae un recuerdo?”</b></td></tr>
+        <tr><td>G12</td><td><b>Efeméride ×5</b>: año, álbum y antigüedad de cada tema</td></tr>
         <tr><td>G14</td><td><b>Mosca</b> permanente del programa</td></tr>
         <tr><td>G15</td><td><b>Placa final</b>: Nexo, créditos y redes de los tres</td></tr>
+        <tr><td>G16</td><td><b>Trivia ×4</b>: pregunta con tres opciones y respuesta marcada <span class="rot r">Nueva</span></td></tr>
       </table>
+      <p class="rot" style="margin-top:2mm">G9, G10, G11 y G13 (sorteos, adivinanza y dedicatoria) no se usan en este piloto.</p>
     </div>
     <div>
       <h3>Antes de salir <span class="rot">Checklist</span></h3>
       <ul class="chk">
         <li><span><b>Presets PTZ</b> grabados y probados: C1 P1–P2, C2 P1–P2, C3 P1–P4.</span></li>
-        <li><span><b>Piano confirmado</b>: digital por DI o acústico con 2 micrófonos.</span></li>
+        <li><span><b>Piano confirmado:</b> digital por DI o acústico con 2 micrófonos.</span></li>
         <li><span><b>In-ears</b> para los tres y talkback funcionando.</span></li>
-        <li><span><b>Las placas de ficha y de efeméride</b> cargadas y con los datos confirmados.</span></li>
-        <li><span><b>Stream Deck</b> mapeado: cámaras, placas, looks y PB.</span></li>
+        <li><span><b>Placas de ficha, efeméride y trivia</b> cargadas con los 5 temas.</span></li>
+        <li><span><b>Fichas de canción impresas</b> para los tres (págs. 5 a 9).</span></li>
+        <li><span><b>Autoría de «Conmigo te gustó»</b> confirmada por producción.</span></li>
         <li><span><b>Grabación ISO</b> de las 4 cámaras y del programa.</span></li>
-        <li><span><b>Sobres del sorteo</b> armados: tres estilos y tres voces.</span></li>
       </ul>
       <div class="reglas">
         <h3>Reglas para el control</h3>
         <div><b>01</b><span>No se habla de política, tampoco en las anécdotas.</span></div>
-        <div><b>02</b><span>Piloto grabado: sin chat ni WhatsApp. Todo pasa en el set.</span></div>
-        <div><b>03</b><span>Marcar el TC de inicio de cada ficha: cada una es un clip de 1:30.</span></div>
+        <div><b>02</b><span>Piloto grabado: sin chat ni WhatsApp. Las preguntas y la trivia se juegan entre los tres.</span></div>
+        <div><b>03</b><span>Marcar el TC de inicio de cada canción: cada una es un clip de 1:30.</span></div>
       </div>
     </div>
   </div>
-  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>05 / 05</span></div>
+  <div class="folio"><span><b>Una más y nos vamos</b> · Guion técnico</span><span>11 / 11</span></div>
 </section>
 
 </body>
