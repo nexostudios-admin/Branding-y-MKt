@@ -74,13 +74,17 @@ Fuentes: prensa de 2025 y el Drive de Julián Barreiro (carpetas `ANDREA_RINCON_
 - **Clips ya editados (al 17/11):** 15 aprobados (EP68 solitario/labio/duelo, EP69 superficial/verano/doloroso, EP70 blanco/bullying/machín/espaldas, y los de Andrea: cárcel, maternidad, drogas, abuela, internación) + 3 esperando el disco D: (cachetadas, dibujito, poema) + lote de 24 (EP50–67). En el Drive siguen las versiones viejas hasta el OK de Julián.
 - **Reglas de edición de Julián:** gancho adelante, siempre una reacción o respuesta de Andrea, la idea cierra, palabras enteras medidas, sin silencios largos, vertical "opción 3", música a −18/−22 dB, nunca se borra.
 
+## Marca del programa (al aire)
+
+Tomada de fotogramas del EP68 y el EP70 en el Drive: fondo de pantallas LED celeste cielo con nubes (#58b4e3 → #3a93cf), sillones rojos (#d7263d), nombre del invitado en bordó (#a3123f) con tipografía geométrica pesada (usamos Montserrat 900), zócalo celeste (#b6d7e8) con filetes blancos y texto negro en Arial Bold ("Invitado de hoy: …"). Está en `pilotos/con-todo-respeto/ctr-marca.css`, que se carga en los dos PDFs. Reemplaza al negro + rojo de las versiones anteriores. **Falta el logo oficial en archivo**: el wordmark de los PDFs está reconstruido.
+
 ## Plan de 60 días rehecho (dic. 2026)
 
 `pilotos/con-todo-respeto/ctr-biblia-y-plan-movil.html` (cuerpo en `biblia-cuerpo.html`, se arma con `build-biblia.py`) → `CTR_biblia_y_plan_60_dias_celular.pdf`. Dos carriles: el archivo de la T2 alimenta la fábrica de Shorts y los largos desde el día 1; la temporada 2027 se prepara (día 11), se rueda (día 25), lanza la campaña (día 39 = E−21) y **estrena el día 60**. Seis compilados temáticos posibles con el archivo actual. Mismas metas de suscriptores.
 
 ## Campaña de lanzamiento, temporada 2027 (borrador v4, dic. 2026)
 
-En `pilotos/con-todo-respeto/` (HTML para celular + PDF, diseño cinematográfico con páginas fijas: el PDF se genera con `pilotos/render-paginado.js`; capturas de referencia en `referencias/`). Temporada 2027 **solo en YouTube** (Kick quedó afuera en la v3; IG y TikTok son vidriera con link al canal), con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
+En `pilotos/con-todo-respeto/` (HTML para celular + PDF, diseño cinematográfico con la marca del programa al aire y páginas fijas: el PDF se genera con `pilotos/render-paginado.js`; capturas de referencia en `referencias/`). Temporada 2027 **solo en YouTube** (Kick quedó afuera en la v3; IG y TikTok son vidriera con link al canal), con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
 
 - **Referencias de estilo:** Pocket Films (@pocket_films, Talo Silveyra y Diego Cipolla: cortos de ficción de un minuto, de género, con cámara de cine) y Rocco Romano (actor y director creativo, ficción para redes).
 - **Formato:** 6 micro películas de 50–60 s, cada una de un género, con Andrea actuando. El anuncio llega en el giro final. El hilo es el bip de censura, que en cada pieza falla.

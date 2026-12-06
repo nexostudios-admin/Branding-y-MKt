@@ -1,0 +1,117 @@
+/* Marca del programa al aire (El Nueve, T2): cielo de las pantallas LED, sillones rojos,
+   nombres en bordó con tipografía geométrica pesada, zócalo celeste con bordes blancos.
+   Colores medidos sobre fotogramas del EP68 y el EP70. Se carga después del estilo base. */
+@import url(fonts/montserrat.css);
+:root {
+  --cielo: #58b4e3; --cielo2: #3a93cf; --cielo3: #2a78b4; --zocalo: #b6d7e8;
+  --bordo: #a3123f; --rojo: #d7263d; --rojo2: #e03347;
+  --bg: #eef7fc; --bg2: #ffffff; --bg3: #d3e8f4; --line: #bcdbeb;
+  --ink: #0f2230; --mut: #4d6878; --dim: #8db4c8;
+  --tit: "Montserrat", "Arial Black", sans-serif;
+  --nube: radial-gradient(38% 9% at 22% 18%, rgba(255,255,255,.55), transparent 70%),
+          radial-gradient(30% 7% at 74% 30%, rgba(255,255,255,.45), transparent 70%),
+          radial-gradient(45% 10% at 40% 62%, rgba(255,255,255,.35), transparent 70%),
+          radial-gradient(34% 8% at 82% 80%, rgba(255,255,255,.4), transparent 70%);
+}
+html, body { background: #cfe6f3; color: var(--ink); }
+
+/* Página */
+.page { background: linear-gradient(180deg, #f6fbfe 0%, #e6f3fa 100%); }
+.page::before { opacity: .18; mix-blend-mode: multiply; }
+.page::after { background:
+      linear-gradient(var(--dim),var(--dim)) 3.2mm 3.2mm / 5mm .3mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) 3.2mm 3.2mm / .3mm 5mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) right 3.2mm top 3.2mm / 5mm .3mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) right 3.2mm top 3.2mm / .3mm 5mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) 3.2mm bottom 3.2mm / 5mm .3mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) 3.2mm bottom 3.2mm / .3mm 5mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) right 3.2mm bottom 3.2mm / 5mm .3mm no-repeat,
+      linear-gradient(var(--dim),var(--dim)) right 3.2mm bottom 3.2mm / .3mm 5mm no-repeat; }
+.hd .rec { color: var(--ink); }
+.ft .tc { color: var(--rojo); }
+
+/* Tipografía */
+h2 { font-weight: 900; font-size: 19pt; letter-spacing: -.01em; color: var(--ink); }
+h2 span { color: var(--bordo); }
+.kick { color: var(--rojo); }
+.lead { color: #2b4453; }
+.lead b { color: var(--ink); }
+
+/* Zócalo del programa: barra celeste con filetes blancos, texto negro pesado */
+.zoc { background: var(--zocalo); border-top: 2px solid #fff; border-bottom: 2px solid #fff; box-shadow: 0 0 0 1px rgba(15,34,48,.08); padding: 1.6mm 3mm; font-family: Arial, "Liberation Sans", sans-serif; font-weight: 700; color: #111; line-height: 1.1; text-align: center; }
+.zoc small { display: block; font-size: 7.2pt; }
+.zoc b { display: block; font-size: 10pt; }
+
+/* Bloques */
+.ficha b { color: var(--ink); }
+.nota { background: linear-gradient(90deg, rgba(215,38,61,.10), rgba(255,255,255,.6)); color: #1d3443; }
+.ref, .actua { background: #fff; border-color: var(--line); }
+.ref p, .actua ul, .ref ul { color: #2b4453; }
+.claim { background: var(--nube), linear-gradient(180deg, var(--cielo), var(--cielo2)); border: 0; border-top: 2px solid #fff; border-bottom: 2px solid #fff; }
+.claim .q { color: #fff; } .claim .q span { color: var(--bordo); }
+.claim .s { color: #e6f4fc; }
+.minuto .bar div { background: var(--bg3); }
+.minuto .bar div:nth-child(4) { background: var(--cielo2); }
+.minuto .lab .t, .hz .i, .cd .d, .fase .h span, .shot .tc { color: var(--rojo); }
+.regla span, .set span, .fase ul, ul.std, .fr .d, .shot p { color: #2b4453; }
+ul.std b { color: var(--ink); }
+.placa { background: var(--nube), linear-gradient(180deg, var(--cielo), var(--cielo2)); border: 2px solid #fff; }
+.placa .a { color: var(--bordo); font-weight: 900; }
+.placa .b { color: #fff; } .placa .c { color: #e6f4fc; }
+.placa .wave i { background: #fff; }
+.cap { color: var(--mut); }
+.strip { background: var(--cielo3); border-color: #fff; }
+.strip::before, .strip::after { background: repeating-linear-gradient(180deg, transparent 0 1.6mm, #fff 1.6mm 3.6mm, transparent 3.6mm 5mm); background-size: 2.4mm 5mm; background-repeat: repeat-y; background-position: center; }
+.fr { background: #fff; border-bottom-color: var(--line); }
+.fr .t { color: var(--ink); font-weight: 900; font-size: 11.5pt; }
+.fr .n { -webkit-text-stroke-color: var(--rojo); }
+.set .l { color: var(--rojo); font-weight: 900; }
+.shot .sb { border-left-color: var(--line); }
+.shot .pl { color: var(--ink); }
+.dlg .who { color: var(--mut); }
+.dlg .say { color: var(--ink); } .dlg .say em { color: var(--mut); }
+.sfx { color: #5b7686; }
+.cut { color: var(--ink); }
+.cd .d { font-weight: 900; font-size: 12pt; }
+.cd span, .hz em { color: var(--mut); }
+.chk .c { border-bottom-color: var(--line); }
+.fase .h b { font-weight: 900; font-size: 10.5pt; }
+.fin .a { color: var(--bordo); font-weight: 900; }
+.regla .i, .title .num { font-weight: 900; }
+
+/* Portada y cierre: el cielo de las pantallas del estudio */
+.cover .glow { background: var(--nube), radial-gradient(70% 40% at 50% 46%, rgba(255,255,255,.28), transparent 70%), linear-gradient(180deg, var(--cielo) 0%, var(--cielo2) 62%, var(--cielo3) 100%); }
+.cover .bars.t { background: transparent; }
+.cover .bars.b { background: var(--zocalo); border-top: 2px solid #fff; height: 14mm; box-shadow: 0 -2px 0 rgba(255,255,255,.6); }
+.cover .top { color: #fff; }
+.cover .pres { color: #eaf6fd; }
+.cover .who { margin: 8mm auto 0; width: 80%; background: var(--zocalo); border-top: 2px solid #fff; border-bottom: 2px solid #fff; padding: 1.6mm 2mm; font-family: Arial, "Liberation Sans", sans-serif; font-weight: 700; letter-spacing: 0; text-transform: none; color: #111; font-size: 9pt; }
+.cover .logo { font-weight: 900; letter-spacing: -.02em; }
+.cover .logo .a { color: var(--bordo); font-size: 40pt; }
+.cover .logo .b { color: #fff; -webkit-text-stroke: 0; font-size: 40pt; }
+.cover .t27 { color: #fff; }
+.cover .t27::before, .cover .t27::after { background: #fff; }
+.cover .sin { background: var(--rojo); box-shadow: 0 2px 0 rgba(15,34,48,.25); font-weight: 900; font-size: 17pt; }
+.cover .who b { color: #111; font-family: Arial, "Liberation Sans", sans-serif; font-weight: 700; letter-spacing: 0; font-size: 13pt; margin-top: .3mm; }
+.cover .billing { color: #e1f1fa; transform: none; }
+.cover .billing b { color: #fff; }
+.cover .yt { color: #fff; }
+.cover .tcb { color: #1d3443; font-family: Arial, sans-serif; font-weight: 700; letter-spacing: .04em; }
+.cover .ea { color: var(--bordo); font-weight: 900; }
+.cover .eb { color: #fff; -webkit-text-stroke: 0; font-weight: 900; }
+
+/* Placas de título de cada película: cielo + nombre en bordó, como el nombre del invitado en el LED */
+.title .bg { background: var(--nube), linear-gradient(180deg, var(--cielo) 0%, var(--cielo2) 70%, var(--cielo3) 100%); }
+.title .bg { background-blend-mode: normal; }
+.title .num { -webkit-text-stroke: 1.2px rgba(255,255,255,.85); }
+.title .nm { color: var(--bordo); font-weight: 900; font-size: 32pt; letter-spacing: -.02em; }
+.title .slug { color: #fff; }
+.title .frame { background: rgba(255,255,255,.92); border: 2px solid #fff; }
+.title .frame::before { background: var(--rojo); color: #fff; padding: .3mm 1.5mm; }
+.title .frame p { color: var(--ink); }
+.title .log { color: #fff; }
+.title .actua { background: rgba(255,255,255,.94); }
+.title .meta { border-top-color: rgba(255,255,255,.55); }
+.title .meta div { border-bottom-color: rgba(255,255,255,.3); color: #fff; }
+.title .meta span { color: #dff1fb; }
+.title .tcx { color: #dff1fb; } .title .tcx b { color: #fff; }
