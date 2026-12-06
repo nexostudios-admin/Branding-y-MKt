@@ -65,14 +65,14 @@ Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edi
 
 ## El programa real (investigación dic. 2026)
 
-Fuentes: prensa de 2025 y el Drive de Julián Barreiro (carpetas `ANDREA_RINCON_CON_TODO_RESPETO`, solo lectura): transcripciones EP50–EP70, documentos MOMENTOS, BRIEF_ARMADO, LOTE_EP50_67.csv, PENDIENTE_17-11 y PLAN_CORRECCION_12-11. Todo resumido en `pilotos/con-todo-respeto/CTR_biblia_y_plan_60_dias_celular.pdf`.
+Fuentes: prensa de 2025 y el Drive de Nexo, compartido al mail de Nexo Admin (carpetas `ANDREA_RINCON_CON_TODO_RESPETO`, solo lectura): transcripciones EP50–EP70, documentos MOMENTOS, BRIEF_ARMADO, LOTE_EP50_67.csv, PENDIENTE_17-11 y PLAN_CORRECCION_12-11. Todo resumido en `pilotos/con-todo-respeto/CTR_biblia_y_plan_60_dias_celular.pdf`.
 
 - **Origen:** un corto sobre bullying que Andrea hizo con su terapeuta, Gloria Luna. Debut en El Nueve el domingo 4/5/2025, 21 h. Andrea también produce y convoca a los invitados.
 - **Formato:** un invitado por noche (casi siempre actor) que cuenta lo que nunca contó; terapeutas en la mesa (2025: Gloria Luna y Paula Zuccherino; T2: Paula, Ale Álvarez, Patita Liberado, Nati Silva, Pablo Gianni, Dr. Horacio). Andrea cuenta lo suyo (internaciones, maternidad, drogas, bullying). En el EP50 arranca la sección "El peso de la palabra". Sponsors vistos: Día, Banco de Joyas, Green Armor, Ciudad, Fundación CIPAS.
 - **T1 (2025):** Vicuña, Arana; anunciados Casella, Pauls, Lopilato, Tapari, Darío Z. Sin crudos en el Drive.
 - **T2 (2026, EP50–EP70):** Betiana Blum, Flor Torrente, Edith Hermida, Pablo Echarri, Gerardo Romano, Pepe Cibrián, Carlos Belloso, Boy Olmi, Gabriel Corrado, Bernardo Stamateas, Alejandro Awada, Julia Calvo, Guillermo Coppola, Luis Machín, Juan Leyrado, Gustavo Garzón, Miguel Ángel Solá, Arnaldo André (EP68), Jimena (EP69, probablemente Cyrulnik: confirmar) y Mirta Busnelli (EP70). Falta la transcripción del EP55.
-- **Clips ya editados (al 17/11):** 15 aprobados (EP68 solitario/labio/duelo, EP69 superficial/verano/doloroso, EP70 blanco/bullying/machín/espaldas, y los de Andrea: cárcel, maternidad, drogas, abuela, internación) + 3 esperando el disco D: (cachetadas, dibujito, poema) + lote de 24 (EP50–67). En el Drive siguen las versiones viejas hasta el OK de Julián.
-- **Reglas de edición de Julián:** gancho adelante, siempre una reacción o respuesta de Andrea, la idea cierra, palabras enteras medidas, sin silencios largos, vertical "opción 3", música a −18/−22 dB, nunca se borra.
+- **Clips ya editados (al 17/11):** 15 aprobados (EP68 solitario/labio/duelo, EP69 superficial/verano/doloroso, EP70 blanco/bullying/machín/espaldas, y los de Andrea: cárcel, maternidad, drogas, abuela, internación) + 3 esperando el disco D: (cachetadas, dibujito, poema) + lote de 24 (EP50–67). En el Drive siguen las versiones viejas hasta el OK de edición.
+- **Reglas de edición del programa:** gancho adelante, siempre una reacción o respuesta de Andrea, la idea cierra, palabras enteras medidas, sin silencios largos, vertical "opción 3", música a −18/−22 dB, nunca se borra.
 
 ## Marca del programa (al aire)
 
