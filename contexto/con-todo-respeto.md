@@ -63,7 +63,22 @@ Media kit (2–4 págs.) · caso de crecimiento · deck "Con Todo Respeto · Edi
 - Las tasas de conversión, CTR y retención son referencias de mercado, no datos del canal.
 - Nombrar responsable del piloto y del paquete comercial; definir presupuesto total antes del arranque.
 
-## Campaña de lanzamiento, temporada 2027 (borrador v3, dic. 2026)
+## El programa real (investigación dic. 2026)
+
+Fuentes: prensa de 2025 y el Drive de Julián Barreiro (carpetas `ANDREA_RINCON_CON_TODO_RESPETO`, solo lectura): transcripciones EP50–EP70, documentos MOMENTOS, BRIEF_ARMADO, LOTE_EP50_67.csv, PENDIENTE_17-11 y PLAN_CORRECCION_12-11. Todo resumido en `pilotos/con-todo-respeto/CTR_biblia_y_plan_60_dias_celular.pdf`.
+
+- **Origen:** un corto sobre bullying que Andrea hizo con su terapeuta, Gloria Luna. Debut en El Nueve el domingo 4/5/2025, 21 h. Andrea también produce y convoca a los invitados.
+- **Formato:** un invitado por noche (casi siempre actor) que cuenta lo que nunca contó; terapeutas en la mesa (2025: Gloria Luna y Paula Zuccherino; T2: Paula, Ale Álvarez, Patita Liberado, Nati Silva, Pablo Gianni, Dr. Horacio). Andrea cuenta lo suyo (internaciones, maternidad, drogas, bullying). En el EP50 arranca la sección "El peso de la palabra". Sponsors vistos: Día, Banco de Joyas, Green Armor, Ciudad, Fundación CIPAS.
+- **T1 (2025):** Vicuña, Arana; anunciados Casella, Pauls, Lopilato, Tapari, Darío Z. Sin crudos en el Drive.
+- **T2 (2026, EP50–EP70):** Betiana Blum, Flor Torrente, Edith Hermida, Pablo Echarri, Gerardo Romano, Pepe Cibrián, Carlos Belloso, Boy Olmi, Gabriel Corrado, Bernardo Stamateas, Alejandro Awada, Julia Calvo, Guillermo Coppola, Luis Machín, Juan Leyrado, Gustavo Garzón, Miguel Ángel Solá, Arnaldo André (EP68), Jimena (EP69, probablemente Cyrulnik: confirmar) y Mirta Busnelli (EP70). Falta la transcripción del EP55.
+- **Clips ya editados (al 17/11):** 15 aprobados (EP68 solitario/labio/duelo, EP69 superficial/verano/doloroso, EP70 blanco/bullying/machín/espaldas, y los de Andrea: cárcel, maternidad, drogas, abuela, internación) + 3 esperando el disco D: (cachetadas, dibujito, poema) + lote de 24 (EP50–67). En el Drive siguen las versiones viejas hasta el OK de Julián.
+- **Reglas de edición de Julián:** gancho adelante, siempre una reacción o respuesta de Andrea, la idea cierra, palabras enteras medidas, sin silencios largos, vertical "opción 3", música a −18/−22 dB, nunca se borra.
+
+## Plan de 60 días rehecho (dic. 2026)
+
+`pilotos/con-todo-respeto/ctr-biblia-y-plan-movil.html` (cuerpo en `biblia-cuerpo.html`, se arma con `build-biblia.py`) → `CTR_biblia_y_plan_60_dias_celular.pdf`. Dos carriles: el archivo de la T2 alimenta la fábrica de Shorts y los largos desde el día 1; la temporada 2027 se prepara (día 11), se rueda (día 25), lanza la campaña (día 39 = E−21) y **estrena el día 60**. Seis compilados temáticos posibles con el archivo actual. Mismas metas de suscriptores.
+
+## Campaña de lanzamiento, temporada 2027 (borrador v4, dic. 2026)
 
 En `pilotos/con-todo-respeto/` (HTML para celular + PDF, diseño cinematográfico con páginas fijas: el PDF se genera con `pilotos/render-paginado.js`; capturas de referencia en `referencias/`). Temporada 2027 **solo en YouTube** (Kick quedó afuera en la v3; IG y TikTok son vidriera con link al canal), con Andrea entrevistando a streamers, youtubers y creadores. Claim: "La tele cortaba. Acá no hay corte."
 
@@ -71,4 +86,5 @@ En `pilotos/con-todo-respeto/` (HTML para celular + PDF, diseño cinematográfic
 - **Formato:** 6 micro películas de 50–60 s, cada una de un género, con Andrea actuando. El anuncio llega en el giro final. El hilo es el bip de censura, que en cada pieza falla.
 - **Piezas:** 01 Al aire (terror) · 02 Crudo (misterio) · 03 Notificaciones (thriller) · 04 Interrogatorio (noir) · 05 Espejo (drama) · 06 Detrás (plano secuencia por los decorados, Andrea como ella misma).
 - **Rodaje:** 1 jornada larga en Nexo, 4 sets (tele, entrevistas, camarín, archivo). Hace falta cámara de cine: las PTZ no sirven para esto.
-- **Pendiente:** fecha de estreno, lectura con Andrea, si dirige Pocket Films y si la silueta de la 04 es un doble o un creador real.
+- **v4:** guiones anclados en el programa real: sección "De dónde venimos"; la 02 usa momentos reales de la T2 cortados por el bip (necesita derechos de Canal 9, con plan B); la 03 y la 06 traen la pregunta por la salud mental de los creadores.
+- **Pendiente:** fecha de estreno (= día 60 del plan), lectura con Andrea, si dirige Pocket Films y si la silueta de la 04 es un doble o un creador real.
