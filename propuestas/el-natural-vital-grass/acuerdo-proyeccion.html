@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vital Grass · Acuerdo y proyección</title>
+<style>
+  /* Acuerdo y proyección El Natural Vital Grass × Nexo (dic. 2026). Mismo sistema que la devolución industrial.
+     Concepto: diseño industrial, la propuesta como una pieza tecnológica que se arma por módulos.
+     Hojas que alternan negro y blanco, tipografía Geist + Geist Mono, verde Vital Grass
+     y el logo de Nexo Social Media con la X en verde. */
+  @font-face { font-family: 'Geist'; font-weight: 400; src: url(fonts/geist-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 500; src: url(fonts/geist-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 600; src: url(fonts/geist-600.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 700; src: url(fonts/geist-700.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 800; src: url(fonts/geist-800.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 400; src: url(fonts/geist-mono-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 500; src: url(fonts/geist-mono-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 600; src: url(fonts/geist-mono-600.woff2) format('woff2'); }
+  @page { size: 1080px 1920px; margin: 0; }
+  :root {
+    --sans: "Geist", "Inter", system-ui, sans-serif; --mono: "Geist Mono", "JetBrains Mono", monospace;
+    --vg: #2f9e43; --vg-claro: #5fcf6b; --vg-osc: #0f3d1c;
+  }
+  .negra { --bg: #0a0b0d; --panel: #121418; --panel2: #171a1f; --linea: #2b2f36; --tx: #f2f3f5; --tx2: #c4c8cf; --mut: #7e848e;
+           --acento: #5fcf6b; --g1: rgba(255,255,255,.045); --g2: rgba(255,255,255,.075); --brillo: rgba(95,207,107,.16);
+           --metal: linear-gradient(135deg, #5d6168, #c9ccd1 22%, #3e4248 45%, #aeb2b8 70%, #4c5056); --tor: #25282d; }
+  .blanca { --bg: #f3f4f1; --panel: #ffffff; --panel2: #fbfcfa; --linea: #d8dbd5; --tx: #0b0d0c; --tx2: #3a3f3b; --mut: #7a8079;
+            --acento: #1f8a36; --g1: rgba(0,0,0,.045); --g2: rgba(0,0,0,.08); --brillo: rgba(47,158,67,.14);
+            --metal: linear-gradient(135deg, #b9bdc3, #f4f5f7 22%, #9a9ea5 45%, #e6e8eb 70%, #a7abb1); --tor: #6d7178; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #0a0b0d; font-family: var(--sans); }
+
+  /* Hoja: grilla de plano + marcas de corte */
+  .hoja { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; padding: 190px 72px 0; color: var(--tx);
+          background:
+            radial-gradient(800px 600px at 85% 8%, var(--brillo), transparent 60%),
+            linear-gradient(var(--g1) 1px, transparent 1px) 0 0 / 40px 40px,
+            linear-gradient(90deg, var(--g1) 1px, transparent 1px) 0 0 / 40px 40px,
+            linear-gradient(var(--g2) 1px, transparent 1px) 0 0 / 200px 200px,
+            linear-gradient(90deg, var(--g2) 1px, transparent 1px) 0 0 / 200px 200px,
+            var(--bg); }
+  .hoja:last-child { break-after: auto; }
+  .corte { position: absolute; width: 34px; height: 34px; border-color: var(--vg); border-style: solid; border-width: 0; }
+  .corte.a { left: 26px; top: 26px; border-left-width: 3px; border-top-width: 3px; }
+  .corte.b { right: 26px; top: 26px; border-right-width: 3px; border-top-width: 3px; }
+  .corte.c { left: 26px; bottom: 26px; border-left-width: 3px; border-bottom-width: 3px; }
+  .corte.d { right: 26px; bottom: 26px; border-right-width: 3px; border-bottom-width: 3px; }
+
+  /* Cabecera tipo rótulo de plano */
+  .rotulo { position: absolute; left: 72px; right: 72px; top: 64px; display: grid; grid-template-columns: auto 1fr auto auto; border: 1.5px solid var(--linea); background: var(--panel); }
+  .rotulo > div { padding: 12px 18px; border-right: 1.5px solid var(--linea); font-family: var(--mono); font-size: 18px; color: var(--tx2); letter-spacing: .04em; display: flex; align-items: center; gap: 12px; }
+  .rotulo > div:last-child { border-right: 0; }
+  .rotulo img { width: 46px; height: 46px; margin: -6px 0; }
+  .rotulo b { color: var(--tx); font-weight: 600; }
+  .rotulo .r { color: var(--acento); font-weight: 600; }
+
+  /* Tipografía */
+  .eti { font-family: var(--mono); font-weight: 500; font-size: 21px; letter-spacing: .18em; text-transform: uppercase; color: var(--acento); display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+  .eti::before { content: ""; width: 46px; height: 4px; background: var(--vg); }
+  .eti i { font-style: normal; font-weight: 400; letter-spacing: .06em; color: var(--mut); }
+  h1 { font-family: var(--sans); font-weight: 700; font-size: 88px; line-height: 1; letter-spacing: -.035em; margin: 0 0 28px; }
+  h1 em { font-style: normal; color: var(--acento); }
+  .lead { font-size: 30px; line-height: 1.45; color: var(--tx2); margin: 0 0 34px; max-width: 900px; }
+  .mono { font-family: var(--mono); }
+
+  /* Pieza metálica con tornillos */
+  .pieza { position: relative; background: linear-gradient(180deg, var(--panel2), var(--panel)); padding: 26px 30px; border: 2px solid; border-image: var(--metal) 1; }
+  .blanca .pieza { box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+  .tornillo { position: absolute; width: 16px; height: 16px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f0f1f3, #8d9198 60%, #3d4046); box-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .tornillo::after { content: ""; position: absolute; left: 3px; right: 3px; top: 7px; height: 2px; background: var(--tor); transform: rotate(45deg); }
+  .t1 { left: 10px; top: 10px; } .t2 { right: 10px; top: 10px; } .t3 { left: 10px; bottom: 10px; } .t4 { right: 10px; bottom: 10px; }
+
+  .led { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 17px; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); }
+  .led::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--vg-claro); box-shadow: 0 0 10px var(--vg-claro); }
+
+  .peligro { position: absolute; left: 0; right: 0; height: 22px; background: repeating-linear-gradient(-45deg, var(--vg) 0 22px, var(--bg) 22px 44px); }
+
+  .pie { position: absolute; left: 72px; right: 72px; bottom: 60px; display: flex; justify-content: space-between; align-items: center;
+         font-family: var(--mono); font-size: 18px; color: var(--mut); letter-spacing: .04em; border-top: 1.5px solid var(--linea); padding-top: 16px; }
+  .pie b { color: var(--tx); font-weight: 600; }
+
+  /* ——— Hoja 1 · Portada ——— */
+  .plano { position: relative; height: 760px; margin: 0 -72px 30px; }
+  .plano img { position: absolute; left: 50%; top: 40px; width: 600px; transform: translateX(-50%); filter: drop-shadow(0 30px 60px rgba(0,0,0,.8)) drop-shadow(0 0 40px rgba(95,207,107,.22)); }
+  .plano svg { position: absolute; inset: 0; }
+  .portada h1 { font-size: 104px; margin-bottom: 20px; }
+  .sub-portada { font-weight: 500; font-size: 30px; letter-spacing: -.01em; color: var(--tx2); margin-bottom: 36px; }
+  .ficha { display: grid; grid-template-columns: 1fr 1fr; border: 1.5px solid var(--linea); background: var(--panel); }
+  .ficha div { padding: 16px 20px; border-right: 1.5px solid var(--linea); border-bottom: 1.5px solid var(--linea); }
+  .ficha div:nth-child(2n) { border-right: 0; }
+  .ficha div:nth-last-child(-n+2) { border-bottom: 0; }
+  .ficha small { display: block; font-family: var(--mono); font-size: 15px; letter-spacing: .12em; color: var(--mut); text-transform: uppercase; margin-bottom: 6px; }
+  .ficha b { font-weight: 600; font-size: 27px; letter-spacing: -.01em; }
+
+  /* ——— Hoja 2 · Vista explotada ——— */
+  .explotada { position: relative; height: 520px; margin: 0 -20px 26px; }
+  .explotada svg { width: 100%; height: 100%; }
+  .modulo { display: grid; grid-template-columns: 120px 1fr; gap: 26px; margin-bottom: 20px; }
+  .modulo .cod { border-right: 2px dashed var(--linea); padding-right: 18px; }
+  .modulo .cod b { display: block; font-weight: 800; font-size: 58px; letter-spacing: -.04em; color: var(--acento); line-height: 1; }
+  .modulo .cod span { display: block; font-family: var(--mono); font-size: 15px; color: var(--mut); margin-top: 10px; line-height: 1.4; }
+  .modulo h2 { font-weight: 700; font-size: 36px; letter-spacing: -.025em; margin: 0 0 4px; }
+  .modulo .spec { display: flex; gap: 20px; align-items: center; font-family: var(--mono); font-size: 18px; color: var(--tx2); margin-bottom: 12px; }
+  .modulo .spec b { color: var(--tx); font-family: var(--sans); font-weight: 700; font-size: 30px; letter-spacing: -.02em; }
+  .modulo ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
+  .modulo li { position: relative; padding-left: 22px; font-size: 21px; line-height: 1.32; color: var(--tx2); margin-bottom: 7px; break-inside: avoid; }
+  .modulo li::before { content: ""; position: absolute; left: 0; top: 10px; width: 10px; height: 2px; background: var(--vg); }
+
+  /* ——— Hoja 3 · Expansiones ——— */
+  .grupo-t { font-family: var(--mono); font-size: 17px; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); margin: 6px 0 12px; display: flex; align-items: center; gap: 14px; }
+  .grupo-t::after { content: ""; flex: 1; height: 1.5px; background: var(--linea); }
+  .exps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+  .exp { padding: 22px 24px 20px; }
+  .exp .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .exp .code { font-family: var(--mono); font-size: 16px; color: var(--acento); letter-spacing: .08em; padding: 3px 10px; border: 1.5px solid var(--vg); }
+  .exp .pin { display: flex; gap: 5px; } .exp .pin i { width: 7px; height: 14px; background: #3a3e45; border-radius: 1px; }
+  .exp b { font-weight: 600; font-size: 28px; line-height: 1.12; letter-spacing: -.02em; display: block; margin-bottom: 6px; }
+  .exp span { font-size: 20px; line-height: 1.38; color: var(--tx2); }
+  .exp.nueva { background: linear-gradient(160deg, #10301a, #0a1a0f); border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; box-shadow: 0 0 30px rgba(95,207,107,.15); }
+  .exp.nueva .code { background: var(--vg); color: #fff; border-color: var(--vg); }
+  .by { font-family: var(--mono); font-size: 19px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); margin: -10px 0 26px; }
+  .by b { color: var(--tx); font-weight: 600; }
+  .aviso { font-family: var(--mono); font-size: 16px; line-height: 1.55; color: var(--mut); border-left: 3px solid var(--vg); padding-left: 14px; }
+
+  /* ——— Hoja 4 · Puesta en marcha ——— */
+  .vision { font-weight: 500; font-size: 44px; line-height: 1.2; letter-spacing: -.025em; margin: 0 0 32px; }
+  .vision em { font-style: normal; color: var(--acento); }
+  .medidor { display: grid; grid-template-columns: 330px 1fr; gap: 30px; align-items: center; margin-bottom: 34px; padding: 26px 30px; }
+  .medidor p { margin: 0; font-size: 25px; line-height: 1.45; color: var(--tx2); }
+  .medidor p b { display: block; font-weight: 700; font-size: 32px; letter-spacing: -.02em; color: var(--tx); margin-bottom: 10px; line-height: 1.15; }
+  .arranque { display: flex; align-items: center; gap: 26px; padding: 30px 30px; margin-bottom: 40px; background: linear-gradient(90deg, #0f3d1c, #0a2412); border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; color: #fff; }
+  .arranque .boton { flex: none; width: 96px; height: 96px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #9af5a5, #2f9e43 55%, #0d3a19); box-shadow: 0 0 0 6px #1a1c20, 0 0 0 9px #8d9198, 0 0 34px rgba(95,207,107,.6);
+                      display: grid; place-items: center; font-family: var(--mono); font-weight: 600; font-size: 18px; color: #fff; letter-spacing: .08em; }
+  .arranque b { font-weight: 700; font-size: 38px; letter-spacing: -.025em; display: block; margin-bottom: 6px; }
+  .arranque span { font-size: 23px; color: #d5ecd8; line-height: 1.4; }
+  .aprob { border: 1.5px solid var(--linea); background: var(--panel); margin-top: 10px; }
+  .aprob .h { display: grid; grid-template-columns: 1.1fr 1.3fr .8fr; font-family: var(--mono); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); border-bottom: 1.5px solid var(--linea); }
+  .aprob .f { display: grid; grid-template-columns: 1.1fr 1.3fr .8fr; border-bottom: 1.5px solid var(--linea); }
+  .aprob .f:last-child { border-bottom: 0; }
+  .aprob .h > div, .aprob .f > div { padding: 24px 18px; border-right: 1.5px solid var(--linea); }
+  .aprob .h > div:last-child, .aprob .f > div:last-child { border-right: 0; }
+  .aprob .f b { font-weight: 600; font-size: 28px; letter-spacing: -.015em; }
+  .aprob .f span { font-size: 20px; color: var(--tx2); line-height: 1.3; display: block; }
+  .aprob .firma { border-bottom: 1.5px dashed var(--mut); height: 44px; }
+
+  /* ——— Acuerdo y proyección ——— */
+  .flujo { display: grid; gap: 14px; margin: 10px 0 30px; }
+  .paso { display: grid; grid-template-columns: 90px 1fr; gap: 24px; align-items: center; padding: 22px 28px; }
+  .paso .nro { font-weight: 800; font-size: 56px; letter-spacing: -.04em; color: var(--acento); line-height: 1; }
+  .paso b { display: block; font-weight: 700; font-size: 34px; letter-spacing: -.02em; margin-bottom: 4px; }
+  .paso span { font-size: 23px; line-height: 1.4; color: var(--tx2); }
+  .paso.clave { border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; }
+  .tabla { width: 100%; border-collapse: collapse; background: var(--panel); border: 1.5px solid var(--linea); margin-bottom: 26px; }
+  .tabla th { font-family: var(--mono); font-weight: 500; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); text-align: left; padding: 14px 16px; border-bottom: 1.5px solid var(--linea); }
+  .tabla td { font-size: 21px; line-height: 1.35; color: var(--tx2); padding: 14px 16px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  .tabla tr:last-child td { border-bottom: 0; }
+  .tabla td b { color: var(--tx); font-weight: 600; }
+  .tabla td.n { text-align: right; font-family: var(--mono); font-size: 20px; color: var(--tx); white-space: nowrap; }
+  .tabla tr.dest td { background: rgba(47,158,67,.10); }
+  .tabla tr.dest td:first-child { box-shadow: inset 4px 0 0 var(--vg); }
+  .rol { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .rol .pieza { padding: 22px 28px; }
+  .rol .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+  .rol .cab b { font-weight: 700; font-size: 32px; letter-spacing: -.02em; }
+  .rol .cab span { font-family: var(--mono); font-size: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); }
+  .rol p { margin: 0 0 8px; font-size: 21px; line-height: 1.4; color: var(--tx2); }
+  .rol .cobra { font-family: var(--mono); font-size: 17px; color: var(--tx); border-top: 1px dashed var(--linea); padding-top: 10px; margin-top: 6px; }
+  .rol .cobra em { font-style: normal; color: var(--acento); }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
+  .kpi { padding: 20px 22px; }
+  .kpi small { display: block; font-family: var(--mono); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); margin-bottom: 6px; }
+  .kpi b { font-weight: 700; font-size: 46px; letter-spacing: -.035em; display: block; line-height: 1.05; }
+  .kpi span { font-size: 18px; color: var(--tx2); }
+  .kpi.on b { color: var(--acento); }
+  .grafico { padding: 18px 20px 10px; margin-bottom: 22px; }
+  .nota { font-family: var(--mono); font-size: 16px; line-height: 1.55; color: var(--mut); border-left: 3px solid var(--vg); padding-left: 14px; margin: 0 0 18px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .reparto { display: flex; height: 56px; margin: 8px 0 12px; border: 1.5px solid var(--linea); }
+  .reparto div { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 17px; color: #fff; }
+</style>
+</head>
+<body>
+<section class="hoja negra portada">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>DOC <b>VG-2612-P</b> · Acuerdo y proyección</div><div>REV <span class="r">A</span></div><div>HOJA <b>01/07</b></div></div>
+
+  <div class="plano" style="height:640px">
+    <svg viewBox="0 0 1080 640" fill="none"><g stroke="#3a3f47" stroke-width="1.5" stroke-dasharray="6 8"><line x1="540" y1="0" x2="540" y2="620"/><line x1="160" y1="300" x2="920" y2="300"/></g>
+    <circle cx="540" cy="300" r="290" stroke="#2f343b" stroke-width="1.5" stroke-dasharray="3 9"/>
+    <g stroke="#5fcf6b" stroke-width="2"><line x1="290" y1="600" x2="790" y2="600"/><line x1="290" y1="588" x2="290" y2="612"/><line x1="790" y1="588" x2="790" y2="612"/></g>
+    <text x="540" y="632" text-anchor="middle" font-family="Geist Mono" font-size="17" fill="#9aa0a9">ACUERDO · 12 MESES · 3 ESCENARIOS</text></svg>
+    <img src="img/nexo-sm-verde.png" alt="Nexo Social Media" style="width:520px; top:40px">
+  </div>
+  <div class="eti">Acuerdo y proyección <i>/ explicación</i></div>
+  <h1>El Natural <em>Vital Grass</em> × Nexo</h1>
+  <div class="sub-portada">Quién hace qué, cuánto cobra cada uno y qué puede generar la inversión.</div>
+  <div class="kpis">
+    <div class="kpi pieza"><small>Inversión año 1 · base</small><b>$25,1 M</b><span>fees, pauta y sampling</span></div>
+    <div class="kpi pieza on"><small>Facturación año 1 · base</small><b>$57,6 M</b><span>ventas atribuibles</span></div>
+    <div class="kpi pieza"><small>Leads año 1 · base</small><b>6.487</b><span>778 clientes nuevos</span></div>
+  </div>
+  <div class="peligro" style="bottom:140px"></div>
+  <div class="pie"><span>NEXO SOCIAL MEDIA · <b>Ingeniería de marca</b></span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja blanca">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>MODELO · <b>El shot como puerta de entrada</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>02/07</b></div></div>
+
+  <div class="eti">Modelo de negocio</div>
+  <h1>El shot es lo esencial. <em>Todo lo demás lo multiplica.</em></h1>
+  <p class="lead">Ofrecemos el shot en cantidad y en muchos lugares para que la gente lo pruebe y compruebe que le hace bien. Cada prueba deja un contacto que la comunidad, el foro y el contenido convierten en cliente.</p>
+  <div class="flujo">
+    <div class="paso pieza clave"><div class="nro">01</div><div><b>Probar</b><span>Sampling de shots en coffee raves, eventos holísticos, ferias, locales de Tostado y comunidades de bienestar.</span></div></div>
+    <div class="paso pieza"><div class="nro">02</div><div><b>Conectar</b><span>QR al WhatsApp y al foro de El Natural by Vital Grass. Pauta en Meta e influencers suman más contactos.</span></div></div>
+    <div class="paso pieza"><div class="nro">03</div><div><b>Comprar</b><span>Primera compra con el código de la comunidad: así cada venta queda atribuida.</span></div></div>
+    <div class="paso pieza"><div class="nro">04</div><div><b>Quedarse</b><span>Suscripción mensual, kits para cultivar en casa y recompra, sostenidos por la red informativa.</span></div></div>
+    <div class="paso pieza"><div class="nro">05</div><div><b>Recomendar</b><span>Contenido de clientes (UGC), reto influencer y referidos que vuelven a empezar el ciclo.</span></div></div>
+  </div>
+  <div class="pie"><span>Leads curados: gente que probó, compró y vuelve.</span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja negra">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>ROLES · <b>Quién hace qué y qué cobra</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>03/07</b></div></div>
+
+  <div class="eti">Roles del acuerdo</div>
+  <h1>Cada parte, <em>su pieza</em></h1>
+  <div class="rol">
+    <div class="pieza"><i class="tornillo t2"></i><div class="cab"><b>El Natural Vital Grass</b><span>Producto · inversión</span></div>
+      <p>Producto y shots para sampling, lista de precios, pedidos, logística y envíos. Aprueba el calendario y paga fees y pauta.</p>
+      <div class="cobra">Recibe <em>el 100% de las ventas</em>, menos la comisión del 10% sobre las atribuibles.</div></div>
+    <div class="pieza"><i class="tornillo t2"></i><div class="cab"><b>Nexo Social Media</b><span>Micaela Liporacci</span></div>
+      <p>Puesta a punto, gestión diaria, comunidad, ventas al WhatsApp, Meta Ads, influencers y reporte mensual.</p>
+      <div class="cobra">Fees <em>$150.000</em> único + <em>$500.000/mes</em> · <em>4%</em> de las ventas atribuibles</div></div>
+    <div class="pieza"><i class="tornillo t2"></i><div class="cab"><b>Producción Integral Nexo</b><span>Benjamín Ortega</span></div>
+      <p>Branding y manual, estrategia y contenido (5 reels + 2 diseños por semana), web, foro y red informativa.</p>
+      <div class="cobra">Fees <em>$400.000</em> único + <em>$900.000/mes</em> · <em>3%</em> de las ventas atribuibles</div></div>
+    <div class="pieza"><i class="tornillo t2"></i><div class="cab"><b>Nexo Studios y Nexo Produce</b><span>Federico Aguirre</span></div>
+      <p>Dirección del acuerdo, alianzas, coffee raves, eventos holísticos, activaciones, crowdfunding y tokenización.</p>
+      <div class="cobra"><em>3%</em> de las ventas atribuibles · <em>50%</em> del resultado neto de eventos · fees de éxito</div></div>
+    <div class="pieza"><i class="tornillo t2"></i><div class="cab"><b>Tostado</b><span>Franquicia</span></div>
+      <p>Productos para el canje y locales como sede de activaciones.</p>
+      <div class="cobra">Recibe <em>visibilidad</em> en contenido y eventos y <em>tráfico</em> a sus locales.</div></div>
+  </div>
+  <div class="pie"><span>Comisión: 10% de las ventas, repartida 4 / 3 / 3.</span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja blanca">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>PAGOS · <b>Fees, plazos y comisión</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>04/07</b></div></div>
+
+  <div class="eti">Honorarios y plazos</div>
+  <h1>70% efectivo, <em>30% canje</em></h1>
+  <p class="lead">Cada etapa arranca con su anticipo. El saldo se paga a 45 días, o hasta 90 días si el anticipo sube al 50%. El canje es en productos Vital Grass y Tostado.</p>
+  <table class="tabla">
+    <tr><th>Concepto</th><th style="text-align:right">Monto</th><th style="text-align:right">Al inicio</th><th style="text-align:right">A 45 días</th><th style="text-align:right">Canje</th></tr>
+    <tr><td><b>Etapa 1</b><br>Branding y optimización · único</td><td class="n">$550.000</td><td class="n">$220.000</td><td class="n">$180.000</td><td class="n">$150.000</td></tr>
+    <tr><td><b>Etapa 2</b><br>Estrategia y contenido · mes</td><td class="n">$900.000</td><td class="n">$315.000</td><td class="n">$315.000</td><td class="n">$270.000</td></tr>
+    <tr class="dest"><td><b>Etapas 2 + 3</b><br>Gestión total y Meta · mes</td><td class="n">$1.400.000</td><td class="n">$490.000</td><td class="n">$490.000</td><td class="n">$420.000</td></tr>
+  </table>
+  <div class="grupo-t">Comisión por ventas · 10%</div>
+  <div class="reparto"><div style="width:40%;background:#1f8a36">Social Media 4%</div><div style="width:30%;background:#2f9e43">Producción 3%</div><div style="width:30%;background:#13501f">Studios / Produce 3%</div></div>
+  <p class="nota">Sobre la facturación atribuible, neta de IVA y envíos: códigos de Nexo, links y WhatsApp de Instagram, web, foro, eventos y activaciones. Se liquida a mes vencido con el reporte y se paga dentro de los 15 días.</p>
+  <div class="grupo-t">Reglas</div>
+    <table class="tabla">
+    <tr><td><b>Anticipo</b></td><td>Entre 30% y 50% al arrancar cada etapa. Base: 40%.</td></tr>
+    <tr><td><b>Canje</b></td><td>A precio de lista, no acumulable más de 2 meses.</td></tr>
+    <tr><td><b>Sampling y rodajes</b></td><td>Producto aportado por Vital Grass, fuera del canje.</td></tr>
+    <tr><td><b>Pauta en Meta</b></td><td>La paga Vital Grass directo a Meta, fuera de los fees.</td></tr>
+  </table>
+  <div class="pie"><span>La pauta no está incluida en los fees.</span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja negra">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>MONETIZACIÓN · <b>Verticales y reparto</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>05/07</b></div></div>
+
+  <div class="eti">Monetizaciones</div>
+  <h1>Cada vertical <em>vende el shot</em> y suma su propio ingreso</h1>
+  <p class="lead">Las ventas de producto llevan siempre la comisión del 10%. Lo que genera cada vertical (entradas, sponsors, fondos) se reparte así:</p>
+  <div class="exps">
+    <div class="exp pieza"><div class="top"><span class="code">EXP-01</span></div><b>Coffee rave</b><span>Entradas, sponsors y barra. Resultado neto <b style="display:inline;font-size:20px;color:var(--acento)">50 / 50</b> Nexo Produce y Vital Grass.</span></div>
+    <div class="exp pieza"><div class="top"><span class="code">EXP-02</span></div><b>Eventos holísticos</b><span>Delta de Tigre u otros. Facilitadores como costo. Resultado neto <b style="display:inline;font-size:20px;color:var(--acento)">50 / 50</b>.</span></div>
+    <div class="exp pieza"><div class="top"><span class="code">EXP-03 · 04</span></div><b>Activaciones y comunidades</b><span>Fee de producción por activación, presupuestado aparte. Ventas con 10%.</span></div>
+    <div class="exp pieza"><div class="top"><span class="code">EXP-05</span></div><b>Reto influencer</b><span>Creadores pagados con producto o fee aprobado. Código propio por creador, ventas con 10%.</span></div>
+    <div class="exp pieza"><div class="top"><span class="code">EXP-06</span></div><b>Web, foro y red</b><span>Desarrollo aparte (referencia $350.000). Venta online y suscripciones con 10%.</span></div>
+    <div class="exp pieza nueva"><div class="top"><span class="code">EXP-07</span></div><b>Crowdfunding</b><span>Fondos para Vital Grass. Fee de éxito de Nexo: <b style="display:inline;font-size:20px;color:var(--vg-claro)">7%</b> de lo recaudado (rango 5–8%).</span></div>
+  </div>
+  <div class="exps" style="grid-template-columns:1fr">
+    <div class="exp pieza nueva"><div class="top"><span class="code">EXP-08</span></div><b>Tokenización de marca y productos</b><span>Fee de diseño aparte más <b style="display:inline;font-size:20px;color:var(--vg-claro)">5%</b> de lo recaudado. Solo con asesoría legal y dentro de la normativa de la CNV.</span></div>
+  </div>
+  <p class="aviso">Los porcentajes son una propuesta base y se confirman proyecto por proyecto.</p>
+  <div class="pie"><span>Las ventas de producto llevan siempre la comisión del 10%.</span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja blanca">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>PROYECCIÓN · <b>12 meses, 3 escenarios</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>06/07</b></div></div>
+
+  <div class="eti">Proyección estimada</div>
+  <h1>La facturación <em>cubre la inversión desde el mes 3</em></h1>
+  <p class="lead" style="margin-bottom:22px">Escenario base: $25,1 M invertidos en 12 meses generan 6.487 leads, 778 clientes y $57,6 M de facturación atribuible.</p>
+  <div class="grafico pieza"><svg viewBox="0 0 1000 480" width="100%" font-family="Geist Mono" font-size="15"><line x1="110" x2="800" y1="430.0" y2="430.0" stroke="#d8dbd5"/><text x="98" y="435.0" text-anchor="end" fill="#7a8079">$0 M</text><line x1="110" x2="800" y1="355.0" y2="355.0" stroke="#d8dbd5"/><text x="98" y="360.0" text-anchor="end" fill="#7a8079">$5 M</text><line x1="110" x2="800" y1="280.0" y2="280.0" stroke="#d8dbd5"/><text x="98" y="285.0" text-anchor="end" fill="#7a8079">$10 M</text><line x1="110" x2="800" y1="205.0" y2="205.0" stroke="#d8dbd5"/><text x="98" y="210.0" text-anchor="end" fill="#7a8079">$15 M</text><line x1="110" x2="800" y1="130.0" y2="130.0" stroke="#d8dbd5"/><text x="98" y="135.0" text-anchor="end" fill="#7a8079">$20 M</text><line x1="110" x2="800" y1="55.0" y2="55.0" stroke="#d8dbd5"/><text x="98" y="60.0" text-anchor="end" fill="#7a8079">$25 M</text><text x="110.0" y="458" text-anchor="middle" fill="#7a8079">1</text><text x="172.7" y="458" text-anchor="middle" fill="#7a8079">2</text><text x="235.5" y="458" text-anchor="middle" fill="#7a8079">3</text><text x="298.2" y="458" text-anchor="middle" fill="#7a8079">4</text><text x="360.9" y="458" text-anchor="middle" fill="#7a8079">5</text><text x="423.6" y="458" text-anchor="middle" fill="#7a8079">6</text><text x="486.4" y="458" text-anchor="middle" fill="#7a8079">7</text><text x="549.1" y="458" text-anchor="middle" fill="#7a8079">8</text><text x="611.8" y="458" text-anchor="middle" fill="#7a8079">9</text><text x="674.5" y="458" text-anchor="middle" fill="#7a8079">10</text><text x="737.3" y="458" text-anchor="middle" fill="#7a8079">11</text><text x="800.0" y="458" text-anchor="middle" fill="#7a8079">12</text><text x="455.0" y="480" text-anchor="middle" fill="#7a8079">MES DESDE EL INICIO</text><path d="M110.0 421.8 L172.7 416.5 L235.5 394.6 L298.2 394.6 L360.9 394.6 L423.6 394.6 L486.4 394.6 L549.1 394.6 L611.8 394.6 L674.5 394.6 L737.3 394.6 L800.0 394.6" fill="none" stroke="#7a8079" stroke-width="2" stroke-dasharray="7 6"/><path d="M110.0 430.0 L172.7 428.1 L235.5 417.8 L298.2 414.2 L360.9 410.8 L423.6 407.4 L486.4 404.2 L549.1 401.0 L611.8 397.8 L674.5 394.7 L737.3 391.7 L800.0 388.6" fill="none" stroke="#a9c9ae" stroke-width="2.5"/><circle cx="110.0" cy="430.0" r="3" fill="#a9c9ae"/><circle cx="172.7" cy="428.1" r="3" fill="#a9c9ae"/><circle cx="235.5" cy="417.8" r="3" fill="#a9c9ae"/><circle cx="298.2" cy="414.2" r="3" fill="#a9c9ae"/><circle cx="360.9" cy="410.8" r="3" fill="#a9c9ae"/><circle cx="423.6" cy="407.4" r="3" fill="#a9c9ae"/><circle cx="486.4" cy="404.2" r="3" fill="#a9c9ae"/><circle cx="549.1" cy="401.0" r="3" fill="#a9c9ae"/><circle cx="611.8" cy="397.8" r="3" fill="#a9c9ae"/><circle cx="674.5" cy="394.7" r="3" fill="#a9c9ae"/><circle cx="737.3" cy="391.7" r="3" fill="#a9c9ae"/><circle cx="800.0" cy="388.6" r="3" fill="#a9c9ae"/><path d="M110.0 430.0 L172.7 421.5 L235.5 335.9 L298.2 303.0 L360.9 270.9 L423.6 239.5 L486.4 208.7 L549.1 178.5 L611.8 148.8 L674.5 119.6 L737.3 90.8 L800.0 62.4" fill="none" stroke="#7fc78a" stroke-width="2.5"/><circle cx="110.0" cy="430.0" r="3" fill="#7fc78a"/><circle cx="172.7" cy="421.5" r="3" fill="#7fc78a"/><circle cx="235.5" cy="335.9" r="3" fill="#7fc78a"/><circle cx="298.2" cy="303.0" r="3" fill="#7fc78a"/><circle cx="360.9" cy="270.9" r="3" fill="#7fc78a"/><circle cx="423.6" cy="239.5" r="3" fill="#7fc78a"/><circle cx="486.4" cy="208.7" r="3" fill="#7fc78a"/><circle cx="549.1" cy="178.5" r="3" fill="#7fc78a"/><circle cx="611.8" cy="148.8" r="3" fill="#7fc78a"/><circle cx="674.5" cy="119.6" r="3" fill="#7fc78a"/><circle cx="737.3" cy="90.8" r="3" fill="#7fc78a"/><circle cx="800.0" cy="62.4" r="3" fill="#7fc78a"/><path d="M110.0 430.0 L172.7 425.5 L235.5 393.9 L298.2 382.2 L360.9 370.8 L423.6 359.6 L486.4 348.7 L549.1 337.9 L611.8 327.4 L674.5 316.9 L737.3 306.6 L800.0 296.4" fill="none" stroke="#1f8a36" stroke-width="5"/><circle cx="110.0" cy="430.0" r="4" fill="#1f8a36"/><circle cx="172.7" cy="425.5" r="4" fill="#1f8a36"/><circle cx="235.5" cy="393.9" r="4" fill="#1f8a36"/><circle cx="298.2" cy="382.2" r="4" fill="#1f8a36"/><circle cx="360.9" cy="370.8" r="4" fill="#1f8a36"/><circle cx="423.6" cy="359.6" r="4" fill="#1f8a36"/><circle cx="486.4" cy="348.7" r="4" fill="#1f8a36"/><circle cx="549.1" cy="337.9" r="4" fill="#1f8a36"/><circle cx="611.8" cy="327.4" r="4" fill="#1f8a36"/><circle cx="674.5" cy="316.9" r="4" fill="#1f8a36"/><circle cx="737.3" cy="306.6" r="4" fill="#1f8a36"/><circle cx="800.0" cy="296.4" r="4" fill="#1f8a36"/><text x="812" y="67.4" font-family="Geist" font-weight="500" font-size="18" fill="#3a3f3b">Optimista</text><text x="812" y="87.4" fill="#7a8079" font-size="14">$24,5 M/mes</text><text x="812" y="301.4" font-family="Geist" font-weight="700" font-size="18" fill="#1f8a36">Base</text><text x="812" y="321.4" fill="#7a8079" font-size="14">$8,9 M/mes</text><text x="812" y="393.6" font-family="Geist" font-weight="500" font-size="18" fill="#3a3f3b">Conservador</text><text x="812" y="413.6" fill="#7a8079" font-size="14">$2,8 M/mes</text><line x1="110" x2="144" y1="18" y2="18" stroke="#7a8079" stroke-width="2" stroke-dasharray="7 6"/><text x="154" y="23" fill="#3a3f3b">Inversión mensual del escenario base (fees + pauta + sampling)</text></svg></div>
+  <table class="tabla">
+    <tr><th>12 meses</th><th style="text-align:right">Inversión</th><th style="text-align:right">Leads</th><th style="text-align:right">Clientes</th><th style="text-align:right">Suscr. mes 12</th><th style="text-align:right">Facturación</th><th style="text-align:right">Comisión</th></tr>
+    <tr><td><b>Conservador</b></td><td class="n">$21,9 M</td><td class="n">3.648</td><td class="n">292</td><td class="n">34</td><td class="n">$18,2 M</td><td class="n">$1,8 M</td></tr><tr class="dest"><td><b>Base</b></td><td class="n">$25,1 M</td><td class="n">6.487</td><td class="n">778</td><td class="n">124</td><td class="n">$57,6 M</td><td class="n">$5,8 M</td></tr><tr><td><b>Optimista</b></td><td class="n">$29,9 M</td><td class="n">11.380</td><td class="n">1.821</td><td class="n">371</td><td class="n">$156,7 M</td><td class="n">$15,7 M</td></tr>
+  </table>
+  <p class="nota">Cada $100.000 en Meta ≈ 33 / 45 / 62 leads. La facturación no es ganancia: falta restar producto, logística e impuestos.</p>
+  <div class="pie"><span>Estimaciones de Nexo, a validar con datos reales.</span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+<section class="hoja negra">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>SUPUESTOS · <b>Medición y firmas</b></div><div>REV <span class="r">A</span></div><div>HOJA <b>07/07</b></div></div>
+
+  <div class="eti">Supuestos y medición</div>
+  <h1>Supuestos claros, <em>revisión a 90 días</em></h1>
+  <table class="tabla">
+    <tr><th>Supuesto</th><th style="text-align:right">Cons.</th><th style="text-align:right">Base</th><th style="text-align:right">Opt.</th></tr>
+    <tr><td>Pauta Meta por mes (desde mes 3)</td><td class="n">$400k</td><td class="n">$600k</td><td class="n">$900k</td></tr>
+    <tr><td>Costo por lead pago</td><td class="n">$3.000</td><td class="n">$2.200</td><td class="n">$1.600</td></tr>
+    <tr><td>Leads orgánicos mes 2 · crecimiento</td><td class="n">40 · +25</td><td class="n">60 · +40</td><td class="n">80 · +60</td></tr>
+    <tr><td>Shots de sampling por mes</td><td class="n">200</td><td class="n">300</td><td class="n">450</td></tr>
+    <tr><td>Contacto después de probar</td><td class="n">25%</td><td class="n">30%</td><td class="n">35%</td></tr>
+    <tr><td>Lead → primera compra</td><td class="n">8%</td><td class="n">12%</td><td class="n">16%</td></tr>
+    <tr><td>Compradores que se suscriben</td><td class="n">20%</td><td class="n">25%</td><td class="n">30%</td></tr>
+    <tr><td>Bajas mensuales de suscriptores</td><td class="n">15%</td><td class="n">12%</td><td class="n">10%</td></tr>
+  </table>
+  <p class="nota">Primera compra $30.000, suscripción $48.000/mes y shot de sampling $1.200: valores provisorios, se reemplazan por la lista real de Vital Grass. A los 90 días se revisan comisión y fee con datos reales. Acuerdo por 12 meses, rescindible con 30 días de aviso.</p>
+  <div class="aprob">
+    <div class="h"><div>Responsable</div><div>Área</div><div>Firma</div></div>
+    <div class="f"><div><b>Federico Aguirre</b></div><div><span>Director de Nexo Studios</span></div><div><div class="firma"></div></div></div>
+    <div class="f"><div><b>Micaela Liporacci</b></div><div><span>Dirección de Social Media de Nexo</span></div><div><div class="firma"></div></div></div>
+    <div class="f"><div><b>Benjamín Ortega</b></div><div><span>Producción Integral Nexo</span></div><div><div class="firma"></div></div></div>
+    <div class="f"><div><b>Vital Grass</b></div><div><span>Fundador/a</span></div><div><div class="firma"></div></div></div>
+  </div>
+  <div class="pie"><span>NEXO SOCIAL MEDIA · <b>Ingeniería de marca</b></span><span><b>NX-SM</b> · VG-2612-P</span></div>
+</section>
+</body>
+</html>
