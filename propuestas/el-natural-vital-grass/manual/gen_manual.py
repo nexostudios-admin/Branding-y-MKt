@@ -135,7 +135,7 @@ pag('La marca', '1.3', 'Logotipo El Natural',
  '''<p class="lead">Isotipo del brote, nombre en serif institucional y el concepto como bajada. Es la firma principal.</p>
  <p><b>Isotipo.</b> Un brote de trigo que nace de la semilla, abrazado por un arco: la tierra que contiene.</p>
  <p><b>Logotipo.</b> EL NATURAL en Cormorant Garamond, mayúsculas, verde bosque.</p>
- <p><b>Bajada.</b> Mayúsculas espaciadas. Se omite en tamaños chicos.</p>''',
+ <p><b>Bajada.</b> Montserrat Medium en mayúsculas espaciadas, verde bosque. Se omite en tamaños chicos.</p>''',
  '<div class="gr"><div class="tile"><img src="img/svg/el-natural_color.svg" style="max-width:78%" alt=""></div></div>', 'crudo')
 
 pag('La marca', '1.4', 'Área de seguridad y tamaños mínimos',
@@ -293,7 +293,7 @@ pag('Aplicaciones', '3.3', 'Tienda Nordelta',
  <p><b>Interior.</b> Pared de marca con isotipo, estanterías de cultivo, barra de degustación.</p>
  <p><b>Cartel.</b> Circular, beige, logo apilado, soporte de hierro.</p>
  <p class="nota">Renders de referencia. Degustación sujeta a la habilitación sanitaria del local.</p>''',
- f'''<div class="gr" style="grid-template-rows:1.6fr 1fr"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}cartel.jpg" alt=""></div>''', 'verde')
+ f'''<div class="gr" style="grid-template-rows:minmax(0,1.6fr) minmax(0,1fr)"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}cartel.jpg" alt=""></div>''', 'verde')
 
 pag('Aplicaciones', '3.4', 'Papelería',
  '''<p class="lead">Papel con textura natural, una o dos tintas. Beige de base y verde bosque para la firma.</p>
@@ -331,17 +331,19 @@ pag('Aplicaciones', '3.7', 'Identidad verbal',
  '''<p class="lead">El Natural habla de vos, con frases cortas y verbos concretos. Cada afirmación tiene un origen detrás. Nunca promete curas.</p>
  <p><b>Serena.</b> Calma editorial. <b>Transparente.</b> Dice lo que se sabe y lo que no. <b>Cercana.</b> Como quien cultiva lo que vende.</p>
  <p class="nota">Toda afirmación de salud lleva fuente y vive en el Universo Natural, nunca como claim comercial.</p>''',
- '''<div class="gr" style="grid-template-rows:1fr 1fr">
+ '''<div class="gr" style="grid-template-rows:auto auto minmax(0,1fr)">
   <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600">Decimos</p><p class="si">"Tu ritual verde de cada mañana."</p><p class="si">"Cultivado por nosotros, cosechado para vos."</p><p class="si">"Esto es lo que sabemos, y esto todavía no."</p><p class="si">"No reemplaza a tu médico."</p></div>
-  <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600">No decimos</p><p class="no">"Cura", "desintoxica", "adelgaza", "previene"</p><p class="no">Datos de salud sin fuente</p><p class="no">"Superalimento milagroso"</p><p class="no">Testimonios con promesas médicas</p></div></div>''', 'crudo')
+  <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600">No decimos</p><p class="no">"Cura", "desintoxica", "adelgaza", "previene"</p><p class="no">Datos de salud sin fuente</p><p class="no">"Superalimento milagroso"</p><p class="no">Testimonios con promesas médicas</p></div>
+  <div class="panel" style="background:var(--bosque);color:#f4efdf;display:flex;flex-direction:column;justify-content:space-between"><p class="cap" style="color:var(--brote);font-weight:600">Así suena · post de Instagram</p><p style="font:500 17pt/1.25 Cormorant,serif;color:#f4efdf;margin:0">Cosechamos el pasto de trigo a los diez días, cuando el verde está en su punto. Lo prensamos en frío y lo llevamos a tu mesa.</p><p style="font-size:8.5pt;color:#c9d8c2;margin:0">Frases cortas · un dato concreto · ninguna promesa de salud.</p></div></div>''', 'crudo')
 
 pag('Cierre', '4', 'Archivos y pendientes',
  '''<p class="lead">Todos los archivos están en la carpeta de Drive "El Natural × Vital Grass · Marca", en SVG, PDF y PNG transparente.</p>
- <p>Los vectores se reconstruyeron desde las láminas de identidad. Se reemplazan por los originales del diseñador cuando lleguen.</p>
- <ul class="lista"><li><span>Vectores originales del diseñador</span></li><li><span>Pantone de los tres verdes</span></li><li><span>Certificación orgánica, RNE y RNPA</span></li><li><span>Claims de packaging</span></li><li><span>Sesión de fotos real</span></li><li><span>Aprobación de la versión horizontal</span></li></ul>''',
+ <p>Vectores reconstruidos desde las láminas aprobadas: tintas de la paleta, bajadas en Montserrat y aros geométricos.</p>
+ <p class="cap" style="color:var(--brote);font-weight:600;margin-top:5mm">Pendientes</p>
+ <ul class="lista" style="font-size:9.5pt"><li style="padding:1.6mm 0"><span>Cotejo con los vectores originales del diseñador</span></li><li style="padding:1.6mm 0"><span>Pantone de los tres verdes</span></li><li style="padding:1.6mm 0"><span>Certificación orgánica, RNE y RNPA</span></li><li style="padding:1.6mm 0"><span>Claims de packaging</span></li><li style="padding:1.6mm 0"><span>Sesión de fotos real</span></li><li style="padding:1.6mm 0"><span>Aprobación de la versión horizontal</span></li></ul>''',
  '''<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:8mm">
-  <ul class="lista"><li><span>01 Logo El Natural · vertical y horizontal</span><span>SVG · PDF · PNG</span></li><li><span>02 Isotipo · 03 Wordmark</span><span>SVG · PDF · PNG</span></li><li><span>04 Vital Grass</span><span>SVG · PDF · PNG</span></li><li><span>05 Iconografía</span><span>SVG · PDF · PNG</span></li><li><span>06 Paleta · 07 Tipografías</span><span>PDF · PNG · CSS</span></li><li><span>08 Manual · 09 Aplicaciones</span><span>PDF · PNG</span></li></ul>
-  <div style="display:flex;justify-content:space-between;align-items:end;gap:8mm"><img src="img/svg/el-natural_beige.svg" style="width:44mm" alt="">
+  <ul class="lista"><li><span>01 Logo El Natural · vertical y horizontal</span><span>SVG · PDF · PNG</span></li><li><span>02 Isotipo · 03 Wordmark</span><span>SVG · PDF · PNG</span></li><li><span>04 Vital Grass</span><span>SVG · PDF · PNG</span></li><li><span>05 Iconografía</span><span>SVG · PDF · PNG</span></li><li><span>06 Paleta · 07 Tipografías</span><span>PDF · PNG · CSS</span></li><li><span>08 Manual · 09 Aplicaciones</span><span>PDF · PNG · JPG</span></li><li><span>10 Web · 11 Propuestas comerciales</span><span>JPG · PDF</span></li></ul>
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:8mm;padding-bottom:4mm"><img src="img/svg/el-natural_beige.svg" style="width:44mm" alt="">
   <p style="text-align:right;font-size:9.5pt;line-height:1.6;color:#c9d8c2">Dirección creativa y producción integral<br><b style="color:#fff">Fabricio Benjamín Ortega · Nexo Social Media</b><br>Dirección de Social Media · Micaela Liporacci<br>Dirección general · Federico Aguirre</p></div></div>''', 'verde')
 
 # ---------------- RENDER ----------------
@@ -359,7 +361,7 @@ def build(orient):
     half = (len(idx) + 1) // 2
     out.append(f'''<section class="pag crudo"><div class="run"><span><b>El Natural</b> · Manual de marca</span><span>Índice</span></div>
 <div class="cuerpo"><div class="texto"><h1>Índice</h1><p class="lead">Este manual reúne las reglas para que El Natural y Vital Grass se vean y suenen igual en cada pieza. Ante una duda, la regla es volver a lo esencial.</p>
-<p class="nota">Logos e íconos vectorizados desde las láminas de identidad aprobadas. Se reemplazan por los originales del diseñador cuando lleguen.</p></div>
+<p class="nota">Logos e íconos vectorizados desde las láminas aprobadas, con tintas de la paleta y bajadas tipografiadas. Ver pendientes en la página 28.</p></div>
 <div class="vis"><div class="gr" style="grid-template-columns:1fr 1fr;gap:8mm;align-content:start"><ul class="lista">{''.join(idx[:half])}</ul><ul class="lista">{''.join(idx[half:])}</ul></div></div></div>
 <div class="folio"><span>El Natural × Vital Grass</span><b>2</b></div></section>''')
     n = 3
