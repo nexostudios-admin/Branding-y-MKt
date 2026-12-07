@@ -1,0 +1,261 @@
+<title>El Natural · Home</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="El Natural cultiva pasto de trigo y elabora Vital Grass, clorofila orgánica de brotes jóvenes de trigo. Información clara, producto y comunidad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: premium botanical website for a brand launch
+   IDEA a botanical field journal: specimen plates, a growth sequence, editorial calm
+   PICTURE the growth plate "del brote a la botella" drawn in SVG, plus the product shelf in the hero
+   COLOUR beige natural ground, verde bosque ink and fields, verde hoja support, brote accent, tierra detail
+   TYPE Cormorant Garamond display (brand) + Montserrat text (brand), Allura only for the Vital Grass name
+   LAYOUT laptop: title across the top, shelf of three products under it; phone: title, shelf as a swipe row, actions */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4efdf,#0d2419);--paper:light-dark(#fbf8ee,#123323);--ink:light-dark(#123f2b,#eef0e2);--soft:light-dark(#3e5c4b,#b9c9b6);
+--hoja:light-dark(#397d3a,#88c34a);--brote:#88c34a;--bosque:#123f2b;--tierra:light-dark(#9a7a3e,#c6a66b);--line:light-dark(#d9d0b6,#2a4b38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(44px,7vw,88px)}h2{font-size:clamp(34px,4.4vw,54px)}h3{font-size:26px}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;border:1.5px solid var(--ink);cursor:pointer}
+.btn.fill{background:var(--bosque);color:#f4efdf;border-color:var(--bosque)}
+.btn:hover{background:var(--hoja);border-color:var(--hoja);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--brote);outline-offset:3px}
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:24px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{width:40px;height:40px;object-fit:contain}
+.marca b{font:700 24px "Cormorant Garamond",serif;letter-spacing:.04em}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:500}
+.links a{text-decoration:none}.links a:hover{color:var(--hoja)}
+.idioma{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.idioma button{font:600 12px Montserrat,sans-serif;padding:8px 12px;border:0;background:none;color:var(--soft);cursor:pointer;min-height:36px}
+.idioma button[aria-pressed=true]{background:var(--bosque);color:#f4efdf}
+/* hero */
+.hero h1{max-width:12ch}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.estante{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(32px,4vw,56px)}
+.estante figure{margin:0;background:var(--paper);border-radius:4px;overflow:hidden;position:relative}
+.estante img{display:block;width:100%;height:clamp(260px,30vw,420px);object-fit:cover}
+.estante figcaption{display:flex;justify-content:space-between;gap:8px;padding:12px 16px;font-size:14px;border-top:1px solid var(--line)}
+.estante figcaption span{color:var(--soft)}
+.nota{font-size:13px;color:var(--soft);margin-top:12px}
+/* el natural */
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.valores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:8px}
+.valores div{background:var(--bg);padding:20px}
+.valores b{display:block;font:600 22px "Cormorant Garamond",serif;margin-bottom:4px}
+.valores span{font-size:14px;color:var(--soft)}
+/* vital grass */
+.vg{background:var(--bosque);color:#eef0e2}
+.vg .lead{color:#c9d8c2}
+.vg .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.vg img{width:100%;max-height:560px;object-fit:cover;border-radius:4px;display:block}
+.vgnombre{font:400 clamp(64px,9vw,120px)/1 Allura,cursive;color:var(--brote);margin:0 0 4px}
+.lema{font-size:13px;font-weight:600;letter-spacing:.12em;color:#c6a66b;margin-bottom:24px}
+.ficha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;margin:32px 0}
+.ficha b{display:block;font-size:15px;color:#fff;margin-bottom:2px}
+.ficha span{font-size:14px;color:#c9d8c2}
+.vg .btn{border-color:#eef0e2;color:#eef0e2}.vg .btn.fill{background:var(--brote);border-color:var(--brote);color:#123f2b}
+/* proceso */
+.lamina{background:var(--paper);border:1px solid var(--line);border-radius:4px;margin-top:40px;padding:clamp(16px,3vw,32px)}
+.lamina svg{display:block;width:100%;height:auto}
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:20px}
+.pasos b{display:block;font:600 24px "Cormorant Garamond",serif}
+.pasos span{font-size:14px;color:var(--soft)}
+/* universo */
+.notas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.notas a{display:flex;flex-direction:column;gap:12px;text-decoration:none;padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:4px;min-height:240px}
+.notas a:hover{border-color:var(--hoja)}
+.tipo{align-self:flex-start;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid currentColor}
+.t-ciencia{color:#2d6f8a}.t-div{color:var(--hoja)}.t-marca{color:var(--tierra)}
+.notas h3{font-size:28px}
+.notas p{font-size:15px;color:var(--soft);flex:1}
+.notas em{font-style:normal;font-size:13px;font-weight:600;color:var(--hoja)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+/* comunidad + nordelta */
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.caja{background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.caja .in{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:16px;flex:1}
+.caja img{width:100%;height:280px;object-fit:cover;display:block}
+.temas{display:flex;flex-wrap:wrap;gap:8px}
+.temas span{font-size:13px;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+/* newsletter + contacto */
+.cierre{background:var(--hoja);color:#fff}
+.cierre .lead{color:#e6f0d8}
+form{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+input{font:16px Montserrat,sans-serif;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;flex:1 1 260px}
+input::placeholder{color:#e6f0d8}
+.cierre .btn{background:#f4efdf;color:#123f2b;border-color:#f4efdf}
+.ok{margin-top:12px;font-weight:600}
+.contacto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.35);font-size:14px}
+.contacto b{display:block;font-size:15px;margin-bottom:4px}
+footer{background:var(--bosque);color:#c9d8c2;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{font:700 20px "Cormorant Garamond",serif;color:#f4efdf;letter-spacing:.04em}
+@media(max-width:900px){.links{display:none}.hero .top,.dos,.vg .grid,.par{grid-template-columns:minmax(0,1fr)}.notas{grid-template-columns:minmax(0,1fr)}.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}.contacto{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vg img{max-height:360px}.estante{grid-template-columns:repeat(3,78%);overflow-x:auto;scroll-snap-type:x mandatory}.estante figure{scroll-snap-align:start}.valores,.ficha{grid-template-columns:minmax(0,1fr)}.marca b{font-size:20px}}
+</style>
+
+<header>
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="#inicio"><img src="img/isotipo.png" alt=""><b>EL NATURAL</b></a>
+    <div class="links">
+      <a href="#nosotros" data-en="About">Nosotros</a><a href="#vital-grass">Vital Grass</a><a href="#universo" data-en="Natural Universe">Universo Natural</a><a href="#comunidad" data-en="Community">Comunidad</a><a href="#contacto" data-en="Contact">Contacto</a>
+    </div>
+    <div class="idioma" role="group" aria-label="Idioma"><button id="es" aria-pressed="true">ES</button><button id="en" aria-pressed="false">EN</button></div>
+  </nav>
+</header>
+
+<main id="inicio">
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <h1 data-en="Returning to the earth is returning to yourself.">Volver a la tierra es volver a vos.</h1>
+      <div>
+        <p class="lead" data-en="El Natural grows its own wheatgrass and makes Vital Grass, organic chlorophyll from young wheat sprouts. Here you can learn what it is, how it is made and how to make it part of your day.">El Natural cultiva su propio pasto de trigo y elabora Vital Grass, clorofila orgánica de brotes jóvenes de trigo. Acá podés conocer qué es, cómo se hace y cómo sumarlo a tu día.</p>
+        <div class="acc"><a class="btn fill" href="#vital-grass" data-en="Discover Vital Grass">Conocer Vital Grass</a><a class="btn" href="#universo" data-en="Learn about wheatgrass">Aprender sobre pasto de trigo</a></div>
+      </div>
+    </div>
+    <div class="estante">
+      <figure><img src="img/botella.jpg" alt="Botella de Vital Grass de 250 ml"><figcaption><b data-en="Bottle">Botella</b><span>250 ml</span></figcaption></figure>
+      <figure><img src="img/sachet.jpg" alt="Sachet de Vital Grass en polvo"><figcaption><b data-en="Pouch">Sachet</b><span>200 g</span></figcaption></figure>
+      <figure><img src="img/kit.jpg" alt="Caja regalo El Natural con dos botellas"><figcaption><b data-en="Gift box">Caja regalo</b><span data-en="2 bottles">2 botellas</span></figcaption></figure>
+    </div>
+    <p class="nota" data-en="Provisional images: brand renders. To be replaced with the real product photo shoot. Presentations pending validation.">Imágenes provisorias: renders de marca. Se reemplazan por la sesión de fotos real del producto. Presentaciones a validar.</p>
+  </div>
+</section>
+
+<section class="band" id="nosotros" style="border-top:1px solid var(--line)">
+  <div class="wrap dos">
+    <div>
+      <h2 data-en="We grow what we offer.">Cultivamos lo que ofrecemos.</h2>
+      <p class="lead" style="margin-top:20px" data-en="El Natural was born to bring wheatgrass closer to everyday life, with clear information about where it comes from and what we know about it. We believe in short processes, visible origins and honest communication.">El Natural nace para acercar el pasto de trigo a la vida cotidiana, con información clara sobre su origen y sobre lo que se sabe de él. Creemos en procesos cortos, origen visible y comunicación honesta.</p>
+      <p class="nota" data-en="History, founders and production data pending validation by El Natural.">Historia, fundadores y datos de producción pendientes de validar por El Natural.</p>
+      <div class="acc" style="margin-top:24px"><a class="btn" href="#nosotros" data-en="Our story">Nuestra historia</a></div>
+    </div>
+    <div class="valores">
+      <div><b data-en="Origin">Origen</b><span data-en="Own crop, visible from seed to bottle.">Cultivo propio, visible de la semilla a la botella.</span></div>
+      <div><b data-en="Transparency">Transparencia</b><span data-en="What we know, and what is still being studied.">Lo que se sabe, y lo que todavía se estudia.</span></div>
+      <div><b data-en="Quality">Calidad</b><span data-en="Fresh product, short processes, care at every step.">Producto fresco, procesos cortos, cuidado en cada paso.</span></div>
+      <div><b data-en="Sustainability">Sustentabilidad</b><span data-en="Respect for the land that gives us the sprout.">Respeto por la tierra que nos da el brote.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band vg" id="vital-grass">
+  <div class="wrap grid">
+    <img src="img/caja.jpg" alt="Caja de Vital Grass con pasto de trigo">
+    <div>
+      <p class="vgnombre">Vital Grass</p>
+      <p class="lema" data-en="LIVING HEALTH, EVERY DAY.">SALUD VIVA, TODOS LOS DÍAS.</p>
+      <p class="lead" data-en="Our flagship product: chlorophyll from young wheat sprouts, made to become part of your morning ritual.">Nuestro producto insignia: clorofila de brotes jóvenes de trigo, pensada para ser parte de tu ritual de cada mañana.</p>
+      <div class="ficha">
+        <div><b data-en="What it is">Qué es</b><span data-en="Juice of young wheat sprouts, rich in chlorophyll.">Jugo de brotes jóvenes de trigo, rico en clorofila.</span></div>
+        <div><b data-en="How it is made">Cómo se hace</b><span data-en="Harvested and pressed from our own crop.">Cosechado y prensado de cultivo propio.</span></div>
+        <div><b data-en="How to drink it">Cómo se toma</b><span data-en="One shot a day, ideally in the morning.">Un shot al día, idealmente por la mañana.</span></div>
+        <div><b data-en="Storage">Conservación</b><span data-en="Refrigerated. Shelf life to be validated.">Refrigerado. Vida útil a validar.</span></div>
+      </div>
+      <div class="acc" style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn fill" href="#comprar" data-en="Buy">Comprar</a><a class="btn" href="#vital-grass" data-en="Product sheet">Ficha del producto</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="proceso">
+  <div class="wrap">
+    <div class="cab"><h2 data-en="From sprout to bottle">Del brote a la botella</h2><p class="lead" style="max-width:44ch" data-en="A short process we show as it is. Times and steps are confirmed with the production team.">Un proceso corto que mostramos como es. Tiempos y pasos se confirman con el equipo de producción.</p></div>
+    <div class="lamina">
+      <svg viewBox="0 24 1000 240" role="img" aria-label="Lámina: semilla, brote, cosecha y prensado">
+        <defs><linearGradient id="tierra" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9a7a3e"/><stop offset="1" stop-color="#6e552a"/></linearGradient>
+        <g id="hoja"><path d="M0 0 C -6 -40 -4 -90 2 -140 C 6 -90 8 -40 4 0 Z" fill="#397d3a"/><path d="M1 -10 C 0 -50 1 -100 2 -135" stroke="#88c34a" stroke-width="1.2" fill="none"/></g></defs>
+        <line x1="40" y1="230" x2="960" y2="230" stroke="var(--line)" stroke-width="2"/>
+        <g transform="translate(125 0)"><ellipse cx="0" cy="240" rx="80" ry="14" fill="url(#tierra)"/>
+          <ellipse cx="-20" cy="226" rx="9" ry="5" fill="#c6a66b"/><ellipse cx="8" cy="229" rx="9" ry="5" fill="#b8955a"/><ellipse cx="30" cy="225" rx="9" ry="5" fill="#c6a66b"/></g>
+        <g transform="translate(375 0)"><ellipse cx="0" cy="240" rx="80" ry="14" fill="url(#tierra)"/>
+          <use href="#hoja" transform="translate(-24 232) scale(.45) rotate(-8)"/><use href="#hoja" transform="translate(0 232) scale(.6)"/><use href="#hoja" transform="translate(22 232) scale(.5) rotate(9)"/></g>
+        <g transform="translate(625 0)"><ellipse cx="0" cy="240" rx="80" ry="14" fill="url(#tierra)"/>
+          <use href="#hoja" transform="translate(-40 232) scale(1.1) rotate(-12)"/><use href="#hoja" transform="translate(-20 232) scale(1.35) rotate(-5)"/><use href="#hoja" transform="translate(0 232) scale(1.45)"/><use href="#hoja" transform="translate(20 232) scale(1.3) rotate(6)"/><use href="#hoja" transform="translate(40 232) scale(1.05) rotate(13)"/>
+          <line x1="-70" y1="196" x2="70" y2="196" stroke="#c6a66b" stroke-width="2" stroke-dasharray="6 6"/></g>
+        <g transform="translate(875 0)"><rect x="-34" y="70" width="68" height="160" rx="18" fill="#2f7a33"/><rect x="-16" y="46" width="32" height="30" rx="4" fill="#3e5c4b"/><rect x="-18" y="38" width="36" height="12" rx="3" fill="#c6a66b"/>
+          <rect x="-26" y="120" width="52" height="70" rx="10" fill="#f4efdf"/><path d="M0 172 c-4 -14 -3 -30 0 -40 c3 10 4 26 0 40z" fill="#397d3a"/><rect x="-24" y="80" width="6" height="140" rx="3" fill="#88c34a" opacity=".5"/></g>
+      </svg>
+      <div class="pasos">
+        <div><b data-en="1 · Seed">1 · Semilla</b><span data-en="Wheat grain, sown in trays.">Grano de trigo, sembrado en bandejas.</span></div>
+        <div><b data-en="2 · Sprout">2 · Brote</b><span data-en="Grows a few days with light and water.">Crece unos días con luz y agua.</span></div>
+        <div><b data-en="3 · Harvest">3 · Cosecha</b><span data-en="Cut young, at its greenest.">Se corta joven, en su verde más intenso.</span></div>
+        <div><b data-en="4 · Pressing">4 · Prensado</b><span data-en="Juice extracted and bottled. Method to be validated.">Se extrae el jugo y se embotella. Método a validar.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="universo" style="background:var(--paper);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="cab"><h2 data-en="Natural Universe">Universo Natural</h2><a class="btn" href="#universo" data-en="See the library">Ver la biblioteca</a></div>
+    <p class="lead" style="margin-top:16px" data-en="Our knowledge library. Each note says what kind of content it is: science, outreach or brand.">Nuestra biblioteca de conocimiento. Cada nota dice qué tipo de contenido es: ciencia, divulgación o marca.</p>
+    <div class="notas">
+      <a href="#universo"><span class="tipo t-div" data-en="Outreach">Divulgación</span><h3 data-en="What is wheatgrass">Qué es el pasto de trigo</h3><p data-en="The young sprout of wheat: how it is grown, how it is drunk and why it attracts so much interest.">El brote joven del trigo: cómo se cultiva, cómo se toma y por qué despierta tanto interés.</p><em data-en="Read the guide →">Leer la guía →</em></a>
+      <a href="#universo"><span class="tipo t-ciencia" data-en="Science">Ciencia</span><h3 data-en="Chlorophyll: what research says">Clorofila: qué dice la investigación</h3><p data-en="A summary of available studies, with sources. What is known, what is not, and what is still being studied.">Un resumen de los estudios disponibles, con fuentes. Lo que se sabe, lo que no y lo que se sigue estudiando.</p><em data-en="Read the summary →">Leer el resumen →</em></a>
+      <a href="#universo"><span class="tipo t-marca" data-en="Brand">De la marca</span><h3 data-en="Grow wheatgrass at home">Cultivá pasto de trigo en casa</h3><p data-en="A step-by-step guide to grow your own tray on a balcony or windowsill.">Una guía paso a paso para cultivar tu propia bandeja en el balcón o la ventana.</p><em data-en="See the steps →">Ver los pasos →</em></a>
+    </div>
+    <p class="nota" data-en="The information on this site is educational and does not replace medical advice.">La información de este sitio es educativa y no reemplaza la consulta médica.</p>
+  </div>
+</section>
+
+<section class="band" id="comunidad">
+  <div class="wrap par">
+    <div class="caja"><div class="in">
+      <h2 data-en="A community that grows">Una comunidad que crece</h2>
+      <p class="lead" data-en="A space to ask, share recipes and rituals, and learn with people who choose what they eat by its origin.">Un espacio para preguntar, compartir recetas y rituales, y aprender con personas que eligen lo que comen por su origen.</p>
+      <div class="temas"><span data-en="Questions and answers">Preguntas y respuestas</span><span data-en="Recipes">Recetas</span><span data-en="Growing at home">Cultivo en casa</span><span data-en="Daily rituals">Rituales diarios</span><span data-en="Studies">Estudios</span></div>
+      <div style="margin-top:auto"><a class="btn fill" href="#comunidad" data-en="Join the community">Sumarme a la comunidad</a></div>
+    </div></div>
+    <div class="caja" id="comprar"><img src="img/local.jpg" alt="Render de la tienda El Natural con bandejas de pasto de trigo"><div class="in">
+      <h2 data-en="Coming soon in Nordelta">Próximamente en Nordelta</h2>
+      <p class="lead" data-en="Our first store: products, tastings and the crop in sight. Meanwhile, order online or by WhatsApp.">Nuestra primera tienda: productos, degustación y el cultivo a la vista. Mientras tanto, pedí online o por WhatsApp.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:auto"><a class="btn fill" href="#comprar" data-en="Buy on Liberty">Comprar en Liberty</a><a class="btn" href="#contacto" data-en="Order by WhatsApp">Pedir por WhatsApp</a></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="band cierre" id="contacto">
+  <div class="wrap">
+    <h2 data-en="Notes from the land, once a month.">Notas de la tierra, una vez por mes.</h2>
+    <p class="lead" style="margin-top:12px" data-en="New articles, recipes and news from El Natural. No spam.">Artículos nuevos, recetas y novedades de El Natural. Sin spam.</p>
+    <form id="news"><input id="mail" type="email" required placeholder="tu@email.com" aria-label="Email"><button class="btn" type="submit" data-en="Subscribe">Suscribirme</button></form>
+    <p class="ok" id="ok" hidden></p>
+    <div class="contacto">
+      <div><b data-en="Sales">Comercial</b><span data-en="Orders and subscriptions">Pedidos y suscripciones</span></div>
+      <div><b data-en="Distributors">Distribuidores</b><span data-en="Points of sale and wholesale">Puntos de venta y mayoristas</span></div>
+      <div><b data-en="Press and partnerships">Prensa y alianzas</b><span data-en="Media, brands and communities">Medios, marcas y comunidades</span></div>
+      <div><b>Instagram</b><span>@elnaturalvitalgrass</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap"><b>EL NATURAL</b><span data-en="Returning to the earth is returning to yourself. · Design and direction: Nexo Studios">Volver a la tierra es volver a vos. · Diseño y dirección: Nexo Studios</span></div>
+</footer>
+
+<script>
+{
+const nodos=[...document.querySelectorAll('[data-en]')];
+nodos.forEach(n=>{n.dataset.es=n.textContent});
+const es=document.getElementById('es'),en=document.getElementById('en');
+let lang='es';
+function setLang(l){lang=l;document.documentElement.lang=l;nodos.forEach(n=>{n.textContent=l==='en'?n.dataset.en:n.dataset.es});es.setAttribute('aria-pressed',l==='es');en.setAttribute('aria-pressed',l==='en');try{localStorage.setItem('lang',l)}catch(e){}}
+es.addEventListener('click',()=>setLang('es'));en.addEventListener('click',()=>setLang('en'));
+try{if(localStorage.getItem('lang')==='en')setLang('en')}catch(e){}
+const f=document.getElementById('news'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();ok.textContent=lang==='en'?'Thanks! We saved your email. (Demo: nothing is sent yet.)':'¡Gracias! Guardamos tu email. (Demo: todavía no se envía nada.)';ok.hidden=false;f.reset()});
+}
+</script>
