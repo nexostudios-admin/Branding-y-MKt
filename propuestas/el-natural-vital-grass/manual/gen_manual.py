@@ -61,7 +61,7 @@ td{padding:1.8mm 2mm 1.8mm 0;border-bottom:.25mm solid var(--linea);vertical-ali
 .verde th{color:#a9bfa8;border-color:#eef0e2}.verde td{border-color:#2c5a40}
 .gr{display:grid;gap:3mm;flex:1;min-height:0;grid-auto-rows:minmax(0,1fr)}
 .gr>*{min-height:0}
-.h .gr.arch{grid-template-columns:1fr!important;gap:5mm!important}.h .arch .pend ul{columns:2;column-gap:6mm}.h .arch .pend li{break-inside:avoid}.h .arch>div:last-child{grid-column:auto!important}
+.h .gr.arch{grid-template-columns:1fr!important;gap:4mm!important}.h .arch .pend li{break-inside:avoid}.h .arch>div:last-child{grid-column:auto!important}
 .gr.duo{grid-template-columns:none!important;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
 .fig{display:flex;flex-direction:column;gap:1.5mm;min-height:0}
 .fig>.tile,.fig>img{flex:1;min-height:0}
@@ -344,12 +344,12 @@ pag('03 · Aplicaciones · Cierre', [
    <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">DECIMOS</p><p class="si">"Tu ritual verde de cada mañana."</p><p class="si">"Cultivado por nosotros, cosechado para vos."</p><p class="si">"Esto sabemos, y esto todavía no."</p><p class="si">"No reemplaza a tu médico."</p></div>
    <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600;margin-bottom:1mm">NO DECIMOS</p><p class="no">"Cura", "desintoxica", "adelgaza"</p><p class="no">Datos de salud sin fuente</p><p class="no">"Superalimento milagroso"</p><p class="no">Testimonios con promesas médicas</p></div>
    <div class="panel" style="grid-column:span 2;background:var(--bosque);display:flex;flex-direction:column;justify-content:center;gap:2.5mm"><p class="cap" style="color:var(--brote);font-weight:600">ASÍ SUENA · INSTAGRAM</p><p style="font:500 15pt/1.25 Cormorant,serif;color:#f4efdf">Cosechamos el pasto de trigo a los diez días, cuando el verde está en su punto. Lo prensamos en frío y lo llevamos a tu mesa.</p><p style="font-size:8pt;color:#c9d8c2">Frase corta · un dato concreto · sin promesas de salud.</p></div></div>''', 'st'),
- M('4', 'Archivos y pendientes',
-  '''<p class="lead">Todo está en la carpeta de Drive "El Natural × Vital Grass · Marca", en SVG, PDF y PNG transparente. Vectores reconstruidos desde las láminas aprobadas.</p>''',
-  '''<div class="gr arch" style="grid-template-columns:1.25fr 1fr;grid-template-rows:auto;align-content:start;gap:7mm">
+ M('4', 'Archivos y uso del manual',
+  '''<p class="lead">Todo está en la carpeta de Drive "El Natural × Vital Grass · Marca", en SVG, PDF y PNG transparente. Este manual es la referencia para cualquier pieza de la marca.</p>''',
+  '''<div class="gr arch" style="grid-template-columns:1.25fr 1fr;grid-auto-rows:auto;align-content:start;gap:7mm">
    <div><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">CARPETAS</p><ul class="lista"><li><span>01 Logo · 02 Isotipo · 03 Wordmark</span><span>SVG PDF PNG</span></li><li><span>04 Vital Grass · 05 Íconos</span><span>SVG PDF PNG</span></li><li><span>06 Paleta · 07 Tipografías</span><span>PDF CSS</span></li><li><span>08 Manual · 09 Aplicaciones</span><span>PDF JPG</span></li><li><span>10 Web · 11 Propuestas</span><span>JPG PDF</span></li></ul></div>
-   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">PENDIENTES</p><ul class="lista"><li><span>Cotejo con vectores originales</span></li><li><span>Pantone de los tres verdes</span></li><li><span>Certificación orgánica, RNE, RNPA</span></li><li><span>Claims de packaging</span></li><li><span>Sesión de fotos real</span></li></ul></div>
-   <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:4mm"><img src="img/svg/el-natural-horizontal_color.svg" style="height:11mm" alt=""><p style="font-size:8.5pt;line-height:1.5;color:var(--mut);text-align:right"><b style="color:var(--tx)">Fabricio Benjamín Ortega · Nexo Social Media</b> · Dirección creativa y producción integral<br>Micaela Liporacci · Dirección de Social Media &nbsp;·&nbsp; Federico Aguirre · Dirección general</p></div></div>''', 'st')], 'crudo', r='1.1fr 0.9fr')
+   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar los archivos de Drive, nunca capturas</span></li><li><span>SVG o PDF para imprenta; PNG para digital</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
+   <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:4mm"><img src="img/svg/el-natural-horizontal_color.svg" style="height:11mm" alt=""><p style="font-size:8.5pt;line-height:1.5;color:var(--mut);text-align:right"><b style="color:var(--tx)">Fabricio Benjamín Ortega · Nexo Social Media</b> · Dirección creativa y producción integral<br>Micaela Liporacci · Dirección de Social Media &nbsp;·&nbsp; Federico Aguirre · Dirección general</p></div></div>''', 'st')], 'crudo', r='0.95fr 1.05fr')
 
 # ---------------- RENDER ----------------
 def build(o):
