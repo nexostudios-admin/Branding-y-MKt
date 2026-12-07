@@ -41,7 +41,7 @@ CONSUMIBLES = [
 MARCAS = ['Milwaukee', 'Bosch', 'DeWalt', 'Stanley', 'Bremen', 'Fischer', 'Bahco', 'Kärcher', 'Black+Decker', 'Dremel', 'Esab · Conarco',
           'Pegaso', 'Foxtter', 'Nebraska', 'Emtop', 'Aliafor', 'Braber', 'Lusqtoff', 'WD-40', 'Fortex', 'Evel', 'Lara', 'Dorf', 'Wembley', 'Isard', 'Venturo']
 
-TOTAL = 12
+TOTAL = 14
 def hoja(n, cab, cuerpo):
     return f'''<section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>{e(cab)}</span></div>
 <div class="cuerpo">{cuerpo}</div><div class="pie"><span>Masherr · Ferretería industrial · Villa Lynch, San Martín</span><b>{n:02d} / {TOTAL:02d}</b></div></section>'''
@@ -113,22 +113,42 @@ pags.append(hoja(9, 'Consumibles', f'''<div class="rotulo">Insumos de producció
 <p class="lead">Lo que una planta usa todos los días y no puede faltar. Trabajamos por cantidad y armamos pedidos de reposición.</p>
 <div class="cons">{''.join(f'<div><b>{e(a)}</b><span>{e(b)}</span></div>' for a, b in CONSUMIBLES)}</div>'''))
 
-# 10 · Marcas
-pags.append(hoja(10, 'Marcas', f'''<div class="rotulo">Marcas</div><h2>TRABAJAMOS CON LAS MARCAS LÍDERES.</h2>
+# 10-11 · Clientes (de web/config.json; logos en web/sitio/img/clientes/)
+CFGW = json.loads((AQUI.parent / 'web' / 'config.json').read_text())
+CLI = CFGW.get('clientes', [])
+LOGOS = AQUI.parent / 'web' / 'sitio' / 'img' / 'clientes'
+def _norm(t):
+    import unicodedata
+    return ''.join(c for c in unicodedata.normalize('NFD', t.lower()) if unicodedata.category(c) != 'Mn')
+def logo_de(c):
+    sl = re.sub(r'[^a-z0-9]+', '-', _norm(c['nombre'])).strip('-')
+    return next((LOGOS / f'{sl}.{x}' for x in ('svg', 'png', 'webp') if (LOGOS / f'{sl}.{x}').exists()), None)
+con_logo = [(c, logo_de(c)) for c in CLI if logo_de(c)]
+sin_logo = [c for c in CLI if not logo_de(c)]
+TIPOS = [t for t in ['Industria', 'Sector público', 'Construcción', 'Automotor', 'Comercio', 'Logística', 'Ingeniería', 'Educación', 'Tecnología', 'Institución'] if any(c.get('tipo') == t for c in CLI)]
+pags.append(hoja(10, 'Clientes', f"""<div class="rotulo">Clientes</div><h2>EMPRESAS E INSTITUCIONES QUE CONFÍAN EN MASHERR.</h2>
+<div class="cifras"><div><b>{len(CLI)}+</b><span>empresas e instituciones clientes</span></div><div><b>{len(TIPOS)}</b><span>rubros: {', '.join(t.lower() for t in TIPOS)}</span></div><div><b>Nación y<br>Provincia</b><span>proveedores del Estado</span></div></div>
+<div class="logos">{''.join(f'<figure><img src="{l.relative_to(AQUI.parent).as_posix() and "../" + l.relative_to(AQUI.parent).as_posix()}" alt="{e(c["nombre"])}"><figcaption>{e(c.get("corto") or c["nombre"])}</figcaption></figure>' for c, l in con_logo)}</div>
+<p class="ayuda" style="margin-top:10px">Industrias, constructoras, comercios, organismos públicos e instituciones de San Martín, el Gran Buenos Aires y la Ciudad de Buenos Aires.</p>"""))
+pags.append(hoja(11, 'Clientes', f"""<div class="rotulo">Clientes</div><h2>TAMBIÉN TRABAJARON CON NOSOTROS.</h2>
+<ul class="cli-lista">{''.join(f'<li><b>{e(c["nombre"])}</b>{f"<span>{e(c.get(chr(116)+chr(105)+chr(112)+chr(111)))}</span>" if c.get("tipo") and c.get("tipo") != "Empresa" else ""}</li>' for c in sorted(sin_logo, key=lambda c: _norm(c["nombre"])))}</ul>"""))
+
+# 12 · Marcas
+pags.append(hoja(12, 'Marcas', f'''<div class="rotulo">Marcas</div><h2>TRABAJAMOS CON LAS MARCAS LÍDERES.</h2>
 <ul class="marcas">{''.join(f'<li>{e(m)}</li>' for m in MARCAS)}</ul>
 <p class="lead" style="margin-top:14px">Y muchas más. Si una marca o un modelo no está en el listado, lo conseguimos o proponemos una alternativa equivalente.</p>'''))
 
-# 11 · Cómo pedir
+# 13 · Cómo pedir
 PASOS = [('Mandanos el pedido', 'Por WhatsApp, por teléfono o desde masherrferreteria.com.ar/empresas con productos, cantidades y plazo.'),
          ('Cotizamos', 'Confirmamos disponibilidad, precio, forma de pago y plazo de entrega.'),
          ('Preparamos', 'Armamos el pedido completo y emitimos la factura.'),
          ('Entregamos', 'Retiro en el local o entrega en planta, obra u organismo.')]
-pags.append(hoja(11, 'Cómo pedir', f'''<div class="rotulo">Cómo pedir</div><h2>DE LA LISTA A LA ENTREGA.</h2>
+pags.append(hoja(13, 'Cómo pedir', f'''<div class="rotulo">Cómo pedir</div><h2>DE LA LISTA A LA ENTREGA.</h2>
 <ol class="flujo">{''.join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in PASOS)}</ol>
 <div class="qrs"><figure><img src="{qr(WEB_EMP)}" alt=""><figcaption><b>Pedidos para empresas</b>masherrferreteria.com.ar/empresas</figcaption></figure>
 <figure><img src="{qr(WA)}" alt=""><figcaption><b>WhatsApp de ventas</b>11 3182-6166</figcaption></figure></div>'''))
 
-# 12 · Contacto (oscura)
+# 14 · Contacto (oscura)
 pags.append(f'''<section class="hoja oscura"><div class="barra"></div><div class="sup">MASHERR / CONTACTO</div>
 <img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr"><div class="rayas"></div>
 <div class="eyebrow rotulo">Hablemos de tu próximo pedido</div>
@@ -173,6 +193,13 @@ mark { background: #FFE58A; color: inherit; padding: 0 3px; }
 .qrs figure { margin: 0; text-align: center; border: 1px solid var(--linea); padding: 16px; }
 .qrs img { width: 170px; height: 170px; } .qrs figcaption { font-size: 13px; color: #3A4052; margin-top: 8px; }
 .qrs figcaption b { display: block; font-family: "Cond"; font-size: 17px; color: var(--azul); }
+.logos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 6px; }
+.logos figure { margin: 0; border: 1px solid var(--linea); padding: 14px 10px 8px; text-align: center; }
+.logos img { height: 64px; max-width: 100%; object-fit: contain; display: block; margin: 0 auto 6px; }
+.logos figcaption { font-size: 11px; color: #5A6072; }
+.cli-lista { list-style: none; columns: 2; column-gap: 26px; border-top: 2px solid var(--negro); }
+.cli-lista li { break-inside: avoid; padding: 4px 0; border-bottom: 1px solid var(--linea); font-size: 13px; line-height: 1.25; }
+.cli-lista b { font-weight: 700; } .cli-lista span { display: block; font-size: 10.5px; color: var(--azul); text-transform: uppercase; letter-spacing: .06em; }
 '''
 (AQUI / 'corporativa.html').write_text(f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Masherr · Presentación corporativa</title><style>{CSS}</style></head><body>{"".join(pags)}</body></html>')
 print(len(pags), 'páginas')
