@@ -74,7 +74,8 @@ img.ph{width:100%;height:100%;object-fit:cover;border-radius:2mm;display:block}
 .sw .d{background:var(--crudo);padding:3mm;font-size:7.5pt;line-height:1.5;height:31mm}
 .sw .d b{display:block;font:600 12pt/1.05 Cormorant,serif;margin-bottom:1.5mm;min-height:2.1em}
 .ico{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3mm;text-align:center;font-size:8.5pt;font-weight:600;background:var(--crudo);border-radius:2mm;padding:4mm}
-.ico svg{width:60%;max-width:26mm;aspect-ratio:1}
+.ico img{width:62%;max-width:28mm;height:auto}
+.ico.neg{background:var(--bosque);color:#f4efdf}
 /* aperturas */
 .apertura{background:var(--bosque);color:#f4efdf;justify-content:flex-end}
 .apertura .big{font:500 150pt/0.8 Cormorant,serif;color:var(--brote);margin-bottom:8mm}
@@ -92,16 +93,9 @@ img.ph{width:100%;height:100%;object-fit:cover;border-radius:2mm;display:block}
 .portada .barra span{font-size:9pt;color:var(--mut)}
 '''
 
-ICONS = {
- 'natural': '<path d="M32 46V26"/><path d="M32 34c-8 0-12-6-12-12 7 0 12 4 12 12z"/><path d="M32 30c0-8 5-13 13-13 0 8-5 13-13 13z"/>',
- 'organico': '<path d="M20 44h24"/><path d="M32 44V24"/><path d="M32 30c-6-1-9-6-9-11 6 1 9 5 9 11z"/><path d="M32 26c5-1 8-5 8-10-5 1-8 4-8 10z"/>',
- 'frio': '<path d="M32 16c-6 9-10 14-10 20a10 10 0 0 0 20 0c0-6-4-11-10-20z"/><path d="M28 38h8M32 34v8"/>',
- 'aditivos': '<path d="M27 18h10M29 18v10l-8 14a3 3 0 0 0 3 4h16a3 3 0 0 0 3-4l-8-14V18"/><path d="M14 50L50 14"/>',
- 'vida': '<path d="M32 47V30"/><path d="M32 37c-7 0-11-5-11-11 6 0 11 4 11 11z"/><path d="M32 37c7 0 11-5 11-11-6 0-11 4-11 11z"/><path d="M32 30c-3-3-3-8 0-12 3 4 3 9 0 12z"/>',
-}
-def icon(k, label):
-    return f'<div class="ico"><svg viewBox="0 0 64 64" fill="none" stroke="#123F2B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="29"/>{ICONS[k]}</svg>{label}</div>'
-
+ICONS = {'natural':'100-natural','organico':'organico','frio':'prensado-en-frio','aditivos':'sin-aditivos','vida':'fuente-de-vida'}
+def icon(k, label, col='bosque', cls=''):
+    return f'<div class="ico {cls}"><img src="img/svg/{ICONS[k]}_{col}.svg" alt="">{label}</div>'
 def fig(inner, cap, cls='tile', style=''):
     return f'<div class="fig"><div class="{cls}" style="{style}">{inner}</div><p class="cap">{cap}</p></div>'
 def foto(src, cap):
@@ -134,15 +128,15 @@ pag('La marca', '1.2', 'Una marca madre, un producto insignia',
  <tr><td><b>Un isotipo</b></td><td>El brote es de El Natural.</td></tr>
  <tr><td><b>Nuevas líneas</b></td><td>Mismo esquema que Vital Grass.</td></tr></table>''',
  '''<div class="gr" style="grid-template-columns:1fr 1fr">
-   <div class="fig"><div class="tile"><img src="img/logo-el-natural.png" alt=""></div><p class="cap"><b>Marca madre.</b> Origen, confianza, investigación, transparencia, proyección internacional.</p></div>
-   <div class="fig"><div class="tile"><img src="img/logo-vital-grass.png" alt=""></div><p class="cap"><b>Producto insignia.</b> Vitalidad, frescura, pureza, bienestar cotidiano.</p></div></div>''')
+   <div class="fig"><div class="tile"><img src="img/svg/el-natural_color.svg" alt=""></div><p class="cap"><b>Marca madre.</b> Origen, confianza, investigación, transparencia, proyección internacional.</p></div>
+   <div class="fig"><div class="tile"><img src="img/svg/vital-grass_color.svg" alt=""></div><p class="cap"><b>Producto insignia.</b> Vitalidad, frescura, pureza, bienestar cotidiano.</p></div></div>''')
 
 pag('La marca', '1.3', 'Logotipo El Natural',
  '''<p class="lead">Isotipo del brote, nombre en serif institucional y el concepto como bajada. Es la firma principal.</p>
  <p><b>Isotipo.</b> Un brote de trigo que nace de la semilla, abrazado por un arco: la tierra que contiene.</p>
  <p><b>Logotipo.</b> EL NATURAL en Cormorant Garamond, mayúsculas, verde bosque.</p>
  <p><b>Bajada.</b> Mayúsculas espaciadas. Se omite en tamaños chicos.</p>''',
- '<div class="gr"><div class="tile"><img src="img/logo-el-natural.png" style="max-width:78%" alt=""></div></div>', 'crudo')
+ '<div class="gr"><div class="tile"><img src="img/svg/el-natural_color.svg" style="max-width:78%" alt=""></div></div>', 'crudo')
 
 pag('La marca', '1.4', 'Área de seguridad y tamaños mínimos',
  '''<p class="lead">La unidad x es la altura de la "E" de EL NATURAL. Alrededor del logo queda libre siempre 1x.</p>
@@ -153,56 +147,56 @@ pag('La marca', '1.4', 'Área de seguridad y tamaños mínimos',
  <tr><td><b>Vital Grass</b></td><td>25 mm</td><td>120 px</td></tr></table>
  <p class="nota">Medidas propuestas por Nexo Social Media. Se confirman con pruebas de impresión sobre los vectores originales.</p>''',
  '''<div class="gr"><div class="tile" style="background-color:var(--crudo);background-image:linear-gradient(var(--linea) .2mm,transparent .2mm),linear-gradient(90deg,var(--linea) .2mm,transparent .2mm);background-size:6mm 6mm">
-   <div style="position:relative;padding:10%;outline:.35mm dashed var(--hoja);width:72%;display:flex;justify-content:center"><img src="img/logo-el-natural.png" style="max-width:100%;max-height:none" alt="">
+   <div style="position:relative;padding:10%;outline:.35mm dashed var(--hoja);width:72%;display:flex;justify-content:center"><img src="img/svg/el-natural_color.svg" style="max-width:100%;max-height:none" alt="">
    <span style="position:absolute;top:-6mm;left:0;font-size:8pt;font-weight:600;color:var(--hoja)">1x</span><span style="position:absolute;bottom:-6mm;right:0;font-size:8pt;font-weight:600;color:var(--hoja)">x = altura de la "E"</span></div></div></div>''')
 
 pag('La marca', '1.5', 'Versiones',
  '''<p class="lead">La vertical a color sobre beige es la principal. La horizontal se usa en espacios bajos y anchos: cabeceras, fachadas, firmas de mail.</p>
  <p class="nota">La versión horizontal es una propuesta de Nexo Social Media armada con las piezas aprobadas, sin redibujar el logo. Requiere aprobación de El Natural.</p>''',
  '''<div class="gr" style="grid-template-rows:1fr 1fr">
-  <div class="fig"><div class="tile"><img src="img/logo-el-natural.png" style="max-height:78%" alt=""></div><p class="cap"><b>Vertical, principal.</b> Color sobre beige.</p></div>
-  <div class="fig"><div class="tile" style="gap:5%"><img src="img/isotipo.png" style="max-height:52%;max-width:20%" alt=""><img src="img/wordmark.png" style="max-width:58%" alt=""></div><p class="cap"><b>Horizontal.</b> Isotipo a la izquierda, separado 1x.</p></div></div>''', 'crudo')
+  <div class="fig"><div class="tile"><img src="img/svg/el-natural_color.svg" style="max-height:78%" alt=""></div><p class="cap"><b>Vertical, principal.</b> Color sobre beige.</p></div>
+  <div class="fig"><div class="tile"><img src="img/svg/el-natural-horizontal_color.svg" style="max-width:84%" alt=""></div><p class="cap"><b>Horizontal.</b> Isotipo a la izquierda, separado 1x.</p></div></div>''', 'crudo')
 
 pag('La marca', '1.6', 'Monocromía y negativos',
  '''<p class="lead">Cuando el soporte pide una sola tinta, un fondo oscuro o un grabado, el logo se aplica entero en un solo color de la paleta.</p>
  <p class="si">Bosque sobre claro, beige sobre bosque.</p><p class="si">Negro solo en documentos y sellos.</p><p class="si">Tierra para grabados y hot stamping.</p><p class="no">Nunca dos colores mezclados en el isotipo.</p>''',
  f'''<div class="gr" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr">
-  {fig('<img src="img/logo-el-natural-123F2B.png" alt="">','<b>Una tinta</b> · verde bosque')}
-  {fig('<img src="img/logo-el-natural-F4EFDF.png" alt="">','<b>Negativo</b> · beige sobre bosque','tile b')}
-  {fig('<img src="img/logo-el-natural-111111.png" alt="">','<b>Negro</b> · documentos y sellos','tile w')}
-  {fig('<img src="img/logo-el-natural-FFFFFF.png" alt="">','<b>Blanco</b> · sobre verde hoja','tile h')}
-  {fig('<img src="img/isotipo-88C34A.png" style="max-height:60%" alt="">','<b>Isotipo</b> · brote sobre bosque','tile b')}
-  {fig('<img src="img/isotipo-123F2B.png" style="max-height:60%" alt="">','<b>Isotipo</b> · bosque sobre tierra','tile t')}</div>''')
+  {fig('<img src="img/svg/el-natural_bosque.svg" alt="">','<b>Una tinta</b> · verde bosque')}
+  {fig('<img src="img/svg/el-natural_beige.svg" alt="">','<b>Negativo</b> · beige sobre bosque','tile b')}
+  {fig('<img src="img/svg/el-natural_negro.svg" alt="">','<b>Negro</b> · documentos y sellos','tile w')}
+  {fig('<img src="img/svg/el-natural_blanco.svg" alt="">','<b>Blanco</b> · sobre verde hoja','tile h')}
+  {fig('<img src="img/svg/isotipo_brote.svg" style="max-height:60%" alt="">','<b>Isotipo</b> · brote sobre bosque','tile b')}
+  {fig('<img src="img/svg/isotipo_bosque.svg" style="max-height:60%" alt="">','<b>Isotipo</b> · bosque sobre tierra','tile t')}</div>''')
 
 pag('La marca', '1.7', 'Vital Grass',
  '''<p class="lead">Vital Grass conserva su identidad cursiva, orgánica y fluida, con la hoja como remate. Verde hoja sobre claro; verde brote sobre bosque.</p>
  <p>La frase <b>"Salud viva, todos los días."</b> va debajo, en mayúsculas espaciadas, y se puede omitir en tamaños chicos.</p>
  <p class="nota">Vital Grass no tiene isotipo propio: cuando necesita un símbolo, usa el brote de El Natural.</p>''',
  '''<div class="gr" style="grid-template-rows:1fr 1fr">
-  <div class="fig"><div class="tile"><img src="img/logo-vital-grass.png" style="max-width:66%" alt=""></div><p class="cap"><b>Principal.</b> Verde hoja sobre beige.</p></div>
-  <div class="fig"><div class="tile b"><img src="img/logo-vital-grass-88C34A.png" style="max-width:66%" alt=""></div><p class="cap"><b>Sobre fondo oscuro.</b> Verde brote sobre bosque.</p></div></div>''', 'crudo')
+  <div class="fig"><div class="tile"><img src="img/svg/vital-grass_color.svg" style="max-width:66%" alt=""></div><p class="cap"><b>Principal.</b> Verde hoja sobre beige.</p></div>
+  <div class="fig"><div class="tile b"><img src="img/svg/vital-grass_brote.svg" style="max-width:66%" alt=""></div><p class="cap"><b>Sobre fondo oscuro.</b> Verde brote sobre bosque.</p></div></div>''', 'crudo')
 
 pag('La marca', '1.8', 'Cómo conviven las dos marcas',
  '''<p class="lead">Tres combinaciones cubren todos los casos. Entre las dos marcas hay siempre una distancia mínima de 2x.</p>
  <p><b>Apilada.</b> Packaging, portadas y carteles.</p><p><b>Lado a lado.</b> Separadas por un filete; firmas y piezas horizontales.</p><p><b>Producto protagonista.</b> Campañas de Vital Grass, con El Natural como firma.</p>''',
  '''<div class="gr" style="grid-template-columns:1fr 1fr;grid-template-rows:1.3fr 1fr">
-  <div class="fig" style="grid-row:span 2"><div class="tile" style="flex-direction:column;gap:6%"><img src="img/logo-el-natural.png" style="max-height:44%" alt=""><img src="img/logo-vital-grass.png" style="max-height:22%" alt=""></div><p class="cap"><b>Apilada</b></p></div>
-  <div class="fig"><div class="tile" style="gap:6%"><img src="img/logo-el-natural.png" style="max-width:38%" alt=""><span style="width:.3mm;align-self:stretch;margin:12% 0;background:var(--linea)"></span><img src="img/logo-vital-grass.png" style="max-width:34%" alt=""></div><p class="cap"><b>Lado a lado</b></p></div>
-  <div class="fig"><div class="tile" style="flex-direction:column;gap:3%"><img src="img/logo-vital-grass.png" style="max-height:40%" alt=""><span style="font-size:7pt;font-weight:600;letter-spacing:.14em;color:var(--mut)">UN PRODUCTO DE</span><img src="img/wordmark.png" style="max-height:16%" alt=""></div><p class="cap"><b>Producto protagonista</b></p></div></div>''')
+  <div class="fig" style="grid-row:span 2"><div class="tile" style="flex-direction:column;gap:6%"><img src="img/svg/el-natural_color.svg" style="max-height:44%" alt=""><img src="img/svg/vital-grass_color.svg" style="max-height:22%" alt=""></div><p class="cap"><b>Apilada</b></p></div>
+  <div class="fig"><div class="tile" style="gap:6%"><img src="img/svg/el-natural_color.svg" style="max-width:38%" alt=""><span style="width:.3mm;align-self:stretch;margin:12% 0;background:var(--linea)"></span><img src="img/svg/vital-grass_color.svg" style="max-width:34%" alt=""></div><p class="cap"><b>Lado a lado</b></p></div>
+  <div class="fig"><div class="tile" style="flex-direction:column;gap:3%"><img src="img/svg/vital-grass_color.svg" style="max-height:40%" alt=""><span style="font-size:7pt;font-weight:600;letter-spacing:.14em;color:var(--mut)">UN PRODUCTO DE</span><img src="img/svg/wordmark_color.svg" style="max-height:16%" alt=""></div><p class="cap"><b>Producto protagonista</b></p></div></div>''')
 
 pag('La marca', '1.9', 'Usos incorrectos',
  '''<p class="lead">El logo no se redibuja, no se deforma y no se recolorea. Estos son los errores más comunes.</p>
  <p class="no">Alterar colores</p><p class="no">Estirar o deformar</p><p class="no">Rotar</p><p class="no">Sombras y efectos</p><p class="no">Cambiar la tipografía</p><p class="no">Fondos sin contraste</p><p class="no">Vital Grass sobre El Natural</p><p class="no">Marcos o elementos en el área de seguridad</p><p class="no">Transparencias</p>''',
  f'''<div class="gr" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)">
-  <div class="mal"><img src="img/logo-el-natural.png" style="filter:hue-rotate(160deg) saturate(1.6)" alt=""></div>
-  <div class="mal"><img src="img/logo-el-natural.png" style="transform:scaleX(1.45)" alt=""></div>
-  <div class="mal"><img src="img/logo-el-natural.png" style="transform:rotate(-18deg)" alt=""></div>
-  <div class="mal"><img src="img/logo-el-natural.png" style="filter:drop-shadow(1.2mm 1.2mm .8mm rgba(0,0,0,.55))" alt=""></div>
-  <div class="mal" style="flex-direction:column"><img src="img/isotipo.png" style="max-height:34%" alt=""><span style="font:800 12pt Arial,sans-serif;color:var(--bosque);margin-top:1.5mm">EL NATURAL</span></div>
-  <div class="mal" style="background:url({W}local.jpg) center/cover"><img src="img/logo-el-natural.png" alt=""></div>
-  <div class="mal" style="flex-direction:column;gap:2mm"><img src="img/logo-vital-grass.png" style="max-height:30%" alt=""><img src="img/logo-el-natural.png" style="max-height:24%" alt=""></div>
-  <div class="mal"><img src="img/logo-el-natural.png" style="max-height:50%;outline:1.5mm solid var(--brote);outline-offset:.5mm" alt=""></div>
-  <div class="mal"><img src="img/logo-el-natural.png" style="opacity:.3" alt=""></div></div>''', 'crudo')
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="filter:hue-rotate(160deg) saturate(1.6)" alt=""></div>
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="transform:scaleX(1.45)" alt=""></div>
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="transform:rotate(-18deg)" alt=""></div>
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="filter:drop-shadow(1.2mm 1.2mm .8mm rgba(0,0,0,.55))" alt=""></div>
+  <div class="mal" style="flex-direction:column"><img src="img/svg/isotipo_color.svg" style="max-height:34%" alt=""><span style="font:800 12pt Arial,sans-serif;color:var(--bosque);margin-top:1.5mm">EL NATURAL</span></div>
+  <div class="mal" style="background:url({W}local.jpg) center/cover"><img src="img/svg/el-natural_color.svg" alt=""></div>
+  <div class="mal" style="flex-direction:column;gap:2mm"><img src="img/svg/vital-grass_color.svg" style="max-height:30%" alt=""><img src="img/svg/el-natural_color.svg" style="max-height:24%" alt=""></div>
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="max-height:50%;outline:1.5mm solid var(--brote);outline-offset:.5mm" alt=""></div>
+  <div class="mal"><img src="img/svg/el-natural_color.svg" style="opacity:.3" alt=""></div></div>''', 'crudo')
 
 apertura('02', 'Sistema visual', 'Color, tipografía, iconografía y fotografía: las piezas con las que se arma cualquier comunicación de la marca.')
 
@@ -260,11 +254,12 @@ pag('Sistema visual', '2.4', 'Jerarquías',
   <div><p class="cap">Lema · Montserrat 500, tracking +22%</p><p style="font:500 9pt Montserrat;letter-spacing:.22em">SALUD VIVA, TODOS LOS DÍAS.</p></div></div>''', 'crudo')
 
 pag('Sistema visual', '2.5', 'Iconografía',
- '''<p class="lead">Íconos de línea fina dentro de un círculo, en verde bosque. Se leen como un sello de calidad.</p>
- <p>Trazo uniforme, puntas redondeadas, sin rellenos. Nuevos íconos se dibujan en la misma grilla de 64 unidades.</p>
+ '''<p class="lead">Los cinco íconos originales de la marca: trazo orgánico dentro de un círculo, en verde bosque. Se leen como un sello de calidad.</p>
+ <p>Se usan tal cual vienen de las láminas de identidad, sin redibujar: en verde bosque sobre beige, o en blanco y verde brote sobre bosque. Tamaño mínimo: 10 mm o 40 px.</p>
+ <p>Archivos en SVG, PDF y PNG en la carpeta "05 Iconografía".</p>
  <p class="nota">"Orgánico", "Prensado en frío" y "Sin aditivos" se usan solo validados por El Natural y, orgánico, con certificación vigente.</p>''',
- f'''<div class="gr" style="grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr">{icon("natural","100% natural")}{icon("organico","Orgánico")}{icon("frio","Prensado en frío")}{icon("aditivos","Sin aditivos")}{icon("vida","Fuente de vida")}
-  <div class="ico" style="background:var(--bosque);color:#f4efdf"><svg viewBox="0 0 64 64" fill="none" stroke="#88C34A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="29"/>{ICONS["vida"]}</svg>Versión negativa</div></div>''')
+ f'''<div class="gr" style="grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr">{icon("natural","100% natural")}{icon("aditivos","Sin aditivos")}{icon("organico","Orgánico")}{icon("frio","Prensado en frío")}{icon("vida","Fuente de vida")}
+  {icon("vida","Versión negativa","blanco","neg")}</div>''')
 
 pag('Sistema visual', '2.6', 'Fotografía',
  '''<p class="lead">Fotografía botánica realista: luz natural, texturas reales y el verde del pasto como protagonista.</p>
@@ -305,10 +300,10 @@ pag('Aplicaciones', '3.4', 'Papelería',
  <p><b>Tarjeta</b> 85 × 55 mm, frente bosque con logo en negativo.</p><p><b>Hoja A4</b> membretada con logo arriba y pie tierra.</p><p><b>Sticker</b> circular tierra para cierres.</p>
  <p class="nota">Mail, teléfono y dominio son de ejemplo.</p>''',
  '''<div class="gr" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr">
-  <div class="tile b" style="box-shadow:0 .6mm 2mm rgba(0,0,0,.2)"><img src="img/logo-el-natural-F4EFDF.png" style="max-width:52%" alt=""></div>
-  <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:7%;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)"><div style="display:flex;justify-content:space-between;width:100%"><div><b style="font:600 15pt Cormorant,serif;color:var(--bosque)">Nombre Apellido</b><div style="font-size:8pt;color:var(--mut)">Rol · El Natural</div></div><img src="img/isotipo.png" style="height:12mm;max-width:none" alt=""></div><div style="font-size:8pt;line-height:1.5">+54 11 0000-0000<br>hola@elnatural.com.ar<br>@elnaturalvitalgrass</div></div>
-  <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:7%;gap:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)"><img src="img/logo-el-natural.png" style="max-width:30%" alt=""><div style="width:100%;display:grid;gap:2mm"><i style="height:1mm;background:#e8e1cc;width:70%"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc;width:80%"></i></div></div>
-  <div class="tile" style="background:transparent"><div style="width:62%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center"><img src="img/isotipo-123F2B.png" style="max-height:56%" alt=""></div></div></div>''')
+  <div class="tile b" style="box-shadow:0 .6mm 2mm rgba(0,0,0,.2)"><img src="img/svg/el-natural_beige.svg" style="max-width:52%" alt=""></div>
+  <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:7%;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)"><div style="display:flex;justify-content:space-between;width:100%"><div><b style="font:600 15pt Cormorant,serif;color:var(--bosque)">Nombre Apellido</b><div style="font-size:8pt;color:var(--mut)">Rol · El Natural</div></div><img src="img/svg/isotipo_color.svg" style="height:12mm;max-width:none" alt=""></div><div style="font-size:8pt;line-height:1.5">+54 11 0000-0000<br>hola@elnatural.com.ar<br>@elnaturalvitalgrass</div></div>
+  <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:7%;gap:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)"><img src="img/svg/el-natural_color.svg" style="max-width:30%" alt=""><div style="width:100%;display:grid;gap:2mm"><i style="height:1mm;background:#e8e1cc;width:70%"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc;width:80%"></i></div></div>
+  <div class="tile" style="background:transparent"><div style="width:62%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center"><img src="img/svg/isotipo_bosque.svg" style="max-height:56%" alt=""></div></div></div>''')
 
 pag('Aplicaciones', '3.5', 'Redes sociales',
  '''<p class="lead">Instagram es el canal diario. Perfil con el isotipo y una grilla que alterna foto real, pieza editorial y producto.</p>
@@ -322,7 +317,7 @@ pag('Aplicaciones', '3.5', 'Redes sociales',
   <div class="tile b" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:8% 7%;border-radius:4mm">
    <span style="font-size:7.5pt;font-weight:600;letter-spacing:.14em;color:#a9bfa8">UNIVERSO NATURAL</span>
    <span style="font:600 20pt/1.05 Cormorant,serif;color:#f4efdf">Clorofila: qué sabemos y qué no</span>
-   <span style="display:flex;justify-content:space-between;width:100%;align-items:center"><img src="img/isotipo-88C34A.png" style="height:9mm;max-width:none" alt=""><span style="font-size:7.5pt;font-weight:600;background:var(--brote);color:var(--bosque);padding:1.5mm 3mm;border-radius:5mm">Leé más</span></span></div></div>''', 'crudo')
+   <span style="display:flex;justify-content:space-between;width:100%;align-items:center"><img src="img/svg/isotipo_brote.svg" style="height:9mm;max-width:none" alt=""><span style="font-size:7.5pt;font-weight:600;background:var(--brote);color:var(--bosque);padding:1.5mm 3mm;border-radius:5mm">Leé más</span></span></div></div>''', 'crudo')
 
 pag('Aplicaciones', '3.6', 'Web',
  '''<p class="lead">La web es el centro institucional, de conocimiento y comunidad. Misma paleta, mismas tipografías, mucho aire y botones redondeados.</p>
@@ -341,18 +336,19 @@ pag('Aplicaciones', '3.7', 'Identidad verbal',
   <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600">No decimos</p><p class="no">"Cura", "desintoxica", "adelgaza", "previene"</p><p class="no">Datos de salud sin fuente</p><p class="no">"Superalimento milagroso"</p><p class="no">Testimonios con promesas médicas</p></div></div>''', 'crudo')
 
 pag('Cierre', '4', 'Archivos y pendientes',
- '''<p class="lead">El manual queda abierto a una versión 1.1 cuando lleguen los archivos originales y los datos a confirmar.</p>
- <ul class="lista"><li><span>Vectores originales de los logos</span></li><li><span>Pantone de los tres verdes</span></li><li><span>Certificación orgánica, RNE y RNPA</span></li><li><span>Claims de packaging</span></li><li><span>Sesión de fotos real</span></li><li><span>Aprobación de la versión horizontal</span></li></ul>''',
+ '''<p class="lead">Todos los archivos están en la carpeta de Drive "El Natural × Vital Grass · Marca", en SVG, PDF y PNG transparente.</p>
+ <p>Los vectores se reconstruyeron desde las láminas de identidad. Se reemplazan por los originales del diseñador cuando lleguen.</p>
+ <ul class="lista"><li><span>Vectores originales del diseñador</span></li><li><span>Pantone de los tres verdes</span></li><li><span>Certificación orgánica, RNE y RNPA</span></li><li><span>Claims de packaging</span></li><li><span>Sesión de fotos real</span></li><li><span>Aprobación de la versión horizontal</span></li></ul>''',
  '''<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:8mm">
-  <ul class="lista"><li><span>Logo El Natural · vertical, horizontal, mono</span><span>SVG · PDF · PNG</span></li><li><span>Isotipo</span><span>SVG · PNG · ICO</span></li><li><span>Vital Grass</span><span>SVG · PNG</span></li><li><span>Paleta</span><span>ASE · tokens CSS</span></li><li><span>Íconos</span><span>SVG</span></li><li><span>Plantillas de redes</span><span>Canva · Figma</span></li></ul>
-  <div style="display:flex;justify-content:space-between;align-items:end;gap:8mm"><img src="img/logo-el-natural-F4EFDF.png" style="width:44mm" alt="">
+  <ul class="lista"><li><span>01 Logo El Natural · vertical y horizontal</span><span>SVG · PDF · PNG</span></li><li><span>02 Isotipo · 03 Wordmark</span><span>SVG · PDF · PNG</span></li><li><span>04 Vital Grass</span><span>SVG · PDF · PNG</span></li><li><span>05 Iconografía</span><span>SVG · PDF · PNG</span></li><li><span>06 Paleta · 07 Tipografías</span><span>PDF · PNG · CSS</span></li><li><span>08 Manual · 09 Aplicaciones</span><span>PDF · PNG</span></li></ul>
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:8mm"><img src="img/svg/el-natural_beige.svg" style="width:44mm" alt="">
   <p style="text-align:right;font-size:9.5pt;line-height:1.6;color:#c9d8c2">Dirección creativa y producción integral<br><b style="color:#fff">Fabricio Benjamín Ortega · Nexo Social Media</b><br>Dirección de Social Media · Micaela Liporacci<br>Dirección general · Federico Aguirre</p></div></div>''', 'verde')
 
 # ---------------- RENDER ----------------
 def build(orient):
     W_, H_ = ('210mm', '297mm') if orient == 'v' else ('297mm', '210mm')
     out = [f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>El Natural · Manual de marca</title><style>@page{{size:{W_} {H_};margin:0}}:root{{--W:{W_};--H:{H_}}}{CSS}</style></head><body class="{orient}">']
-    out.append(f'''<section class="pag portada"><div class="marca"><img class="le" src="img/logo-el-natural.png" alt="El Natural"><img class="vg" src="img/logo-vital-grass.png" alt="Vital Grass"></div>
+    out.append(f'''<section class="pag portada"><div class="marca"><img class="le" src="img/svg/el-natural_color.svg" alt="El Natural"><img class="vg" src="img/svg/vital-grass_color.svg" alt="Vital Grass"></div>
 <div class="barra"><div><b>Manual de marca</b><br><span>El Natural × Vital Grass · versión 1.0 · diciembre 2026</span></div><span style="text-align:right">Dirección creativa y producción integral<br><b style="font:600 12pt Montserrat;color:var(--bosque)">Nexo Social Media</b></span></div></section>''')
     # índice
     idx, n = [], 3
@@ -363,13 +359,13 @@ def build(orient):
     half = (len(idx) + 1) // 2
     out.append(f'''<section class="pag crudo"><div class="run"><span><b>El Natural</b> · Manual de marca</span><span>Índice</span></div>
 <div class="cuerpo"><div class="texto"><h1>Índice</h1><p class="lead">Este manual reúne las reglas para que El Natural y Vital Grass se vean y suenen igual en cada pieza. Ante una duda, la regla es volver a lo esencial.</p>
-<p class="nota">Los logos de este manual son recortes de las piezas aprobadas. La versión final se arma con los vectores originales (SVG / AI).</p></div>
+<p class="nota">Logos e íconos vectorizados desde las láminas de identidad aprobadas. Se reemplazan por los originales del diseñador cuando lleguen.</p></div>
 <div class="vis"><div class="gr" style="grid-template-columns:1fr 1fr;gap:8mm;align-content:start"><ul class="lista">{''.join(idx[:half])}</ul><ul class="lista">{''.join(idx[half:])}</ul></div></div></div>
 <div class="folio"><span>El Natural × Vital Grass</span><b>2</b></div></section>''')
     n = 3
     for p in P:
         if p['kind'] == 'ap':
-            out.append(f'''<section class="pag apertura"><img class="iso" src="img/isotipo-88C34A.png" alt=""><div class="big">{p["num"]}</div><h1>{p["titulo"]}</h1><p>{p["bajada"]}</p>
+            out.append(f'''<section class="pag apertura"><img class="iso" src="img/svg/isotipo_brote.svg" alt=""><div class="big">{p["num"]}</div><h1>{p["titulo"]}</h1><p>{p["bajada"]}</p>
 <div class="folio"><span>El Natural × Vital Grass</span><b>{n}</b></div></section>''')
         else:
             out.append(f'''<section class="pag {p["tema"]}"><div class="run"><span><b>El Natural</b> · Manual de marca</span><span>{p["sec"]}</span></div>
