@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Vital Grass · Etapa 3 · Devolución y acuerdo comercial</title>
+<style>
+  /* Devolución y acuerdo comercial, Etapa 1: El Natural Vital Grass × Nexo (dic. 2026): presencia digital, lenguaje común, análisis de mercado y Etapa 1.
+     Concepto: diseño industrial, la propuesta como una pieza tecnológica que se arma por módulos.
+     Hojas que alternan negro y blanco, tipografía Geist + Geist Mono, verde Vital Grass
+     y el logo de Nexo Social Media con la X en verde. */
+  @font-face { font-family: 'Geist'; font-weight: 400; src: url(fonts/geist-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 500; src: url(fonts/geist-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 600; src: url(fonts/geist-600.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 700; src: url(fonts/geist-700.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist'; font-weight: 800; src: url(fonts/geist-800.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 400; src: url(fonts/geist-mono-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 500; src: url(fonts/geist-mono-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Geist Mono'; font-weight: 600; src: url(fonts/geist-mono-600.woff2) format('woff2'); }
+  @page { size: 1080px 1920px; margin: 0; }
+  :root {
+    --sans: "Geist", "Inter", system-ui, sans-serif; --mono: "Geist Mono", "JetBrains Mono", monospace;
+    --vg: #2f9e43; --vg-claro: #5fcf6b; --vg-osc: #0f3d1c;
+  }
+  .negra { --bg: #0a0b0d; --panel: #121418; --panel2: #171a1f; --linea: #2b2f36; --tx: #f2f3f5; --tx2: #c4c8cf; --mut: #7e848e;
+           --acento: #5fcf6b; --g1: rgba(255,255,255,.045); --g2: rgba(255,255,255,.075); --brillo: rgba(95,207,107,.16);
+           --metal: linear-gradient(135deg, #5d6168, #c9ccd1 22%, #3e4248 45%, #aeb2b8 70%, #4c5056); --tor: #25282d; }
+  .blanca { --bg: #f3f4f1; --panel: #ffffff; --panel2: #fbfcfa; --linea: #d8dbd5; --tx: #0b0d0c; --tx2: #3a3f3b; --mut: #7a8079;
+            --acento: #1f8a36; --g1: rgba(0,0,0,.045); --g2: rgba(0,0,0,.08); --brillo: rgba(47,158,67,.14);
+            --metal: linear-gradient(135deg, #b9bdc3, #f4f5f7 22%, #9a9ea5 45%, #e6e8eb 70%, #a7abb1); --tor: #6d7178; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #0a0b0d; font-family: var(--sans); }
+
+  /* Hoja: grilla de plano + marcas de corte */
+  .hoja { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; padding: 190px 72px 0; color: var(--tx);
+          background:
+            radial-gradient(800px 600px at 85% 8%, var(--brillo), transparent 60%),
+            linear-gradient(var(--g1) 1px, transparent 1px) 0 0 / 40px 40px,
+            linear-gradient(90deg, var(--g1) 1px, transparent 1px) 0 0 / 40px 40px,
+            linear-gradient(var(--g2) 1px, transparent 1px) 0 0 / 200px 200px,
+            linear-gradient(90deg, var(--g2) 1px, transparent 1px) 0 0 / 200px 200px,
+            var(--bg); }
+  .hoja:last-child { break-after: auto; }
+  .corte { position: absolute; width: 34px; height: 34px; border-color: var(--vg); border-style: solid; border-width: 0; }
+  .corte.a { left: 26px; top: 26px; border-left-width: 3px; border-top-width: 3px; }
+  .corte.b { right: 26px; top: 26px; border-right-width: 3px; border-top-width: 3px; }
+  .corte.c { left: 26px; bottom: 26px; border-left-width: 3px; border-bottom-width: 3px; }
+  .corte.d { right: 26px; bottom: 26px; border-right-width: 3px; border-bottom-width: 3px; }
+
+  /* Cabecera tipo rótulo de plano */
+  .rotulo { position: absolute; left: 72px; right: 72px; top: 64px; display: grid; grid-template-columns: auto 1fr auto auto; border: 1.5px solid var(--linea); background: var(--panel); }
+  .rotulo > div { padding: 12px 18px; border-right: 1.5px solid var(--linea); font-family: var(--mono); font-size: 18px; color: var(--tx2); letter-spacing: .04em; display: flex; align-items: center; gap: 12px; }
+  .rotulo > div:last-child { border-right: 0; }
+  .rotulo img { width: 46px; height: 46px; margin: -6px 0; }
+  .rotulo b { color: var(--tx); font-weight: 600; }
+  .rotulo .r { color: var(--acento); font-weight: 600; }
+
+  /* Tipografía */
+  .eti { font-family: var(--mono); font-weight: 500; font-size: 21px; letter-spacing: .18em; text-transform: uppercase; color: var(--acento); display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+  .eti::before { content: ""; width: 46px; height: 4px; background: var(--vg); }
+  .eti i { font-style: normal; font-weight: 400; letter-spacing: .06em; color: var(--mut); }
+  h1 { font-family: var(--sans); font-weight: 700; font-size: 88px; line-height: 1; letter-spacing: -.035em; margin: 0 0 28px; }
+  h1 em { font-style: normal; color: var(--acento); }
+  .lead { font-size: 30px; line-height: 1.45; color: var(--tx2); margin: 0 0 34px; max-width: 900px; }
+  .mono { font-family: var(--mono); }
+
+  /* Pieza metálica con tornillos */
+  .pieza { position: relative; background: linear-gradient(180deg, var(--panel2), var(--panel)); padding: 26px 30px; border: 2px solid; border-image: var(--metal) 1; }
+  .blanca .pieza { box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+  .tornillo { position: absolute; width: 16px; height: 16px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f0f1f3, #8d9198 60%, #3d4046); box-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .tornillo::after { content: ""; position: absolute; left: 3px; right: 3px; top: 7px; height: 2px; background: var(--tor); transform: rotate(45deg); }
+  .t1 { left: 10px; top: 10px; } .t2 { right: 10px; top: 10px; } .t3 { left: 10px; bottom: 10px; } .t4 { right: 10px; bottom: 10px; }
+
+  .led { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 17px; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); }
+  .led::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--vg-claro); box-shadow: 0 0 10px var(--vg-claro); }
+
+  .peligro { position: absolute; left: 0; right: 0; height: 22px; background: repeating-linear-gradient(-45deg, var(--vg) 0 22px, var(--bg) 22px 44px); }
+
+  .pie { position: absolute; left: 72px; right: 72px; bottom: 60px; display: flex; justify-content: space-between; align-items: center;
+         font-family: var(--mono); font-size: 18px; color: var(--mut); letter-spacing: .04em; border-top: 1.5px solid var(--linea); padding-top: 16px; }
+  .pie b { color: var(--tx); font-weight: 600; }
+
+  /* ——— Hoja 1 · Portada ——— */
+  .plano { position: relative; height: 760px; margin: 0 -72px 30px; }
+  .plano img { position: absolute; left: 50%; top: 40px; width: 600px; transform: translateX(-50%); filter: drop-shadow(0 30px 60px rgba(0,0,0,.8)) drop-shadow(0 0 40px rgba(95,207,107,.22)); }
+  .plano svg { position: absolute; inset: 0; }
+  .portada h1 { font-size: 104px; margin-bottom: 20px; }
+  .sub-portada { font-weight: 500; font-size: 30px; letter-spacing: -.01em; color: var(--tx2); margin-bottom: 36px; }
+  .ficha { display: grid; grid-template-columns: 1fr 1fr; border: 1.5px solid var(--linea); background: var(--panel); }
+  .ficha div { padding: 16px 20px; border-right: 1.5px solid var(--linea); border-bottom: 1.5px solid var(--linea); }
+  .ficha div:nth-child(2n) { border-right: 0; }
+  .ficha div:nth-last-child(-n+2) { border-bottom: 0; }
+  .ficha small { display: block; font-family: var(--mono); font-size: 15px; letter-spacing: .12em; color: var(--mut); text-transform: uppercase; margin-bottom: 6px; }
+  .ficha b { font-weight: 600; font-size: 27px; letter-spacing: -.01em; }
+
+  /* ——— Hoja 2 · Vista explotada ——— */
+  .explotada { position: relative; height: 520px; margin: 0 -20px 26px; }
+  .explotada svg { width: 100%; height: 100%; }
+  .modulo { display: grid; grid-template-columns: 120px 1fr; gap: 26px; margin-bottom: 20px; }
+  .modulo .cod { border-right: 2px dashed var(--linea); padding-right: 18px; }
+  .modulo .cod b { display: block; font-weight: 800; font-size: 58px; letter-spacing: -.04em; color: var(--acento); line-height: 1; }
+  .modulo .cod span { display: block; font-family: var(--mono); font-size: 15px; color: var(--mut); margin-top: 10px; line-height: 1.4; }
+  .modulo h2 { font-weight: 700; font-size: 36px; letter-spacing: -.025em; margin: 0 0 4px; }
+  .modulo .spec { display: flex; gap: 20px; align-items: center; font-family: var(--mono); font-size: 18px; color: var(--tx2); margin-bottom: 12px; }
+  .modulo .spec b { color: var(--tx); font-family: var(--sans); font-weight: 700; font-size: 30px; letter-spacing: -.02em; }
+  .modulo ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
+  .modulo li { position: relative; padding-left: 22px; font-size: 21px; line-height: 1.32; color: var(--tx2); margin-bottom: 7px; break-inside: avoid; }
+  .modulo li::before { content: ""; position: absolute; left: 0; top: 10px; width: 10px; height: 2px; background: var(--vg); }
+
+  /* ——— Hoja 3 · Expansiones ——— */
+  .grupo-t { font-family: var(--mono); font-size: 17px; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); margin: 6px 0 12px; display: flex; align-items: center; gap: 14px; }
+  .grupo-t::after { content: ""; flex: 1; height: 1.5px; background: var(--linea); }
+  .exps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+  .exp { padding: 22px 24px 20px; }
+  .exp .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .exp .code { font-family: var(--mono); font-size: 16px; color: var(--acento); letter-spacing: .08em; padding: 3px 10px; border: 1.5px solid var(--vg); }
+  .exp .pin { display: flex; gap: 5px; } .exp .pin i { width: 7px; height: 14px; background: #3a3e45; border-radius: 1px; }
+  .exp b { font-weight: 600; font-size: 28px; line-height: 1.12; letter-spacing: -.02em; display: block; margin-bottom: 6px; }
+  .exp span { font-size: 20px; line-height: 1.38; color: var(--tx2); }
+  .exp.nueva { background: linear-gradient(160deg, #10301a, #0a1a0f); border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; box-shadow: 0 0 30px rgba(95,207,107,.15); }
+  .exp.nueva .code { background: var(--vg); color: #fff; border-color: var(--vg); }
+  .by { font-family: var(--mono); font-size: 19px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); margin: -10px 0 26px; }
+  .by b { color: var(--tx); font-weight: 600; }
+  .aviso { font-family: var(--mono); font-size: 16px; line-height: 1.55; color: var(--mut); border-left: 3px solid var(--vg); padding-left: 14px; }
+
+  /* ——— Hoja 4 · Puesta en marcha ——— */
+  .vision { font-weight: 500; font-size: 44px; line-height: 1.2; letter-spacing: -.025em; margin: 0 0 32px; }
+  .vision em { font-style: normal; color: var(--acento); }
+  .medidor { display: grid; grid-template-columns: 330px 1fr; gap: 30px; align-items: center; margin-bottom: 34px; padding: 26px 30px; }
+  .medidor p { margin: 0; font-size: 25px; line-height: 1.45; color: var(--tx2); }
+  .medidor p b { display: block; font-weight: 700; font-size: 32px; letter-spacing: -.02em; color: var(--tx); margin-bottom: 10px; line-height: 1.15; }
+  .arranque { display: flex; align-items: center; gap: 26px; padding: 30px 30px; margin-bottom: 40px; background: linear-gradient(90deg, #0f3d1c, #0a2412); border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; color: #fff; }
+  .arranque .boton { flex: none; width: 96px; height: 96px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #9af5a5, #2f9e43 55%, #0d3a19); box-shadow: 0 0 0 6px #1a1c20, 0 0 0 9px #8d9198, 0 0 34px rgba(95,207,107,.6);
+                      display: grid; place-items: center; font-family: var(--mono); font-weight: 600; font-size: 18px; color: #fff; letter-spacing: .08em; }
+  .arranque b { font-weight: 700; font-size: 38px; letter-spacing: -.025em; display: block; margin-bottom: 6px; }
+  .arranque span { font-size: 23px; color: #d5ecd8; line-height: 1.4; }
+  .aprob { border: 1.5px solid var(--linea); background: var(--panel); margin-top: 10px; }
+  .aprob .h { display: grid; grid-template-columns: 1.1fr 1.3fr .8fr; font-family: var(--mono); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); border-bottom: 1.5px solid var(--linea); }
+  .aprob .f { display: grid; grid-template-columns: 1.1fr 1.3fr .8fr; border-bottom: 1.5px solid var(--linea); }
+  .aprob .f:last-child { border-bottom: 0; }
+  .aprob .h > div, .aprob .f > div { padding: 24px 18px; border-right: 1.5px solid var(--linea); }
+  .aprob .h > div:last-child, .aprob .f > div:last-child { border-right: 0; }
+  .aprob .f b { font-weight: 600; font-size: 28px; letter-spacing: -.015em; }
+  .aprob .f span { font-size: 20px; color: var(--tx2); line-height: 1.3; display: block; }
+  .aprob .firma { border-bottom: 1.5px dashed var(--mut); height: 44px; }
+
+  /* ——— Acuerdo y proyección ——— */
+  .flujo { display: grid; gap: 14px; margin: 10px 0 30px; }
+  .paso { display: grid; grid-template-columns: 90px 1fr; gap: 24px; align-items: center; padding: 22px 28px; }
+  .paso .nro { font-weight: 800; font-size: 56px; letter-spacing: -.04em; color: var(--acento); line-height: 1; }
+  .paso b { display: block; font-weight: 700; font-size: 34px; letter-spacing: -.02em; margin-bottom: 4px; }
+  .paso span { font-size: 23px; line-height: 1.4; color: var(--tx2); }
+  .paso.clave { border-image: linear-gradient(135deg, #8ef09a, #1d6b2e 40%, #5fcf6b 70%, #124a20) 1; }
+  .tabla { width: 100%; border-collapse: collapse; background: var(--panel); border: 1.5px solid var(--linea); margin-bottom: 26px; }
+  .tabla th { font-family: var(--mono); font-weight: 500; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); text-align: left; padding: 14px 16px; border-bottom: 1.5px solid var(--linea); }
+  .tabla td { font-size: 21px; line-height: 1.35; color: var(--tx2); padding: 14px 16px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  .tabla tr:last-child td { border-bottom: 0; }
+  .tabla td b { color: var(--tx); font-weight: 600; }
+  .tabla td.n { text-align: right; font-family: var(--mono); font-size: 20px; color: var(--tx); white-space: nowrap; }
+  .tabla tr.dest td { background: rgba(47,158,67,.10); }
+  .tabla tr.dest td:first-child { box-shadow: inset 4px 0 0 var(--vg); }
+  .rol { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .rol .pieza { padding: 22px 28px; }
+  .rol .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 8px; }
+  .rol .cab b { font-weight: 700; font-size: 32px; letter-spacing: -.02em; }
+  .rol .cab span { font-family: var(--mono); font-size: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); }
+  .rol p { margin: 0 0 8px; font-size: 21px; line-height: 1.4; color: var(--tx2); }
+  .rol .cobra { font-family: var(--mono); font-size: 17px; color: var(--tx); border-top: 1px dashed var(--linea); padding-top: 10px; margin-top: 6px; }
+  .rol .cobra em { font-style: normal; color: var(--acento); }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
+  .kpi { padding: 20px 22px; }
+  .kpi small { display: block; font-family: var(--mono); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); margin-bottom: 6px; }
+  .kpi b { font-weight: 700; font-size: 46px; letter-spacing: -.035em; display: block; line-height: 1.05; }
+  .kpi span { font-size: 18px; color: var(--tx2); }
+  .kpi.on b { color: var(--acento); }
+  .grafico { padding: 18px 20px 10px; margin-bottom: 22px; }
+  .nota { font-family: var(--mono); font-size: 16px; line-height: 1.55; color: var(--mut); border-left: 3px solid var(--vg); padding-left: 14px; margin: 0 0 18px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .reparto { display: flex; height: 56px; margin: 8px 0 12px; border: 1.5px solid var(--linea); }
+  .reparto div { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 17px; color: #fff; }
+  .comision-v { display: grid; grid-template-columns: 170px 1fr; gap: 24px; align-items: center; padding: 26px 30px; margin-bottom: 24px; }
+  .comision-v > b { font-weight: 800; font-size: 92px; letter-spacing: -.05em; color: var(--acento); line-height: 1; }
+  .comision-v strong { display: block; font-weight: 700; font-size: 30px; letter-spacing: -.02em; margin-bottom: 8px; }
+  .comision-v span { font-size: 21px; line-height: 1.4; color: var(--tx2); }
+
+  .voz { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 24px; }
+  .voz .pieza { padding: 20px 22px; }
+  .voz b { display: block; font-weight: 700; font-size: 30px; letter-spacing: -.02em; margin-bottom: 6px; color: var(--acento); }
+  .voz span { font-size: 19px; line-height: 1.4; color: var(--tx2); }
+  .sino { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+  .sino .pieza { padding: 20px 24px; }
+  .sino h3 { margin: 0 0 10px; font-family: var(--mono); font-weight: 500; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; }
+  .sino .si h3 { color: var(--acento); } .sino .no h3 { color: #e0787b; }
+  .sino p { margin: 0 0 8px; font-size: 21px; line-height: 1.35; color: var(--tx); }
+  .sino .no p { color: var(--tx2); text-decoration: line-through; text-decoration-color: rgba(224,120,123,.7); }
+  .puntos { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+  .puntos span { font-family: var(--mono); font-size: 16px; letter-spacing: .06em; padding: 8px 14px; border: 1.5px solid var(--vg); color: var(--tx); }
+  .semanas { display: grid; gap: 12px; margin-bottom: 22px; }
+  .sem { display: grid; grid-template-columns: 120px 1fr; gap: 22px; padding: 18px 24px; align-items: start; }
+  .sem .s { font-family: var(--mono); font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); }
+  .sem .s b { display: block; font-family: var(--sans); font-weight: 800; font-size: 46px; letter-spacing: -.04em; color: var(--acento); line-height: 1; }
+  .sem h3 { margin: 0 0 4px; font-weight: 700; font-size: 28px; letter-spacing: -.02em; }
+  .sem p { margin: 0; font-size: 20px; line-height: 1.4; color: var(--tx2); }
+  .fuentes { font-family: var(--mono); font-size: 14px; line-height: 1.5; color: var(--mut); margin: 0; }
+  .lect { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+  .lect .pieza { padding: 18px 22px; }
+  .lect b { display: block; font-weight: 700; font-size: 24px; letter-spacing: -.015em; margin-bottom: 6px; }
+  .lect span { font-size: 19px; line-height: 1.4; color: var(--tx2); }
+
+  .hoja .kpi { padding: 24px 24px; } .hoja .kpi b { font-size: 42px; } .hoja .kpi span { font-size: 19px; }
+  .hoja .lead { font-size: 32px; }
+  .lect .pieza { padding: 24px 26px; } .lect b { font-size: 27px; } .lect span { font-size: 21px; }
+  .tabla td { font-size: 23px; padding: 16px 18px; } .tabla td.n { font-size: 22px; }
+  .voz .pieza { padding: 26px 24px; } .voz span { font-size: 21px; }
+  .sino .pieza { padding: 24px 26px; } .sino p { font-size: 24px; margin-bottom: 12px; }
+  .puntos span { font-size: 18px; padding: 10px 16px; }
+  .sem { padding: 22px 26px; } .sem h3 { font-size: 30px; } .sem p { font-size: 22px; }
+  .tramo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 26px; }
+  .tramo div { padding: 18px 20px; border: 1.5px solid var(--linea); font-size: 19px; line-height: 1.35; color: var(--tx2); }
+  .tramo div b { display: block; font-family: var(--mono); font-weight: 500; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); margin-bottom: 6px; }
+  .tramo div.on { border-color: var(--vg); background: rgba(47,158,67,.12); color: var(--tx); }
+  .tramo div.on b { color: var(--acento); }
+  .bio { display: grid; grid-template-columns: 96px 1fr; gap: 22px; align-items: center; padding: 22px 26px; margin-bottom: 18px; }
+  .bio img { width: 96px; height: 96px; }
+  .bio b { display: block; font-weight: 700; font-size: 26px; margin-bottom: 4px; }
+  .bio span { display: block; font-size: 21px; line-height: 1.4; color: var(--tx2); }
+  .bio i { font-style: normal; color: var(--acento); }
+  .check { list-style: none; margin: 0 0 22px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
+  .check li { position: relative; padding-left: 36px; font-size: 21px; line-height: 1.35; color: var(--tx); }
+  .check li::before { content: ""; position: absolute; left: 0; top: 3px; width: 22px; height: 22px; border: 2px solid var(--vg); background: linear-gradient(var(--vg), var(--vg)) center / 10px 10px no-repeat; }
+
+  .firmas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1.5px solid var(--linea); margin-top: 26px; }
+  .firmas > div { padding: 16px 16px 14px; border-right: 1.5px solid var(--linea); }
+  .firmas > div:last-child { border-right: 0; }
+  .firmas b { display: block; font-weight: 600; font-size: 21px; letter-spacing: -.01em; }
+  .firmas span { display: block; font-size: 16px; color: var(--tx2); line-height: 1.3; min-height: 42px; }
+  .firmas i { display: block; border-bottom: 1.5px dashed var(--mut); height: 40px; }
+  .hoja h1.portada { font-size: 84px; }
+</style>
+</head>
+<body>
+<section class="hoja negra">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>ETAPA 3 · <b>Devolución y acuerdo comercial</b></div><div>REV <span class="r">E</span></div><div>HOJA <b>01/04</b></div></div>
+
+  <div class="eti">El Natural Vital Grass <i>/ Etapa 3 · Gestión total y Meta</i></div>
+  <h1 class="portada">Devolución y acuerdo comercial con <em>Nexo Social Media</em></h1>
+  <p class="lead">Con marca y contenido andando, la Etapa 3 suma la gestión diaria de la cuenta y la pauta en Meta. Cada mensaje se responde y se lleva al WhatsApp para cerrar la venta.</p>
+  <div class="grupo-t">Cómo se arma</div>
+  <div class="kpis">
+    <div class="kpi pieza"><small>Gestión de redes</small><b>$500.000</b><span>por mes · Nexo Social Media</span></div>
+    <div class="kpi pieza"><small>Pauta sugerida</small><b>$600.000</b><span>por mes · la paga Vital Grass a Meta</span></div>
+    <div class="kpi pieza on"><small>Comisión</small><b>10%</b><span>referencial, solo venta de productos</span></div>
+  </div>
+  <div class="arranque pieza">
+    <div class="boton">M3</div>
+    <div><b>Lo que hacemos ahora: Etapa 3</b><span>Desde el mes 3 · comunidad, ventas por WhatsApp y campañas en Meta · $500.000 por mes.</span></div>
+  </div>
+  <div class="tramo"><div><b>Lista · Etapa 1</b>Presencia digital y un mismo lenguaje.</div><div><b>Lista · Etapa 2</b>Estrategia y contenido semanal.</div><div class="on"><b>Ahora · Etapa 3</b>Gestión total y campañas en Meta.</div></div>
+  <div class="pie"><span>Cada mensaje es una venta posible.</span><span><b>NX-SM</b> · VG-2612-E3</span></div>
+</section>
+<section class="hoja blanca">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>GESTIÓN · <b>Comunidad y ventas</b></div><div>REV <span class="r">E</span></div><div>HOJA <b>02/04</b></div></div>
+
+  <div class="eti">Gestión total</div>
+  <h1>La cuenta, <em>atendida todos los días</em></h1>
+  <p class="lead">Nexo Social Media toma la operación de Instagram: publica, responde, ordena los pedidos y mide. Vital Grass se ocupa del producto y las entregas.</p>
+  <table class="tabla">
+    <tr><th>Frecuencia</th><th>Qué hacemos</th></tr>
+    <tr><td><b>Todos los días</b></td><td>Respuesta a comentarios y mensajes, historias y derivación de pedidos al WhatsApp.</td></tr>
+    <tr><td><b>Cada semana</b></td><td>Publicación del calendario, ajuste de anuncios y seguimiento de consultas sin cerrar.</td></tr>
+    <tr><td><b>Cada mes</b></td><td>Reporte de alcance, mensajes, ventas y suscripciones. Plan del mes siguiente.</td></tr>
+    <tr class="dest"><td><b>Siempre</b></td><td>El mismo tono de la guía de voz, en cada respuesta.</td></tr>
+  </table>
+  <div class="lect">
+    <div class="pieza"><b>Suscripción</b><span>Recordatorios y beneficios para que quien compra una vez se quede todos los meses.</span></div>
+    <div class="pieza"><b>Influencers</b><span>Coordinación de microinfluencers del bienestar con canje de producto y código propio.</span></div>
+  </div>
+  <div class="pie"><span>Micaela Liporacci · Dirección de Social Media de Nexo.</span><span><b>NX-SM</b> · VG-2612-E3</span></div>
+</section>
+<section class="hoja negra">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>META · <b>Campañas pagas</b></div><div>REV <span class="r">E</span></div><div>HOJA <b>03/04</b></div></div>
+
+  <div class="eti">Pauta en Meta</div>
+  <h1>Anuncios que llevan <em>a probar el shot</em></h1>
+  <div class="flujo">
+    <div class="paso pieza"><div class="nro">01</div><div><b>Conocer</b><span>Reels del ritual y del cultivo para gente cercana a Mar del Plata, Chapadmalal y CABA interesada en bienestar.</span></div></div>
+    <div class="paso pieza"><div class="nro">02</div><div><b>Escribir</b><span>Anuncios con botón a WhatsApp e Instagram: "Pedí tu primer shot".</span></div></div>
+    <div class="paso pieza clave"><div class="nro">03</div><div><b>Quedarse</b><span>Remarketing a quien ya escribió o compró, con la suscripción mensual.</span></div></div>
+  </div>
+  <div class="grupo-t">Escenario base · estimación Nexo</div>
+  <div class="kpis">
+    <div class="kpi pieza"><small>Costo por contacto</small><b>~$2.200</b><span>estimado, se ajusta con datos reales</span></div>
+    <div class="kpi pieza"><small>Contactos por pauta</small><b>~270</b><span>por mes con $600.000</span></div>
+    <div class="kpi pieza on"><small>Primeras compras</small><b>~30</b><span>por mes, si cierra 1 de cada 8</span></div>
+  </div>
+  <p class="nota">Son estimaciones para arrancar, no resultados garantizados. A los 90 días se revisan con datos reales de la cuenta.</p>
+  <div class="pie"><span>La pauta se paga directo a Meta, fuera del fee.</span><span><b>NX-SM</b> · VG-2612-E3</span></div>
+</section>
+<section class="hoja blanca">
+  <i class="corte a"></i><i class="corte b"></i><i class="corte c"></i><i class="corte d"></i>
+  <div class="rotulo"><div><img src="img/nexo-sm-verde.png" alt=""></div><div>ACUERDO · <b>Inversión Etapa 3</b></div><div>REV <span class="r">E</span></div><div>HOJA <b>04/04</b></div></div>
+
+  <div class="eti">Etapa 3 <i>/ desde el mes 3</i></div>
+  <h1>Inversión de <em>la Etapa 3</em></h1>
+  <table class="tabla">
+    <tr><td><b>Gestión de redes y comunidad</b> · Micaela Liporacci</td><td class="n">Incluido</td></tr>
+    <tr><td><b>Armado y optimización de campañas en Meta</b></td><td class="n">Incluido</td></tr>
+    <tr class="dest"><td><b>Total Etapa 3 · fee mensual</b></td><td class="n"><b>$500.000 / mes</b></td></tr>
+    <tr><td><b>Etapa 2 + Etapa 3</b> · fee mensual conjunto</td><td class="n">$1.400.000 / mes</td></tr>
+    <tr><td><b>Pauta en Meta</b> · la paga Vital Grass directo a Meta</td><td class="n">$600.000 / mes sugerido</td></tr>
+  </table>
+  <div class="comision-v pieza"><i class="tornillo t2"></i><i class="tornillo t4"></i>
+    <b>10%</b><div><strong>Comisión referencial, solo sobre la venta de productos</strong><span>Ventas por códigos, links y WhatsApp de los canales de Nexo. Se liquida a mes vencido con el reporte. A conversar.</span></div></div>
+  <ul class="check">
+    <li>Mensajes respondidos todos los días</li><li>Campañas activas y optimizadas</li>
+    <li>Pedidos derivados a WhatsApp</li><li>Reporte mensual de ventas</li>
+  </ul>
+  <p class="nota">Necesitamos: acceso a la cuenta publicitaria, medio de pago cargado en Meta y respuesta de pedidos en WhatsApp dentro del día. Pago en efectivo y canje según lo acordado. Las activaciones se trabajan en formato de co-producción.</p>
+  <div class="firmas">
+    <div><b>Federico Aguirre</b><span>Director de Nexo Studios</span><i></i></div>
+    <div><b>Micaela Liporacci</b><span>Dirección de Social Media de Nexo</span><i></i></div>
+    <div><b>Benjamín Ortega</b><span>Producción Integral Nexo</span><i></i></div>
+    <div><b>El Natural Vital Grass</b><span>Fundador/a</span><i></i></div>
+  </div>
+  <div class="pie"><span>Federico Aguirre · Micaela Liporacci · Benjamín Ortega</span><span><b>NX-SM</b> · VG-2612-E3</span></div>
+</section>
+</body>
+</html>
