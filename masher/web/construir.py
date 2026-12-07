@@ -584,17 +584,28 @@ DOM = CFG['dominio'].rstrip('/') if CFG['dominio'] else ''
 NEGOCIO = {'@context': 'https://schema.org', '@type': 'HardwareStore', '@id': (DOM + '/#negocio') if DOM else None,
            'name': CFG.get('nombre_ficha', 'Masherr Ferretería Industrial'), 'url': (DOM + '/') if DOM else None,
            'logo': (DOM + '/assets/img/icono-512.png') if DOM else None, 'image': (DOM + '/assets/img/compartir.jpg') if DOM else None,
-           'description': 'Ferretería industrial en Villa Lynch, San Martín. Herramientas eléctricas y manuales, máquinas, soldadura, discos, brocas e insumos para industria, talleres, mantenimiento y obra.',
+           'description': 'Ferretería industrial en Villa Lynch, San Martín. Herramientas eléctricas e inalámbricas, máquinas, soldadura, discos y abrasivos, fijaciones, bulonería e insumos para industria, talleres, obra, organismos públicos y hogar. Presupuestos para empresas y envíos a toda la Argentina. Proveedores del Estado nacional y provincial.',
+           'slogan': 'Herramientas, máquinas e insumos para trabajar bien.',
+           'knowsAbout': ['Herramientas eléctricas', 'Herramientas inalámbricas', 'Soldadura', 'Abrasivos', 'Bulonería', 'Fijaciones', 'Insumos industriales', 'Mantenimiento industrial'],
+           'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Productos', 'itemListElement': [
+               {'@type': 'OfferCatalog', 'name': c[1], 'url': (DOM + f'/categoria/{c[0]}/') if DOM else None} for c in cats_usadas] + [
+               {'@type': 'OfferCatalog', 'name': 'Consumibles e insumos', 'url': (DOM + '/consumibles/') if DOM else None}]},
+           'makesOffer': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': n, 'description': d}} for n, d in [
+               ('Presupuestos para empresas', 'Cotización por lista, planilla o pliego para empresas, industria y obra.'),
+               ('Envíos a toda la Argentina', 'Despacho por transporte o expreso a todas las provincias.'),
+               ('Ventas al sector público', 'Proveedores del Estado nacional y provincial: compras directas y licitaciones.'),
+               ('Asesoramiento técnico', 'Selección de herramientas e insumos según el trabajo.')]],
            'telephone': '+54 11 4752-5210',
            'address': {'@type': 'PostalAddress', 'streetAddress': CFG['direccion'], 'addressLocality': 'Villa Lynch', 'postalCode': CFG.get('codigo_postal'), 'addressRegion': 'Buenos Aires', 'addressCountry': 'AR'},
-           'areaServed': [{'@type': 'City', 'name': z} for z in CFG.get('zona', [])],
+           'areaServed': [{'@type': 'City', 'name': z} for z in CFG.get('zona', [])] + [{'@type': 'Country', 'name': 'Argentina'}],
            'hasMap': CFG['mapa'],
-           'contactPoint': {'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': '+' + CFG['whatsapp'], 'availableLanguage': 'es'},
+           'contactPoint': [{'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': '+' + CFG['whatsapp'], 'availableLanguage': 'es', 'areaServed': 'AR'},
+                            {'@type': 'ContactPoint', 'contactType': 'customer service', 'telephone': '+54 11 4752-5210', 'availableLanguage': 'es'}],
            'sameAs': [x['url'] for _, _, x in redes_activas]}
 if CFG.get('horarios_schema'): NEGOCIO['openingHours'] = CFG['horarios_schema']
 NEGOCIO = {k: v for k, v in NEGOCIO.items() if v}
 
-pagina('index.html', 'Masherr · Ferretería industrial en Villa Lynch, San Martín', 'Herramientas, máquinas e insumos industriales en Villa Lynch, San Martín. Comprá online y cerrá tu pedido por WhatsApp.', inicio, actual='',
+pagina('index.html', 'Masherr · Ferretería industrial en Villa Lynch, San Martín', 'Ferretería industrial en Villa Lynch, San Martín: herramientas, máquinas, consumibles e insumos. Presupuestos para empresas, envíos a toda la Argentina y compra online.', inicio, actual='',
        jsonld=NEGOCIO)
 
 # ---------------------------------------------------------------- Tienda
@@ -850,8 +861,11 @@ PREGUNTAS = [
  ('¿Dónde queda Masherr?', f"En {CFG['direccion']}, Villa Lynch, partido de General San Martín, provincia de Buenos Aires."),
  ('¿Qué horario tiene la ferretería?', CFG['horarios'] + '. Domingos y feriados, cerrado.'),
  ('¿Puedo comprar sin ir al local?', 'Sí. Armá el pedido en la tienda de la web y envialo por WhatsApp. Te confirmamos precio, stock, retiro o envío y forma de pago.'),
- ('¿Venden a empresas y talleres?', 'Sí. Cotizamos pedidos para industrias, talleres, mantenimiento y obra desde la sección Empresas o por WhatsApp.'),
- ('¿Qué marcas trabajan?', 'Bosch, DeWalt, Stanley, Milwaukee, Black+Decker, Karcher, Bahco, Emtop, Nebraska, Isard, Pegaso y más de 40 marcas.'),
+ ('¿Venden a empresas y talleres?', 'Sí. Cotizamos pedidos para industrias, talleres, mantenimiento y obra: mandanos tu lista, planilla o pliego desde la sección Empresas o por WhatsApp.'),
+ ('¿Hacen envíos al interior?', 'Sí, despachamos a toda la Argentina por transporte o expreso. El costo se coordina en cada presupuesto. En San Martín y alrededores también podés retirar en el local.'),
+ ('¿Venden al sector público?', 'Sí. Somos proveedores del Estado nacional y provincial y cotizamos compras directas, contrataciones y licitaciones según pliego.'),
+ ('¿Tienen electrodos, discos y bulonería?', 'Sí: electrodos, alambre MIG, discos de corte y desbaste, piedras abrasivas, bulonería, tuercas, cianoacrilatos, siliconas y selladores. Pedidos por cantidad y de reposición.'),
+ ('¿Qué marcas trabajan?', 'Milwaukee, Bosch, DeWalt, Stanley, Bremen, Fischer, Bahco, Kärcher, Black+Decker, Pegaso, Foxtter, Nebraska, Emtop y más de 40 marcas.'),
 ]
 r = '../'
 cats_txt = ''.join(f'<li><a class="tile-cat" href="{r}categoria/{c[0]}/"><b>{e(c[1])}</b><span>{conteo[c[0]]} productos {ic("flecha")}</span></a></li>' for c in cats_usadas)
@@ -871,6 +885,11 @@ local = f"""
     <p class="bajada">Atendemos a vecinos, profesionales, talleres e industrias de {', '.join(CFG.get('zona', [])[:-1])} y {CFG.get('zona', [''])[-1]}.</p></div>
   <div class="mapa"><button class="boton secundario" type="button" onclick="this.parentNode.innerHTML='&lt;iframe title=&quot;Mapa de Masherr&quot; src=&quot;https://www.google.com/maps?q=Ferreteria+Industrial+Masherr,+Calle+38+4335,+Villa+Lynch&amp;output=embed&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;'">{ic('ubicacion')}Ver mapa</button></div>
 </div></section>
+<section class="seccion azul banda" aria-labelledby="t-fsm-emp"><div class="rayas" aria-hidden="true"></div><div class="contenedor">
+  <div><p class="rotulo">Empresas, industria y sector público</p><h2 class="titulo-seccion" id="t-fsm-emp">Proveedor industrial de San Martín, con envíos a todo el país.</h2>
+  <p class="bajada">Presupuestos por lista, planilla o pliego, consumibles por cantidad y cuentas para empresas. Proveedores del Estado nacional y provincial.</p></div>
+  <p style="display:flex;flex-wrap:wrap;gap:10px"><a class="boton claro" href="{r}empresas/">Pedir presupuesto</a><a class="boton borde-claro" href="{r}consumibles/">Ver consumibles</a></p>
+</div></section>
 <section class="seccion suave" aria-labelledby="t-fsm-cat"><div class="contenedor">
   <p class="rotulo">Qué vas a encontrar</p><h2 class="titulo-seccion" id="t-fsm-cat">Todo para el taller, la obra y la casa.</h2>
   <ul class="grilla-cat">{cats_txt}</ul></div></section>
@@ -881,7 +900,7 @@ local = f"""
 ld = {'@context': 'https://schema.org', '@graph': [NEGOCIO, {'@type': 'FAQPage', 'mainEntity': [
       {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in PREGUNTAS]}]}
 pagina('ferreteria-san-martin/index.html', 'Ferretería en San Martín · Masherr, Villa Lynch',
-       'Ferretería industrial en San Martín: local en Calle 38 4335, Villa Lynch. Herramientas, máquinas e insumos. Horario, cómo llegar, WhatsApp y tienda online.',
+       'Ferretería industrial en San Martín: local en Calle 38 4335, Villa Lynch. Herramientas, máquinas, consumibles e insumos para empresas e industria. Horario, cómo llegar y envíos a todo el país.',
        local, jsonld=ld)
 
 # ---------------------------------------------------------------- Comunidad
