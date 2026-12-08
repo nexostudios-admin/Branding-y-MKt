@@ -14,7 +14,8 @@ window.SITIO = {
 
   // WhatsApp de pedidos: número en formato internacional, sin + ni espacios.
   // Vacío = los botones de pedido llevan al Instagram (mensaje directo).
-  whatsapp: { numero: '', mensaje: 'Hola! Quiero pedir mi primer shot de Vital Grass 🌱' },
+  whatsapp: { numero: '', grupo: '',   // grupo: link de invitación al grupo Comunidad Vital (chat.whatsapp.com/...)
+    mensaje: 'Hola! Quiero pedir mi primer shot de Vital Grass 🌱' },
 
   // DESTINO DE COMPRA
   // 'instagram' → primera etapa: los botones "Comprar" llevan al Instagram / WhatsApp.

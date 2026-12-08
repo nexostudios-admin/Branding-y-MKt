@@ -8,6 +8,9 @@
   const waURL = wa.numero ? 'https://wa.me/' + wa.numero + '?text=' + encodeURIComponent(wa.mensaje || '') : '';
   const liberty = compra.destino === 'liberty' && compra.libertyUrl;
 
+  // Sin base de datos todavía: se ocultan cuenta y publicación
+  if (!(C.supabase && C.supabase.url && C.supabase.anonKey)) document.documentElement.classList.add('sin-nube');
+
   // Menú móvil
   const btn = document.querySelector('.menu-btn'), links = document.querySelector('.links');
   if (btn && links) btn.addEventListener('click', () => {

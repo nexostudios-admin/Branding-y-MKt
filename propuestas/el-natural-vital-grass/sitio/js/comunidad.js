@@ -3,7 +3,26 @@
   const N = window.Nube, raiz = document.getElementById('foro');
   if (!raiz) return;
   const main = document.getElementById('foro-main'), catsEl = document.getElementById('foro-cats');
-  if (!N || !N.listo) { main.innerHTML = '<p class="aviso">El foro se está configurando. Volvé en unos minutos.</p>'; return; }
+  if (!N || !N.listo) { vital(); return; }
+  function vital() {
+    // Mientras el foro no está conectado: grupo Comunidad Vital por WhatsApp o Instagram
+    const C = window.SITIO || {}, ig = C.instagram || {}, wa = C.whatsapp || {};
+    const grupo = wa.grupo || '', dm = 'https://ig.me/m/' + (ig.usuario || '');
+    catsEl.parentElement.querySelector('.cats').remove();
+    main.innerHTML = `
+      <div class="nota" style="gap:16px">
+        <p class="eyebrow">Comunidad Vital</p>
+        <h2 style="font-size:clamp(30px,3.6vw,44px)">Un espacio para quienes eligen lo natural, lo simple y lo que hace bien.</h2>
+        <p class="lead">Nos acompañamos en el ritual de lo natural y, sobre todo, nos motivamos para sostener el hábito día a día. Respetamos el silencio, valoramos la escucha y nos hablamos desde el corazón.</p>
+        <div class="dos" style="gap:20px;align-items:start;margin-top:6px">
+          <div><h3>Qué vas a recibir</h3><ul class="lista" style="margin-top:10px"><li>Tips y formas de tomar Vital Grass.</li><li>Mini rituales semanales.</li><li>Ideas de alimentación consciente.</li><li>Un espacio para compartir y preguntar.</li></ul></div>
+          <div><h3>Cómo sumarte</h3><p class="muted" style="margin-top:10px">${grupo ? 'Entrá al grupo de WhatsApp y contanos desde dónde te sumás.' : 'Escribinos por Instagram y te pasamos el link del grupo de WhatsApp.'}</p>
+            <div class="acc" style="margin-top:16px">${grupo ? `<a class="btn fill" href="${grupo}" target="_blank" rel="noopener">Sumarme al grupo</a>` : `<a class="btn fill" href="${dm}" target="_blank" rel="noopener">Quiero sumarme</a>`}<a class="btn" href="${ig.url}" target="_blank" rel="noopener">Seguir en Instagram</a></div></div>
+        </div>
+        <p class="aviso" style="margin-top:6px">Muy pronto: el foro de la web, con tu perfil, publicaciones, fotos y videos.</p>
+      </div>`;
+  }
+  if (!N || !N.listo) return;
   const { sb, esc } = N;
   let cat = 'todas', yo = null, pagina = 0, gustos = new Set(), cargando = false;
   const POR = 15;
