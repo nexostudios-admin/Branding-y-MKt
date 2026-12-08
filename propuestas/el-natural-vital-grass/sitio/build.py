@@ -9,12 +9,12 @@ FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel
            '&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">')
 IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
 NAV = [('index.html', 'Inicio'), ('index.html#nosotros', 'Nosotros'), ('vital-grass.html', 'Vital Grass'),
-       ('eventos.html', 'Eventos'), ('comunidad.html', 'Comunidad'), ('index.html#contacto', 'Contacto')]
+       ('eventos.html', 'Eventos'), ('comunidad.html', 'Comunidad'), ('index.html#contacto', 'Contacto'), ('cuenta.html', 'Mi cuenta')]
 
 
 def pagina(archivo, titulo, desc, cuerpo, scripts=()):
-    links = ''.join(f'<a href="{h}"{" aria-current=page" if h == archivo else ""}>{t}</a>' for h, t in NAV)
-    extra = ''.join(f'<script src="js/{s}" defer></script>' for s in scripts)
+    links = ''.join(f'<a href="{h}"{" aria-current=page" if h == archivo else ""}{" data-cuenta" if h == "cuenta.html" else ""}>{t}</a>' for h, t in NAV)
+    extra = ''.join(f'<script src="{s if s.startswith("http") else "js/" + s}" defer></script>' for s in scripts)
     html = f'''<!doctype html>
 <html lang="es">
 <head>
@@ -214,19 +214,31 @@ pagina('eventos.html', 'Eventos 2027 · El Natural', 'Calendario de eventos El N
 ''', scripts=('eventos.js',))
 
 # ------------------------------------------------------------------ COMUNIDAD
-pagina('comunidad.html', 'Comunidad · El Natural', 'Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos.', '''
-<section class="band" style="padding-bottom:32px"><div class="wrap">
-  <p class="eyebrow">Comunidad</p><h1 style="font-size:clamp(40px,5.6vw,72px);max-width:16ch">El foro de Vital Grass.</h1>
-  <p class="lead" style="margin-top:18px">Compartí cómo sumás el shot verde a tu día, preguntá, contá tu experiencia y aprendé a cultivar en casa con la comunidad.</p>
+NUBE = ('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js', 'nube.js')
+REGLAS = '''<div class="aviso" style="margin-top:20px"><b>Reglas de la comunidad</b>
+      <ul class="reglas" style="padding-left:18px;margin:8px 0 0">
+        <li>Respeto siempre.</li><li>Compartimos experiencias, no promesas de salud.</li>
+        <li>Nada reemplaza la consulta médica.</li><li>Sin spam ni ventas de terceros.</li><li>El equipo modera las conversaciones.</li></ul></div>'''
+
+pagina('comunidad.html', 'Comunidad · El Natural', 'Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos. Compartí textos, fotos, videos y tus redes.', f'''
+<section class="band" style="padding-bottom:32px"><div class="wrap cab" style="margin:0;align-items:end">
+  <div><p class="eyebrow">Comunidad</p><h1 style="font-size:clamp(40px,5.6vw,72px);max-width:16ch">El foro de Vital Grass.</h1>
+  <p class="lead" style="margin-top:18px">Compartí cómo sumás el shot verde a tu día con textos, fotos, videos y tus redes. Preguntá, contá tu experiencia y aprendé a cultivar en casa.</p></div>
+  <a class="btn fill" href="cuenta.html#publicar">Compartir algo</a>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap foro" id="foro">
   <aside>
     <div class="cats" id="foro-cats" role="group" aria-label="Categorías"></div>
-    <div class="aviso" style="margin-top:20px"><b>Reglas de la comunidad</b>
-      <ul class="reglas" style="padding-left:18px;margin:8px 0 0">
-        <li>Respeto siempre.</li><li>Compartimos experiencias, no promesas de salud.</li>
-        <li>Nada reemplaza la consulta médica.</li><li>Sin spam ni ventas de terceros.</li><li>El equipo modera las conversaciones.</li></ul></div>
+    {REGLAS}
   </aside>
   <div id="foro-main"></div>
 </div></section>
-''', scripts=('foro.js',))
+''', scripts=NUBE + ('comunidad.js',))
+
+pagina('cuenta.html', 'Mi cuenta · El Natural', 'Ingresá a la comunidad El Natural: publicá textos, fotos y videos, editá tu perfil y tus redes.', '''
+<section class="band"><div class="wrap" id="panel"><p class="muted">Cargando…</p></div></section>
+''', scripts=NUBE + ('cuenta.js',))
+
+pagina('perfil.html', 'Perfil · Comunidad El Natural', 'Perfil de un miembro de la comunidad El Natural × Vital Grass.', '''
+<section class="band"><div class="wrap" id="perfil" style="max-width:880px"><p class="muted">Cargando…</p></div></section>
+''', scripts=NUBE + ('perfil.js',))

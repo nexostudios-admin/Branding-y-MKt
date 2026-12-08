@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Comunidad · El Natural</title>
-<meta name="description" content="Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos.">
-<meta property="og:title" content="Comunidad · El Natural"><meta property="og:description" content="Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos."><meta property="og:image" content="img/botella.jpg">
+<meta name="description" content="Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos. Compartí textos, fotos, videos y tus redes.">
+<meta property="og:title" content="Comunidad · El Natural"><meta property="og:description" content="Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos. Compartí textos, fotos, videos y tus redes."><meta property="og:image" content="img/botella.jpg">
 <meta name="theme-color" content="#123f2b">
 <link rel="icon" href="img/isotipo_color.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
@@ -13,15 +13,16 @@
 <body>
 <header><nav class="nav" aria-label="Principal">
   <a class="marca" href="index.html"><img src="img/isotipo_color.svg" alt=""><b>EL NATURAL</b></a>
-  <div class="links" id="menu"><a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="eventos.html">Eventos</a><a href="comunidad.html" aria-current=page>Comunidad</a><a href="index.html#contacto">Contacto</a></div>
+  <div class="links" id="menu"><a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="eventos.html">Eventos</a><a href="comunidad.html" aria-current=page>Comunidad</a><a href="index.html#contacto">Contacto</a><a href="cuenta.html" data-cuenta>Mi cuenta</a></div>
   <a class="btn fill chico compra" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a>
   <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
 </nav></header>
 <main>
 
-<section class="band" style="padding-bottom:32px"><div class="wrap">
-  <p class="eyebrow">Comunidad</p><h1 style="font-size:clamp(40px,5.6vw,72px);max-width:16ch">El foro de Vital Grass.</h1>
-  <p class="lead" style="margin-top:18px">Compartí cómo sumás el shot verde a tu día, preguntá, contá tu experiencia y aprendé a cultivar en casa con la comunidad.</p>
+<section class="band" style="padding-bottom:32px"><div class="wrap cab" style="margin:0;align-items:end">
+  <div><p class="eyebrow">Comunidad</p><h1 style="font-size:clamp(40px,5.6vw,72px);max-width:16ch">El foro de Vital Grass.</h1>
+  <p class="lead" style="margin-top:18px">Compartí cómo sumás el shot verde a tu día con textos, fotos, videos y tus redes. Preguntá, contá tu experiencia y aprendé a cultivar en casa.</p></div>
+  <a class="btn fill" href="cuenta.html#publicar">Compartir algo</a>
 </div></section>
 <section class="band" style="padding-top:0"><div class="wrap foro" id="foro">
   <aside>
@@ -48,6 +49,6 @@
     <span class="nexo">Sitio por Nexo Social Media <img src="img/nexo.png" alt="Nexo Social Media"></span></div>
 </footer>
 <script src="js/config.js"></script>
-<script src="js/sitio.js" defer></script><script src="js/foro.js" defer></script>
+<script src="js/sitio.js" defer></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js" defer></script><script src="js/nube.js" defer></script><script src="js/comunidad.js" defer></script>
 </body>
 </html>
