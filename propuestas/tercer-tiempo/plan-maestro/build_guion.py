@@ -15,10 +15,10 @@ ESTRUCTURA = [
     ("21:00", "25'", "Apertura", "Guido, Fede y los seis", "Live set y mesa", "Stand-up, qué es Tercer Tiempo y la semana de cada uno.", "Logo en la placa de apertura y mosca durante las dos horas.", False),
     ("21:25", "2'", "Pase comercial 1", "Conducción", "Mesa", "Mención o pieza.", "La Ronda y La Mesa Visitante.", True),
     ("21:27", "25'", "Columna deportiva", "Diego y Juan", "Mesa", "Lo que dejó la fecha o el torneo, con datos confirmados.", "Sponsor de sección.", False),
-    ("21:52", "30'", "Tema principal", "Los seis; modera Fede", "Mesa", "El debate de la noche, con ventana flexible y el chat.", "«El tema lo trae…»: la marca propone la pregunta.", False),
+    ("21:52", "30'", "Tema principal", "Los seis; modera Fede", "Mesa", "El brindis de fin de año del laburo: el debate de la noche, con ventana flexible y el chat.", "«El tema lo trae…»: la marca propone la pregunta.", False),
     ("22:22", "2'", "Pase comercial 2", "Conducción", "Mesa", "Mención o pieza.", "La Ronda y La Mesa Visitante.", True),
     ("22:24", "22'", "Juego del día", "Cambia por semana", "Mesa", "Desafío con rondas y puntaje. Participan todos.", "El premio o la prenda los pone la marca.", False),
-    ("22:46", "8'", "Analizando el reel", "Cuervo", "Mesa", "Un reel de la semana: reproducción y análisis.", "—", False),
+    ("22:46", "8'", "Analizando el reel", "Nico «Cuervo»", "Mesa", "Un reel de la semana: reproducción y análisis.", "—", False),
     ("22:54", "6'", "Cierre · El brindis", "Fede y Guido", "Entrevistas", "Brindis, lo que viene y redes. Incluye el pase 3.", "Brindis con el producto y llamado a la acción.", False),
 ]
 
@@ -45,22 +45,22 @@ GUION = [
         ("21:51", "1'", "Cierre de la columna", "", "", "General de mesa", "[[Z05]] fuera", "Aviso de 2' y de 30\". Pie de Fede al tema principal.", ""),
     ]),
     ("Bloque 3 · Tema principal · Los seis", "21:52 a 22:22 · 30 minutos", "tema", [
-        ("21:52", "2'", "Entrada del tema", "", "{{Tema a definir}}: ver las tres opciones propuestas.", "[[V02]] separador · [[G05]] título y pregunta", "[[Z06]] Tema principal · [título]", "Tema cerrado el miércoles 9/12.", ""),
+        ("21:52", "2'", "Entrada del tema", "", "El brindis de fin de año del laburo: el mejor y el peor brindis de oficina de cada uno.", "[[V02]] separador · [[G05]] título y pregunta", "[[Z06]] Tema principal · El brindis de fin de año del laburo", "Tema confirmado.", ""),
         ("21:54", "3'", "Disparador", "Fede", "La pregunta de la noche y la primera respuesta.", "Plano de Fede → general", "Micrófonos de mesa", "Fede abre; contesta primero el que menos habló en el bloque 1.", ""),
         ("21:57", "15'", "Debate de la mesa", "", "Opiniones, anécdotas y cargadas.", "Néstor alterna orador, reacciones y general", "Micrófonos abiertos", "Si prende, se sostiene: se recorta la ventana flexible.", ""),
         ("22:12", "8'", "Ventana flexible · chat e historias", "", "Comentarios del chat y una historia del foro de Tercer Tiempo leída en la mesa.", "[[G08]] historia del foro en pantalla", "Micrófonos de mesa", "Producción elige del chat y del foro y se lo pasa a Fede.", ""),
         ("22:20", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z06]] fuera", "Aviso de 2'. Pie: «Después del corte, los Avengers».", ""),
         ("22:22", "2'", "Pase comercial 2", "", "", "[[S02]] pieza o mención", "[[Z09]] @ del sponsor", "Durante el pase se reparten las máscaras y se carga [[G06]].", "sep"),
     ]),
-    ("Bloque 4 · Juego del día: Avengers · Cuervo y Diego", "22:24 a 22:46 · 22 minutos", "juego", [
-        ("22:24", "3'", "Presentación y reglas", "", "Excusa: el estreno de la nueva película de Avengers esta semana.", "[[V05]] separador · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Cuervo y Diego", "Fecha de estreno: Marvel anunció el 16/12 y otros medios publican el 17/12. {{Confirmar antes de decirla al aire}}.", ""),
+    ("Bloque 4 · Juego del día: Avengers · Nico «Cuervo» y Diego", "22:24 a 22:46 · 22 minutos", "juego", [
+        ("22:24", "3'", "Presentación y reglas", "", "Excusa: el estreno de la nueva película de Avengers esta semana.", "[[V05]] separador · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Nico «Cuervo» y Diego", "Fecha de estreno: Marvel anunció el 16/12 y otros medios publican el 17/12. {{Confirmar antes de decirla al aire}}.", ""),
         ("22:27", "6'", "Ronda 1", "", "", "Plano de participantes · [[G07]] puntaje", "Micrófonos de mesa; efectos solo si están aprobados", "Cuervo marca los turnos; Néstor (o Ciro) actualiza el puntaje.", ""),
         ("22:33", "6'", "Ronda 2", "", "", "Alternar orador y general · [[G07]]", "Micrófonos de mesa", "Aviso del tiempo restante; saltar consignas si se estira.", ""),
         ("22:39", "5'", "Ronda final", "", "", "General de mesa · [[G07]]", "Micrófonos de mesa", "Cerrar la dinámica a las 22:44.", ""),
         ("22:44", "2'", "Resultado y prenda", "", "El que pierde se pone la máscara hasta el final del programa.", "Plano del perdedor con la máscara", "La máscara tapa la boca: Larry sube el nivel de ese micrófono", "Foto del momento para redes.", ""),
     ]),
-    ("Bloque 5 · Analizando el reel · Cuervo", "22:46 a 22:54 · 8 minutos", "reel", [
-        ("22:46", "2'", "Presentación del reel", "Cuervo", "Contexto y la pregunta para la mesa.", "Plano de Cuervo · [[V06]] en vista previa", "[[Z08]] Analizando el reel · Cuervo", "Archivo y punto de entrada confirmados. Cuervo da el pie.", ""),
+    ("Bloque 5 · Analizando el reel · Nico «Cuervo»", "22:46 a 22:54 · 8 minutos", "reel", [
+        ("22:46", "2'", "Presentación del reel", "Nico «Cuervo»", "Contexto y la pregunta para la mesa.", "Plano de Cuervo · [[V06]] en vista previa", "[[Z08]] Analizando el reel · Nico «Cuervo»", "Archivo y punto de entrada confirmados. Cuervo da el pie.", ""),
         ("22:48", "2'", "Reproducción", "", "", "[[V06]] vertical dentro de una composición 16:9", "Audio original; micrófonos bajos", "Sin recortes del vertical.", ""),
         ("22:50", "4'", "Análisis de la mesa", "", "", "Reacciones · repetición manual si suma", "Micrófonos de mesa", "Si se atrasó el programa, este bloque pasa al 20/12.", ""),
     ]),
@@ -77,9 +77,9 @@ FUENTES_AV = [("Minuto Uno · Avengers: Doomsday adelanta su estreno", "https://
               ("Otros Cines · estreno del 17 de diciembre", "https://otroscines.com/post/avengers-doomsday-17-de-diciembre")]
 
 TEMAS = [
-    ("Opción A · Recomendada", "El brindis de fin de año del laburo", "El mejor y el peor brindis de oficina de cada uno. Es el «después del laburo» en su versión más fuerte y conecta con las historias del foro.", "¿Cuál fue el peor brindis de fin de año que te tocó?"),
-    ("Opción B", "Amigo invisible: códigos y traiciones", "El regalo que nadie quiso, el que se pasó del presupuesto y el que se dio cuenta de quién le tocaba.", "¿El amigo invisible une o destruye al grupo?"),
-    ("Opción C", "¿Cómo fue tu 2026?", "Balance del año de cada uno en una palabra, el mejor momento y lo que no se repite.", "Si tu 2026 fuera un partido, ¿cómo salió?"),
+    ("Tema confirmado", "El brindis de fin de año del laburo", "El mejor y el peor brindis de oficina de cada uno. Es el «después del laburo» en su versión más fuerte y conecta con las historias del foro.", "¿Cuál fue el peor brindis de fin de año que te tocó?"),
+    ("Para estirar el debate", "Preguntas de repuesto", "¿Discurso del jefe: sí o no? ¿Quién es el que se pasa siempre? ¿Se va al brindis o se inventa una excusa? ¿Qué no se hace nunca delante del jefe?", ""),
+    ("Chat y foro", "Los brindis del público", "Se pide al chat y al foro que manden sus brindis del laburo. Producción elige una o dos historias para leer en la ventana flexible.", ""),
 ]
 RONDAS = [
     ("Ronda 1 · 6'", "¿Quién lo dijo?", "Cuervo lee frases de personajes de la saga. El primero que acierta suma un punto. Diez frases."),
@@ -94,9 +94,9 @@ AVISOS = [
 ]
 
 CODIGOS = [
-    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h"), ("Z02", "Stand-up · Guido Arrellano (+ invitado)"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · [título]"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Cuervo"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
+    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h"), ("Z02", "Stand-up · Guido Arrellano (+ invitado)"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El brindis del laburo"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Nico «Cuervo»"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
     ("Videos", [("V01", "Cabecera de apertura"), ("V02", "Separador TT y promo del foro"), ("V03", "Separador Columna deportiva"), ("V05", "Separador Juego del día"), ("V06", "Reel elegido por Cuervo"), ("V07", "Cortina de cierre y placa final"), ("V08", "Reserva")]),
-    ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "Tema principal: título y pregunta"), ("G06", "Reglas del juego"), ("G07", "Puntaje del juego"), ("G08", "Historia del foro")]),
+    ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "El brindis del laburo: título y pregunta"), ("G06", "Reglas del juego"), ("G07", "Puntaje del juego"), ("G08", "Historia del foro")]),
     ("Sponsor", [("S01", "Pase 1 · 21:25 · 2'"), ("S02", "Pase 2 · 22:22 · 2'"), ("S03", "Brindis · 22:54"), ("Mosca", "Logo fijo las dos horas")]),
 ]
 
@@ -109,11 +109,11 @@ ROLES = [
 ]
 
 SEMANA = [
-    ("Mié 9/12 · 21:00", "Tema principal elegido entre las opciones A, B y C", "La mesa y producción integral"),
-    ("Jue 10/12 · 21:00", "Mecánica del juego, frases y preguntas; orden de la ronda «La semana de cada uno»", "Cuervo y Diego; producción integral"),
+    ("Mié 9/12 · 21:00", "Cada integrante prepara su anécdota de brindis; se pide al foro y a redes que manden las suyas", "Los seis y producción integral"),
+    ("Jue 10/12 · 21:00", "Mecánica del juego, frases y preguntas; orden de la ronda «La semana de cada uno»", "Nico «Cuervo» y Diego; producción integral"),
     ("Vie 11/12 · 18:00", "Invitado del stand-up confirmado o descartado. Texto y pases del sponsor", "Guido; producción integral"),
     ("Sáb 12/12 · 23:00", "Resultado de la final, clasificados a copas y lo que queda, con fuente, para G02, G03 y G04", "Diego y Juan"),
-    ("Dom 13/12 · 14:00", "Reel elegido y entregado en archivo local (V06)", "Cuervo"),
+    ("Dom 13/12 · 14:00", "Reel elegido y entregado en archivo local (V06)", "Nico «Cuervo»"),
     ("Dom 13/12 · 16:00", "Gráficas y zócalos terminados en la carpeta compartida", "Diseño de gráficas"),
 ]
 RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Materiales completos en la carpeta"), ("19:30", "Néstor carga vMix, inputs y overlays"),
@@ -124,7 +124,7 @@ CONTINGENCIAS = ["No hay invitado: Guido hace los 7' solo.",
                  "Falla un video: volver a la mesa, silenciar el input y reintentar en vista previa.",
                  "Se atrasa el programa: se recorta la ventana flexible; si no alcanza, el reel pasa al 20/12.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
-PENDIENTES = ["Nombre real de Cuervo para el zócalo.", "Invitado del stand-up.", "Tema principal.",
+PENDIENTES = ["Invitado del stand-up.",
               "Sponsor del domingo y pases comprometidos.", "Fecha de estreno de Avengers: 16 o 17/12.",
               "Si Ciro está el domingo.", "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
@@ -291,12 +291,12 @@ td.opc, td .opc { color:var(--gris); }
     h.append(f"""<section class="g"><div class="top"><div><div class="kick">04 · Guion técnico · 22:24 a 23:00</div><h2>Juego, reel<br><span class="h">y brindis.</span></h2></div>
 <p>El juego Avengers aprovecha el estreno de la semana y las máscaras Marvel. El cierre de las 22:54 está protegido: si hay atraso, el reel pasa al domingo siguiente.</p></div>
 {tabla(GUION[3:])}<p class="fuente" style="margin-top:1.5mm">Fuentes del estreno: {fuentes(FUENTES_AV)}</p></section>""")
-    temas = "".join(f'<div class="card{" n" if i == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p><p><b>Pregunta:</b> {q}</p></div>' for i, (k, t, d, q) in enumerate(TEMAS))
+    temas = "".join(f'<div class="card{" n" if i == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p>{f"<p><b>Pregunta:</b> {q}</p>" if q else ""}</div>' for i, (k, t, d, q) in enumerate(TEMAS))
     rondas = "".join(f'<div class="card"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p></div>' for k, t, d in RONDAS)
     avisos = "".join(f'<div class="card{" a" if a else ""}"><div class="k">{k}</div><p>{d}</p></div>' for k, d, a in AVISOS)
-    h.append(f"""<section><div class="top"><div><div class="kick">05 · Contenidos a definir</div><h2>Tema principal<br><span class="h">y mecánica del juego.</span></h2></div>
-<p>Son propuestas para que la mesa elija. El tema se cierra el miércoles 9/12 y Cuervo y Diego definen la mecánica del juego el jueves 10/12.</p></div>
-<h3>Tres opciones para el <em>tema principal</em></h3><div class="grid3">{temas}</div>
+    h.append(f"""<section><div class="top"><div><div class="kick">05 · Contenidos del domingo</div><h2>Tema principal<br><span class="h">y mecánica del juego.</span></h2></div>
+<p>El tema principal está confirmado: el brindis de fin de año del laburo. La mecánica del juego es una propuesta; Nico «Cuervo» y Diego la definen el jueves 10/12.</p></div>
+<h3>Tema principal: <em>el brindis del laburo</em></h3><div class="grid3">{temas}</div>
 <h3>Propuesta de mecánica para el <em>juego Avengers</em></h3><div class="grid3">{rondas}</div>
 <div class="grid4" style="margin-top:3mm">{avisos}</div></section>""")
     cods = "".join(f'<div class="card"><div class="k">{k}</div>' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div>" for k, lst in CODIGOS)
@@ -425,13 +425,13 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
             partes.append(f'<p class="fuente">Fuentes del estreno: {fuentes(FUENTES_AV)}</p>')
         partes.append("</section>")
         h.append("".join(partes))
-    temas = "".join(f'<div class="card{" n" if j == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p><p><b>Pregunta:</b> {q}</p></div>' for j, (k, t, d, q) in enumerate(TEMAS))
-    h.append(f"""<section><div class="kick">08 · A definir</div><h2>Tema<br><span class="h">principal.</span></h2>
-<p class="lead">Tres opciones para que elija la mesa. Se cierra el miércoles 9/12.</p>{temas}</section>""")
+    temas = "".join(f'<div class="card{" n" if j == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p>{f"<p><b>Pregunta:</b> {q}</p>" if q else ""}</div>' for j, (k, t, d, q) in enumerate(TEMAS))
+    h.append(f"""<section><div class="kick">08 · Confirmado</div><h2>Tema<br><span class="h">principal.</span></h2>
+<p class="lead">El brindis de fin de año del laburo. Disparador, preguntas de repuesto y participación del público.</p>{temas}</section>""")
     rondas = "".join(f'<div class="card"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p></div>' for k, t, d in RONDAS)
     avisos = "".join(f'<div class="card{" a" if a else ""}"><div class="k">{k}</div><p>{d}</p></div>' for k, d, a in AVISOS)
     h.append(f"""<section><div class="kick">09 · A definir</div><h2>Juego<br><span class="h">Avengers.</span></h2>
-<p class="lead">Propuesta de mecánica. Cuervo y Diego la definen el jueves 10/12.</p>{rondas}{avisos}</section>""")
+<p class="lead">Propuesta de mecánica. Nico «Cuervo» y Diego la definen el jueves 10/12.</p>{rondas}{avisos}</section>""")
     roles = "".join(f'<div class="rol {cl}"><div class="r">{r}</div><b>{fmt(q)}</b><p>{fmt(d)}</p></div>' for r, q, d, cl in ROLES)
     h.append(f"""<section class="flow"><div class="kick">10 · Equipo</div><h2>Quién hace<br><span class="h">qué.</span></h2>{roles}</section>""")
     cods = "".join(f'<div class="card"><div class="k">{k}</div><div class="cod-l">' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div></div>" for k, lst in CODIGOS)
