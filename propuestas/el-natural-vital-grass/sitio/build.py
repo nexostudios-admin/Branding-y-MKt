@@ -147,10 +147,10 @@ FAQ = [('¿Qué es el pasto de trigo?', 'Es el brote joven de la planta de trigo
        ('¿Hacen envíos?', 'Sí, coordinamos entregas en zona norte por mensaje. Pronto vas a poder comprar y suscribirte desde Liberty.')]
 NUTRI = [('Energía', '21 kcal'), ('Carbohidratos', '2 g'), ('Grasa', '0,06 g'), ('Clorofila', '42 a 71 mg'), ('Potasio', '147 mg'), ('Fósforo', '75 mg'),
          ('Magnesio', '24 mg'), ('Calcio', '24 mg'), ('Hierro', '0,6 mg'), ('Vitamina C', '3,6 mg'), ('Vitamina A', '427 UI'), ('Vitamina E', '15,2 UI'), ('Aminoácidos', '17 tipos')]
-HISTORIA = [('Década de 1930', 'En Estados Unidos, el químico agrícola Charles F. Schnabel estudia el pasto de trigo como alimento.'),
-            ('Décadas de 1950 y 1960', 'Ann Wigmore populariza el jugo en Boston y lo convierte en un ritual de alimentación natural.'),
-            ('Hoy', 'Se toma en juguerías de Estados Unidos, Canadá, Reino Unido, Australia, Alemania y Japón.'),
-            ('El Natural', 'Lo cultivamos y prensamos en frío en Nordelta, para que llegue fresco a tu mañana.')]
+HISTORIA = [('1930', 'En Kansas, el químico agrícola Charles F. Schnabel alimenta gallinas con brotes jóvenes de pasto y empieza a estudiarlo como alimento. Lo vende en polvo con la marca Cerophyl.'),
+            ('1956', 'En Boston, Ann Wigmore funda el Hippocrates Health Institute y difunde el jugo fresco, extraído con un molinillo manual.'),
+            ('1985', 'Wigmore publica The Wheatgrass Book y enseña a cultivar bandejas en casa. Nace el shot verde como ritual diario.'),
+            ('Hoy', 'Se toma en juguerías de Estados Unidos, Canadá, Reino Unido, Australia, Alemania y Japón. Y lo cultivamos en Nordelta.')]
 PRES = [('botella', 'Shot en botella', 'Listo para tomar. Tu ritual de cada mañana.'),
         ('sachet', 'Sachet', 'Práctico para llevar o para el freezer.'),
         ('caja', 'Caja regalo', 'Para compartir el ritual verde.'),
@@ -184,7 +184,7 @@ pagina('vital-grass.html', 'Vital Grass · El Natural', 'Vital Grass: jugo de br
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="cab"><div><p class="eyebrow">Historia</p><h2>Un ritual con casi cien años.</h2></div></div>
+  <div class="cab"><div><p class="eyebrow">Historia</p><h2>Del laboratorio a tu mañana.</h2><p class="lead" style="margin-top:14px">La historia moderna del pasto de trigo empieza en la ciencia agrícola de los años 30 y se vuelve ritual con el jugo fresco.</p></div></div>
   <div class="compra-box cuatro">
     {''.join(f'<div><span class="paso" style="font-size:26px">{a}</span><p class="muted">{t}</p></div>' for a, t in HISTORIA)}
   </div>
