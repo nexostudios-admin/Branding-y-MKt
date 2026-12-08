@@ -41,7 +41,7 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=()):
   <div class="cols">
     <div><img src="img/el-natural_beige.svg" alt="El Natural" style="width:150px;margin-bottom:14px">
       <p>Volver a la tierra es volver a vos.</p>
-      <p class="small" style="margin-top:12px;opacity:.8">La información de este sitio es educativa y no reemplaza la consulta médica.</p></div>
+      <p class="small" style="margin-top:12px;opacity:.8">Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta con un profesional de la salud.</p></div>
     <div><h4>Sitio</h4><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="eventos.html">Eventos 2027</a><a href="comunidad.html">Comunidad</a></div>
     <div><h4>Comprar</h4><a data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a data-liberty href="#"><span data-liberty-txt>Tienda en Liberty</span></a><a href="index.html#tienda">Tienda Nordelta</a></div>
     <div><h4>Contacto</h4><a data-ig href="#"><span data-ig-user>@elnaturalvitalgrass</span></a><a data-ig-dm href="#">Escribinos</a><a data-email href="#"></a></div>
@@ -137,12 +137,20 @@ pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio 
 ''', scripts=('eventos.js',))
 
 # ------------------------------------------------------------------ VITAL GRASS
-FAQ = [('¿Qué es el pasto de trigo?', 'Es el brote joven de la planta de trigo, cosechado a los pocos días de crecer, cuando está en su verde más intenso.'),
-       ('¿Cómo lo tomo?', 'Un shot al día, idealmente por la mañana. Podés tomarlo solo, con jugo de naranja o sumarlo a un licuado.'),
-       ('¿Cómo se conserva?', 'Siempre refrigerado. La vida útil exacta de cada presentación figura en el envase.'),
-       ('¿Tiene gluten?', 'El jugo se obtiene de la hoja del brote, no del grano. Si sos celíaco o tenés alguna condición, consultá con tu profesional antes de consumirlo.'),
-       ('¿Hacen envíos?', 'Sí, coordinamos entregas en zona norte por mensaje. Pronto vas a poder comprar y suscribirte desde Liberty.'),
-       ('¿Reemplaza algún tratamiento?', 'No. Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta médica.')]
+FAQ = [('¿Qué es el pasto de trigo?', 'Es el brote joven de la planta de trigo, cosechado unos 8 días después de la siembra, cuando está en su verde más intenso. De ese brote se prensa el jugo.'),
+       ('¿Cuánto y cuándo lo tomo?', 'Un shot de 30 ml al día. Muchas personas lo eligen por la mañana, en ayunas, como un ritual para empezar el día. Si es tu primera vez, podés empezar con medio shot.'),
+       ('¿Cómo lo combino?', 'Solo, de un trago; en un licuado con banana y frutos rojos; o con agua de coco bien fría.'),
+       ('¿Cómo se conserva?', 'Siempre refrigerado. El jugo fresco pierde clorofila y vitaminas con el tiempo, por eso conviene tomarlo rápido. La fecha de cada presentación figura en el envase.'),
+       ('¿Tiene gluten?', 'El jugo se obtiene de la hoja del brote, no del grano. Igual, si sos celíaco o tenés alergia al trigo, consultá con tu profesional antes de consumirlo.'),
+       ('¿Quién debería consultar antes?', 'Embarazo y lactancia, celiaquía o alergia al trigo, personas que toman medicación (sobre todo anticoagulantes) y quienes estén en un tratamiento. Si algo te cae mal, suspendelo y consultá.'),
+       ('¿Qué dice la ciencia?', 'Su composición nutricional está bien documentada. Los efectos sobre la salud se estudian sobre todo en laboratorio y en animales; los ensayos en personas todavía son pocos. Por eso lo presentamos como lo que es: un alimento.'),
+       ('¿Hacen envíos?', 'Sí, coordinamos entregas en zona norte por mensaje. Pronto vas a poder comprar y suscribirte desde Liberty.')]
+NUTRI = [('Energía', '21 kcal'), ('Carbohidratos', '2 g'), ('Grasa', '0,06 g'), ('Clorofila', '42 a 71 mg'), ('Potasio', '147 mg'), ('Fósforo', '75 mg'),
+         ('Magnesio', '24 mg'), ('Calcio', '24 mg'), ('Hierro', '0,6 mg'), ('Vitamina C', '3,6 mg'), ('Vitamina A', '427 UI'), ('Vitamina E', '15,2 UI'), ('Aminoácidos', '17 tipos')]
+HISTORIA = [('Década de 1930', 'En Estados Unidos, el químico agrícola Charles F. Schnabel estudia el pasto de trigo como alimento.'),
+            ('Décadas de 1950 y 1960', 'Ann Wigmore populariza el jugo en Boston y lo convierte en un ritual de alimentación natural.'),
+            ('Hoy', 'Se toma en juguerías de Estados Unidos, Canadá, Reino Unido, Australia, Alemania y Japón.'),
+            ('El Natural', 'Lo cultivamos y prensamos en frío en Nordelta, para que llegue fresco a tu mañana.')]
 PRES = [('botella', 'Shot en botella', 'Listo para tomar. Tu ritual de cada mañana.'),
         ('sachet', 'Sachet', 'Práctico para llevar o para el freezer.'),
         ('caja', 'Caja regalo', 'Para compartir el ritual verde.'),
@@ -158,13 +166,28 @@ pagina('vital-grass.html', 'Vital Grass · El Natural', 'Vital Grass: jugo de br
 
 <section class="band"><div class="wrap">
   <div class="cab"><div><p class="eyebrow">Del brote a la botella</p><h2>Un proceso corto, a la vista.</h2></div></div>
-  <div class="compra-box" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+  <div class="compra-box cuatro">
     <div><span class="paso">1</span><h3>Semilla</h3><p class="muted">Grano de trigo sembrado en bandejas.</p></div>
     <div><span class="paso">2</span><h3>Brote</h3><p class="muted">Crece unos días con luz y agua.</p></div>
     <div><span class="paso">3</span><h3>Cosecha</h3><p class="muted">Se corta joven, en su verde más intenso.</p></div>
     <div><span class="paso">4</span><h3>Prensado en frío</h3><p class="muted">Se extrae el jugo y se envasa fresco.</p></div>
   </div>
   <div class="iconos">{ICONOS}</div>
+</div></section>
+
+<section class="band verde"><div class="wrap dos" style="align-items:start">
+  <div><p class="eyebrow">Qué tiene</p><h2>Lo que trae el brote.</h2>
+    <p class="lead" style="margin-top:16px">El jugo de pasto de trigo aporta clorofila, vitaminas A, C, E y del grupo B, minerales y 17 aminoácidos. Sin azúcar agregada ni cafeína.</p>
+    <p class="small" style="margin-top:16px;color:#c9d8c2">Valores de referencia del jugo de pasto de trigo cada 100 g, según la revisión de Tullo y Abera (2023). Varían con la variedad y el cultivo; no son el análisis de Vital Grass.</p></div>
+  <table class="nutri"><caption class="small" style="text-align:left;color:#c9d8c2;padding-bottom:8px">Cada 100 g de jugo</caption>
+    {''.join(f'<tr><th scope="row">{n}</th><td>{v}</td></tr>' for n, v in NUTRI)}</table>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Historia</p><h2>Un ritual con casi cien años.</h2></div></div>
+  <div class="compra-box cuatro">
+    {''.join(f'<div><span class="paso" style="font-size:26px">{a}</span><p class="muted">{t}</p></div>' for a, t in HISTORIA)}
+  </div>
 </div></section>
 
 <section class="band" style="background:var(--paper)"><div class="wrap">
