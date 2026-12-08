@@ -191,7 +191,7 @@ def _puntaje(p):
     n = norm(p['nombre']); ks = CLAVES.get(p['cat'], [])
     kw = next((i for i, k in enumerate(ks) if k in n), len(ks))
     mk = MARCAS_TOP_ORDEN.index(p['marca']) if p['marca'] in MARCAS_TOP_ORDEN else len(MARCAS_TOP_ORDEN)
-    return (ORDEN_CAT.index(p['cat']) if p['cat'] in ORDEN_CAT else 99, not p['disponible'], p.get('_sinfoto', False), kw, mk, n)
+    return (ORDEN_CAT.index(p['cat']) if p['cat'] in ORDEN_CAT else 99, not p['disponible'], p.get('_sinfoto', False), any(t in (p['imgs'][0] if p['imgs'] else '') for t in ('/placa-', '/consumible-')), kw, mk, n)
 productos.sort(key=_puntaje)
 cats_usadas = [c for c in CATEGORIAS if any(p['cat'] == c[0] for p in productos)]
 
