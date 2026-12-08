@@ -115,3 +115,23 @@ ul.std b { color: var(--ink); }
 .title .meta div { border-bottom-color: rgba(255,255,255,.3); color: #fff; }
 .title .meta span { color: #dff1fb; }
 .title .tcx { color: #dff1fb; } .title .tcx b { color: #fff; }
+
+/* ===== Título del programa: manuscrita de pincel como "Con todo Respeto" en la pantalla del estudio =====
+   Marck Script (Google Fonts, OFL) es la más cercana al título al aire. Reemplazar por el archivo oficial si aparece. */
+@font-face { font-family: "CTR Titulo"; src: url(fonts/marck-script.ttf) format("truetype"); font-weight: 400; }
+:root { --script: "CTR Titulo", "Marck Script", cursive; --bordo: #a51e2d; }
+.ctr-t { font-family: var(--script); color: var(--bordo); text-transform: none; font-weight: 400; letter-spacing: .01em;
+         text-shadow: 0 1px 0 #6e0f1c, 0 2px 3px rgba(15,34,48,.25); }
+h2 { font-family: var(--script); font-weight: 400; text-transform: none; font-size: 23pt; line-height: .92; letter-spacing: 0; color: var(--ink); margin-bottom: 2mm; }
+h2 span { color: var(--bordo); }
+.cover .logo { font-family: var(--script); text-transform: none; line-height: .9; letter-spacing: 0; }
+.cover .logo .a { font-weight: 400; font-size: 30pt; color: #fff; text-shadow: 0 1px 2px rgba(15,34,48,.35); }
+.cover .logo .b { font-weight: 400; font-size: 58pt; color: var(--bordo); -webkit-text-stroke: 0; text-shadow: 0 1.5px 0 #6e0f1c, 0 3px 6px rgba(15,34,48,.3); margin-top: -1mm; }
+.cover .ea, .cover .eb { font-family: var(--script); text-transform: none; font-weight: 400; }
+.cover .ea { font-size: 50pt; color: var(--bordo); text-shadow: 0 1.5px 0 #6e0f1c; }
+.cover .eb { font-size: 36pt; color: #fff; }
+.title .nm { font-family: var(--script); text-transform: none; font-weight: 400; font-size: 38pt; white-space: nowrap; line-height: .95; color: var(--bordo); text-shadow: 0 1.5px 0 #6e0f1c, 0 3px 6px rgba(15,34,48,.3); letter-spacing: 0; }
+.placa .a { font-family: var(--script); text-transform: none; font-weight: 400; font-size: 24pt; color: var(--bordo); text-shadow: 0 1px 0 #6e0f1c; }
+.fr .t { font-family: var(--script); text-transform: none; font-weight: 400; font-size: 15pt; color: var(--bordo); }
+.fin .a { font-family: var(--script); text-transform: none; font-weight: 400; font-size: 30pt; }
+.claim .q { font-family: var(--script); text-transform: none; font-size: 24pt; }

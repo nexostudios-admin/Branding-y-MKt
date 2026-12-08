@@ -76,7 +76,7 @@ Fuentes: prensa de 2025 y el Drive de Nexo, compartido al mail de Nexo Admin (ca
 
 ## Marca del programa (al aire)
 
-Tomada de fotogramas del EP68 y el EP70 en el Drive: fondo de pantallas LED celeste cielo con nubes (#58b4e3 → #3a93cf), sillones rojos (#d7263d), nombre del invitado en bordó (#a3123f) con tipografía geométrica pesada (usamos Montserrat 900), zócalo celeste (#b6d7e8) con filetes blancos y texto negro en Arial Bold ("Invitado de hoy: …"). Está en `pilotos/con-todo-respeto/ctr-marca.css`, que se carga en los dos PDFs. Reemplaza al negro + rojo de las versiones anteriores. **Falta el logo oficial en archivo**: el wordmark de los PDFs está reconstruido.
+Tomada de fotogramas del EP68 y el EP70 en el Drive: fondo de pantallas LED celeste cielo con nubes (#58b4e3 → #3a93cf), sillones rojos (#d7263d), nombre del invitado en bordó (#a3123f) con tipografía geométrica pesada (usamos Montserrat 900), zócalo celeste (#b6d7e8) con filetes blancos y texto negro en Arial Bold ("Invitado de hoy: …"). Está en `pilotos/con-todo-respeto/ctr-marca.css`, que se carga en los dos PDFs. Reemplaza al negro + rojo de las versiones anteriores. **Título:** al aire, "Con todo Respeto" va en una manuscrita de pincel bordó sobre el cielo de la pantalla del estudio (se ve en la apertura del EP70, hojas de fotogramas en el Drive), y "Con todo" en manuscrita fina en el zócalo. En los PDFs usamos **Marck Script** (Google Fonts, licencia OFL, `fonts/marck-script.ttf`) como la más cercana, para el logo y todos los títulos; el texto sigue en Inter. Si aparece el archivo oficial del logo o el nombre de la tipografía, se cambia en `ctr-marca.css`.
 
 ## Plan de 60 días rehecho (dic. 2026)
 
