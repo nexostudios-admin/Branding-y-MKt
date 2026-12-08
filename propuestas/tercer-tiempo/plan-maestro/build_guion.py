@@ -32,7 +32,7 @@ P = "pend"
 GUION = [
     ("Bloque 1 · Apertura", "21:00 a 21:25 · 25 minutos", "apertura", [
         ("21:00", "2'", "Cortina de apertura", "", "", "[[V01]] cabecera TT · placa con mosca del sponsor", "Audio de cortina · [[Z01]] Tercer Tiempo", "Confirmar salida al aire. Aviso de 30 segundos a Guido.", ""),
-        ("21:02", "7'", "Stand-up", "Guido", "Monólogo de arranque. {{Invitado a confirmar}}: si viene, Guido lo presenta y comparten los últimos 3'.", "Sector live set · plano medio de Guido", "Micrófono de mano (Larry) · [[Z02]] Stand-up · Guido Arrellano (+ invitado)", "Invitado confirmado el viernes 11/12 a las 18 h; si no, Guido hace los 7'. Aviso a 1'. Pie: «Y ahora sí, a la mesa».", ""),
+        ("21:02", "7'", "Stand-up", "Guido", "Monólogo de arranque de Guido, sin invitados.", "Sector live set · plano medio de Guido", "Micrófono de mano (Larry) · [[Z02]] Stand-up · Guido Arrellano", "Guido hace los 7'. Aviso a 1'. Pie: «Y ahora sí, a la mesa».", ""),
         ("21:09", "4'", "Qué es Tercer Tiempo", "Fede", "La charla de después: del partido, del laburo, de la reunión. Arranque de temporada.", "Cámara general de mesa → plano de Fede", "Micrófonos de mesa · [[Z03]] Fede Aguirre · Conduce", "Ideas guía, no texto leído. Pie: «A ver cómo llegó cada uno».", ""),
         ("21:13", "12'", "La semana de cada uno", "Todos", "Unos 2' por integrante: cómo llega y qué le pasó en la semana.", "Néstor alterna plano del orador y general de mesa", "Larry abre el micrófono de quien habla · [[Z04]] nombre y @ de cada uno", "Los zócalos siguen el orden de la ronda ({{a confirmar}}). Aviso a los 10'. Pie de Fede: «Y la semana tuvo final».", ""),
         ("21:25", "2'", "Pase comercial 1", "", "", "[[S01]] pieza o mención en cámara", "Audio de la pieza o de la mesa · [[Z09]] @ del sponsor", "Texto aprobado por la marca. Sin sponsor confirmado: promo del foro de historias ([[V02]]).", "sep"),
@@ -94,7 +94,7 @@ AVISOS = [
 ]
 
 CODIGOS = [
-    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h · YouTube"), ("Z02", "Stand-up · Guido Arrellano (+ invitado)"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El brindis del laburo"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Nico «Cuervo»"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
+    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h · YouTube"), ("Z02", "Stand-up · Guido Arrellano"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El brindis del laburo"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Nico «Cuervo»"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
     ("Videos", [("V01", "Cabecera de apertura"), ("V02", "Separador TT y promo del foro"), ("V03", "Separador Columna deportiva"), ("V05", "Separador Juego del día"), ("V06", "Reel elegido por Cuervo"), ("V07", "Cortina de cierre y placa final"), ("V08", "Reserva")]),
     ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "El brindis del laburo: título y pregunta"), ("G06", "Reglas del juego"), ("G07", "Puntaje del juego"), ("G08", "Historia del foro")]),
     ("Sponsor", [("S01", "Pase 1 · 21:25 · 2'"), ("S02", "Pase 2 · 22:22 · 2'"), ("S03", "Brindis · 22:54"), ("Mosca", "Logo fijo las dos horas")]),
@@ -110,7 +110,7 @@ ROLES = [
 SEMANA = [
     ("Mié 9/12 · 21:00", "Cada integrante prepara su anécdota de brindis; se pide al foro y a redes que manden las suyas", "Los seis y producción integral"),
     ("Jue 10/12 · 21:00", "Mecánica del juego, frases y preguntas; orden de la ronda «La semana de cada uno»", "Nico «Cuervo» y Diego; producción integral"),
-    ("Vie 11/12 · 18:00", "Invitado del stand-up confirmado o descartado. Texto y pases del sponsor", "Guido; producción integral"),
+    ("Vie 11/12 · 18:00", "Texto y pases del sponsor", "Producción integral"),
     ("Sáb 12/12 · 23:00", "Resultado de la final, clasificados a copas y lo que queda, con fuente, para G02, G03 y G04", "Diego y Juan"),
     ("Dom 13/12 · 14:00", "Reel elegido y entregado en archivo local (V06)", "Nico «Cuervo»"),
     ("Dom 13/12 · 16:00", "Gráficas y zócalos terminados en la carpeta compartida", "Diseño de gráficas"),
@@ -118,11 +118,10 @@ SEMANA = [
 RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Materiales completos en la carpeta"), ("19:30", "Néstor carga vMix, inputs y overlays"),
          ("20:00", "Larry prueba 6 canales y el micrófono de mano"), ("20:15", "Cámaras y grabación aislada"), ("20:30", "Los seis en posición; prueba con ellos"),
          ("20:45", "Repaso de escaleta y pies"), ("20:55", "Transmisión de YouTube iniciada con placa de espera"), ("21:00", "Aire")]
-CONTINGENCIAS = ["No hay invitado: Guido hace los 7' solo.",
-                 "Falla un video: volver a la mesa, silenciar el input y reintentar en vista previa.",
+CONTINGENCIAS = ["Falla un video: volver a la mesa, silenciar el input y reintentar en vista previa.",
                  "Se atrasa el programa: se recorta la ventana flexible; si no alcanza, el reel pasa al 20/12.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
-PENDIENTES = ["Invitado del stand-up.",
+PENDIENTES = [
               "Sponsor del domingo y pases comprometidos.", "Fecha de estreno de Avengers: 16 o 17/12.",
               "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
