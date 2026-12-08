@@ -30,7 +30,7 @@ header.top img.tt{height:54px;width:auto}
 header.top img.nx{height:26px;width:auto}
 nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-block:8px}
 nav.tabs .wrap{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-nav.tabs a{white-space:nowrap}
+nav.tabs a{white-space:nowrap;flex:0 0 auto}
 nav.tabs a{color:var(--soft);text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid transparent}
 nav.tabs a:hover{color:var(--ink);border-color:var(--line)}
 nav.tabs a.on{background:var(--neon);color:#0a0b0a}
@@ -161,14 +161,14 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
       <div class="legend" id="legend"></div>
       <p class="status" id="dbstatus" hidden></p>
     </div>
-    <div><div class="radar" id="radar"></div><p class="radcap">Cada punto es un comercio en su ubicación real, con el norte arriba. Los que están a más de 4 km quedan en el borde. <span id="sinMapa"></span></p></div>
+    <div><div class="radar" id="radar"></div><p class="radcap">Cada punto es un comercio en su dirección real respecto del estudio, con el norte arriba. La escala se comprime con la distancia para que se vea lo cercano. Los que están a más de 6,5 km quedan en el borde. <span id="sinMapa"></span></p></div>
   </div>
 </section>
 
 <section class="band" id="tablero">
   <div class="wrap">
     <h2>El tablero</h2>
-    <p class="lead">Cada tarjeta trae datos verificados del comercio, la columna que Nexo le propondría y el estado de la gestión. Lo que cargás en estado, responsable, próxima acción y notas lo ve todo el equipo.</p>
+    <p class="lead">Heladerías, hamburgueserías, rotiserías, ropa, bebidas y más del partido de San Martín. Cada tarjeta trae redes, dirección, contactos públicos, la columna que Nexo le propondría y el estado de la gestión. Lo que cargás en estado, responsable, próxima acción y notas lo ve todo el equipo.</p>
     <div class="tools">
       <input id="q" type="search" placeholder="Buscar por nombre, rubro o calle" aria-label="Buscar">
       <select id="fEst" aria-label="Filtrar por estado"></select>
@@ -227,14 +227,14 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
     <ol class="tut">
       <li><b>Entrá por el tablero</b><span>Arriba ves cuántos comercios hay, cuántos se contactaron y cuántos cerraron. La barra de colores es el embudo completo.</span></li>
       <li><b>Filtrá lo que vas a trabajar hoy</b><span>Usá los botones de rubro, el filtro de prioridad (empezá por la A) o buscá por calle para armar un recorrido a pie.</span></li>
-      <li><b>Leé la tarjeta antes de ir</b><span>Tiene dirección, Instagram, teléfono si es público y la columna que le proponemos. «Ver recorrido» abre Google Maps desde el estudio con la distancia real. Mirá su Instagram para hablarle de algo que hayan publicado.</span></li>
+      <li><b>Leé la tarjeta antes de ir</b><span>Tiene dirección, Instagram, teléfono si es público y la columna que le proponemos. «Ver recorrido» abre Google Maps con el camino desde el estudio. Mirá su Instagram para hablarle de algo que hayan publicado.</span></li>
       <li><b>Después de cada contacto, actualizá</b><span>Cambiá el estado, poné tu nombre como responsable, la próxima acción con fecha y una nota corta. Tocá «Guardar». El equipo lo ve al instante.</span></li>
       <li><b>Usá los mensajes listos</b><span>En «Mensajes» hay un WhatsApp de primer contacto, el guion de 30 segundos para la visita y el seguimiento. Tocá «Copiar».</span></li>
       <li><b>Proponé con la escalera</b><span>Si dudan, ofrecé el domingo de prueba o la columna del mes con producto. Si ya confían, La Ronda o La Mesa Visitante.</span></li>
       <li><b>Agregá comercios nuevos</b><span>Si pasás por uno que no está, tocá «+ Agregar comercio», cargá nombre, rubro, dirección, Instagram y la idea de columna.</span></li>
       <li><b>Mirá el calendario</b><span>Cuando un comercio cierra, aparece en sus domingos. Los huecos en ámbar son los que faltan vender.</span></li>
     </ol>
-    <p class="note" style="margin-top:16px">Los datos de cada comercio salen de fuentes públicas consultadas el 8/12/2026 y cada tarjeta muestra la suya. Las distancias son aproximadas: medilas con «ver recorrido». Antes de visitar, confirmá horario y dirección en su Instagram; donde dice «a confirmar», el dato salió de un directorio. Las columnas propuestas son ideas de Nexo para conversar, no acuerdos.</p>
+    <p class="note" style="margin-top:16px">Los datos de cada comercio salen de fuentes públicas consultadas el 8/12/2026 y cada tarjeta muestra la suya. Las distancias son en línea recta desde el estudio, medidas con la ubicación de OpenStreetMap; las que llevan «≈» son estimadas. «Ver recorrido» da el camino real. Antes de visitar, confirmá horario y dirección en su Instagram; donde dice «a confirmar», el dato salió de un directorio. Las columnas propuestas son ideas de Nexo para conversar, no acuerdos.</p>
   </div>
 </section>
 
@@ -269,7 +269,7 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
 {
 const ESTADOS=[["Por contactar","#8a8e85"],["Contactado","#5aa9ff"],["Reunión","#c48bff"],["Propuesta enviada","#ffb400"],["Cerrado","#3ff02a"],["No por ahora","#ff5a4f"]];
 const COLOR=Object.fromEntries(ESTADOS);
-const GRUPOS={dulce:{n:"Dulce y café",c:"#ff8fc7",col:"Nostalgia",wk:1},comida:{n:"Comida y bebida",c:"#ffb400",col:"La picada",wk:2},deporte:{n:"Deporte y cancha",c:"#5aa9ff",col:"Vestuario",wk:3},servicios:{n:"Facha y servicios",c:"#c48bff",col:"Facha de domingo",wk:4}};
+const GRUPOS={dulce:{n:"Dulce y café",c:"#ff8fc7",col:"Nostalgia",wk:1},comida:{n:"Comida y bebida",c:"#ff6b4a",col:"La picada",wk:2},deporte:{n:"Deporte y cancha",c:"#2fd4c4",col:"Vestuario",wk:3},servicios:{n:"Facha y servicios",c:"#f5f0e1",col:"Facha de domingo",wk:4}};
 const VERT=[
  {wk:1,g:"dulce",t:"Nostalgia",d:"Golosinas, helados y meriendas de cuando éramos chicos. Debate, ranking y degustación en la mesa."},
  {wk:2,g:"comida",t:"La picada",d:"La mesa prueba y puntúa lo que trae el comercio. Producto en cámara durante el bloque."},
@@ -336,17 +336,17 @@ function renderKpis(){
 }
 
 function drawRadar(){
-  const box=$("#radar"),W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2+6,R=Math.min(W/2-20,H/2-34),max=4.5,LAT0=-34.58837,LON0=-58.53939;
-  const kx=111.32*Math.cos(LAT0*Math.PI/180),ky=110.57,sc=R/max;
+  const box=$("#radar"),W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2+6,R=Math.min(W/2-20,H/2-34),max=6.5,LAT0=-34.58837,LON0=-58.53939;
+  const kx=111.32*Math.cos(LAT0*Math.PI/180),ky=110.57,rad=d=>Math.sqrt(Math.min(d,max)/max)*R;
   const L=all().filter(p=>p.lat!=null&&p.lon!=null);
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comercios en su ubicación real alrededor del estudio">`;
-  [[1,"1 km"],[2,"2 km"],[4,"4 km"]].forEach(([d,l])=>{s+=`<circle cx="${cx}" cy="${cy}" r="${d*sc}" fill="none" stroke="#2f4a2a" stroke-dasharray="3 5"/><text x="${cx+4}" y="${cy-d*sc-4}" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">${l}</text>`;});
+  [[1,"1 km"],[2,"2 km"],[4,"4 km"],[6,"6 km"]].forEach(([d,l])=>{s+=`<circle cx="${cx}" cy="${cy}" r="${rad(d)}" fill="none" stroke="#2f4a2a" stroke-dasharray="3 5"/><text x="${cx+4}" y="${cy-rad(d)-4}" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">${l}</text>`;});
   s+=`<g class="sweep" style="transform-origin:${cx}px ${cy}px"><path d="M${cx},${cy} L${cx},${cy-R} A${R},${R} 0 0 1 ${cx+R*Math.sin(.5)},${cy-R*Math.cos(.5)} Z" fill="#3ff02a" opacity=".07"/></g>`;
   s+=`<text x="${cx}" y="18" text-anchor="middle" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">N</text>`;
   Object.entries(GRUPOS).forEach(([k,g],i)=>{s+=`<g><circle cx="${18}" cy="${H-16-i*20}" r="6" fill="${g.c}"/><text x="30" y="${H-12-i*20}" fill="${g.c}" font-size="13" font-weight="700" font-family="Inter">${g.n}</text></g>`;});
   L.sort((a,b)=>(estOf(a.id)==="Cerrado")-(estOf(b.id)==="Cerrado")).forEach(p=>{
-    let dx=(p.lon-LON0)*kx,dy=(p.lat-LAT0)*ky;const d=Math.hypot(dx,dy);if(d>max){dx*=max/d;dy*=max/d;}
-    const x=cx+dx*sc,y=cy-dy*sc,c=GRUPOS[p.grupo]?.c||"#ccc",cl=estOf(p.id)==="Cerrado";
+    const dx=(p.lon-LON0)*kx,dy=(p.lat-LAT0)*ky,d=Math.hypot(dx,dy)||1e-6,k=rad(d)/d;
+    const x=cx+dx*k,y=cy-dy*k,c=GRUPOS[p.grupo]?.c||"#ccc",cl=estOf(p.id)==="Cerrado";
     s+=`<g data-go="${esc(p.id)}" style="cursor:pointer"><title>${esc(p.nombre)} · ${esc(distTxt(p))} · ${esc(estOf(p.id))}</title><circle cx="${x}" cy="${y}" r="${cl?9:5.5}" fill="${c}" stroke="${cl?"#3ff02a":"#0a0b0a"}" stroke-width="${cl?3:1.5}"/></g>`;});
   s+=`<circle cx="${cx}" cy="${cy}" r="15" fill="#3ff02a"/><text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="11" font-weight="800" fill="#0a0b0a" font-family="Inter" style="stroke:none">NEXO</text></svg>`;
   box.querySelector("svg")?.remove();box.insertAdjacentHTML("afterbegin",s);

@@ -67,7 +67,7 @@ for p in json.load(open(os.path.join(D, "base-curada.json"))):
 
 nuevos = sin_contacto = dup = 0
 for f in sorted(glob.glob(os.path.join(D, "*.json"))):
-    if f.endswith("base-curada.json"): continue
+    if f.endswith(("base-curada.json", "geo-cache.json")): continue
     for x in json.load(open(f)):
         n = (x.get("nombre") or "").strip()
         if not n: continue
