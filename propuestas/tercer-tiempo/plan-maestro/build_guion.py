@@ -67,7 +67,7 @@ GUION = [
     ("Cierre · El brindis", "22:54 a 23:00 · 6 minutos", "cierre", [
         ("22:54", "2'", "Brindis y pase comercial 3", "Fede y Guido", "", "Sector entrevistas · los seis en la mesa baja", "[[S03]] brindis con el producto · [[Z09]]", "Si no hay sponsor confirmado, brindis sin marca.", ""),
         ("22:56", "2'", "Lo que viene y redes", "", "Domingo 20/12 a las 21 h. Invitación a mandar historias al foro.", "General", "[[Z10]] redes y foro", "No anunciar fechas ni invitados sin confirmación.", ""),
-        ("22:58", "2'", "Despedida y fin", "", "", "General → [[V07]] cortina · placa final", "Larry baja los micrófonos al entrar la cortina", "Verificar fin de la transmisión y de la grabación a las 23:00.", ""),
+        ("22:58", "2'", "Despedida y fin", "", "", "General → [[V07]] cortina · placa final", "Larry baja los micrófonos al entrar la cortina", "Finalizar la transmisión en YouTube y verificar la grabación a las 23:00.", ""),
     ]),
 ]
 
@@ -87,14 +87,14 @@ RONDAS = [
     ("Ronda final · 5'", "El chasquido", "Preguntas rápidas a muerte súbita. El que se equivoca queda afuera, hasta que queda uno."),
 ]
 AVISOS = [
-    ("Derechos", "No pasar el tráiler ni escenas con audio en el vivo: las plataformas pueden silenciar o bajar el VOD. Se usan frases leídas, fotos de la mesa y las máscaras.", True),
+    ("Derechos", "No pasar el tráiler ni escenas con audio en el vivo: YouTube puede silenciar o bloquear el video por derechos de autor. Se usan frases leídas, fotos de la mesa y las máscaras.", True),
     ("Marcas", "En las placas va «Juego del día: Avengers» como texto, sin el logo de Marvel. Para un sponsor, «Noche de superhéroes».", True),
     ("Máscaras", "Una por integrante. La prenda es para el perdedor, pero todos pueden usarla en la foto final para redes.", False),
     ("Clip", "Las rondas 2 y final son el clip más probable del domingo: dejar grabada aparte la cámara general.", False),
 ]
 
 CODIGOS = [
-    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h"), ("Z02", "Stand-up · Guido Arrellano (+ invitado)"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El brindis del laburo"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Nico «Cuervo»"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
+    ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h · YouTube"), ("Z02", "Stand-up · Guido Arrellano (+ invitado)"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El brindis del laburo"), ("Z07", "Juego del día · Avengers"), ("Z08", "Analizando el reel · Nico «Cuervo»"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
     ("Videos", [("V01", "Cabecera de apertura"), ("V02", "Separador TT y promo del foro"), ("V03", "Separador Columna deportiva"), ("V05", "Separador Juego del día"), ("V06", "Reel elegido por Cuervo"), ("V07", "Cortina de cierre y placa final"), ("V08", "Reserva")]),
     ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "El brindis del laburo: título y pregunta"), ("G06", "Reglas del juego"), ("G07", "Puntaje del juego"), ("G08", "Historia del foro")]),
     ("Sponsor", [("S01", "Pase 1 · 21:25 · 2'"), ("S02", "Pase 2 · 22:22 · 2'"), ("S03", "Brindis · 22:54"), ("Mosca", "Logo fijo las dos horas")]),
@@ -118,7 +118,7 @@ SEMANA = [
 ]
 RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Materiales completos en la carpeta"), ("19:30", "Néstor carga vMix, inputs y overlays"),
          ("20:00", "Larry prueba 6 canales y el micrófono de mano"), ("20:15", "Cámaras y grabación aislada"), ("20:30", "Los seis en posición; prueba con ellos"),
-         ("20:45", "Repaso de escaleta y pies"), ("20:55", "Placa de espera al aire"), ("21:00", "Aire")]
+         ("20:45", "Repaso de escaleta y pies"), ("20:55", "Transmisión de YouTube iniciada con placa de espera"), ("21:00", "Aire")]
 CONTINGENCIAS = ["No hay invitado: Guido hace los 7' solo.",
                  "No está Ciro: cámaras fijas; Néstor opera zócalos y puntaje.",
                  "Falla un video: volver a la mesa, silenciar el input y reintentar en vista previa.",
@@ -127,7 +127,7 @@ CONTINGENCIAS = ["No hay invitado: Guido hace los 7' solo.",
 PENDIENTES = ["Invitado del stand-up.",
               "Sponsor del domingo y pases comprometidos.", "Fecha de estreno de Avengers: 16 o 17/12.",
               "Si Ciro está el domingo.", "Quién diseña gráficas y zócalos."]
-DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
+DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
            "Lunes: corte de 6 clips como mínimo. Candidatos: stand-up, la final, el chasquido y la prenda con la máscara.",
            "Lunes: foto de la mesa con las máscaras para redes."]
 
@@ -258,7 +258,7 @@ td.opc, td .opc { color:var(--gris); }
   <div class="serie">Propuesta de guion técnico y estructura<br>Temporada 26/27 · Episodio 01 de 20</div>
   <h1><span>Domingo</span><span class="h">13 de</span><span class="v">diciembre.</span></h1>
   <div class="big">21:00</div>
-  <div class="ficha"><div>Aire<b>21:00 a 23:00 ART</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div>
+  <div class="ficha"><div>Aire<b>21 a 23 h ART · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div>
 </div>""")
     # Estructura
     barra = "".join(f'<div class="{c}" style="flex:{f}">{n}{f"<small>{s}</small>" if s else ""}</div>' for n, s, f, c in BARRA)
@@ -401,7 +401,7 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
 <div class="serie">Guion técnico y estructura<br>Temporada 26/27 · Episodio 01</div>
 <h1><span>Domingo</span><span class="h">13 de</span><span class="v">diciembre.</span></h1>
 <div class="big">21:00</div>
-<div class="ficha"><div>Aire<b>21 a 23 h ART</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div></div>""")
+<div class="ficha"><div>Aire<b>21 a 23 h · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div></div>""")
     items = "".join(
         f'<div class="it{" s" if corte else ""}"><div class="hh">{hh}<small>{d}</small></div><b>{fmt(m)}</b>'
         + ("" if corte else f'<div class="q">{fmt(r)} · {fmt(sec)}</div><p>{fmt(q)}</p><div class="sp">Sponsor: {fmt(sp)}</div>') + "</div>"
