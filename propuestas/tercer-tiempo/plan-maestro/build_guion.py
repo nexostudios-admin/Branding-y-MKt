@@ -32,7 +32,7 @@ P = "pend"
 GUION = [
     ("Bloque 1 · Apertura", "21:00 a 21:25 · 25 minutos", "apertura", [
         ("21:00", "2'", "Cortina de apertura", "", "", "[[V01]] cabecera TT · placa con mosca del sponsor", "Audio de cortina · [[Z01]] Tercer Tiempo", "Confirmar salida al aire. Aviso de 30 segundos a Guido.", ""),
-        ("21:02", "7'", "Stand-up", "Guido", "Monólogo de arranque. {{Invitado a confirmar}}: si viene, Guido lo presenta y comparten los últimos 3'.", "Sector live set · cámara móvil con Ciro; si no está, cámara fija en plano medio", "Micrófono de mano (Larry) · [[Z02]] Stand-up · Guido Arrellano (+ invitado)", "Invitado confirmado el viernes 11/12 a las 18 h; si no, Guido hace los 7'. Aviso a 1'. Pie: «Y ahora sí, a la mesa».", ""),
+        ("21:02", "7'", "Stand-up", "Guido", "Monólogo de arranque. {{Invitado a confirmar}}: si viene, Guido lo presenta y comparten los últimos 3'.", "Sector live set · plano medio de Guido", "Micrófono de mano (Larry) · [[Z02]] Stand-up · Guido Arrellano (+ invitado)", "Invitado confirmado el viernes 11/12 a las 18 h; si no, Guido hace los 7'. Aviso a 1'. Pie: «Y ahora sí, a la mesa».", ""),
         ("21:09", "4'", "Qué es Tercer Tiempo", "Fede", "La charla de después: del partido, del laburo, de la reunión. Arranque de temporada.", "Cámara general de mesa → plano de Fede", "Micrófonos de mesa · [[Z03]] Fede Aguirre · Conduce", "Ideas guía, no texto leído. Pie: «A ver cómo llegó cada uno».", ""),
         ("21:13", "12'", "La semana de cada uno", "Todos", "Unos 2' por integrante: cómo llega y qué le pasó en la semana.", "Néstor alterna plano del orador y general de mesa", "Larry abre el micrófono de quien habla · [[Z04]] nombre y @ de cada uno", "Los zócalos siguen el orden de la ronda ({{a confirmar}}). Aviso a los 10'. Pie de Fede: «Y la semana tuvo final».", ""),
         ("21:25", "2'", "Pase comercial 1", "", "", "[[S01]] pieza o mención en cámara", "Audio de la pieza o de la mesa · [[Z09]] @ del sponsor", "Texto aprobado por la marca. Sin sponsor confirmado: promo del foro de historias ([[V02]]).", "sep"),
@@ -54,7 +54,7 @@ GUION = [
     ]),
     ("Bloque 4 · Juego del día: Avengers · Nico «Cuervo» y Diego", "22:24 a 22:46 · 22 minutos", "juego", [
         ("22:24", "3'", "Presentación y reglas", "", "Excusa: el estreno de la nueva película de Avengers esta semana.", "[[V05]] separador · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Nico «Cuervo» y Diego", "Fecha de estreno: Marvel anunció el 16/12 y otros medios publican el 17/12. {{Confirmar antes de decirla al aire}}.", ""),
-        ("22:27", "6'", "Ronda 1", "", "", "Plano de participantes · [[G07]] puntaje", "Micrófonos de mesa; efectos solo si están aprobados", "Cuervo marca los turnos; Néstor (o Ciro) actualiza el puntaje.", ""),
+        ("22:27", "6'", "Ronda 1", "", "", "Plano de participantes · [[G07]] puntaje", "Micrófonos de mesa; efectos solo si están aprobados", "Cuervo marca los turnos; Néstor actualiza el puntaje.", ""),
         ("22:33", "6'", "Ronda 2", "", "", "Alternar orador y general · [[G07]]", "Micrófonos de mesa", "Aviso del tiempo restante; saltar consignas si se estira.", ""),
         ("22:39", "5'", "Ronda final", "", "", "General de mesa · [[G07]]", "Micrófonos de mesa", "Cerrar la dinámica a las 22:44.", ""),
         ("22:44", "2'", "Resultado y prenda", "", "El que pierde se pone la máscara hasta el final del programa.", "Plano del perdedor con la máscara", "La máscara tapa la boca: Larry sube el nivel de ese micrófono", "Foto del momento para redes.", ""),
@@ -103,7 +103,6 @@ CODIGOS = [
 ROLES = [
     ("Producción integral", "Fabricio Ortega y equipo de Tercer Tiempo", "Escaleta, tiempos, avisos a la conducción, decisión de estirar o recortar, materiales y piso.", ""),
     ("Operación de vMix y cámara", "Néstor «el Mago»", "Carga de materiales, switcheo de cámaras, zócalos, gráficas, reproducción y grabación.", ""),
-    ("Asistente de operación", "Ciro · opcional", "Cuando está: cámara móvil del stand-up, puntaje del juego y apoyo en zócalos. Si no está, todo eso pasa a Néstor y las cámaras quedan fijas.", "opc"),
     ("Sonido", "Larry", "Los seis canales de mesa, el micrófono de mano del stand-up, retorno y niveles de videos.", ""),
     ("Gráficas y zócalos (diseño)", "{{A confirmar}}", "Placas G y zócalos Z terminados el domingo a las 16:00.", "pend"),
 ]
@@ -120,13 +119,12 @@ RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Materiales completos en
          ("20:00", "Larry prueba 6 canales y el micrófono de mano"), ("20:15", "Cámaras y grabación aislada"), ("20:30", "Los seis en posición; prueba con ellos"),
          ("20:45", "Repaso de escaleta y pies"), ("20:55", "Transmisión de YouTube iniciada con placa de espera"), ("21:00", "Aire")]
 CONTINGENCIAS = ["No hay invitado: Guido hace los 7' solo.",
-                 "No está Ciro: cámaras fijas; Néstor opera zócalos y puntaje.",
                  "Falla un video: volver a la mesa, silenciar el input y reintentar en vista previa.",
                  "Se atrasa el programa: se recorta la ventana flexible; si no alcanza, el reel pasa al 20/12.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
 PENDIENTES = ["Invitado del stand-up.",
               "Sponsor del domingo y pases comprometidos.", "Fecha de estreno de Avengers: 16 o 17/12.",
-              "Si Ciro está el domingo.", "Quién diseña gráficas y zócalos."]
+              "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
            "Lunes: corte de 6 clips como mínimo. Candidatos: stand-up, la final, el chasquido y la prenda con la máscara.",
            "Lunes: foto de la mesa con las máscaras para redes."]
@@ -258,7 +256,7 @@ td.opc, td .opc { color:var(--gris); }
   <div class="serie">Propuesta de guion técnico y estructura<br>Temporada 26/27 · Episodio 01 de 20</div>
   <h1><span>Domingo</span><span class="h">13 de</span><span class="v">diciembre.</span></h1>
   <div class="big">21:00</div>
-  <div class="ficha"><div>Aire<b>21 a 23 h ART · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div>
+  <div class="ficha"><div>Aire<b>21 a 23 h ART · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry</b></div></div>
 </div>""")
     # Estructura
     barra = "".join(f'<div class="{c}" style="flex:{f}">{n}{f"<small>{s}</small>" if s else ""}</div>' for n, s, f, c in BARRA)
@@ -401,7 +399,7 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
 <div class="serie">Guion técnico y estructura<br>Temporada 26/27 · Episodio 01</div>
 <h1><span>Domingo</span><span class="h">13 de</span><span class="v">diciembre.</span></h1>
 <div class="big">21:00</div>
-<div class="ficha"><div>Aire<b>21 a 23 h · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry · Ciro</b></div></div></div>""")
+<div class="ficha"><div>Aire<b>21 a 23 h · YouTube</b></div><div>Duración<b>120 minutos</b></div><div>Producción integral<b>Fabricio Ortega y equipo TT</b></div><div>Operación<b>Néstor · Larry</b></div></div></div>""")
     items = "".join(
         f'<div class="it{" s" if corte else ""}"><div class="hh">{hh}<small>{d}</small></div><b>{fmt(m)}</b>'
         + ("" if corte else f'<div class="q">{fmt(r)} · {fmt(sec)}</div><p>{fmt(q)}</p><div class="sp">Sponsor: {fmt(sp)}</div>') + "</div>"
