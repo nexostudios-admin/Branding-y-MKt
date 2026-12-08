@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tercer Tiempo · Documento 01 · Diagnóstico integral</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+/* Plan maestro Tercer Tiempo · Documento 01. A4 vertical, mismo sistema que la biblia:
+   negro, verde de acento, Anton para gritar, Plex Mono para datos, Inter para leer. */
+@page { size: A4; margin: 21mm 15mm 18mm; background: #0a0b0a;
+  @top-left { content: ""; background: url(../img/tt-logo.png) no-repeat left 55% / auto 8mm; width: 30mm; }
+  @top-right { content: "Plan maestro 26/27  ·  Doc. 01 · Diagnóstico integral"; font: 600 6.4pt "Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #9a9d93; vertical-align: middle; }
+  @bottom-left { content: "Producción general · Fabricio Ortega"; font: 400 6.2pt "Plex Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: #6c6f66; vertical-align: middle; }
+  @bottom-center { content: counter(page, decimal-leading-zero); font: 400 9pt "Anton", sans-serif; color: #3ff02a; vertical-align: middle; }
+  @bottom-right { content: ""; background: url(../img/nexo-studios.png) no-repeat right center / auto 4.2mm; width: 30mm; }
+}
+@page :first { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-center { content: none; } @bottom-right { content: none; } }
+:root { --verde:#3ff02a; --verdeosc:#1d3a17; --negro:#0a0b0a; --panel:#141613; --linea:#2c2f2a; --blanco:#f3f3ee; --gris:#9a9d93; --suave:#c9cbc2; --rojo:#ff7a6b;
+        --anton:"Anton",Impact,sans-serif; --mono:"Plex Mono",ui-monospace,monospace; --inter:"Inter",system-ui,sans-serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { background:var(--negro); }
+body { background:var(--negro); color:var(--blanco); font:9.6pt/1.5 var(--inter); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+em { font-style:normal; color:var(--verde); }
+b, strong { font-weight:600; color:var(--blanco); }
+
+/* Cabecera y pie que se repiten en cada página (position:fixed se imprime en todas) */
+.runhead { position:fixed; top:-15mm; left:0; right:0; display:flex; justify-content:space-between; align-items:center; font:600 6.6pt/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--gris); }
+.runhead img { height:7mm; width:auto; }
+.runhead .mid { display:flex; gap:10px; align-items:center; }
+.runhead .mid i { width:5px; height:5px; background:var(--verde); display:inline-block; }
+.runfoot { position:fixed; bottom:-12mm; left:0; right:0; display:flex; justify-content:space-between; align-items:center; font:400 6.4pt/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:#6c6f66; border-top:1px solid var(--linea); padding-top:3mm; }
+.runfoot img { height:4.2mm; width:auto; opacity:.9; }
+
+/* ---------- PORTADA ---------- */
+.portada { width:210mm; height:297mm; position:relative; overflow:hidden; break-after:page; background:var(--negro); z-index:10; }
+.portada::after { content:""; position:absolute; inset:0; background:url(../img/grano.png); opacity:.5; mix-blend-mode:overlay; }
+.portada .num { position:absolute; right:-14mm; top:6mm; font:400 330pt/.8 var(--anton); color:transparent; -webkit-text-stroke:1.6px rgba(63,240,42,.45); letter-spacing:-.02em; }
+.portada .tt { position:absolute; left:16mm; top:18mm; width:58mm; }
+.portada .serie { position:absolute; left:16mm; top:66mm; font:600 7.5pt/1.6 var(--mono); letter-spacing:.18em; text-transform:uppercase; color:var(--verde); }
+.portada h1 { position:absolute; left:15mm; top:112mm; font:400 74pt/.86 var(--anton); text-transform:uppercase; letter-spacing:-.005em; }
+.portada h1 span { display:block; }
+.portada h1 .h { color:transparent; -webkit-text-stroke:1.4px var(--blanco); }
+.portada h1 .v { color:var(--verde); }
+.portada .bajada { position:absolute; left:16mm; top:238mm; width:112mm; font:400 10.5pt/1.5 var(--inter); color:var(--suave); }
+.portada .ficha { position:absolute; left:16mm; right:16mm; bottom:16mm; display:grid; grid-template-columns:repeat(3,1fr) auto; gap:6mm; align-items:end; border-top:1px solid var(--linea); padding-top:5mm; }
+.portada .ficha div { font:400 6.8pt/1.55 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--gris); }
+.portada .ficha div b { display:block; font:600 8pt/1.4 var(--mono); color:var(--blanco); letter-spacing:.06em; }
+.portada .ficha img { height:9mm; width:auto; }
+.portada .sello { position:absolute; right:20mm; top:226mm; width:38mm; height:38mm; border:2px solid var(--verde); border-radius:50%; transform:rotate(-9deg); display:flex; align-items:center; justify-content:center; text-align:center; font:400 12pt/1 var(--anton); text-transform:uppercase; color:var(--verde); }
+.portada .sello::before { content:""; position:absolute; inset:4px; border:1px solid var(--verde); border-radius:50%; }
+
+/* ---------- SECCIONES ---------- */
+section { break-before:page; position:relative; }
+.kick { font:600 7pt/1 var(--mono); letter-spacing:.2em; text-transform:uppercase; color:var(--verde); display:flex; gap:10px; align-items:center; margin-bottom:4mm; }
+.kick::before { content:""; width:14mm; height:2px; background:var(--verde); }
+h2 { font:400 36pt/.9 var(--anton); text-transform:uppercase; margin-bottom:5mm; letter-spacing:-.003em; }
+h2 .h { color:transparent; -webkit-text-stroke:1.1px var(--blanco); }
+.lead { font:400 11pt/1.45 var(--inter); color:var(--suave); max-width:155mm; margin-bottom:5.5mm; }
+.lead b { color:var(--blanco); }
+h3 { font:400 14pt/1 var(--anton); text-transform:uppercase; margin:5.5mm 0 3mm; color:var(--blanco); }
+h3 em { color:var(--verde); }
+p { margin-bottom:3mm; color:var(--suave); }
+.bignum { font:400 26pt/1 var(--anton); color:var(--verde); }
+
+/* Tablas */
+table { width:100%; border-collapse:collapse; font-size:8.3pt; line-height:1.4; margin-bottom:4mm; }
+thead th { font:600 6.4pt/1.2 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--verde); text-align:left; padding:0 3mm 2.2mm 0; border-bottom:1.5px solid var(--verde); vertical-align:bottom; }
+tbody td { padding:2.3mm 3mm 2.3mm 0; border-bottom:1px solid var(--linea); vertical-align:top; color:var(--suave); }
+tbody td:first-child { color:var(--blanco); font-weight:600; }
+tbody tr { break-inside:avoid; }
+td .tag { display:inline-block; font:600 6.2pt/1 var(--mono); letter-spacing:.08em; text-transform:uppercase; padding:1.2mm 1.6mm; border:1px solid var(--linea); color:var(--suave); white-space:nowrap; }
+td .tag.ok { border-color:var(--verde); color:var(--verde); }
+td .tag.pend { border-color:#8a6d1c; color:#f2c14e; }
+td .tag.res { border-color:#55574f; color:var(--gris); }
+.mono { font-family:var(--mono); }
+
+/* Bloques */
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; margin-bottom:5mm; }
+.card { background:var(--panel); border-top:2px solid var(--verde); padding:4mm 4mm 3.5mm; break-inside:avoid; }
+.card .k { font:600 6.4pt/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--verde); margin-bottom:2.5mm; }
+.card .t { font:600 10pt/1.25 var(--inter); color:var(--blanco); margin-bottom:1.5mm; }
+.card p { font-size:8.4pt; margin:0; }
+.nota { border-left:3px solid var(--verde); background:#0f1a0d; padding:3.5mm 5mm; font:600 9pt/1.45 var(--inter); color:var(--blanco); margin:4mm 0; break-inside:avoid; }
+
+/* Decisiones */
+.decis { counter-reset:d; display:grid; gap:0; }
+.decis li { list-style:none; display:grid; grid-template-columns:15mm 1fr; gap:3mm; padding:2.6mm 0; border-bottom:1px solid var(--linea); break-inside:avoid; }
+.decis li::before { counter-increment:d; content:"0" counter(d); font:400 24pt/.9 var(--anton); color:var(--verde); }
+.decis li b { display:block; font:400 12.5pt/1.05 var(--anton); text-transform:uppercase; margin-bottom:1.2mm; letter-spacing:.005em; }
+.decis li span { color:var(--suave); font-size:9.2pt; }
+
+/* Elenco */
+.mesa { display:grid; grid-template-columns:repeat(3,1fr); gap:3mm; margin-bottom:4mm; }
+.jug { border:1px solid var(--linea); padding:3.5mm 4mm; position:relative; min-height:31mm; break-inside:avoid; }
+.jug.c { border-color:var(--verde); background:#0f1a0d; }
+.jug .n { font:400 22pt/1 var(--anton); color:transparent; -webkit-text-stroke:1px var(--gris); position:absolute; right:3.5mm; top:3mm; }
+.jug.c .n { -webkit-text-stroke-color:var(--verde); }
+.jug .nom { font:400 15pt/.95 var(--anton); text-transform:uppercase; margin-bottom:2mm; }
+.jug .rol { font:600 6.4pt/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--verde); margin-bottom:2mm; }
+.jug .rol.p { color:#f2c14e; }
+.jug p { font-size:7.9pt; margin:0; line-height:1.4; }
+.prod { display:grid; grid-template-columns:auto 1fr; gap:6mm; align-items:center; background:var(--panel); padding:4.5mm 5mm; border-left:3px solid var(--verde); break-inside:avoid; }
+.prod .nom { font:400 19pt/.95 var(--anton); text-transform:uppercase; }
+.prod .rol { font:600 6.6pt/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--verde); margin-top:1.5mm; }
+.prod p { margin:0; font-size:8.6pt; }
+
+/* Contradicciones como fichas */
+.contra { border-top:1px solid var(--linea); padding:3.5mm 0 3.5mm; display:grid; grid-template-columns:11mm 1fr; gap:3mm; break-inside:avoid; }
+.contra .n { font:400 20pt/1 var(--anton); color:var(--verde); }
+.contra.bloq .n { color:var(--rojo); }
+.contra .tema { font:400 12.5pt/1 var(--anton); text-transform:uppercase; margin-bottom:2.2mm; display:flex; gap:3mm; align-items:center; }
+.contra .tema small { font:600 6pt/1 var(--mono); letter-spacing:.12em; color:var(--rojo); border:1px solid var(--rojo); padding:1mm 1.5mm; }
+.contra .fuentes { display:grid; grid-template-columns:repeat(4,1fr); gap:2mm; margin-bottom:2.2mm; }
+.contra .fuentes div { font-size:7.6pt; line-height:1.35; color:var(--suave); background:var(--panel); padding:2mm 2.4mm; }
+.contra .fuentes div i { display:block; font:600 5.8pt/1 var(--mono); font-style:normal; letter-spacing:.12em; text-transform:uppercase; color:var(--gris); margin-bottom:1.3mm; }
+.contra .res { font-size:8.6pt; color:var(--blanco); }
+.contra .res::before { content:"→ "; color:var(--verde); font-weight:600; }
+
+/* Comparación de planes */
+.planes { display:grid; grid-template-columns:1fr 1fr; gap:4mm; margin-bottom:5mm; }
+.plan { border:1px solid var(--linea); padding:5mm; break-inside:avoid; }
+.plan.v { border-color:var(--verde); background:#0f1a0d; }
+.plan .k { font:600 6.6pt/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--verde); }
+.plan .nom { font:400 24pt/1 var(--anton); text-transform:uppercase; margin:2mm 0 1mm; }
+.plan .precio { font:400 30pt/1 var(--anton); color:var(--verde); }
+.plan .precio small { font:400 7pt/1 var(--mono); color:var(--gris); letter-spacing:.1em; margin-left:2mm; }
+.plan ul { list-style:none; margin-top:3.5mm; border-top:1px solid var(--linea); }
+.plan li { display:flex; justify-content:space-between; gap:3mm; font-size:8.2pt; padding:1.6mm 0; border-bottom:1px solid var(--linea); color:var(--suave); }
+.plan li b { font:600 7.6pt/1.3 var(--mono); color:var(--blanco); text-align:right; }
+.plan li b.no { color:#5d6058; }
+.dos { display:grid; grid-template-columns:1fr 1fr; gap:6mm; }
+.lista { list-style:none; }
+.lista li { position:relative; padding:0 0 1.9mm 5mm; color:var(--suave); font-size:8.8pt; break-inside:avoid; }
+.lista li::before { content:""; position:absolute; left:0; top:1.6mm; width:2.2mm; height:2.2mm; background:var(--verde); }
+.lista.alerta li::before { background:#f2c14e; }
+
+/* Oportunidades: escalera */
+.esc { list-style:none; counter-reset:o; }
+.esc li { counter-increment:o; display:grid; grid-template-columns:13mm 1fr 30mm; gap:4mm; align-items:start; padding:3mm 0; border-bottom:1px solid var(--linea); break-inside:avoid; }
+.esc li::before { content:counter(o,decimal-leading-zero); font:400 19pt/1 var(--anton); color:var(--verde); }
+.esc li b { display:block; font:600 9.6pt/1.3 var(--inter); margin-bottom:1mm; }
+.esc li span { font-size:8.4pt; color:var(--suave); }
+.esc li .bar { font:600 6pt/1.3 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--gris); }
+.esc li .bar i { display:block; height:2.2mm; margin-top:1.3mm; background:linear-gradient(90deg,var(--verde) var(--v), var(--linea) var(--v)); }
+
+/* Preguntas */
+.preg { list-style:none; }
+.preg li { display:grid; grid-template-columns:6mm 1fr; gap:3mm; padding:1.6mm 0; border-bottom:1px solid var(--linea); font-size:9pt; color:var(--suave); break-inside:avoid; }
+.preg li::before { content:""; width:4mm; height:4mm; border:1.4px solid var(--verde); margin-top:.5mm; }
+.grupo { font:600 6.8pt/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--verde); margin:4.5mm 0 1mm; display:flex; justify-content:space-between; }
+.grupo span { color:var(--rojo); }
+
+/* Etapas */
+.etapas { display:grid; grid-template-columns:repeat(7,1fr); gap:1.6mm; margin-top:3mm; break-inside:avoid; }
+.etapas div { border-top:3px solid var(--linea); padding-top:2.5mm; font-size:7.4pt; line-height:1.35; color:var(--suave); }
+.etapas div:first-child { border-top-color:var(--verde); }
+.etapas div b { display:block; font:400 16pt/1 var(--anton); color:var(--verde); margin-bottom:1.2mm; }
+.etapas div i { display:block; font:600 5.8pt/1.2 var(--mono); font-style:normal; letter-spacing:.1em; text-transform:uppercase; color:var(--gris); margin-top:1.5mm; }
+
+.cierre { break-before:page; height:250mm; display:flex; flex-direction:column; justify-content:space-between; position:relative; }
+.cierre .g { font:400 92pt/.86 var(--anton) !important; text-transform:uppercase; margin-top:40mm; }
+.cierre .g .h { color:transparent; -webkit-text-stroke:1.4px var(--blanco); display:block; }
+.cierre .pie2 { display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid var(--linea); padding-top:6mm; }
+.cierre .pie2 p { font:400 7pt/1.6 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--gris); margin:0; }
+.cierre .logos { display:flex; gap:7mm; align-items:center; }
+.cierre .logos img:first-child { height:24mm; } .cierre .logos img:last-child { height:10mm; }
+</style>
+</head>
+<body>
+
+
+<!-- PORTADA -->
+<div class="portada">
+  <div class="num">01</div>
+  <img class="tt" src="../img/tt-logo.png" alt="Tercer Tiempo">
+  <div class="serie">Plan maestro · Temporada 2026–2027<br>Documento 01 de 10</div>
+  <h1><span>Diagnós</span><span>tico</span><span class="h">integral</span><span class="v">del proyecto.</span></h1>
+  <div class="sello">20<br>domingos<br>seguidos</div>
+  <p class="bajada">Qué es hoy Tercer Tiempo, qué ya funciona, qué se contradice entre la biblia, el guion técnico y la propuesta comercial, y qué hay que decidir antes del estreno del 13 de diciembre.</p>
+  <div class="ficha">
+    <div>Producción general<b>Fabricio Ortega</b></div>
+    <div>Emisión<b>Domingos · 21 a 23 h</b></div>
+    <div>Fecha<b>08 · 12 · 2026</b></div>
+    <img src="../img/nexo-studios.png" alt="Nexo Studios">
+  </div>
+</div>
+
+<!-- 01 RESUMEN -->
+<section>
+  <div class="kick">01 · Resumen ejecutivo</div>
+  <h2>Tres documentos,<br><span class="h">tres programas.</span></h2>
+  <p class="lead">Tercer Tiempo tiene identidad, elenco, estudio y una propuesta comercial lista. Pero la biblia, el guion técnico y la propuesta describen tres programas distintos. <b>La temporada que arranca el domingo 13 de diciembre necesita un solo esqueleto.</b></p>
+  <div class="cards">
+    <div class="card"><div class="k">Biblia · 09/2026</div><div class="t">Miércoles y domingos, 20 a 22 h</div><p>Tres bloques de 33 minutos y tres tandas de 4.</p></div>
+    <div class="card"><div class="k">Guion técnico · 26/11</div><div class="t">Un jueves, 21 a 23 h</div><p>Cinco bloques temáticos sin tandas, con pases de sponsor de 2 minutos.</p></div>
+    <div class="card"><div class="k">Propuesta comercial</div><div class="t">4 emisiones por mes</div><p>La marca entra en seis «momentos» del ritual de cada noche.</p></div>
+  </div>
+  <div class="dos" style="margin-bottom:2mm">
+    <div><h3>Lo que <em>ya funciona</em></h3><ul class="lista"><li>La mesa de seis como único elemento fijo.</li><li>El tono de amigos: «nadie es periodista».</li><li>El estudio de tres sectores.</li><li>La producción en vMix con códigos V, G, Z y S.</li><li>Los planes de $150.000 y $300.000.</li></ul></div>
+    <div><h3>Lo que <em>falta</em></h3><ul class="lista alerta"><li>Roles fuera de cámara con nombre y apellido.</li><li>Costos reales por emisión.</li><li>Métricas medidas, no estimadas.</li><li>Un sistema semanal que no dependa de una sola persona.</li></ul></div>
+  </div>
+  <h3>Cinco decisiones <em>antes del 13/12</em></h3>
+  <ol class="decis">
+    <li><div><b>Día y horario únicos</b><span>Domingos de 21:00 a 23:00. El miércoles sale de todo material nuevo.</span></div></li>
+    <li><div><b>Escaleta base del domingo</b><span>Elegir entre los tres bloques de la biblia y los cinco del guion técnico. Recomendación: la estructura del guion técnico, con tres cortes comerciales fijos.</span></div></li>
+    <li><div><b>Quién es quién en la mesa</b><span>Fede y Guido conducen. Falta la sección propia de Nico, Juan, Diego y Ezequiel.</span></div></li>
+    <li><div><b>Equipo mínimo del domingo</b><span>Nombre para técnica y vMix, cámaras, zócalos y piso, coordinados por producción general.</span></div></li>
+    <li><div><b>Medir desde el episodio 1</b><span>Pico y promedio de conectados, duración y chat de cada emisión. Hoy la cifra de +100 no tiene registro que la respalde.</span></div></li>
+  </ol>
+</section>
+
+<!-- 02 IDENTIDAD -->
+<section>
+  <div class="kick">02 · Identidad original</div>
+  <h2>Le falta una silla<br><span class="h">a esa mesa.</span></h2>
+  <p class="lead">Tercer Tiempo es la charla de seis amigos después de jugar, llevada al estudio. La propuesta comercial amplió el «después» al laburo y a la reunión, <b>sin perder el fútbol como origen.</b></p>
+  <div class="cards">
+    <div class="card"><div class="k">La promesa</div><div class="t">Distensión y humor</div><p>No se informa, no se analiza, no se baja línea.</p></div>
+    <div class="card"><div class="k">El tono</div><div class="t">Nadie es periodista</div><p>Se opina fuerte, se carga al de al lado y se dice «no sé».</p></div>
+    <div class="card"><div class="k">La marca</div><div class="t">Amistad · Pasión · Música</div><p>Verde sobre negro. Una producción de Nexo Studios, San Martín.</p></div>
+  </div>
+  <h3>La <em>formación</em></h3>
+  <div class="mesa">
+    <div class="jug c"><div class="n">1</div><div class="nom">Fede<br>Aguirre</div><div class="rol">Conduce</div><p>Sección propia: pendiente.</p></div>
+    <div class="jug c"><div class="n">2</div><div class="nom">Guido<br>Arrellano</div><div class="rol">Conduce</div><p>Hizo el juego del cierre en el vivo del 26/11.</p></div>
+    <div class="jug"><div class="n">3</div><div class="nom">Nico<br>Lahargou</div><div class="rol">En la mesa</div><p>Tuvo «Analizando el reel de Nico» el 26/11.</p></div>
+    <div class="jug"><div class="n">4</div><div class="nom">Juan<br>Carnez</div><div class="rol p">Sección pendiente</div><p>Sin sección asignada en los documentos.</p></div>
+    <div class="jug"><div class="n">5</div><div class="nom">Diego<br>Ojeda</div><div class="rol p">Sección pendiente</div><p>Sin sección asignada en los documentos.</p></div>
+    <div class="jug"><div class="n">6</div><div class="nom">Ezequiel<br>Papagol</div><div class="rol p">Sección a definir</div><p>Existe la sección «Papagol», sin formato ni material.</p></div>
+  </div>
+  <div class="prod">
+    <div><div class="nom">Fabricio Ortega</div><div class="rol">Producción general</div></div>
+    <p>Es el puesto que la biblia define como responsable de «escaleta, invitados, que el programa exista». Ninguno de los tres documentos lo nombraba todavía. Su alcance y su acuerdo económico se definen en los Documentos 04 y 08.</p>
+  </div>
+</section>
+
+<!-- 03 FORMATO -->
+<section>
+  <div class="kick">03 · Formato y secciones</div>
+  <h2>Once secciones,<br><span class="h">un solo día.</span></h2>
+  <p class="lead">Hay once secciones documentadas. <b>Cuatro dependían del miércoles</b> y hay que reubicarlas o dejarlas en reserva para el domingo único.</p>
+  <table>
+    <thead><tr><th style="width:30%">Sección</th><th style="width:17%">Origen</th><th style="width:21%">Dueño</th><th>Estado para la temporada</th></tr></thead>
+    <tbody>
+      <tr><td>Apertura y presentación del equipo</td><td>Biblia y guion</td><td>Conducción</td><td><span class="tag ok">Se conserva</span></td></tr>
+      <tr><td>La semana de cada uno</td><td>Guion 26/11</td><td>Los seis</td><td><span class="tag ok">Se conserva</span> Es el tercer tiempo puro.</td></tr>
+      <tr><td>La fecha</td><td>Biblia y guion</td><td>Sin nombre</td><td><span class="tag ok">Se conserva</span> Necesita dueño.</td></tr>
+      <tr><td>Los clubes · Tercer Tiempo en los torneos</td><td>Biblia</td><td>Sin nombre</td><td><span class="tag ok">Se conserva</span> Depende de grabar los sábados.</td></tr>
+      <tr><td>Efemérides</td><td>Biblia</td><td>Co-conducción</td><td><span class="tag ok">Se conserva</span> En versión corta.</td></tr>
+      <tr><td>Lo que viene</td><td>Biblia</td><td>Conducción</td><td><span class="tag ok">Se conserva</span> Como cierre.</td></tr>
+      <tr><td>El desafío · Juego de Guido</td><td>Biblia y guion</td><td>Guido</td><td><span class="tag ok">Pasa al domingo</span> Ya se hizo el 26/11.</td></tr>
+      <tr><td>Analizando el reel</td><td>Guion 26/11</td><td>Nico</td><td><span class="tag ok">Candidata a fija</span></td></tr>
+      <tr><td>Papagol</td><td>Guion 26/11</td><td>Sin definir</td><td><span class="tag pend">Pendiente</span> Falta formato.</td></tr>
+      <tr><td>El invitado</td><td>Biblia</td><td>Producción general</td><td><span class="tag res">Especiales</span> Pasa a episodios especiales.</td></tr>
+      <tr><td>El vivo · música en el live set</td><td>Biblia</td><td>Sin nombre</td><td><span class="tag res">En reserva</span> Hoy es lo más caro de producir.</td></tr>
+    </tbody>
+  </table>
+  <h3>Qué <em>funciona</em></h3>
+  <div class="cards">
+    <div class="card"><div class="k">Columnas con dueño</div><p>Cada uno tiene una sección propia, nadie está de adorno y la escaleta se escribe sola.</p></div>
+    <div class="card"><div class="k">Columna rotativa</div><p>Cada 4 o 5 semanas una sección cede su lugar para probar algo nuevo.</p></div>
+    <div class="card"><div class="k">Ventana flex</div><p>Si un tema prende se estira; si no, hay material de reserva.</p></div>
+  </div>
+  <div class="nota">Lo que ya probó prender al aire (vivo del 25/10): anécdotas, nostalgia, fútbol amateur, juegos y «bullying con códigos».</div>
+</section>
+
+<!-- 04 TÉCNICA -->
+<section>
+  <div class="kick">04 · Necesidades técnicas</div>
+  <h2>El estudio está.<br><span class="h">Faltan nombres.</span></h2>
+  <p class="lead">El estudio cubre lo técnico. <b>Lo que falta son personas con nombre en cada puesto</b> y una carpeta de materiales que llegue a tiempo.</p>
+  <table>
+    <thead><tr><th style="width:15%">Área</th><th style="width:44%">Qué existe</th><th>Qué falta</th></tr></thead>
+    <tbody>
+      <tr><td>Estudio</td><td>Tres sectores con micrófonos, sonido y luz propios: conducción (6 sillas, 6 micrófonos), entrevistas y live set.</td><td>Vestir el piso de verde: luz sobre los paneles y placa TT en el frente del escritorio.</td></tr>
+      <tr><td>Cámaras</td><td>Tres: una general de mesa y dos móviles.</td><td>Operadores con nombre.</td></tr>
+      <tr><td>Control</td><td>vMix con códigos V (videos), G (gráficas), Z (zócalos) y S (sponsor).</td><td>Operador de zócalos capacitado. Hoy figura como «[COMPLETAR]».</td></tr>
+      <tr><td>Audio</td><td>Seis canales de mesa.</td><td>Prueba de sonido fija, a las 20:15 o antes.</td></tr>
+      <tr><td>Materiales</td><td>Formato de entrega: MP4 H.264, placas de 1920×1080, archivos nombrados por código.</td><td>Carpeta compartida y un referente de contenidos que valide los archivos.</td></tr>
+      <tr><td>Gráfica</td><td>Cabecera, separador y placa de cierre.</td><td>Zócalos con nombre y @ de los seis.</td></tr>
+      <tr><td>Sponsor</td><td>Código S01 previsto para Birras León.</td><td>Formato, texto, duración y cantidad de pases comprometidos.</td></tr>
+      <tr><td>Grabación</td><td>Máster grabado.</td><td>Grabación aislada por cámara para cortar clips el lunes.</td></tr>
+    </tbody>
+  </table>
+  <h3>El checklist del domingo <em>ya está escrito</em></h3>
+  <div class="etapas" style="grid-template-columns:repeat(5,1fr)">
+    <div><b>20:15</b>Recepción de materiales y pauta</div>
+    <div><b>20:30</b>Carga en vMix, inputs y overlays</div>
+    <div><b>20:45</b>Prueba de cámaras, micrófonos, red y grabación</div>
+    <div><b>20:55</b>Repaso de pies y señales</div>
+    <div><b>21:00</b>Al aire</div>
+  </div>
+  <p style="margin-top:4mm">Este checklist del guion técnico pasa tal cual al manual semanal (Documento 05).</p>
+</section>
+
+<!-- 05 COMERCIAL -->
+<section>
+  <div class="kick">05 · Propuesta comercial vigente</div>
+  <h2>Lista para vender.<br><span class="h">Sin costos detrás.</span></h2>
+  <p class="lead">La propuesta está lista para salir, pero sus precios no se apoyan en un costo calculado. <b>La Mesa Visitante puede costar más de lo que cobra.</b></p>
+  <div class="planes">
+    <div class="plan"><div class="k">Auspicio mensual</div><div class="nom">La Ronda</div><div class="precio">$150.000<small>por mes · 4 emisiones</small></div>
+      <ul><li>Pases en vivo<b>2 por noche</b></li><li>Zócalo con @<b>1 por noche</b></li><li>Mención en clips<b>2 por mes</b></li><li>Momento propio<b class="no">No</b></li><li>Exclusividad de rubro<b class="no">No</b></li><li>Grabación en el local<b class="no">No</b></li></ul></div>
+    <div class="plan v"><div class="k">Activación integral</div><div class="nom">La Mesa Visitante</div><div class="precio">$300.000<small>por mes · 4 emisiones</small></div>
+      <ul><li>Pases en vivo<b>3 por noche</b></li><li>Zócalo con @<b>2 por noche</b></li><li>Mención en clips<b>4 por mes</b></li><li>Momento propio<b>Sí</b></li><li>Exclusividad de rubro<b>Sí</b></li><li>Grabación en el local<b>1 por mes · 2 h · 3 reels</b></li></ul></div>
+  </div>
+  <p class="mono" style="font-size:7.4pt;color:var(--gris);letter-spacing:.04em">CONDICIONES: 3 MESES MÍNIMOS · PAGO DEL 1 AL 5 · 10% DE DESCUENTO POR TRIMESTRE ADELANTADO · HASTA 30% EN CANJE</p>
+  <div class="dos" style="margin-top:4mm">
+    <div><h3>Bien <em>resuelto</em></h3><ul class="lista">
+      <li>La marca entra en seis momentos del ritual: no depende de qué sección haya esa noche.</li>
+      <li>El compromiso «el formato cambia, el compromiso no».</li>
+      <li>El reporte mensual el día 5.</li>
+      <li>El Paso 2 de bienvenida, que ordena la entrada de cada marca en 15 días.</li></ul></div>
+    <div><h3><em>Huecos</em></h3><ul class="lista alerta">
+      <li><b>Costos.</b> Nadie calculó la grabación mensual en el local: traslado, cámara, edición de 3 reels y horas de la mesa.</li>
+      <li><b>Métricas.</b> «$375 por persona» sale de dividir $150.000 por 400 conectados al mes. Supone +100 por emisión, sin registro histórico.</li>
+      <li><b>Alcance.</b> «30 a 60 mil por mes» es un objetivo y debe presentarse siempre así.</li>
+      <li><b>Formatos.</b> Hay dos paquetes y se piden seis. Faltan el sponsor de episodio y el de sección, la entrada más barata.</li>
+      <li><b>Apuestas.</b> El rubro no está evaluado. Requiere análisis legal aparte.</li></ul></div>
+  </div>
+</section>
+
+<!-- 06 CONTRADICCIONES -->
+<section>
+  <div class="kick">06 · Contradicciones</div>
+  <h2>Nueve cruces<br><span class="h">entre documentos.</span></h2>
+  <p class="lead">Las tres primeras <b>bloquean el episodio 1</b> y se resuelven esta semana.</p>
+  <div class="contra bloq"><div class="n">1</div><div><div class="tema">Días y horario <small>Bloquea el ep. 1</small></div>
+    <div class="fuentes"><div><i>Biblia</i>Miércoles y domingos, 20 a 22</div><div><i>Guion técnico</i>Jueves 26/11, 21 a 23</div><div><i>Propuesta</i>4 emisiones por mes</div><div><i>Plan de temporada</i>Domingos, 21 a 23</div></div>
+    <div class="res">Domingos de 21 a 23 en todos los materiales.</div></div></div>
+  <div class="contra bloq"><div class="n">2</div><div><div class="tema">Estructura <small>Bloquea el ep. 1</small></div>
+    <div class="fuentes"><div><i>Biblia</i>3 bloques de 33' y 3 tandas de 4'</div><div><i>Guion técnico</i>5 bloques temáticos, pases de 2'</div><div><i>Propuesta</i>6 momentos de ritual</div><div><i>Plan de temporada</i>Escaleta de 120' en 11 partes</div></div>
+    <div class="res">Una escaleta que una los tres: bloques del guion, cortes de la biblia y momentos de la propuesta.</div></div></div>
+  <div class="contra bloq"><div class="n">3</div><div><div class="tema">Conducción <small>Bloquea el ep. 1</small></div>
+    <div class="fuentes"><div><i>Biblia</i>«Quién conduce» pendiente</div><div><i>Guion técnico</i>Sin conductor asignado</div><div><i>Propuesta</i>Fede y Guido conducen</div><div><i>Plan de temporada</i>No lo define</div></div>
+    <div class="res">Fede y Guido, confirmado por Nexo.</div></div></div>
+  <div class="contra"><div class="n">4</div><div><div class="tema">Dueños de columna</div>
+    <div class="fuentes"><div><i>Biblia</i>Columnistas 1 a 4, sin nombres</div><div><i>Guion técnico</i>Nico (reel), Guido (juego), Papagol (sin dueño)</div><div><i>Propuesta</i>Los seis, sin columnas</div><div><i>Plan de temporada</i>No inventar capacidades</div></div>
+    <div class="res">Asignar con cada integrante, no desde el escritorio.</div></div></div>
+  <div class="contra"><div class="n">5</div><div><div class="tema">Música</div>
+    <div class="fuentes"><div><i>Biblia</i>Pilar del lema y columna «El vivo»</div><div><i>Guion técnico</i>No aparece</div><div><i>Propuesta</i>No aparece</div><div><i>Plan de temporada</i>Un tema posible entre otros</div></div>
+    <div class="res">Mantener el lema y llevar el vivo musical a episodios especiales.</div></div></div>
+  <div class="contra"><div class="n">6</div><div><div class="tema">Serie de torneos</div>
+    <div class="fuentes"><div><i>Biblia</i>B2 completo de 33'; en otra página, 20'</div><div><i>Guion técnico</i>No aparece</div><div><i>Propuesta</i>Activación «Después del partido»</div><div><i>Plan de temporada</i>No lo define</div></div>
+    <div class="res">Arrancar con una nota cada dos semanas, de 8 a 10 minutos.</div></div></div>
+  <div class="contra"><div class="n">7</div><div><div class="tema">Exclusividad</div>
+    <div class="fuentes"><div><i>Biblia</i>No lo define</div><div><i>Guion técnico</i>No lo define</div><div><i>Propuesta</i>Sello «una marca por rubro», pero La Ronda no la incluye</div><div><i>Plan de temporada</i>Condiciones claras</div></div>
+    <div class="res">Exclusividad solo en La Mesa Visitante; corregir el sello.</div></div></div>
+  <div class="contra"><div class="n">8</div><div><div class="tema">Invitados</div>
+    <div class="fuentes"><div><i>Biblia</i>Uno por miércoles, confirmado el lunes</div><div><i>Guion técnico</i>No hay</div><div><i>Propuesta</i>«Pasás por el vivo una noche del mes»</div><div><i>Plan de temporada</i>Posibles invitados por episodio</div></div>
+    <div class="res">Invitado opcional. El sponsor de La Mesa Visitante es invitado fijo una vez por mes.</div></div></div>
+  <div class="contra"><div class="n">9</div><div><div class="tema">Clips</div>
+    <div class="fuentes"><div><i>Biblia</i>Mínimo 6 por programa</div><div><i>Guion técnico</i>No lo define</div><div><i>Propuesta</i>24 por mes</div><div><i>Plan de temporada</i>5 a 10 por episodio</div></div>
+    <div class="res">6 por episodio como piso, 10 como techo.</div></div></div>
+  <div class="nota">Birras León aparece como sponsor en el guion del 26/11, pero no figura en la propuesta. Falta saber si es un acuerdo pago, un canje o una prueba.</div>
+</section>
+
+<!-- 07 OPORTUNIDADES -->
+<section>
+  <div class="kick">07 · Lo que se conserva y oportunidades</div>
+  <h2>No se cambia lo que<br><span class="h">lo hace especial.</span></h2>
+  <h3>Se conserva <em>sin cambios</em></h3>
+  <div class="cards">
+    <div class="card"><div class="k">La mesa</div><p>Seis fijos, con Fede y Guido conduciendo. La promesa, el tono y la regla de oro de la biblia.</p></div>
+    <div class="card"><div class="k">El estudio y el control</div><p>Tres sectores, el piso vestido de verde, los códigos de vMix y el cierre protegido a las 23:00.</p></div>
+    <div class="card"><div class="k">Lo comercial y lo digital</div><p>La Ronda, La Mesa Visitante, el Paso 2 y el foro de historias anónimas, ya online.</p></div>
+  </div>
+  <h3>Oportunidades, <em>en orden</em></h3>
+  <p style="font-size:8.4pt">El orden combina impacto sobre la sostenibilidad y esfuerzo con el equipo actual. La barra indica impacto.</p>
+  <ol class="esc">
+    <li><div><b>Medir desde el episodio 1</b><span>Esfuerzo casi nulo. Sin esto no se renueva ningún sponsor.</span></div><div class="bar">Esfuerzo bajo<i style="--v:95%"></i></div></li>
+    <li><div><b>Sponsor de episodio de entrada</b><span>Una sola emisión, para comercios que no se animan a 3 meses. Es la escalera a La Ronda.</span></div><div class="bar">Esfuerzo bajo<i style="--v:85%"></i></div></li>
+    <li><div><b>Clips con calendario fijo</b><span>6 por episodio, cortados el lunes y publicados de martes a sábado. El programa existe toda la semana.</span></div><div class="bar">Esfuerzo medio<i style="--v:85%"></i></div></li>
+    <li><div><b>Una sección con nombre por integrante</b><span>Ordena la escaleta y da a cada uno contenido propio para redes.</span></div><div class="bar">Esfuerzo bajo<i style="--v:75%"></i></div></li>
+    <li><div><b>Historias del Tercer Tiempo, al aire</b><span>Leer en la mesa una o dos historias del foro por emisión. Participación del público sin costo.</span></div><div class="bar">Esfuerzo bajo<i style="--v:65%"></i></div></li>
+    <li><div><b>Serie de torneos, en formato liviano</b><span>Una nota cada dos semanas, cuando haya alguien fijo para grabar los sábados.</span></div><div class="bar">Esfuerzo alto<i style="--v:70%"></i></div></li>
+    <li><div><b>Episodios especiales con fecha</b><span>Fin de año, verano, carnaval, Pascua y el arranque del torneo local. Las noches más fáciles de vender.</span></div><div class="bar">Esfuerzo medio<i style="--v:60%"></i></div></li>
+    <li><div><b>Podcast en audio</b><span>La misma grabación, otra salida. Solo cuando los clips estén estables.</span></div><div class="bar">Esfuerzo medio<i style="--v:40%"></i></div></li>
+  </ol>
+</section>
+
+<!-- 08 MÉTRICAS -->
+<section>
+  <div class="kick">08 · Datos pendientes y métricas</div>
+  <h2>Primero medir.<br><span class="h">Después prometer.</span></h2>
+  <p class="lead">Ninguna métrica actual está registrada en los documentos. <b>Estas se relevan desde el episodio 1.</b></p>
+  <table>
+    <thead><tr><th style="width:27%">Métrica</th><th style="width:28%">Dónde se saca</th><th style="width:17%">Cuándo</th><th>Dato actual</th></tr></thead>
+    <tbody>
+      <tr><td>Conectados en vivo: pico y promedio</td><td>Panel de la plataforma de streaming</td><td>Domingo al cierre</td><td><span class="tag pend">Sin registro</span> +100, dicho por Nexo</td></tr>
+      <tr><td>Duración media de visualización</td><td>Panel de la plataforma</td><td>Lunes</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Mensajes en el chat</td><td>Panel o exportación del chat</td><td>Lunes</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Vistas del VOD a 7 días</td><td>Plataforma de streaming y YouTube</td><td>Domingo siguiente</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Clips publicados y vistas por clip</td><td>Instagram, TikTok y YouTube Shorts</td><td>Domingo siguiente</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Seguidores por red</td><td>Cada red</td><td>Primer lunes del mes</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Historias recibidas en el foro</td><td>WhatsApp y archivo del foro</td><td>Lunes</td><td><span class="tag ok">4 cargadas</span></td></tr>
+      <tr><td>Sponsors contactados, reuniones y cierres</td><td>Planilla comercial</td><td>Viernes</td><td><span class="tag pend">Pendiente</span></td></tr>
+      <tr><td>Ingresos y costos por emisión</td><td>Planilla económica</td><td>Fin de mes</td><td><span class="tag pend">Pendiente</span></td></tr>
+    </tbody>
+  </table>
+  <h3>Datos de producción <em>a confirmar</em></h3>
+  <ul class="lista alerta">
+    <li>Plataformas donde sale el vivo. Hubo un VOD en Twitch; falta saber si también sale por YouTube u otra.</li>
+    <li>Costo del estudio por emisión: si Nexo lo cede, lo cobra o lo cuenta como aporte.</li>
+    <li>Personas disponibles para técnica, cámaras, edición, diseño y redes, y si cobran.</li>
+    <li>Arroba de Instagram de cada integrante, para zócalos y colaboraciones.</li>
+    <li>Estado de Birras León y de cualquier otra marca en conversación.</li>
+    <li>Si el tráiler en la cancha se grabó.</li>
+    <li>Calendario oficial del fútbol argentino 2027. La fecha de inicio del próximo torneo se verifica en la Etapa 4 y no se asume.</li>
+  </ul>
+</section>
+
+<!-- 09 PREGUNTAS -->
+<section>
+  <div class="kick">09 · Preguntas y próximas etapas</div>
+  <h2>Lo que hay que<br><span class="h">responder.</span></h2>
+  <p class="lead">Con estas respuestas se escribe la Etapa 2 sin inventar nada. <b>Las cinco primeras se necesitan antes del domingo 13.</b></p>
+  <div class="grupo">Antes del 13/12 <span>Urgente</span></div>
+  <ul class="preg">
+    <li>¿Se confirma un solo programa por semana, domingos de 21 a 23? ¿El miércoles queda descartado?</li>
+    <li>¿Qué sección quiere llevar cada uno de los cuatro integrantes que no conducen? ¿Qué es «Papagol»?</li>
+    <li>¿Quién opera técnica y vMix, quién hace cámaras, quién zócalos y quién piso cada domingo?</li>
+    <li>¿Birras León sigue? ¿Es pago, canje o prueba, y cuántos pases se comprometieron?</li>
+    <li>¿En qué plataformas sale el vivo y quién tiene acceso a sus estadísticas?</li>
+  </ul>
+  <div class="grupo">Para el modelo económico</div>
+  <ul class="preg">
+    <li>¿Cuánto cuesta una emisión hoy: estudio, luz, internet, traslados, comida? ¿Qué aporta Nexo sin cobrar?</li>
+    <li>¿Quién del equipo cobra hoy y cuánto?</li>
+    <li>¿Los precios de $150.000 y $300.000 quedan fijos o se revisan después de calcular costos?</li>
+    <li>¿Cómo se reparte un ingreso entre Nexo, los seis, la producción y la venta?</li>
+    <li>¿Cuál es el acuerdo de Fabricio Ortega como productor general: desde cuándo, con qué alcance y con qué pago inicial?</li>
+    <li>¿Se evalúan o se excluyen las casas de apuestas?</li>
+  </ul>
+  <div class="grupo">Para la temporada</div>
+  <ul class="preg">
+    <li>¿Se mantiene la serie de torneos? ¿Quién puede grabar los sábados?</li>
+    <li>¿Hay invitados posibles ya conversados?</li>
+    <li>¿Se pausa algún domingo de fiestas? Hay emisiones el 20/12, el 27/12, el 3/1, el domingo de carnaval (7/2) y el de Pascua (28/3).</li>
+  </ul>
+  <h3 style="margin-top:6mm">Próximas <em>etapas</em></h3>
+  <div class="etapas">
+    <div><b>02</b>Identidad y formato<i>Docs 03 · 05</i></div>
+    <div><b>03</b>Producción y roles<i>Doc 04</i></div>
+    <div><b>04</b>Plan de 20 episodios<i>Doc 02</i></div>
+    <div><b>05</b>Estrategia digital<i>Doc 06</i></div>
+    <div><b>06</b>Desarrollo comercial<i>Doc 07</i></div>
+    <div><b>07</b>Modelo económico<i>Doc 08</i></div>
+    <div><b>08</b>Presentación y 30 días<i>Docs 09 · 10</i></div>
+  </div>
+  <div class="cierre"><div class="g">20 episodios.<span class="h">Una identidad.</span><em>Un proyecto.</em></div><div class="pie2"><p>Tercer Tiempo · Plan maestro 26/27<br>Siguiente: Documento 02 · Identidad y formato<br>Producción general · Fabricio Ortega</p><div class="logos"><img src="../img/tt-logo.png" alt="Tercer Tiempo"><img src="../img/nexo-studios.png" alt="Nexo Studios"></div></div></div>
+</section>
+
+</body>
+</html>
