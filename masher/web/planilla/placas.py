@@ -64,8 +64,8 @@ if __name__ == '__main__':
     hechas, n, conteo = {}, 0, {}
     for r in filas:
         clave = norm(r['Producto'])
-        if clave in mapa and not mapa[clave][0].startswith('img/productos/placa-'): continue  # ya tiene foto real
-        t = tipo(r['Producto'], r['Categoría']); base = f'img/productos/placa-{slugify(t)}'
+        if clave in mapa and not mapa[clave][0].startswith('img/productos/placa-masherr-'): continue  # ya tiene foto real
+        t = tipo(r['Producto'], r['Categoría']); base = f'img/productos/placa-masherr-{slugify(t)}'
         if t not in hechas:
             placa(t, 1024).save(WEB / 'sitio' / (base + '-1024-1024.webp'), quality=88)
             placa(t, 480).save(WEB / 'sitio' / (base + '-480-0.webp'), quality=86); hechas[t] = base
