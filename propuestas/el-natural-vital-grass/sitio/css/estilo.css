@@ -2,7 +2,7 @@
 :root{color-scheme:light dark;
   --bg:light-dark(#f4efdf,#0d2419);--paper:light-dark(#fbf8ee,#123323);--ink:light-dark(#123f2b,#eef0e2);
   --soft:light-dark(#4a6455,#b9c9b6);--hoja:light-dark(#397d3a,#88c34a);--brote:#88c34a;--bosque:#123f2b;
-  --tierra:light-dark(#8a6c33,#c6a66b);--line:light-dark(#d9d0b6,#2a4b38);--mal:light-dark(#b3261e,#f08a80);
+  --arena:#EBD091;--line:light-dark(#d9d0b6,#2a4b38);--mal:light-dark(#b3261e,#f08a80);
   --r:6px;--max:1240px;--gut:max(5vw,16px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -75,7 +75,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .card .in p{font-size:15px;color:var(--soft);flex:1}
 a.card:hover{border-color:var(--hoja)}
 .chip{align-self:flex-start;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid currentColor;color:var(--hoja)}
-.chip.tierra{color:var(--tierra)}.chip.azul{color:light-dark(#2d6f8a,#8cc3da)}
+.chip.tierra{color:light-dark(#123f2b,#EBD091);background:light-dark(#EBD091,transparent);border-color:#EBD091}.chip.azul{color:light-dark(#2d6f8a,#8cc3da)}
 /* instagram */
 .ig-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .ig-grid a{position:relative;display:block;aspect-ratio:1;overflow:hidden;border-radius:4px}
@@ -90,7 +90,7 @@ a.card:hover{border-color:var(--hoja)}
 .compra-box{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .compra-box>div{background:var(--paper);padding:28px;display:flex;flex-direction:column;gap:12px}
 .compra-box .paso{font:600 40px/1 "Cormorant Garamond",serif;color:var(--hoja)}
-.estado{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:light-dark(#efe5c9,#2c3a26);color:var(--tierra)}
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px;background:light-dark(#EBD091,#3a3522);color:light-dark(#123f2b,#EBD091)}
 .estado::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
 .estado.on{background:light-dark(#dfe9d3,#1f4a2c);color:var(--hoja)}
 /* eventos */

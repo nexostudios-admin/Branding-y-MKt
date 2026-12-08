@@ -15,7 +15,7 @@ CSS = r'''
 @font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-600-normal.woff2);font-weight:600}
 @font-face{font-family:Allura;src:url(fonts/allura-latin-400-normal.woff2)}
-:root{--bosque:#123F2B;--hoja:#397D3A;--brote:#88C34A;--beige:#F4EFDF;--tierra:#C6A66B;--crudo:#FBF8EE;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
+:root{--bosque:#123F2B;--hoja:#397D3A;--brote:#88C34A;--beige:#F4EFDF;--tierra:#EBD091;--crudo:#FBF8EE;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html,body{background:#777}
 body{font:400 10.5pt/1.5 Montserrat,sans-serif;color:var(--tx);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -177,14 +177,14 @@ pag('01 · La marca', [
  M('1.6', 'Una tinta y negativos',
   '''<p class="lead">Con una sola tinta, fondo oscuro o grabado, el logo va entero en un color de la paleta.</p>
   <p class="si">Bosque sobre claro, beige sobre bosque.</p><p class="si">Negro solo en documentos y sellos.</p>
-  <p class="si">Tierra para grabados y hot stamping.</p><p class="no">Nunca dos colores mezclados en el isotipo.</p>''',
+  <p class="si">Arena clara para sellos y etiquetas.</p><p class="no">Nunca dos colores mezclados en el isotipo.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">
    {fig(f'<img src="{S}el-natural_bosque.svg" alt="">','<b>Bosque</b>')}
    {fig(f'<img src="{S}el-natural_beige.svg" alt="">','<b>Beige</b> sobre bosque','tile b')}
    {fig(f'<img src="{S}el-natural_blanco.svg" alt="">','<b>Blanco</b> sobre hoja','tile h')}
    {fig(f'<img src="{S}el-natural_negro.svg" alt="">','<b>Negro</b> · documentos','tile w')}
    {fig(f'<img src="{S}isotipo_brote.svg" style="max-height:62%" alt="">','<b>Isotipo</b> brote','tile b')}
-   {fig(f'<img src="{S}isotipo_bosque.svg" style="max-height:62%" alt="">','<b>Isotipo</b> sobre tierra','tile t')}</div>''')], r='0.8fr 1.2fr')
+   {fig(f'<img src="{S}isotipo_bosque.svg" style="max-height:62%" alt="">','<b>Isotipo</b> sobre arena clara','tile t')}</div>''')], r='0.8fr 1.2fr')
 
 pag('01 · La marca', [
  M('1.7', 'Vital Grass',
@@ -226,24 +226,24 @@ SW = [('Verde bosque','#123F2B','18 63 43','C91 M0 Y81 K56','Textos, logo, fondo
       ('Verde hoja','#397D3A','57 125 58','C80 M24 Y97 K9','Vital Grass, botones, destacados'),
       ('Verde brote','#88C34A','136 195 74','C53 M0 Y87 K0','Acentos, textos grandes sobre bosque'),
       ('Beige natural','#F4EFDF','244 239 223','C6 M5 Y15 K0','Fondo principal'),
-      ('Tierra','#C6A66B','198 166 107','C20 M31 Y67 K5','Detalles, filetes, hot stamping')]
+      ('Arena clara','#EBD091','235 208 145','C0 M11 Y38 K8','Sellos, etiquetas, detalles cálidos')]
 sw = ''.join(f'<div class="sw"><div class="m" style="background:{h};{"box-shadow:inset 0 0 0 .25mm var(--linea)" if h=="#F4EFDF" else ""}"></div><div class="d"><b>{n}</b>{h}<br>RGB {r}<br>{c}</div></div>' for n,h,r,c,u in SW)
 pag('02 · Sistema visual', [
  M('2.1', 'Paleta de color',
-  '''<p class="lead">Cinco colores tomados del cultivo: el bosque, la hoja, el brote, la fibra natural y la tierra.</p>
+  '''<p class="lead">Cinco colores tomados del cultivo: el bosque, la hoja, el brote, la fibra natural y la arena.</p>
   <table>''' + ''.join(f'<tr><td><b>{n}</b></td><td>{u}</td></tr>' for n,h,r,c,u in SW) + '''</table>
   <p class="nota">Pantone de los tres verdes a definir. El CMYK del bosque se valida en prueba de color.</p>''',
   f'<div class="gr" style="grid-template-columns:repeat(5,1fr)">{sw}</div>'),
  M('2.2', 'Proporción y contraste',
   '''<p class="lead">Beige y bosque ocupan la mayor superficie. El brote es el acento: poco y en el lugar justo.</p>
   <p class="si">Bosque y beige entre sí: contraste AA para cualquier texto.</p><p class="si">Blanco sobre hoja para botones y titulares.</p>
-  <p class="no">Brote sobre beige para textos: no se lee.</p><p class="no">Tierra en textos largos.</p>''',
+  <p class="no">Brote sobre beige para textos: no se lee.</p><p class="no">Arena clara para textos sobre beige.</p>''',
   '''<div class="gr" style="grid-template-rows:minmax(0,1.1fr) minmax(0,1fr)">
    <div style="display:flex;border-radius:2mm;overflow:hidden;font-size:9pt;font-weight:600">
     <div style="flex:45;background:#F4EFDF;box-shadow:inset 0 0 0 .25mm var(--linea);padding:3mm;display:flex;align-items:flex-end">Beige 45%</div>
     <div style="flex:30;background:#123F2B;color:#f4efdf;padding:3mm;display:flex;align-items:flex-end">Bosque 30%</div>
     <div style="flex:13;background:#397D3A;color:#fff;padding:3mm 2mm;display:flex;align-items:flex-end">13%</div>
-    <div style="flex:7;background:#88C34A"></div><div style="flex:5;background:#C6A66B"></div></div>
+    <div style="flex:7;background:#88C34A"></div><div style="flex:5;background:#EBD091"></div></div>
    <div class="gr" style="grid-template-columns:repeat(4,1fr)">
     <div class="tile" style="background:#F4EFDF;box-shadow:inset 0 0 0 .25mm var(--linea);font:600 22pt Cormorant,serif;color:#123F2B">Aa</div>
     <div class="tile b" style="font:600 22pt Cormorant,serif;color:#F4EFDF">Aa</div>
@@ -292,12 +292,12 @@ pag('03 · Aplicaciones', [
   '''<p class="lead">El Natural firma arriba, Vital Grass es protagonista y los íconos funcionan como sello.</p>
   <table><tr><td><b>Frente</b></td><td>Isotipo, marcas, descriptor, íconos, contenido neto</td></tr>
   <tr><td><b>Dorso</b></td><td>Nutrición, ingredientes, uso, lote, RNE/RNPA, QR</td></tr>
-  <tr><td><b>Materiales</b></td><td>Papel natural, tintas mate, tapa tierra</td></tr></table>
+  <tr><td><b>Materiales</b></td><td>Papel natural, tintas mate, tapa arena clara</td></tr></table>
   <p class="nota">Rotulado según el Código Alimentario Argentino; formatos y registros a validar.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'botella.jpg','<b>Botella</b> 250 ml')}{foto(W+'sachet.jpg','<b>Sachet</b> 200 g')}{foto(W+'caja.jpg','<b>Caja</b>')}</div>'''),
  M('3.2', 'Indumentaria y merchandising',
   '''<p class="lead">Telas naturales en bosque y crudo, bordado o serigrafía en una tinta.</p>
-  <p><b>Uniforme de tienda.</b> Remera bosque con isotipo tierra, delantal de lino crudo y credencial beige.</p>
+  <p><b>Uniforme de tienda.</b> Remera bosque con isotipo arena clara, delantal de lino crudo y credencial beige.</p>
   <p class="nota">Propuesta orientativa de Nexo Social Media. Tela, proveedor y talles a definir.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'tote.jpg','<b>Tote</b> · lona bosque')}{foto(W+'gorra.jpg','<b>Gorra</b> · bordado')}{foto(W+'tag.jpg','<b>Etiqueta</b> · cartulina y yute')}</div>''')])
 
@@ -309,12 +309,12 @@ pag('03 · Aplicaciones', [
   f'''<div class="gr" style="grid-template-columns:1.6fr 1fr"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}cartel.jpg" alt=""></div>'''),
  M('3.4', 'Papelería',
   '''<p class="lead">Papel con textura natural, una o dos tintas.</p>
-  <p><b>Tarjeta</b> 85 × 55 mm, frente bosque con logo en negativo.</p><p><b>Hoja A4</b> con logo arriba y pie tierra.</p><p><b>Sticker</b> circular tierra para cierres.</p>
+  <p><b>Tarjeta</b> 85 × 55 mm, frente bosque con logo en negativo.</p><p><b>Hoja A4</b> con logo arriba y pie arena clara.</p><p><b>Sticker</b> circular arena clara para cierres.</p>
   <p class="nota">Mail, teléfono y dominio son de ejemplo.</p>''',
   f'''<div class="gr" style="grid-template-columns:1fr 1fr 0.8fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr)">
    <div class="tile b" style="box-shadow:0 .6mm 2mm rgba(0,0,0,.2)"><img src="{S}el-natural_beige.svg" style="max-width:50%" alt=""></div>
    <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.12)"><div style="display:flex;justify-content:space-between;width:100%"><div><b style="font:600 13pt Cormorant,serif;color:var(--bosque)">Nombre Apellido</b><div style="font-size:7.5pt;color:var(--mut)">Rol · El Natural</div></div><img src="{S}isotipo_color.svg" style="height:10mm;max-width:none" alt=""></div><div style="font-size:7.5pt;line-height:1.45">+54 11 0000-0000<br>hola@elnatural.com.ar<br>@elnaturalvitalgrass</div></div>
-   <div class="tile" style="background:transparent;grid-row:span 2;flex-direction:column;gap:5mm"><div style="width:86%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center"><img src="{S}isotipo_bosque.svg" style="max-height:56%" alt=""></div><span class="cap"><b>Sticker</b> tierra</span></div>
+   <div class="tile" style="background:transparent;grid-row:span 2;flex-direction:column;gap:5mm"><div style="width:86%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center"><img src="{S}isotipo_bosque.svg" style="max-height:56%" alt=""></div><span class="cap"><b>Sticker</b> arena clara</span></div>
    <div class="tile w" style="grid-column:span 2;flex-direction:row;align-items:center;justify-content:flex-start;padding:5% 6%;gap:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.12)"><img src="{S}el-natural-horizontal_color.svg" style="max-width:34%" alt=""><div style="flex:1;display:grid;gap:2mm"><i style="height:1mm;background:#e8e1cc;width:70%"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc;width:80%"></i><i style="height:1mm;background:var(--tierra);margin-top:2mm"></i></div></div></div>''')], 'crudo')
 
 pag('03 · Aplicaciones', [
