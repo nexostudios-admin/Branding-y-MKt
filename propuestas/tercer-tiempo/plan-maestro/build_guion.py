@@ -53,7 +53,7 @@ GUION = [
         ("22:22", "2'", "Pase comercial 2", "", "", "[[S02]] pieza o mención", "[[Z09]] @ del sponsor", "Durante el pase se reparten las máscaras y se carga [[G06]].", "sep"),
     ]),
     ("Bloque 4 · Juego del día: Avengers · Nico «Cuervo» y Diego", "22:24 a 22:46 · 22 minutos", "juego", [
-        ("22:24", "3'", "Presentación y reglas", "", "Excusa: el estreno de la nueva película de Avengers esta semana.", "[[V05]] separador · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Nico «Cuervo» y Diego", "Fecha de estreno: Marvel anunció el 16/12 y otros medios publican el 17/12. {{Confirmar antes de decirla al aire}}.", ""),
+        ("22:24", "3'", "Presentación y reglas", "", "Excusa: Avengers: Doomsday se estrena en cines de Argentina el miércoles 16/12.", "[[V05]] separador · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Nico «Cuervo» y Diego", "Al aire: «se estrena este miércoles 16». Marvel adelantó el estreno en Argentina y Latinoamérica dos días antes que en EE.UU.", ""),
         ("22:27", "6'", "Ronda 1", "", "", "Plano de participantes · [[G07]] puntaje", "Micrófonos de mesa; efectos solo si están aprobados", "Cuervo marca los turnos; Néstor actualiza el puntaje.", ""),
         ("22:33", "6'", "Ronda 2", "", "", "Alternar orador y general · [[G07]]", "Micrófonos de mesa", "Aviso del tiempo restante; saltar consignas si se estira.", ""),
         ("22:39", "5'", "Ronda final", "", "", "General de mesa · [[G07]]", "Micrófonos de mesa", "Cerrar la dinámica a las 22:44.", ""),
@@ -73,8 +73,9 @@ GUION = [
 
 FUENTES_DEP = [("ESPN · Final del Clausura 2026: fecha y sede", "https://www.espn.com.ar/futbol/argentina/nota/_/id/17082321/la-final-del-torneo-clausura-2026-tiene-fecha-sede-confirmadas-futbol"),
                ("Bolavip · Día y horario de River vs. Rosario Central", "https://bolavip.com/ar/futbolargentino/dia-y-horario-confirmados-para-la-gran-final-del-torneo-clausura-2026-entre-river-y-rosario-central")]
-FUENTES_AV = [("Minuto Uno · Avengers: Doomsday adelanta su estreno", "https://www.minutouno.com/c6330439"),
-              ("Otros Cines · estreno del 17 de diciembre", "https://otroscines.com/post/avengers-doomsday-17-de-diciembre")]
+FUENTES_AV = [("Aire de Santa Fe · Marvel confirmó que adelanta el estreno", "https://www.airedesantafe.com.ar/desde-el-sofa/marvel-confirmo-que-adelanta-el-estreno-avengers-doomsday-argentina-cuando-llega-los-cines-n678069"),
+              ("Culturageek · Avengers: Doomsday se adelanta en la Argentina", "https://culturageek.com.ar/avengers-doomsday-nueva-sinopsis/"),
+              ("Minuto Uno · adelanta su estreno", "https://www.minutouno.com/c6330439")]
 
 TEMAS = [
     ("Tema confirmado", "El brindis de fin de año del laburo", "El mejor y el peor brindis de oficina de cada uno. Es el «después del laburo» en su versión más fuerte y conecta con las historias del foro.", "¿Cuál fue el peor brindis de fin de año que te tocó?"),
@@ -122,7 +123,7 @@ CONTINGENCIAS = ["Falla un video: volver a la mesa, silenciar el input y reinten
                  "Se atrasa el programa: se recorta la ventana flexible; si no alcanza, el reel pasa al 20/12.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
 PENDIENTES = [
-              "Sponsor del domingo y pases comprometidos.", "Fecha de estreno de Avengers: 16 o 17/12.",
+              "Sponsor del domingo y pases comprometidos.",
               "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
            "Lunes: corte de 6 clips como mínimo. Candidatos: stand-up, la final, el chasquido y la prenda con la máscara.",
