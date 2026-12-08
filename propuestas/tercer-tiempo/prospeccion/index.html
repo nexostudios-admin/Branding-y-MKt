@@ -1,0 +1,437 @@
+<meta charset="utf-8">
+<title>Sponsors de barrio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, para el equipo comercial de Tercer Tiempo
+   IDEA la pizarra del vestuario: el estudio en el centro y los comercios del barrio alrededor
+   PICTURE radar de cercanía: Nexo en el centro, anillos de 500 m, 1 km y 2 km, un punto por comercio coloreado por estado
+   COLOUR negro TT, tinta blanca, verde neón para lo que avanza, ámbar para lo pendiente
+   TYPE Anton para títulos y números + Inter para texto, Plex Mono solo en datos cortos
+   LAYOUT laptop: título y contadores a la izquierda, radar a la derecha; abajo el tablero. Teléfono: título, radar, contadores, tablero */
+:root{color-scheme:dark;--bg:#0a0b0a;--panel:#131512;--panel2:#1a1d19;--line:#2a2e28;--ink:#f3f3ee;--soft:#b9bcb3;--mute:#8a8e85;--neon:#3ff02a;--neon2:#2bb81c;--amber:#ffb400;--red:#ff5a4f;--blue:#5aa9ff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--neon)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band+.band{border-top:1px solid var(--line)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.005em;margin:0}
+h1{font-size:clamp(38px,5.4vw,62px)}
+h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:10px}
+h3{font-size:22px}
+p{margin:0 0 12px}
+.lead{color:var(--soft);max-width:64ch;font-size:17px}
+.mono{font-family:"IBM Plex Mono",monospace}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:12px}
+header.top img.tt{height:54px;width:auto}
+header.top img.nx{height:26px;width:auto}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding-block:8px}
+nav.tabs .wrap{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{white-space:nowrap}
+nav.tabs a{color:var(--soft);text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid transparent}
+nav.tabs a:hover{color:var(--ink);border-color:var(--line)}
+nav.tabs a.on{background:var(--neon);color:#0a0b0a}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:stretch}
+.hero h1 em{font-style:normal;color:var(--neon)}
+.addr{color:var(--soft);font-size:15px;margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0 16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font:400 clamp(30px,3.4vw,40px)/1 Anton,sans-serif;white-space:nowrap}
+.kpi span{color:var(--soft);font-size:13px}
+.kpi.g b{color:var(--neon)}
+.pipe{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--panel2);margin:6px 0 8px}
+.pipe i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.radar{position:relative;min-height:440px;background:radial-gradient(circle at 50% 52%,#142313 0,#0d110c 55%,#0a0b0a 100%);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.radar svg{position:absolute;inset:0;width:100%;height:100%}
+.radcap{font-size:13px;color:var(--mute);margin:8px 2px 0}
+.radar svg text{paint-order:stroke;stroke:#0b0e0a;stroke-width:4px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 18px}
+.tools input,.tools select{font:16px Inter,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.tools input{flex:1 1 220px}
+.chip{font:600 14px Inter,sans-serif;background:var(--panel);color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:40px}
+.chip.on{background:var(--ink);color:#0a0b0a;border-color:var(--ink)}
+.btn{font:700 14px Inter,sans-serif;background:var(--neon);color:#0a0b0a;border:0;border-radius:10px;padding:11px 16px;cursor:pointer;min-height:44px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,.chip:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:80px}
+.card.flash{outline:2px solid var(--neon)}
+.card .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font:600 12px/1 "IBM Plex Mono",monospace;padding:5px 8px;border-radius:6px;background:var(--panel2);color:var(--soft);white-space:nowrap}
+.tag.pA{background:var(--neon);color:#0a0b0a}.tag.pB{background:#2d3a12;color:#d8f5a0}.tag.pC{background:var(--panel2)}
+.tag.est{background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c)}
+.card h3{font-size:26px}
+.card .meta{font-size:14px;color:var(--soft);display:grid;gap:3px}
+.card .meta a{overflow-wrap:anywhere}
+.idea{background:#0f1a0e;border:1px solid #25401f;border-radius:10px;padding:12px}
+.idea b{display:block;font:400 18px/1.1 Anton,sans-serif;text-transform:uppercase;color:var(--neon);margin-bottom:4px}
+.idea p{font-size:14px;color:var(--ink);margin:0 0 6px}
+.idea small{color:var(--soft);font-size:13px;display:block}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.form label{font-size:12px;color:var(--mute);display:grid;gap:4px}
+.form .full{grid-column:1/-1}
+.form select,.form input,.form textarea{font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%}
+.form textarea{min-height:64px;resize:vertical}
+.saved{font-size:12px;color:var(--mute)}
+.src{font-size:12px;color:var(--mute);overflow-wrap:anywhere}
+.src a{color:var(--mute)}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:24px;color:var(--soft);text-align:center}
+.status{font-size:13px;color:var(--amber);margin-top:6px}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.step .lv{font:600 12px "IBM Plex Mono",monospace;color:var(--mute)}
+.step h3{font-size:24px}
+.step .price{font:400 30px/1 Anton,sans-serif;color:var(--neon)}
+.step .price.pend{color:var(--amber);font-size:22px}
+.step ul{margin:0;padding-left:18px;color:var(--soft);font-size:14px}
+.step:nth-child(1){min-height:240px}.step:nth-child(2){min-height:290px}.step:nth-child(3){min-height:340px}.step:nth-child(4){min-height:390px;border-color:var(--neon)}
+.note{background:#241c05;border:1px solid #5a4510;color:#ffe2a0;border-radius:10px;padding:12px 14px;font-size:14px;margin-top:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 12px "IBM Plex Mono",monospace;color:var(--mute);font-weight:600}
+td b{font-weight:700}
+.nowrap{white-space:nowrap}
+.cols4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.vert{border-radius:14px;padding:14px;background:var(--panel);border-top:4px solid var(--c)}
+.vert b{display:block;font:400 22px/1.05 Anton,sans-serif;text-transform:uppercase;margin:4px 0 6px}
+.vert p{font-size:14px;color:var(--soft);margin:0}
+.vert .wkl{font:600 12px "IBM Plex Mono",monospace;color:var(--c)}
+.months{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.month h3{font-size:20px;margin-bottom:8px}
+.sun{border-left:4px solid var(--c);background:var(--panel);border-radius:8px;padding:8px 10px;margin-bottom:8px}
+.sun .d{font:400 20px/1 Anton,sans-serif}
+.sun .v{font-size:13px;color:var(--soft)}
+.sun .who{font-size:13px;color:var(--neon);font-weight:600}
+.sun .who.no{color:var(--amber);font-weight:500}
+.weeks{display:grid;gap:10px}
+.wk{display:grid;grid-template-columns:150px minmax(0,1fr) 200px;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.wk .when{font:400 22px/1.05 Anton,sans-serif;text-transform:uppercase}
+.wk .when small{display:block;font:600 12px "IBM Plex Mono",monospace;color:var(--mute);margin-top:4px;text-transform:none}
+.wk ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.wk .goal{font-size:14px;color:var(--neon);font-weight:600}
+.msgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.msg{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.msg pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:0;flex:1}
+.tut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;counter-reset:t}
+.tut li{list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 64px;position:relative;counter-increment:t}
+.tut li::before{content:counter(t);position:absolute;left:16px;top:14px;font:400 34px/1 Anton,sans-serif;color:var(--neon)}
+.tut li b{display:block;font-size:17px;margin-bottom:4px}
+.tut li span{color:var(--soft);font-size:15px}
+.tut{padding:0;margin:0}
+dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;max-width:560px;width:calc(100% - 32px);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+footer{color:var(--mute);font-size:14px}
+footer img{height:22px;vertical-align:middle;margin-right:10px}
+@media(max-width:980px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.step{min-height:0!important}.cols4{grid-template-columns:repeat(2,minmax(0,1fr))}.months{grid-template-columns:repeat(3,minmax(0,1fr))}.msgs{grid-template-columns:1fr}.wk{grid-template-columns:130px minmax(0,1fr)}.wk .goal{grid-column:2}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.radar{min-height:330px}.tut{grid-template-columns:1fr}.months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}header.top img.tt{height:42px}header.top img.nx{height:20px}.ladder,.cols4{grid-template-columns:1fr}.wk{grid-template-columns:1fr;gap:6px}.wk .goal{grid-column:auto}.form{grid-template-columns:1fr}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}}
+@media(max-width:420px){.months{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.radar .sweep{transform-origin:center;animation:sw 6s linear infinite}@keyframes sw{to{transform:rotate(360deg)}}}
+</style>
+
+<header class="band top" style="padding-block:0">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding-top:calc(env(safe-area-inset-top,0px) + 18px);padding-bottom:12px">
+    <img class="tt" src="img/tt-logo.png" alt="Tercer Tiempo">
+    <img class="nx" src="img/nexo.png" alt="Nexo Studios">
+  </div>
+</header>
+<nav class="tabs band" style="padding-block:8px">
+  <div class="wrap">
+    <a href="#tablero">Tablero</a><a href="#formatos">Tandas y formatos</a><a href="#calendario">Calendario</a><a href="#plan">Plan de acción</a><a href="#mensajes">Mensajes</a><a href="#tutorial">Tutorial</a>
+  </div>
+</nav>
+
+<section class="band" id="inicio">
+  <div class="wrap hero">
+    <div>
+      <h1>Sponsors de barrio<br><em>a cuadras del estudio.</em></h1>
+      <p class="addr">Plan de prospección de Tercer Tiempo · Nexo Studios, Hipólito Yrigoyen 4716, San Martín · YouTube, domingos 21 a 23 h</p>
+      <div class="kpis" id="kpis"></div>
+      <div class="pipe" id="pipe"></div>
+      <div class="legend" id="legend"></div>
+      <p class="status" id="dbstatus" hidden></p>
+    </div>
+    <div><div class="radar" id="radar"></div><p class="radcap">Cada punto es un comercio, a su distancia aproximada del estudio. Los huecos en el anillo exterior todavía no tienen distancia. Los sectores agrupan rubros, no son direcciones del mapa.</p></div>
+  </div>
+</section>
+
+<section class="band" id="tablero">
+  <div class="wrap">
+    <h2>El tablero</h2>
+    <p class="lead">Cada tarjeta trae datos verificados del comercio, la columna que Nexo le propondría y el estado de la gestión. Lo que cargás en estado, responsable, próxima acción y notas lo ve todo el equipo.</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Buscar por nombre, rubro o calle" aria-label="Buscar">
+      <select id="fEst" aria-label="Filtrar por estado"></select>
+      <select id="fPri" aria-label="Filtrar por prioridad"><option value="">Todas las prioridades</option><option value="A">Prioridad A</option><option value="B">Prioridad B</option><option value="C">Prioridad C</option></select>
+      <button class="btn" id="addBtn" type="button">+ Agregar comercio</button>
+    </div>
+    <div class="tools" id="fGrp" style="margin-top:-8px"></div>
+    <div class="grid" id="cards"><div class="empty">Cargando comercios…</div></div>
+  </div>
+</section>
+
+<section class="band" id="formatos">
+  <div class="wrap">
+    <h2>Tandas y formatos</h2>
+    <p class="lead">Lo que se le vende a un comercio de barrio se arma con estas piezas. La escalera ordena la propuesta: se entra barato o con producto, y se sube cuando hay resultados.</p>
+    <h3 style="margin:18px 0 10px">Las piezas de una tanda</h3>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Pieza</th><th>Dónde va en el programa</th><th>Duración</th><th>Qué necesita el comercio</th></tr></thead>
+      <tbody id="piezas"></tbody>
+    </table></div>
+    <h3 style="margin:28px 0 12px">La escalera de propuestas</h3>
+    <div class="ladder" id="ladder"></div>
+    <div class="note"><b>Decisión pendiente de Nexo:</b> si la columna del mes se acepta pagada 100 % en producto. La propuesta comercial vigente acepta canje hasta el 30 %. Los precios de La Ronda y La Mesa Visitante son los de esa propuesta; la prueba de un domingo y la columna del mes todavía no tienen precio.</div>
+  </div>
+</section>
+
+<section class="band" id="calendario">
+  <div class="wrap">
+    <h2>Una columna auspiciada por domingo</h2>
+    <p class="lead">Cada semana del mes tiene su columna fija y su rubro. Así cada comercio sabe qué domingo es el suyo, una vez por mes, y no se pisan rubros. Cuando una tarjeta pasa a «Cerrado», el comercio aparece en sus domingos.</p>
+    <div class="cols4" id="verticales"></div>
+    <div class="months" id="months"></div>
+  </div>
+</section>
+
+<section class="band" id="plan">
+  <div class="wrap">
+    <h2>Plan de acción</h2>
+    <p class="lead">Seis semanas para pasar de la lista a cuatro columnas mensuales vendidas. Metas por semana, con lo que hay que tener hecho para avanzar.</p>
+    <div class="weeks" id="weeks"></div>
+  </div>
+</section>
+
+<section class="band" id="mensajes">
+  <div class="wrap">
+    <h2>Mensajes listos</h2>
+    <p class="lead">Para copiar y adaptar. Reemplazá lo que está entre corchetes antes de mandar.</p>
+    <div class="msgs" id="msgs"></div>
+  </div>
+</section>
+
+<section class="band" id="tutorial">
+  <div class="wrap">
+    <h2>Cómo usar esta web</h2>
+    <p class="lead">Pensada para usar desde el celular, en la calle o después de una visita.</p>
+    <ol class="tut">
+      <li><b>Entrá por el tablero</b><span>Arriba ves cuántos comercios hay, cuántos se contactaron y cuántos cerraron. La barra de colores es el embudo completo.</span></li>
+      <li><b>Filtrá lo que vas a trabajar hoy</b><span>Usá los botones de rubro, el filtro de prioridad (empezá por la A) o buscá por calle para armar un recorrido a pie.</span></li>
+      <li><b>Leé la tarjeta antes de ir</b><span>Tiene dirección, Instagram, teléfono si es público y la columna que le proponemos. «Ver recorrido» abre Google Maps desde el estudio con la distancia real. Mirá su Instagram para hablarle de algo que hayan publicado.</span></li>
+      <li><b>Después de cada contacto, actualizá</b><span>Cambiá el estado, poné tu nombre como responsable, la próxima acción con fecha y una nota corta. Tocá «Guardar». El equipo lo ve al instante.</span></li>
+      <li><b>Usá los mensajes listos</b><span>En «Mensajes» hay un WhatsApp de primer contacto, el guion de 30 segundos para la visita y el seguimiento. Tocá «Copiar».</span></li>
+      <li><b>Proponé con la escalera</b><span>Si dudan, ofrecé el domingo de prueba o la columna del mes con producto. Si ya confían, La Ronda o La Mesa Visitante.</span></li>
+      <li><b>Agregá comercios nuevos</b><span>Si pasás por uno que no está, tocá «+ Agregar comercio», cargá nombre, rubro, dirección, Instagram y la idea de columna.</span></li>
+      <li><b>Mirá el calendario</b><span>Cuando un comercio cierra, aparece en sus domingos. Los huecos en ámbar son los que faltan vender.</span></li>
+    </ol>
+    <p class="note" style="margin-top:16px">Los datos de cada comercio salen de fuentes públicas consultadas el 8/12/2026 y cada tarjeta muestra la suya. Las distancias son aproximadas: medilas con «ver recorrido». Antes de visitar, confirmá horario y dirección en su Instagram; donde dice «a confirmar», el dato salió de un directorio. Las columnas propuestas son ideas de Nexo para conversar, no acuerdos.</p>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><img src="img/nexo.png" alt="Nexo Studios"> Tercer Tiempo · Producción integral: Fabricio Ortega y equipo de Tercer Tiempo · WhatsApp +54 9 11 6745-1909 · @nexo.studios.ar</div>
+</footer>
+
+<dialog id="dlg">
+  <form id="addForm" method="dialog">
+    <h3 style="margin-bottom:12px">Agregar comercio</h3>
+    <div class="form">
+      <label class="full">Nombre<input id="nNombre" required></label>
+      <label>Rubro<input id="nRubro" required placeholder="Ej.: pizzería"></label>
+      <label>Grupo<select id="nGrupo"></select></label>
+      <label class="full">Dirección<input id="nDir" placeholder="Calle y número"></label>
+      <label>Instagram<input id="nIg" placeholder="@usuario"></label>
+      <label>Teléfono o WhatsApp<input id="nTel"></label>
+      <label>Distancia al estudio (km)<input id="nDist" type="number" step="0.1" min="0" max="10" placeholder="Dejalo vacío si no sabés"></label>
+      <label>Prioridad<select id="nPri"><option>A</option><option selected>B</option><option>C</option></select></label>
+      <label class="full">Idea de columna<input id="nCol" placeholder="Ej.: La pizza del domingo"></label>
+      <label class="full">Cómo sería<textarea id="nDesc"></textarea></label>
+    </div>
+    <p class="status" id="addMsg" hidden></p>
+    <div class="row" style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+      <button class="btn ghost" type="button" id="addCancel">Cancelar</button>
+      <button class="btn" type="submit">Guardar comercio</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+{
+const ESTADOS=[["Por contactar","#8a8e85"],["Contactado","#5aa9ff"],["Reunión","#c48bff"],["Propuesta enviada","#ffb400"],["Cerrado","#3ff02a"],["No por ahora","#ff5a4f"]];
+const COLOR=Object.fromEntries(ESTADOS);
+const GRUPOS={dulce:{n:"Dulce y café",c:"#ff8fc7",col:"Nostalgia",wk:1},comida:{n:"Comida y bebida",c:"#ffb400",col:"La picada",wk:2},deporte:{n:"Deporte y cancha",c:"#5aa9ff",col:"Vestuario",wk:3},servicios:{n:"Facha y servicios",c:"#c48bff",col:"Facha de domingo",wk:4}};
+const VERT=[
+ {wk:1,g:"dulce",t:"Nostalgia",d:"Golosinas, helados y meriendas de cuando éramos chicos. Debate, ranking y degustación en la mesa."},
+ {wk:2,g:"comida",t:"La picada",d:"La mesa prueba y puntúa lo que trae el comercio. Producto en cámara durante el bloque."},
+ {wk:3,g:"deporte",t:"Vestuario",d:"Desafío físico o de habilidad, camisetas y cancha. Premio para el ganador o para el chat."},
+ {wk:4,g:"servicios",t:"Facha de domingo",d:"Cambio de look, recomendación o servicio que se prueba un integrante y se muestra el resultado."}];
+const PIEZAS=[
+ ["Logo y mosca","Apertura y fija las dos horas","120'","Logo en buena calidad"],
+ ["Pase en vivo","Pase 1 (21:25) o pase 2 (22:22)","2'","Texto de 3 puntos y una promo"],
+ ["Mención en la mesa","Cuando surge en la charla","20–30\"","Dato o frase que quiera instalar"],
+ ["Zócalo con @","Mientras se lo nombra","10\"","Instagram y dirección"],
+ ["Producto en la mesa","Bloque elegido o toda la noche","Bloque","Producto para seis y la producción"],
+ ["Columna auspiciada","Un domingo por mes, en su semana","8–10'","Producto o servicio para la columna"],
+ ["Grabación en el local","Fuera del vivo, una vez por mes","2 h","Local abierto y un responsable"],
+ ["Código de descuento","Se dice en el pase y va en el zócalo","—","Un beneficio y cómo medirlo"]];
+const LADDER=[
+ {lv:"Nivel 1",t:"Domingo de prueba",p:"A definir",pend:1,i:["1 pase en vivo","Zócalo con @","Producto en la mesa","Clip con la mención"]},
+ {lv:"Nivel 2",t:"Columna del mes",p:"A definir · plata o producto",pend:1,i:["Su columna 1 domingo por mes","Logo y mosca ese domingo","Pase en vivo y zócalo","1 clip de la columna para sus redes"]},
+ {lv:"Nivel 3",t:"La Ronda",p:"$150.000 / mes",i:["4 emisiones","2 pases en vivo por noche","Zócalo con @ por noche","Menciones en 2 clips por mes","Código de descuento y reporte"]},
+ {lv:"Nivel 4",t:"La Mesa Visitante",p:"$300.000 / mes",i:["Todo lo de La Ronda, con 3 pases","Momento propio con su nombre","Grabación en el local + 3 reels","Exclusividad de rubro"]}];
+const WEEKS=[
+ {w:"Semana 1",r:"9 al 15/12",i:["Marcar prioridad A, B o C en cada tarjeta y asignar responsable","Armar el kit: PDF de la propuesta, un clip del programa y una captura del vivo","Definir precio del domingo de prueba y de la columna del mes"],g:"Kit listo y 100 % de tarjetas con responsable"},
+ {w:"Semana 2",r:"16 al 22/12",i:["Visitas presenciales a los A en horario tranquilo","WhatsApp de primer contacto a los B","Invitar a 2 comercios a ver el vivo del 20/12 en el estudio"],g:"10 comercios contactados"},
+ {w:"Semana 3",r:"23/12 al 3/1",i:["Seguimiento de los que respondieron","Reuniones cortas en el local con la propuesta impresa","Cerrar la columna Nostalgia del 3/1"],g:"1 columna cerrada para enero"},
+ {w:"Semana 4",r:"4 al 10/1",i:["Grabar el clip de la primera columna y mandarlo al comercio","Usar ese clip como muestra en los siguientes contactos","Contactar a los C"],g:"3 propuestas enviadas"},
+ {w:"Semana 5",r:"11 al 17/1",i:["Cerrar La picada y Vestuario","Pasar a La Ronda a quien ya hizo una prueba","Primer reporte al sponsor: conectados, vistas del clip y comentarios"],g:"3 columnas mensuales vendidas"},
+ {w:"Semana 6",r:"18 al 31/1",i:["Cerrar Facha de domingo","Vender el domingo abierto del 31/1","Revisar qué rubro respondió mejor y repetir el método"],g:"4 columnas mensuales para febrero"}];
+const MSGS=[
+ {t:"WhatsApp · primer contacto",x:"Hola [nombre del local], ¿cómo andan? Soy [tu nombre], de Nexo Studios, el estudio de Hipólito Yrigoyen 4716, a [cuadras] cuadras de ustedes.\n\nHacemos Tercer Tiempo, un programa en vivo por YouTube los domingos de 21 a 23 h: seis amigos, fútbol, humor y lo que pasa después del partido y del laburo.\n\nQueremos sumar comercios del barrio con una columna propia una vez por mes. Para ustedes pensamos «[idea de columna]». ¿Les puedo pasar a mostrar la idea 10 minutos esta semana?"},
+ {t:"Guion de visita · 30 segundos",x:"1. Quiénes somos: «Somos de Nexo, el estudio de acá a la vuelta. Hacemos Tercer Tiempo, un vivo de los domingos por YouTube».\n2. Por qué ellos: «Los elegimos porque [algo que vimos en su Instagram o en el local]».\n3. La idea: «Una vez por mes tienen su columna: [idea]. Ustedes ponen [producto o servicio] y nosotros el programa, el clip y la mención».\n4. Cierre: «Arrancamos con un domingo de prueba. ¿Qué domingo les queda bien?»\n\nDejar el PDF y anotar en el tablero estado, responsable y próxima acción."},
+ {t:"Seguimiento · a los 3 días",x:"Hola [nombre], ¿cómo están? Te escribo por la columna de [idea] en Tercer Tiempo. Te dejo un clip del último programa para que vean cómo queda: [link].\n\nTenemos libre el domingo [fecha] para su primera columna. ¿Lo reservamos?"}];
+
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const distTxt=p=>p.dist==null?"distancia sin medir":"≈ "+String(p.dist).replace(".",",")+" km";
+const dN=p=>p.dist==null?9:+p.dist;
+const mapsUrl=p=>p.dir?"https://www.google.com/maps/dir/?api=1&travelmode=walking&origin="+encodeURIComponent("Hipólito Yrigoyen 4716, San Martín, Buenos Aires")+"&destination="+encodeURIComponent(p.dir.replace(/\s*\(.*\)/,"")+(/San Martín/.test(p.dir)?", Buenos Aires":", San Martín, Buenos Aires")):"";
+const safeUrl=u=>/^https:\/\//.test(String(u||""))?String(u):"";
+const igUrl=h=>{const s=String(h||"").replace(/^@/,"").trim();return /^[A-Za-z0-9._]{1,40}$/.test(s)?"https://www.instagram.com/"+s+"/":""};
+let BASE=[],EXTRA=[],EST={},db=null,me={id:null,name:""};
+const filt={q:"",est:"",pri:"",grp:""};
+
+function all(){return BASE.concat(EXTRA)}
+function estOf(id){return (EST[id]&&EST[id].estado)||"Por contactar"}
+
+function renderStatic(){
+  $("#piezas").innerHTML=PIEZAS.map(r=>`<tr><td data-l="Pieza"><b>${r[0]}</b></td><td data-l="Dónde">${r[1]}</td><td data-l="Duración" class="nowrap">${r[2]}</td><td data-l="Necesita">${r[3]}</td></tr>`).join("");
+  $("#ladder").innerHTML=LADDER.map(s=>`<div class="step"><span class="lv">${s.lv}</span><h3>${s.t}</h3><div class="price ${s.pend?"pend":""}">${s.p}</div><ul>${s.i.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+  $("#verticales").innerHTML=VERT.map(v=>`<div class="vert" style="--c:${GRUPOS[v.g].c}"><span class="wkl">${v.wk}.º domingo del mes · ${GRUPOS[v.g].n}</span><b>${v.t}</b><p>${v.d}</p></div>`).join("");
+  $("#weeks").innerHTML=WEEKS.map(w=>`<div class="wk"><div class="when">${w.w}<small>${w.r}</small></div><ul>${w.i.map(x=>`<li>${x}</li>`).join("")}</ul><div class="goal">Meta: ${w.g}</div></div>`).join("");
+  $("#msgs").innerHTML=MSGS.map((m,i)=>`<div class="msg"><h3>${m.t}</h3><pre id="m${i}">${esc(m.x)}</pre><button class="btn ghost" type="button" data-copy="${i}">Copiar</button></div>`).join("");
+  $("#msgs").addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=MSGS[+b.dataset.copy].x;
+    navigator.clipboard.writeText(t).then(()=>{b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar",1500)}).catch(()=>{b.textContent="Seleccioná el texto y copialo";});});
+  $("#fEst").innerHTML=`<option value="">Todos los estados</option>`+ESTADOS.map(([e])=>`<option>${e}</option>`).join("");
+  $("#fGrp").innerHTML=`<button class="chip on" data-g="">Todos</button>`+Object.entries(GRUPOS).map(([k,g])=>`<button class="chip" data-g="${k}">${g.n}</button>`).join("");
+  $("#nGrupo").innerHTML=Object.entries(GRUPOS).map(([k,g])=>`<option value="${k}">${g.n}</option>`).join("");
+  $("#legend").innerHTML=ESTADOS.map(([e,c])=>`<span style="--c:${c}">${e}</span>`).join("");
+}
+
+function renderKpis(){
+  const L=all(),n=L.length,cnt={};ESTADOS.forEach(([e])=>cnt[e]=0);L.forEach(p=>cnt[estOf(p.id)]++);
+  const contact=n-cnt["Por contactar"],near=L.filter(p=>p.dist!=null&&+p.dist<=1).length;
+  $("#kpis").innerHTML=`<div class="kpi"><b>${n}</b><span>comercios en la lista</span></div><div class="kpi"><b>${near}</b><span>a 1 km o menos</span></div><div class="kpi"><b>${contact}</b><span>ya contactados</span></div><div class="kpi g"><b>${cnt["Cerrado"]}</b><span>cerrados</span></div>`;
+  $("#pipe").innerHTML=n?ESTADOS.map(([e,c])=>cnt[e]?`<i title="${e}: ${cnt[e]}" style="width:${cnt[e]/n*100}%;background:${c}"></i>`:"").join(""):"";
+}
+
+function drawRadar(){
+  const box=$("#radar"),W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2,R=Math.min(W/2-24,H/2-40),max=2.2;
+  const keys=Object.keys(GRUPOS),L=all();
+  const r=d=>Math.sqrt(Math.min(+d||max,max)/max)*R;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comercios por distancia al estudio">`;
+  keys.forEach((k,i)=>{const a0=-Math.PI/2+i*Math.PI/2,a1=a0+Math.PI/2;
+    s+=`<path d="M${cx},${cy} L${cx+R*Math.cos(a0)},${cy+R*Math.sin(a0)} A${R},${R} 0 0 1 ${cx+R*Math.cos(a1)},${cy+R*Math.sin(a1)} Z" fill="${GRUPOS[k].c}" opacity=".06"/>`;
+    const right=i<2,top=i===0||i===3;
+    s+=`<text x="${right?W-14:14}" y="${top?24:H-14}" fill="${GRUPOS[k].c}" font-size="13" font-weight="700" text-anchor="${right?"end":"start"}" font-family="Inter">${GRUPOS[k].n}</text>`;});
+  [[.5,"500 m"],[1,"1 km"],[2,"2 km"]].forEach(([d,l])=>{s+=`<circle cx="${cx}" cy="${cy}" r="${r(d)}" fill="none" stroke="#2f4a2a" stroke-dasharray="3 5"/><text x="${cx+4}" y="${cy-r(d)-4}" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">${l}</text>`;});
+  s+=`<line x1="${cx-R}" y1="${cy}" x2="${cx+R}" y2="${cy}" stroke="#1f2a1d"/><line x1="${cx}" y1="${cy-R}" x2="${cx}" y2="${cy+R}" stroke="#1f2a1d"/>`;
+  s+=`<g class="sweep"><path d="M${cx},${cy} L${cx},${cy-R} A${R},${R} 0 0 1 ${cx+R*Math.sin(.5)},${cy-R*Math.cos(.5)} Z" fill="#3ff02a" opacity=".07"/></g>`;
+  keys.forEach((k,i)=>{const grp=L.filter(p=>p.grupo===k).sort((a,b)=>dN(a)-dN(b));const a0=-Math.PI/2+i*Math.PI/2;
+    grp.forEach((p,j)=>{const a=a0+(j+.5)/grp.length*Math.PI/2*.86+Math.PI/2*.07,rr=r(p.dist),x=cx+rr*Math.cos(a),y=cy+rr*Math.sin(a),c=COLOR[estOf(p.id)];
+      s+=`<g data-go="${esc(p.id)}" style="cursor:pointer"><title>${esc(p.nombre)} · ${esc(distTxt(p))} · ${esc(estOf(p.id))}</title>${p.dist==null?`<circle cx="${x}" cy="${y}" r="8" fill="#0a0b0a" stroke="${c}" stroke-width="3"/>`:`<circle cx="${x}" cy="${y}" r="9" fill="${c}" stroke="#0a0b0a" stroke-width="2"/>`}</g>`;});});
+  s+=`<circle cx="${cx}" cy="${cy}" r="15" fill="#3ff02a"/><text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="11" font-weight="800" fill="#0a0b0a" font-family="Inter" style="stroke:none">NEXO</text></svg>`;
+  box.querySelector("svg")?.remove();box.insertAdjacentHTML("afterbegin",s);
+}
+new ResizeObserver(()=>drawRadar()).observe($("#radar"));
+$("#radar").addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g)return;filt.q="";$("#q").value="";filt.est=filt.pri=filt.grp="";$("#fEst").value=$("#fPri").value="";
+  document.querySelectorAll("#fGrp .chip").forEach(c=>c.classList.toggle("on",c.dataset.g===""));renderCards();
+  const el=document.getElementById("c-"+g.dataset.go);if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800);}});
+
+function card(p){
+  const e=EST[p.id]||{},est=e.estado||"Por contactar",ig=igUrl(p.ig),web=safeUrl(p.web);
+  const src=(p.fuentes||[]).map(f=>safeUrl(f)).filter(Boolean).slice(0,3).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">fuente ${i+1}</a>`).join(" · ");
+  const upd=e.upd?`Actualizado ${esc(e.by||"")} el ${esc(new Date(e.upd).toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))}`:"Sin gestiones cargadas";
+  return `<article class="card" id="c-${esc(p.id)}" data-id="${esc(p.id)}">
+   <div class="row"><span class="tag p${esc(p.prioridad||"C")}">Prioridad ${esc(p.prioridad||"C")}</span><span class="tag" style="color:${GRUPOS[p.grupo]?.c||"#ccc"}">${esc(p.rubro)}</span><span class="tag">${distTxt(p)}</span><span class="tag est" style="--c:${COLOR[est]}">${esc(est)}</span>${p.extra?`<span class="tag">Agregado por el equipo</span>`:""}</div>
+   <h3>${esc(p.nombre)}</h3>
+   <div class="meta">${p.dir?`<span>${esc(p.dir)}${mapsUrl(p)?` · <a href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">ver recorrido</a>`:""}</span>`:""}
+    <span>${ig?`<a href="${ig}" target="_blank" rel="noopener">${esc(p.ig)}</a>`:"Instagram sin verificar"}${p.seg?` · ${esc(p.seg)} seguidores`:""}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">web</a>`:""}</span>
+    ${p.tel?`<span>Tel./WhatsApp: ${esc(p.tel)}</span>`:""}${p.nota?`<span>${esc(p.nota)}</span>`:""}</div>
+   <div class="idea"><b>${esc(p.col||"Columna a definir")}</b><p>${esc(p.desc||"")}</p><small>${esc(p.aporte||"")}${p.nivel?` · Entrada sugerida: ${esc(p.nivel)}`:""}</small></div>
+   <div class="form">
+    <label>Estado<select data-f="estado">${ESTADOS.map(([x])=>`<option ${x===est?"selected":""}>${x}</option>`).join("")}</select></label>
+    <label>Responsable<input data-f="resp" value="${esc(e.resp||"")}" placeholder="Quién lo lleva"></label>
+    <label class="full">Próxima acción<input data-f="prox" value="${esc(e.prox||"")}" placeholder="Ej.: visitar jueves 18 h"></label>
+    <label class="full">Notas<textarea data-f="notas" placeholder="Con quién hablaste, qué dijeron">${esc(e.notas||"")}</textarea></label>
+   </div>
+   <div class="row" style="justify-content:space-between"><span class="saved">${upd}</span><button class="btn" type="button" data-save>Guardar</button></div>
+   ${src?`<div class="src">Datos: ${src}</div>`:""}
+  </article>`;
+}
+function renderCards(){
+  const q=filt.q.toLowerCase();
+  const L=all().filter(p=>(!filt.grp||p.grupo===filt.grp)&&(!filt.pri||p.prioridad===filt.pri)&&(!filt.est||estOf(p.id)===filt.est)&&(!q||[p.nombre,p.rubro,p.dir].join(" ").toLowerCase().includes(q)))
+   .sort((a,b)=>(a.prioridad||"C").localeCompare(b.prioridad||"C")||dN(a)-dN(b));
+  $("#cards").innerHTML=L.length?L.map(card).join(""):`<div class="empty">No hay comercios con esos filtros.</div>`;
+}
+function renderCal(){
+  const meses=["dic","ene","feb","mar","abr"],names=["Diciembre","Enero","Febrero","Marzo","Abril"],by={};
+  const d0=new Date(2026,11,13);
+  for(let i=0;i<20;i++){const d=new Date(d0);d.setDate(d0.getDate()+i*7);const k=d.getMonth();(by[k]=by[k]||[]).push(d);}
+  const closed=all().filter(p=>estOf(p.id)==="Cerrado");
+  const order=[11,0,1,2,3];
+  $("#months").innerHTML=order.map((m,i)=>`<div class="month"><h3>${names[i]}</h3>${(by[m]||[]).map(d=>{const wk=Math.ceil(d.getDate()/7),v=VERT.find(x=>x.wk===wk);
+    const c=v?GRUPOS[v.g].c:"#8a8e85",who=v?closed.filter(p=>p.grupo===v.g).map(p=>p.nombre):[];
+    return `<div class="sun" style="--c:${c}"><div class="d">Dom ${d.getDate()}/${d.getMonth()+1}${i===0&&d.getDate()===13?" · episodio 1":""}</div><div class="v">${v?v.t:"Domingo abierto: prueba o sponsor de episodio"}</div><div class="who ${who.length?"":"no"}">${who.length?esc(who.join(" · ")):"Sin sponsor"}</div></div>`}).join("")}</div>`).join("");
+}
+function renderAll(){renderKpis();renderCards();renderCal();drawRadar();}
+
+$("#q").addEventListener("input",e=>{filt.q=e.target.value;renderCards()});
+$("#fEst").addEventListener("change",e=>{filt.est=e.target.value;renderCards()});
+$("#fPri").addEventListener("change",e=>{filt.pri=e.target.value;renderCards()});
+$("#fGrp").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filt.grp=b.dataset.g;document.querySelectorAll("#fGrp .chip").forEach(c=>c.classList.toggle("on",c===b));renderCards()});
+
+$("#cards").addEventListener("click",async e=>{const b=e.target.closest("[data-save]");if(!b)return;const c=b.closest(".card"),id=c.dataset.id;
+  const v={};c.querySelectorAll("[data-f]").forEach(x=>v[x.dataset.f]=x.value.trim().slice(0,1200));
+  v.upd=Date.now();v.by=me.name||"";
+  if(!db){b.textContent="Sin conexión: no se guardó";return;}
+  b.disabled=true;b.textContent="Guardando…";
+  try{await db.collection("estado").doc(id).set(v);b.textContent="Guardado";}
+  catch(err){b.textContent=err&&err.code==="permission_denied"?"Sin permiso para editar":"No se guardó, probá de nuevo";}
+  setTimeout(()=>{b.disabled=false;b.textContent="Guardar"},1600);});
+
+const dlg=$("#dlg");
+$("#addBtn").addEventListener("click",()=>{$("#addMsg").hidden=true;if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","")});
+$("#addCancel").addEventListener("click",()=>dlg.close());
+$("#addForm").addEventListener("submit",async e=>{e.preventDefault();
+  const v=id=>$(id).value.trim();
+  if(!db){$("#addMsg").textContent="No hay conexión con la base: no se puede guardar.";$("#addMsg").hidden=false;return;}
+  const doc={nombre:v("#nNombre").slice(0,80),rubro:v("#nRubro").slice(0,60),grupo:v("#nGrupo"),dir:v("#nDir").slice(0,120),ig:v("#nIg").slice(0,41),tel:v("#nTel").slice(0,40),dist:v("#nDist")===""?null:Math.max(0,Math.min(10,parseFloat(v("#nDist"))||0)),prioridad:v("#nPri"),col:v("#nCol").slice(0,80),desc:v("#nDesc").slice(0,500),aporte:"Propuesta cargada por el equipo",creado:Date.now(),by:me.name||""};
+  try{await db.collection("extra").add(doc);e.target.reset();dlg.close();}
+  catch(err){$("#addMsg").textContent="No se pudo guardar. Revisá tu permiso de edición.";$("#addMsg").hidden=false;}});
+
+renderStatic();
+fetch("prospectos.json").then(r=>r.json()).then(d=>{BASE=d;renderAll();}).catch(()=>{$("#cards").innerHTML=`<div class="empty">No se pudo cargar la lista de comercios.</div>`;});
+
+(async()=>{
+  const timer=setTimeout(()=>{if(!db){$("#dbstatus").textContent="Modo lectura: el estado de las gestiones no está disponible en esta vista.";$("#dbstatus").hidden=false;}},10000);
+  try{
+    const u=await window.claude?.use?.("user");
+    if(u){try{const m=await u.me();me={id:m.id,name:m.name||""};}catch(_){}}
+    db=await window.claude?.use?.("db");
+    if(!db)return;
+    clearTimeout(timer);
+    db.collection("estado").onSnapshot(s=>{EST={};s.docs.forEach(d=>EST[d.id]=d.data()||{});renderAll();},()=>{$("#dbstatus").textContent="Se cortó la conexión con la base. Recargá la página.";$("#dbstatus").hidden=false;});
+    db.collection("extra").onSnapshot(s=>{EXTRA=s.docs.map(d=>{const x=d.data()||{};return {...x,id:"x-"+d.id,extra:1,grupo:GRUPOS[x.grupo]?x.grupo:"servicios",fuentes:[]};});renderAll();},()=>{});
+  }catch(_){}
+})();
+}
+</script>
