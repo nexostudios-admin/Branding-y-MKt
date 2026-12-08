@@ -79,6 +79,9 @@ nav.tabs a.on{background:var(--neon);color:#0a0b0a}
 .form select,.form input,.form textarea{font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%}
 .form textarea{min-height:64px;resize:vertical}
 .saved{font-size:12px;color:var(--mute)}
+.gest summary{cursor:pointer;font-weight:700;font-size:14px;padding:8px 0;color:var(--soft)}
+.gest[open] summary{margin-bottom:8px}
+.gest .row{margin-top:8px}
 .src{font-size:12px;color:var(--mute);overflow-wrap:anywhere}
 .src a{color:var(--mute)}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:24px;color:var(--soft);text-align:center}
@@ -133,7 +136,7 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.radar{min-height:330px}.tut{grid-template-columns:1fr}.months{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}header.top img.tt{height:42px}header.top img.nx{height:20px}.ladder,.cols4{grid-template-columns:1fr}.wk{grid-template-columns:1fr;gap:6px}.wk .goal{grid-column:auto}.form{grid-template-columns:1fr}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px}}
 @media(max-width:420px){.months{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:no-preference){.radar .sweep{transform-origin:center;animation:sw 6s linear infinite}@keyframes sw{to{transform:rotate(360deg)}}}
+@media(prefers-reduced-motion:no-preference){.radar .sweep{animation:sw 6s linear infinite}@keyframes sw{to{transform:rotate(360deg)}}}
 </style>
 
 <header class="band top" style="padding-block:0">
@@ -151,14 +154,14 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
 <section class="band" id="inicio">
   <div class="wrap hero">
     <div>
-      <h1>Sponsors de barrio<br><em>a cuadras del estudio.</em></h1>
+      <h1>Sponsors de barrio<br><em>todo San Martín.</em></h1>
       <p class="addr">Plan de prospección de Tercer Tiempo · Nexo Studios, Hipólito Yrigoyen 4716, San Martín · YouTube, domingos 21 a 23 h</p>
       <div class="kpis" id="kpis"></div>
       <div class="pipe" id="pipe"></div>
       <div class="legend" id="legend"></div>
       <p class="status" id="dbstatus" hidden></p>
     </div>
-    <div><div class="radar" id="radar"></div><p class="radcap">Cada punto es un comercio, a su distancia aproximada del estudio. Los huecos en el anillo exterior todavía no tienen distancia. Los sectores agrupan rubros, no son direcciones del mapa.</p></div>
+    <div><div class="radar" id="radar"></div><p class="radcap">Cada punto es un comercio en su ubicación real, con el norte arriba. Los que están a más de 4 km quedan en el borde. <span id="sinMapa"></span></p></div>
   </div>
 </section>
 
@@ -169,11 +172,11 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
     <div class="tools">
       <input id="q" type="search" placeholder="Buscar por nombre, rubro o calle" aria-label="Buscar">
       <select id="fEst" aria-label="Filtrar por estado"></select>
-      <select id="fPri" aria-label="Filtrar por prioridad"><option value="">Todas las prioridades</option><option value="A">Prioridad A</option><option value="B">Prioridad B</option><option value="C">Prioridad C</option></select>
+      <select id="fRub" aria-label="Filtrar por rubro"></select><select id="fLoc" aria-label="Filtrar por localidad"></select><select id="fPri" aria-label="Filtrar por prioridad"><option value="">Todas las prioridades</option><option value="A">Prioridad A</option><option value="B">Prioridad B</option><option value="C">Prioridad C</option></select>
       <button class="btn" id="addBtn" type="button">+ Agregar comercio</button>
     </div>
     <div class="tools" id="fGrp" style="margin-top:-8px"></div>
-    <div class="grid" id="cards"><div class="empty">Cargando comercios…</div></div>
+    <p class="saved" id="count" style="margin:-6px 0 12px"></p><div class="grid" id="cards"><div class="empty">Cargando comercios…</div></div><div style="text-align:center;margin-top:16px"><button class="btn ghost" id="more" type="button" hidden>Ver más comercios</button></div>
   </div>
 </section>
 
@@ -300,13 +303,13 @@ const MSGS=[
 
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const distTxt=p=>p.dist==null?"distancia sin medir":"≈ "+String(p.dist).replace(".",",")+" km";
+const distTxt=p=>p.dist==null?"distancia sin medir":(p.distMed?"":"≈ ")+String(p.dist).replace(".",",")+" km";
 const dN=p=>p.dist==null?9:+p.dist;
 const mapsUrl=p=>p.dir?"https://www.google.com/maps/dir/?api=1&travelmode=walking&origin="+encodeURIComponent("Hipólito Yrigoyen 4716, San Martín, Buenos Aires")+"&destination="+encodeURIComponent(p.dir.replace(/\s*\(.*\)/,"")+(/San Martín/.test(p.dir)?", Buenos Aires":", San Martín, Buenos Aires")):"";
 const safeUrl=u=>/^https:\/\//.test(String(u||""))?String(u):"";
 const igUrl=h=>{const s=String(h||"").replace(/^@/,"").trim();return /^[A-Za-z0-9._]{1,40}$/.test(s)?"https://www.instagram.com/"+s+"/":""};
 let BASE=[],EXTRA=[],EST={},db=null,me={id:null,name:""};
-const filt={q:"",est:"",pri:"",grp:""};
+const filt={q:"",est:"",pri:"",grp:"",rub:"",loc:""};let shown=24;
 
 function all(){return BASE.concat(EXTRA)}
 function estOf(id){return (EST[id]&&EST[id].estado)||"Por contactar"}
@@ -333,25 +336,23 @@ function renderKpis(){
 }
 
 function drawRadar(){
-  const box=$("#radar"),W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2,R=Math.min(W/2-24,H/2-40),max=2.2;
-  const keys=Object.keys(GRUPOS),L=all();
-  const r=d=>Math.sqrt(Math.min(+d||max,max)/max)*R;
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comercios por distancia al estudio">`;
-  keys.forEach((k,i)=>{const a0=-Math.PI/2+i*Math.PI/2,a1=a0+Math.PI/2;
-    s+=`<path d="M${cx},${cy} L${cx+R*Math.cos(a0)},${cy+R*Math.sin(a0)} A${R},${R} 0 0 1 ${cx+R*Math.cos(a1)},${cy+R*Math.sin(a1)} Z" fill="${GRUPOS[k].c}" opacity=".06"/>`;
-    const right=i<2,top=i===0||i===3;
-    s+=`<text x="${right?W-14:14}" y="${top?24:H-14}" fill="${GRUPOS[k].c}" font-size="13" font-weight="700" text-anchor="${right?"end":"start"}" font-family="Inter">${GRUPOS[k].n}</text>`;});
-  [[.5,"500 m"],[1,"1 km"],[2,"2 km"]].forEach(([d,l])=>{s+=`<circle cx="${cx}" cy="${cy}" r="${r(d)}" fill="none" stroke="#2f4a2a" stroke-dasharray="3 5"/><text x="${cx+4}" y="${cy-r(d)-4}" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">${l}</text>`;});
-  s+=`<line x1="${cx-R}" y1="${cy}" x2="${cx+R}" y2="${cy}" stroke="#1f2a1d"/><line x1="${cx}" y1="${cy-R}" x2="${cx}" y2="${cy+R}" stroke="#1f2a1d"/>`;
-  s+=`<g class="sweep"><path d="M${cx},${cy} L${cx},${cy-R} A${R},${R} 0 0 1 ${cx+R*Math.sin(.5)},${cy-R*Math.cos(.5)} Z" fill="#3ff02a" opacity=".07"/></g>`;
-  keys.forEach((k,i)=>{const grp=L.filter(p=>p.grupo===k).sort((a,b)=>dN(a)-dN(b));const a0=-Math.PI/2+i*Math.PI/2;
-    grp.forEach((p,j)=>{const a=a0+(j+.5)/grp.length*Math.PI/2*.86+Math.PI/2*.07,rr=r(p.dist),x=cx+rr*Math.cos(a),y=cy+rr*Math.sin(a),c=COLOR[estOf(p.id)];
-      s+=`<g data-go="${esc(p.id)}" style="cursor:pointer"><title>${esc(p.nombre)} · ${esc(distTxt(p))} · ${esc(estOf(p.id))}</title>${p.dist==null?`<circle cx="${x}" cy="${y}" r="8" fill="#0a0b0a" stroke="${c}" stroke-width="3"/>`:`<circle cx="${x}" cy="${y}" r="9" fill="${c}" stroke="#0a0b0a" stroke-width="2"/>`}</g>`;});});
+  const box=$("#radar"),W=box.clientWidth,H=box.clientHeight,cx=W/2,cy=H/2+6,R=Math.min(W/2-20,H/2-34),max=4.5,LAT0=-34.58837,LON0=-58.53939;
+  const kx=111.32*Math.cos(LAT0*Math.PI/180),ky=110.57,sc=R/max;
+  const L=all().filter(p=>p.lat!=null&&p.lon!=null);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comercios en su ubicación real alrededor del estudio">`;
+  [[1,"1 km"],[2,"2 km"],[4,"4 km"]].forEach(([d,l])=>{s+=`<circle cx="${cx}" cy="${cy}" r="${d*sc}" fill="none" stroke="#2f4a2a" stroke-dasharray="3 5"/><text x="${cx+4}" y="${cy-d*sc-4}" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">${l}</text>`;});
+  s+=`<g class="sweep" style="transform-origin:${cx}px ${cy}px"><path d="M${cx},${cy} L${cx},${cy-R} A${R},${R} 0 0 1 ${cx+R*Math.sin(.5)},${cy-R*Math.cos(.5)} Z" fill="#3ff02a" opacity=".07"/></g>`;
+  s+=`<text x="${cx}" y="18" text-anchor="middle" fill="#7d9a76" font-size="12" font-family="IBM Plex Mono">N</text>`;
+  Object.entries(GRUPOS).forEach(([k,g],i)=>{s+=`<g><circle cx="${18}" cy="${H-16-i*20}" r="6" fill="${g.c}"/><text x="30" y="${H-12-i*20}" fill="${g.c}" font-size="13" font-weight="700" font-family="Inter">${g.n}</text></g>`;});
+  L.sort((a,b)=>(estOf(a.id)==="Cerrado")-(estOf(b.id)==="Cerrado")).forEach(p=>{
+    let dx=(p.lon-LON0)*kx,dy=(p.lat-LAT0)*ky;const d=Math.hypot(dx,dy);if(d>max){dx*=max/d;dy*=max/d;}
+    const x=cx+dx*sc,y=cy-dy*sc,c=GRUPOS[p.grupo]?.c||"#ccc",cl=estOf(p.id)==="Cerrado";
+    s+=`<g data-go="${esc(p.id)}" style="cursor:pointer"><title>${esc(p.nombre)} · ${esc(distTxt(p))} · ${esc(estOf(p.id))}</title><circle cx="${x}" cy="${y}" r="${cl?9:5.5}" fill="${c}" stroke="${cl?"#3ff02a":"#0a0b0a"}" stroke-width="${cl?3:1.5}"/></g>`;});
   s+=`<circle cx="${cx}" cy="${cy}" r="15" fill="#3ff02a"/><text x="${cx}" y="${cy+4}" text-anchor="middle" font-size="11" font-weight="800" fill="#0a0b0a" font-family="Inter" style="stroke:none">NEXO</text></svg>`;
   box.querySelector("svg")?.remove();box.insertAdjacentHTML("afterbegin",s);
 }
 new ResizeObserver(()=>drawRadar()).observe($("#radar"));
-$("#radar").addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g)return;filt.q="";$("#q").value="";filt.est=filt.pri=filt.grp="";$("#fEst").value=$("#fPri").value="";
+$("#radar").addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(!g)return;filt.q="";$("#q").value="";filt.est=filt.pri=filt.grp=filt.rub=filt.loc="";$("#fEst").value=$("#fPri").value=$("#fRub").value=$("#fLoc").value="";shown=9999;
   document.querySelectorAll("#fGrp .chip").forEach(c=>c.classList.toggle("on",c.dataset.g===""));renderCards();
   const el=document.getElementById("c-"+g.dataset.go);if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800);}});
 
@@ -360,27 +361,30 @@ function card(p){
   const src=(p.fuentes||[]).map(f=>safeUrl(f)).filter(Boolean).slice(0,3).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">fuente ${i+1}</a>`).join(" · ");
   const upd=e.upd?`Actualizado ${esc(e.by||"")} el ${esc(new Date(e.upd).toLocaleString("es-AR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))}`:"Sin gestiones cargadas";
   return `<article class="card" id="c-${esc(p.id)}" data-id="${esc(p.id)}">
-   <div class="row"><span class="tag p${esc(p.prioridad||"C")}">Prioridad ${esc(p.prioridad||"C")}</span><span class="tag" style="color:${GRUPOS[p.grupo]?.c||"#ccc"}">${esc(p.rubro)}</span><span class="tag">${distTxt(p)}</span><span class="tag est" style="--c:${COLOR[est]}">${esc(est)}</span>${p.extra?`<span class="tag">Agregado por el equipo</span>`:""}</div>
+   <div class="row"><span class="tag p${esc(p.prioridad||"C")}">Prioridad ${esc(p.prioridad||"C")}</span><span class="tag" style="color:${GRUPOS[p.grupo]?.c||"#ccc"}">${esc(p.rubro)}</span><span class="tag">${distTxt(p)}</span><span class="tag est" style="--c:${COLOR[est]}">${esc(est)}</span>${p.extra?`<span class="tag">Agregado por el equipo</span>`:""}${p.verificado===false?`<span class="tag" style="color:var(--amber)">Datos a confirmar</span>`:""}</div>
    <h3>${esc(p.nombre)}</h3>
-   <div class="meta">${p.dir?`<span>${esc(p.dir)}${mapsUrl(p)?` · <a href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">ver recorrido</a>`:""}</span>`:""}
-    <span>${ig?`<a href="${ig}" target="_blank" rel="noopener">${esc(p.ig)}</a>`:"Instagram sin verificar"}${p.seg?` · ${esc(p.seg)} seguidores`:""}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">web</a>`:""}</span>
-    ${p.tel?`<span>Tel./WhatsApp: ${esc(p.tel)}</span>`:""}${p.nota?`<span>${esc(p.nota)}</span>`:""}</div>
+   <div class="meta">${p.dir||p.localidad?`<span>${esc([p.dir,p.dir&&p.localidad&&p.dir.includes(p.localidad)?"":p.localidad].filter(Boolean).join(" · "))}${mapsUrl(p)?` · <a href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">ver recorrido</a>`:""}</span>`:""}
+    <span>${ig?`<a href="${ig}" target="_blank" rel="noopener">${esc(p.ig)}</a>`:"Instagram sin dato"}${p.seg?` · ${esc(p.seg)} seguidores`:""}${safeUrl(p.fb)?` · <a href="${esc(p.fb)}" target="_blank" rel="noopener">Facebook</a>`:""}${safeUrl(p.tiktok)?` · <a href="${esc(p.tiktok)}" target="_blank" rel="noopener">TikTok</a>`:""}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">web</a>`:""}</span>
+    ${p.tel?`<span>Tel.: ${esc(p.tel)}</span>`:""}${p.wa?`<span>WhatsApp: ${esc(p.wa)}</span>`:""}${p.email?`<span>Email: ${esc(p.email)}</span>`:""}${p.nota?`<span>${esc(p.nota)}</span>`:""}</div>
    <div class="idea"><b>${esc(p.col||"Columna a definir")}</b><p>${esc(p.desc||"")}</p><small>${esc(p.aporte||"")}${p.nivel?` · Entrada sugerida: ${esc(p.nivel)}`:""}</small></div>
+   <details class="gest" ${e.upd?"open":""}><summary>Gestión · ${esc(est)}${e.resp?" · "+esc(e.resp):""}</summary>
    <div class="form">
     <label>Estado<select data-f="estado">${ESTADOS.map(([x])=>`<option ${x===est?"selected":""}>${x}</option>`).join("")}</select></label>
     <label>Responsable<input data-f="resp" value="${esc(e.resp||"")}" placeholder="Quién lo lleva"></label>
     <label class="full">Próxima acción<input data-f="prox" value="${esc(e.prox||"")}" placeholder="Ej.: visitar jueves 18 h"></label>
     <label class="full">Notas<textarea data-f="notas" placeholder="Con quién hablaste, qué dijeron">${esc(e.notas||"")}</textarea></label>
    </div>
-   <div class="row" style="justify-content:space-between"><span class="saved">${upd}</span><button class="btn" type="button" data-save>Guardar</button></div>
+   <div class="row" style="justify-content:space-between"><span class="saved">${upd}</span><button class="btn" type="button" data-save>Guardar</button></div></details>
    ${src?`<div class="src">Datos: ${src}</div>`:""}
   </article>`;
 }
 function renderCards(){
   const q=filt.q.toLowerCase();
-  const L=all().filter(p=>(!filt.grp||p.grupo===filt.grp)&&(!filt.pri||p.prioridad===filt.pri)&&(!filt.est||estOf(p.id)===filt.est)&&(!q||[p.nombre,p.rubro,p.dir].join(" ").toLowerCase().includes(q)))
+  const L=all().filter(p=>(!filt.grp||p.grupo===filt.grp)&&(!filt.rub||p.rubro===filt.rub)&&(!filt.loc||p.localidad===filt.loc)&&(!filt.pri||p.prioridad===filt.pri)&&(!filt.est||estOf(p.id)===filt.est)&&(!q||[p.nombre,p.rubro,p.dir,p.localidad,p.ig].join(" ").toLowerCase().includes(q)))
    .sort((a,b)=>(a.prioridad||"C").localeCompare(b.prioridad||"C")||dN(a)-dN(b));
-  $("#cards").innerHTML=L.length?L.map(card).join(""):`<div class="empty">No hay comercios con esos filtros.</div>`;
+  $("#count").textContent=L.length+" comercios"+(L.length>shown?" · mostrando "+shown:"");
+  $("#cards").innerHTML=L.length?L.slice(0,shown).map(card).join(""):`<div class="empty">No hay comercios con esos filtros.</div>`;
+  $("#more").hidden=L.length<=shown;
 }
 function renderCal(){
   const meses=["dic","ene","feb","mar","abr"],names=["Diciembre","Enero","Febrero","Marzo","Abril"],by={};
@@ -392,11 +396,20 @@ function renderCal(){
     const c=v?GRUPOS[v.g].c:"#8a8e85",who=v?closed.filter(p=>p.grupo===v.g).map(p=>p.nombre):[];
     return `<div class="sun" style="--c:${c}"><div class="d">Dom ${d.getDate()}/${d.getMonth()+1}${i===0&&d.getDate()===13?" · episodio 1":""}</div><div class="v">${v?v.t:"Domingo abierto: prueba o sponsor de episodio"}</div><div class="who ${who.length?"":"no"}">${who.length?esc(who.join(" · ")):"Sin sponsor"}</div></div>`}).join("")}</div>`).join("");
 }
-function renderAll(){renderKpis();renderCards();renderCal();drawRadar();}
+function renderAll(){fillSelects();renderKpis();renderCards();renderCal();drawRadar();}
 
-$("#q").addEventListener("input",e=>{filt.q=e.target.value;renderCards()});
+$("#q").addEventListener("input",e=>{filt.q=e.target.value;shown=24;renderCards()});
 $("#fEst").addEventListener("change",e=>{filt.est=e.target.value;renderCards()});
-$("#fPri").addEventListener("change",e=>{filt.pri=e.target.value;renderCards()});
+$("#fPri").addEventListener("change",e=>{filt.pri=e.target.value;shown=24;renderCards()});
+$("#fRub").addEventListener("change",e=>{filt.rub=e.target.value;shown=24;renderCards()});
+$("#fLoc").addEventListener("change",e=>{filt.loc=e.target.value;shown=24;renderCards()});
+$("#more").addEventListener("click",()=>{shown+=48;renderCards()});
+function fillSelects(){const u=k=>[...new Set(all().map(p=>p[k]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+  const cur=[$("#fRub").value,$("#fLoc").value];
+  $("#fRub").innerHTML=`<option value="">Todos los rubros</option>`+u("rubro").map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#fLoc").innerHTML=`<option value="">Todas las localidades</option>`+u("localidad").map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#fRub").value=cur[0];$("#fLoc").value=cur[1];
+  const n=all().filter(p=>p.lat==null).length;$("#sinMapa").textContent=n?n+" comercios todavía no tienen ubicación en el mapa.":"";}
 $("#fGrp").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filt.grp=b.dataset.g;document.querySelectorAll("#fGrp .chip").forEach(c=>c.classList.toggle("on",c===b));renderCards()});
 
 $("#cards").addEventListener("click",async e=>{const b=e.target.closest("[data-save]");if(!b)return;const c=b.closest(".card"),id=c.dataset.id;
