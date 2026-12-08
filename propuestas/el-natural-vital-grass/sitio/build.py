@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Genera las páginas del sitio El Natural × Vital Grass con encabezado y pie comunes.
+Uso: python3 build.py  (escribe index.html, vital-grass.html, eventos.html, comunidad.html)"""
+from pathlib import Path
+
+AQUI = Path(__file__).parent
+FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+           '<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500'
+           '&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">')
+IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
+NAV = [('index.html', 'Inicio'), ('index.html#nosotros', 'Nosotros'), ('vital-grass.html', 'Vital Grass'),
+       ('eventos.html', 'Eventos'), ('comunidad.html', 'Comunidad'), ('index.html#contacto', 'Contacto')]
+
+
+def pagina(archivo, titulo, desc, cuerpo, scripts=()):
+    links = ''.join(f'<a href="{h}"{" aria-current=page" if h == archivo else ""}>{t}</a>' for h, t in NAV)
+    extra = ''.join(f'<script src="js/{s}" defer></script>' for s in scripts)
+    html = f'''<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{titulo}</title>
+<meta name="description" content="{desc}">
+<meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:image" content="img/botella.jpg">
+<meta name="theme-color" content="#123f2b">
+<link rel="icon" href="img/isotipo_color.svg">
+{FUENTES}
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><nav class="nav" aria-label="Principal">
+  <a class="marca" href="index.html"><img src="img/isotipo_color.svg" alt=""><b>EL NATURAL</b></a>
+  <div class="links" id="menu">{links}</div>
+  <a class="btn fill chico compra" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a>
+  <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
+</nav></header>
+<main>
+{cuerpo}
+</main>
+<footer>
+  <div class="cols">
+    <div><img src="img/el-natural_beige.svg" alt="El Natural" style="width:150px;margin-bottom:14px">
+      <p>Volver a la tierra es volver a vos.</p>
+      <p class="small" style="margin-top:12px;opacity:.8">La información de este sitio es educativa y no reemplaza la consulta médica.</p></div>
+    <div><h4>Sitio</h4><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="eventos.html">Eventos 2027</a><a href="comunidad.html">Comunidad</a></div>
+    <div><h4>Comprar</h4><a data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a data-liberty href="#"><span data-liberty-txt>Tienda en Liberty</span></a><a href="index.html#tienda">Tienda Nordelta</a></div>
+    <div><h4>Contacto</h4><a data-ig href="#"><span data-ig-user>@elnaturalvitalgrass</span></a><a data-ig-dm href="#">Escribinos</a><a data-email href="#"></a></div>
+  </div>
+  <div class="base"><span>© <span data-anio>2027</span> El Natural · Vital Grass</span>
+    <span class="nexo">Sitio por Nexo Social Media <img src="img/nexo.png" alt="Nexo Social Media"></span></div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/sitio.js" defer></script>{extra}
+</body>
+</html>
+'''
+    (AQUI / archivo).write_text(html, encoding='utf-8')
+    print('ok', archivo)
+
+
+ICONOS = ''.join(f'<div><img src="img/{f}_bosque.svg" alt="">{t}</div>' for f, t in [
+    ('100-natural', '100% natural'), ('sin-aditivos', 'Sin aditivos'), ('organico', 'Orgánico'),
+    ('prensado-en-frio', 'Prensado en frío'), ('fuente-de-vida', 'Fuente de vida')])
+
+COMPRA = '''<section class="band" id="tienda"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Cómo comprar</p><h2>Hoy por Instagram,<br>pronto en Liberty.</h2>
+    <p class="lead">Empezamos cerca: pedís por mensaje y coordinamos la entrega. Cuando abra nuestra tienda en Liberty, el marketplace descentralizado, vas a poder comprar y suscribirte desde acá.</p></div>
+    <span class="estado" data-liberty-estado>Próximamente en Liberty</span></div>
+  <div class="compra-box">
+    <div><span class="paso">1</span><h3>Escribinos</h3><p class="muted">Mandanos un mensaje a <b data-ig-user>@elnaturalvitalgrass</b> con lo que querés: shot, sachet, caja o kit.</p><a class="btn chico" data-ig-dm href="#" style="align-self:flex-start">Enviar mensaje</a></div>
+    <div><span class="paso">2</span><h3>Coordinamos</h3><p class="muted">Te confirmamos stock, forma de pago y entrega en zona norte. Producto refrigerado, llega fresco.</p></div>
+    <div><span class="paso">3</span><h3>Liberty</h3><p class="muted">Muy pronto: catálogo, pago y suscripción mensual en Liberty. Los botones del sitio te van a llevar directo a la tienda.</p><a class="btn chico" data-liberty href="#" style="align-self:flex-start"><span data-liberty-txt>Ir a Liberty</span></a></div>
+  </div>
+</div></section>'''
+
+# ------------------------------------------------------------------ INICIO
+pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio pasto de trigo y elabora Vital Grass, clorofila de brotes jóvenes de trigo. Comunidad, eventos y compra.', f'''
+<section class="band" style="padding-top:clamp(32px,5vw,72px)"><div class="wrap">
+  <div class="hero">
+    <div><p class="eyebrow">El Natural · Vital Grass</p>
+      <h1>Volver a la tierra es volver a vos.</h1>
+      <p class="lead" style="margin-top:22px">Cultivamos nuestro propio pasto de trigo y elaboramos Vital Grass: clorofila de brotes jóvenes de trigo, para sumar a tu ritual de cada mañana.</p>
+      <div class="acc"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu primer shot</span></a><a class="btn" href="vital-grass.html">Conocer Vital Grass</a></div></div>
+    <div class="foto"><img src="img/botella.jpg" alt="Botella de Vital Grass sobre fondo natural"><span class="sello"><img src="img/isotipo_brote.svg" alt="">Cultivo propio · Nordelta</span></div>
+  </div>
+  <div class="iconos">{ICONOS}</div>
+</div></section>
+
+<section class="band" id="nosotros" style="background:var(--paper)"><div class="wrap dos">
+  <img class="ph" src="img/local.jpg" alt="Espacio El Natural">
+  <div><p class="eyebrow">Nosotros</p><h2>Cultivamos lo que ofrecemos.</h2>
+    <p class="lead" style="margin-top:18px">El Natural nace para acercar el pasto de trigo a la vida cotidiana, con información clara sobre su origen. Creemos en procesos cortos, origen visible y comunicación honesta.</p>
+    <div class="valores"><div><b>Origen</b><span>Cultivo propio, de la semilla a la botella.</span></div><div><b>Transparencia</b><span>Lo que se sabe, y lo que todavía se estudia.</span></div>
+      <div><b>Calidad</b><span>Producto fresco y cuidado en cada paso.</span></div><div><b>Comunidad</b><span>Personas que eligen lo que comen por su origen.</span></div></div></div>
+</div></section>
+
+<section class="band verde"><div class="wrap dos">
+  <div><img class="vgnombre" src="img/vital-grass_brote.svg" alt="Vital Grass">
+    <p class="lead">Nuestro producto insignia: jugo de brotes jóvenes de trigo, rico en clorofila. Un shot al día, idealmente por la mañana.</p>
+    <div class="ficha"><div><b>Qué es</b><span>Jugo de brotes jóvenes de trigo.</span></div><div><b>Cómo se hace</b><span>Cosechado y prensado en frío de cultivo propio.</span></div>
+      <div><b>Cómo se toma</b><span>Un shot, solo o en tu licuado.</span></div><div><b>Conservación</b><span>Siempre refrigerado.</span></div></div>
+    <div class="acc"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a class="btn" href="vital-grass.html">Ver el producto</a></div></div>
+  <img class="ph" src="img/kit.jpg" alt="Kit Vital Grass" style="aspect-ratio:4/5">
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Instagram</p><h2>Seguinos en <span data-ig-user>@elnaturalvitalgrass</span></h2>
+    <p class="lead">Cultivo, rituales, recetas y todo lo que pasa en la comunidad, primero en Instagram.</p></div>
+    <a class="btn" data-ig href="#">{IG_SVG}Seguir en Instagram</a></div>
+  <div class="ig-grid" id="ig-feed"></div>
+</div></section>
+
+<section class="band" style="background:var(--paper)"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Agenda 2027</p><h2>Eventos durante el año</h2>
+    <p class="lead">Coffee raves, encuentros holísticos en el Delta, talleres de cultivo y ferias. Vení a probar Vital Grass en persona.</p></div>
+    <a class="btn" href="eventos.html">Ver calendario completo</a></div>
+  <div class="ev-lista" id="ev-lista" data-limite="3"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Comunidad</p><h2>El foro de Vital Grass</h2>
+    <p class="lead">Un espacio para preguntar, compartir recetas y rituales, y aprender a cultivar en casa.</p></div>
+    <a class="btn fill" href="comunidad.html">Entrar al foro</a></div>
+  <div class="grid3">
+    <a class="card" href="comunidad.html"><img src="img/botella.jpg" alt="" loading="lazy"><div class="in"><span class="chip">Rituales y recetas</span><h3>¿Cómo es tu ritual de la mañana?</h3><p>Solo, con naranja o en un licuado: contanos cómo lo tomás.</p></div></a>
+    <a class="card" href="comunidad.html"><img src="img/kit.jpg" alt="" loading="lazy"><div class="in"><span class="chip tierra">Cultivo en casa</span><h3>Cultivá tu bandeja</h3><p>Semilla, riego y cosecha. Subí tu foto y lo ajustamos juntos.</p></div></a>
+    <a class="card" href="comunidad.html"><img src="img/sachet.jpg" alt="" loading="lazy"><div class="in"><span class="chip azul">Preguntas</span><h3>Todo sobre Vital Grass</h3><p>Conservación, presentaciones y envíos. Responde el equipo.</p></div></a>
+  </div>
+</div></section>
+
+{COMPRA}
+
+<section class="band cierre" id="contacto"><div class="wrap dos">
+  <div><h2>Hablemos.</h2><p class="lead" style="margin-top:14px">Pedidos, suscripciones, distribuidores, prensa y alianzas. Escribinos por Instagram o por mail.</p></div>
+  <div class="acc" style="margin:0;justify-content:flex-end"><a class="btn" data-ig-dm href="#">{IG_SVG}Mensaje por Instagram</a><a class="btn linea" data-email href="#">mail</a></div>
+</div></section>
+''', scripts=('eventos.js',))
+
+# ------------------------------------------------------------------ VITAL GRASS
+FAQ = [('¿Qué es el pasto de trigo?', 'Es el brote joven de la planta de trigo, cosechado a los pocos días de crecer, cuando está en su verde más intenso.'),
+       ('¿Cómo lo tomo?', 'Un shot al día, idealmente por la mañana. Podés tomarlo solo, con jugo de naranja o sumarlo a un licuado.'),
+       ('¿Cómo se conserva?', 'Siempre refrigerado. La vida útil exacta de cada presentación figura en el envase.'),
+       ('¿Tiene gluten?', 'El jugo se obtiene de la hoja del brote, no del grano. Si sos celíaco o tenés alguna condición, consultá con tu profesional antes de consumirlo.'),
+       ('¿Hacen envíos?', 'Sí, coordinamos entregas en zona norte por mensaje. Pronto vas a poder comprar y suscribirte desde Liberty.'),
+       ('¿Reemplaza algún tratamiento?', 'No. Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta médica.')]
+PRES = [('botella', 'Shot en botella', 'Listo para tomar. Tu ritual de cada mañana.'),
+        ('sachet', 'Sachet', 'Práctico para llevar o para el freezer.'),
+        ('caja', 'Caja regalo', 'Para compartir el ritual verde.'),
+        ('kit', 'Kit de cultivo', 'Cultivá tu propio pasto de trigo en casa.')]
+pagina('vital-grass.html', 'Vital Grass · El Natural', 'Vital Grass: jugo de brotes jóvenes de trigo, rico en clorofila. Qué es, cómo se hace, presentaciones y preguntas frecuentes.', f'''
+<section class="band verde"><div class="wrap hero">
+  <div><img class="vgnombre" src="img/vital-grass_brote.svg" alt="Vital Grass">
+    <h1 style="font-size:clamp(36px,5vw,64px)">Clorofila de brotes jóvenes de trigo.</h1>
+    <p class="lead" style="margin-top:20px">Jugo de brotes jóvenes de trigo, cultivados y prensados en frío por El Natural. Clorofila de origen visible, para tomar cada mañana.</p>
+    <div class="acc"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a class="btn" href="#faq">Preguntas frecuentes</a></div></div>
+  <div class="foto"><img src="img/botella.jpg" alt="Shot de Vital Grass"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Del brote a la botella</p><h2>Un proceso corto, a la vista.</h2></div></div>
+  <div class="compra-box" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <div><span class="paso">1</span><h3>Semilla</h3><p class="muted">Grano de trigo sembrado en bandejas.</p></div>
+    <div><span class="paso">2</span><h3>Brote</h3><p class="muted">Crece unos días con luz y agua.</p></div>
+    <div><span class="paso">3</span><h3>Cosecha</h3><p class="muted">Se corta joven, en su verde más intenso.</p></div>
+    <div><span class="paso">4</span><h3>Prensado en frío</h3><p class="muted">Se extrae el jugo y se envasa fresco.</p></div>
+  </div>
+  <div class="iconos">{ICONOS}</div>
+</div></section>
+
+<section class="band" style="background:var(--paper)"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Presentaciones</p><h2>Elegí cómo sumarlo.</h2></div><span class="estado" data-liberty-estado>Próximamente en Liberty</span></div>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+    {''.join(f'<article class="card"><img src="img/{f}.jpg" alt="{t}" loading="lazy"><div class="in"><h3>{t}</h3><p>{d}</p><a class="btn chico" data-compra href="#"><span data-compra-txt>Pedir</span></a></div></article>' for f, t, d in PRES)}
+  </div>
+  <p class="small muted" style="margin-top:16px">Presentaciones, precios y suscripción mensual se confirman al pedir.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap dos" style="align-items:start">
+  <div><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que más nos preguntan.</h2>
+    <p class="lead" style="margin-top:16px">¿Tenés otra duda? Preguntá en el foro o escribinos.</p>
+    <div class="acc"><a class="btn" href="comunidad.html">Preguntar en el foro</a></div></div>
+  <div>{''.join(f'<details style="border-bottom:1px solid var(--line);padding:18px 0"><summary style="cursor:pointer;font:600 22px Cormorant Garamond,serif">{q}</summary><p class="muted" style="margin-top:10px">{a}</p></details>' for q, a in FAQ)}</div>
+</div></section>
+
+{COMPRA}
+''')
+
+# ------------------------------------------------------------------ EVENTOS
+pagina('eventos.html', 'Eventos 2027 · El Natural', 'Calendario de eventos El Natural × Vital Grass 2027: coffee raves, encuentros holísticos en el Delta, talleres de cultivo y ferias.', f'''
+<section class="band verde"><div class="wrap hero">
+  <div><p class="eyebrow">Agenda 2027</p><h1 style="font-size:clamp(40px,5.6vw,72px)">Eventos para vivir lo natural.</h1>
+    <p class="lead" style="margin-top:20px">Durante todo el año salimos a encontrarnos: coffee raves, encuentros holísticos en el Delta de Tigre, talleres para cultivar en casa y ferias de bienestar. En cada uno, degustación de Vital Grass.</p>
+    <div class="acc"><a class="btn fill" data-ig href="#">{IG_SVG}Avisos en Instagram</a><a class="btn" href="#calendario">Ver calendario</a></div></div>
+  <div class="foto"><img src="img/tag.jpg" alt="Comunidad El Natural"></div>
+</div></section>
+
+<section class="band" id="calendario"><div class="wrap">
+  <div class="cab"><div><p class="eyebrow">Calendario</p><h2>Todo el año</h2>
+    <p class="lead">Las fechas exactas se confirman con cada evento y se anuncian primero en Instagram. Reservá tu lugar por mensaje.</p></div></div>
+  <div class="filtros" id="ev-filtros" role="group" aria-label="Filtrar por tipo de evento"></div>
+  <div class="ev-lista" id="ev-lista"></div>
+</div></section>
+
+<section class="band" style="background:var(--paper)"><div class="wrap grid3">
+  <div><p class="eyebrow">Coffee raves</p><h3>Mañanas con música</h3><p class="muted" style="margin-top:10px">DJ, café de especialidad y el shot verde para arrancar el día.</p></div>
+  <div><p class="eyebrow">Holísticos</p><h3>Naturaleza en el Delta</h3><p class="muted" style="margin-top:10px">Constelaciones, respiración y alimentación consciente.</p></div>
+  <div><p class="eyebrow">Talleres</p><h3>Cultivá en casa</h3><p class="muted" style="margin-top:10px">Aprendé a cultivar y preparar tu propio pasto de trigo.</p></div>
+</div></section>
+
+<section class="band cierre"><div class="wrap dos">
+  <div><h2>¿Querés sumar tu espacio?</h2><p class="lead" style="margin-top:14px">Cafeterías, centros holísticos, ferias y comunidades: armemos un evento juntos.</p></div>
+  <div class="acc" style="margin:0;justify-content:flex-end"><a class="btn" data-ig-dm href="#">Proponer un evento</a></div>
+</div></section>
+''', scripts=('eventos.js',))
+
+# ------------------------------------------------------------------ COMUNIDAD
+pagina('comunidad.html', 'Comunidad · El Natural', 'Foro de la comunidad Vital Grass: rituales, recetas, cultivo en casa, preguntas y eventos.', '''
+<section class="band" style="padding-bottom:32px"><div class="wrap">
+  <p class="eyebrow">Comunidad</p><h1 style="font-size:clamp(40px,5.6vw,72px);max-width:16ch">El foro de Vital Grass.</h1>
+  <p class="lead" style="margin-top:18px">Compartí cómo sumás el shot verde a tu día, preguntá, contá tu experiencia y aprendé a cultivar en casa con la comunidad.</p>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap foro" id="foro">
+  <aside>
+    <div class="cats" id="foro-cats" role="group" aria-label="Categorías"></div>
+    <div class="aviso" style="margin-top:20px"><b>Reglas de la comunidad</b>
+      <ul class="reglas" style="padding-left:18px;margin:8px 0 0">
+        <li>Respeto siempre.</li><li>Compartimos experiencias, no promesas de salud.</li>
+        <li>Nada reemplaza la consulta médica.</li><li>Sin spam ni ventas de terceros.</li><li>El equipo modera las conversaciones.</li></ul></div>
+  </aside>
+  <div id="foro-main"></div>
+</div></section>
+''', scripts=('foro.js',))
