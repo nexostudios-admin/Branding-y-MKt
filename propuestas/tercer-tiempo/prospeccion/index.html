@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+<meta name="robots" content="noindex">
 <title>Sponsors de barrio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,6 +80,7 @@ nav.tabs a.on{background:var(--neon);color:#0a0b0a}
 .form select,.form input,.form textarea{font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%}
 .form textarea{min-height:64px;resize:vertical}
 .saved{font-size:12px;color:var(--mute)}
+.ro .gest,.ro #addBtn{display:none!important}
 .gest summary{cursor:pointer;font-weight:700;font-size:14px;padding:8px 0;color:var(--soft)}
 .gest[open] summary{margin-bottom:8px}
 .gest .row{margin-top:8px}
@@ -435,6 +437,7 @@ renderStatic();
 fetch("prospectos.json").then(r=>r.json()).then(d=>{BASE=d;renderAll();}).catch(()=>{$("#cards").innerHTML=`<div class="empty">No se pudo cargar la lista de comercios.</div>`;});
 
 (async()=>{
+  if(!window.claude){document.body.classList.add("ro");$("#dbstatus").textContent="Versión pública de consulta. El seguimiento de cada comercio se carga en la versión del equipo.";$("#dbstatus").hidden=false;return;}
   const timer=setTimeout(()=>{if(!db){$("#dbstatus").textContent="Modo lectura: el estado de las gestiones no está disponible en esta vista.";$("#dbstatus").hidden=false;}},10000);
   try{
     const u=await window.claude?.use?.("user");
