@@ -1,0 +1,190 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Masherr · Resumen del trabajo</title><style>@font-face { font-family: "Cond"; src: url(../catalogo/fonts/DejaVuSansCondensed-Bold.ttf); font-weight: 700; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans.ttf); font-weight: 400; }
+@font-face { font-family: "Texto"; src: url(../catalogo/fonts/DejaVuSans-Bold.ttf); font-weight: 700; }
+:root { --azul: #17256B; --negro: #08090B; --celeste: #9AA8FF; --gris: #EEF0F4; --tinta: #1A1C22; --texto2: #50566A; --linea: #D9DCE4; --verde: #146C43; --m: 48px; }
+@page { size: 540pt 960pt; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #888; }
+body { font-family: "Texto", sans-serif; color: var(--tinta); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media print { html, body { background: none; } .hoja { margin: 0 !important; box-shadow: none !important; } }
+.hoja { width: 720px; height: 1280px; position: relative; overflow: hidden; background: #fff; margin: 20px auto; box-shadow: 0 2px 16px rgba(0,0,0,.25); break-after: page; padding: 0 var(--m); }
+.oscura { background: var(--negro); color: #fff; }
+.rayas { position: absolute; background: repeating-linear-gradient(to bottom, currentColor 0 9px, transparent 9px 15px); }
+h1, h2 { font-family: "Cond"; font-weight: 700; }
+.rotulo { font-family: "Cond"; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.oscura .rotulo { color: var(--celeste); }
+.cab { position: absolute; left: var(--m); right: var(--m); top: 34px; height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--azul); }
+.cab img { width: 240px; margin-bottom: 6px; }
+.cab span { font-family: "Cond"; font-size: 17px; letter-spacing: .08em; text-transform: uppercase; color: var(--azul); }
+.pie { position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: var(--negro); color: #A9ADB8; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--m); font-size: 17px; }
+.pie b { font-family: "Cond"; color: var(--celeste); font-size: 20px; letter-spacing: .06em; }
+.cuerpo { position: absolute; left: var(--m); right: var(--m); top: 136px; bottom: 76px; }
+h2 { font-size: 48px; line-height: 1.04; margin: 6px 0 14px; color: var(--negro); }
+h2.idea { font-size: 42px; margin-top: 10px; }
+.lead { font-size: 21px; line-height: 1.45; color: var(--texto2); margin-bottom: 16px; }
+.ayuda { font-size: 16px; color: var(--texto2); margin-top: 12px; }
+
+/* tapa */
+.barra { position: absolute; left: var(--m); top: 64px; width: 56px; height: 7px; background: var(--celeste); }
+.sup { position: absolute; left: 124px; top: 57px; font-family: "Cond"; font-size: 19px; letter-spacing: .08em; color: #C9CCD6; }
+.oscura .logo { position: absolute; left: var(--m); top: 150px; width: 480px; }
+.oscura .rayas { color: var(--azul); right: 0; top: 330px; width: 260px; height: 230px; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.eyebrow { position: absolute; left: var(--m); top: 600px; }
+.oscura h1 { position: absolute; left: var(--m); top: 640px; font-size: 76px; line-height: 1.0; }
+.bajada { position: absolute; left: var(--m); right: var(--m); top: 980px; font-size: 24px; line-height: 1.45; color: #B9BDC8; }
+.pie-t { position: absolute; left: var(--m); right: var(--m); bottom: 44px; display: flex; justify-content: space-between; font-size: 19px; color: #9095A3; }
+.pie-t b { font-family: "Cond"; color: var(--celeste); }
+
+/* tablas y bloques */
+.tabla { width: 100%; border-collapse: collapse; font-size: 17px; margin: 8px 0 14px; }
+.tabla th { background: var(--azul); color: #fff; font-family: "Cond"; font-weight: 700; text-align: left; padding: 9px 10px; font-size: 16px; }
+.tabla td { border-bottom: 1px solid var(--linea); padding: 9px 10px; vertical-align: top; line-height: 1.38; }
+.tabla td.pr { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; text-align: right; }
+.estructura td:first-child { font-family: "Cond"; font-size: 20px; color: var(--azul); white-space: nowrap; width: 110px; }
+.cal td { font-size: 14.5px; }
+.cal td b { font-family: "Cond"; color: var(--azul); }
+.cal td.s { font-family: "Cond"; font-size: 16px; color: var(--negro); white-space: nowrap; }
+.ctas { display: grid; gap: 10px; margin: 8px 0 16px; }
+.ctas div { display: flex; gap: 16px; align-items: baseline; border: 2px solid var(--azul); padding: 12px 16px; }
+.ctas b { font-family: "Cond"; color: var(--azul); font-size: 20px; width: 112px; flex: none; }
+.ctas span { font-size: 17px; line-height: 1.4; }
+.nota { background: var(--gris); border-left: 6px solid var(--azul); padding: 14px 16px; font-size: 17px; line-height: 1.45; }
+.nota b { font-family: "Cond"; }
+ol.pasos { list-style: none; counter-reset: p; margin: 4px 0 8px; }
+ol.pasos li { counter-increment: p; position: relative; padding: 0 0 11px 50px; font-size: 18px; line-height: 1.4; }
+ol.pasos li::before { content: counter(p); position: absolute; left: 0; top: -3px; width: 36px; height: 36px; border-radius: 50%; background: var(--azul); color: #fff; font-family: "Cond"; font-size: 19px; display: grid; place-items: center; }
+ol.pasos li b { font-family: "Cond"; color: var(--azul); }
+
+/* índice */
+.indice { list-style: none; border-top: 2px solid var(--negro); }
+.indice li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.indice i { font-style: normal; font-family: "Cond"; color: var(--celeste); font-size: 19px; width: 30px; }
+.indice .t { font-family: "Cond"; font-size: 20px; flex: 1; line-height: 1.2; }
+.indice .c { font-size: 13px; color: var(--texto2); width: 120px; text-align: right; }
+.obj { font-family: "Cond"; font-size: 13px; letter-spacing: .06em; padding: 4px 8px; width: 70px; text-align: center; color: #fff; }
+.web { background: var(--azul); } .local { background: var(--negro); } .ambos { background: var(--verde); }
+
+/* página de idea */
+.meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.chip { font-family: "Cond"; font-size: 14px; letter-spacing: .06em; padding: 4px 10px; color: #fff; }
+.chip.gris { background: var(--gris); color: var(--negro); }
+.gancho { background: var(--negro); color: #fff; padding: 16px 18px; font-size: 19px; line-height: 1.42; margin-bottom: 14px; }
+.gancho b { display: block; font-family: "Cond"; color: var(--celeste); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta { border: 3px solid var(--azul); padding: 14px 16px; font-size: 19px; line-height: 1.4; font-family: "Cond"; color: var(--negro); margin-bottom: 14px; }
+.cta b { display: block; color: var(--azul); font-size: 15px; letter-spacing: .08em; margin-bottom: 4px; }
+.cta span { display: block; font-family: "Texto"; font-size: 15px; color: var(--azul); margin-top: 6px; word-break: break-all; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 15.5px; line-height: 1.42; color: var(--texto2); }
+.dos b { display: block; font-family: "Cond"; color: var(--negro); font-size: 17px; margin-bottom: 4px; }
+
+.num4 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 6px 0 18px; }
+.num4 div { background: var(--gris); border-top: 5px solid var(--azul); padding: 14px 16px; }
+.num4 b { display: block; font-family: "Cond"; font-size: 54px; line-height: 1; color: var(--azul); }
+.num4 span { font-size: 15.5px; color: var(--texto2); line-height: 1.35; display: block; margin-top: 6px; }
+.num4 .osc { background: var(--negro); border-top-color: var(--celeste); } .num4 .osc b { color: #fff; } .num4 .osc span { color: #B9BDC8; }
+.lista { list-style: none; margin: 4px 0 12px; }
+.lista li { position: relative; padding: 0 0 9px 26px; font-size: 16.5px; line-height: 1.42; }
+.lista li::before { content: ""; position: absolute; left: 0; top: 8px; width: 12px; height: 12px; background: var(--azul); }
+.lista li b { font-family: "Cond"; color: var(--negro); }
+.fotos { display: flex; gap: 12px; align-items: flex-start; margin: 6px 0 14px; }
+.fotos img { border: 1px solid var(--linea); box-shadow: 0 6px 18px rgba(0,0,0,.12); display: block; }
+.fotos figure { flex: none; } .fotos figcaption { font-family: "Cond"; font-size: 12px; letter-spacing: .06em; color: var(--texto2); margin-top: 5px; text-transform: uppercase; }
+.barras-cat { margin: 4px 0 12px; }
+.barras-cat div { display: grid; grid-template-columns: 230px 1fr 46px; align-items: center; gap: 10px; font-size: 15px; padding: 4px 0; }
+.barras-cat i { display: block; height: 14px; background: var(--azul); }
+.barras-cat b { font-family: "Cond"; color: var(--azul); font-size: 17px; text-align: right; }
+.pdfs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 6px 0 12px; }
+.pdfs div { border: 1px solid var(--linea); border-left: 5px solid var(--azul); padding: 9px 12px; font-size: 14px; line-height: 1.35; color: var(--texto2); }
+.pdfs b { display: block; font-family: "Cond"; color: var(--negro); font-size: 16px; }
+.sheet { width: 100%; display: block; border: 1px solid var(--linea); margin: 6px 0 12px; }
+</style></head><body><section class="hoja oscura"><div class="barra"></div><div class="sup">MASHERR / RESUMEN · DICIEMBRE 2026</div>
+<img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr máquinas - herramientas"><div class="rayas"></div>
+<div class="eyebrow rotulo">Web, redes sociales y material comercial</div>
+<h1>TRABAJO<br>REALIZADO<br>PARA MASHERR.</h1>
+<p class="bajada">Página web con catálogo de 928 productos, cuentas de clientes y panel de ventas; contenido para Instagram y TikTok; SEO local y material para ventas corporativas.</p>
+<div class="pie-t"><span>masherrferreteria.com.ar</span><b>@masherrferreteria</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>En números</span></div>
+<div class="cuerpo"><div class="rotulo">Resumen general</div><h2>Lo que hicimos,<br>en números.</h2>
+<div class="num4">
+<div><b>928</b><span>productos publicados en la web, en 13 categorías y 81 marcas.</span></div>
+<div><b>149</b><span>consumibles e insumos con página propia, sumando la lista de Alberto.</span></div>
+<div class="osc"><b>29</b><span>carruseles para Instagram (15 de noviembre y 14 de diciembre), con 156 placas.</span></div>
+<div class="osc"><b>118</b><span>historias diseñadas (diarias y fijas) y 15 posteos, todo con el branding de Masherr.</span></div>
+<div><b>12</b><span>imágenes nuevas para la ficha de Google, con textos de SEO local.</span></div>
+<div><b>14</b><span>documentos PDF: propuestas de video, guiones, tutoriales y presentaciones corporativas.</span></div>
+</div>
+<div class="nota"><b>Sin precios en ningún lado.</b> La web y las redes llevan al cliente a pedir por WhatsApp o a solicitar presupuesto: ustedes confirman precio, stock y entrega.</div></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>02 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>1 · Página web</span></div>
+<div class="cuerpo"><div class="rotulo">1 · Página web · formato y estilo</div><h2>masherrferreteria.com.ar</h2>
+<p class="lead">Web propia, rápida y pensada primero para el celular, con la identidad de Masherr: azul, negro, blanco y gris, tipografía condensada y fotos con el marco de la marca.</p>
+<div class="fotos"><figure><img src="img/resumen/home-pc.jpg" style="width:400px"><figcaption>Inicio · computadora</figcaption></figure>
+<figure><img src="img/resumen/home-cel.jpg" style="width:200px"><figcaption>Inicio · celular</figcaption></figure></div>
+<ul class="lista">
+<li><b>Catálogo conectado a una planilla de Google:</b> se agrega o edita un producto en la planilla y la web se actualiza sola.</li>
+<li><b>Buscador</b> por producto, marca o categoría, filtros y productos destacados en el inicio.</li>
+<li><b>Botón de WhatsApp</b> siempre visible y barra superior con el teléfono de pedidos.</li>
+<li><b>Fotos con marco Masherr</b> en todos los productos; los que no tienen foto real llevan una placa de marca que dice qué es.</li>
+</ul></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>03 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>1 · Página web</span></div>
+<div class="cuerpo"><div class="rotulo">1 · Página web · catálogo</div><h2>928 productos<br>publicados.</h2>
+<p class="lead">454 con foto real (oficial de cada marca o propia) y 474 con placa Masherr, hasta tener su foto.</p>
+<div class="barras-cat"><div><span>Herramientas manuales</span><i style="width:100%"></i><b>174</b></div><div><span>Herramientas eléctricas</span><i style="width:84%"></i><b>147</b></div><div><span>Discos, brocas y puntas</span><i style="width:44%"></i><b>76</b></div><div><span>Ferretería industrial</span><i style="width:40%"></i><b>70</b></div><div><span>Inalámbricas a batería</span><i style="width:40%"></i><b>69</b></div><div><span>Seguridad industrial</span><i style="width:40%"></i><b>69</b></div><div><span>Soldadura y compresores</span><i style="width:39%"></i><b>68</b></div><div><span>Otros productos</span><i style="width:33%"></i><b>58</b></div><div><span>Fijaciones y bulonería</span><i style="width:31%"></i><b>54</b></div><div><span>Adhesivos y selladores</span><i style="width:28%"></i><b>48</b></div><div><span>Cajas y almacenamiento</span><i style="width:22%"></i><b>38</b></div><div><span>Agua, limpieza y jardín</span><i style="width:18%"></i><b>31</b></div><div><span>Medición y nivelación</span><i style="width:15%"></i><b>26</b></div></div>
+<div class="fotos"><figure><img src="img/resumen/tienda-pc.jpg" style="width:400px"><figcaption>Tienda con filtros</figcaption></figure>
+<figure><img src="img/resumen/consumibles-cel.jpg" style="width:200px"><figcaption>Consumibles e insumos</figcaption></figure></div></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>04 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>1 · Página web</span></div>
+<div class="cuerpo"><div class="rotulo">1 · Página web · empresas y clientes</div><h2>Ventas a empresas,<br>industria y Estado.</h2>
+<div class="fotos"><figure><img src="img/resumen/empresas-cel.jpg" style="width:200px"><figcaption>Presupuestos</figcaption></figure>
+<div><ul class="lista">
+<li><b>Página Empresas:</b> pedido de presupuesto con formulario (lista, planilla o pliego) y lugar de entrega.</li>
+<li><b>"Llegamos a toda la Argentina":</b> retiro en Villa Lynch o envío por transporte.</li>
+<li><b>Proveedores del Estado</b> nacional y de la Provincia: compras directas y licitaciones.</li>
+<li><b>Cuentas para empresas</b> con aprobación desde el panel.</li>
+</ul></div></div>
+<figure class="fotos" style="display:block"><img src="img/resumen/clientes-pc.jpg" style="width:100%"><figcaption>Franja de clientes animada · +68 empresas e instituciones</figcaption></figure></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>05 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>1 · Página web</span></div>
+<div class="cuerpo"><div class="rotulo">1 · Página web · usuarios y ventas</div><h2>Cuentas de clientes<br>y panel de ventas.</h2>
+<div class="fotos"><figure><img src="img/admin/resumen.jpg" style="width:196px"><figcaption>Panel · resumen</figcaption></figure>
+<figure><img src="img/admin/pedidos.jpg" style="width:196px"><figcaption>Panel · pedidos</figcaption></figure>
+<figure><img src="img/admin/graficos.jpg" style="width:196px"><figcaption>Panel · estadísticas</figcaption></figure></div>
+<ul class="lista">
+<li><b>Carrito de compra:</b> el cliente arma el pedido y lo envía por WhatsApp, ya armado.</li>
+<li><b>Cuentas de clientes:</b> registro e ingreso a su cuenta y lista de favoritos.</li>
+<li><b>Mails de la marca:</b> confirmación de cuenta, recuperación de clave y avisos enviados desde cuentas@masherrferreteria.com.ar, con diseño Masherr.</li>
+<li><b>Panel de administrador</b> (también desde el celular): pedidos, carga de ventas, clientes, aprobación de empresas y estadísticas.</li>
+<li><b>Tutorial en PDF</b> del panel, paso a paso.</li>
+</ul></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>06 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>1 · Página web</span></div>
+<div class="cuerpo"><div class="rotulo">1 · Página web · Google y SEO local</div><h2>Para que nos<br>encuentren en Google.</h2>
+<ul class="lista">
+<li><b>Datos estructurados del negocio:</b> ferretería industrial, dirección, contacto, catálogo, servicios, envíos a todo el país y sector público.</li>
+<li><b>Página "Ferretería en San Martín"</b> y preguntas frecuentes, pensadas para búsquedas locales.</li>
+<li><b>Mapa del sitio</b> con las 928 fichas de producto y las 13 categorías, listo para Google.</li>
+<li><b>Ficha de Google (Perfil de Empresa):</b> 12 imágenes nuevas y texto actualizado con todo lo nuevo.</li>
+<li><b>Guía de SEO local</b> y <b>estrategia SEO / Google Ads</b> en PDF.</li>
+</ul>
+<img class="sheet" src="img/resumen/ficha-google.jpg" alt="">
+<p class="ayuda">Set de imágenes para la ficha de Google.</p></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>07 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>2 · Redes sociales</span></div>
+<div class="cuerpo"><div class="rotulo">2 · Contenido para redes · noviembre</div><h2>15 carruseles +<br>15 posteos + historias.</h2>
+<p class="lead">Del 16 al 30 de noviembre: un carrusel y un posteo por día, historias diarias con animación (video MP4) y 9 historias fijas que se reutilizan.</p>
+<img class="sheet" src="img/resumen/carruseles-nov.jpg" alt="">
+<p class="ayuda">Portadas de los carruseles de noviembre: guías de discos, taladros, brocas, amoladoras, soldadoras, medición, orden, marcas, limpieza, inalámbricas, reseñas, compra online y Comunidad Masherr.</p></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>08 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>2 · Redes sociales</span></div>
+<div class="cuerpo"><div class="rotulo">2 · Contenido para redes · diciembre</div><h2>14 carruseles nuevos,<br>portadas en 4 colores.</h2>
+<p class="lead">Del 9 al 22 de diciembre. Las portadas rotan blanco, gris, azul y negro para que el feed no se vea igual. Cada día tiene su historia para compartir el carrusel.</p>
+<img class="sheet" src="img/resumen/carruseles-dic.jpg" alt="">
+<p class="ayuda">Consumibles, fijaciones, empresas, Milwaukee M18, Packout, sensitiva o amoladora, proveedores del Estado, seguridad, pinzas, clientes, medición láser, mantenimiento, regalos de Navidad y pedidos por WhatsApp. Todo en el Drive con copys y horarios.</p></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>09 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Videos y material comercial</span></div>
+<div class="cuerpo"><div class="rotulo">Videos y ventas corporativas</div><h2>Documentos<br>entregados.</h2>
+<div class="pdfs">
+<div><b>Propuesta de videos</b>TikTok e Instagram: ideas, guiones y calendario.</div>
+<div><b>Videos para empresas</b>20 videos para industria (10 para grabar hoy y 10 para la semana siguiente).</div>
+<div><b>Plan de 15 reels</b>Ideas y estructura de cada video.</div>
+<div><b>Guiones de rodaje</b>Dos guiones con tomas, textos y productos.</div>
+<div><b>Resúmenes de videos</b>Versión corta de diciembre y de empresas.</div>
+<div><b>Tutorial de la web</b>Explicado por Guido: cómo comprar online.</div>
+<div><b>Tutorial del panel</b>Cómo atender pedidos y usar el administrador.</div>
+<div><b>Presentación corporativa</b>Quiénes somos, servicios y clientes.</div>
+<div><b>Catálogo institucional</b>Productos por sectores e industrias, sin precios.</div>
+<div><b>Estrategia SEO / SEM</b>Y guía de SEO local.</div>
+</div>
+<div class="nota"><b>Comunidad Masherr:</b> página en la web y piezas para sumar clientes al grupo de WhatsApp (descuentos, promos y rifas).</div></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>10 / 11</b></div></section><section class="hoja"><div class="cab"><img src="../catalogo/img/masher-logo-azul.png" alt="Masherr"><span>Próximos pasos</span></div>
+<div class="cuerpo"><div class="rotulo">Pendientes</div><h2>Lo que falta<br>para completar.</h2>
+<ol class="pasos">
+<li><b>Logos de clientes:</b> hoy hay 10 de 68. Con el resto la franja de clientes queda completa.</li>
+<li><b>Fotos reales</b> para los productos que hoy tienen placa (Buljac y otros proveedores): se reemplazan solas al cargarlas.</li>
+<li><b>Medidas de bulonería</b> (Guido) para detallar esos productos.</li>
+<li><b>Datos para los PDFs corporativos:</b> CUIT, condición de IVA, números de registro de proveedor y mail de ventas.</li>
+<li><b>Ficha de Google:</b> terminar de cargar imágenes y textos, y pedir reseñas a clientes con el QR.</li>
+</ol>
+<div class="nota"><b>Para publicar cambios en la web:</b> cada actualización usa unos 3 minutos de construcción del plan de Netlify. Conviene juntar cambios y publicarlos juntos.</div></div><div class="pie"><span>Masherr · Resumen del trabajo realizado</span><b>11 / 11</b></div></section></body></html>
