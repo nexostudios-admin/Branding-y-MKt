@@ -132,6 +132,16 @@ if FUENTE:
         print(f'Planilla leída: {len(productos)} productos publicados')
     except Exception as ex:
         print(f'  ! No se pudo leer la planilla ({ex}). Se publica con los datos anteriores.', file=sys.stderr)
+# Fotos reales del local (planilla/fotos_reales.json): "agregar_a" suma esas fotos a productos que ya tienen foto.
+try:
+    from planilla import norm as _norm
+    _REALES = json.loads((AQUI / 'planilla' / 'fotos_reales.json').read_text(encoding='utf-8'))
+    _destinos = {_norm(n): [f"img/productos/real-{d['slug']}-{i}" for i in range(len(d['fotos']))] for d in _REALES.values() for n in d.get('agregar_a', [])}
+    for p in productos:
+        extra = _destinos.get(_norm(p['nombre']))
+        if extra: p['imgs'] = p['imgs'] + [b for b in extra if b not in p['imgs']]
+except FileNotFoundError:
+    pass
 # Precios ocultos: la web no publica valores y la disponibilidad depende solo del stock (se cotiza por WhatsApp).
 MP = CFG.get('mostrar_precios', True)
 if not MP:
