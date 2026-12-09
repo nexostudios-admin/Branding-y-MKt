@@ -49,7 +49,7 @@ tapa = f'''<section class="hoja oscura"><div class="barra"></div><div class="sup
 <img class="logo" src="../catalogo/img/masher-logo-blanco.png" alt="Masherr máquinas - herramientas"><div class="rayas"></div>
 <div class="eyebrow rotulo">Web, redes sociales y material comercial</div>
 <h1>TRABAJO<br>REALIZADO<br>PARA MASHERR.</h1>
-<p class="bajada">Página web con catálogo de {TOTAL} productos, cuentas de clientes y panel de ventas; contenido para Instagram y TikTok; SEO local y material para ventas corporativas.</p>
+<p class="bajada">Página web con catálogo de {TOTAL} productos, cuentas de clientes y panel de ventas; contenido para Instagram; SEO local y material para ventas corporativas.</p>
 <div class="pie-t"><span>masherrferreteria.com.ar</span><b>@masherrferreteria</b></div></section>'''
 
 maxc = CATS[0][1]
@@ -115,19 +115,19 @@ P = [
 <img class="sheet" src="{IMG}ficha-google.jpg" alt="">
 <p class="ayuda">Set de imágenes para la ficha de Google.</p>'''),
 
- ('2 · Redes sociales', f'''<div class="rotulo">2 · Contenido para redes · noviembre</div><h2>15 carruseles +<br>15 posteos + historias.</h2>
+ ('2 · Instagram', f'''<div class="rotulo">2 · Contenido para Instagram · noviembre</div><h2>15 carruseles +<br>15 posteos + historias.</h2>
 <p class="lead">Del 16 al 30 de noviembre: un carrusel y un posteo por día, historias diarias con animación (video MP4) y 9 historias fijas que se reutilizan.</p>
 <img class="sheet" src="{IMG}carruseles-nov.jpg" alt="">
 <p class="ayuda">Portadas de los carruseles de noviembre: guías de discos, taladros, brocas, amoladoras, soldadoras, medición, orden, marcas, limpieza, inalámbricas, reseñas, compra online y Comunidad Masherr.</p>'''),
 
- ('2 · Redes sociales', f'''<div class="rotulo">2 · Contenido para redes · diciembre</div><h2>14 carruseles nuevos,<br>portadas en 4 colores.</h2>
+ ('2 · Instagram', f'''<div class="rotulo">2 · Contenido para Instagram · diciembre</div><h2>14 carruseles nuevos,<br>portadas en 4 colores.</h2>
 <p class="lead">Del 9 al 22 de diciembre. Las portadas rotan blanco, gris, azul y negro para que el feed no se vea igual. Cada día tiene su historia para compartir el carrusel.</p>
 <img class="sheet" src="{IMG}carruseles-dic.jpg" alt="">
 <p class="ayuda">Consumibles, fijaciones, empresas, Milwaukee M18, Packout, sensitiva o amoladora, proveedores del Estado, seguridad, pinzas, clientes, medición láser, mantenimiento, regalos de Navidad y pedidos por WhatsApp. Todo en el Drive con copys y horarios.</p>'''),
 
  ('Videos y material comercial', '''<div class="rotulo">Videos y ventas corporativas</div><h2>Documentos<br>entregados.</h2>
 <div class="pdfs">
-<div><b>Propuesta de videos</b>TikTok e Instagram: ideas, guiones y calendario.</div>
+<div><b>Propuesta de videos</b>Para Instagram: ideas, guiones y calendario.</div>
 <div><b>Videos para empresas</b>20 videos para industria (10 para grabar hoy y 10 para la semana siguiente).</div>
 <div><b>Plan de 15 reels</b>Ideas y estructura de cada video.</div>
 <div><b>Guiones de rodaje</b>Dos guiones con tomas, textos y productos.</div>
