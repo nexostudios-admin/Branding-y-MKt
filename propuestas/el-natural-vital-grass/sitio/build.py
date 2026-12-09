@@ -6,7 +6,7 @@ from pathlib import Path
 AQUI = Path(__file__).parent
 FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
            '<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600'
-           '&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">')
+           '&family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">')
 IG_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>'
 WA_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11.6a8.3 8.3 0 0 1-12.3 7.3L3.5 20l1.2-4A8.3 8.3 0 1 1 20 11.6Z"/><path d="M9 8.5c0 3.3 2.2 6.3 6 6.8l1-1.6-2-1-1 .9c-1-.4-2.2-1.6-2.6-2.6l.9-1-1-2Z" fill="currentColor" stroke="none"/></svg>'
 GENTE_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 13.9c2.4.2 4 1.7 4.5 4.6"/></svg>'
@@ -32,14 +32,14 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
 <meta property="og:image" content="{SITE_URL}/img/og-elnatural.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Vital Grass, jugo de pasto de trigo prensado en frío">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural.jpg">
 <meta name="theme-color" content="#0b2a1c">
-<link rel="icon" href="img/isotipo_color.svg"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {FUENTES}
 <link rel="stylesheet" href="css/estilo.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="{top}-top">
 <header class="top"><nav class="nav" aria-label="Principal">
-  <a class="marca" href="index.html"><img src="img/isotipo_color.svg" alt=""><b>EL NATURAL</b></a>
+  <a class="marca" href="index.html" aria-label="El Natural, inicio"><img class="m-color" src="img/marca/el-natural-horizontal.png" alt="El Natural"><img class="m-crema" src="img/marca/el-natural-horizontal-crema.png" alt=""></a>
   <div class="links" id="menu">{links}</div>
   <a class="btn fill compra" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a>
   <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
@@ -50,7 +50,7 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
 <footer class="pie">
   <p class="lema script rv">Volver a la tierra es volver a vos.</p>
   <div class="cols">
-    <div><img src="img/el-natural_beige.svg" alt="El Natural" style="width:160px;margin-bottom:18px">
+    <div><img src="img/marca/el-natural-crema.png" alt="El Natural" style="width:210px;margin-bottom:22px">
       <p class="small" style="opacity:.8;max-width:36ch">Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta con un profesional de la salud.</p></div>
     <div><h4>Sitio</h4><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="universo.html">Universo Natural</a><a href="eventos.html">Eventos 2027</a><a href="comunidad.html">Comunidad</a></div>
     <div><h4>Comprar</h4><a data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a data-liberty href="#"><span data-liberty-txt>Tienda en Liberty</span></a><a href="index.html#tienda">Cómo comprar</a></div>
@@ -80,7 +80,7 @@ ICONOS = ''.join(f'<div class="rv" style="--d:{i * .08:.2f}s"><img src="img/{f}_
     ('100-natural', '100% natural'), ('sin-aditivos', 'Sin aditivos'), ('organico', 'Orgánico'),
     ('prensado-en-frio', 'Prensado en frío'), ('fuente-de-vida', 'Fuente de vida')]))
 
-_CINTA = ''.join(f'<span>{t}<img src="img/isotipo_color.svg" alt=""></span>' for t in
+_CINTA = ''.join(f'<span>{t}<img src="img/marca/isotipo.png" alt=""></span>' for t in
                  ['Cultivo propio', 'Prensado en frío', '100% natural', 'Sin aditivos', 'Hecho en Nordelta', 'Volver a la tierra es volver a vos'])
 CINTA = f'<div class="cinta" aria-hidden="true"><div class="pista">{_CINTA}{_CINTA}</div></div>'
 
@@ -125,12 +125,13 @@ CONTACTO = f'''<section class="band oscuro" id="contacto"><div class="wrap conta
 pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio pasto de trigo y elabora Vital Grass, clorofila de brotes jóvenes de trigo. Comunidad, eventos y compra.', f'''
 <section class="band oscuro portada"><div class="wrap">
   <div><p class="eyebrow rv">El Natural · Nordelta</p>
-    <h1 class="rv" style="--d:.1s"><span class="script">Vital Grass</span>Volver a la <em>tierra</em> es volver a <em>vos.</em></h1>
+    <img class="vg-hero rv" style="--d:.05s" src="img/marca/vital-grass-luz.png" alt="Vital Grass">
+    <h1 class="rv" style="--d:.1s">Volver a la <em>tierra</em> es volver a <em>vos.</em></h1>
     <p class="lead rv" style="--d:.25s">Cultivamos nuestro propio pasto de trigo y lo prensamos en frío. Clorofila de brotes jóvenes de trigo, para sumar a tu ritual de cada mañana.</p>
     <div class="acc rv" style="--d:.35s"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu primer shot</span></a><a class="btn" href="vital-grass.html">Conocer Vital Grass {FL}</a></div></div>
   <div class="arco rv" style="--d:.2s"><div class="halo"></div>
     <div class="marco"><img src="img/botella.jpg" alt="Botella de Vital Grass rodeada de pasto de trigo" fetchpriority="high"></div>
-    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text></svg><img src="img/isotipo_color.svg" alt=""></div>
+    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text></svg><img src="img/marca/isotipo.png" alt=""></div>
   </div>
 </div><a class="bajar" href="#nosotros">Descubrí</a></section>
 
@@ -147,7 +148,7 @@ pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio 
 
 <section class="band oscuro" style="overflow:hidden"><div class="brillo"><img src="img/brillo.jpg" alt="" loading="lazy"></div><div class="wrap">
   <div class="dos" style="align-items:center">
-    <div><img class="vgnombre rv" src="img/vital-grass_brote.svg" alt="Vital Grass">
+    <div><img class="vgnombre rv" src="img/marca/vital-grass-luz.png" alt="Vital Grass">
       <h2 class="rv">Clorofila de brotes <em>jóvenes</em> de trigo.</h2>
       <p class="lead rv" style="margin-top:20px">Nuestro producto insignia: jugo de brotes jóvenes de trigo, rico en clorofila. Un shot al día, idealmente por la mañana.</p>
       <div class="ficha rv"><div><b>Qué es</b><span>Jugo de brotes jóvenes de trigo.</span></div><div><b>Cómo se hace</b><span>Cosechado y prensado en frío de cultivo propio.</span></div>
@@ -243,12 +244,12 @@ LINEA = ''.join(f'<div class="rv" style="--d:{i * .1:.1f}s"><span class="paso">{
 
 pagina('vital-grass.html', 'Vital Grass · El Natural', 'Vital Grass: jugo de brotes jóvenes de trigo, rico en clorofila. Qué es, cómo se hace, presentaciones y preguntas frecuentes.', f'''
 <section class="band oscuro portada"><div class="brillo"><img src="img/brillo.jpg" alt=""></div><div class="wrap">
-  <div><img class="vgnombre rv" src="img/vital-grass_brote.svg" alt="Vital Grass">
+  <div><img class="vgnombre rv" src="img/marca/vital-grass-luz.png" alt="Vital Grass">
     <h1 class="rv" style="font-size:clamp(44px,6vw,88px);--d:.1s">Clorofila de brotes <em>jóvenes</em> de trigo.</h1>
     <p class="lead rv" style="--d:.2s">Jugo de brotes jóvenes de trigo, cultivados y prensados en frío por El Natural. Clorofila de origen visible, para tomar cada mañana.</p>
     <div class="acc rv" style="--d:.3s"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a class="btn" href="#faq">Preguntas frecuentes {FL}</a></div></div>
   <div class="arco rv" style="--d:.2s"><div class="halo"></div><div class="marco"><img src="img/botella.jpg" alt="Shot de Vital Grass" fetchpriority="high"></div>
-    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">UN SHOT · 30 ML · CADA MAÑANA ·</textPath></text></svg><img src="img/isotipo_color.svg" alt=""></div></div>
+    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">UN SHOT · 30 ML · CADA MAÑANA ·</textPath></text></svg><img src="img/marca/isotipo.png" alt=""></div></div>
 </div></section>
 
 {CINTA}
