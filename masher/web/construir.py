@@ -875,7 +875,7 @@ PREGUNTAS = [
  ('¿Hacen envíos al interior?', 'Sí, despachamos a toda la Argentina por transporte o expreso. El costo se coordina en cada presupuesto. En San Martín y alrededores también podés retirar en el local.'),
  ('¿Venden al sector público?', 'Sí. Somos proveedores del Estado nacional y provincial y cotizamos compras directas, contrataciones y licitaciones según pliego.'),
  ('¿Tienen electrodos, discos y bulonería?', 'Sí: electrodos, alambre MIG, discos de corte y desbaste, piedras abrasivas, bulonería, tuercas, cianoacrilatos, siliconas y selladores. Pedidos por cantidad y de reposición.'),
- ('¿Qué marcas trabajan?', 'Milwaukee, Bosch, DeWalt, Stanley, Bremen, Fischer, Bahco, Kärcher, Black+Decker, Pegaso, Foxtter, Nebraska, Emtop y más de 40 marcas.'),
+ ('¿Qué marcas trabajan?', 'Bosch, DeWalt, Stanley, Bremen, Fischer, Bahco, Kärcher, Black+Decker, Pegaso, Foxtter, Nebraska, Emtop y más de 40 marcas.'),
 ]
 r = '../'
 cats_txt = ''.join(f'<li><a class="tile-cat" href="{r}categoria/{c[0]}/"><b>{e(c[1])}</b><span>{conteo[c[0]]} productos {ic("flecha")}</span></a></li>' for c in cats_usadas)
