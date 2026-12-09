@@ -29,8 +29,8 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
 <meta name="description" content="{desc}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="El Natural · Vital Grass"><meta property="og:locale" content="es_AR">
 <meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{SITE_URL}/{"" if archivo == "index.html" else archivo}">
-<meta property="og:image" content="{SITE_URL}/img/og-elnatural.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Vital Grass, jugo de pasto de trigo prensado en frío">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural.jpg">
+<meta property="og:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:secure_url" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Sitio web oficial">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg">
 <meta name="theme-color" content="#0b2a1c">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {FUENTES}
@@ -54,7 +54,7 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
       <p class="small" style="opacity:.8;max-width:36ch">Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta con un profesional de la salud.</p></div>
     <div><h4>Sitio</h4><a href="index.html#nosotros">Nosotros</a><a href="vital-grass.html">Vital Grass</a><a href="universo.html">Universo Natural</a><a href="eventos.html">Eventos 2027</a><a href="comunidad.html">Comunidad</a></div>
     <div><h4>Comprar</h4><a data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a data-liberty href="#"><span data-liberty-txt>Tienda en Liberty</span></a><a href="index.html#tienda">Cómo comprar</a></div>
-    <div><h4>Contacto</h4><a data-ig href="#"><span data-ig-user>@elnaturalvitalgrass</span></a><a data-wa href="#" hidden>WhatsApp</a><a data-ig-dm href="#">Escribinos</a><a href="index.html#contacto">Formulario de contacto</a></div>
+    <div><h4>Contacto</h4><a data-ig href="#"><span data-ig-user>@elnaturalvitalgrass</span></a><a data-wa href="#" hidden>WhatsApp</a><a data-ig-dm href="#">Escribinos</a></div>
   </div>
   <div class="base"><span>© <span data-anio>2027</span> El Natural · Vital Grass · Nordelta</span>
     <div class="creditos"><span>Sitio por</span>
@@ -103,29 +103,17 @@ GALERIA = [('botella', 'El shot de cada mañana'), ('local', 'Nuestro espacio'),
 
 CONTACTO = f'''<section class="band oscuro" id="contacto"><div class="wrap contacto">
   <div><p class="eyebrow rv">Contacto</p><h2 class="rv">Hablemos.</h2>
-    <p class="lead rv" style="margin-top:20px">Pedidos, suscripciones, distribuidores, eventos, prensa y alianzas. Escribinos por donde te quede más cómodo y te respondemos a la brevedad.</p>
-    <div class="canales rv">
-      <a data-ig-dm href="#">{IG_SVG}<span><b>Mensaje por Instagram</b><small data-ig-user>@elnaturalvitalgrass</small></span></a>
-      <a data-wa href="#" hidden>{WA_SVG}<span><b>WhatsApp</b><small>Pedidos y consultas</small></span></a>
-      <a href="comunidad.html">{GENTE_SVG}<span><b>Comunidad Vital</b><small>Sumate al grupo y al foro</small></span></a>
-    </div></div>
-  <form class="form-c rv" style="--d:.15s" name="contacto" method="POST" action="gracias.html" data-netlify="true" netlify-honeypot="bot-field">
-    <input type="hidden" name="form-name" value="contacto">
-    <p class="oculto"><label>No completar <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-    <h3>Escribinos</h3>
-    <div class="campos" style="display:grid;gap:18px">
-      <div class="fila"><label>Nombre<input name="nombre" required autocomplete="name"></label>
-        <label>WhatsApp o Instagram<input name="contacto" required placeholder="Para poder responderte"></label></div>
-      <label>Motivo<select name="motivo"><option>Quiero hacer un pedido</option><option>Suscripción mensual</option><option>Distribución o reventa</option><option>Eventos y alianzas</option><option>Prensa</option><option>Otro</option></select></label>
-      <label>Mensaje<textarea name="mensaje" required></textarea></label>
-      <button class="btn fill" type="submit">Enviar mensaje {FL}</button>
-    </div>
-    <p class="ok" role="status">¡Gracias! Recibimos tu mensaje y te respondemos pronto.</p>
-  </form>
+    <p class="lead rv" style="margin-top:20px">Pedidos, suscripciones, distribuidores, eventos, prensa y alianzas. Escribinos por mensaje y te respondemos a la brevedad.</p></div>
+  <div class="canales rv" style="margin-top:0">
+    <a data-ig-dm href="#">{IG_SVG}<span><b>Mensaje por Instagram</b><small data-ig-user>@elnaturalvitalgrass</small></span></a>
+    <a data-wa href="#" hidden>{WA_SVG}<span><b>WhatsApp</b><small>Pedidos y consultas</small></span></a>
+    <a data-ig href="#">{IG_SVG}<span><b>Seguinos en Instagram</b><small>Novedades, eventos y lanzamientos</small></span></a>
+    <a href="comunidad.html">{GENTE_SVG}<span><b>Comunidad Vital</b><small>Sumate al grupo y al foro</small></span></a>
+  </div>
 </div></section>'''
 
 # ------------------------------------------------------------------ INICIO
-pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio pasto de trigo y elabora Vital Grass, clorofila de brotes jóvenes de trigo. Comunidad, eventos y compra.', f'''
+pagina('index.html', 'El Natural · Sitio web oficial', 'El Natural cultiva su propio pasto de trigo y elabora Vital Grass, clorofila de brotes jóvenes de trigo. Comunidad, eventos y compra.', f'''
 <section class="band oscuro portada"><div class="wrap">
   <div><p class="eyebrow rv">El Natural · Nordelta</p>
     <img class="vg-hero rv" style="--d:.05s" src="img/marca/vital-grass-luz.png" alt="Vital Grass">
@@ -214,14 +202,6 @@ pagina('index.html', 'El Natural · Vital Grass', 'El Natural cultiva su propio 
 
 {CONTACTO}
 ''', scripts=('eventos.js',))
-
-pagina('gracias.html', 'Gracias · El Natural', 'Recibimos tu mensaje.', f'''
-<section class="band oscuro portada" style="min-height:80svh"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
-  <div><p class="eyebrow">Mensaje enviado</p><h1>¡Gracias por <em>escribirnos!</em></h1>
-    <p class="lead" style="margin-top:24px">Recibimos tu mensaje y te respondemos pronto por WhatsApp o Instagram.</p>
-    <div class="acc"><a class="btn fill" href="index.html">Volver al inicio</a><a class="btn" data-ig href="#">{IG_SVG}Seguinos en Instagram</a></div></div>
-</div></section>
-''')
 
 # ------------------------------------------------------------------ VITAL GRASS
 FAQ = [('¿Qué es el pasto de trigo?', 'Es el brote joven de la planta de trigo, cosechado unos 8 días después de la siembra, cuando está en su verde más intenso. De ese brote se prensa el jugo.'),
