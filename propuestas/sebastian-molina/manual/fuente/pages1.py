@@ -10,8 +10,8 @@ P1.append(('dk', f'''
 <div style="width:56px;height:1px;background:{CH}"></div>
 <p style="font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:{NI}">Manual de identidad · Universo visual</p>
 </div>
-<div style="position:absolute;left:64px;right:64px;bottom:48px;display:flex;justify-content:space-between;font-size:13px;color:#8E8D89">
-<span>Versión 1.0 · Diciembre 2026</span><span>Nexo Studios · Documento de trabajo</span></div>
+<div style="position:absolute;left:64px;right:64px;bottom:48px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8E8D89;white-space:nowrap">
+<span>Versión 1.0 · Diciembre 2026</span><span>Propuesta de Fabricio Ortega · Dirección creativa<span style="display:inline-block;border:1px solid #C8A97E;color:#C8A97E;padding:3px 9px;font-size:10px;letter-spacing:.22em;font-weight:600;margin-left:12px">NEXO PRODUCE</span></span></div>
 ''', 'Portada'))
 
 # 2 ÍNDICE
@@ -85,7 +85,7 @@ P1.append(ruta('A', 'Editorial cinematográfica', 'dk',
     [('Negro', NE), ('Grafito', GR), ('Piedra', PI), ('Blanco', BL), ('Champaña', CH)],
     'Montserrat Light espaciada para el nombre; Playfair Display para textos editoriales; Bebas Neue para placas.',
     logo(26, BL, CH, 2, 'center'), mono(48, BL, CH),
-    f'<div class="row" style="gap:10px">{fig("c_foto1.jpg", 150, 150, "c", "Conceptual")}{fig("r_escenario.jpg", 150, 150, "r", "Real")}<div class="box" style="flex:1;height:150px;display:flex;align-items:center;justify-content:center;background:#000"><p class="pf2 it" style="font-size:18px;color:{CH};text-align:center">Canciones. Historias. Verdad.</p></div></div>',
+    f'<div class="row" style="gap:10px">{fig("c_foto1.jpg", 120, 150, "c", "Conceptual")}{fig("r_musical.jpg", 120, 150, "r", "Real")}<div class="box" style="flex:1;min-width:0;height:150px;display:flex;align-items:center;justify-content:center;background:#000;padding:8px"><p class="pf2 it" style="font-size:15px;color:{CH};text-align:center">Canciones. Historias. Verdad.</p></div></div>',
     'Luz lateral única, sombras profundas, 50–85 mm, grano fino, piel real sin retoque de facciones.',
     ['Distingue al artista de inmediato del show', 'Atemporal: soporta diez años', 'Lectura internacional'],
     ['Puede sentirse distante si se abusa del negro', 'Exige buena fotografía en cada pieza']))
@@ -133,7 +133,7 @@ P1.append(('lt', f'''
 <table class="tbl" style="align-self:start"><tr><th>Criterio</th><th>A</th><th>B</th><th>C</th></tr>{trs}</table>
 </div>
 <div class="row" style="margin-top:36px;gap:16px">
-<div style="flex:1;height:300px;background:{NE};display:flex;align-items:center;justify-content:center">{logo(34, BL, CH, 2, 'center')}</div>
+<div style="flex:1;min-width:0;height:300px;background:{NE};display:flex;align-items:center;justify-content:center">{logo(18, BL, CH, 2, 'center')}</div>
 {fig('c_hero.jpg', 220, 300, 'c')}{fig('r_musical.jpg', 220, 300, 'r')}
 </div>
 ''', 'Dirección elegida'))

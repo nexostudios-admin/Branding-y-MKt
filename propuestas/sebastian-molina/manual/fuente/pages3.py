@@ -63,7 +63,7 @@ P3.append(('lt', f'''
 ''', 'Aplicaciones digitales'))
 
 # 25 INSTAGRAM
-grid_imgs = [('r_musical.jpg', 'r'), None, ('r_ruta.jpg', 'r'), None, ('r_escenario.jpg', 'r'), ('r_radio.jpg', 'r'), ('r_exterior.jpg', 'r'), ('r_tv.jpg', 'r'), None]
+grid_imgs = [('r_musical.jpg', 'r'), None, ('r_ruta.jpg', 'r'), None, ('r_expo.jpg', 'r'), ('r_radio.jpg', 'r'), ('r_exterior.jpg', 'r'), ('r_tv.jpg', 'r'), None]
 typo_tiles = [f'<div style="background:{NE};height:100%;display:flex;align-items:center;justify-content:center">{tilde(30, CH, 3)}</div>',
               f'<div style="background:{BL};height:100%;display:flex;align-items:center;justify-content:center;padding:6px"><p class="pf2 it" style="font-size:12px;color:{NE};text-align:center">Acento propio</p></div>',
               f'<div style="background:{GR};height:100%;display:flex;align-items:center;justify-content:center"><p class="bb" style="font-size:15px;color:{BL}">EP. I</p></div>']
@@ -96,7 +96,7 @@ P3.append(('dk', f'''
 
 # 26 YOUTUBE
 th = lambda inner: f'<div style="width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;background:{NE}">{inner}</div>'
-ls_th = th(f'<img src="img/r_escenario.jpg" alt="" style="position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center 25%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,{NE} 45%,transparent 75%)"></div><div style="position:absolute;left:16px;top:50%;transform:translateY(-50%)"><p class="bb" style="font-size:30px;color:{BL}">DESPERTAR</p><p style="font-size:11px;letter-spacing:.3em;color:{CH}">LIVE SESSION · Nº 01</p></div><span class="tg r" style="left:auto;right:8px">Real</span>')
+ls_th = th(f'<img src="img/r_musical.jpg" alt="" style="position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center 25%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,{NE} 45%,transparent 75%)"></div><div style="position:absolute;left:16px;top:50%;transform:translateY(-50%)"><p class="bb" style="font-size:30px;color:{BL}">DESPERTAR</p><p style="font-size:11px;letter-spacing:.3em;color:{CH}">LIVE SESSION · Nº 01</p></div><span class="tg r" style="left:auto;right:8px">Real</span>')
 dv_th = th(f'<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">{DIVAN(150, CH, 2.4)}</div><div style="position:absolute;left:16px;bottom:14px"><p class="pf2 it" style="font-size:22px;color:{BL}">El comienzo</p><p style="font-size:11px;letter-spacing:.25em;color:{CH}">EL DIVÁN · EP. I</p></div>')
 vc_th = th(f'<div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between"><div style="height:14%;background:#000"></div><div style="text-align:center"><p class="pf2" style="font-size:24px;color:{BL}">Título de la canción</p><p style="font-size:11px;letter-spacing:.3em;color:{CH}">VIDEOCLIP OFICIAL</p></div><div style="height:14%;background:#000"></div></div>')
 P3.append(('lt', f'''
@@ -136,7 +136,7 @@ P3.append(('dk', f'''
 <p><b style="color:{BL}">Títulos:</b> canción en Bebas, número de sesión en Montserrat espaciada. Cada episodio tiene número; nunca fecha.</p></div>
 </div>
 <h2 style="margin-top:26px">Portadas de episodio</h2>
-<div class="g3">{ls_cover('01','DESPERTAR','r_musical.jpg','r')}{ls_cover('02','TÍTULO','c_foto2.jpg','c')}{ls_cover('03','TÍTULO','r_escenario.jpg','r')}</div>
+<div class="g3">{ls_cover('01','DESPERTAR','r_musical.jpg','r')}{ls_cover('02','TÍTULO','c_foto2.jpg','c')}{ls_cover('03','TÍTULO','r_radio.jpg','r')}</div>
 <h2 style="margin-top:26px">Placa de canción</h2>
 <div style="height:120px;background:#2b2b2b;position:relative;overflow:hidden"><img src="img/c_foto2.jpg" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.45"><div style="position:absolute;left:24px;bottom:20px;display:flex;gap:16px;align-items:center"><div style="width:2px;height:46px;background:{CH}"></div><div><p class="pf2" style="font-size:22px;color:{BL}">Despertar</p><p style="{MK};color:#CFCDC6">Letra y música: [autor] · Sebastián Molina, voz · [músicos]</p></div></div><span class="tg c" style="left:auto;right:8px">Conceptual</span></div>
 <p class="cap">Los títulos de ejemplo vienen del tablero; los nombres de canciones se completan con el repertorio real.</p>
@@ -233,7 +233,7 @@ P3.append(('lt', f'''
 <div style="border:1px solid #C9C7C0;background:#fff">
 <div style="height:22px;background:#E4E2DC;display:flex;align-items:center;gap:6px;padding:0 10px"><i style="width:8px;height:8px;border-radius:4px;background:#C9C7C0"></i><i style="width:8px;height:8px;border-radius:4px;background:#C9C7C0"></i><span style="{MK};color:#55544F;margin-left:10px">sebastianmolina.com</span></div>
 <div style="height:300px;background:{NE};position:relative;overflow:hidden">
-<img src="img/r_escenario.jpg" alt="" style="position:absolute;right:0;top:0;width:45%;height:100%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,{NE} 50%,transparent 85%)"></div>
+<img src="img/r_musical.jpg" alt="" style="position:absolute;right:0;top:0;width:45%;height:100%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,{NE} 50%,transparent 85%)"></div>
 <div style="position:absolute;left:0;right:0;top:0;height:44px;background:#0A0A0Aee;padding:0 24px;display:flex;justify-content:space-between;align-items:center;z-index:2">{mono(18, BL, CH)}<div class="row" style="gap:14px">{nav}<span style="{MK};color:{CH}">ES / EN</span></div></div>
 <div style="position:absolute;left:28px;top:96px">{logo(26, BL, CH, 2)}<p class="pf2 it" style="font-size:16px;color:{CH};margin-top:14px">Canciones. Historias. Verdad.</p>
 <div class="row" style="gap:10px;margin-top:18px"><div style="{MK};background:{CH};color:{NE};padding:8px 16px;font-weight:600">Escuchar</div><div style="{MK};border:1px solid {BL};color:{BL};padding:8px 16px">Contratar</div></div></div>
@@ -273,7 +273,7 @@ tee = f'''<svg width="190" height="200" viewBox="0 0 190 200" aria-label="Remera
 tote = f'<div style="width:150px;height:170px;background:{PI};position:relative;margin-top:30px;display:flex;align-items:center;justify-content:center"><div style="position:absolute;top:-30px;left:40px;width:70px;height:40px;border:5px solid {PI};border-bottom:none;border-radius:30px 30px 0 0"></div><p class="pf2 it" style="font-size:17px;color:{NE};text-align:center;padding:10px">Hay caminos que se encuentran.</p></div>'
 cred = f'<div style="display:flex;flex-direction:column;align-items:center"><div style="width:10px;height:40px;background:{CH}"></div><div style="width:130px;height:190px;background:{NE};padding:14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #333">{mono(28, BL, CH)}<div><p class="bb" style="font-size:28px;color:{BL}">BACKSTAGE</p><p style="{MK};color:{CH}">[Ciudad · fecha]</p></div></div></div>'
 cred2 = f'<div style="display:flex;flex-direction:column;align-items:center"><div style="width:10px;height:40px;background:{GR}"></div><div style="width:130px;height:190px;background:{BL};padding:14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #C9C7C0">{mono(28, NE, CH)}<div><p class="bb" style="font-size:28px;color:{NE}">PRENSA</p><p style="{MK};color:#55544F">[Nombre · medio]</p></div></div></div>'
-poster = f'<div style="width:230px;height:330px;background:{NE};position:relative;overflow:hidden"><img src="img/r_escenario.jpg" alt="" style="position:absolute;top:0;width:100%;height:60%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(transparent 35%,{NE} 62%)"></div><div style="position:absolute;left:14px;right:14px;bottom:16px">{logo(12, BL, CH, 2)}<p class="pf2 it" style="font-size:13px;color:{CH};margin-top:6px">En concierto</p><p class="bb" style="font-size:20px;color:{BL};margin-top:6px">[CIUDAD] · [FECHA]</p><p style="{MK};color:#CFCDC6">[Sala] · Entradas: [enlace]</p></div><span class="tg r" style="top:8px;bottom:auto;font-size:10px">Real</span></div>'
+poster = f'<div style="width:230px;height:330px;background:{NE};position:relative;overflow:hidden"><img src="img/r_musical.jpg" alt="" style="position:absolute;top:0;width:100%;height:60%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(transparent 35%,{NE} 62%)"></div><div style="position:absolute;left:14px;right:14px;bottom:16px">{logo(12, BL, CH, 2)}<p class="pf2 it" style="font-size:13px;color:{CH};margin-top:6px">En concierto</p><p class="bb" style="font-size:20px;color:{BL};margin-top:6px">[CIUDAD] · [FECHA]</p><p style="{MK};color:#CFCDC6">[Sala] · Entradas: [enlace]</p></div><span class="tg r" style="top:8px;bottom:auto;font-size:10px">Real</span></div>'
 stage = f'<div style="height:150px;background:#000;position:relative;overflow:hidden"><div style="position:absolute;left:12%;right:12%;top:14px;height:84px;background:{NE};border:2px solid #333;display:flex;align-items:center;justify-content:center;gap:16px">{tilde(30, CH, 3)}{logo(10, BL, CH, 1)}</div><div style="position:absolute;left:0;right:0;bottom:0;height:34px;background:#1a1a1a"></div><div style="position:absolute;left:48%;bottom:30px;width:10px;height:36px;background:#555"></div></div>'
 P3.append(('lt', f'''
 {hd('20', 'Aplicaciones comerciales · show y merch')}
@@ -320,6 +320,8 @@ P3.append(('dk', f'''
 <img src="img/firma_simple.jpg" alt="Firma Seba Molina" style="width:300px;height:92px;object-fit:contain">
 <p class="pf2 it" style="font-size:20px;color:{CH}">Canciones. Historias. Verdad.</p>
 </div>
-<div style="position:absolute;left:64px;right:64px;bottom:48px;display:flex;justify-content:space-between;font-size:13px;color:#8E8D89">
-<span>Manual de identidad · versión 1.0</span><span>Nexo Studios · nexostudios.com.ar</span></div>
+<div style="position:absolute;left:64px;right:64px;bottom:48px;display:flex;flex-direction:column;align-items:center;gap:10px;font-size:13px;color:#8E8D89;text-align:center">
+<p style="color:#C9C7C0">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok</p>
+<span style="display:inline-block;border:1px solid #C8A97E;color:#C8A97E;padding:3px 9px;font-size:10px;letter-spacing:.22em;font-weight:600">NEXO PRODUCE</span>
+<p style="font-size:11px">Manual de identidad · versión 1.0 · Diciembre 2026</p></div>
 ''', 'Contraportada'))

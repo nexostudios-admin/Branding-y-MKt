@@ -89,7 +89,7 @@ def tile(lbl, inner, bg=None, color=None, extra=''):
 hor = f'<div class="row" style="gap:10px">{mono(26, NE, CH)}<div style="width:1px;height:26px;background:#999"></div>{logo(10, NE, CH, 1)}</div>'
 ver = f'<div class="col" style="align-items:center;gap:10px;margin-top:14px">{mono(30, NE, CH)}{logo(12, NE, CH, 2, "center")}</div>'
 sec = f'<div class="col" style="align-items:center;gap:8px;margin-top:10px">{logo(11, NE, CH, 1)}<p class="pf2 it" style="font-size:14px;color:{CHD}">Canciones. Historias. Verdad.</p></div>'
-foto = f'<img src="img/r_escenario.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(#000b,transparent 25%,transparent 45%,#000d)"></div><div style="position:relative;margin-top:90px">{logo(14, BL, CH, 2, "center")}</div><span class="tg r" style="z-index:3">Real</span>'
+foto = f'<img src="img/r_musical.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%"><div style="position:absolute;inset:0;background:linear-gradient(#000b,transparent 25%,transparent 45%,#000d)"></div><div style="position:relative;margin-top:90px">{logo(14, BL, CH, 2, "center")}</div><span class="tg r" style="z-index:3">Real</span>'
 P2.append(('lt', f'''
 {hd('05', 'Sistema de versiones')}
 <h1>Diez versiones, una sola familia</h1>
@@ -208,7 +208,7 @@ P2.append(('dk', f'''
 <div><h3>Gesto</h3><p>Momentos entre gestos: antes de cantar, después del aplauso, escuchando.</p></div>
 </div>
 <div class="col" style="gap:14px">
-{fig('r_escenario.jpg', '100%', 330, 'r')}
+{fig('r_musical.jpg', '100%', 330, 'r', None, 'center 15%')}
 <div class="box"><h3>Identidad física: innegociable</h3>
 <p><b style="color:{BL}">Se permite:</b> corrección de color y exposición, quitar polvo y marcas temporales.</p>
 <p><b style="color:{BL}">No se permite:</b> cambiar la forma del rostro, rejuvenecer, alisar la piel, modificar ojos, cuerpo o cabello, ni usar IA generativa sobre su cara. Las imágenes conceptuales de los tableros son guías de estilo: no se publican como fotos de Sebastián.</p></div>

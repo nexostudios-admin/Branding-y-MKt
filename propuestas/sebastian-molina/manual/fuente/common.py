@@ -58,6 +58,7 @@ ul{margin:0;padding-left:18px}li+li{margin-top:4px}
 .mn{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1;letter-spacing:-.06em;white-space:nowrap}
 .mn .acc i{left:.3em;top:.1em;width:.42em;height:.045em}
 .ph{position:relative;overflow:hidden;background:#222}
+img{object-position:50% 22%}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tg{position:absolute;left:8px;bottom:8px;font-size:13px;line-height:1.2;padding:3px 7px;font-weight:600;letter-spacing:.02em}
 .tg.r{background:var(--bl);color:var(--ne)}
@@ -100,7 +101,7 @@ def tilde(w=60, color=CH, thick=None):
             f'<line x1="8" y1="52" x2="92" y2="8" stroke="{color}" stroke-width="{t*100/w:.1f}" stroke-linecap="butt"/></svg>')
 
 
-def fig(src, w, h, kind='r', label=None, pos='center'):
+def fig(src, w, h, kind='r', label=None, pos='center 22%'):
     lab = label or ('Fotografía real · Instagram' if kind == 'r' else 'Imagen conceptual · tablero')
     tag = '' if kind is None else f'<span class="tg {kind}">{lab}</span>'
     W = f'{w}px' if isinstance(w, int) else w
