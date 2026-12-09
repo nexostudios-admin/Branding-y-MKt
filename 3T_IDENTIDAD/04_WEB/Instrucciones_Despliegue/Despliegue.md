@@ -44,7 +44,7 @@ PORT=3000 npm start      # detrás de Nginx/Apache con HTTPS (Let's Encrypt)
 
 ## 6. Después de publicar
 
-- Verificar en el celular: menú, formulario (enviar una consulta real de prueba), WhatsApp, mapa.
+- Verificar en el celular: menú, formulario (enviar una consulta real de prueba), WhatsApp y llamada al teléfono del secretario.
 - Alta en Google Search Console y envío de `/sitemap.xml`.
-- Crear o reclamar el perfil de Google Business con la dirección de la sede.
+- Crear o reclamar el perfil de Google Business como negocio con zona de servicio (La Matanza), sin mostrar la dirección.
 - Probar la vista previa al compartir el enlace (Open Graph) en WhatsApp.

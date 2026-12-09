@@ -39,13 +39,6 @@ const jsonLd = {
   slogan: site.claim,
   url: site.url,
   logo: `${site.url}/brand/Isotipo.svg`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Gavilán 5125",
-    addressLocality: "San Justo",
-    addressRegion: "Provincia de Buenos Aires",
-    addressCountry: "AR",
-  },
   areaServed: "La Matanza, Provincia de Buenos Aires",
   ...(site.contacto.email ? { email: site.contacto.email } : {}),
   ...(site.contacto.telefono ? { telephone: site.contacto.telefono } : {}),

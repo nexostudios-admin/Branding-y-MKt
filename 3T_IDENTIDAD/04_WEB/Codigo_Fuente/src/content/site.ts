@@ -4,6 +4,8 @@
  * - `legal`: datos documentados provistos por la cooperativa (verificar contra el acta).
  * - `contacto`: se toma de variables de entorno. Si una variable está vacía,
  *   ese canal NO se muestra en el sitio. No inventar teléfonos ni correos.
+ * - El teléfono y el WhatsApp del secretario están cargados por defecto; una variable
+ *   de entorno los reemplaza. La dirección de la sede NO se publica en el sitio.
  */
 
 const env = (v: string | undefined) => (v && v.trim() !== "" ? v.trim() : null);
@@ -22,14 +24,18 @@ export const site = {
     actaInscripcion: "53290",
     resolucion: "RESFC-2023-232-APN-DI#INAES",
     constitucion: "28 de octubre de 2022",
-    domicilio: "Gavilán 5125, San Justo, La Matanza, Provincia de Buenos Aires, Argentina",
-    domicilioCorto: "Gavilán 5125, San Justo, La Matanza",
+  },
+
+  /** Persona de contacto institucional. */
+  responsable: {
+    nombre: "Juan Pablo Cucci",
+    cargo: "Secretario de la cooperativa",
   },
 
   contacto: {
-    whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER),
+    whatsapp: env(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER) ?? "5491163811773",
     email: env(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
-    telefono: env(process.env.NEXT_PUBLIC_PHONE),
+    telefono: env(process.env.NEXT_PUBLIC_PHONE) ?? "+54 9 11 6381-1773",
     horario: env(process.env.NEXT_PUBLIC_HORARIO),
   },
 
@@ -37,10 +43,6 @@ export const site = {
     instagram: env(process.env.NEXT_PUBLIC_INSTAGRAM_URL),
     facebook: env(process.env.NEXT_PUBLIC_FACEBOOK_URL),
     linkedin: env(process.env.NEXT_PUBLIC_LINKEDIN_URL),
-  },
-
-  mapa: {
-    consulta: "Gavilán 5125, San Justo, Buenos Aires, Argentina",
   },
 
   /**

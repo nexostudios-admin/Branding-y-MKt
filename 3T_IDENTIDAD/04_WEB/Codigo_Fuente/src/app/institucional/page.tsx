@@ -5,7 +5,7 @@ import { CtaBand, Kicker, PageHero } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Información institucional",
-  description: "Datos legales de la Cooperativa de Trabajo 3T de Limpieza y Reciclado Limitada: matrícula INAES, acta de inscripción, resolución y domicilio legal.",
+  description: "Datos legales de la Cooperativa de Trabajo 3T de Limpieza y Reciclado Limitada: matrícula INAES, acta de inscripción y resolución.",
   alternates: { canonical: "/institucional" },
 };
 
@@ -17,7 +17,6 @@ export default function Institucional() {
     ["Acta de inscripción", legal.actaInscripcion],
     ["Resolución", legal.resolucion],
     ["Fecha de constitución", legal.constitucion],
-    ["Domicilio legal", legal.domicilio],
     ["Forma jurídica", "Cooperativa de trabajo"],
     ["Organismo de registro", "Instituto Nacional de Asociativismo y Economía Social (INAES)"],
   ];

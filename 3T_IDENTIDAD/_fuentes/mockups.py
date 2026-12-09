@@ -143,8 +143,8 @@ def placa_sede():
     b += t(118, 62, 10, "COOPERATIVA DE TRABAJO", B, 700, ls=1.2)
     b += t(118, 76, 7.4, "3T DE LIMPIEZA Y RECICLADO LIMITADA", PI, 600, ls=.8)
     b += f'<line x1="44" y1="120" x2="258" y2="120" stroke="{B}" stroke-opacity=".2"/>'
-    b += t(44, 142, 9, "Gavilán 5125 · San Justo", B, 500, fam="Inter")
-    b += t(44, 158, 9, "La Matanza · Provincia de Buenos Aires", B, 500, fam="Inter")
+    b += t(44, 142, 9, "Contacto: Juan Pablo Cucci", B, 500, fam="Inter")
+    b += t(44, 158, 9, "+54 9 11 6381-1773", B, 500, fam="Inter")
     b += t(44, 176, 7.6, "MATRÍCULA INAES N.º 66345", O, 700, ls=1)
     return wrap("0 0 300 205", b)
 
@@ -171,8 +171,8 @@ def hoja():
         if w:
             b += f'<rect x="24" y="{70 + i*10}" width="{w}" height="3" rx="1.5" fill="#D9D7CF"/>'
     b += f'<rect x="10" y="262" width="200" height="25" fill="{V}"/><rect x="10" y="262" width="34" height="2.5" fill="{O}"/>'
-    b += t(24, 276, 4.6, "Gavilán 5125 · San Justo · La Matanza · Buenos Aires", B, 500, fam="Inter")
-    b += t(24, 282, 4.2, "Matrícula INAES 66345 · [teléfono] · [correo]", PI, 500, fam="Inter")
+    b += t(24, 276, 4.6, "Juan Pablo Cucci · Secretario · +54 9 11 6381-1773", B, 500, fam="Inter")
+    b += t(24, 282, 4.2, "Matrícula INAES 66345 · [correo] · [sitio web]", PI, 500, fam="Inter")
     return wrap("0 0 220 306", b)
 
 
@@ -187,9 +187,9 @@ def tarjeta_frente():
 def tarjeta_dorso():
     b = f'<rect x="4" y="4" width="170" height="110" rx="3" fill="#fff" stroke="#DDDBD3"/>'
     b += f'<rect x="4" y="4" width="5" height="110" fill="{O}"/>'
-    b += t(22, 34, 10, "Nombre Apellido", V, 700)
-    b += t(22, 46, 6, "CARGO / ÁREA", PI, 600, ls=1)
-    for i, s in enumerate(["[teléfono]", "[correo electrónico]", "Gavilán 5125, San Justo", "[sitio web]"]):
+    b += t(22, 34, 10, "Juan Pablo Cucci", V, 700)
+    b += t(22, 46, 6, "SECRETARIO", PI, 600, ls=1)
+    for i, s in enumerate(["+54 9 11 6381-1773", "[correo electrónico]", "Matrícula INAES 66345", "[sitio web]"]):
         b += t(22, 70 + i * 10, 6, s, G, 500, fam="Inter")
     b += img("Isotipo", 132, 64, 34)
     return wrap("0 0 178 118", b)
@@ -210,7 +210,7 @@ def carpeta():
 def sobre():
     b = f'<rect x="4" y="4" width="252" height="126" fill="#fff" stroke="#DDDBD3"/>'
     b += img("Logo_Horizontal_Sin_Claim", 18, 16, 80)
-    b += t(18, 118, 5, "Gavilán 5125 · San Justo · La Matanza", PI, 500, fam="Inter")
+    b += t(18, 118, 5, "Cooperativa de Trabajo 3T · Matrícula INAES 66345", PI, 500, fam="Inter")
     b += f'<rect x="4" y="124" width="252" height="6" fill="{V}"/><rect x="4" y="124" width="40" height="6" fill="{O}"/>'
     b += f'<rect x="140" y="70" width="96" height="3" fill="#D9D7CF"/><rect x="140" y="80" width="80" height="3" fill="#D9D7CF"/><rect x="140" y="90" width="88" height="3" fill="#D9D7CF"/>'
     return wrap("0 0 260 134", b)

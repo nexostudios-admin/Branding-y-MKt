@@ -8,7 +8,7 @@ La cooperativa todavía no tiene fotografías propias. Este brief guía la prime
 | # | Toma | Uso | Indicaciones |
 |---|---|---|---|
 | 1 | Foto grupal de asociadas y asociados | Inicio, Nosotros | Con indumentaria institucional, frente a la sede o en obra. Horizontal. |
-| 2 | Fachada de la sede (Gavilán 5125) | Nosotros, Contacto | Luz de mañana, encuadre frontal. |
+| 2 | Fachada de la sede (uso interno; la dirección no se publica) | Archivo | Luz de mañana, encuadre frontal. |
 | 3 | Trabajo en vía pública | Infraestructura | Bacheo o señalización con vallado y EPP visibles. |
 | 4 | Espacio verde intervenido | Espacios Verdes | Antes y después desde el mismo punto. |
 | 5 | Oficios: albañilería, pintura, electricidad | Construcción | Plano medio y detalle de manos y herramientas. |

@@ -140,7 +140,7 @@ page(f'''
       <tr><td>Acta de inscripción</td><td>53290</td></tr>
       <tr><td>Resolución</td><td>RESFC-2023-232-APN-DI#INAES</td></tr>
       <tr><td>Constitución</td><td>28 de octubre de 2022</td></tr>
-      <tr><td>Domicilio legal</td><td>Gavilán 5125, San Justo, La Matanza, Provincia de Buenos Aires, Argentina</td></tr>
+      <tr><td>Contacto institucional</td><td>Juan Pablo Cucci, secretario · +54 9 11 6381-1773</td></tr>
       <tr><td>Forma jurídica</td><td>Cooperativa de trabajo (trabajo asociado)</td></tr>
     </table>
     <p class="note" style="margin-top:4mm">Datos transcriptos de la información provista. El acta constitutiva no fue adjuntada a este trabajo: verificar cada dato contra la documentación original antes de su publicación.</p>
@@ -523,11 +523,11 @@ page(f'''
 <div class="grid g12" style="gap:8mm;margin-top:3mm;align-items:start">
   <div class="small"><p>Texto en Arial o Inter, 10–11 px. Logo horizontal sin claim en PNG de 360 px de ancho (se muestra a 180 px). Sin frases motivacionales ni imágenes adicionales.</p></div>
   <div style="background:#fff;border:.3mm solid var(--arena);padding:7mm;font-family:Arial,sans-serif">
-    <div style="font:700 11pt Arial;color:var(--verde)">Nombre Apellido</div>
-    <div style="font:9pt Arial;color:#5E6866;margin-top:.8mm">Cargo · Cooperativa de Trabajo 3T</div>
+    <div style="font:700 11pt Arial;color:var(--verde)">Juan Pablo Cucci</div>
+    <div style="font:9pt Arial;color:#5E6866;margin-top:.8mm">Secretario · Cooperativa de Trabajo 3T</div>
     <div style="height:.6mm;width:14mm;background:var(--ocre);margin:3.5mm 0"></div>
     <div style="display:flex;gap:6mm;align-items:center">{logo("Logo_Horizontal_Sin_Claim", "width:42mm")}
-      <div style="font:8.5pt/1.6 Arial;color:var(--grafito)">[teléfono] · [correo]<br>Gavilán 5125, San Justo, La Matanza<br>[sitio web]</div></div>
+      <div style="font:8.5pt/1.6 Arial;color:var(--grafito)">+54 9 11 6381-1773<br>[correo]<br>[sitio web]</div></div>
   </div>
 </div>''', "06 · Identidad aplicada")
 
@@ -635,15 +635,15 @@ page(f'''
   <p class="small muted" style="margin-top:3mm">Cada cambio se registra con número de versión y fecha en la portada.</p></div>
 </div>
 <div style="background:var(--verde);color:var(--blanco);padding:8mm;margin-top:8mm;display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:center">
-  <div><h3>Responsable de la marca</h3><p class="small" style="color:#D9DCD7">Designar una persona o comisión que apruebe las piezas antes de producirlas y custodie los archivos maestros.<br>Contacto: [nombre] · [correo]</p></div>
+  <div><h3>Responsable de la marca</h3><p class="small" style="color:#D9DCD7">Designar una persona o comisión que apruebe las piezas antes de producirlas y custodie los archivos maestros.<br>Contacto: Juan Pablo Cucci, secretario · +54 9 11 6381-1773</p></div>
   {logo("Isotipo_Negativo", "width:26mm")}
 </div>''', "10 · Cierre", chap_id="c10")
 
 pend = [("Aprobación del logotipo vectorial", "Validar la reconstrucción frente al diseño original aprobado."),
-        ("Acta constitutiva", "Verificar matrícula, acta, resolución y domicilio contra el documento original."),
+        ("Acta constitutiva", "Verificar matrícula, acta y resolución contra el documento original."),
         ("Alcance de servicios", "Confirmar qué prestaciones están operativas, en especial limpieza, producción y reciclado."),
         ("Misión, visión y valores", "Aprobar o ajustar las redacciones propuestas."),
-        ("Datos de contacto", "Teléfono, WhatsApp, correo, horarios y redes oficiales."),
+        ("Datos de contacto", "Correo, horarios y redes oficiales. Confirmar que el teléfono del secretario recibe WhatsApp."),
         ("Fotografías propias", "Producir un banco de imágenes con autorización de las personas."),
         ("Proyectos realizados", "Documentar obras con nombre, lugar, fecha y permiso del comitente."),
         ("Impresión", "Pruebas de color y equivalencias Pantone con el proveedor.")]
@@ -665,7 +665,7 @@ page(f'''
   <div class="cover" style="position:absolute;inset:0"><div class="diag"></div><div class="diag2"></div></div>
   <div style="position:absolute;left:24mm;top:50%;transform:translateY(-60%)">{logo("Logo_Vertical_Negativo", "width:92mm")}</div>
   <div style="position:absolute;left:24mm;bottom:24mm;color:var(--piedra);font:500 7.6pt/1.7 Inter">
-    Cooperativa de Trabajo 3T de Limpieza y Reciclado Limitada<br>Gavilán 5125, San Justo, La Matanza, Provincia de Buenos Aires<br>Matrícula INAES N.º 66345<br><br>
+    Cooperativa de Trabajo 3T de Limpieza y Reciclado Limitada<br>Matrícula INAES N.º 66345<br>Contacto: Juan Pablo Cucci, secretario · +54 9 11 6381-1773<br><br>
     <span style="font:600 6.8pt Montserrat;letter-spacing:.14em;text-transform:uppercase">Manual de Marca · {VERSION}</span></div>
 </div>''', run=False, cls="dark")
 

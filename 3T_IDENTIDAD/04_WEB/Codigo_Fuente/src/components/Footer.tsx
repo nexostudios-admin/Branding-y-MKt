@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone, Clock } from "lucide-react";
+import { Mail, Phone, Clock, UserRound } from "lucide-react";
 import { nav, site } from "@/content/site";
 import { servicios } from "@/content/servicios";
 
 export function Footer() {
-  const { contacto, redes, legal } = site;
+  const { contacto, redes, legal, responsable } = site;
   const redesActivas = Object.entries(redes).filter(([, url]) => url) as [string, string][];
   return (
     <footer className="relative overflow-hidden bg-verde text-[#d9dcd7]">
@@ -39,7 +39,7 @@ export function Footer() {
         <div>
           <h2 className="font-display text-[13px] font-bold uppercase tracking-[0.16em] text-ocre">Contacto</h2>
           <ul className="mt-5 space-y-3 text-[15px]">
-            <li className="flex gap-3"><MapPin aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-ocre" />{legal.domicilioCorto}, Provincia de Buenos Aires</li>
+            <li className="flex gap-3"><UserRound aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-ocre" /><span>{responsable.nombre}<span className="block text-[13.5px] text-piedra">{responsable.cargo}</span></span></li>
             {contacto.telefono && <li className="flex gap-3"><Phone aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-ocre" /><a className="hover:text-blanco" href={`tel:${contacto.telefono.replace(/[^\d+]/g, "")}`}>{contacto.telefono}</a></li>}
             {contacto.email && <li className="flex gap-3"><Mail aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-ocre" /><a className="break-all hover:text-blanco" href={`mailto:${contacto.email}`}>{contacto.email}</a></li>}
             {contacto.horario && <li className="flex gap-3"><Clock aria-hidden className="mt-0.5 h-5 w-5 shrink-0 text-ocre" />{contacto.horario}</li>}

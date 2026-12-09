@@ -44,10 +44,10 @@ Versión 1.0 · Diciembre 2026
 ## Pendientes de validación (antes de imprimir o publicar)
 
 1. **Aprobar el logotipo vectorial** (02_LOGOTIPOS) frente al diseño original.
-2. **Verificar datos legales** contra el acta: matrícula 66345, acta 53290, resolución RESFC-2023-232-APN-DI#INAES, constitución 28/10/2022, Gavilán 5125.
+2. **Verificar datos legales** contra el acta: matrícula 66345, acta 53290, resolución RESFC-2023-232-APN-DI#INAES, constitución 28/10/2022.
 3. **Confirmar el alcance operativo** de cada servicio, especialmente limpieza, producción y reciclado (`04_WEB/Codigo_Fuente/src/content/servicios.ts`).
 4. **Aprobar propósito, misión, visión y valores** (son propuestas; se usan en el manual y en la página *Nosotros*).
-5. **Datos de contacto**: WhatsApp, correo, teléfono, horarios, redes.
+5. **Datos de contacto**: correo, horarios y redes. El contacto publicado es Juan Pablo Cucci (secretario), +54 9 11 6381-1773; confirmar que ese número recibe WhatsApp. La dirección de la sede no se publica.
 6. **Fotografías propias** y **proyectos documentados** con permiso del comitente.
 7. **Dominio** y cuenta de **Resend** para el envío del formulario.
 8. **Pruebas de color** con la imprenta (los CMYK son aproximados).
