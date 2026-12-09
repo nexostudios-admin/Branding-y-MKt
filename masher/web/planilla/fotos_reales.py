@@ -5,7 +5,9 @@
      "<nombre del producto como está en la planilla>": {"slug": "<nombre-corto>", "fotos": [["archivo.jpg", [x0, y0, x1, y1], giro], ...]}
    El recorte [x0, y0, x1, y1] y el giro (grados, antihorario) son opcionales (en píxeles de la foto original) y sirve para sacar mesa o fondo de más.
 3. python3 planilla/fotos_reales.py  → genera las imágenes y actualiza fotos_oficiales.json.
-   La próxima publicación de la web ya muestra las fotos nuevas (reemplazan a la placa).
+   La próxima publicación de la web ya muestra las fotos nuevas:
+   - producto con placa: las fotos reales la reemplazan;
+   - producto que ya tiene foto (oficial): poner "agregar_a": ["<nombre exacto del producto>"] y se suman como fotos extra.
 
 Diseño: la foto va en una tarjeta con borde blanco y sombra sobre el fondo gris de marca (ráfaga del logo),
 con el logo de Masherr abajo a la izquierda y la franja azul, igual que el resto del catálogo.
