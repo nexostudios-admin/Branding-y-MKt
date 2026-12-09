@@ -2,8 +2,8 @@
 
 1. Guardar las fotos originales en planilla/fotos_reales/ (JPG del celular, tal cual).
 2. Agregar el producto en fotos_reales.json:
-     "<nombre del producto como está en la planilla>": {"slug": "<nombre-corto>", "fotos": [["archivo.jpg", [x0, y0, x1, y1]], ...]}
-   El recorte [x0, y0, x1, y1] es opcional (en píxeles de la foto original) y sirve para sacar mesa o fondo de más.
+     "<nombre del producto como está en la planilla>": {"slug": "<nombre-corto>", "fotos": [["archivo.jpg", [x0, y0, x1, y1], giro], ...]}
+   El recorte [x0, y0, x1, y1] y el giro (grados, antihorario) son opcionales (en píxeles de la foto original) y sirve para sacar mesa o fondo de más.
 3. python3 planilla/fotos_reales.py  → genera las imágenes y actualiza fotos_oficiales.json.
    La próxima publicación de la web ya muestra las fotos nuevas (reemplazan a la placa).
 
@@ -54,7 +54,7 @@ def main():
     for nombre, d in cfg.items():
         bases = []
         for i, item in enumerate(d['fotos']):
-            archivo, caja = (item if isinstance(item, list) else (item, None))
+            archivo, caja, giro = (list(item) + [None, 0])[:3] if isinstance(item, list) else (item, None, 0)
             foto = ImageOps.exif_transpose(Image.open(AQUI / 'fotos_reales' / archivo)).convert('RGB')
             if caja:
                 x0, y0, x1, y1 = caja
@@ -63,6 +63,7 @@ def main():
                 if falta > 0:
                     y0 = max(0, y0 - falta // 2); y1 = min(foto.height, y0 + round((x1 - x0) / 1.34)); y0 = max(0, y1 - round((x1 - x0) / 1.34))
                 foto = foto.crop((x0, y0, x1, y1))
+            if giro: foto = foto.rotate(giro, expand=True)  # grados, antihorario
             base = f"real-{d['slug']}-{i}"
             # original recortado (para el og y por si se rehace el marco) y versión con marca ya lista
             orig = SITIO / 'img/productos' / base
