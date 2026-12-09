@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>3T · Servicios (Vertical)</title><style>
+@font-face { font-family: "Montserrat"; src: url("../../03_RECURSOS/Tipografias/Montserrat[wght].ttf"); font-weight: 100 900; }
+@font-face { font-family: "Inter"; src: url("../../03_RECURSOS/Tipografias/Inter[opsz,wght].ttf"); font-weight: 100 900; }
+:root { --verde:#172B27; --vm:#2A4640; --ocre:#D6A642; --grafito:#30383A; --blanco:#F2F1EB; --piedra:#8B9391; --arena:#E3E0D5; --suave:#4F5957; }
+@page { size: 1080px 1920px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Inter, sans-serif; color: var(--grafito); background: #666; }
+.page { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--blanco); padding: 120px 90px 130px;
+  page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+.dark { background: var(--verde); color: var(--blanco); }
+.gr { background: var(--grafito); color: var(--blanco); }
+
+/* tipografía (grande) */
+.kicker { font: 700 32px Montserrat; letter-spacing: .2em; text-transform: uppercase; color: #7A5A12; display: flex; align-items: center; gap: 22px; }
+.kicker::before { content: ""; width: 64px; height: 9px; background: var(--ocre); }
+.dark .kicker, .gr .kicker, .band .kicker { color: var(--ocre); }
+h1 { font: 800 104px/1.0 Montserrat; text-transform: uppercase; color: var(--verde); letter-spacing: -.01em; margin-top: 34px; }
+h1 em, h2 em { font-style: normal; color: var(--ocre); }
+.dark h1, .gr h1, .band h1 { color: var(--blanco); }
+h2 { font: 800 56px/1.1 Montserrat; color: var(--verde); text-transform: uppercase; }
+.dark h2, .gr h2 { color: var(--blanco); }
+h3 { font: 800 38px/1.15 Montserrat; color: var(--verde); text-transform: uppercase; letter-spacing: .02em; }
+.dark h3, .gr h3 { color: var(--ocre); }
+.lead { font: 400 46px/1.38 Inter; margin-top: 36px; color: var(--grafito); }
+.dark .lead, .gr .lead, .band .lead { color: #DCDFDA; }
+p, li { font-size: 42px; line-height: 1.4; }
+.note { font-size: 32px; line-height: 1.4; color: var(--suave); }
+.dark .note, .gr .note { color: #B9BFBC; }
+ul.b { list-style: none; display: grid; gap: 22px; margin-top: 26px; }
+ul.b li { padding-left: 50px; position: relative; }
+ul.b li::before { content: ""; position: absolute; left: 0; top: 17px; width: 22px; height: 22px; background: var(--ocre); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+
+/* piezas */
+.run { position: absolute; left: 0; right: 0; bottom: 0; height: 84px; padding: 0 90px; display: flex; justify-content: space-between; align-items: center;
+  font: 700 26px Montserrat; letter-spacing: .16em; text-transform: uppercase; color: var(--piedra); border-top: 2px solid rgba(139,147,145,.25); z-index: 5; }
+.run b { color: var(--verde); } .dark .run b, .gr .run b, .svc .run b { color: var(--ocre); }
+.run .n { font: 800 32px Montserrat; color: var(--verde); letter-spacing: 0; }
+.dark .run .n, .gr .run .n { color: var(--ocre); }
+.h .run { padding: 0 120px; }
+.diag { position: absolute; top: -10%; bottom: -10%; width: 34px; background: var(--ocre); transform: skewX(-30deg); }
+.plane { position: absolute; top: 0; bottom: 0; right: -20%; width: 60%; background: var(--vm); opacity: .55; transform: skewX(-30deg); }
+.hex { position: absolute; inset: 0; opacity: .5; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='104' height='180'%3E%3Cpath d='M52 0l52 30v60L52 120 0 90V30zM52 120v60' fill='none' stroke='%23D6A642' stroke-opacity='.18' stroke-width='2.4'/%3E%3C/svg%3E"); }
+.rel { position: relative; z-index: 2; }
+.card { background: #fff; border: 2px solid var(--arena); padding: 46px; }
+.card.v { background: var(--verde); color: var(--blanco); border: 0; }
+.card.v h3 { color: var(--ocre); }
+.card.o { border-top: 12px solid var(--ocre); }
+.card.g { border-top: 12px solid var(--verde); }
+.grid { display: grid; gap: 34px; }
+.split { display: grid; gap: 40px; }
+.h .split { grid-template-columns: 1fr 1fr; gap: 56px; }
+.v .split { grid-template-columns: 1fr; }
+.num { font: 800 230px/0.8 Montserrat; color: var(--ocre); }
+.tagv { display: inline-flex; align-items: center; gap: 14px; background: #F3E6C4; color: #6E5010; font: 700 30px Montserrat; letter-spacing: .08em; text-transform: uppercase; padding: 14px 24px; }
+.cta { background: var(--verde); color: var(--blanco); padding: 44px 50px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+.cta .t { font: 800 40px/1.15 Montserrat; text-transform: uppercase; }
+.cta .tel { font: 800 52px Montserrat; color: var(--ocre); white-space: nowrap; }
+.v .cta { flex-direction: column; align-items: flex-start; }
+.spacer { flex: 1; }
+
+/* páginas de servicio */
+.svc { padding: 0; }
+.svc .band { background: var(--verde); color: var(--blanco); position: relative; overflow: hidden; }
+.svc.alt .band { background: var(--grafito); }
+.v .svc .band { padding: 120px 90px 80px; min-height: 1000px; display: flex; flex-direction: column; justify-content: flex-end; }
+.h .svc { flex-direction: row; }
+.h .svc .band { width: 46%; height: 100%; padding: 100px 80px 140px 120px; display: flex; flex-direction: column; justify-content: flex-end; }
+.svc .body { padding: 70px 90px 140px; flex: 1; display: flex; flex-direction: column; gap: 44px; }
+.h .svc .body { padding: 100px 120px 140px 80px; justify-content: center; }
+.svc .band .num { position: absolute; top: 90px; right: 80px; }
+.icons { display: grid; gap: 26px; }
+.v .icons { grid-template-columns: repeat(2, 1fr); }
+.h .icons { grid-template-columns: repeat(2, 1fr); }
+.icon { display: flex; align-items: center; gap: 26px; background: #fff; border: 2px solid var(--arena); padding: 26px 30px; }
+.icon img { width: 76px; height: 76px; flex: none; }
+.icon span { font: 700 34px/1.15 Montserrat; color: var(--verde); }
+
+/* listas de pasos */
+.steps { display: grid; gap: 0; }
+.step { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 34px 0; border-bottom: 2px solid var(--arena); }
+.step .k { font: 800 74px/1 Montserrat; color: var(--ocre); }
+.step b { font: 800 40px Montserrat; text-transform: uppercase; color: var(--verde); }
+.step p { font-size: 38px; margin-top: 8px; }
+.h .steps { grid-template-columns: repeat(5, 1fr); gap: 30px; }
+.h p, .h li { font-size: 40px; }
+.h .card { padding: 34px 40px; }
+.h ul.b { gap: 14px; margin-top: 18px; }
+.h ul.b li::before { top: 15px; }
+.h .cta { padding: 26px 44px; }
+.h .cta .t { font-size: 36px; }
+.card.m { padding: 34px 40px; } .card.m p { font-size: 36px; }
+.h .split.pub { grid-template-columns: 1fr 1.3fr; }
+.h .card.m { padding: 22px 36px; } .h .card.m p { font-size: 34px; }
+.h .nh { display: none; }
+.h .step b { font-size: 32px; }
+.h .step p { font-size: 34px; }
+.h .step { grid-template-columns: 1fr; border-bottom: 0; border-top: 10px solid var(--ocre); padding: 30px 0 0; }
+</style></head><body class="v"><section class="page dark"><div class="plane"></div><div class="hex"></div>
+<div class="diag" style="right:22%;bottom:52%"></div><div class="diag" style="right:14%;width:16px;opacity:.5;bottom:52%"></div>
+<div style="position:absolute;left:0;top:0;bottom:0;width:22px;background:var(--ocre)"></div>
+<div class="rel"><img src="../../02_LOGOTIPOS/Logo_Horizontal_Negativo.svg" alt="" style="display:block;width:800px"></div>
+<div class="spacer"></div>
+<div class="rel">
+  <div class="kicker">Dossier de servicios</div>
+  <h1 style="font-size:128px;line-height:.95">Servicios<br><em>integrales</em></h1>
+  <p class="lead" style="max-width:880px">Construcción, infraestructura, espacios verdes y capacitación para el sector público y privado.</p>
+  <p class="note" style="margin-top:50px;font:700 28px Montserrat;letter-spacing:.16em;text-transform:uppercase;color:var(--piedra)">Cooperativa de Trabajo · Matrícula INAES 66345</p>
+</div></section><section class="page "><div class="kicker">Quiénes somos</div>
+<h1>Una cooperativa que <em>trabaja</em> el territorio</h1>
+<div class="split" style="margin-top:50px;align-items:start">
+  <div><p class="lead" style="margin-top:0">Brindamos soluciones en construcción, mantenimiento, infraestructura y cuidado de espacios verdes.</p>
+  <p style="margin-top:30px">Somos un proveedor formal, organizado bajo el modelo de trabajo asociado y preparado para trabajar con organismos públicos, empresas e instituciones.</p></div>
+  <div class="grid" style="gap:0;border-top:4px solid var(--verde)"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:30px 0;border-bottom:2px solid var(--arena)"><span style="font:700 30px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)">Matrícula INAES</span><span style="font:800 60px Montserrat;color:var(--verde)">66345</span></div><div style="display:flex;justify-content:space-between;align-items:baseline;padding:30px 0;border-bottom:2px solid var(--arena)"><span style="font:700 30px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)">Constitución</span><span style="font:800 60px Montserrat;color:var(--verde)">2022</span></div><div style="display:flex;justify-content:space-between;align-items:baseline;padding:30px 0;border-bottom:2px solid var(--arena)"><span style="font:700 30px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)">Zona</span><span style="font:800 60px Montserrat;color:var(--verde)">La Matanza</span></div></div>
+</div><div class="run"><span><b>3T</b> · Quiénes somos</span><span class="n">02</span></div></section><section class="page "><div class="kicker">Nuestra marca</div>
+<h1>Trabajo que <em>transforma.</em></h1>
+<div class="spacer"></div>
+<div style="display:grid;grid-template-columns:1fr;gap:0;margin-bottom:60px">
+<div style="background:var(--verde);color:var(--blanco);padding:50px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;"><div style="font:800 120px/1 Montserrat;color:var(--ocre)">T</div><div><div style="font:800 52px Montserrat;text-transform:uppercase">Trabajo</div><div style="font-size:38px;margin-top:10px;opacity:.9">Trabajo asociado y autogestionado.</div></div></div><div style="background:var(--grafito);color:var(--blanco);padding:50px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;"><div style="font:800 120px/1 Montserrat;color:var(--ocre)">T</div><div><div style="font:800 52px Montserrat;text-transform:uppercase">Transformación</div><div style="font-size:38px;margin-top:10px;opacity:.9">Cada obra mejora un espacio concreto.</div></div></div><div style="background:#fff;color:var(--verde);padding:50px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;border:2px solid var(--arena)"><div style="font:800 120px/1 Montserrat;color:var(--ocre)">T</div><div><div style="font:800 52px Montserrat;text-transform:uppercase">Territorio</div><div style="font-size:38px;margin-top:10px;opacity:.9">Desarrollo local donde vivimos.</div></div></div>
+</div><div class="run"><span><b>3T</b> · Nuestra marca</span><span class="n">03</span></div></section><section class="page dark"><div class="hex"></div><div class="rel" style="display:flex;flex-direction:column;height:100%">
+<div class="kicker">Servicios</div>
+<h1>Cinco líneas de <em>trabajo</em></h1>
+<div style="margin-top:70px;"><div style="display:grid;grid-template-columns:110px 1fr auto;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(242,241,235,.14)">
+  <img src="../../03_RECURSOS/Iconografia/svg_ocre/construccion.svg" alt="" style="width:96px">
+  <div><div style="font:800 50px/1.1 Montserrat;text-transform:uppercase">3T Construcción</div>
+  </div>
+  <div style="font:800 64px Montserrat;color:var(--ocre)">01</div></div><div style="display:grid;grid-template-columns:110px 1fr auto;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(242,241,235,.14)">
+  <img src="../../03_RECURSOS/Iconografia/svg_ocre/vial.svg" alt="" style="width:96px">
+  <div><div style="font:800 50px/1.1 Montserrat;text-transform:uppercase">3T Infraestructura</div>
+  </div>
+  <div style="font:800 64px Montserrat;color:var(--ocre)">02</div></div><div style="display:grid;grid-template-columns:110px 1fr auto;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(242,241,235,.14)">
+  <img src="../../03_RECURSOS/Iconografia/svg_ocre/espacios-verdes.svg" alt="" style="width:96px">
+  <div><div style="font:800 50px/1.1 Montserrat;text-transform:uppercase">3T Espacios verdes</div>
+  </div>
+  <div style="font:800 64px Montserrat;color:var(--ocre)">03</div></div><div style="display:grid;grid-template-columns:110px 1fr auto;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(242,241,235,.14)">
+  <img src="../../03_RECURSOS/Iconografia/svg_ocre/reciclado.svg" alt="" style="width:96px">
+  <div><div style="font:800 50px/1.1 Montserrat;text-transform:uppercase">3T Producción y reciclado</div>
+  <div class="tagv" style="margin-top:14px;font-size:26px;padding:8px 18px">Alcance en definición</div></div>
+  <div style="font:800 64px Montserrat;color:var(--ocre)">04</div></div><div style="display:grid;grid-template-columns:110px 1fr auto;gap:34px;align-items:center;padding:34px 0;border-bottom:2px solid rgba(242,241,235,.14)">
+  <img src="../../03_RECURSOS/Iconografia/svg_ocre/capacitacion.svg" alt="" style="width:96px">
+  <div><div style="font:800 50px/1.1 Montserrat;text-transform:uppercase">3T Capacitación</div>
+  </div>
+  <div style="font:800 64px Montserrat;color:var(--ocre)">05</div></div></div></div><div class="run"><span><b>3T</b> · Servicios</span><span class="n">04</span></div></section><section class="page svc"><div class="band"><div class="hex"></div><div class="diag" style="right:30%;opacity:.3"></div>
+  <div class="num rel" style="position:absolute">01</div>
+  <div class="rel"><img src="../../03_RECURSOS/Iconografia/svg_ocre/construccion.svg" alt="" style="width:120px;margin-bottom:46px">
+  <div class="kicker">Línea de trabajo</div>
+  <h1 style="font-size:96px">3T <em>Construcción</em></h1></div></div><div class="body">
+  <p class="lead" style="margin-top:0;color:var(--grafito)">Obras, reparaciones y mantenimiento edilicio en espacios públicos y privados, organizados por especialidad.</p>
+  <div><h3>Especialidades</h3><div class="icons" style="margin-top:26px"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/construccion.svg" alt="" style="width:76px"><span>Albañilería</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/pintura.svg" alt="" style="width:76px"><span>Pintura</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/electricidad.svg" alt="" style="width:76px"><span>Instalaciones eléctricas</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/herreria.svg" alt="" style="width:76px"><span>Herrería</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/mantenimiento.svg" alt="" style="width:76px"><span>Carpintería</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/plomeria.svg" alt="" style="width:76px"><span>Plomería e instalaciones</span></div></div></div>
+</div><div class="run"><span><b>3T</b> · 01 · Construcción</span><span class="n">05</span></div></section><section class="page "><div class="kicker">3T Construcción · aplicaciones</div>
+<h2 style="margin-top:30px">¿Dónde <em>trabajamos?</em></h2>
+<div class="split" style="margin-top:60px">
+  <div class="card g"><h3>Sector público</h3><ul class="b"><li>Mantenimiento de edificios municipales, escuelas y centros de salud</li><li>Reparaciones en espacios comunitarios y polideportivos</li><li>Puesta en valor de plazas, paseos y equipamiento urbano</li></ul></div>
+  <div class="card o"><h3>Sector privado</h3><ul class="b"><li>Mantenimiento edilicio de empresas, locales y oficinas</li><li>Reparaciones y pintura en consorcios y barrios cerrados</li><li>Subcontratos de oficios para constructoras</li></ul></div>
+</div>
+<div class="spacer"></div>
+<div class="cta"><div class="t">¿Necesitás 3T Construcción?<div style="font:400 34px Inter;text-transform:none;color:#C9CDC9;margin-top:10px">Te enviamos una propuesta a medida.</div></div><div class="tel">+54 9 11 6381-1773</div></div><div class="run"><span><b>3T</b> · 01 · Construcción</span><span class="n">06</span></div></section><section class="page svc alt"><div class="band"><div class="hex"></div><div class="diag" style="right:30%;opacity:.3"></div>
+  <div class="num rel" style="position:absolute">02</div>
+  <div class="rel"><img src="../../03_RECURSOS/Iconografia/svg_ocre/vial.svg" alt="" style="width:120px;margin-bottom:46px">
+  <div class="kicker">Línea de trabajo</div>
+  <h1 style="font-size:77px">3T <em>Infraestructura</em></h1></div></div><div class="body">
+  <p class="lead" style="margin-top:0;color:var(--grafito)">Mantenimiento vial, señalización, bacheo y trabajos de infraestructura urbana contemplados en nuestro objeto social.</p>
+  <div><h3>Especialidades</h3><div class="icons" style="margin-top:26px"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/vial.svg" alt="" style="width:76px"><span>Mantenimiento vial</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/construccion.svg" alt="" style="width:76px"><span>Bacheo</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/senalizacion.svg" alt="" style="width:76px"><span>Señalización</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/zanjeo.svg" alt="" style="width:76px"><span>Zanjeo</span></div></div></div>
+</div><div class="run"><span><b>3T</b> · 02 · Infraestructura</span><span class="n">07</span></div></section><section class="page "><div class="kicker">3T Infraestructura · aplicaciones</div>
+<h2 style="margin-top:30px">¿Dónde <em>trabajamos?</em></h2>
+<div class="split" style="margin-top:60px">
+  <div class="card g"><h3>Sector público</h3><ul class="b"><li>Programas municipales de bacheo y mantenimiento de calles</li><li>Señalización vial horizontal y vertical</li><li>Zanjeo y mantenimiento de desagües a cielo abierto</li></ul></div>
+  <div class="card o"><h3>Sector privado</h3><ul class="b"><li>Mantenimiento de calles internas de parques industriales</li><li>Señalización de playas de estacionamiento y predios</li><li>Bacheo en accesos y caminos de barrios privados</li></ul></div>
+</div>
+<div class="spacer"></div>
+<div class="cta"><div class="t">¿Necesitás 3T Infraestructura?<div style="font:400 34px Inter;text-transform:none;color:#C9CDC9;margin-top:10px">Te enviamos una propuesta a medida.</div></div><div class="tel">+54 9 11 6381-1773</div></div><div class="run"><span><b>3T</b> · 02 · Infraestructura</span><span class="n">08</span></div></section><section class="page svc"><div class="band"><div class="hex"></div><div class="diag" style="right:30%;opacity:.3"></div>
+  <div class="num rel" style="position:absolute">03</div>
+  <div class="rel"><img src="../../03_RECURSOS/Iconografia/svg_ocre/espacios-verdes.svg" alt="" style="width:120px;margin-bottom:46px">
+  <div class="kicker">Línea de trabajo</div>
+  <h1 style="font-size:100px">3T <em>Espacios verdes</em></h1></div></div><div class="body">
+  <p class="lead" style="margin-top:0;color:var(--grafito)">Creación y mantenimiento de espacios verdes, parquización y desmalezamiento, con frecuencias planificadas.</p>
+  <div><h3>Especialidades</h3><div class="icons" style="margin-top:26px"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/espacios-verdes.svg" alt="" style="width:76px"><span>Mantenimiento</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/parquizacion.svg" alt="" style="width:76px"><span>Parquización</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/zanjeo.svg" alt="" style="width:76px"><span>Desmalezamiento y zanjeo</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/territorio.svg" alt="" style="width:76px"><span>Recuperación de predios</span></div></div></div>
+</div><div class="run"><span><b>3T</b> · 03 · Espacios verdes</span><span class="n">09</span></div></section><section class="page "><div class="kicker">3T Espacios verdes · aplicaciones</div>
+<h2 style="margin-top:30px">¿Dónde <em>trabajamos?</em></h2>
+<div class="split" style="margin-top:60px">
+  <div class="card g"><h3>Sector público</h3><ul class="b"><li>Mantenimiento de plazas, parques y paseos</li><li>Desmalezamiento de banquinas, arroyos y predios fiscales</li><li>Parquización de espacios recuperados</li></ul></div>
+  <div class="card o"><h3>Sector privado</h3><ul class="b"><li>Mantenimiento de parques de empresas e industrias</li><li>Espacios comunes de consorcios y barrios cerrados</li><li>Limpieza y desmalezamiento de terrenos</li></ul></div>
+</div>
+<div class="spacer"></div>
+<div class="cta"><div class="t">¿Necesitás 3T Espacios verdes?<div style="font:400 34px Inter;text-transform:none;color:#C9CDC9;margin-top:10px">Te enviamos una propuesta a medida.</div></div><div class="tel">+54 9 11 6381-1773</div></div><div class="run"><span><b>3T</b> · 03 · Espacios verdes</span><span class="n">10</span></div></section><section class="page svc alt"><div class="band"><div class="hex"></div><div class="diag" style="right:30%;opacity:.3"></div>
+  <div class="num rel" style="position:absolute">04</div>
+  <div class="rel"><img src="../../03_RECURSOS/Iconografia/svg_ocre/reciclado.svg" alt="" style="width:120px;margin-bottom:46px">
+  <div class="kicker">Línea de trabajo</div>
+  <h1 style="font-size:100px">3T <em>Producción y reciclado</em></h1></div></div><div class="body">
+  <p class="lead" style="margin-top:0;color:var(--grafito)">Fabricación de elementos para la construcción. Otras prestaciones de limpieza y reciclado vinculadas a nuestra denominación se encuentran en definición.</p><div class="tagv">Alcance en definición</div>
+  <div><h3>Especialidades</h3><div class="icons" style="margin-top:26px"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/produccion.svg" alt="" style="width:76px"><span>Fabricación de elementos</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/reciclado.svg" alt="" style="width:76px"><span>Reciclado (en definición)</span></div></div></div>
+</div><div class="run"><span><b>3T</b> · 04 · Producción y reciclado</span><span class="n">11</span></div></section><section class="page "><div class="kicker">3T Producción y reciclado · aplicaciones</div>
+<h2 style="margin-top:30px">¿Dónde <em>trabajamos?</em></h2>
+<div class="split" style="margin-top:60px">
+  <div class="card g"><h3>Sector público</h3><ul class="b"><li>Provisión de elementos para obras de mejoramiento urbano (a confirmar)</li><li>Articulación con programas ambientales del municipio (a confirmar)</li></ul></div>
+  <div class="card o"><h3>Sector privado</h3><ul class="b"><li>Provisión de elementos para obras y constructoras (a confirmar)</li><li>Consultas sobre prestaciones de limpieza y reciclado</li></ul></div>
+</div><p class="note">Las aplicaciones “a confirmar” se cotizan solo después de validar su disponibilidad.</p>
+<div class="spacer"></div>
+<div class="cta"><div class="t">¿Necesitás 3T Producción y reciclado?<div style="font:400 34px Inter;text-transform:none;color:#C9CDC9;margin-top:10px">Te enviamos una propuesta a medida.</div></div><div class="tel">+54 9 11 6381-1773</div></div><div class="run"><span><b>3T</b> · 04 · Producción y reciclado</span><span class="n">12</span></div></section><section class="page svc"><div class="band"><div class="hex"></div><div class="diag" style="right:30%;opacity:.3"></div>
+  <div class="num rel" style="position:absolute">05</div>
+  <div class="rel"><img src="../../03_RECURSOS/Iconografia/svg_ocre/capacitacion.svg" alt="" style="width:120px;margin-bottom:46px">
+  <div class="kicker">Línea de trabajo</div>
+  <h1 style="font-size:96px">3T <em>Capacitación</em></h1></div></div><div class="body">
+  <p class="lead" style="margin-top:0;color:var(--grafito)">Formación teórica y práctica vinculada a los oficios y actividades que desarrolla la cooperativa.</p>
+  <div><h3>Especialidades</h3><div class="icons" style="margin-top:26px"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/capacitacion.svg" alt="" style="width:76px"><span>Teórica</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/mantenimiento.svg" alt="" style="width:76px"><span>Práctica en oficios</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/seguridad.svg" alt="" style="width:76px"><span>Seguridad en el trabajo</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/cooperativismo.svg" alt="" style="width:76px"><span>Trabajo cooperativo</span></div></div></div>
+</div><div class="run"><span><b>3T</b> · 05 · Capacitación</span><span class="n">13</span></div></section><section class="page "><div class="kicker">3T Capacitación · aplicaciones</div>
+<h2 style="margin-top:30px">¿Dónde <em>trabajamos?</em></h2>
+<div class="split" style="margin-top:60px">
+  <div class="card g"><h3>Sector público</h3><ul class="b"><li>Cursos y talleres de oficios en programas municipales</li><li>Formación para programas de empleo e inclusión</li><li>Articulación con escuelas técnicas y centros de formación</li></ul></div>
+  <div class="card o"><h3>Sector privado</h3><ul class="b"><li>Capacitación en oficios para equipos de empresas</li><li>Talleres para organizaciones sociales y clubes</li><li>Formación de cuadrillas de mantenimiento</li></ul></div>
+</div>
+<div class="spacer"></div>
+<div class="cta"><div class="t">¿Necesitás 3T Capacitación?<div style="font:400 34px Inter;text-transform:none;color:#C9CDC9;margin-top:10px">Te enviamos una propuesta a medida.</div></div><div class="tel">+54 9 11 6381-1773</div></div><div class="run"><span><b>3T</b> · 05 · Capacitación</span><span class="n">14</span></div></section><section class="page "><div class="kicker">Sector público</div>
+<h1>Para municipios y <em>organismos</em></h1>
+<div class="split pub" style="margin-top:50px">
+  <div class="card v"><h3>Qué aportamos</h3><ul class="b" style="color:var(--blanco)">
+    <li>Inscripción en el INAES (matrícula 66345).</li><li>Varias especialidades, un solo interlocutor.</li><li>Capacitación como parte del trabajo.</li></ul></div>
+  <div class="grid" style="gap:24px;align-content:start"><div class="card m"><h3 style="font-size:34px">Contratación</h3><p style="margin-top:8px">Procesos de compra según la normativa de cada organismo.</p></div><div class="card m"><h3 style="font-size:34px">Convenios</h3><p style="margin-top:8px">Programas de mantenimiento y mejora urbana.</p></div><div class="card m"><h3 style="font-size:34px">Programas</h3><p style="margin-top:8px">Provinciales o nacionales que incluyan cooperativas.</p></div></div>
+</div>
+<div class="spacer"></div>
+<p class="note nh">Documentación institucional disponible a pedido del organismo.</p><div class="run"><span><b>3T</b> · Sector público</span><span class="n">15</span></div></section><section class="page "><div class="kicker">Sector privado</div>
+<h1>Para empresas e <em>instituciones</em></h1>
+<p class="lead">Un proveedor formal, con propuesta clara y compromiso de cumplimiento.</p>
+<div class="icons" style="margin-top:50px;grid-template-columns:1fr 1fr"><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/produccion.svg" alt="" style="width:76px"><span>Empresas e industrias</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/construccion.svg" alt="" style="width:76px"><span>Constructoras</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/trabajo-asociado.svg" alt="" style="width:76px"><span>Consorcios y barrios</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/cooperativismo.svg" alt="" style="width:76px"><span>Instituciones y clubes</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/compromiso.svg" alt="" style="width:76px"><span>Comercios y oficinas</span></div><div class="icon"><img src="../../03_RECURSOS/Iconografia/svg_verde/territorio.svg" alt="" style="width:76px"><span>Particulares</span></div></div><div class="run"><span><b>3T</b> · Sector privado</span><span class="n">16</span></div></section><section class="page dark"><div class="plane"></div><div class="rel" style="display:flex;flex-direction:column;height:100%">
+<div class="kicker">Por qué elegirnos</div>
+<h1>¿Por qué una <em>cooperativa?</em></h1>
+<div style="display:grid;grid-template-columns:1fr;gap:0;margin-top:60px">
+<div style="border-top:10px solid var(--ocre);padding:30px 0 40px"><div style="font:800 48px Montserrat;text-transform:uppercase">Formalidad</div><p style="margin-top:8px;color:#DCDFDA">Proveedor inscripto, con documentación.</p></div><div style="border-top:10px solid var(--ocre);padding:30px 0 40px"><div style="font:800 48px Montserrat;text-transform:uppercase">Compromiso</div><p style="margin-top:8px;color:#DCDFDA">Quienes trabajan son dueños de la organización.</p></div><div style="border-top:10px solid var(--ocre);padding:30px 0 40px"><div style="font:800 48px Montserrat;text-transform:uppercase">Flexibilidad</div><p style="margin-top:8px;color:#DCDFDA">Trabajos puntuales o mantenimiento periódico.</p></div><div style="border-top:10px solid var(--ocre);padding:30px 0 40px"><div style="font:800 48px Montserrat;text-transform:uppercase">Impacto</div><p style="margin-top:8px;color:#DCDFDA">Tu contratación genera trabajo en el territorio.</p></div>
+</div></div><div class="run"><span><b>3T</b> · Por qué elegirnos</span><span class="n">17</span></div></section><section class="page "><div class="kicker">Metodología</div>
+<h1>Cómo <em>trabajamos</em></h1>
+<div class="steps" style="margin-top:50px"><div class="step"><div class="k">01</div><div><b>Consulta</b><p>Nos contás qué necesitás.</p></div></div><div class="step"><div class="k">02</div><div><b>Relevamiento</b><p>Visitamos el lugar y dimensionamos el trabajo.</p></div></div><div class="step"><div class="k">03</div><div><b>Propuesta</b><p>Alcance, plazos, condiciones y precio por escrito.</p></div></div><div class="step"><div class="k">04</div><div><b>Ejecución</b><p>Con planificación, seguridad y un responsable.</p></div></div><div class="step"><div class="k">05</div><div><b>Entrega</b><p>Verificación conjunta y registro del trabajo.</p></div></div></div><div class="run"><span><b>3T</b> · Metodología</span><span class="n">18</span></div></section><section class="page "><div class="kicker">Para cotizar más rápido</div>
+<h1>Contanos tu <em>proyecto</em></h1>
+<div class="split" style="margin-top:50px">
+  <div class="card"><h3>Envianos</h3><ul class="b"><li>Ubicación del trabajo</li><li>Tipo de tarea y superficie</li><li>Fotos del lugar</li><li>Plazo deseado</li></ul></div>
+  <div class="card v"><h3>Te enviamos</h3><ul class="b" style="color:var(--blanco)"><li>Propuesta por escrito</li><li>Alcance y plazos</li><li>Condiciones y precio</li><li>Un responsable a cargo</li></ul></div>
+</div><div class="run"><span><b>3T</b> · Cotización</span><span class="n">19</span></div></section><section class="page dark"><div class="plane"></div><div class="hex"></div>
+<div class="diag" style="right:18%;bottom:58%"></div>
+<div class="rel"><img src="../../02_LOGOTIPOS/Logo_Vertical_Negativo.svg" alt="" style="display:block;width:620px"></div>
+<div class="spacer"></div>
+<div class="rel">
+  <div class="kicker">Solicitá una propuesta</div>
+  <h1 style="font-size:118px">Hablemos de tu <em>proyecto.</em></h1>
+  <div style="margin-top:60px;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
+    <div><div style="font:800 56px Montserrat">Juan Pablo Cucci</div><div style="font-size:36px;color:var(--piedra);margin-top:6px">Secretario de la cooperativa</div></div>
+    <div><div style="font:800 80px Montserrat;color:var(--ocre)">+54 9 11 6381-1773</div><div style="font-size:34px;color:var(--piedra)">Teléfono y WhatsApp</div></div>
+  </div>
+  <p class="note" style="margin-top:56px;font-size:28px">Cooperativa de Trabajo 3T de Limpieza y Reciclado Limitada · Matrícula INAES N.º 66345</p>
+</div></section></body></html>

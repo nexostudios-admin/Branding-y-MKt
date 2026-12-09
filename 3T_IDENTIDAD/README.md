@@ -22,7 +22,9 @@ Versión 1.0 · Diciembre 2026
 │   ├── Iconografia/                    ← 22 íconos en verde, ocre y blanco (Lucide, licencia ISC)
 │   └── Fotografias/                    ← brief de producción fotográfica
 ├── 05_DOSSIER_SERVICIOS/
-│   ├── Dossier_Servicios_3T.pdf        ← dossier corporativo de servicios (A4, 12 páginas) para sector público y privado
+│   ├── Dossier_Servicios_3T.pdf        ← dossier corporativo de servicios (A4, 12 páginas, para imprimir)
+│   ├── Dossier_Servicios_3T_Vertical.pdf   ← versión celular 9:16 (1080×1920, 20 páginas, letra grande)
+│   ├── Dossier_Servicios_3T_Horizontal.pdf ← versión pantalla 16:9 (1920×1080, 20 páginas, presentación)
 │   └── Archivo_Editable/               ← fuente HTML
 ├── 04_WEB/
 │   ├── Codigo_Fuente/                  ← sitio Next.js listo para desplegar
@@ -67,6 +69,7 @@ node png.js               # 02_LOGOTIPOS/Versiones_PNG/*.png
 python3 manual.py         # 01_MANUAL/Archivo_Editable/Manual_de_Marca_3T.html
 node render_pdf.js        # 01_MANUAL/Manual_de_Marca_3T.pdf
 python3 dossier.py && node render_pdf.js --src ../05_DOSSIER_SERVICIOS/Archivo_Editable/Dossier_Servicios_3T.html --out ../05_DOSSIER_SERVICIOS/Dossier_Servicios_3T.pdf
+python3 dossier_movil.py && for f in Vertical Horizontal; do node render_pdf.js --src ../05_DOSSIER_SERVICIOS/Archivo_Editable/Dossier_Servicios_3T_$f.html --out ../05_DOSSIER_SERVICIOS/Dossier_Servicios_3T_$f.pdf; done
 # con el sitio corriendo en :3100
 node og_y_capturas.js http://localhost:3100   # og.png y capturas del manual
 node qa_web.js http://localhost:3100 ./qa     # control de calidad del sitio
