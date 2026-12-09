@@ -27,7 +27,5 @@ window.SITIO = {
 
   // COMUNIDAD (cuentas, publicaciones, fotos y videos): proyecto de Supabase.
   // url y anonKey están en Supabase → Project Settings → API. La anonKey es pública (la protegen las reglas de la base).
-  supabase: { url: '', anonKey: '' },
-
-  contacto: { email: 'hola@elnatural.com.ar' }   // ejemplo, a confirmar
+  supabase: { url: '', anonKey: '' }
 };

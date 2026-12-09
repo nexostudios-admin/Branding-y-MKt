@@ -14,7 +14,7 @@ Las páginas se generan con `python3 build.py`. Para cambiar textos, editá `bui
 - **Instagram**: `instagram.usuario`. Para mostrar publicaciones reales, pegá los links de los posts en `instagram.posts`.
 - **WhatsApp**: completá `whatsapp.numero` (formato 54911xxxxxxxx). Los botones de pedido pasan a WhatsApp.
 - **Liberty**: cuando la tienda esté activa, poné `compra.destino: 'liberty'` y `compra.libertyUrl`. Todos los botones de compra pasan a decir "Comprar en Liberty" y el estado cambia a "Tienda activa en Liberty".
-- **Mail**: `contacto.email` (hoy es un ejemplo).
+- **Contacto**: el formulario de la portada usa Netlify Forms. Los mensajes llegan a Netlify → sitio elnatural → Forms (ahí se activan avisos por mail a quien quieran).
 
 ## Eventos (`js/eventos.js`)
 Cada evento es una línea de la lista `EVENTOS`. Cuando se confirma la fecha, completá `dia`.
