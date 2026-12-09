@@ -19,6 +19,7 @@ Versión 1.0 · Diciembre 2026
 ├── 03_RECURSOS/
 │   ├── Paleta/                         ← paleta.json, paleta.css, Paleta_3T.md (HEX, RGB, CMYK, contrastes WCAG)
 │   ├── Tipografias/                    ← Montserrat e Inter (archivos oficiales + licencia OFL)
+│   ├── Redes/                          ← foto de perfil de WhatsApp de Juan Pablo Cucci (SVG + PNG 1080/640, oscura y clara)
 │   ├── Iconografia/                    ← 22 íconos en verde, ocre y blanco (Lucide, licencia ISC)
 │   └── Fotografias/                    ← brief de producción fotográfica
 ├── 05_DOSSIER_SERVICIOS/
@@ -70,6 +71,7 @@ python3 manual.py         # 01_MANUAL/Archivo_Editable/Manual_de_Marca_3T.html
 node render_pdf.js        # 01_MANUAL/Manual_de_Marca_3T.pdf
 python3 dossier.py && node render_pdf.js --src ../05_DOSSIER_SERVICIOS/Archivo_Editable/Dossier_Servicios_3T.html --out ../05_DOSSIER_SERVICIOS/Dossier_Servicios_3T.pdf
 python3 dossier_movil.py && for f in Vertical Horizontal; do node render_pdf.js --src ../05_DOSSIER_SERVICIOS/Archivo_Editable/Dossier_Servicios_3T_$f.html --out ../05_DOSSIER_SERVICIOS/Dossier_Servicios_3T_$f.pdf; done
+python3 perfil_whatsapp.py && node perfil_png.js      # foto de perfil de WhatsApp
 # con el sitio corriendo en :3100
 node og_y_capturas.js http://localhost:3100   # og.png y capturas del manual
 node qa_web.js http://localhost:3100 ./qa     # control de calidad del sitio

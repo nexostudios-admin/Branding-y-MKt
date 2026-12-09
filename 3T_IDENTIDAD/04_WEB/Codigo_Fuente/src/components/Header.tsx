@@ -6,6 +6,8 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { nav } from "@/content/site";
 import { Logo } from "./ui";
+import { WhatsAppIcon, WhatsAppLink } from "./WhatsAppButton";
+import { whatsappUrl } from "@/content/site";
 
 export function Header() {
   const pathname = usePathname();
@@ -50,6 +52,17 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
+          {whatsappUrl() && (
+            <a
+              href={whatsappUrl()!}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp (se abre en una pestaña nueva)"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white transition-transform hover:scale-105"
+            >
+              <WhatsAppIcon className="h-6 w-6" />
+            </a>
+          )}
           <Link href="/contacto" className="btn-primary hidden whitespace-nowrap !px-5 !py-3 sm:inline-flex">
             Solicitar propuesta
           </Link>
@@ -86,6 +99,7 @@ export function Header() {
           <Link href="/contacto" className="btn-primary mt-8">
             Solicitar propuesta
           </Link>
+          <WhatsAppLink className="btn-whatsapp mt-3" />
           <p className="font-display mt-auto pt-10 text-sm font-bold uppercase tracking-[0.14em] text-ocre">Trabajo que transforma.</p>
         </nav>
       </div>

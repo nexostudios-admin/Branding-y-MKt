@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WhatsAppLink } from "@/components/WhatsAppButton";
 import { ArrowRight, Building2, Handshake, Landmark, MapPin, ShieldCheck, GraduationCap, Users, Home as HomeIcon, FileText } from "lucide-react";
 import { servicios } from "@/content/servicios";
 import { site } from "@/content/site";
@@ -25,6 +26,7 @@ export default function Home() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link href="/servicios" className="btn-primary">Conocé nuestros servicios <ArrowRight aria-hidden className="h-4 w-4" /></Link>
+              <WhatsAppLink />
               <Link href="/contacto" className="btn-outline-light">Solicitar una propuesta</Link>
             </div>
           </div>

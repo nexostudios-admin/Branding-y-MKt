@@ -6,6 +6,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { CircleAlert, CircleCheck, LoaderCircle, Send } from "lucide-react";
 import { LIMITES, TIPOS_SERVICIO, normalizar, validar, type Consulta, type Errores } from "@/lib/contacto";
 import { site, whatsappUrl } from "@/content/site";
+import { WhatsAppIcon } from "./WhatsAppButton";
 
 type Estado = "idle" | "enviando" | "ok" | "error" | "no_configurado" | "limite";
 
@@ -73,6 +74,33 @@ export function ContactForm() {
       setEstado("error");
     }
     requestAnimationFrame(() => statusRef.current?.focus());
+  }
+
+  /** Abre WhatsApp con la consulta armada. Solo exige los campos que hacen falta para responder. */
+  function enviarPorWhatsApp() {
+    const form = formRef.current;
+    if (!form) return;
+    const raw = Object.fromEntries(new FormData(form).entries()) as Record<string, unknown>;
+    const d = normalizar(raw);
+    const errs = validar(d);
+    const necesarios: Errores = {};
+    for (const k of ["nombre", "servicio", "mensaje"] as const) if (errs[k]) necesarios[k] = errs[k];
+    setErrores(necesarios);
+    if (Object.keys(necesarios).length) {
+      form.querySelector<HTMLElement>(`[name="${Object.keys(necesarios)[0]}"]`)?.focus();
+      return;
+    }
+    const texto = [
+      `Hola, soy ${d.nombre}${d.organizacion ? ` (${d.organizacion})` : ""}.`,
+      `Consulta por: ${d.servicio}.`,
+      "",
+      d.mensaje,
+      d.email || d.telefono ? "" : null,
+      d.email ? `Correo: ${d.email}` : null,
+      d.telefono ? `Teléfono: ${d.telefono}` : null,
+    ].filter((l) => l !== null).join("\n");
+    const url = whatsappUrl(texto);
+    if (url) window.open(url, "_blank", "noopener,noreferrer");
   }
 
   const wa = whatsappUrl();
@@ -171,7 +199,12 @@ export function ContactForm() {
           {estado === "enviando" ? <LoaderCircle aria-hidden className="h-4 w-4 animate-spin" /> : <Send aria-hidden className="h-4 w-4" />}
           {estado === "enviando" ? "Enviando…" : "Enviar consulta"}
         </button>
-        <p className="text-[13px] text-suave"><span aria-hidden className="text-[#b3412a]">*</span> Campos obligatorios</p>
+        {wa && (
+          <button type="button" onClick={enviarPorWhatsApp} className="btn-whatsapp">
+            <WhatsAppIcon /> Enviar por WhatsApp
+          </button>
+        )}
+        <p className="text-[13px] text-suave"><span aria-hidden className="text-[#b3412a]">*</span> Campos obligatorios{wa ? ". Por WhatsApp alcanza con nombre, servicio y mensaje." : ""}</p>
       </div>
     </form>
   );

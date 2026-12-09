@@ -43,6 +43,7 @@
 
   .btn-primary { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 bg-ocre text-verde hover:bg-ocre-claro; }
   .btn-outline-light { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 border-2 border-blanco/70 text-blanco hover:border-ocre hover:text-ocre; }
+  .btn-whatsapp { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 bg-[#0B7A55] text-white hover:bg-[#096646]; }
   .btn-outline { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 border-2 border-verde text-verde hover:bg-verde hover:text-blanco; }
 
   .diag-plane { clip-path: polygon(34% 0, 100% 0, 100% 100%, 0 100%); }

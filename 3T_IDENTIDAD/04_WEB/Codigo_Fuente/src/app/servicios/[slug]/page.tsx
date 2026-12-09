@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Check, Info } from "lucide-react";
 import { getServicio, servicios } from "@/content/servicios";
 import { whatsappUrl } from "@/content/site";
+import { WhatsAppIcon } from "@/components/WhatsAppButton";
 import { CtaBand, Kicker, PageHero, PhotoSlot, iconos } from "@/components/ui";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -32,7 +33,7 @@ export default async function ServicioPage({ params }: Props) {
       <PageHero kicker={`Servicios · ${String(idx + 1).padStart(2, "0")}`} title={<>3T <span className="text-ocre">{s.area}</span></>} lead={s.resumen}>
         <div className="mt-9 flex flex-wrap gap-4">
           <Link href={`/contacto?servicio=${s.slug}`} className="btn-primary">Solicitar información <ArrowRight aria-hidden className="h-4 w-4" /></Link>
-          {wa && <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-outline-light">Consultar por WhatsApp</a>}
+          {wa && <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-whatsapp"><WhatsAppIcon /> Consultar por WhatsApp</a>}
         </div>
       </PageHero>
 

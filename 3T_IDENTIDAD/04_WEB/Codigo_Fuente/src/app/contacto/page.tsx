@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Clock, Mail, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, Phone } from "lucide-react";
 import { site, whatsappUrl } from "@/content/site";
+import { WhatsAppIcon } from "@/components/WhatsAppButton";
 import { ContactForm } from "@/components/ContactForm";
 import { Kicker, PageHero } from "@/components/ui";
 
@@ -43,8 +44,8 @@ export default function Contacto() {
                     </a>
                   )}
                   {wa && (
-                    <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-outline-light justify-start">
-                      <MessageCircle aria-hidden className="h-4 w-4" /> Escribir por WhatsApp
+                    <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-whatsapp justify-start">
+                      <WhatsAppIcon /> Escribir por WhatsApp
                     </a>
                   )}
                 </div>

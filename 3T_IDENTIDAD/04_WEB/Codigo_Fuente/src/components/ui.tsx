@@ -11,6 +11,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import type { Icono } from "@/content/servicios";
+import { WhatsAppLink } from "./WhatsAppButton";
 
 export const iconos: Record<Icono, LucideIcon> = {
   construccion: BrickWall,
@@ -104,9 +105,12 @@ export function CtaBand({ title = "¿Tenés un proyecto?", text = "Contanos qué
           <h2 className="text-[clamp(1.7rem,3.2vw,2.5rem)] font-extrabold uppercase leading-tight text-blanco">{title}</h2>
           <p className="mt-3 text-lg text-[#d9dcd7]">{text}</p>
         </div>
-        <Link href="/contacto" className="btn-primary shrink-0">
-          Solicitar una propuesta <ArrowRight aria-hidden className="h-4 w-4" />
-        </Link>
+        <div className="flex shrink-0 flex-wrap gap-3">
+          <Link href="/contacto" className="btn-primary">
+            Solicitar una propuesta <ArrowRight aria-hidden className="h-4 w-4" />
+          </Link>
+          <WhatsAppLink>WhatsApp</WhatsAppLink>
+        </div>
       </div>
     </section>
   );

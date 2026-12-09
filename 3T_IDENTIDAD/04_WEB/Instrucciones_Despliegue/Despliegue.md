@@ -45,6 +45,7 @@ PORT=3000 npm start      # detrás de Nginx/Apache con HTTPS (Let's Encrypt)
 ## 6. Después de publicar
 
 - Verificar en el celular: menú, formulario (enviar una consulta real de prueba), WhatsApp y llamada al teléfono del secretario.
+- Confirmar que +54 9 11 6381-1773 tiene WhatsApp activo: todos los botones verdes y la opción «Enviar por WhatsApp» del formulario abren un chat con ese número. Mientras Resend no esté configurado, WhatsApp es el único canal del formulario que entrega mensajes.
 - Alta en Google Search Console y envío de `/sitemap.xml`.
 - Crear o reclamar el perfil de Google Business como negocio con zona de servicio (La Matanza), sin mostrar la dirección.
 - Probar la vista previa al compartir el enlace (Open Graph) en WhatsApp.
