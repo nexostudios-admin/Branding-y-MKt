@@ -1,5 +1,5 @@
 /* El Natural × Vital Grass · sistema visual del sitio (manual de marca v2) · Nexo Social Media */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
   --bg:light-dark(#f4efdf,#0d2419);--paper:light-dark(#fbf8ee,#123323);--ink:light-dark(#123f2b,#eef0e2);
   --soft:light-dark(#4a6455,#b9c9b6);--hoja:light-dark(#397d3a,#88c34a);--brote:#88c34a;--bosque:#123f2b;--noche:#0b2a1c;
   --arena:#EBD091;--crema:#f4efdf;--line:light-dark(#ddd4bb,#2a4b38);--mal:light-dark(#b3261e,#f08a80);
@@ -305,7 +305,13 @@ footer.pie{background:var(--noche);color:#c9d8c2;font-size:14px;padding:clamp(64
 .pie h4{font:600 12px Montserrat;letter-spacing:.18em;text-transform:uppercase;color:var(--brote);margin-bottom:14px}
 .pie a{display:block;text-decoration:none;padding:4px 0;transition:color .3s,transform .3s var(--ease)}.pie a:hover{color:#fff;transform:translateX(3px)}
 .pie .base{max-width:var(--max);margin:48px auto 0;padding-top:22px;border-top:1px solid #23503a;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px}
-.pie .nexo{display:flex;align-items:center;gap:10px}.pie .nexo img{height:44px;width:auto;background:#f4efdf;border-radius:8px;padding:5px 10px}
+.pie .creditos{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pie .creditos a{display:inline;padding:0}.pie .creditos a:hover{transform:none}
+.pie .nexo{display:inline-flex!important;align-items:center;background:#f4efdf;border-radius:12px;padding:9px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.pie .nexo img{height:44px;width:auto}
+.pie .sep{width:1px;height:28px;background:#23503a}
+.pie .autor{color:#eef0e2;text-decoration:none;border-bottom:1px solid rgba(235,208,145,.4)}.pie .autor b{color:var(--arena);font-weight:600}
+@media(max-width:560px){.pie .sep{display:none}.pie .creditos{gap:10px}}
 /* responsive */
 @media(max-width:920px){
   .portada .wrap,.dos,.contacto{grid-template-columns:minmax(0,1fr)}
