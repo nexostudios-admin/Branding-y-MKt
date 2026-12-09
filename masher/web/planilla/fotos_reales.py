@@ -56,7 +56,13 @@ def main():
         for i, item in enumerate(d['fotos']):
             archivo, caja = (item if isinstance(item, list) else (item, None))
             foto = ImageOps.exif_transpose(Image.open(AQUI / 'fotos_reales' / archivo)).convert('RGB')
-            if caja: foto = foto.crop(tuple(caja))
+            if caja:
+                x0, y0, x1, y1 = caja
+                # fotos muy apaisadas se ven chicas en el cuadrado: se amplía el recorte en alto hasta 4:3 (sin salir de la foto)
+                falta = round((x1 - x0) / 1.34) - (y1 - y0)
+                if falta > 0:
+                    y0 = max(0, y0 - falta // 2); y1 = min(foto.height, y0 + round((x1 - x0) / 1.34)); y0 = max(0, y1 - round((x1 - x0) / 1.34))
+                foto = foto.crop((x0, y0, x1, y1))
             base = f"real-{d['slug']}-{i}"
             # original recortado (para el og y por si se rehace el marco) y versión con marca ya lista
             orig = SITIO / 'img/productos' / base

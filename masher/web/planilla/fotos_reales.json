@@ -1,4 +1,51 @@
 {
- "Amoladora 800 W 4.1/2 DWE4020-AR": {"slug": "dewalt-dwe4020", "agregar_a": ["Amoladora Angular 115mm. - 800W. - DWE 4020 DeWalt"],
-   "fotos": [["dwe4020-1.jpg", [150, 40, 1400, 860]], ["dwe4020-2.jpg", [40, 100, 1340, 650]]]}
+ "Amoladora 800 W 4.1/2 DWE4020-AR": {
+  "slug": "dewalt-dwe4020",
+  "agregar_a": [
+   "Amoladora Angular 115mm. - 800W. - DWE 4020 DeWalt"
+  ],
+  "fotos": [
+   [
+    "dwe4020-1.jpg",
+    [
+     150,
+     40,
+     1400,
+     860
+    ]
+   ],
+   [
+    "dwe4020-2.jpg",
+    [
+     40,
+     100,
+     1340,
+     650
+    ]
+   ]
+  ]
+ },
+ "Amoladora 230 Mm. Argentec As229 2200 Watts Color Naranja/ne Naranja/negro": {
+  "slug": "argentec-as229",
+  "fotos": [
+   [
+    "as229-1.jpg",
+    [
+     60,
+     170,
+     1430,
+     700
+    ]
+   ],
+   [
+    "as229-2.jpg",
+    [
+     20,
+     230,
+     1520,
+     660
+    ]
+   ]
+  ]
+ }
 }
