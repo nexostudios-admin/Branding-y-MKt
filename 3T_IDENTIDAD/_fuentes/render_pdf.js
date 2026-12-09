@@ -6,8 +6,10 @@ const path = require('path');
 const fs = require('fs');
 
 const ROOT = path.resolve(__dirname, '..');
-const SRC = path.join(ROOT, '01_MANUAL/Archivo_Editable/Manual_de_Marca_3T.html');
-const PDF = path.join(ROOT, '01_MANUAL/Manual_de_Marca_3T.pdf');
+// --src y --out permiten exportar otros documentos (p. ej. el dossier de servicios)
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > -1 ? path.resolve(process.argv[i + 1]) : d; };
+const SRC = arg('--src', path.join(ROOT, '01_MANUAL/Archivo_Editable/Manual_de_Marca_3T.html'));
+const PDF = arg('--out', path.join(ROOT, '01_MANUAL/Manual_de_Marca_3T.pdf'));
 
 (async () => {
   const browser = await chromium.launch();
