@@ -136,10 +136,13 @@ if FUENTE:
 try:
     from planilla import norm as _norm
     _REALES = json.loads((AQUI / 'planilla' / 'fotos_reales.json').read_text(encoding='utf-8'))
-    _destinos = {_norm(n): [f"img/productos/real-{d['slug']}-{i}" for i in range(len(d['fotos']))] for d in _REALES.values() for n in d.get('agregar_a', [])}
+    _fotos = lambda d: [f"img/productos/real-{d['slug']}-{i}" for i in range(len(d['fotos']))]
+    _destinos = {_norm(n): _fotos(d) for d in _REALES.values() for n in d.get('agregar_a', [])}
+    _reemplazos = {_norm(n): _fotos(d) for d in _REALES.values() for n in d.get('reemplazar_en', [])}  # la foto actual no es de ese modelo
     for p in productos:
         extra = _destinos.get(_norm(p['nombre']))
         if extra: p['imgs'] = p['imgs'] + [b for b in extra if b not in p['imgs']]
+        if _norm(p['nombre']) in _reemplazos: p['imgs'] = _reemplazos[_norm(p['nombre'])]
 except FileNotFoundError:
     pass
 # Precios ocultos: la web no publica valores y la disponibilidad depende solo del stock (se cotiza por WhatsApp).
