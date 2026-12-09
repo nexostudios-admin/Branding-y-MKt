@@ -1,0 +1,200 @@
+{
+  "paleta": [
+    {
+      "nombre": "Verde profundo",
+      "token": "verde",
+      "hex": "#172B27",
+      "rgb": [
+        23,
+        43,
+        39
+      ],
+      "cmyk_aprox": [
+        47,
+        0,
+        9,
+        83
+      ],
+      "tipo": "principal",
+      "uso": "Identidad, estabilidad, territorio y compromiso."
+    },
+    {
+      "nombre": "Amarillo obra / Ocre",
+      "token": "ocre",
+      "hex": "#D6A642",
+      "rgb": [
+        214,
+        166,
+        66
+      ],
+      "cmyk_aprox": [
+        0,
+        22,
+        69,
+        16
+      ],
+      "tipo": "principal",
+      "uso": "Trabajo, construcción, energía y transformación."
+    },
+    {
+      "nombre": "Grafito",
+      "token": "grafito",
+      "hex": "#30383A",
+      "rgb": [
+        48,
+        56,
+        58
+      ],
+      "cmyk_aprox": [
+        17,
+        3,
+        0,
+        77
+      ],
+      "tipo": "principal",
+      "uso": "Solidez, técnica y profesionalismo."
+    },
+    {
+      "nombre": "Blanco cálido",
+      "token": "blanco",
+      "hex": "#F2F1EB",
+      "rgb": [
+        242,
+        241,
+        235
+      ],
+      "cmyk_aprox": [
+        0,
+        0,
+        3,
+        5
+      ],
+      "tipo": "principal",
+      "uso": "Claridad, transparencia y equilibrio."
+    },
+    {
+      "nombre": "Verde monte",
+      "token": "verde-medio",
+      "hex": "#2A4640",
+      "rgb": [
+        42,
+        70,
+        64
+      ],
+      "cmyk_aprox": [
+        40,
+        0,
+        9,
+        73
+      ],
+      "tipo": "secundaria",
+      "uso": "Superficies y estados hover sobre verde profundo."
+    },
+    {
+      "nombre": "Ocre claro",
+      "token": "ocre-claro",
+      "hex": "#E9CF8E",
+      "rgb": [
+        233,
+        207,
+        142
+      ],
+      "cmyk_aprox": [
+        0,
+        11,
+        39,
+        9
+      ],
+      "tipo": "secundaria",
+      "uso": "Fondos de acento suaves y resaltados."
+    },
+    {
+      "nombre": "Piedra",
+      "token": "piedra",
+      "hex": "#8B9391",
+      "rgb": [
+        139,
+        147,
+        145
+      ],
+      "cmyk_aprox": [
+        5,
+        0,
+        1,
+        42
+      ],
+      "tipo": "secundaria",
+      "uso": "Textos auxiliares sobre fondos oscuros, líneas."
+    },
+    {
+      "nombre": "Arena",
+      "token": "arena",
+      "hex": "#E3E0D5",
+      "rgb": [
+        227,
+        224,
+        213
+      ],
+      "cmyk_aprox": [
+        0,
+        1,
+        6,
+        11
+      ],
+      "tipo": "secundaria",
+      "uso": "Divisores, bordes y fondos alternos."
+    }
+  ],
+  "contrastes_wcag": [
+    {
+      "texto": "#D6A642",
+      "fondo": "#172B27",
+      "ratio": 6.66
+    },
+    {
+      "texto": "#F2F1EB",
+      "fondo": "#172B27",
+      "ratio": 13.15
+    },
+    {
+      "texto": "#172B27",
+      "fondo": "#F2F1EB",
+      "ratio": 13.15
+    },
+    {
+      "texto": "#D6A642",
+      "fondo": "#F2F1EB",
+      "ratio": 1.98
+    },
+    {
+      "texto": "#30383A",
+      "fondo": "#F2F1EB",
+      "ratio": 10.59
+    },
+    {
+      "texto": "#172B27",
+      "fondo": "#D6A642",
+      "ratio": 6.66
+    },
+    {
+      "texto": "#F2F1EB",
+      "fondo": "#30383A",
+      "ratio": 10.59
+    },
+    {
+      "texto": "#D6A642",
+      "fondo": "#30383A",
+      "ratio": 5.36
+    },
+    {
+      "texto": "#8B9391",
+      "fondo": "#172B27",
+      "ratio": 4.73
+    },
+    {
+      "texto": "#FFFFFF",
+      "fondo": "#D6A642",
+      "ratio": 2.24
+    }
+  ]
+}

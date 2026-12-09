@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Tokens de marca 3T (ver Manual de Marca, cap. 03 y 04) */
+@theme {
+  --color-verde: #172b27;
+  --color-verde-medio: #2a4640;
+  --color-ocre: #d6a642;
+  --color-ocre-claro: #e9cf8e;
+  --color-grafito: #30383a;
+  --color-blanco: #f2f1eb;
+  --color-piedra: #8b9391;
+  --color-arena: #e3e0d5;
+  --color-texto: #30383a;
+  --color-suave: #5e6866;
+
+  --font-display: var(--font-montserrat), "Montserrat", Arial, sans-serif;
+  --font-sans: var(--font-inter), "Inter", Arial, sans-serif;
+
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-blanco text-texto font-sans antialiased; font-size: 17px; line-height: 1.6; }
+  h1, h2, h3, h4 { @apply font-display text-verde; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-ocre); color: var(--color-verde); }
+  :focus-visible { outline: 3px solid var(--color-ocre); outline-offset: 3px; border-radius: 2px; }
+}
+
+@layer components {
+  .container-3t { @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8; }
+  .kicker {
+    @apply font-display inline-flex items-center gap-3 text-[12.5px] font-bold uppercase tracking-[0.2em] text-[#7a5a12];
+  }
+  .kicker::before { content: ""; @apply inline-block h-[5px] w-8 bg-ocre; }
+  /* sobre fondos oscuros */
+  .kicker-on-dark { @apply text-ocre; }
+
+  .btn-primary { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 bg-ocre text-verde hover:bg-ocre-claro; }
+  .btn-outline-light { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 border-2 border-blanco/70 text-blanco hover:border-ocre hover:text-ocre; }
+  .btn-outline { @apply font-display inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[13.5px] font-bold uppercase tracking-[0.1em] transition-all duration-200 border-2 border-verde text-verde hover:bg-verde hover:text-blanco; }
+
+  .diag-plane { clip-path: polygon(34% 0, 100% 0, 100% 100%, 0 100%); }
+  .stripes {
+    background-image: repeating-linear-gradient(-60deg, transparent 0 28px, rgb(214 166 66 / 0.07) 28px 30px);
+  }
+  .hex-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='90'%3E%3Cpath d='M26 0l26 15v30L26 60 0 45V15zM26 60v30' fill='none' stroke='%23D6A642' stroke-opacity='.16' stroke-width='1.4'/%3E%3C/svg%3E");
+  }
+  .prose-3t p + p { @apply mt-4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
