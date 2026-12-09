@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import type { Icono } from "@/content/servicios";
 import { WhatsAppLink } from "./WhatsAppButton";
+import { asset } from "@/lib/base";
 
 export const iconos: Record<Icono, LucideIcon> = {
   construccion: BrickWall,
@@ -23,7 +24,7 @@ export const iconos: Record<Icono, LucideIcon> = {
 
 /** Logotipo oficial (archivos de 02_LOGOTIPOS copiados a /public/brand). */
 export function Logo({ variant = "negativo", className = "h-10 w-auto" }: { variant?: "negativo" | "color"; className?: string }) {
-  const src = variant === "negativo" ? "/brand/Logo_Horizontal_Negativo_Sin_Claim.svg" : "/brand/Logo_Horizontal_Sin_Claim.svg";
+  const src = asset(variant === "negativo" ? "/brand/Logo_Horizontal_Negativo_Sin_Claim.svg" : "/brand/Logo_Horizontal_Sin_Claim.svg");
   // eslint-disable-next-line @next/next/no-img-element
   return <img src={src} alt="3T Cooperativa de Trabajo" width={260} height={88} className={className} />;
 }

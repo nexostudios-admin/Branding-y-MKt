@@ -7,6 +7,7 @@ import { CircleAlert, CircleCheck, LoaderCircle, Send } from "lucide-react";
 import { LIMITES, TIPOS_SERVICIO, normalizar, validar, type Consulta, type Errores } from "@/lib/contacto";
 import { site, whatsappUrl } from "@/content/site";
 import { WhatsAppIcon } from "./WhatsAppButton";
+import { ESTATICO } from "@/lib/base";
 
 type Estado = "idle" | "enviando" | "ok" | "error" | "no_configurado" | "limite";
 
@@ -42,6 +43,7 @@ export function ContactForm() {
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (ESTATICO) return enviarPorWhatsApp();
     const fd = new FormData(e.currentTarget);
     const raw = Object.fromEntries(fd.entries()) as Record<string, unknown>;
     const datos: Consulta = normalizar(raw);
@@ -140,7 +142,7 @@ export function ContactForm() {
         <FieldError id="err-organizacion" msg={errores.organizacion} />
       </div>
       <div>
-        <label htmlFor="email" className={etiqueta}>Correo electrónico <span aria-hidden className="text-[#b3412a]">*</span></label>
+        <label htmlFor="email" className={etiqueta}>Correo electrónico {ESTATICO ? <span className="font-sans text-[13px] font-normal normal-case tracking-normal text-suave">(opcional)</span> : <span aria-hidden className="text-[#b3412a]">*</span>}</label>
         <input id="email" name="email" type="email" autoComplete="email" inputMode="email" required maxLength={LIMITES.email} className={campo} {...aria("email")} />
         <FieldError id="err-email" msg={errores.email} />
       </div>
@@ -195,16 +197,18 @@ export function ContactForm() {
       </div>
 
       <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button type="submit" disabled={estado === "enviando"} className="btn-primary disabled:opacity-60">
-          {estado === "enviando" ? <LoaderCircle aria-hidden className="h-4 w-4 animate-spin" /> : <Send aria-hidden className="h-4 w-4" />}
-          {estado === "enviando" ? "Enviando…" : "Enviar consulta"}
-        </button>
+        {!ESTATICO && (
+          <button type="submit" disabled={estado === "enviando"} className="btn-primary disabled:opacity-60">
+            {estado === "enviando" ? <LoaderCircle aria-hidden className="h-4 w-4 animate-spin" /> : <Send aria-hidden className="h-4 w-4" />}
+            {estado === "enviando" ? "Enviando…" : "Enviar consulta"}
+          </button>
+        )}
         {wa && (
           <button type="button" onClick={enviarPorWhatsApp} className="btn-whatsapp">
             <WhatsAppIcon /> Enviar por WhatsApp
           </button>
         )}
-        <p className="text-[13px] text-suave"><span aria-hidden className="text-[#b3412a]">*</span> Campos obligatorios{wa ? ". Por WhatsApp alcanza con nombre, servicio y mensaje." : ""}</p>
+        <p className="text-[13px] text-suave"><span aria-hidden className="text-[#b3412a]">*</span> Campos obligatorios{ESTATICO ? ". La consulta se abre en WhatsApp para que la envíes desde tu teléfono." : wa ? ". Por WhatsApp alcanza con nombre, servicio y mensaje." : ""}</p>
       </div>
     </form>
   );

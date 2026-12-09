@@ -8,12 +8,26 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
-const nextConfig: NextConfig = {
-  poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"] },
-  async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
-  },
-};
+/**
+ * NEXT_PUBLIC_STATIC=1 genera un sitio estático (carpeta out/) para hostings sin servidor,
+ * como GitHub Pages. En ese modo no hay API: el formulario envía por WhatsApp.
+ * Ver scripts/build-estatico.sh.
+ */
+const estatico = process.env.NEXT_PUBLIC_STATIC === "1";
+
+const nextConfig: NextConfig = estatico
+  ? {
+      output: "export",
+      basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
+      trailingSlash: true,
+      images: { unoptimized: true },
+    }
+  : {
+      poweredByHeader: false,
+      images: { formats: ["image/avif", "image/webp"] },
+      async headers() {
+        return [{ source: "/:path*", headers: securityHeaders }];
+      },
+    };
 
 export default nextConfig;

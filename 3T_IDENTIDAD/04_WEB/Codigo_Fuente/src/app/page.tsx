@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { WhatsAppLink } from "@/components/WhatsAppButton";
+import { asset } from "@/lib/base";
 import { ArrowRight, Building2, Handshake, Landmark, MapPin, ShieldCheck, GraduationCap, Users, Home as HomeIcon, FileText } from "lucide-react";
 import { servicios } from "@/content/servicios";
 import { site } from "@/content/site";
@@ -32,7 +33,7 @@ export default function Home() {
           </div>
           <div className="relative hidden justify-center lg:flex" aria-hidden>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/Isotipo_Negativo.svg" alt="" width={400} height={400} className="w-[min(420px,90%)] drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)]" />
+            <img src={asset("/brand/Isotipo_Negativo.svg")} alt="" width={400} height={400} className="w-[min(420px,90%)] drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)]" />
           </div>
         </div>
       </section>

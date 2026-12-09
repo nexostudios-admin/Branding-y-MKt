@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ESTATICO } from "@/lib/base";
 import { Suspense } from "react";
 import { Clock, Mail, Phone } from "lucide-react";
 import { site, whatsappUrl } from "@/content/site";
@@ -24,7 +25,7 @@ export default function Contacto() {
         <div className="container-3t grid gap-14 lg:grid-cols-[1.4fr_1fr]">
           <div className="border border-arena bg-blanco p-6 sm:p-10 lg:bg-white">
             <h2 className="text-2xl font-extrabold uppercase">Formulario de consulta</h2>
-            <p className="mb-8 mt-2 text-suave">Respondemos por correo electrónico o por teléfono, según prefieras.</p>
+            <p className="mb-8 mt-2 text-suave">{ESTATICO ? "Completá los datos y se abre WhatsApp con tu consulta lista para enviar." : "Respondemos por correo electrónico o por teléfono, según prefieras."}</p>
             <Suspense fallback={<p className="text-suave">Cargando formulario…</p>}>
               <ContactForm />
             </Suspense>

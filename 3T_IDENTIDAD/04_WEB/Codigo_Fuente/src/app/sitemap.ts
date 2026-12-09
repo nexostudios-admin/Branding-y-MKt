@@ -10,3 +10,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...servicios.map((s) => ({ url: `${site.url}/servicios/${s.slug}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.8 })),
   ];
 }
+
+export const dynamic = "force-static";

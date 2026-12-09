@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Mail, Phone, Clock, UserRound } from "lucide-react";
 import { nav, site } from "@/content/site";
 import { servicios } from "@/content/servicios";
+import { asset } from "@/lib/base";
 
 export function Footer() {
   const { contacto, redes, legal, responsable } = site;
@@ -12,7 +13,7 @@ export function Footer() {
       <div className="container-3t relative grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/Logo_Horizontal_Negativo.svg" alt="3T Cooperativa de Trabajo — Trabajo que transforma." width={300} height={100} className="h-16 w-auto" />
+          <img src={asset("/brand/Logo_Horizontal_Negativo.svg")} alt="3T Cooperativa de Trabajo — Trabajo que transforma." width={300} height={100} className="h-16 w-auto" />
           <p className="mt-6 max-w-xs text-[15px]">{legal.denominacion}</p>
           <p className="font-display mt-2 text-[13px] font-semibold uppercase tracking-[0.12em] text-piedra">Matrícula INAES N.º {legal.matriculaInaes}</p>
         </div>
