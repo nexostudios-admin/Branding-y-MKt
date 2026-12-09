@@ -1,6 +1,23 @@
 # Publicación del sitio 3T
 
-> Estado: el sitio está **listo para desplegar**. Todavía **no está publicado** ni tiene dominio.
+> Estado: versión estática **publicada en GitHub Pages** → https://nexostudios-admin.github.io/Branding-y-MKt/3t/
+> (sin dominio propio; el formulario envía por WhatsApp). La versión completa con envío por correo sigue lista para Vercel.
+
+## 0. GitHub Pages (publicación actual)
+
+La rama `gh-pages` del repositorio también aloja otros sitios: 3T vive solo en la carpeta `3t/`. Para actualizarlo:
+
+```bash
+cd 3T_IDENTIDAD/04_WEB/Codigo_Fuente
+NEXT_PUBLIC_SITE_URL=https://nexostudios-admin.github.io/Branding-y-MKt/3t \
+NEXT_PUBLIC_BASE_PATH=/Branding-y-MKt/3t bash scripts/build-estatico.sh
+git fetch origin gh-pages && git worktree add /tmp/pages FETCH_HEAD --detach
+rm -rf /tmp/pages/3t && cp -r out /tmp/pages/3t && rm -f /tmp/pages/3t/.nojekyll
+cd /tmp/pages && git add -A 3t && git commit -m "3T: actualización del sitio" && git push origin HEAD:gh-pages
+```
+
+En modo estático no hay API: el botón «Enviar consulta» se oculta y el formulario abre WhatsApp con la consulta armada.
+Al pasar a dominio propio, publicar en Vercel (sección 2) para tener también el envío por correo.
 
 ## 1. Envío del formulario (Resend)
 
