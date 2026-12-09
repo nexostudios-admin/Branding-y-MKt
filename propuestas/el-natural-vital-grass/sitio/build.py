@@ -12,6 +12,10 @@ NAV = [('index.html#nosotros', 'Nosotros'), ('vital-grass.html', 'Vital Grass'),
        ('eventos.html', 'Eventos'), ('comunidad.html', 'Comunidad'), ('index.html#contacto', 'Contacto'), ('cuenta.html', 'Mi cuenta')]
 
 
+# Dirección pública final del sitio (cambiar si Netlify asigna otra)
+SITE_URL = 'https://elnatural.netlify.app'
+
+
 def pagina(archivo, titulo, desc, cuerpo, scripts=()):
     links = ''.join(f'<a href="{h}"{" aria-current=page" if h == archivo else ""}{" data-cuenta" if h == "cuenta.html" else ""}>{t}</a>' for h, t in NAV)
     extra = ''.join(f'<script src="{s if s.startswith("http") else "js/" + s}" defer></script>' for s in scripts)
@@ -21,9 +25,12 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=()):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titulo}</title>
 <meta name="description" content="{desc}">
-<meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:image" content="img/botella.jpg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="El Natural · Vital Grass"><meta property="og:locale" content="es_AR">
+<meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{SITE_URL}/{"" if archivo == "index.html" else archivo}">
+<meta property="og:image" content="{SITE_URL}/img/og-elnatural.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Vital Grass, jugo de pasto de trigo prensado en frío">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural.jpg">
 <meta name="theme-color" content="#123f2b">
-<link rel="icon" href="img/isotipo_color.svg">
+<link rel="icon" href="img/isotipo_color.svg"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {FUENTES}
 <link rel="stylesheet" href="css/estilo.css">
 </head>
