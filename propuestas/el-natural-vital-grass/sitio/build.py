@@ -29,8 +29,8 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
 <meta name="description" content="{desc}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="El Natural · Vital Grass"><meta property="og:locale" content="es_AR">
 <meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{SITE_URL}/{"" if archivo == "index.html" else archivo}">
-<meta property="og:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:secure_url" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Sitio web oficial">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg">
+<meta property="og:image" content="{SITE_URL}/img/og-elnatural-v3.jpg"><meta property="og:image:secure_url" content="{SITE_URL}/img/og-elnatural-v3.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Sitio web oficial">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural-v3.jpg">
 <meta name="theme-color" content="#122F18">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {FUENTES}
