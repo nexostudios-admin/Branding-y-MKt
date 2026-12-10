@@ -1,0 +1,103 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>El Natural · Lámina de identidad</title><style>
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Allura;src:url(fonts/allura-latin-400-normal.woff2)}
+@font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-500-normal.woff2);font-weight:500}
+@page{size:210mm 297mm;margin:0}
+:root{--b:#122F18;--h:#3D7D24;--br:#8BC34A;--a:#EDE6D9;--t:#D9C9A3;--c:#F7F3EA;--l:#d4c9ad;--mut:#4f6457;--mal:#b3261e}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#777}
+body{font:400 7.6pt/1.4 Montserrat,sans-serif;color:var(--b);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hoja{width:210mm;height:297mm;background:var(--c);display:grid;grid-template-rows:84mm 112mm 1fr;overflow:hidden;position:relative}
+.et{font:700 6.6pt Montserrat;letter-spacing:.08em;text-transform:uppercase;color:var(--b)}
+.et.l{display:block;padding-bottom:1.6mm;border-bottom:.3mm solid var(--h);margin-bottom:2.2mm}
+.sub{font:600 5.6pt Montserrat;letter-spacing:.06em;text-transform:uppercase;color:var(--b);display:flex;align-items:center;gap:1.5mm;margin:2.6mm 0 1.4mm}
+.sub::before{content:"";width:3mm;height:.3mm;background:var(--b)}
+/* portada */
+.top{position:relative;display:grid;grid-template-columns:1.12fr 1fr}
+.top .ph{position:absolute;right:0;top:0;bottom:0;width:58%;background:url(img/ref/pasto.jpg) center/cover}
+.top .ph::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c) 0%,rgba(247,243,234,.6) 22%,rgba(247,243,234,0) 50%)}
+.top .mk{position:relative;z-index:1;padding:8mm 0 6mm 9mm;display:flex;flex-direction:column}
+.top .mk .et{border-bottom:.3mm solid var(--h);padding-bottom:1.5mm;width:30mm;line-height:1.35}
+.firma{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3.5mm}
+.firma .le{width:104mm}.firma .vg{width:72mm}
+.ig{display:flex;align-items:center;gap:2mm;font:600 8pt Montserrat}
+.ig svg{width:4.6mm;height:4.6mm}
+/* medio */
+.medio{display:grid;grid-template-columns:50mm 47mm 1fr;padding:5mm 8mm 0;gap:0;border-top:.3mm solid var(--l)}
+.col{padding:0 5mm;min-width:0}.col+.col{border-left:.3mm solid var(--l)}.col:first-child{padding-left:0}.col:last-child{padding-right:0}
+.lg{display:flex;align-items:center;gap:2.5mm}.lg img{display:block}
+.sep{width:.3mm;align-self:stretch;background:var(--l)}
+.ty{display:grid;grid-template-columns:11mm 1fr;align-items:center;gap:2mm;margin-bottom:1.5mm}
+.ty b{font-weight:600;font-size:6.8pt;display:block}
+.dot{display:grid;grid-template-columns:8.5mm 1fr;gap:2.5mm;align-items:center;margin-bottom:2.8mm}
+.dot i{width:8.5mm;height:8.5mm;border-radius:50%;display:block}
+.dot b{display:block;font:700 6.6pt Montserrat;letter-spacing:.06em;text-transform:uppercase}
+.dot span{font-size:6pt;line-height:1.35;color:#333;white-space:nowrap}
+.ic{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm;text-align:center;font:600 5.6pt/1.25 Montserrat;text-transform:uppercase;letter-spacing:.03em;margin-bottom:3mm}
+.ic img{width:12mm;height:12mm;display:block;margin:0 auto 1.2mm}
+.uc{display:grid;grid-template-columns:1fr 1.15fr .7fr;margin-bottom:3mm}
+.uc>div{display:flex;flex-direction:column;align-items:center;gap:1.5mm;padding:0 2mm;text-align:center;font:600 5.6pt Montserrat;color:var(--mut)}
+.uc>div+div{border-left:.3mm solid var(--l)}
+.uc .bx{height:17mm;display:flex;align-items:center;justify-content:center;gap:1.5mm;flex-direction:column}
+.ui{display:grid;grid-template-columns:repeat(5,1fr)}
+.ui>div{text-align:center;font:500 5.4pt/1.25 Montserrat;padding:0 1mm}.ui>div+div{border-left:.3mm solid var(--l)}
+.ui .x{position:relative;height:9mm;display:flex;align-items:center;justify-content:center;margin-bottom:1mm;overflow:hidden;border-radius:1mm}
+.ui .x img{max-width:92%;max-height:8mm}
+.ui .x::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent calc(50% - .2mm),var(--mal) calc(50% - .2mm),var(--mal) calc(50% + .2mm),transparent calc(50% + .2mm))}
+/* aplicaciones */
+.apl{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:1.45fr 1fr;gap:1.2mm;padding:1.2mm 0 0;position:relative}
+.apl>div{position:relative;min-height:0;overflow:hidden;background-size:cover;background-position:center}
+.apl .et{position:absolute;left:3mm;top:2.5mm;z-index:2;background:rgba(247,243,234,.85);padding:1mm 2mm;border-radius:1mm}
+.redes{background:var(--b)!important;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5mm;color:var(--a);padding:3mm}
+.redes .ig{color:var(--a);font-size:6.4pt}.redes .ig svg{width:3.6mm;height:3.6mm}
+.apl>.pie{position:absolute;left:8mm;right:8mm;bottom:2.2mm;display:flex;justify-content:space-between;font:500 5.4pt Montserrat;color:rgba(247,243,234,.9);z-index:3;text-shadow:0 0 2mm rgba(0,0,0,.6)}
+</style></head><body>
+<section class="hoja">
+ <div class="top"><div class="mk"><span class="et">Manual de marca<br>Lámina de identidad</span>
+  <div class="firma"><img class="le" src="img/n/el-natural.png" alt="El Natural"><img class="vg" src="img/n/vital-grass-bajada.png" alt="Vital Grass"><div class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@elnaturalvitalgrass</div></div></div>
+  <div class="ph"></div></div>
+
+ <div class="medio">
+  <div class="col"><span class="et l">Sistema de identidad</span>
+   <div class="sub">Logo principal</div>
+   <div class="lg" style="flex-direction:column;gap:1.5mm"><img src="img/n/el-natural.png" style="width:40mm" alt=""><img src="img/n/vital-grass-bajada.png" style="width:28mm" alt=""></div>
+   <div class="sub">Versión horizontal</div>
+   <div class="lg"><img src="img/n/el-natural-palabra.png" style="width:21mm" alt=""><span class="sep"></span><img src="img/n/vital-grass.png" style="width:18mm" alt=""></div>
+   <div class="sub">Una tinta</div>
+   <div class="lg"><img src="img/n/el-natural-palabra_negro.png" style="width:21mm" alt=""><span class="sep"></span><img src="img/n/vital-grass-bajada_negro.png" style="width:18mm" alt=""></div>
+   <div class="sub">Tipografías</div>
+   <div class="ty"><span style="font:600 17pt/1 Cormorant,serif">Aa</span><span><b>Cormorant Garamond</b>Títulos · Regular a Bold</span></div>
+   <div class="ty"><span style="font:400 20pt/1 Allura,cursive;color:var(--h)">Aa</span><span><b>Allura</b>Frases cortas</span></div>
+   <div class="ty"><span style="font:600 15pt/1 Montserrat">Aa</span><span><b>Montserrat</b>Textos · Light a Bold</span></div>
+   <div class="ty"><span style="font:500 12pt/1 Cinzel,serif">AA</span><span><b>Cinzel</b>Bajadas y etiquetas</span></div>
+  </div>
+  <div class="col"><span class="et l">Paleta cromática</span><div class="dot"><i style="background:#122F18;"></i><div><b>Verde bosque</b><span>#122F18<br>RGB 18 47 24<br>C90 M44 Y100 K56</span></div></div><div class="dot"><i style="background:#3D7D24;"></i><div><b>Verde hoja</b><span>#3D7D24<br>RGB 61 125 36<br>C74 M18 Y100 K8</span></div></div><div class="dot"><i style="background:#8BC34A;"></i><div><b>Verde brote</b><span>#8BC34A<br>RGB 139 195 74<br>C56 M0 Y97 K0</span></div></div><div class="dot"><i style="background:#EDE6D9;box-shadow:inset 0 0 0 .3mm #cfc6b0;"></i><div><b>Arena clara</b><span>#EDE6D9<br>RGB 237 230 217<br>C7 M9 Y15 K0</span></div></div><div class="dot"><i style="background:#D9C9A3;"></i><div><b>Tierra</b><span>#D9C9A3<br>RGB 217 201 163<br>C14 M20 Y36 K0</span></div></div>
+   <p style="font-size:6.2pt;line-height:1.4;color:var(--mut);margin-top:1mm">Se dice <b style="color:var(--b)">El NÁtural</b>: la hoja sobre la A es el acento.</p></div>
+  <div class="col"><span class="et l">Iconografía</span>
+   <div class="ic"><div><img src="img/svg/100-natural_bosque.svg" alt="">Natural</div><div><img src="img/svg/organico_bosque.svg" alt="">Orgánico</div><div><img src="img/svg/prensado-en-frio_bosque.svg" alt="">Prensado<br>en frío</div><div><img src="img/svg/sin-aditivos_bosque.svg" alt="">Sin<br>aditivos</div><div><img src="img/svg/fuente-de-vida_bosque.svg" alt="">Fuente<br>de vida</div></div>
+   <span class="et l">Usos correctos</span>
+   <div class="uc">
+    <div>Versión principal<div class="bx"><img src="img/n/el-natural.png" style="width:27mm" alt=""><img src="img/n/vital-grass-bajada.png" style="width:18mm" alt=""></div></div>
+    <div>Versión horizontal<div class="bx" style="flex-direction:row;gap:2mm"><img src="img/n/isotipo.png" style="width:10mm" alt=""><span style="display:flex;flex-direction:column;gap:1mm;align-items:center"><img src="img/n/el-natural.png" style="width:25mm" alt=""><img src="img/n/vital-grass.png" style="width:15mm" alt=""></span></div></div>
+    <div>Isotipo<div class="bx"><img src="img/n/isotipo.png" style="width:16mm" alt=""></div></div></div>
+   <span class="et l">Usos incorrectos</span>
+   <div class="ui"><div><div class="x" style=""><img src="img/n/el-natural.png" alt="" style="filter:hue-rotate(150deg) saturate(1.6)"></div>No alterar<br>los colores</div><div><div class="x" style=""><img src="img/n/el-natural.png" alt="" style="transform:scaleX(1.35);width:70%"></div>No distorsionar<br>proporciones</div><div><div class="x" style=""><img src="img/n/el-natural.png" alt="" style="filter:drop-shadow(.8mm .8mm .6mm rgba(0,0,0,.6))"></div>No agregar<br>efectos</div><div><div class="x" style="background:url(img/ref/pasto.jpg) center/cover"><img src="img/n/el-natural.png" alt=""></div>No usar fondos<br>sin contraste</div><div><div class="x" style=""><img src="img/n/el-natural_contorno.png" alt=""></div>No convertir<br>en contorno</div></div>
+  </div></div>
+
+ <div class="apl">
+  <div style="grid-column:span 3;background-image:url(img/ref/botella.jpg)"><span class="et">Aplicaciones</span></div>
+  <div style="grid-column:span 3;background-image:url(img/ref/pouch.jpg)"></div>
+  <div style="grid-column:span 2;background-image:url(img/ref/caja.jpg)"></div>
+  <div style="grid-column:span 4;background-image:url(img/ref/local.jpg)"></div>
+  <div style="grid-column:span 3;background-image:url(img/ref/tote.jpg)"></div>
+  <div style="grid-column:span 2;background-image:url(img/ref/gorra.jpg)"></div>
+  <div style="grid-column:span 2;background-image:url(img/ref/tag.jpg)"></div>
+  <div style="grid-column:span 3;background-image:url(img/ref/tarjetas.jpg)"></div>
+  <div class="redes" style="grid-column:span 2"><img src="img/n/isotipo-crema.png" style="width:11mm" alt=""><img src="img/n/el-natural-palabra-crema.png" style="width:24mm" alt=""><div class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@elnaturalvitalgrass</div></div>
+  <div class="pie"><span>El Natural × Vital Grass · Nordelta</span><span>Nexo Social Media · diciembre 2026</span></div>
+ </div>
+</section></body></html>

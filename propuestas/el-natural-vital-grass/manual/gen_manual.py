@@ -18,7 +18,7 @@ CSS = r'''
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-400-normal.woff2);font-weight:400}
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-600-normal.woff2);font-weight:600}
-:root{--bosque:#0B4212;--noche:#0B2A1C;--hoja:#397D3A;--brote:#88C34A;--beige:#F4EFDF;--tierra:#EBD091;--crudo:#FBF8EE;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
+:root{--bosque:#122F18;--noche:#122F18;--hoja:#3D7D24;--brote:#8BC34A;--beige:#EDE6D9;--tierra:#D9C9A3;--crudo:#F7F3EA;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html,body{background:#777}
 body{font:400 10.5pt/1.5 Montserrat,sans-serif;color:var(--tx);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -97,6 +97,11 @@ img.ph{width:100%;height:100%;object-fit:cover;border-radius:2mm;display:block}
 .crudo .ico{background:var(--beige)}
 .ico img{width:72%;max-width:30mm;height:auto}
 .ico.neg{background:var(--noche);color:#f4efdf}
+.h .mk6{grid-template-columns:repeat(6,1fr);grid-template-rows:minmax(0,1.35fr) minmax(0,1fr)}
+.h .mk6>:nth-child(4){grid-column:span 3}.h .mk6>:nth-child(5),.h .mk6>:nth-child(8){grid-column:span 2}
+.v .mk6{grid-template-columns:repeat(6,1fr);grid-template-rows:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.8fr)}
+.v .mk6>:nth-child(-n+3){grid-column:span 2}.v .mk6>:nth-child(4){grid-column:span 4}.v .mk6>:nth-child(5){grid-column:span 2}
+.v .mk6>:nth-child(6){grid-column:span 2}.v .mk6>:nth-child(8){grid-column:span 3}
 /* portada */
 .portada{padding:0;display:grid}
 .v .portada{grid-template-rows:1fr auto}
@@ -159,7 +164,7 @@ pag('01 · La marca', [
  M('1.2', 'Una marca madre, un producto insignia',
   '''<p class="lead">El Natural es la empresa. Vital Grass, su producto insignia: clorofila de brotes jóvenes de trigo.</p>
   <p class="si">Toda pieza lleva la firma El Natural.</p><p class="si">El Natural va arriba o a la izquierda.</p>
-  <p class="si">La hoja es el símbolo común de las dos marcas.</p><p class="si">Las nuevas líneas siguen el esquema de Vital Grass.</p>''',
+  <p class="si">El isotipo, la A con la hoja, es el símbolo de la familia.</p><p class="si">Las nuevas líneas siguen el esquema de Vital Grass.</p>''',
   f'''<div class="gr duo" style="grid-template-columns:1fr 1fr">
    {fig(im('el-natural'),'<b>Marca madre.</b> Origen, confianza, transparencia.')}
    {fig(im('vital-grass-bajada'),'<b>Producto insignia.</b> Vitalidad, frescura, pureza.')}</div>''')])
@@ -167,10 +172,11 @@ pag('01 · La marca', [
 pag('01 · La marca', [
  M('1.3', 'Logotipo El Natural',
   '''<p class="lead">Un nombre en mayúsculas romanas, con una hoja que nace dentro de la A.</p>
-  <p><b>Nombre.</b> EL NATURAL en serif romana de alto contraste, en verde El Natural.</p>
+  <p><b>Nombre.</b> EL NATURAL en serif romana de alto contraste, en verde bosque.</p>
   <p><b>La hoja.</b> Dos hojas de trigo forman el trazo izquierdo de la A y marcan su acento.</p>
-  <p><b>Bajada.</b> "Volver a la tierra es volver a vos." en mayúsculas espaciadas, entre dos filetes verdes. Se omite en tamaños chicos.</p>''',
-  f'<div class="gr"><div class="tile">{im("el-natural","width:86%;height:auto")}</div></div>'),
+  <p><b>Bajada.</b> "Volver a la tierra es volver a vos." en mayúsculas espaciadas, entre dos filetes verdes. Se omite en tamaños chicos.</p>
+  <p><b>Isotipo.</b> La A con la hoja, sola dentro de un círculo.</p>''',
+  f'<div class="gr" style="grid-template-columns:2.2fr 1fr"><div class="tile">{im("el-natural","width:88%;height:auto")}</div><div class="tile">{im("isotipo","width:82%;height:auto")}</div></div>'),
  M('1.4', 'La hoja es el acento',
   '''<p class="lead">Se dice <b>El NÁtural</b>, como si se leyera en inglés. La hoja sobre la A marca dónde cae la voz: ahí nace todo.</p>
   <p class="si">La tilde vive solo en el logo, dibujada como hoja.</p>
@@ -190,30 +196,31 @@ pag('01 · La marca', [
   '''<p class="lead">La unidad x es la altura de la "E". Alrededor del logo queda libre siempre 1x.</p>
   <table><tr><th>Versión</th><th>Impreso</th><th>Digital</th></tr>
   <tr><td><b>Con bajada</b></td><td>40 mm</td><td>240 px</td></tr><tr><td><b>Sin bajada</b></td><td>25 mm</td><td>120 px</td></tr>
-  <tr><td><b>Símbolo hoja</b></td><td>8 mm</td><td>32 px</td></tr><tr><td><b>Vital Grass</b></td><td>30 mm</td><td>160 px</td></tr></table>''',
+  <tr><td><b>Isotipo</b></td><td>10 mm</td><td>40 px</td></tr><tr><td><b>Vital Grass</b></td><td>30 mm</td><td>160 px</td></tr></table>''',
   f'''<div class="gr"><div class="tile" style="background-color:var(--crudo);background-image:linear-gradient(var(--linea) .2mm,transparent .2mm),linear-gradient(90deg,var(--linea) .2mm,transparent .2mm);background-size:5mm 5mm">
    <div style="position:relative;padding:6%;outline:.35mm dashed var(--hoja);width:84%;display:flex;justify-content:center;align-items:center">{im('el-natural','width:100%;height:auto')}
    <span style="position:absolute;top:-5mm;left:0;font-size:8pt;font-weight:600;color:var(--hoja)">1x</span><span style="position:absolute;bottom:-5mm;right:0;font-size:8pt;font-weight:600;color:var(--hoja)">x = altura de la "E"</span></div></div></div>'''),
  M('1.6', 'Versiones',
   '''<p class="lead">La versión con bajada, a color sobre beige, es la principal.</p>
   <p><b>Sin bajada.</b> Cabeceras, web, firmas de mail y tamaños chicos.</p>
-  <p><b>Símbolo.</b> La hoja sola: avatar, favicon, sellos y cierres.</p>
+  <p><b>Horizontal.</b> Isotipo a la izquierda y logo sin bajada: fachadas y piezas anchas.</p>
+  <p><b>Isotipo.</b> La A con la hoja en un círculo: avatar, favicon, gorras, sellos.</p>
   <p><b>Firma completa.</b> El Natural, Vital Grass e Instagram juntos, para presentaciones, carteles y cierres de video.</p>
   <p class="nota">El logo nuevo está en PNG de alta resolución. Falta la versión vectorial (SVG o PDF) para imprenta y gran formato.</p>''',
   f'''<div class="gr" style="grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr)">
    {fig(im('el-natural'),'<b>Principal</b> · con bajada')}
-   {fig(im('el-natural-palabra'),'<b>Sin bajada</b>')}
-   {fig(im('hojas','height:70%;width:auto'),'<b>Símbolo</b> · la hoja')}
+   <div class="fig"><div class="tile" style="gap:5%">{im('isotipo','width:24%;height:auto')}{im('el-natural-palabra','width:62%;height:auto')}</div><p class="cap"><b>Horizontal</b></p></div>
+   {fig(im('isotipo','height:78%;width:auto'),'<b>Isotipo</b> · la A con la hoja')}
    {fig(im('firma-completa','width:92%;height:92%'),'<b>Firma completa</b>','tile w')}</div>''')], r='0.85fr 1.15fr')
 
 pag('01 · La marca', [
  M('1.7', 'Vital Grass',
   '''<p class="lead">Cursiva caligráfica con un trazo de pincel debajo y la hoja como remate.</p>
   <p>La frase <b>"Salud viva, todos los días."</b> va debajo, entre filetes, y se omite en tamaños chicos.</p>
-  <p class="nota">Vital Grass no tiene símbolo propio: usa la hoja de la familia.</p>''',
+  <p class="nota">Vital Grass no tiene isotipo propio: usa la A con la hoja de El Natural.</p>''',
   f'''<div class="gr duo" style="grid-template-columns:1fr 1fr">
    {fig(im('vital-grass-bajada'),'<b>Principal</b> · color sobre beige')}
-   {fig(im('vital-grass-bajada-crema'),'<b>Negativo</b> · sobre verde noche','tile b')}</div>'''),
+   {fig(im('vital-grass-bajada-crema'),'<b>Negativo</b> · sobre verde bosque','tile b')}</div>'''),
  M('1.8', 'Cómo conviven las dos marcas',
   '''<p class="lead">Tres combinaciones cubren todos los casos. Entre las dos marcas queda siempre una distancia mínima de 2x.</p>
   <p><b>Apilada.</b> Packaging, portadas y carteles. Es la base de la firma completa.</p><p><b>Lado a lado.</b> Separadas por un filete; piezas anchas.</p>
@@ -225,67 +232,65 @@ pag('01 · La marca', [
 
 pag('01 · La marca', [
  M('1.9', 'Una tinta y negativos',
-  '''<p class="lead">Con una sola tinta, en grabado, bordado o sobre fondo oscuro, el logo va entero en un color de la paleta. Sobre verde noche también puede ir a color: letras crema y la hoja en su verde.</p>
-  <p class="si">Bosque sobre claro, crema sobre verde noche.</p><p class="si">Negro solo en documentos y sellos.</p>
-  <p class="si">Arena clara para sellos y etiquetas.</p><p class="no">Nunca dos tintas planas mezcladas en el logo.</p>''',
+  '''<p class="lead">Con una sola tinta, en grabado, bordado o sobre fondo oscuro, el logo va entero en un color de la paleta. Sobre verde bosque también puede ir a color: letras arena y la hoja en su verde.</p>
+  <p class="si">Bosque sobre claro, arena sobre bosque.</p><p class="si">Negro solo en documentos y sellos.</p>
+  <p class="si">Tierra para sellos, papel y etiquetas.</p><p class="no">Nunca dos tintas planas mezcladas en el logo.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,minmax(0,1fr))">
-   {fig(im('el-natural_bosque'),'<b>Bosque</b> sobre beige')}
-   {fig(im('el-natural-crema'),'<b>Color</b> sobre verde noche','tile b')}
-   {fig(im('el-natural_crema'),'<b>Crema</b> · una tinta','tile b')}
+   {fig(im('el-natural_bosque'),'<b>Bosque</b> sobre arena')}
+   {fig(im('el-natural-crema'),'<b>Color</b> sobre bosque','tile b')}
+   {fig(im('el-natural_arena'),'<b>Arena</b> · una tinta','tile b')}
    {fig(im('el-natural_negro'),'<b>Negro</b> · documentos','tile w')}
    {fig(im('vital-grass-bajada_bosque'),'<b>Vital Grass</b> bosque')}
-   {fig(im('vital-grass-bajada_crema'),'<b>Vital Grass</b> crema','tile b')}
-   {fig(im('hojas_crema','height:72%;width:auto'),'<b>Hoja</b> crema sobre bosque','tile g')}
-   {fig(im('hojas_bosque','height:72%;width:auto'),'<b>Hoja</b> sobre arena clara','tile t')}</div>''', 'st')])
+   {fig(im('vital-grass-bajada_arena'),'<b>Vital Grass</b> arena','tile b')}
+   {fig(im('isotipo-crema','height:80%;width:auto'),'<b>Isotipo</b> sobre bosque','tile g')}
+   {fig(im('isotipo_bosque','height:80%;width:auto'),'<b>Isotipo</b> bosque sobre tierra','tile t')}</div>''', 'st')])
 
 L = f'<img src="{LOGO}" alt=""'
 pag('01 · La marca', [
  M('1.10', 'Usos incorrectos',
   '''<p class="lead">El logo no se redibuja, no se deforma y no se recolorea. Siempre se usan los archivos oficiales.</p>
   <p class="no">Alterar los colores</p><p class="no">Estirar o deformar</p><p class="no">Rotar</p><p class="no">Agregar sombras o efectos</p>
-  <p class="no">Escribirlo con otra tipografía</p><p class="no">Cambiar la hoja por una tilde</p><p class="no">Usar fondos sin contraste</p>
+  <p class="no">Convertirlo en contorno</p><p class="no">Cambiar la hoja por una tilde</p><p class="no">Usar fondos sin contraste</p>
   <p class="no">Poner Vital Grass sobre El Natural</p><p class="no">Aplicar transparencias</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">
    {mal(L+' style="filter:hue-rotate(150deg) saturate(1.6)">','Colores alterados')}
    {mal(L+' style="transform:scaleX(1.3);width:70%">','Deformado')}
    {mal(L+' style="transform:rotate(-14deg)">','Rotado')}
    {mal(L+' style="filter:drop-shadow(1.2mm 1.2mm .8mm rgba(0,0,0,.55))">','Sombra')}
-   {mal('<span style="font:800 11pt Arial,sans-serif;color:var(--bosque);white-space:nowrap">EL NATURAL</span>','Otra tipografía')}
+   {mal(L.replace('el-natural.png','el-natural_contorno.png')+'>','En contorno')}
    {mal('<span style="font:700 15pt Cormorant,serif;color:var(--bosque);white-space:nowrap">EL NÁTURAL</span>','Tilde en lugar de hoja')}
    {mal(L+'>','Fondo sin contraste',f'background:url(../sitio/img/local.jpg) center/cover')}
    {mal(f'<div style="display:flex;flex-direction:column;align-items:center;gap:2mm;width:80%">{im("vital-grass","width:70%;height:auto")}{im("el-natural","width:80%;height:auto")}</div>','Orden invertido')}
    {mal(L+' style="opacity:.3">','Transparencia')}</div>''')], 'crudo')
 
 # ================= 02 · SISTEMA VISUAL =================
-SW = [('Verde El Natural','#0B4212','11 66 18','C83 M0 Y73 K74','Logo, títulos y textos'),
-      ('Verde noche','#0B2A1C','11 42 28','C74 M0 Y33 K84','Fondos oscuros, web y negativos'),
-      ('Verde hoja','#397D3A','57 125 58','C80 M24 Y97 K9','Vital Grass, botones, destacados'),
-      ('Verde brote','#88C34A','136 195 74','C53 M0 Y87 K0','La hoja, acentos sobre oscuro'),
-      ('Beige natural','#F4EFDF','244 239 223','C6 M5 Y15 K0','Fondo principal'),
-      ('Arena clara','#EBD091','235 208 145','C0 M11 Y38 K8','Sellos, etiquetas, detalles cálidos')]
-sw = ''.join(f'<div class="sw"><div class="m" style="background:{h};{"box-shadow:inset 0 0 0 .25mm var(--linea)" if h=="#F4EFDF" else ""}"></div><div class="d"><b>{n}</b>{h}<br>RGB {r}<br>{c}</div></div>' for n,h,r,c,u in SW)
+SW = [('Verde bosque','#122F18','18 47 24','C90 M44 Y100 K56','Logo, títulos, textos y fondos oscuros'),
+      ('Verde hoja','#3D7D24','61 125 36','C74 M18 Y100 K8','Vital Grass, botones, destacados'),
+      ('Verde brote','#8BC34A','139 195 74','C56 M0 Y97 K0','Las hojas, acentos sobre oscuro'),
+      ('Arena clara','#EDE6D9','237 230 217','C7 M9 Y15 K0','Fondo principal, logo en negativo'),
+      ('Tierra','#D9C9A3','217 201 163','C14 M20 Y36 K0','Sellos, papel, etiquetas, detalles cálidos')]
+sw = ''.join(f'<div class="sw"><div class="m" style="background:{h};{"box-shadow:inset 0 0 0 .25mm var(--linea)" if h=="#EDE6D9" else ""}"></div><div class="d"><b>{n}</b>{h}<br>RGB {r}<br>{c}</div></div>' for n,h,r,c,u in SW)
 pag('02 · Sistema visual', [
  M('2.1', 'Paleta de color',
-  '''<p class="lead">Seis colores tomados del cultivo y del logo: el verde de las letras, la noche, la hoja, el brote, la fibra natural y la arena.</p>
+  '''<p class="lead">Cinco colores tomados del cultivo: el bosque, la hoja, el brote, la arena y la tierra.</p>
   <table>''' + ''.join(f'<tr><td><b>{n}</b></td><td>{u}</td></tr>' for n,h,r,c,u in SW) + '''</table>
-  <p class="nota">El verde El Natural sale del logo nuevo. Pantone a definir con prueba de color.</p>''',
+  <p class="nota">Pantone a definir con prueba de color. En la web, el fondo oscuro es verde bosque.</p>''',
   f'<div class="gr" style="grid-template-columns:repeat(3,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)">{sw}</div>'),
  M('2.2', 'Proporción y contraste',
-  '''<p class="lead">Beige y los verdes oscuros ocupan la mayor superficie. El brote es el acento: poco y en el lugar justo.</p>
-  <p class="si">Verde El Natural sobre beige y crema sobre noche: contraste AA.</p><p class="si">Blanco sobre hoja para botones y titulares.</p>
-  <p class="no">Brote sobre beige para textos: no se lee.</p><p class="no">Arena clara para textos sobre beige.</p>''',
+  '''<p class="lead">Arena clara y verde bosque ocupan la mayor superficie. El brote es el acento: poco y en el lugar justo.</p>
+  <p class="si">Bosque sobre arena y arena sobre bosque: contraste AA.</p><p class="si">Blanco sobre hoja para botones y titulares.</p>
+  <p class="no">Brote sobre beige para textos: no se lee.</p><p class="no">Tierra para textos sobre arena clara.</p>''',
   '''<div class="gr" style="grid-template-rows:minmax(0,1.1fr) minmax(0,1fr)">
    <div style="display:flex;border-radius:2mm;overflow:hidden;font-size:9pt;font-weight:600">
-    <div style="flex:45;background:#F4EFDF;box-shadow:inset 0 0 0 .25mm var(--linea);padding:3mm;display:flex;align-items:flex-end">Beige 45%</div>
-    <div style="flex:18;background:#0B2A1C;color:#f4efdf;padding:3mm;display:flex;align-items:flex-end">Noche 18%</div>
-    <div style="flex:12;background:#0B4212;color:#f4efdf;padding:3mm 2mm;display:flex;align-items:flex-end">12%</div>
-    <div style="flex:13;background:#397D3A;color:#fff;padding:3mm 2mm;display:flex;align-items:flex-end">13%</div>
-    <div style="flex:7;background:#88C34A"></div><div style="flex:5;background:#EBD091"></div></div>
+    <div style="flex:45;background:#EDE6D9;box-shadow:inset 0 0 0 .25mm var(--linea);padding:3mm;display:flex;align-items:flex-end">Arena 45%</div>
+    <div style="flex:30;background:#122F18;color:#EDE6D9;padding:3mm;display:flex;align-items:flex-end">Bosque 30%</div>
+    <div style="flex:13;background:#3D7D24;color:#fff;padding:3mm 2mm;display:flex;align-items:flex-end">13%</div>
+    <div style="flex:7;background:#8BC34A"></div><div style="flex:5;background:#D9C9A3"></div></div>
    <div class="gr" style="grid-template-columns:repeat(4,1fr)">
-    <div class="tile" style="background:#F4EFDF;box-shadow:inset 0 0 0 .25mm var(--linea);font:600 22pt Cormorant,serif;color:#0B4212">Aa</div>
-    <div class="tile b" style="font:600 22pt Cormorant,serif;color:#F4EFDF">Aa</div>
+    <div class="tile" style="background:#EDE6D9;box-shadow:inset 0 0 0 .25mm var(--linea);font:600 22pt Cormorant,serif;color:#122F18">Aa</div>
+    <div class="tile b" style="font:600 22pt Cormorant,serif;color:#EDE6D9">Aa</div>
     <div class="tile h" style="font:600 22pt Cormorant,serif;color:#fff">Aa</div>
-    <div class="tile b" style="font:600 22pt Cormorant,serif;color:#88C34A">Aa</div></div></div>''')], 'crudo', r='1.1fr 0.9fr')
+    <div class="tile b" style="font:600 22pt Cormorant,serif;color:#8BC34A">Aa</div></div></div>''')], 'crudo', r='1.1fr 0.9fr')
 
 pag('02 · Sistema visual', [
  M('2.3', 'Tipografías',
@@ -313,7 +318,7 @@ pag('02 · Sistema visual', [
 pag('02 · Sistema visual', [
  M('2.5', 'Iconografía',
   '''<p class="lead">Cinco íconos de trazo orgánico dentro de un círculo. Funcionan como sello de calidad.</p>
-  <p>Verde sobre beige, o blanco y brote sobre verde noche. Tamaño mínimo: 10 mm o 40 px.</p>
+  <p>Verde sobre beige, o blanco y brote sobre verde bosque. Tamaño mínimo: 10 mm o 40 px.</p>
   <p class="nota">"Orgánico", "Prensado en frío" y "Sin aditivos" se usan solo validados por El Natural; orgánico, con certificación vigente.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(5,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)">
    {icon("natural")}{icon("aditivos")}{icon("organico")}{icon("frio")}{icon("vida")}
@@ -326,21 +331,21 @@ pag('02 · Sistema visual', [
   f'''<div class="gr" style="grid-template-columns:1.1fr 1fr 1fr"><img class="ph" src="{W}botella.jpg" alt=""><img class="ph" src="{W}kit.jpg" alt=""><img class="ph" src="{W}tag.jpg" alt=""></div>''')], 'crudo')
 
 SELLO = f'''<svg viewBox="0 0 120 120" style="position:absolute;right:7%;bottom:7%;width:34%;height:auto"><defs><path id="cs" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
-<circle cx="60" cy="60" r="58" fill="#0B2A1C" stroke="#EBD091" stroke-width=".8"/><text font-family="Cinzel" font-size="9" fill="#EBD091" letter-spacing="1"><textPath href="#cs" textLength="280">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text>
-<image href="{N}hojas-crema.png" x="44" y="38" width="32" height="42"/></svg>'''
+<circle cx="60" cy="60" r="58" fill="#122F18" stroke="#D9C9A3" stroke-width=".8"/><text font-family="Cinzel" font-size="9" fill="#D9C9A3" letter-spacing="1"><textPath href="#cs" textLength="280">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text>
+<image href="{N}isotipo-crema.png" x="36" y="36" width="48" height="48"/></svg>'''
 pag('02 · Sistema visual', [
  M('2.7', 'Señas propias',
   '''<p class="lead">Tres recursos que se reconocen aunque no se vea el logo.</p>
   <p><b>El arco.</b> El producto se muestra dentro de un arco, como una ventana a la tierra.</p>
-  <p><b>El sello que gira.</b> "Cultivo propio · Prensado en frío · Nordelta" en un círculo arena sobre verde noche.</p>
-  <p><b>La hoja.</b> Remate de títulos, avatar, favicon y cierres.</p>''',
+  <p><b>El sello que gira.</b> "Cultivo propio · Prensado en frío · Nordelta" en un círculo tierra sobre verde bosque.</p>
+  <p><b>El isotipo.</b> La A con la hoja: avatar, favicon, sellos y cierres.</p>''',
   f'''<div class="gr" style="grid-template-columns:1.3fr 1fr">
    <div class="fig"><div class="tile b" style="position:relative"><div style="width:50%;height:82%;border-radius:200mm 200mm 2mm 2mm;overflow:hidden;box-shadow:0 0 0 .5mm var(--tierra)"><img src="{W}botella.jpg" style="width:100%;height:100%;object-fit:cover" alt=""></div>{SELLO}</div><p class="cap"><b>Arco y sello</b> · como en la portada de la web</p></div>
-   {fig(im('hojas','height:66%;width:auto'),'<b>La hoja</b> · símbolo de la familia','tile t')}</div>'''),
+   {fig(im('isotipo_bosque','height:72%;width:auto'),'<b>El isotipo</b> sobre tierra','tile t')}</div>'''),
  M('2.8', 'Cómo nos diferenciamos',
   '''<p class="lead">Hay otras marcas naturales con serif y verde. Estas reglas hacen que El Natural no se confunda con ninguna.</p>''',
   '''<div class="gr" style="grid-template-columns:1fr 1fr">
-   <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">NOS DISTINGUE</p><p class="si">La hoja en la A y el acento propio: El NÁtural.</p><p class="si">Siempre "El Natural", con artículo.</p><p class="si">Verde noche y arena clara como fondo de marca.</p><p class="si">Fotos reales del cultivo y de Nordelta.</p><p class="si">El arco y el sello que gira.</p><p class="si">Ritual diario y comunidad.</p></div>
+   <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">NOS DISTINGUE</p><p class="si">La hoja en la A y el acento propio: El NÁtural.</p><p class="si">Siempre "El Natural", con artículo.</p><p class="si">Verde bosque, arena y tierra como fondos de marca.</p><p class="si">Fotos reales del cultivo y de Nordelta.</p><p class="si">El arco y el sello que gira.</p><p class="si">Ritual diario y comunidad.</p></div>
    <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600;margin-bottom:1mm">EVITAMOS</p><p class="no">Sans gruesa en títulos.</p><p class="no">"Natural" solo, sin artículo.</p><p class="no">Blanco puro y naranja como fondo.</p><p class="no">Paisajes ilustrados y stock genérico.</p><p class="no">Hojas sueltas de clip art.</p><p class="no">Hablar de dietas o promesas de salud.</p></div></div>''')])
 
 # ================= 03 · APLICACIONES =================
@@ -353,31 +358,31 @@ pag('03 · Aplicaciones', [
   <p class="nota">Rotulado según el Código Alimentario Argentino. {FOTO_NOTA}</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'botella.jpg','<b>Botella</b>')}{foto(W+'sachet.jpg','<b>Sachet</b>')}{foto(W+'caja.jpg','<b>Caja</b>')}</div>'''),
  M('3.2', 'Indumentaria y merchandising',
-  '''<p class="lead">Telas naturales en verde noche y crudo, bordado o serigrafía en una tinta.</p>
-  <p><b>Uniforme de tienda.</b> Remera verde noche con la hoja en arena clara, delantal de lino crudo y credencial beige.</p>
+  '''<p class="lead">Telas naturales en verde bosque y crudo, bordado o serigrafía en una tinta.</p>
+  <p><b>Uniforme de tienda.</b> Remera verde bosque con el isotipo en tierra, delantal de lino crudo y credencial beige.</p>
   <p class="nota">Propuesta orientativa de Nexo Social Media. Tela, proveedor y talles a definir.</p>''',
   f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'tote.jpg','<b>Tote</b> · lona')}{foto(W+'gorra.jpg','<b>Gorra</b> · bordado')}{foto(W+'tag.jpg','<b>Etiqueta</b> · cartulina y yute')}</div>''')])
 
 pag('03 · Aplicaciones', [
  M('3.3', 'Tienda Nordelta',
   '''<p class="lead">La filosofía hecha espacio: cultivo a la vista, madera, ladrillo y verde.</p>
-  <p><b>Fachada.</b> Marquesina verde noche con letras corpóreas beige y la hoja de la A en verde brote.</p><p><b>Interior.</b> Pared de marca, estanterías de cultivo, barra de degustación.</p>
+  <p><b>Fachada.</b> Marquesina verde bosque con letras corpóreas beige y la hoja de la A en verde brote.</p><p><b>Interior.</b> Pared de marca, estanterías de cultivo, barra de degustación.</p>
   <p><b>Cartel.</b> Circular, beige, logo apilado, soporte de hierro.</p>''',
   f'''<div class="gr" style="grid-template-columns:1.6fr 1fr"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}cartel.jpg" alt=""></div>'''),
  M('3.4', 'Papelería',
   '''<p class="lead">Papel con textura natural, una o dos tintas.</p>
-  <p><b>Tarjeta</b> 85 × 55 mm, frente verde noche con el logo a color.</p><p><b>Hoja A4</b> con logo sin bajada arriba y pie arena clara.</p><p><b>Sticker</b> circular arena clara con la hoja.</p>
+  <p><b>Tarjeta</b> 85 × 55 mm, frente verde bosque con el isotipo.</p><p><b>Hoja A4</b> con logo sin bajada arriba y pie arena clara.</p><p><b>Sticker</b> circular tierra con el isotipo.</p>
   <p class="nota">Teléfono y mail a definir.</p>''',
   f'''<div class="gr" style="grid-template-columns:1fr 1fr 0.8fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr)">
-   <div class="tile b" style="box-shadow:0 .6mm 2mm rgba(0,0,0,.2)">{im('el-natural-crema','width:78%;height:auto')}</div>
-   <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.12)"><div style="display:flex;justify-content:space-between;width:100%"><div><b style="font:600 13pt Cormorant,serif;color:var(--bosque)">Nombre Apellido</b><div style="font-size:7.5pt;color:var(--mut)">Rol · El Natural</div></div>{im('hojas','height:10mm;width:auto')}</div><div style="font-size:7.5pt;line-height:1.45">@elnaturalvitalgrass<br>Nordelta, Buenos Aires</div></div>
-   <div class="tile" style="background:transparent;grid-row:span 2;flex-direction:column;gap:5mm"><div style="width:86%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center">{im('hojas_bosque','height:56%;width:auto')}</div><span class="cap"><b>Sticker</b> arena clara</span></div>
+   <div class="tile b" style="box-shadow:0 .6mm 2mm rgba(0,0,0,.2)">{im('isotipo-crema','height:70%;width:auto')}</div>
+   <div class="tile w" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.12)"><div style="display:flex;justify-content:space-between;width:100%"><div><b style="font:600 13pt Cormorant,serif;color:var(--bosque)">Nombre Apellido</b><div style="font-size:7.5pt;color:var(--mut)">Rol · El Natural</div></div>{im('isotipo','height:11mm;width:auto')}</div><div style="font-size:7.5pt;line-height:1.45">@elnaturalvitalgrass<br>Nordelta, Buenos Aires</div></div>
+   <div class="tile" style="background:transparent;grid-row:span 2;flex-direction:column;gap:5mm"><div style="width:86%;aspect-ratio:1;border-radius:50%;background:var(--tierra);display:flex;align-items:center;justify-content:center">{im('isotipo_bosque','height:78%;width:auto')}</div><span class="cap"><b>Sticker</b> tierra</span></div>
    <div class="tile w" style="grid-column:span 2;flex-direction:row;align-items:center;justify-content:flex-start;padding:5% 6%;gap:6%;box-shadow:0 .6mm 2mm rgba(0,0,0,.12)">{im('el-natural-palabra','width:36%;height:auto')}<div style="flex:1;display:grid;gap:2mm"><i style="height:1mm;background:#e8e1cc;width:70%"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc"></i><i style="height:1mm;background:#e8e1cc;width:80%"></i><i style="height:1mm;background:var(--tierra);margin-top:2mm"></i></div></div></div>''')], 'crudo')
 
 pag('03 · Aplicaciones', [
  M('3.5', 'Redes sociales',
   '''<p class="lead">Instagram es el canal diario: una grilla que alterna foto real, pieza editorial y producto.</p>
-  <table><tr><td><b>Post y carrusel</b></td><td>1080 × 1350</td></tr><tr><td><b>Historia y reel</b></td><td>1080 × 1920</td></tr><tr><td><b>Foto de perfil</b></td><td>La hoja sobre verde noche</td></tr><tr><td><b>Destacadas</b></td><td>Ícono verde sobre beige</td></tr></table>
+  <table><tr><td><b>Post y carrusel</b></td><td>1080 × 1350</td></tr><tr><td><b>Historia y reel</b></td><td>1080 × 1920</td></tr><tr><td><b>Foto de perfil</b></td><td>Isotipo sobre verde bosque</td></tr><tr><td><b>Destacadas</b></td><td>Ícono verde sobre beige</td></tr></table>
   <p class="nota">Zona segura en historias: 250 px libres arriba y abajo.</p>''',
   f'''<div class="gr" style="grid-template-columns:1.6fr 1fr">
    <div class="gr" style="grid-template-columns:repeat(3,1fr);gap:1mm">
@@ -386,12 +391,23 @@ pag('03 · Aplicaciones', [
    <div class="tile b" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:7% 7%;border-radius:3mm">
     <span style="font:500 7pt Cinzel,serif;letter-spacing:.16em;color:#a9bfa8">UNIVERSO NATURAL</span>
     <span style="font:600 17pt/1.05 Cormorant,serif;color:#f4efdf">Clorofila: qué sabemos y qué no</span>
-    <span style="display:flex;justify-content:space-between;width:100%;align-items:center">{im('hojas-crema','height:9mm;width:auto')}<span style="font-size:7pt;font-weight:600;background:var(--brote);color:var(--noche);padding:1.2mm 2.5mm;border-radius:5mm">Leé más</span></span></div></div>'''),
+    <span style="display:flex;justify-content:space-between;width:100%;align-items:center">{im('isotipo-crema','height:10mm;width:auto')}<span style="font-size:7pt;font-weight:600;background:var(--brote);color:var(--noche);padding:1.2mm 2.5mm;border-radius:5mm">Leé más</span></span></div></div>'''),
  M('3.6', 'Web',
-  '''<p class="lead">El centro institucional, de conocimiento y comunidad. Portada en verde noche con el arco, el sello que gira y mucho aire.</p>
-  <table><tr><td><b>Fondo</b></td><td>#F4EFDF · oscuro #0B2A1C</td></tr><tr><td><b>Texto</b></td><td>#0B4212 · claro #F4EFDF</td></tr>
+  '''<p class="lead">El centro institucional, de conocimiento y comunidad. Portada en verde bosque con el arco, el sello que gira y mucho aire.</p>
+  <table><tr><td><b>Fondo</b></td><td>#EDE6D9 · oscuro #122F18</td></tr><tr><td><b>Texto</b></td><td>#122F18 · claro #EDE6D9</td></tr>
   <tr><td><b>Botones</b></td><td>Píldora · tarjetas redondeadas</td></tr><tr><td><b>Ancho</b></td><td>1240 px máximo</td></tr></table>''',
   '''<div class="gr" style="grid-template-columns:3.2fr 1fr;align-items:center"><img src="img/web-desktop.jpg" style="width:100%;max-height:100%;object-fit:contain;border-radius:2mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)" alt=""><img src="img/web-mobile.jpg" style="width:100%;max-height:100%;object-fit:contain;border-radius:3mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)" alt=""></div>''')])
+
+R_ = 'img/ref/'
+def mk(f, cap, st=''):
+    return f'<div class="fig" style="{st}"><img class="ph" src="{R_}{f}.jpg" alt=""><p class="cap">{cap}</p></div>'
+pag('03 · Aplicaciones', [
+ M('3.8', 'La marca aplicada',
+  '''<p class="lead">Mockups de referencia para producto, tienda y merchandising: el isotipo en gorra y tarjetas, la firma completa en packaging y fachada.</p>
+  <p class="nota">Imágenes conceptuales. Los textos chicos son ilustrativos y en algunas el logo está redibujado; para producir se usan siempre los archivos oficiales. En los textos de las piezas se escribe "El Natural", sin tilde.</p>''',
+  f'''<div class="gr mk6" style="gap:3mm">
+   {mk('botella','<b>Botella</b>')}{mk('pouch','<b>Pouch</b>')}{mk('caja','<b>Caja</b>')}{mk('local','<b>Fachada</b> Nordelta')}
+   {mk('tote','<b>Tote</b> de lona')}{mk('gorra','<b>Gorra</b> · isotipo')}{mk('tag','<b>Etiqueta</b>')}{mk('tarjetas','<b>Tarjetas</b>')}</div>''', 'st')])
 
 pag('03 · Aplicaciones · Cierre', [
  M('3.7', 'Identidad verbal',
@@ -405,7 +421,7 @@ pag('03 · Aplicaciones · Cierre', [
   '''<p class="lead">Este manual es la referencia para cualquier pieza de El Natural y Vital Grass: impresa, digital o en el espacio físico. Ante una duda, la regla es volver a lo esencial.</p>''',
   f'''<div class="gr arch" style="grid-template-columns:1.25fr 1fr;grid-auto-rows:auto;align-content:start;gap:7mm">
    <div><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">FORMATOS</p><ul class="lista"><li><span>Web, redes y presentaciones</span><span>PNG transparente</span></li><li><span>Pantallas y video</span><span>Versión luz</span></li><li><span>Imprenta y gran formato</span><span>Vector · pendiente</span></li><li><span>Color impreso / pantalla</span><span>CMYK / HEX · RGB</span></li><li><span>Tipografías</span><span>Google Fonts</span></li></ul></div>
-   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar archivos oficiales, nunca capturas</span></li><li><span>La hoja de la A no se toca</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
+   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar archivos oficiales, nunca capturas</span></li><li><span>La hoja de la A y el isotipo no se tocan</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
    <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:4mm">{im('el-natural-palabra','height:10mm;width:auto')}<p style="font-size:8.5pt;line-height:1.5;color:var(--mut);text-align:right"><b style="color:var(--tx)">Fabricio Benjamín Ortega · Nexo Social Media</b> · Dirección creativa y producción integral<br>Micaela Liporacci · Dirección de Social Media &nbsp;·&nbsp; Federico Aguirre · Dirección general</p></div></div>''', 'st')], 'crudo', r='0.95fr 1.05fr')
 
 
@@ -421,7 +437,7 @@ def build(o):
     out.append(f'''<section class="pag portada"><div class="marca"><img class="le" src="{N}el-natural.png" alt="El Natural"><img class="vg" src="{N}vital-grass-bajada.png" alt="Vital Grass"></div>
 <div class="pie"><div><div class="t">Manual de marca</div><div class="s">El Natural × Vital Grass · versión 3.0 · logo nuevo · diciembre 2026</div></div>
 <div class="idx">{''.join(idx)}</div>
-<div class="cred"><span>Dirección creativa y producción integral<br><strong>Nexo Social Media</strong></span><img src="{N}hojas-crema.png" style="height:15mm" alt=""></div></div></section>''')
+<div class="cred"><span>Dirección creativa y producción integral<br><strong>Nexo Social Media</strong></span><img src="{N}isotipo-crema.png" style="height:17mm" alt=""></div></div></section>''')
     for n, p in enumerate(P, 2):
         out.append(f'''<section class="pag {p["tema"]}{' solo' if p['solo'] else ''}" style="--r:{p['r']};--c:{p['c']}"><div class="run"><span><b>El Natural</b> · Manual de marca</span><span>{p["sec"]}</span></div>
 <div class="mods{' solo' if p['solo'] else ''}">{''.join(p["mods"])}</div>
