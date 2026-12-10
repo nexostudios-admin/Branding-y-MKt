@@ -18,7 +18,7 @@ CSS = r'''
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-400-normal.woff2);font-weight:400}
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-600-normal.woff2);font-weight:600}
-:root{--bosque:#122F18;--noche:#122F18;--hoja:#3D7D24;--brote:#8BC34A;--beige:#EDE6D9;--tierra:#D9C9A3;--crudo:#F7F3EA;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
+:root{--bosque:#122F18;--noche:#122F18;--hoja:#3D7D24;--brote:#8BC34A;--beige:#EDE6D9;--tierra:#EBD091;--crudo:#F7F3EA;--tx:#173628;--mut:#4f6457;--linea:#d8cdb0;--mal:#b3261e}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html,body{background:#777}
 body{font:400 10.5pt/1.5 Montserrat,sans-serif;color:var(--tx);-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -283,7 +283,7 @@ SW = [('Verde bosque','#122F18','18 47 24','C90 M44 Y100 K56','Logo, títulos, t
       ('Verde hoja','#3D7D24','61 125 36','C74 M18 Y100 K8','Vital Grass, botones, destacados'),
       ('Verde brote','#8BC34A','139 195 74','C56 M0 Y97 K0','Las hojas, acentos sobre oscuro'),
       ('Arena clara','#EDE6D9','237 230 217','C7 M9 Y15 K0','Fondo principal, logo en negativo'),
-      ('Tierra','#D9C9A3','217 201 163','C14 M20 Y36 K0','Sellos, papel, etiquetas, detalles cálidos')]
+      ('Tierra','#EBD091','235 208 145','C0 M11 Y38 K8','Sellos, papel, etiquetas, detalles cálidos')]
 sw = ''.join(f'<div class="sw"><div class="m" style="background:{h};{"box-shadow:inset 0 0 0 .25mm var(--linea)" if h=="#EDE6D9" else ""}"></div><div class="d"><b>{n}</b>{h}<br>RGB {r}<br>{c}</div></div>' for n,h,r,c,u in SW)
 pag('02 · Sistema visual', [
  M('2.1', 'Paleta de color',
@@ -300,7 +300,7 @@ pag('02 · Sistema visual', [
     <div style="flex:45;background:#EDE6D9;box-shadow:inset 0 0 0 .25mm var(--linea);padding:3mm;display:flex;align-items:flex-end">Arena 45%</div>
     <div style="flex:30;background:#122F18;color:#EDE6D9;padding:3mm;display:flex;align-items:flex-end">Bosque 30%</div>
     <div style="flex:13;background:#3D7D24;color:#fff;padding:3mm 2mm;display:flex;align-items:flex-end">13%</div>
-    <div style="flex:7;background:#8BC34A"></div><div style="flex:5;background:#D9C9A3"></div></div>
+    <div style="flex:7;background:#8BC34A"></div><div style="flex:5;background:#EBD091"></div></div>
    <div class="gr" style="grid-template-columns:repeat(4,1fr)">
     <div class="tile" style="background:#EDE6D9;box-shadow:inset 0 0 0 .25mm var(--linea);font:600 22pt Cormorant,serif;color:#122F18">Aa</div>
     <div class="tile b" style="font:600 22pt Cormorant,serif;color:#EDE6D9">Aa</div>
@@ -346,7 +346,7 @@ pag('02 · Sistema visual', [
   f'''<div class="gr" style="grid-template-columns:1.1fr 1fr 1fr"><img class="ph" src="{W}botella.jpg" alt=""><img class="ph" src="{W}pasto.jpg" alt=""><img class="ph" src="{W}tag.jpg" alt=""></div>''')], 'crudo')
 
 SELLO = f'''<svg viewBox="0 0 120 120" style="position:absolute;right:7%;bottom:7%;width:34%;height:auto"><defs><path id="cs" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
-<circle cx="60" cy="60" r="58" fill="#122F18" stroke="#D9C9A3" stroke-width=".8"/><text font-family="Cinzel" font-size="9" fill="#D9C9A3" letter-spacing="1"><textPath href="#cs" textLength="280">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text>
+<circle cx="60" cy="60" r="58" fill="#122F18" stroke="#EBD091" stroke-width=".8"/><text font-family="Cinzel" font-size="9" fill="#EBD091" letter-spacing="1"><textPath href="#cs" textLength="280">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text>
 <image href="{N}isotipo-crema.png" x="36" y="36" width="48" height="48"/></svg>'''
 pag('02 · Sistema visual', [
  M('2.7', 'Señas propias',

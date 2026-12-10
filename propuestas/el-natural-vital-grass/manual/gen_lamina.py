@@ -5,7 +5,7 @@ N, R, S = 'img/n/', 'img/mock/', 'img/svg/'
 
 PAL = [('Verde bosque', '#122F18', 'C90 M44 Y100 K56'), ('Verde hoja', '#3D7D24', 'C74 M18 Y100 K8'),
        ('Verde brote', '#8BC34A', 'C56 M0 Y97 K0'), ('Arena clara', '#EDE6D9', 'C7 M9 Y15 K0'),
-       ('Tierra', '#D9C9A3', 'C14 M20 Y36 K0')]
+       ('Tierra', '#EBD091', 'C0 M11 Y38 K8')]
 ICO = [('100-natural', 'Natural'), ('organico', 'Orgánico'), ('prensado-en-frio', 'Prensado<br>en frío'),
        ('sin-aditivos', 'Sin<br>aditivos'), ('fuente-de-vida', 'Fuente<br>de vida')]
 L = f'<img src="{N}el-natural.png" alt=""'
@@ -24,7 +24,7 @@ CSS = '''
 @font-face{font-family:Allura;src:url(fonts/allura-latin-400-normal.woff2)}
 @font-face{font-family:Cinzel;src:url(fonts/cinzel-latin-500-normal.woff2);font-weight:500}
 @page{size:210mm 297mm;margin:0}
-:root{--b:#122F18;--h:#3D7D24;--br:#8BC34A;--a:#EDE6D9;--t:#D9C9A3;--c:#F7F3EA;--l:#d4c9ad;--mut:#4f6457;--mal:#b3261e}
+:root{--b:#122F18;--h:#3D7D24;--br:#8BC34A;--a:#EDE6D9;--t:#EBD091;--c:#F7F3EA;--l:#d4c9ad;--mut:#4f6457;--mal:#b3261e}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#777}
 body{font:400 7.6pt/1.4 Montserrat,sans-serif;color:var(--b);-webkit-print-color-adjust:exact;print-color-adjust:exact}
