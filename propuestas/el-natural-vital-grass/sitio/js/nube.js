@@ -27,7 +27,7 @@
   function avatar(p, tam) {
     const st = tam ? `width:${tam}px;height:${tam}px` : '';
     if (p.avatar && urlOk(p.avatar)) return `<span class="av" style="${st};background:var(--line)"><img src="${esc(p.avatar)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></span>`;
-    if (p.rol === 'admin' || p.rol === 'moderador') return `<span class="av" style="${st};background:#122F18"><img src="img/marca/isotipo-crema.png" alt="" style="width:80%"></span>`;
+    if (p.rol === 'admin' || p.rol === 'moderador') return `<span class="av" style="${st};background:#122F18"><img src="img/marca/isotipo-crema.png?v=679ea22f" alt="" style="width:80%"></span>`;
     return `<span class="av" style="${st};background:${color(p.nombre)}">${esc(ini(p.nombre))}</span>`;
   }
   const insignia = rol => rol === 'admin' ? ' <span class="chip" style="font-size:11px;padding:1px 8px">Equipo El Natural</span>' : rol === 'moderador' ? ' <span class="chip azul" style="font-size:11px;padding:1px 8px">Moderación</span>' : '';

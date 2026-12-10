@@ -409,3 +409,20 @@ pagina('cuenta.html', 'Mi cuenta · El Natural', 'Ingresá a la comunidad El Nat
 pagina('perfil.html', 'Perfil · Comunidad El Natural', 'Perfil de un miembro de la comunidad El Natural × Vital Grass.', '''
 <section class="band"><div class="wrap" id="perfil" style="max-width:880px"><p class="muted">Cargando…</p></div></section>
 ''', scripts=NUBE + ('perfil.js',), top='claro')
+
+
+# Versionado de imágenes: cada referencia a img/… lleva ?v=<hash del archivo>,
+# así los navegadores bajan la imagen nueva apenas cambia (aunque esté en caché).
+import os, hashlib, re as _re, glob as _glob
+_RAIZ = os.path.dirname(os.path.abspath(__file__))
+_IMG = _re.compile(r'((?:\.\./)?img/[\w./-]+\.(?:png|jpe?g|svg|webp|gif|ico))(?:\?v=[0-9a-f]+)?')
+def _ver(m):
+    ruta = os.path.join(_RAIZ, m.group(1).replace('../', ''))
+    if not os.path.isfile(ruta):
+        return m.group(1)
+    return m.group(1) + '?v=' + hashlib.sha1(open(ruta, 'rb').read()).hexdigest()[:8]
+for _f in _glob.glob(os.path.join(_RAIZ, '*.html')) + [os.path.join(_RAIZ, 'css', 'estilo.css')] + _glob.glob(os.path.join(_RAIZ, 'js', '*.js')):
+    _t = open(_f, encoding='utf-8').read()
+    _n = _re.sub(r'(?<![/\w])' + _IMG.pattern, _ver, _t)
+    if _n != _t:
+        open(_f, 'w', encoding='utf-8').write(_n)

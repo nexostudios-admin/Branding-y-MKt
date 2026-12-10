@@ -31,7 +31,7 @@ window.EVENTOS = [
           <h3>${e.titulo}</h3><p>${e.texto}</p>
           <div class="meta"><span><b>Lugar</b> ${e.lugar}</span><span><b>Fecha</b> ${e.dia ? e.dia + ' de ' + MES[e.mes - 1].toLowerCase() : 'a confirmar'}</span></div>
           <div class="acc"><a class="btn chico fill" data-ig-dm href="#">Quiero ir</a><a class="btn chico" data-ig href="#">Novedades en Instagram</a></div></div>
-        <img src="img/${e.img}.jpg" alt="" loading="lazy">
+        <img src="img/${e.img}.jpg?v=3" alt="" loading="lazy">
       </article>`).join('');
     const C = window.SITIO, ig = C.instagram, wa = C.whatsapp;
     const dm = wa.numero ? 'https://wa.me/' + wa.numero : 'https://ig.me/m/' + ig.usuario;

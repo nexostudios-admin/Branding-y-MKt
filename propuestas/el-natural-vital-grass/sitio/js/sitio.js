@@ -70,7 +70,7 @@
       const s = document.createElement('script'); s.async = true; s.src = 'https://www.instagram.com/embed.js'; document.body.appendChild(s);
     } else {
       const fotos = ['botella', 'local', 'kit', 'sachet', 'tag', 'caja'];
-      box.innerHTML = fotos.map(f => `<a href="${ig.url}" target="_blank" rel="noopener" aria-label="Ver en Instagram"><img src="img/${f}.jpg" alt="" loading="lazy"></a>`).join('');
+      box.innerHTML = fotos.map(f => `<a href="${ig.url}" target="_blank" rel="noopener" aria-label="Ver en Instagram"><img src="img/${f}.jpg?v=3" alt="" loading="lazy"></a>`).join('');
     }
   }
   // Aparición suave al hacer scroll y cifras que cuentan
