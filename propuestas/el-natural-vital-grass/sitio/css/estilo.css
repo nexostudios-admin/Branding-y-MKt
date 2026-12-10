@@ -45,10 +45,10 @@ body.claro-top{padding-top:84px}
 body.oscuro-top .top:not(.solido){color:var(--crema)}
 .nav{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:28px}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
-.marca img{height:46px;width:auto}
+.marca img{height:50px;width:auto}
 .marca .m-crema,body.oscuro-top .top:not(.solido) .marca .m-color{display:none}
 body.oscuro-top .top:not(.solido) .marca .m-crema{display:block}
-.top.solido .marca img{height:40px}
+.top.solido .marca img{height:42px}
 .links{display:flex;gap:26px;margin-left:auto;font-size:13.5px;font-weight:500;letter-spacing:.02em}
 .links a{text-decoration:none;padding:6px 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .35s var(--ease)}
 .links a:hover,.links a[aria-current=page]{background-size:100% 1.5px}
