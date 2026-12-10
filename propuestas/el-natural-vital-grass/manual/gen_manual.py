@@ -106,9 +106,17 @@ img.ph{width:100%;height:100%;object-fit:cover;border-radius:2mm;display:block}
 .portada{padding:0;display:grid}
 .v .portada{grid-template-rows:1fr auto}
 .h .portada{grid-template-columns:1.15fr 1fr}
-.portada .marca{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9mm}
-.v .portada .le{width:156mm}.h .portada .le{width:128mm}
-.v .portada .vg{width:104mm}.h .portada .vg{width:88mm}
+.portada .marca{display:flex;flex-direction:column}
+.portada .marca{position:relative;align-items:flex-start;justify-content:center;padding:0 0 0 14mm;overflow:hidden}
+.portada .marca::before{content:"";position:absolute;right:0;top:0;bottom:0;width:var(--pw);background:url(img/mock/pasto.jpg) center/cover}
+.portada .marca::after{content:"";position:absolute;right:0;top:0;bottom:0;width:var(--pw);background:linear-gradient(90deg,var(--beige) 0%,rgba(237,230,217,.75) 25%,rgba(237,230,217,0) 60%)}
+.v .portada{--pw:50%}.h .portada{--pw:40%}
+.portada .marca>*{position:relative;z-index:1}
+.portada .lab{position:absolute;top:12mm;left:14mm;font:600 7.5pt Montserrat;letter-spacing:.12em;text-transform:uppercase;padding-bottom:2mm;border-bottom:.35mm solid var(--hoja);line-height:1.5}
+.portada .fir{display:flex;flex-direction:column;align-items:center;gap:6mm}
+.portada .ig{display:flex;align-items:center;gap:2mm;font:600 9pt Montserrat;color:var(--bosque)}.portada .ig svg{width:5mm;height:5mm}
+.v .portada .le{width:112mm}.h .portada .le{width:92mm}
+.v .portada .vg{width:76mm}.h .portada .vg{width:62mm}
 .portada .pie{background:var(--noche);color:#eef0e2;padding:12mm 14mm;display:flex;flex-direction:column;gap:7mm}
 .h .portada .pie{justify-content:space-between;padding:16mm 14mm 12mm}
 .portada .pie .t{font:600 34pt/1 Cormorant,serif;color:#f4efdf}
@@ -152,6 +160,13 @@ def pag(sec, mods, tema='', r='1fr 1fr', c='1fr 1fr'):
 FOTO_NOTA = 'Mockups con los archivos oficiales del logo sobre escenas de referencia. Se reemplazan por las fotos del rodaje en Nordelta.'
 
 # ================= 01 · LA MARCA =================
+pag('Resumen', [
+ M('0', 'La marca en una hoja',
+  '''<p class="lead">El sistema completo de un vistazo: logo, versiones, paleta, tipografías, íconos, usos y aplicaciones.</p>
+  <p>Sirve para mandar a proveedores, imprentas y equipos. El detalle de cada regla está en las páginas siguientes.</p>
+  <p class="nota">También está como archivo aparte: Lámina de identidad El Natural (PDF y PNG).</p>''',
+  '<div class="gr" style="justify-items:center"><img src="img/lamina.jpg" style="height:100%;max-width:100%;object-fit:contain;box-shadow:0 1mm 4mm rgba(0,0,0,.18);border-radius:1mm" alt=""></div>')], 'crudo')
+
 pag('01 · La marca', [
  M('1.1', 'Volver a la tierra es volver a vos.',
   '''<p class="lead">El Natural cultiva su propio pasto de trigo y lo transforma en productos para el día a día. La promesa: volver a lo esencial, al origen, a la tierra.</p>
@@ -434,7 +449,7 @@ def build(o):
         for m in p['mods']:
             num = m.split('class="num">')[1].split('<')[0]; t = m.split('<h2>')[1].split('<')[0]
             idx.append(f'<div><span>{num}&nbsp;&nbsp;{t}</span><b>{n}</b></div>')
-    out.append(f'''<section class="pag portada"><div class="marca"><img class="le" src="{N}el-natural.png" alt="El Natural"><img class="vg" src="{N}vital-grass-bajada.png" alt="Vital Grass"></div>
+    out.append(f'''<section class="pag portada"><div class="marca"><span class="lab">Manual de marca<br>Versión 3.0</span><div class="fir"><img class="le" src="{N}el-natural.png" alt="El Natural"><img class="vg" src="{N}vital-grass-bajada.png" alt="Vital Grass"><span class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@elnaturalvitalgrass</span></div></div>
 <div class="pie"><div><div class="t">Manual de marca</div><div class="s">El Natural × Vital Grass · versión 3.0 · logo nuevo · diciembre 2026</div></div>
 <div class="idx">{''.join(idx)}</div>
 <div class="cred"><span>Dirección creativa y producción integral<br><strong>Nexo Social Media</strong></span><img src="{N}isotipo-crema.png" style="height:17mm" alt=""></div></div></section>''')

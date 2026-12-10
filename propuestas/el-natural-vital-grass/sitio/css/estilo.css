@@ -74,7 +74,7 @@ body.oscuro-top .top:not(.solido) .btn.compra{background:var(--brote);border-col
 .rueda{position:absolute;left:-58px;bottom:56px;width:150px;height:150px;border-radius:50%;background:var(--arena);color:var(--bosque);display:grid;place-items:center;box-shadow:0 20px 40px rgba(0,0,0,.25)}
 .rueda svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 22s linear infinite}
 .rueda text{font:600 11.5px Montserrat;letter-spacing:.26em;fill:var(--bosque)}
-.rueda img{width:56px}
+.rueda img{width:50px;transform:translateX(3px)}
 @keyframes gira{to{transform:rotate(360deg)}}
 .halo{position:absolute;inset:-12% -20%;background:radial-gradient(closest-side,rgba(136,195,74,.28),transparent);filter:blur(10px);z-index:-1}
 .bajar{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#c9d8c2;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none}

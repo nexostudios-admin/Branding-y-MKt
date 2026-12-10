@@ -122,7 +122,7 @@ pagina('index.html', 'El Natural · Sitio web oficial', 'El Natural cultiva su p
     <div class="acc rv" style="--d:.35s"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu primer shot</span></a><a class="btn" href="vital-grass.html">Conocer Vital Grass {FL}</a></div></div>
   <div class="arco rv" style="--d:.2s"><div class="halo"></div>
     <div class="marco"><img src="img/botella.jpg" alt="Botella de Vital Grass rodeada de pasto de trigo" fetchpriority="high"></div>
-    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text></svg><img src="img/marca/hojas.png" alt=""></div>
+    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text></svg><img src="img/marca/a-hoja.png" alt=""></div>
   </div>
 </div><a class="bajar" href="#nosotros">Descubrí</a></section>
 
@@ -233,7 +233,7 @@ pagina('vital-grass.html', 'Vital Grass · El Natural', 'Vital Grass: jugo de br
     <p class="lead rv" style="--d:.2s">Jugo de brotes jóvenes de trigo, cultivados y prensados en frío por El Natural. Clorofila de origen visible, para tomar cada mañana.</p>
     <div class="acc rv" style="--d:.3s"><a class="btn fill" data-compra href="#"><span data-compra-txt>Pedí tu shot</span></a><a class="btn" href="#faq">Preguntas frecuentes {FL}</a></div></div>
   <div class="arco rv" style="--d:.2s"><div class="halo"></div><div class="marco"><img src="img/botella.jpg" alt="Shot de Vital Grass" fetchpriority="high"></div>
-    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">UN SHOT · 30 ML · CADA MAÑANA ·</textPath></text></svg><img src="img/marca/hojas.png" alt=""></div></div>
+    <div class="rueda"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ" textLength="348" lengthAdjust="spacing">UN SHOT · 30 ML · CADA MAÑANA ·</textPath></text></svg><img src="img/marca/a-hoja.png" alt=""></div></div>
 </div></section>
 
 {CINTA}
