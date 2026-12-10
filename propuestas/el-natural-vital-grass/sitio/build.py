@@ -31,7 +31,7 @@ def pagina(archivo, titulo, desc, cuerpo, scripts=(), top='oscuro'):
 <meta property="og:title" content="{titulo}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{SITE_URL}/{"" if archivo == "index.html" else archivo}">
 <meta property="og:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:secure_url" content="{SITE_URL}/img/og-elnatural-oficial.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="El Natural · Sitio web oficial">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE_URL}/img/og-elnatural-oficial.jpg">
-<meta name="theme-color" content="#0b2a1c">
+<meta name="theme-color" content="#122F18">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 {FUENTES}
 <link rel="stylesheet" href="css/estilo.css">
@@ -99,7 +99,7 @@ COMPRA = f'''<section class="band" id="tienda"><div class="wrap">
 </div></section>'''
 
 GALERIA = [('botella', 'El shot de cada mañana'), ('local', 'Nuestro espacio'), ('kit', 'Caja regalo'), ('sachet', 'Sachet'),
-           ('tag', 'Hecho a mano'), ('caja', 'Vital Grass en caja'), ('tote', 'Tote El Natural'), ('cartel', 'Nuestro cartel'), ('gorra', 'Gorra El Natural')]
+           ('tag', 'Hecho a mano'), ('caja', 'Vital Grass en caja'), ('tote', 'Tote El Natural'), ('cartel', 'Nuestro cartel'), ('gorra', 'Gorra El Natural'), ('tarjetas', 'Tarjetas El Natural')]
 
 CONTACTO = f'''<section class="band oscuro" id="contacto"><div class="wrap contacto">
   <div><p class="eyebrow rv">Contacto</p><h2 class="rv">Hablemos.</h2>
@@ -133,6 +133,7 @@ pagina('index.html', 'El Natural · Sitio web oficial', 'El Natural cultiva su p
   <div><p class="eyebrow rv">Nosotros</p>
     <p class="manifiesto rv">Cultivamos lo que ofrecemos, <em>de la semilla a la botella.</em></p>
     <p class="lead rv" style="margin-top:24px">El Natural nace para acercar el pasto de trigo a la vida cotidiana, con información clara sobre su origen. Creemos en procesos cortos, origen visible y comunicación honesta.</p>
+    <p class="rv dicho">Se dice <b>El NÁtural</b>, como en inglés. La hoja sobre la A marca el acento: ahí nace todo.</p>
     <div class="valores"><div class="rv"><b>Origen</b><span>Cultivo propio, de la semilla a la botella.</span></div><div class="rv" style="--d:.08s"><b>Transparencia</b><span>Lo que se sabe, y lo que todavía se estudia.</span></div>
       <div class="rv" style="--d:.16s"><b>Calidad</b><span>Producto fresco y cuidado en cada paso.</span></div><div class="rv" style="--d:.24s"><b>Comunidad</b><span>Personas que eligen lo que comen por su origen.</span></div></div></div>
 </div></section>

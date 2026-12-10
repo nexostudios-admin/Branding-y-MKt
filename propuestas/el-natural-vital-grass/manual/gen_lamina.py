@@ -1,7 +1,7 @@
 # Lámina de identidad El Natural × Vital Grass (A4 vertical, una hoja). Uso: python3 gen_lamina.py
 import os
 D = os.path.dirname(os.path.abspath(__file__))
-N, R, S = 'img/n/', 'img/ref/', 'img/svg/'
+N, R, S = 'img/n/', 'img/mock/', 'img/svg/'
 
 PAL = [('Verde bosque', '#122F18', 'C90 M44 Y100 K56'), ('Verde hoja', '#3D7D24', 'C74 M18 Y100 K8'),
        ('Verde brote', '#8BC34A', 'C56 M0 Y97 K0'), ('Arena clara', '#EDE6D9', 'C7 M9 Y15 K0'),
@@ -35,7 +35,7 @@ body{font:400 7.6pt/1.4 Montserrat,sans-serif;color:var(--b);-webkit-print-color
 .sub::before{content:"";width:3mm;height:.3mm;background:var(--b)}
 /* portada */
 .top{position:relative;display:grid;grid-template-columns:1.12fr 1fr}
-.top .ph{position:absolute;right:0;top:0;bottom:0;width:58%;background:url(img/ref/pasto.jpg) center/cover}
+.top .ph{position:absolute;right:0;top:0;bottom:0;width:58%;background:url(img/mock/pasto.jpg) center/cover}
 .top .ph::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c) 0%,rgba(247,243,234,.6) 22%,rgba(247,243,234,0) 50%)}
 .top .mk{position:relative;z-index:1;padding:8mm 0 6mm 9mm;display:flex;flex-direction:column}
 .top .mk .et{border-bottom:.3mm solid var(--h);padding-bottom:1.5mm;width:30mm;line-height:1.35}

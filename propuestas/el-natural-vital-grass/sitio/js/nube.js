@@ -15,7 +15,7 @@
   const nombreCat = id => (CATS.find(c => c.id === id) || {}).nombre || id;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const urlOk = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch (e) { return ''; } };
-  const COLORES = ['#397d3a', '#8a6c33', '#2d6f8a', '#123f2b', '#6b8f2a', '#a0522d'];
+  const COLORES = ['#3D7D24', '#8a6c33', '#2d6f8a', '#122F18', '#6b8f2a', '#a0522d'];
   const color = n => COLORES[[...String(n)].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORES.length];
   const ini = n => String(n || '?').trim().split(/\s+/).map(p => p[0]).slice(0, 2).join('').toUpperCase();
   function hace(t) {
@@ -27,7 +27,7 @@
   function avatar(p, tam) {
     const st = tam ? `width:${tam}px;height:${tam}px` : '';
     if (p.avatar && urlOk(p.avatar)) return `<span class="av" style="${st};background:var(--line)"><img src="${esc(p.avatar)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></span>`;
-    if (p.rol === 'admin' || p.rol === 'moderador') return `<span class="av" style="${st};background:#123f2b"><img src="img/marca/hojas-crema.png" alt="" style="width:50%"></span>`;
+    if (p.rol === 'admin' || p.rol === 'moderador') return `<span class="av" style="${st};background:#122F18"><img src="img/marca/isotipo-crema.png" alt="" style="width:80%"></span>`;
     return `<span class="av" style="${st};background:${color(p.nombre)}">${esc(ini(p.nombre))}</span>`;
   }
   const insignia = rol => rol === 'admin' ? ' <span class="chip" style="font-size:11px;padding:1px 8px">Equipo El Natural</span>' : rol === 'moderador' ? ' <span class="chip azul" style="font-size:11px;padding:1px 8px">Moderación</span>' : '';

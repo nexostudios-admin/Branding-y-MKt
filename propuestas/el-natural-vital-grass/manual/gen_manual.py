@@ -2,7 +2,7 @@
 # Versión 3: logo nuevo con la hoja en la A (El NÁtural), dos temas por hoja, letra mediana.  Uso: python3 gen_manual.py
 import os
 D = os.path.dirname(os.path.abspath(__file__))
-W = '../sitio/img/'
+W = 'img/mock/'
 S = 'img/svg/'
 
 CSS = r'''
@@ -149,7 +149,7 @@ def pag(sec, mods, tema='', r='1fr 1fr', c='1fr 1fr'):
     solo = len(mods) == 1
     P.append(dict(sec=sec, mods=mods, tema=tema, r='1fr' if solo else r, c='1fr' if solo else c, solo=solo))
 
-FOTO_NOTA = 'Las fotos son renders de referencia con el packaging anterior. Se reemplazan por las del rodaje en Nordelta con el logo nuevo.'
+FOTO_NOTA = 'Mockups con los archivos oficiales del logo sobre escenas de referencia. Se reemplazan por las fotos del rodaje en Nordelta.'
 
 # ================= 01 · LA MARCA =================
 pag('01 · La marca', [
@@ -259,7 +259,7 @@ pag('01 · La marca', [
    {mal(L+' style="filter:drop-shadow(1.2mm 1.2mm .8mm rgba(0,0,0,.55))">','Sombra')}
    {mal(L.replace('el-natural.png','el-natural_contorno.png')+'>','En contorno')}
    {mal('<span style="font:700 15pt Cormorant,serif;color:var(--bosque);white-space:nowrap">EL NÁTURAL</span>','Tilde en lugar de hoja')}
-   {mal(L+'>','Fondo sin contraste',f'background:url(../sitio/img/local.jpg) center/cover')}
+   {mal(L+'>','Fondo sin contraste',f'background:url(img/mock/pasto.jpg) center/cover')}
    {mal(f'<div style="display:flex;flex-direction:column;align-items:center;gap:2mm;width:80%">{im("vital-grass","width:70%;height:auto")}{im("el-natural","width:80%;height:auto")}</div>','Orden invertido')}
    {mal(L+' style="opacity:.3">','Transparencia')}</div>''')], 'crudo')
 
@@ -328,7 +328,7 @@ pag('02 · Sistema visual', [
   <p class="si">Luz natural lateral; planos cerrados de brotes, gotas y manos.</p><p class="si">Beige, madera clara, lino, piedra.</p>
   <p class="no">Stock genérico, filtros saturados o fríos.</p><p class="no">Antes y después, imágenes médicas.</p>
   <p class="nota">{FOTO_NOTA}</p>''',
-  f'''<div class="gr" style="grid-template-columns:1.1fr 1fr 1fr"><img class="ph" src="{W}botella.jpg" alt=""><img class="ph" src="{W}kit.jpg" alt=""><img class="ph" src="{W}tag.jpg" alt=""></div>''')], 'crudo')
+  f'''<div class="gr" style="grid-template-columns:1.1fr 1fr 1fr"><img class="ph" src="{W}botella.jpg" alt=""><img class="ph" src="{W}pasto.jpg" alt=""><img class="ph" src="{W}tag.jpg" alt=""></div>''')], 'crudo')
 
 SELLO = f'''<svg viewBox="0 0 120 120" style="position:absolute;right:7%;bottom:7%;width:34%;height:auto"><defs><path id="cs" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
 <circle cx="60" cy="60" r="58" fill="#122F18" stroke="#D9C9A3" stroke-width=".8"/><text font-family="Cinzel" font-size="9" fill="#D9C9A3" letter-spacing="1"><textPath href="#cs" textLength="280">CULTIVO PROPIO · PRENSADO EN FRÍO · NORDELTA ·</textPath></text>
@@ -354,9 +354,9 @@ pag('03 · Aplicaciones', [
   f'''<p class="lead">El Natural firma arriba, Vital Grass es protagonista y los íconos funcionan como sello.</p>
   <table><tr><td><b>Frente</b></td><td>El Natural sin bajada, Vital Grass, descriptor, íconos, contenido neto</td></tr>
   <tr><td><b>Dorso</b></td><td>Nutrición, ingredientes, uso, lote, RNE/RNPA, QR</td></tr>
-  <tr><td><b>Materiales</b></td><td>Papel natural, tintas mate, tapa arena clara</td></tr></table>
+  <tr><td><b>Materiales</b></td><td>Papel natural, tintas mate; pouch verde bosque</td></tr></table>
   <p class="nota">Rotulado según el Código Alimentario Argentino. {FOTO_NOTA}</p>''',
-  f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'botella.jpg','<b>Botella</b>')}{foto(W+'sachet.jpg','<b>Sachet</b>')}{foto(W+'caja.jpg','<b>Caja</b>')}</div>'''),
+  f'''<div class="gr" style="grid-template-columns:repeat(3,1fr)">{foto(W+'botella.jpg','<b>Botella</b>')}{foto(W+'pouch.jpg','<b>Pouch</b>')}{foto(W+'caja.jpg','<b>Caja</b>')}</div>'''),
  M('3.2', 'Indumentaria y merchandising',
   '''<p class="lead">Telas naturales en verde bosque y crudo, bordado o serigrafía en una tinta.</p>
   <p><b>Uniforme de tienda.</b> Remera verde bosque con el isotipo en tierra, delantal de lino crudo y credencial beige.</p>
@@ -367,8 +367,8 @@ pag('03 · Aplicaciones', [
  M('3.3', 'Tienda Nordelta',
   '''<p class="lead">La filosofía hecha espacio: cultivo a la vista, madera, ladrillo y verde.</p>
   <p><b>Fachada.</b> Marquesina verde bosque con letras corpóreas beige y la hoja de la A en verde brote.</p><p><b>Interior.</b> Pared de marca, estanterías de cultivo, barra de degustación.</p>
-  <p><b>Cartel.</b> Circular, beige, logo apilado, soporte de hierro.</p>''',
-  f'''<div class="gr" style="grid-template-columns:1.6fr 1fr"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}cartel.jpg" alt=""></div>'''),
+  <p><b>Cartel y etiquetas.</b> Circulares, arena clara, logo apilado.</p>''',
+  f'''<div class="gr" style="grid-template-columns:1.6fr 1fr"><img class="ph" src="{W}local.jpg" alt=""><img class="ph" src="{W}tag.jpg" alt=""></div>'''),
  M('3.4', 'Papelería',
   '''<p class="lead">Papel con textura natural, una o dos tintas.</p>
   <p><b>Tarjeta</b> 85 × 55 mm, frente verde bosque con el isotipo.</p><p><b>Hoja A4</b> con logo sin bajada arriba y pie arena clara.</p><p><b>Sticker</b> circular tierra con el isotipo.</p>
@@ -387,7 +387,7 @@ pag('03 · Aplicaciones', [
   f'''<div class="gr" style="grid-template-columns:1.6fr 1fr">
    <div class="gr" style="grid-template-columns:repeat(3,1fr);gap:1mm">
     <img class="ph" style="border-radius:0" src="{W}botella.jpg" alt=""><div class="tile" style="border-radius:0;font:600 12pt/1.1 Cormorant,serif;color:var(--bosque);text-align:center;padding:2mm;background:var(--beige)">Qué es el pasto de trigo</div><img class="ph" style="border-radius:0" src="{W}local.jpg" alt="">
-    <div class="tile b" style="border-radius:0;font:600 12pt/1.1 Cormorant,serif;color:#f4efdf;text-align:center;padding:2mm">Volver a la tierra es volver a vos.</div><img class="ph" style="border-radius:0" src="{W}kit.jpg" alt=""><div class="tile" style="border-radius:0;background:var(--beige)">{im('vital-grass','width:84%;height:auto')}</div></div>
+    <div class="tile b" style="border-radius:0;font:600 12pt/1.1 Cormorant,serif;color:#f4efdf;text-align:center;padding:2mm">Volver a la tierra es volver a vos.</div><img class="ph" style="border-radius:0" src="{W}pasto.jpg" alt=""><div class="tile" style="border-radius:0;background:var(--beige)">{im('vital-grass','width:84%;height:auto')}</div></div>
    <div class="tile b" style="flex-direction:column;align-items:flex-start;justify-content:space-between;padding:7% 7%;border-radius:3mm">
     <span style="font:500 7pt Cinzel,serif;letter-spacing:.16em;color:#a9bfa8">UNIVERSO NATURAL</span>
     <span style="font:600 17pt/1.05 Cormorant,serif;color:#f4efdf">Clorofila: qué sabemos y qué no</span>
@@ -398,13 +398,13 @@ pag('03 · Aplicaciones', [
   <tr><td><b>Botones</b></td><td>Píldora · tarjetas redondeadas</td></tr><tr><td><b>Ancho</b></td><td>1240 px máximo</td></tr></table>''',
   '''<div class="gr" style="grid-template-columns:3.2fr 1fr;align-items:center"><img src="img/web-desktop.jpg" style="width:100%;max-height:100%;object-fit:contain;border-radius:2mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)" alt=""><img src="img/web-mobile.jpg" style="width:100%;max-height:100%;object-fit:contain;border-radius:3mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.15)" alt=""></div>''')])
 
-R_ = 'img/ref/'
+R_ = 'img/mock/'
 def mk(f, cap, st=''):
     return f'<div class="fig" style="{st}"><img class="ph" src="{R_}{f}.jpg" alt=""><p class="cap">{cap}</p></div>'
 pag('03 · Aplicaciones', [
  M('3.8', 'La marca aplicada',
-  '''<p class="lead">Mockups de referencia para producto, tienda y merchandising: el isotipo en gorra y tarjetas, la firma completa en packaging y fachada.</p>
-  <p class="nota">Imágenes conceptuales. Los textos chicos son ilustrativos y en algunas el logo está redibujado; para producir se usan siempre los archivos oficiales. En los textos de las piezas se escribe "El Natural", sin tilde.</p>''',
+  '''<p class="lead">Producto, tienda y merchandising con los archivos oficiales: el isotipo en gorra y tarjetas, la firma completa en packaging y fachada.</p>
+  <p class="nota">Escenas de referencia con el logo oficial aplicado: sin redibujos ni textos inventados. En los textos de las piezas se escribe "El Natural", sin tilde.</p>''',
   f'''<div class="gr mk6" style="gap:3mm">
    {mk('botella','<b>Botella</b>')}{mk('pouch','<b>Pouch</b>')}{mk('caja','<b>Caja</b>')}{mk('local','<b>Fachada</b> Nordelta')}
    {mk('tote','<b>Tote</b> de lona')}{mk('gorra','<b>Gorra</b> · isotipo')}{mk('tag','<b>Etiqueta</b>')}{mk('tarjetas','<b>Tarjetas</b>')}</div>''', 'st')])
