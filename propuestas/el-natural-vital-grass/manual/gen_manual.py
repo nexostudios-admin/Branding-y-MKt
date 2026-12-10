@@ -160,7 +160,7 @@ pag('01 · La marca', [
   <tr><td><b>Se dice</b></td><td>El NÁtural, como en inglés.</td></tr>
   <tr><td><b>Personalidad</b></td><td>Premium botánica: elegante y cercana.</td></tr>
   <tr><td><b>Instagram</b></td><td>@elnaturalvitalgrass</td></tr></table>''',
-  f'''<div class="gr"><img class="ph" src="{N}firma-brillo.jpg" style="object-fit:contain;background:#000" alt=""></div><p class="cap"><b>Versión luz.</b> La firma completa con brillo, para pantallas, videos y fondos oscuros.</p>'''),
+  f'''<div class="gr"><img class="ph" src="{W}local.jpg" alt=""></div><p class="cap"><b>Tienda Nordelta.</b> El concepto hecho espacio. Mockup con el logo oficial.</p>'''),
  M('1.2', 'Una marca madre, un producto insignia',
   '''<p class="lead">El Natural es la empresa. Vital Grass, su producto insignia: clorofila de brotes jóvenes de trigo.</p>
   <p class="si">Toda pieza lleva la firma El Natural.</p><p class="si">El Natural va arriba o a la izquierda.</p>
@@ -176,7 +176,7 @@ pag('01 · La marca', [
   <p><b>La hoja.</b> Dos hojas de trigo forman el trazo izquierdo de la A y marcan su acento.</p>
   <p><b>Bajada.</b> "Volver a la tierra es volver a vos." en mayúsculas espaciadas, entre dos filetes verdes. Se omite en tamaños chicos.</p>
   <p><b>Isotipo.</b> La A con la hoja, sola dentro de un círculo.</p>''',
-  f'<div class="gr" style="grid-template-columns:2.2fr 1fr"><div class="tile">{im("el-natural","width:88%;height:auto")}</div><div class="tile">{im("isotipo","width:82%;height:auto")}</div></div>'),
+  f'<div class="gr" style="grid-template-rows:minmax(0,1.2fr) minmax(0,1fr)"><div class="tile">{im("el-natural","width:86%;height:auto")}</div><div class="tile">{im("isotipo","height:80%;width:auto")}</div></div>'),
  M('1.4', 'La hoja es el acento',
   '''<p class="lead">Se dice <b>El NÁtural</b>, como si se leyera en inglés. La hoja sobre la A marca dónde cae la voz: ahí nace todo.</p>
   <p class="si">La tilde vive solo en el logo, dibujada como hoja.</p>
@@ -420,7 +420,7 @@ pag('03 · Aplicaciones · Cierre', [
  M('4', 'Uso del manual',
   '''<p class="lead">Este manual es la referencia para cualquier pieza de El Natural y Vital Grass: impresa, digital o en el espacio físico. Ante una duda, la regla es volver a lo esencial.</p>''',
   f'''<div class="gr arch" style="grid-template-columns:1.25fr 1fr;grid-auto-rows:auto;align-content:start;gap:7mm">
-   <div><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">FORMATOS</p><ul class="lista"><li><span>Web, redes y presentaciones</span><span>PNG transparente</span></li><li><span>Pantallas y video</span><span>Versión luz</span></li><li><span>Imprenta y gran formato</span><span>Vector · pendiente</span></li><li><span>Color impreso / pantalla</span><span>CMYK / HEX · RGB</span></li><li><span>Tipografías</span><span>Google Fonts</span></li></ul></div>
+   <div><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">FORMATOS</p><ul class="lista"><li><span>Web, redes y presentaciones</span><span>PNG transparente</span></li><li><span>Fondos oscuros</span><span>Versión crema</span></li><li><span>Imprenta y gran formato</span><span>Vector · pendiente</span></li><li><span>Color impreso / pantalla</span><span>CMYK / HEX · RGB</span></li><li><span>Tipografías</span><span>Google Fonts</span></li></ul></div>
    <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar archivos oficiales, nunca capturas</span></li><li><span>La hoja de la A y el isotipo no se tocan</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
    <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:4mm">{im('el-natural-palabra','height:10mm;width:auto')}<p style="font-size:8.5pt;line-height:1.5;color:var(--mut);text-align:right"><b style="color:var(--tx)">Fabricio Benjamín Ortega · Nexo Social Media</b> · Dirección creativa y producción integral<br>Micaela Liporacci · Dirección de Social Media &nbsp;·&nbsp; Federico Aguirre · Dirección general</p></div></div>''', 'st')], 'crudo', r='0.95fr 1.05fr')
 
