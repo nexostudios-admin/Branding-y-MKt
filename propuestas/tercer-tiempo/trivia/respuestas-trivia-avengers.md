@@ -22,7 +22,7 @@ Domingo 13/12 · Placas Pregunta_01 a Pregunta_30
 | 16 | A) Venom | ¿Qué simbionte es considerado el progenitor de Carnage? |
 | 17 | C) The Ancient One | ¿Qué personaje fue conocido como Hechicero Supremo antes de Stephen Strange en gran parte de la historia de los cómics? |
 | 18 | B) HYDRA | ¿Cuál es el nombre de la organización secreta que creó a los Winter Soldiers y experimentó con Bucky Barnes? |
-| 19 | B) Azazel | ¿Qué mutante es el padre biológico de Nightcrawler en los cómics? |
+| 19 | C) Mystique | ¿Qué mutante es el padre biológico de Nightcrawler en los cómics? |
 | 20 | A) Death | ¿Qué entidad cósmica representa la muerte dentro de las entidades abstractas de Marvel? |
 | 21 | B) Asgard | ¿Cómo se llama el reino del que proviene Thor? |
 | 22 | A) Ego | ¿Quién es el padre de Peter Quill, conocido como Star-Lord, en el Universo Cinematográfico de Marvel? |

@@ -217,6 +217,13 @@ body.air .top img.logo{max-height:19vh;width:auto}
 @media(max-width:560px){.hulk{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
 @media(prefers-reduced-motion:no-preference){.burst.pop{animation:pum .45s cubic-bezier(.2,1.6,.4,1) infinite alternate}}
 @keyframes pum{from{transform:scale(.86) rotate(-6deg)}to{transform:scale(1.04) rotate(4deg)}}
+.eqgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.eqbox{border-left:6px solid var(--c);padding-left:12px;display:grid;gap:8px}
+.eqbox textarea{min-height:110px;font-family:Inter,sans-serif;font-size:15px}
+#modoBtns .btn[aria-pressed=true]{background:#fff;color:#0a2a7a;border-color:#fff}
+.tdot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none;box-shadow:0 0 0 2px #05070a,0 0 0 3px rgba(255,255,255,.5)}
+.mb{min-height:36px;padding:4px 10px;border-radius:8px;background:#06090f;border:1px solid rgba(255,255,255,.25);font-weight:800;margin-right:4px}
+.mb[aria-pressed=true]{background:#fff;color:#0a2a7a}
 </style>
 
 <div class="wrap">
@@ -238,8 +245,9 @@ body.air .top img.logo{max-height:19vh;width:auto}
     <form id="join" class="stack card" hidden>
       <div class="hero" style="padding-block:8px">
         <h2>¿Quién <em>jugás</em>?</h2>
-        <p>Elegí tu personaje y tu apodo. Las preguntas aparecen acá cuando la conducción las lanza.</p>
+        <p id="joinTxt">Elegí tu personaje y tu apodo. Las preguntas aparecen acá cuando la conducción las lanza.</p>
       </div>
+      <div class="stack" id="eqPick" hidden></div>
       <div class="pj" id="pjList"></div>
       <div><label for="apodo">Apodo en el marcador</label><input id="apodo" maxlength="20" autocomplete="nickname" placeholder="Por ejemplo, Taipon"></div>
       <div><button class="btn" type="submit" id="joinBtn">Entrar a la partida</button></div>
@@ -256,6 +264,19 @@ body.air .top img.logo{max-height:19vh;width:auto}
   <section id="vHost" hidden>
     <div class="host">
       <div class="stack">
+        <div class="card stack" id="cfgCard">
+          <div class="me"><h3 style="font-size:22px">Modo de juego</h3><span class="pill" id="cfgPill"></span></div>
+          <div class="ctrl" id="modoBtns">
+            <button type="button" class="btn alt" data-m="0">Individual</button>
+            <button type="button" class="btn alt" data-m="1">1 equipo</button>
+            <button type="button" class="btn alt" data-m="2">2 equipos</button>
+            <button type="button" class="btn alt" data-m="3">3 equipos</button>
+            <button type="button" class="btn alt" data-m="4">4 equipos</button>
+          </div>
+          <div class="eqgrid" id="eqEdit"></div>
+          <div class="ctrl"><button class="btn alt" type="button" id="saveEq">Guardar equipos</button></div>
+          <p class="help" id="eqMsg">Los equipos se aplican al tocar «Nueva partida». Integrantes: uno por línea.</p>
+        </div>
         <div class="card stack">
           <div class="me"><h3 style="font-size:26px">Control de la partida</h3><span class="pill" id="hFase"></span></div>
           <div class="ctrl" id="hCtrl"></div>
@@ -282,15 +303,6 @@ body.air .top img.logo{max-height:19vh;width:auto}
             <p class="note" id="bankMsg" hidden></p>
           </div>
         </details>
-        <details class="card">
-          <summary>Castigos de Hulk</summary>
-          <div class="stack" style="margin-top:10px">
-            <p class="help">Uno por línea. Cuando tocás «Hulk castiga», se sortea uno de los que fallaron o no respondieron y uno de estos castigos.</p>
-            <textarea id="castigos" spellcheck="false" aria-label="Castigos" style="min-height:220px"></textarea>
-            <div class="ctrl"><button class="btn" id="saveCast" type="button">Guardar castigos</button></div>
-            <p class="note" id="castMsg" hidden></p>
-          </div>
-        </details>
       </div>
     </div>
   </section>
@@ -313,8 +325,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const pjOf=k=>PJ.find(p=>p.k===k)||PJ[6];
 const badge=k=>{const p=pjOf(k);return `<span class="badge" style="background:${p.c}" aria-hidden="true">${p.i}</span>`};
 
-const CASTIGOS_BASE=['Hablar como Thor, en tono épico, hasta la próxima pregunta','Imitar a Hulk enojado durante diez segundos','Ponerse la máscara de Hulk hasta la próxima pregunta','Leer la próxima pregunta con voz de villano','El chat elige un apodo nuevo para vos','Contar tu peor anécdota de cancha en treinta segundos','Hacer diez sentadillas en cámara','Responder la próxima pregunta sin mirar al resto de la mesa','Cantar el comienzo del tema de los Avengers','Decir algo lindo del que va primero en la tabla'];
-let CASTIGOS=[],anim={n:0,end:0};
+let anim={n:0,end:0};
+const EQC=['#1f7bff','#3ff02a','#ff4b3e','#ffb400'],EQN=['Equipo Thor','Equipo Hulk','Equipo Rojo','Equipo Dorado'];
+let CFG={n:0,lista:[]},eqSel=null;
 let timeoutDrawn=false,db=null,U=null,uid=null,admin=false;
 let E=null,JUG=[],BANCO=[],mine=null,pick='thor',shown={key:'',at:0},busy=false,ro=false;
 
@@ -329,6 +342,32 @@ function puntos(j){
   return{p,ac};
 }
 const enJuego=()=>E?JUG.filter(j=>j.juego===E.juego):[];
+const modoEq=()=>!!(E&&E.equipos&&E.equipos.length);
+const eqOf=id=>((E&&E.equipos)||[]).find(q=>q.id===id);
+const tdot=c=>`<span class="tdot" style="background:${c}" aria-hidden="true"></span>`;
+function teamResp(tid,i){
+  const m=E.manual&&E.manual[i]&&E.manual[i][tid];
+  if(m!=null)return{o:m,ms:null,by:'Conducción'};
+  let best=null;
+  enJuego().filter(j=>j.equipo===tid).forEach(j=>{const x=(j.resp||{})[i];if(x&&(!best||(x.at||0)<(best.at||0)))best={...x,by:j.apodo}});
+  return best;
+}
+function puntosEq(tid){
+  let p=0,ac=0;
+  for(const [i,ok] of Object.entries(E.oks||{})){
+    const x=teamResp(tid,i);
+    if(x&&x.o===ok){ac++;p+=100+(x.ms==null?0:Math.round(50*Math.max(0,1-x.ms/((x.t||20)*1000))))}
+  }
+  return{p,ac};
+}
+const rankingEq=()=>E.equipos.map(q=>({...q,...puntosEq(q.id)})).sort((a,b)=>b.p-a.p||b.ac-a.ac);
+const unidadResps=i=>modoEq()?E.equipos.map(q=>teamResp(q.id,i)).filter(Boolean):enJuego().map(j=>(j.resp||{})[i]).filter(Boolean);
+const unidadesN=()=>modoEq()?E.equipos.length:enJuego().length;
+function tabla(){
+  if(modoEq())return rankingEq().map(q=>({nm:q.nombre,sub:(q.integrantes||[]).join(', ')||'Equipo',p:q.p,ac:q.ac,mark:tdot(q.color)}));
+  return ranking().map(j=>({nm:j.apodo||'Jugador',sub:pjOf(j.personaje).n,p:j.p,ac:j.ac,mark:badge(j.personaje),id:j.id}));
+}
+const tituloPodio=()=>modoEq()?'El equipo campeón':'El Vengador de la noche';
 const ranking=()=>enJuego().map(j=>({...j,...puntos(j)})).sort((a,b)=>b.p-a.p||b.ac-a.ac);
 
 /* ---------- reloj local ---------- */
@@ -368,9 +407,9 @@ function render(){
 
 /* ---------- tablero compartido ---------- */
 function opsHTML({reveal=false,clickable=false,myPick=null}={}){
-  const js=enJuego(),cnt=[0,0,0,0];
-  js.forEach(j=>{const r=(j.resp||{})[E.idx];if(r)cnt[r.o]++});
-  const tot=Math.max(1,js.filter(j=>(j.resp||{})[E.idx]).length);
+  const rs=unidadResps(E.idx),cnt=[0,0,0,0];
+  rs.forEach(x=>cnt[x.o]++);
+  const tot=Math.max(1,rs.length);
   return `<div class="ops">${(E.ops||[]).map((o,i)=>{
     const cls=reveal?(i===E.ok?'ok':'dim'):(myPick===i?'pick':'');
     const fill=reveal?`<span class="fill" style="width:${cnt[i]/tot*100}%"></span>`:'';
@@ -380,19 +419,20 @@ function opsHTML({reveal=false,clickable=false,myPick=null}={}){
   }).join('')}</div>`;
 }
 function rankHTML(max=10){
-  const r=ranking().slice(0,max),top=Math.max(1,...r.map(x=>x.p));
+  const r=tabla().slice(0,max),top=Math.max(1,...r.map(x=>x.p));
   if(!r.length)return `<p class="msg">Todavía no hay jugadores en esta partida.</p>`;
-  return `<div class="rank">${r.map((j,i)=>`<div class="row"><span class="pos">${i+1}</span><span class="nm">${badge(j.personaje)}${esc(j.apodo||'Jugador')}<small>${esc(pjOf(j.personaje).n)} · ${j.ac} ${j.ac===1?'acierto':'aciertos'}</small></span><span class="pt">${j.p}</span><span class="bar"><i style="width:${j.p/top*100}%"></i></span></div>`).join('')}</div>`;
+  return `<div class="rank">${r.map((j,i)=>`<div class="row"><span class="pos">${i+1}</span><span class="nm">${j.mark}${esc(j.nm)}<small>${esc(j.sub)} · ${j.ac} ${j.ac===1?'acierto':'aciertos'}</small></span><span class="pt">${j.p}</span><span class="bar"><i style="width:${j.p/top*100}%"></i></span></div>`).join('')}</div>`;
 }
 function whoHTML(){
   const js=enJuego();
+  if(modoEq())return `<div class="who">${E.equipos.map(q=>{const m=js.filter(j=>j.equipo===q.id).map(j=>j.apodo);return `<span class="pill">${tdot(q.color)}${esc(q.nombre)}${m.length?' · '+esc(m.join(', ')):''}</span>`}).join('')}</div>`;
   return js.length?`<div class="who">${js.map(j=>`<span class="pill">${badge(j.personaje)}${esc(j.apodo||'Jugador')}</span>`).join('')}</div>`:`<p class="count">Nadie entró todavía.</p>`;
 }
 
 /* ---------- castigo de Hulk ---------- */
 function castigoHTML(hk){
   const c=E.castigo||{};
-  return `<div class="hulk"><div class="burst"><span>¡Hulk<br>castiga!</span></div><div><p class="hk">${esc(hk||'Hulk castiga a')}</p><h2 class="hname">${esc(c.apodo||'')}</h2><p class="htxt">${esc(c.texto||'')}</p></div></div>`;
+  return `<div class="hulk"><div class="burst"><span>¡Hulk<br>castiga!</span></div><div><p class="hk">${esc(hk||'Hulk castiga a')}</p><h2 class="hname">${esc(c.apodo||'')}</h2><p class="htxt">${esc(c.equipo?c.equipo+' · ':'')}Castigo sorpresa, en vivo</p></div></div>`;
 }
 function castigoTick(){
   if(!E||E.fase!=='castigo'||!E.castigo)return;
@@ -408,57 +448,71 @@ const castTimer=setInterval(castigoTick,90);
 /* ---------- pantalla ---------- */
 function renderVert(){
   const el=$('screen'),box=(cls,h)=>`<div class="vstage"><div class="vbox ${cls}">${h}</div></div>`;
-  if(!E||E.fase==='lobby'){const n=enJuego().length;el.innerHTML=box('',`<div class="vn">Trivia en vivo</div><div class="vq">${E?`${n} ${n===1?'jugador':'jugadores'} en la mesa. ¡Prepárense!`:'En un momento arranca la trivia'}</div>`);return}
+  if(!E||E.fase==='lobby'){const n=E?unidadesN():0,u=modoEq()?(n===1?'equipo':'equipos'):(n===1?'jugador':'jugadores');el.innerHTML=box('',`<div class="vn">Thor pregunta &amp; Hulk castiga</div><div class="vq">${E?`${n} ${u} en la mesa. ¡Prepárense!`:'En un momento arranca la trivia'}</div>`);return}
   if(E.fase==='pregunta'||E.fase==='revelar'){
-    const js=enJuego(),cnt=[0,0,0,0];js.forEach(j=>{const r=(j.resp||{})[E.idx];if(r)cnt[r.o]++});
+    const cnt=[0,0,0,0];unidadResps(E.idx).forEach(x=>cnt[x.o]++);
     const rv=E.fase==='revelar';
     el.innerHTML=box('',`<div class="vn">Pregunta ${E.idx+1} / ${E.total}${rv?'':' <span class="vt secs">'+Math.ceil(restante())+'</span>'}</div><div class="vq">${esc(E.q)}</div><div class="vops">${(E.ops||[]).map((o,i)=>`<div class="vop ${rv?(i===E.ok?'ok':'dim'):''}"><span>${L[i]}) ${esc(o)}</span>${rv?`<span>${cnt[i]}</span>`:''}</div>`).join('')}</div>`);return}
-  if(E.fase==='castigo'){const c=E.castigo||{};el.innerHTML=box('',`<div class="vn" style="color:#b8ff3c">¡Hulk castiga!</div><div class="vq hname" style="margin:1cqw 0 .6cqw;font-size:6.4cqw;font-family:Bungee,sans-serif;font-weight:400">${esc(c.apodo||'')}</div><div class="vq htxt" style="margin:0 0 auto;font-size:3.2cqw">${esc(c.texto||'')}</div>`);return}
-  const r=ranking().slice(0,8);
-  el.innerHTML=box('tall',`<div class="vn">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</div><div class="vrank">${r.map((j,i)=>`<div class="vrow"><span>${i+1}</span><span>${esc(j.apodo||'Jugador')} <small>${esc(pjOf(j.personaje).n)}</small></span><span>${j.p}</span></div>`).join('')||'<div class="vq">Sin jugadores</div>'}</div>`);
+  if(E.fase==='castigo'){const c=E.castigo||{};el.innerHTML=box('',`<div class="vn" style="color:#b8ff3c">¡Hulk castiga!</div><div class="vq hname" style="margin:1cqw 0 .6cqw;font-size:6.4cqw;font-family:Bungee,sans-serif;font-weight:400">${esc(c.apodo||'')}</div><div class="vq htxt" style="margin:0 0 auto;font-size:3.2cqw">${esc(c.equipo?c.equipo+' · ':'')}Castigo sorpresa, en vivo</div>`);return}
+  const r=tabla().slice(0,8);
+  el.innerHTML=box('tall',`<div class="vn">${E.fase==='podio'?tituloPodio():'Así va la tabla'}</div><div class="vrank">${r.map((j,i)=>`<div class="vrow"><span>${i+1}</span><span>${esc(j.nm)} <small>${esc(j.sub)}</small></span><span>${j.p}</span></div>`).join('')||'<div class="vq">Sin jugadores</div>'}</div>`);
 }
 function renderScreen(){
   if(location.hash==='#vertical')return renderVert();
   const el=$('screen');
   if(!E){el.innerHTML=`<div class="board hero"><h2>Trivia <em>Tercer Tiempo</em></h2><p>La conducción todavía no abrió la partida.</p></div>`;return}
-  const n=enJuego().length,resp=enJuego().filter(j=>(j.resp||{})[E.idx]).length;
-  if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>${esc(E.titulo||'Trivia')} <em>en vivo</em></h2><p>Entrá desde el celular, elegí tu personaje y prepará el dedo.</p></div><div class="qhead"><span class="qnum">${n} ${n===1?'jugador':'jugadores'} en la mesa</span></div>${whoHTML()}<img class="elenco" src="img/arte-elenco.jpg" alt=""></div>`;return}
+  const n=unidadesN(),resp=unidadResps(E.idx).length,u=modoEq()?(n===1?'equipo':'equipos'):(n===1?'jugador':'jugadores');
+  if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>Thor pregunta <em>&amp; Hulk castiga</em></h2><p>${modoEq()?'Entrá desde el celular, elegí tu equipo y tu nombre.':'Entrá desde el celular, elegí tu personaje y prepará el dedo.'}</p></div><div class="qhead"><span class="qnum">${n} ${u} en la mesa</span></div>${whoHTML()}<img class="elenco" src="img/arte-elenco.jpg" alt=""></div>`;return}
   if(E.fase==='pregunta'||E.fase==='revelar'){
     el.innerHTML=`<div class="board"><div class="qhead"><span class="qnum"><b>Thor pregunta</b> · ${E.idx+1} de ${E.total}</span>${E.fase==='pregunta'?clockHTML():`<span class="pill">Respuesta correcta: ${L[E.ok]}</span>`}</div><h2 class="qtext">${esc(E.q)}</h2>${opsHTML({reveal:E.fase==='revelar'})}<p class="count">${resp} de ${n} respondieron</p></div>`;return}
   if(E.fase==='castigo'){el.innerHTML=`<div class="board">${castigoHTML()}</div>`;return}
-  el.innerHTML=`<div class="board"><div class="qhead"><h2 class="qtext">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</h2><span class="qnum">${E.fase==='podio'?'Final':'Después de la '+(E.idx+1)}</span></div>${rankHTML(E.fase==='podio'?10:8)}</div>`;
+  el.innerHTML=`<div class="board"><div class="qhead"><h2 class="qtext">${E.fase==='podio'?tituloPodio():'Así va la tabla'}</h2><span class="qnum">${E.fase==='podio'?'Final':'Después de la '+(E.idx+1)}</span></div>${rankHTML(E.fase==='podio'?10:8)}</div>`;
 }
 
 /* ---------- jugador ---------- */
 function drawPJ(){
   $('pjList').innerHTML=PJ.map(p=>`<button type="button" data-k="${p.k}" aria-pressed="${p.k===pick}">${badge(p.k)}${p.n}</button>`).join('');
 }
+function drawJoin(){
+  const eq=modoEq();
+  $('pjList').hidden=eq;$('eqPick').hidden=!eq;
+  $('joinTxt').textContent=eq?'Elegí tu equipo y tu nombre. Las preguntas aparecen acá cuando la conducción las lanza.':'Elegí tu personaje y tu apodo. Las preguntas aparecen acá cuando la conducción las lanza.';
+  if(!eq)return;
+  if(eqSel&&!eqOf(eqSel))eqSel=null;
+  const q=eqOf(eqSel),ap=$('apodo').value.trim();
+  $('eqPick').innerHTML=`<div><label>Tu equipo</label><div class="pj">${E.equipos.map(x=>`<button type="button" data-team="${esc(x.id)}" aria-pressed="${x.id===eqSel}">${tdot(x.color)}${esc(x.nombre)}</button>`).join('')}</div></div>`+
+    (q&&(q.integrantes||[]).length?`<div><label>¿Quién sos?</label><div class="pj">${q.integrantes.map(n=>`<button type="button" data-mem="${esc(n)}" aria-pressed="${n===ap}">${esc(n)}</button>`).join('')}</div></div>`:'');
+}
 function renderPlay(){
   const joined=E&&mine&&mine.juego===E.juego;
   $('join').hidden=!E||joined||ro;
+  if(E&&!joined&&!ro)drawJoin();
   const el=$('play');
   if(!E){el.innerHTML=`<div class="hero"><h2>Trivia <em>en vivo</em></h2><p>Todavía no hay una partida abierta. Cuando la conducción la abra, vas a poder entrar desde acá.</p></div>`;return}
   if(ro&&!joined){el.innerHTML=`<p class="msg">Con tu acceso podés mirar la partida pero no jugar. Pedile a producción que te comparta la página como Colaborador.</p>`;return}
   if(!joined){el.innerHTML='';return}
-  const me=`<div class="me" style="padding-top:16px"><span class="pill">${badge(mine.personaje)}${esc(mine.apodo)}</span><span class="pill">${puntos(mine).p} puntos</span></div>`;
-  const r=(mine.resp||{})[E.idx];
+  const eq=modoEq()?eqOf(mine.equipo):null;
+  const me=eq?`<div class="me" style="padding-top:16px"><span class="pill">${tdot(eq.color)}${esc(eq.nombre)} · ${esc(mine.apodo)}</span><span class="pill">${puntosEq(eq.id).p} puntos</span></div>`
+    :`<div class="me" style="padding-top:16px"><span class="pill">${badge(mine.personaje)}${esc(mine.apodo)}</span><span class="pill">${puntos(mine).p} puntos</span></div>`;
+  const r=eq?teamResp(eq.id,E.idx):(mine.resp||{})[E.idx];
   if(E.fase==='lobby'){el.innerHTML=me+`<div class="hero"><h2>Estás <em>adentro</em></h2><p>Esperá la primera pregunta. No cierres esta página.</p></div>`;return}
   if(E.fase==='pregunta'){
     const out=restante()<=0;
-    el.innerHTML=me+`<div class="board"><div class="qhead"><span class="qnum"><b>Thor pregunta</b> · ${E.idx+1} de ${E.total}</span>${clockHTML()}</div><h2 class="qtext" style="font-size:clamp(26px,6vw,44px)">${esc(E.q)}</h2>${r?opsHTML({myPick:r.o}):out?'':opsHTML({clickable:true})}<p class="count">${r?'Respuesta enviada. Esperá a que se revele.':out?'Se terminó el tiempo.':'Tocá tu respuesta.'}</p></div>`;return}
+    el.innerHTML=me+`<div class="board"><div class="qhead"><span class="qnum"><b>Thor pregunta</b> · ${E.idx+1} de ${E.total}</span>${clockHTML()}</div><h2 class="qtext" style="font-size:clamp(26px,6vw,44px)">${esc(E.q)}</h2>${r?opsHTML({myPick:r.o}):out?'':opsHTML({clickable:true})}<p class="count">${r?(eq?`Tu equipo respondió ${L[r.o]}${r.by?' ('+esc(r.by)+')':''}. Esperá a que se revele.`:'Respuesta enviada. Esperá a que se revele.'):out?'Se terminó el tiempo.':'Tocá tu respuesta.'}</p></div>`;return}
   if(E.fase==='revelar'){
     const ok=r&&r.o===E.ok;
     el.innerHTML=me+`<div class="board"><p class="result big ${ok?'good':'bad'}">${!r?'Sin respuesta':ok?'¡Correcta!':'Incorrecta'}</p><h2 class="qtext" style="font-size:clamp(22px,5vw,36px)">${esc(E.q)}</h2>${opsHTML({reveal:true})}</div>`;return}
-  if(E.fase==='castigo'){const yo=E.castigo&&E.castigo.id===uid;el.innerHTML=me+`<div class="board">${castigoHTML(yo?'¡Hulk te castiga a vos!':'Hulk castiga a')}</div>`;return}
-  const pos=ranking().findIndex(j=>j.id===uid)+1;
+  if(E.fase==='castigo'){const c=E.castigo||{},yo=c.id===uid||(eq&&c.equipoId===eq.id&&c.apodo===mine.apodo);el.innerHTML=me+`<div class="board">${castigoHTML(yo?'¡Hulk te castiga a vos!':'Hulk castiga a')}</div>`;return}
+  const pos=eq?rankingEq().findIndex(q=>q.id===eq.id)+1:ranking().findIndex(j=>j.id===uid)+1;
   el.innerHTML=me+`<div class="board"><p class="result big good">${pos?'Puesto '+pos:'Marcador'}</p>${rankHTML()}</div>`;
 }
 async function responder(o){
   if(!mine||busy||restante()<=0||(mine.resp||{})[E.idx])return;
+  if(modoEq()&&teamResp(mine.equipo,E.idx))return;
   busy=true;
-  const next={...mine,resp:{...(mine.resp||{}),[E.idx]:{o,ms:Math.round(Date.now()-shown.at),t:E.t||20}}};
+  const next={...mine,resp:{...(mine.resp||{}),[E.idx]:{o,ms:Math.round(Date.now()-shown.at),t:E.t||20,at:Date.now()}}};
   mine=next;renderPlay();
-  try{await db.doc('jugadores/'+uid).set({juego:next.juego,apodo:next.apodo,personaje:next.personaje,resp:next.resp})}
+  try{await db.doc('jugadores/'+uid).set({juego:next.juego,apodo:next.apodo,personaje:next.personaje,equipo:next.equipo||null,resp:next.resp})}
   catch(e){mine={...mine,resp:{...mine.resp}};delete mine.resp[E.idx];alertErr('No se pudo enviar tu respuesta. Probá de nuevo.')}
   busy=false;renderPlay();
 }
@@ -483,7 +537,7 @@ function renderHost(){
     if(f==='lobby')b.push(`<button class="btn" data-a="lanzar" data-i="0">Lanzar pregunta 1</button>`);
     if(f==='pregunta')b.push(`<button class="btn warn" data-a="revelar">Revelar respuesta</button>`);
     if(f==='revelar'||f==='ranking'||f==='castigo'){
-      if(f==='revelar'||f==='castigo')b.push(`<button class="btn hulk" data-a="castigo">${f==='castigo'?'Otro castigo':'Hulk castiga'}</button>`);
+      if(f==='revelar'||f==='castigo')b.push(`<button class="btn hulk" data-a="castigo">${f==='castigo'?'Sortear de nuevo':'Hulk castiga'}</button>`);
       if(f!=='ranking')b.push(`<button class="btn alt" data-a="ranking">Mostrar tabla</button>`);
       b.push(i+1<has?`<button class="btn" data-a="lanzar" data-i="${i+1}">Pregunta ${i+2}</button>`:`<button class="btn" data-a="podio">Podio final</button>`);
     }
@@ -492,8 +546,13 @@ function renderHost(){
   $('hCtrl').innerHTML=b.join('');
   const P=BANCO[i];
   $('hPreview').innerHTML=E&&P&&(f==='pregunta'||f==='revelar')?`<div class="stack"><span class="qnum">Pregunta ${i+1} de ${E.total}</span><h3 style="font-size:28px">${esc(P.q)}</h3>${P.ops.map((o,k)=>`<div class="pill" style="${k===P.ok?'border-color:#3ff02a;color:#3ff02a':''}">${L[k]} · ${esc(o)}${k===P.ok?' · correcta':''}</div>`).join('')}${f==='pregunta'?clockHTML():''}</div>`:`<p class="help">${E?'Lanzá una pregunta para verla acá con la respuesta correcta.':'Abrí una partida para que los jugadores puedan entrar.'}</p>`;
+  if(modoEq()){
+    const man=(E.manual||{})[i]||{},on=f==='pregunta'||f==='revelar';
+    $('hPlayers').innerHTML=`<table class="tbl"><thead><tr><th>Equipo</th><th>Puntos</th><th>Esta pregunta</th><th>Cargar respuesta</th></tr></thead><tbody>${rankingEq().map(q=>{const x=on?teamResp(q.id,i):null;return `<tr><td>${tdot(q.color)} ${esc(q.nombre)}<br><small class="help">${esc(enJuego().filter(j=>j.equipo===q.id).map(j=>j.apodo).join(', ')||'Sin celulares conectados')}</small></td><td>${q.p}</td><td>${x?L[x.o]+' · '+esc(x.by||''):'—'}</td><td style="white-space:nowrap">${L.map((l,k)=>`<button type="button" class="mb" data-a="manual" data-t="${esc(q.id)}" data-i="${k}" aria-pressed="${man[q.id]===k}" ${on?'':'disabled'}>${l}</button>`).join('')}</td></tr>`}).join('')}</tbody></table><p class="help">Si un equipo no tiene celular, cargá su respuesta con los botones. Lo que cargás pisa lo que respondió el equipo.</p>`;
+  }else{
   const js=ranking();
   $('hPlayers').innerHTML=js.length?`<table class="tbl"><thead><tr><th>Jugador</th><th>Personaje</th><th>Puntos</th><th>Esta pregunta</th></tr></thead><tbody>${js.map(j=>{const r=(j.resp||{})[i];return `<tr><td>${esc(j.apodo)}</td><td>${esc(pjOf(j.personaje).n)}</td><td>${j.p}</td><td>${r?L[r.o]+' · '+(r.ms/1000).toFixed(1)+' s':'—'}</td></tr>`}).join('')}</tbody></table>`:`<p class="help">Cuando los jugadores entren desde la pestaña Jugar, aparecen acá.</p>`;
+  }
   $('hQList').innerHTML=has?BANCO.map((p,k)=>`<button type="button" class="${k===i?'cur':''}" data-a="lanzar" data-i="${k}" ${E?'':'disabled'}><b>${k+1}</b><span>${esc(p.q)}</span></button>`).join(''):`<p class="help">El banco está vacío. Cargá preguntas en el editor de abajo.</p>`;
 }
 async function setE(obj){
@@ -501,20 +560,45 @@ async function setE(obj){
   try{await db.doc('partida/estado').set(obj)}catch(e){$('hFase').textContent='No se pudo guardar: '+(e.code||'error')}
   busy=false;
 }
-async function hostAction(a,idx){
+function readEq(){
+  const out=[];
+  for(let i=0;i<4;i++){
+    const n=$('eqName'+i),m=$('eqMem'+i),prev=CFG.lista[i]||{};
+    out.push({nombre:(n?n.value.trim():prev.nombre)||EQN[i],integrantes:m?m.value.split(/[\n,]/).map(x=>x.trim()).filter(Boolean):(prev.integrantes||[])});
+  }
+  return out;
+}
+function drawEq(){
+  document.querySelectorAll('#modoBtns [data-m]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.m===CFG.n)));
+  $('cfgPill').textContent=CFG.n?`${CFG.n} ${CFG.n===1?'equipo':'equipos'}`:'Individual';
+  $('saveEq').hidden=!CFG.n;
+  $('eqEdit').innerHTML=Array.from({length:CFG.n},(_,i)=>{const q=CFG.lista[i]||{};return `<div class="eqbox" style="--c:${EQC[i]}"><div><label for="eqName${i}">Nombre del equipo ${i+1}</label><input id="eqName${i}" maxlength="28" value="${esc(q.nombre||EQN[i])}"></div><div><label for="eqMem${i}">Integrantes</label><textarea id="eqMem${i}" placeholder="Un nombre por línea">${esc((q.integrantes||[]).join('\n'))}</textarea></div></div>`}).join('');
+}
+async function hostAction(a,idx,ds={}){
   const t=Math.min(120,Math.max(5,+$('tSeg').value||20));
   if(a==='nueva'){
     if(E&&E.fase!=='podio'&&!confirmBox())return;
-    await setE({juego:Date.now().toString(36),titulo:'Thor pregunta & Hulk castiga',castigo:null,fase:'lobby',idx:-1,total:BANCO.length,t,oks:{},q:'',ops:[],ok:null});
+    const L4=readEq(),eqs=CFG.n?L4.slice(0,CFG.n).map((q,k)=>({id:'e'+(k+1),nombre:q.nombre,color:EQC[k],integrantes:q.integrantes})):null;
+    try{await db.doc('banco/equipos').set({n:CFG.n,lista:L4})}catch(_){}
+    await setE({juego:Date.now().toString(36),titulo:'Thor pregunta & Hulk castiga',castigo:null,equipos:eqs,manual:{},fase:'lobby',idx:-1,total:BANCO.length,t,oks:{},q:'',ops:[],ok:null});
   }
   if(a==='lanzar'){const P=BANCO[idx];if(!P)return;await setE({...E,fase:'pregunta',idx,total:BANCO.length,t,q:P.q,ops:P.ops,ok:null,castigo:null});}
   if(a==='castigo'){
-    const pool=enJuego().filter(j=>{const x=(j.resp||{})[E.idx];return !x||x.o!==E.ok});
+    let pool=[];
+    if(modoEq()){
+      E.equipos.filter(q=>{const x=teamResp(q.id,E.idx);return !x||x.o!==E.ok}).forEach(q=>{
+        const js=enJuego().filter(j=>j.equipo===q.id),nombres=[...new Set([...(q.integrantes||[]),...js.map(j=>j.apodo)])];
+        (nombres.length?nombres:[q.nombre]).forEach(n=>{const j=js.find(x=>x.apodo===n);pool.push({id:j?j.id:null,apodo:n,equipo:q.nombre,equipoId:q.id})});
+      });
+    }else pool=enJuego().filter(j=>{const x=(j.resp||{})[E.idx];return !x||x.o!==E.ok}).map(j=>({id:j.id,apodo:j.apodo||'Jugador'}));
     if(!pool.length){$('hFase').textContent='Todos acertaron: Hulk no tiene a quién castigar';return}
-    const v=pool[Math.floor(Math.random()*pool.length)],lista=CASTIGOS.length?CASTIGOS:CASTIGOS_BASE;
-    const prev=E.castigo&&E.castigo.texto;let texto=lista[Math.floor(Math.random()*lista.length)];
-    if(lista.length>1)while(texto===prev)texto=lista[Math.floor(Math.random()*lista.length)];
-    await setE({...E,fase:'castigo',castigo:{id:v.id,apodo:v.apodo||'Jugador',personaje:v.personaje||'otro',texto,n:Date.now(),cands:pool.map(j=>j.apodo||'Jugador').slice(0,12)}});
+    const v=pool[Math.floor(Math.random()*pool.length)];
+    await setE({...E,fase:'castigo',castigo:{id:v.id||null,apodo:v.apodo,equipo:v.equipo||null,equipoId:v.equipoId||null,n:Date.now(),cands:pool.map(x=>x.apodo).slice(0,14)}});
+  }
+  if(a==='manual'){
+    const t=ds.t,cur={...((E.manual||{})[E.idx]||{})};
+    if(cur[t]===idx)delete cur[t];else cur[t]=idx;
+    await setE({...E,manual:{...(E.manual||{}),[E.idx]:cur}});
   }
   if(a==='revelar'){const P=BANCO[E.idx];await setE({...E,fase:'revelar',ok:P.ok,oks:{...(E.oks||{}),[E.idx]:P.ok}});}
   if(a==='ranking')await setE({...E,fase:'ranking'});
@@ -528,17 +612,22 @@ function confirmBox(){
 
 /* ---------- eventos ---------- */
 document.addEventListener('click',e=>{
+  const tb=e.target.closest('[data-team]');if(tb){eqSel=tb.dataset.team;drawJoin();return}
+  const mb=e.target.closest('[data-mem]');if(mb){$('apodo').value=mb.dataset.mem;drawJoin();return}
+  const mm=e.target.closest('[data-m]');if(mm&&admin){CFG={n:+mm.dataset.m,lista:readEq()};drawEq();return}
   const k=e.target.closest('[data-k]');if(k){pick=k.dataset.k;drawPJ();if(!$('apodo').value&&pick!=='otro')$('apodo').placeholder=pjOf(pick).n;return}
   const o=e.target.closest('[data-o]');if(o){responder(+o.dataset.o);return}
-  const a=e.target.closest('[data-a]');if(a&&admin){hostAction(a.dataset.a,+a.dataset.i);return}
+  const a=e.target.closest('[data-a]');if(a&&admin){hostAction(a.dataset.a,+a.dataset.i,a.dataset);return}
 });
 $('join').addEventListener('submit',async e=>{
   e.preventDefault();
   if(!E||!uid)return;
-  const apodo=$('apodo').value.trim()||pjOf(pick).n;
+  const eq=modoEq();
+  if(eq&&!eqSel){$('joinErr').hidden=false;$('joinErr').textContent='Elegí tu equipo.';return}
+  const apodo=$('apodo').value.trim()||(eq?eqOf(eqSel).nombre:pjOf(pick).n);
   $('joinBtn').disabled=true;
   try{
-    const d={juego:E.juego,apodo,personaje:pick,resp:{}};
+    const d={juego:E.juego,apodo,personaje:eq?'otro':pick,equipo:eq?eqSel:null,resp:{}};
     await db.doc('jugadores/'+uid).set(d);mine={id:uid,...d};
     try{localStorage.setItem('tt-trivia',JSON.stringify({apodo,pick}))}catch(_){}
   }catch(err){
@@ -548,16 +637,15 @@ $('join').addEventListener('submit',async e=>{
   }
   $('joinBtn').disabled=false;render();
 });
+$('saveEq').addEventListener('click',async()=>{
+  CFG={n:CFG.n,lista:readEq()};
+  try{await db.doc('banco/equipos').set(CFG);$('eqMsg').textContent='Equipos guardados. Se aplican al tocar «Nueva partida».'}catch(e){$('eqMsg').textContent='No se pudieron guardar.'}
+});
 $('saveBank').addEventListener('click',async()=>{
   const l=parseBank($('bank').value),m=$('bankMsg');m.hidden=false;
   if(!l.length){m.textContent='No encontré preguntas con el formato pedido.';return}
   try{await db.doc('banco/preguntas').set({lista:l});m.textContent=`Guardadas ${l.length} preguntas.`}
   catch(e){m.textContent='No se pudo guardar.'}
-});
-$('saveCast').addEventListener('click',async()=>{
-  const l=$('castigos').value.split('\n').map(x=>x.trim()).filter(Boolean),m=$('castMsg');m.hidden=false;
-  try{await db.doc('banco/castigos').set({lista:l});m.textContent=l.length?`Guardados ${l.length} castigos.`:'Lista vacía: se usan los castigos de base.'}
-  catch(e){m.textContent='No se pudieron guardar.'}
 });
 window.addEventListener('hashchange',route);
 
@@ -584,10 +672,11 @@ window.addEventListener('hashchange',route);
     const m=JUG.find(j=>j.id===uid);if(m&&!busy)mine=m;
     if(!first)render();
   });
-  if(admin)db.doc('banco/castigos').onSnapshot(s=>{
-    CASTIGOS=s.exists?(s.data().lista||[]):[];
-    if(document.activeElement!==$('castigos'))$('castigos').value=(CASTIGOS.length?CASTIGOS:CASTIGOS_BASE).join('\n');
-  });
+  if(admin){drawEq();db.doc('banco/equipos').onSnapshot(s=>{
+    if(!s.exists)return;
+    if($('cfgCard').contains(document.activeElement))return;
+    const d=s.data();CFG={n:+d.n||0,lista:d.lista||[]};drawEq();
+  })}
   if(admin)db.doc('banco/preguntas').onSnapshot(s=>{
     BANCO=s.exists?(s.data().lista||[]):[];
     if(document.activeElement!==$('bank'))$('bank').value=bankText(BANCO);
