@@ -42,6 +42,19 @@ def asset(name, width=None, height=None, angle=0, sx=1.0):
     if angle: im = im.rotate(angle, Image.BICUBIC, expand=True)
     return im
 
+def relabel(img, x0, y0, x1, y1, thr=470, k=61, close=41, erode=3):
+    # limpia una etiqueta clara: detecta su forma y la rellena con su propio papel, sin tocar bordes ni fondo
+    lab = zone_mask(img, x0, y0, x1, y1, lambda R, G, B: (R + G + B > thr) & (abs(R - B) < 60) & (G - R < 15))
+    lab = cv2.morphologyEx(lab.astype('uint8') * 255, cv2.MORPH_CLOSE, np.ones((close, close), np.uint8))
+    cs, _ = cv2.findContours(lab, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    lab = np.zeros_like(lab); cv2.drawContours(lab, [c for c in cs if cv2.contourArea(c) > 4000], -1, 255, -1)
+    lab = cv2.erode(lab, np.ones((3, 3), np.uint8), iterations=erode) > 0
+    sm = cv2.GaussianBlur(cv2.medianBlur(img, k), (0, 0), 6)
+    ok = lab & (sm.astype(int).sum(-1) > thr - 20)
+    fm = cv2.GaussianBlur(ok.astype('float32'), (0, 0), 2)[..., None]
+    g = np.random.default_rng(3).normal(0, 2, img.shape[:2])[..., None]
+    return np.clip(img * (1 - fm) + (sm + g) * fm, 0, 255).astype('uint8')
+
 def smooth_fill(img, x0, y0, x1, y1, k=91, feather=14, circle=None):
     bm = np.zeros(img.shape[:2], 'float32')
     if circle: cv2.circle(bm, circle[:2], circle[2], 1, -1)
@@ -67,7 +80,7 @@ def place(img, a, cx, cy, mode='normal', light=True, op=1.0, soft=0.0):
     if isinstance(a, Image.Image): a = np.array(a)
     h, w = a.shape[:2]; x0, y0 = int(cx - w / 2), int(cy - h / 2)
     base = img[y0:y0 + h, x0:x0 + w].astype(float)
-    rgb = a[..., :3].astype(float); al = a[..., 3:4].astype(float) / 255 * op
+    rgb = cv2.GaussianBlur(a[..., :3].astype('float32'), (0, 0), 0.45).astype(float); al = cv2.GaussianBlur(a[..., 3].astype('float32'), (0, 0), 0.45)[..., None].astype(float) / 255 * op
     if soft: al = cv2.GaussianBlur(al[..., 0], (0, 0), soft)[..., None]
     if light:
         L = cv2.GaussianBlur(cv2.cvtColor(img, cv2.COLOR_RGB2GRAY).astype(float), (0, 0), 30)
@@ -81,9 +94,27 @@ def place(img, a, cx, cy, mode='normal', light=True, op=1.0, soft=0.0):
     img[y0:y0 + h, x0:x0 + w] = out.astype('uint8')
     return img
 
+def grade(img):
+    # revelado común a todas las escenas: tono cálido, curva suave, verdes de marca, nitidez, viñeta y grano fino
+    f = img.astype('float32') / 255
+    f = f * np.array([1.025, 1.0, 0.955], 'float32')
+    f = np.clip(f, 0, 1); f = f + 0.10 * (f - f * f) * (2 * f - 1) * -1 + 0.06 * np.sin(np.pi * (f - .5)) * .5
+    hsv = cv2.cvtColor(np.clip(f * 255, 0, 255).astype('uint8'), cv2.COLOR_RGB2HSV).astype('float32')
+    g = (hsv[..., 0] > 30) & (hsv[..., 0] < 75)
+    hsv[..., 1] = np.where(g, hsv[..., 1] * 0.92, hsv[..., 1] * 0.97)
+    out = cv2.cvtColor(np.clip(hsv, 0, 255).astype('uint8'), cv2.COLOR_HSV2RGB).astype('float32')
+    bl = cv2.GaussianBlur(out, (0, 0), 1.6); out = out + 0.55 * (out - bl)
+    h, w = out.shape[:2]; yy, xx = np.mgrid[0:h, 0:w]
+    v = 1 - 0.16 * (((xx - w / 2) / (w / 1.4)) ** 2 + ((yy - h / 2) / (h / 1.4)) ** 2)
+    out = out * v[..., None]
+    out = out + np.random.default_rng(11).normal(0, 3.2, (h, w))[..., None]
+    return np.clip(out, 0, 255).astype('uint8')
+
 def save(img, k, crop=None):
-    im = Image.fromarray(img)
+    im = Image.fromarray(grade(img))
     if crop: im = im.crop(crop)
+    r = {'cartel': 44}.get(k, 8)  # quita bordes planos que trae la escena de referencia
+    im = im.crop((8, 8, im.width - r, im.height - 8))
     im = im.resize((im.width // 2 * 2 // 2 if False else im.width, im.height))
     im.save(OUT + k + '.jpg', quality=90)
     sm = im.resize((im.width // 2, im.height // 2), Image.LANCZOS); sm.save(SP + 'mk_' + k + '.jpg', quality=85)
@@ -105,8 +136,8 @@ if 'pouch' in done:
 
 if 'caja' in done:
     im = load('caja')
-    m = zone_mask(im, 112, 212, 602, 862, lambda R, G, B: R + G + B < 640)
-    m |= zone_mask(im, 640, 215, 778, 990, lambda R, G, B: R > 95)
+    im = relabel(im, 100, 190, 620, 880, thr=540)
+    m = zone_mask(im, 640, 215, 778, 990, lambda R, G, B: R > 95)
     m |= zone_mask(im, 235, 1070, 440, 1130, lambda R, G, B: (R + G + B > 540) & (abs(R - B) < 60))
     im = clean(im, m)
     place(im, asset('isotipo', width=150), 340, 302, mode='multiply')
@@ -120,8 +151,7 @@ if 'caja' in done:
 
 if 'botella' in done:
     im = load('botella')[50:]
-    m = zone_mask(im, 335, 355, 705, 742, dark)
-    im = clean(im, m)
+    im = relabel(im, 320, 330, 720, 760, thr=520)
     place(im, asset('isotipo', width=132), 515, 420, mode='multiply')
     place(im, asset('el-natural', width=330, sx=.97), 516, 555, mode='multiply')
     place(im, asset('vital-grass-bajada', width=292), 514, 672, mode='multiply')
@@ -129,8 +159,7 @@ if 'botella' in done:
 
 if 'tag' in done:
     im = load('tag')
-    m = zone_mask(im, 280, 160, 715, 500, dark)
-    im = clean(im, m)
+    im = relabel(im, 230, 110, 770, 600, thr=520)
     place(im, asset('isotipo', width=122), 495, 226, mode='multiply')
     place(im, asset('el-natural', width=400), 495, 357, mode='multiply')
     place(im, asset('vital-grass-bajada', width=310), 495, 450, mode='multiply')
