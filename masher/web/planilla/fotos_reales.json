@@ -432,5 +432,61 @@
     ]
    ]
   ]
+ },
+ "Mecha Twill A/r C/cil. 3.00 Mm": {
+  "slug": "mecha-twill-3mm",
+  "fotos": [
+   [
+    "g2-04.jpg",
+    [
+     200,
+     400,
+     710,
+     1120
+    ]
+   ]
+  ]
+ },
+ "Mecha Twill A/r C/cil. 10.00 Mm": {
+  "slug": "mecha-twill-10mm",
+  "fotos": [
+   [
+    "g2-05.jpg",
+    [
+     130,
+     200,
+     830,
+     1250
+    ]
+   ]
+  ]
+ },
+ "Mecha Twill A/r C/cil. 4.00 Mm": {
+  "slug": "mecha-twill-4mm",
+  "fotos": [
+   [
+    "g2-06.jpg",
+    [
+     210,
+     380,
+     730,
+     1120
+    ]
+   ]
+  ]
+ },
+ "Mecha Twill A/r C/cil. 5.00 Mm": {
+  "slug": "mecha-twill-5mm",
+  "fotos": [
+   [
+    "g2-07.jpg",
+    [
+     180,
+     340,
+     700,
+     1090
+    ]
+   ]
+  ]
  }
 }
