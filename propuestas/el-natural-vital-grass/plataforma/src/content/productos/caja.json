@@ -1,0 +1,19 @@
+{
+  "slug": "caja",
+  "nombre": "Caja",
+  "categoria": "jugo",
+  "orden": 3,
+  "resumen": "Vital Grass en su presentación en caja.",
+  "descripcion": "La presentación en caja de Vital Grass. Cantidad de unidades y formato se confirman al pedir.",
+  "foto": "caja",
+  "contenido": "",
+  "consumo": "Un shot de 30 ml al día.",
+  "marca": "Vital Grass",
+  "ingredientes": "Jugo de brotes jóvenes de pasto de trigo (Triticum aestivum). Sin aditivos.",
+  "conservacion": "Siempre refrigerado. La fecha de cada presentación figura en el envase.",
+  "precio": null,
+  "moneda": "ARS",
+  "disponibilidad": "a-confirmar",
+  "libertyUrl": "",
+  "nutricion": "referencia"
+}

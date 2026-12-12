@@ -1,0 +1,11 @@
+# Build desde el repositorio (cuando Netlify se conecte a GitHub).
+# Base: esta carpeta. Salida: out/ (exportación estática de Next.js).
+[build]
+  command = "npm ci && npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # NEXT_PUBLIC_SUPABASE_URL y NEXT_PUBLIC_SUPABASE_ANON_KEY se cargan en la UI de Netlify al activar la comunidad.
+
+# Cabeceras de seguridad y caché: public/_headers (funciona también en deploys manuales).

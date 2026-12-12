@@ -1,0 +1,31 @@
+{
+  "nombre": "El Natural",
+  "marcaProducto": "Vital Grass",
+  "url": "https://elnatural.netlify.app",
+  "lemaPrincipal": "Volver a la tierra es volver a vos.",
+  "lemaProducto": "Salud viva, todos los días.",
+  "ubicacion": "Nordelta, Buenos Aires, Argentina",
+  "instagram": { "usuario": "elnaturalvitalgrass", "url": "https://www.instagram.com/elnaturalvitalgrass/" },
+  "whatsapp": {
+    "numero": "",
+    "grupoComunidad": "",
+    "mensajeBase": "Hola! Quiero hacer un pedido de Vital Grass"
+  },
+  "email": "",
+  "liberty": {
+    "tienda": "",
+    "nota": "Liberty Club no publica API: cada producto enlaza a su ficha (libertyclub.io/product?p=ID). Vacío = el botón no se muestra."
+  },
+  "entrega": {
+    "zona": "zona norte del Gran Buenos Aires",
+    "detalle": "Coordinamos día y horario por mensaje. Producto refrigerado.",
+    "dias": ""
+  },
+  "legal": {
+    "razonSocial": "",
+    "cuit": "",
+    "rne": "",
+    "rnpa": ""
+  },
+  "aviso": "Vital Grass es un alimento. La información de este sitio es educativa y no reemplaza la consulta con un profesional de la salud."
+}

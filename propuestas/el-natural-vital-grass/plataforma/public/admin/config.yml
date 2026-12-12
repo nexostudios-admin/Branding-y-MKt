@@ -1,0 +1,95 @@
+# Panel de contenidos de El Natural (Sveltia CMS).
+# Cada cambio guardado es un commit en GitHub; el sitio se regenera en el próximo build.
+# Ingreso: "Sign in with GitHub" (requiere OAuth) o "Sign in with Token" (token personal de GitHub con permiso de escritura al repo).
+backend:
+  name: github
+  repo: nexostudios-admin/Branding-y-MKt
+  branch: main            # CONFIRMAR: rama desde la que publica Netlify
+media_folder: propuestas/el-natural-vital-grass/plataforma/public/img/fotos
+public_folder: /img/fotos
+locale: es
+
+collections:
+  - name: productos
+    label: Productos
+    label_singular: Producto
+    folder: propuestas/el-natural-vital-grass/plataforma/src/content/productos
+    extension: json
+    format: json
+    create: true
+    identifier_field: nombre
+    slug: "{{fields.slug}}"
+    summary: "{{nombre}} · {{disponibilidad}}"
+    sortable_fields: [orden, nombre]
+    fields:
+      - { name: slug, label: "Identificador en la URL (sin espacios ni tildes)", widget: string, pattern: ['^[a-z0-9-]+$', 'Solo minúsculas, números y guiones'] }
+      - { name: nombre, label: Nombre, widget: string }
+      - { name: marca, label: Marca, widget: string, default: Vital Grass }
+      - { name: categoria, label: Categoría, widget: select, options: [{ label: "Jugo de pasto de trigo", value: jugo }, { label: Regalos, value: regalos }] }
+      - { name: orden, label: "Orden en el catálogo", widget: number, value_type: int, default: 10 }
+      - { name: resumen, label: "Resumen (una línea)", widget: string }
+      - { name: descripcion, label: Descripción, widget: text }
+      - { name: foto, label: "Foto (nombre base en public/img/fotos, ej. botella)", widget: string }
+      - { name: contenido, label: "Contenido (ej. 30 ml). Vacío = a confirmar", widget: string, required: false }
+      - { name: ingredientes, label: Ingredientes, widget: text }
+      - { name: consumo, label: "Modo de consumo", widget: text }
+      - { name: conservacion, label: Conservación, widget: text }
+      - { name: precio, label: "Precio en pesos. Vacío = a confirmar", widget: number, value_type: float, required: false }
+      - { name: moneda, label: Moneda, widget: hidden, default: ARS }
+      - { name: disponibilidad, label: Disponibilidad, widget: select, default: a-confirmar, options: [{ label: Disponible, value: disponible }, { label: "Sin stock", value: sin-stock }, { label: "A confirmar", value: a-confirmar }, { label: Próximamente, value: proximamente }] }
+      - { name: libertyUrl, label: "Enlace al producto en Liberty (https://libertyclub.io/product?p=…). Vacío = sin botón", widget: string, required: false, pattern: ['^$|^https://(www\.)?libertyclub\.io/', 'Debe ser un enlace de libertyclub.io'] }
+      - { name: nutricion, label: "Información nutricional", widget: select, default: referencia, options: [{ label: "Valores de referencia bibliográfica", value: referencia }, { label: "Análisis propio en el rótulo", value: propia }] }
+
+  - name: conocimiento
+    label: "Centro de conocimiento"
+    label_singular: Nota
+    folder: propuestas/el-natural-vital-grass/plataforma/src/content/conocimiento
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    summary: "{{titulo}} · {{evidencia}}"
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: resumen, label: Resumen, widget: text }
+      - { name: tipo, label: Tipo, widget: select, options: [{ label: Artículo, value: articulo }, { label: Guía, value: guia }, { label: Receta, value: receta }, { label: Historia, value: historia }, { label: Investigación, value: investigacion }, { label: Entrevista, value: entrevista }, { label: Video, value: video }, { label: Novedad, value: novedad }] }
+      - { name: evidencia, label: "Nivel de evidencia", widget: select, options: [{ label: "Evidencia científica (requiere fuentes)", value: cientifica }, { label: "Evidencia preliminar", value: preliminar }, { label: "Experiencia de uso", value: experiencia }, { label: Institucional, value: institucional }] }
+      - { name: fecha, label: "Fecha de publicación", widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: revisado, label: "Última revisión", widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { name: orden, label: Orden, widget: number, value_type: int, default: 50 }
+      - name: fuentes
+        label: Fuentes
+        widget: list
+        required: false
+        fields:
+          - { name: titulo, label: "Cita", widget: string }
+          - { name: url, label: Enlace, widget: string }
+      - { name: body, label: Texto, widget: markdown }
+
+  - name: ajustes
+    label: Ajustes
+    files:
+      - name: sitio
+        label: "Datos del sitio (contacto, Liberty, legales)"
+        file: propuestas/el-natural-vital-grass/plataforma/src/content/sitio.json
+        format: json
+        fields:
+          - { name: nombre, label: Nombre, widget: hidden }
+          - { name: marcaProducto, label: Marca, widget: hidden }
+          - { name: url, label: "URL del sitio", widget: string }
+          - { name: lemaPrincipal, label: "Lema principal (no cambiar sin aprobar)", widget: string }
+          - { name: lemaProducto, label: "Lema Vital Grass (no cambiar sin aprobar)", widget: string }
+          - { name: ubicacion, label: Ubicación, widget: string }
+          - { name: instagram, label: Instagram, widget: object, fields: [{ name: usuario, label: Usuario, widget: string }, { name: url, label: URL, widget: string }] }
+          - { name: whatsapp, label: WhatsApp, widget: object, fields: [{ name: numero, label: "Número internacional sin + (ej. 5491100000000). Vacío = pedidos por Instagram", widget: string, required: false }, { name: grupoComunidad, label: "Link del grupo de la comunidad", widget: string, required: false }, { name: mensajeBase, label: "Mensaje precargado", widget: string }] }
+          - { name: email, label: "E-mail institucional", widget: string, required: false }
+          - { name: liberty, label: Liberty, widget: object, fields: [{ name: tienda, label: "URL de la tienda en Liberty. Vacío = sin botón", widget: string, required: false }, { name: nota, label: Nota, widget: hidden }] }
+          - { name: entrega, label: Entrega, widget: object, fields: [{ name: zona, label: Zona, widget: string }, { name: detalle, label: Detalle, widget: string }, { name: dias, label: "Días de entrega", widget: string, required: false }] }
+          - { name: legal, label: "Datos legales", widget: object, fields: [{ name: razonSocial, label: "Razón social", widget: string, required: false }, { name: cuit, label: CUIT, widget: string, required: false }, { name: rne, label: RNE, widget: string, required: false }, { name: rnpa, label: RNPA, widget: string, required: false }] }
+          - { name: aviso, label: "Aviso legal del pie", widget: text }
+      - name: preguntas
+        label: "Preguntas frecuentes"
+        file: propuestas/el-natural-vital-grass/plataforma/src/content/preguntas.json
+        format: json
+        fields:
+          - { name: items, label: Preguntas, widget: list, root: true, fields: [{ name: p, label: Pregunta, widget: string }, { name: r, label: Respuesta, widget: text }] }
