@@ -18,8 +18,8 @@ function variantes(nombre: string) {
 
 // Proporciones de los originales (ancho / alto)
 const PROP: Record<string, number> = {
-  botella: 916 / 1034, brillo: 1520 / 1320, caja: 880 / 1236, cartel: 1372 / 796, gorra: 1044 / 608,
-  kit: 1288 / 1084, local: 1600 / 966, sachet: 944 / 1236, tag: 876 / 608, tarjetas: 1148 / 608, tote: 1600 / 558,
+  botella: 1156 / 1361, brillo: 1520 / 1320, caja: 880 / 1236, cartel: 1372 / 796, gorra: 1044 / 608,
+  kit: 1207 / 1303, local: 1600 / 966, sachet: 944 / 1236, tag: 876 / 608, tarjetas: 1148 / 608, tote: 1600 / 558,
 };
 
 export default function Foto({ nombre, alt, sizes = "100vw", prioridad = false, className }: {
