@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>21:15 · Lanzamiento de marca en Ibiza</title>
+<link href="fonts/local.css" rel="stylesheet">
+<style>
+  /* Propuesta 21:15 Films × Somos Como Somos: 2 hojas verticales 1080×1920 (9:16).
+     Hoja 1 fondo negro (concepto cinematográfico), hoja 2 fondo blanco (campaña y medición). */
+  @page { size: 1080px 1920px; margin: 0; }
+  :root {
+    --rojo: #e0202c;
+    --sora: "Sora", "Inter", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --inter: "Inter", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; font-family: var(--inter); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 1080px; height: 1920px; position: relative; overflow: hidden; break-after: page; padding: 92px 80px 0; }
+  .hoja:last-child { break-after: auto; }
+  .negra  { --card: #111214; --linea: #2a2c31; --tx: #fff; --tx2: #c9ccd3; --mut: #8a8f99; background: #000; color: var(--tx); }
+  .blanca { --card: #f5f5f6; --linea: #e4e5e9; --tx: #000; --tx2: #3d4049; --mut: #7a7f89; background: #fff; color: var(--tx); }
+
+  .kick { font-family: var(--cond); font-weight: 700; font-size: 27px; letter-spacing: .22em; text-transform: uppercase; color: var(--rojo); display: flex; align-items: center; gap: 16px; margin: 0 0 20px; }
+  .kick::before { content: ""; width: 48px; height: 4px; background: var(--rojo); }
+  h2 { font-family: var(--sora); font-weight: 800; font-size: 60px; line-height: 1.02; letter-spacing: -.02em; margin: 0 0 30px; text-transform: uppercase; }
+  h2 span { color: var(--rojo); }
+  .et { font-family: var(--cond); font-weight: 700; font-size: 25px; letter-spacing: .2em; text-transform: uppercase; color: var(--mut); margin: 0 0 16px; }
+
+  /* ---------- Hoja 1: cine ---------- */
+  /* Bandas de cine arriba y abajo */
+  .negra::before, .negra::after { content: ""; position: absolute; left: 0; right: 0; height: 34px; background: repeating-linear-gradient(90deg, #000 0 26px, #1c1d21 26px 40px); }
+  .negra::before { top: 0; border-bottom: 3px solid var(--rojo); }
+  .negra::after { bottom: 0; border-top: 3px solid var(--rojo); }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 64px; }
+  .top img { width: 190px; display: block; }
+  .firma { text-align: right; font-family: var(--cond); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--mut); font-size: 22px; line-height: 1.3; }
+  .firma b { display: block; font-family: var(--sora); font-weight: 800; font-size: 40px; letter-spacing: .02em; color: #fff; }
+  .firma b span { color: var(--rojo); }
+  .reloj { font-family: var(--sora); font-weight: 800; font-size: 310px; line-height: .86; letter-spacing: -.04em; margin: 0 0 18px; }
+  .reloj span { color: var(--rojo); }
+  .h1 { font-family: var(--sora); font-weight: 800; font-size: 66px; line-height: 1; letter-spacing: -.02em; text-transform: uppercase; margin: 0 0 26px; }
+  .h1 span { color: var(--rojo); }
+  .lead { font-size: 29px; line-height: 1.42; color: var(--tx2); margin: 0 0 34px; }
+  .lead b { color: var(--tx); }
+  .husos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 40px; }
+  .huso { border: 2px solid var(--linea); border-radius: 18px; padding: 20px 24px; display: flex; align-items: center; gap: 20px; }
+  .huso .h { font-family: var(--sora); font-weight: 800; font-size: 50px; color: var(--rojo); line-height: 1; }
+  .huso b { font-family: var(--sora); font-weight: 700; font-size: 27px; display: block; }
+  .huso span { font-size: 21px; color: var(--mut); line-height: 1.3; display: block; }
+  .pilares { display: grid; gap: 12px; }
+  .pilar { display: grid; grid-template-columns: 76px 1fr; gap: 22px; background: var(--card); border: 1px solid var(--linea); border-left: 6px solid var(--rojo); border-radius: 18px; padding: 22px 28px; }
+  .pilar .n { font-family: var(--sora); font-weight: 800; font-size: 44px; color: var(--rojo); line-height: 1; }
+  .pilar b { font-family: var(--sora); font-weight: 700; font-size: 31px; display: block; margin-bottom: 6px; }
+  .pilar span { font-size: 24px; line-height: 1.42; color: var(--tx2); }
+  .pie { position: absolute; left: 80px; right: 80px; bottom: 74px; display: flex; justify-content: space-between; border-top: 1px solid var(--linea); padding-top: 20px;
+         font-family: var(--cond); font-weight: 700; font-size: 23px; letter-spacing: .16em; text-transform: uppercase; color: var(--mut); }
+  .pie b { color: var(--rojo); }
+
+  /* ---------- Hoja 2: campaña ---------- */
+  .blanca::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: var(--rojo); }
+  .cab { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+  .cab img { width: 160px; display: block; }
+  .cab .tag { font-family: var(--cond); font-weight: 700; font-size: 25px; letter-spacing: .2em; text-transform: uppercase; color: var(--mut); text-align: right; line-height: 1.3; }
+  .cab .tag b { color: var(--rojo); display: block; }
+  .fases { display: grid; gap: 10px; margin-bottom: 30px; }
+  .fase { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: center; background: var(--card); border-radius: 18px; padding: 16px 24px; }
+  .fase .t { font-family: var(--cond); font-weight: 700; font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: var(--mut); line-height: 1.2; }
+  .fase .t b { display: block; font-family: var(--sora); font-weight: 800; font-size: 34px; letter-spacing: 0; color: var(--rojo); }
+  .fase b.ti { font-family: var(--sora); font-weight: 700; font-size: 27px; display: block; margin-bottom: 4px; }
+  .fase span { font-size: 22px; line-height: 1.4; color: var(--tx2); display: block; }
+  .fase.clave { background: #000; color: #fff; }
+  .fase.clave span { color: #c9ccd3; }
+  .fase.clave .t { color: #8a8f99; }
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 30px; }
+  .caja { border: 2px solid var(--linea); border-radius: 20px; padding: 22px 24px; }
+  .caja.roja { border-color: var(--rojo); }
+  .caja h3 { font-family: var(--sora); font-weight: 800; font-size: 25px; text-transform: uppercase; margin: 0 0 12px; letter-spacing: .02em; }
+  .caja h3 span { color: var(--rojo); }
+  .caja ul { list-style: none; margin: 0; padding: 0; }
+  .caja li { position: relative; padding-left: 24px; font-size: 21.5px; line-height: 1.38; color: var(--tx2); margin-bottom: 8px; }
+  .caja li:last-child { margin-bottom: 0; }
+  .caja li::before { content: ""; position: absolute; left: 0; top: 11px; width: 10px; height: 10px; border-radius: 50%; background: var(--rojo); }
+  .caja li b { color: var(--tx); }
+  .cierre { background: #000; color: #fff; border-radius: 26px; padding: 34px 40px; position: relative; overflow: hidden; }
+  .cierre::after { content: "21:15"; position: absolute; right: 30px; top: 22px; font-family: var(--sora); font-weight: 800; font-size: 120px; color: var(--rojo); opacity: .9; letter-spacing: -.04em; }
+  .cierre b { font-family: var(--sora); font-weight: 800; font-size: 40px; line-height: 1.08; display: block; position: relative; z-index: 1; text-transform: uppercase; }
+  .cierre b span { color: var(--rojo); }
+  .cierre p { font-size: 23px; line-height: 1.4; color: #c9ccd3; margin: 12px 0 20px; position: relative; z-index: 1; }
+  .datos { display: flex; flex-wrap: wrap; gap: 8px; position: relative; z-index: 1; }
+  .datos div { background: #1a1b1f; border-radius: 12px; padding: 10px 13px; font-family: var(--sora); font-weight: 700; font-size: 18.5px; }
+  .datos div.r { background: var(--rojo); }
+  .legal { position: absolute; left: 80px; right: 80px; bottom: 54px; text-align: center; font-size: 19px; color: var(--mut); }
+</style>
+</head>
+<body>
+
+<!-- ============ HOJA 1 · NEGRA · EL CONCEPTO ============ -->
+<section class="hoja negra">
+  <div class="top">
+    <img src="img/scs-logo-blanco.png" alt="Somos Como Somos">
+    <div class="firma">Producido por<b>21<span>:</span>15 FILMS</b>Temporada 2027</div>
+  </div>
+
+  <div class="kick">Lanzamiento de marca en Ibiza</div>
+  <div class="reloj">21<span>:</span>15</div>
+  <div class="h1">La hora en que<br>tu marca <span>llega a Ibiza</span></div>
+  <p class="lead"><b>Contenido publicitario cinematográfico y campañas de lanzamiento con activaciones híbridas</b>, en la calle y en pantalla al mismo tiempo, con resultados que se miden. Para instalar tu marca en la isla desde el primer día.</p>
+
+  <div class="husos">
+    <div class="huso"><div class="h">IBZ</div><div><b>21:15 en Ibiza</b><span>Activación en la isla, en vivo para la comunidad</span></div></div>
+    <div class="huso"><div class="h">ARG</div><div><b>21:15 en Argentina</b><span>Activación en origen, conectada con Ibiza</span></div></div>
+  </div>
+
+  <div class="pilares">
+    <div class="pilar"><div class="n">01</div><div><b>Cine publicitario</b><span>Spot de lanzamiento con mirada de cine, más piezas verticales para redes. La historia de tu marca contada como una película.</span></div></div>
+    <div class="pilar"><div class="n">02</div><div><b>Activaciones híbridas</b><span>Cada activación arranca a las 21:15: experiencia presencial, transmisión en vivo por Somos Como Somos y una acción digital que suma a quien no está.</span></div></div>
+    <div class="pilar"><div class="n">03</div><div><b>Resultados medibles</b><span>Objetivos acordados antes de empezar y un reporte con datos reales: alcance, asistentes, registros, visitas y ventas.</span></div></div>
+  </div>
+
+  <div class="pie"><span>21:15 Films <b>×</b> Somos Como Somos</span><span>01 / 02</span></div>
+</section>
+
+<!-- ============ HOJA 2 · BLANCA · LA CAMPAÑA ============ -->
+<section class="hoja blanca">
+  <div class="cab">
+    <img src="img/scs-logo-negro.png" alt="Somos Como Somos">
+    <div class="tag"><b>Producido por 21:15 Films</b>Instalación de marca · Ibiza 2027</div>
+  </div>
+
+  <div class="kick">Primera instancia</div>
+  <h2>Así instalamos<br>tu marca <span>en la isla</span></h2>
+
+  <div class="fases">
+    <div class="fase"><div class="t"><b>01</b>Expectativa</div><div><b class="ti">La cuenta regresiva</b><span>Teasers cinematográficos y una cita fija: «hoy a las 21:15». La comunidad sabe que algo va a pasar.</span></div></div>
+    <div class="fase clave"><div class="t"><b>02</b>Lanzamiento</div><div><b class="ti">La activación de las 21:15</b><span>Pop-up, degustación, proyección o experiencia en Ibiza, en vivo por el canal y con acción digital en simultáneo.</span></div></div>
+    <div class="fase"><div class="t"><b>03</b>Presencia</div><div><b class="ti">La marca se queda</b><span>Clips, contenido de la comunidad, venta en Somos Shop Arg y negocios aliados de la isla.</span></div></div>
+    <div class="fase"><div class="t"><b>04</b>Resultados</div><div><b class="ti">Lo medimos todo</b><span>Reporte final con los indicadores acordados y próximos pasos para crecer en la isla.</span></div></div>
+  </div>
+
+  <div class="dos">
+    <div class="caja">
+      <h3>Lo que <span>producimos</span></h3>
+      <ul>
+        <li><b>Spot cinematográfico</b></li>
+        <li>Teasers y piezas verticales</li>
+        <li>Fotografía de marca y producto</li>
+        <li>Producción integral de la activación</li>
+        <li>Transmisión en vivo por el canal</li>
+        <li>Clips y aftermovie de la activación</li>
+      </ul>
+    </div>
+    <div class="caja roja">
+      <h3>Lo que <span>medimos</span></h3>
+      <ul>
+        <li><b>Alcance</b> y reproducciones</li>
+        <li><b>Asistentes</b> y registros por QR</li>
+        <li>Espectadores del <b>vivo</b></li>
+        <li>Visitas y <b>ventas con código</b> propio</li>
+        <li>Menciones de la comunidad</li>
+        <li><b>Contactos comerciales</b> en la isla</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cierre">
+    <b>Tu marca tiene<br>una cita en Ibiza.<br><span>A las 21:15.</span></b>
+    <p>Contanos tu marca y armamos una campaña a medida, con objetivos y presupuesto.</p>
+    <div class="datos">
+      <div class="r">somoscomosomos.com</div>
+      <div>@scs__play</div>
+      <div>scsplaycanal@gmail.com</div>
+      <div>602 694 513</div>
+    </div>
+  </div>
+
+  <div class="legal">21:15 Films × SOMOS COMO SOMOS PLAY S.L. · Ibiza · Presupuesto según objetivos de cada marca.</div>
+</section>
+
+</body>
+</html>
