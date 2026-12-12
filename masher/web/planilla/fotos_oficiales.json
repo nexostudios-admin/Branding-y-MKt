@@ -60,10 +60,10 @@
 "img/productos/placa-alambres"
 ],
 "alambre mig co2 0 9 mm esab": [
-"img/productos/consumible-alambre-mig"
+"img/productos/real-esab-autrod-1251-09-0"
 ],
 "alambre mig co2 0 9 mm foxtter": [
-"img/productos/consumible-alambre-mig"
+"img/productos/real-foxtter-mig-09-0"
 ],
 "alambre para soldar con gas": [
 "img/productos/consumible-alambre-mig"
@@ -790,7 +790,7 @@
 "img/productos/electrodos-para-fundicion-limable-wm"
 ],
 "electrodos punta azul 6013 conarco": [
-"img/productos/consumible-electrodos"
+"img/productos/real-conarco-electrodos-0"
 ],
 "electrodos punta azul 6013 esab": [
 "img/productos/consumible-electrodos"
@@ -1294,7 +1294,7 @@
 "img/productos/placa-mechas"
 ],
 "mecha a r de centro 3 15": [
-"img/productos/placa-mechas"
+"img/productos/real-mecha-centro-315-0"
 ],
 "mecha a r doble pta 5 10": [
 "img/productos/placa-mechas"
@@ -1414,10 +1414,10 @@
 "img/productos/placa-pinzas"
 ],
 "piedra abrasiva gris tipo ferretera": [
-"img/productos/consumible-piedras-abrasivas"
+"img/productos/real-tyrolit-rueda-150-0"
 ],
 "piedra de widia carburo de silicio": [
-"img/productos/consumible-piedras-abrasivas"
+"img/productos/real-tyrolit-piedra-verde-175-0"
 ],
 "pila 2032 esp": [
 "img/productos/placa-ferreteria"
@@ -2071,5 +2071,20 @@
 "cinta de aluminio emtop 48 mm x 30 m": [
 "img/productos/real-emtop-cinta-aluminio-48mm-0",
 "img/productos/real-emtop-cinta-aluminio-48mm-1"
+],
+"disco flap oxido de zirconio 115 mm grano 100 bb z115100 braber": [
+"img/productos/real-braber-flap-z115100-0"
+],
+"disco de corte inox metal 115 x 1 0 x 22 2 mm y115 im f pegaso": [
+"img/productos/real-pegaso-corte-inox-115-0"
+],
+"broca widia 8 x 110 mm encastre hexagonal w080 110 venturo aliafor": [
+"img/productos/real-venturo-widia-8x110-0"
+],
+"macho para roscar m10 hss n 2 osg": [
+"img/productos/real-osg-macho-m10-0"
+],
+"desmalezadora dogo esp33": [
+"img/productos/real-dogo-esp33-0"
 ]
 }
