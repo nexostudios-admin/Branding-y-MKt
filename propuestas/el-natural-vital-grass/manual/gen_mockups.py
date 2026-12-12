@@ -42,6 +42,15 @@ def asset(name, width=None, height=None, angle=0, sx=1.0):
     if angle: im = im.rotate(angle, Image.BICUBIC, expand=True)
     return im
 
+def smooth_fill(img, x0, y0, x1, y1, k=91, feather=14, circle=None):
+    bm = np.zeros(img.shape[:2], 'float32')
+    if circle: cv2.circle(bm, circle[:2], circle[2], 1, -1)
+    else: bm[y0:y1, x0:x1] = 1
+    bm = cv2.GaussianBlur(bm, (0, 0), feather)[..., None]
+    sm = cv2.GaussianBlur(cv2.medianBlur(img, k), (0, 0), 10).astype(float)
+    g = np.random.default_rng(7).normal(0, 2.2, img.shape[:2])[..., None]
+    return np.clip(img * (1 - bm) + (sm + g) * bm, 0, 255).astype('uint8')
+
 def stack(items, gap):
     W = max(i.width for i in items); H = sum(i.height for i in items) + gap * (len(items) - 1)
     c = Image.new('RGBA', (W, H)); y = 0
@@ -132,6 +141,8 @@ if 'tarjetas' in done:
     m = zone_mask(im, 200, 180, 560, 460, dark)
     m |= zone_mask(im, 690, 180, 920, 410, lambda R, G, B: (R > 85) | (G > 110), circle=(806, 292, 108))
     im = clean(im, m)
+    im = smooth_fill(im, 215, 195, 545, 445, feather=18)
+    im = smooth_fill(im, 0, 0, 0, 0, k=61, feather=10, circle=(806, 292, 100))
     g = stack([asset('isotipo', width=80), asset('el-natural', width=300), asset('vital-grass-bajada', width=215)], 12)
     place(im, g.rotate(15, Image.BICUBIC, expand=True), 372, 318, mode='multiply')
     place(im, asset('isotipo-crema', width=190, angle=-18), 806, 293)
@@ -184,12 +195,26 @@ if 'cartel' in done:
 if 'kit' in done:
     im = load('kit')
     m = zone_mask(im, 615, 855, 1005, 1025, lambda R, G, B: R > 110)
-    m |= zone_mask(im, 478, 250, 548, 318, lambda R, G, B: (R > 100) | (G > 120))
-    m |= zone_mask(im, 430, 675, 645, 815, lambda R, G, B: (R + G + B < 470) | ((G - R > 30) & (R + G + B < 520)))
-    m |= zone_mask(im, 760, 585, 965, 735, lambda R, G, B: (R + G + B < 470) | ((G - R > 30) & (R + G + B < 520)))
-    im = clean(im, m)
+    lab = zone_mask(im, 400, 560, 1010, 870, lambda R, G, B: (R + G + B > 470) & (abs(R - B) < 60) & (G - R < 15))
+    lab = cv2.morphologyEx(lab.astype('uint8') * 255, cv2.MORPH_CLOSE, np.ones((41, 41), np.uint8))
+    cs, _ = cv2.findContours(lab, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    lab = np.zeros_like(lab); cv2.drawContours(lab, [c for c in cs if cv2.contourArea(c) > 4000], -1, 255, -1)
+    lab = cv2.erode(lab, np.ones((3, 3), np.uint8), iterations=3) > 0
+    med = cv2.medianBlur(im, 61); sm = cv2.GaussianBlur(med, (0, 0), 6)
+    ok = lab & (sm.astype(int).sum(-1) > 450)
+    fm = cv2.GaussianBlur(ok.astype(float), (0, 0), 2)[..., None]
+    gr = np.random.default_rng(3).normal(0, 2, im.shape[:2])[..., None]
+    im = np.clip(im * (1 - fm) + (sm + gr) * fm, 0, 255).astype('uint8')
+    m |= zone_mask(im, 400, 560, 1010, 870, lambda R, G, B: (R + G + B < 520) | ((G - R > 25) & (R + G + B < 580))) & lab & (cv2.GaussianBlur(med, (0, 0), 6).astype(int).sum(-1) > 380)
+    im = clean(im, m, dil=3)
     place(im, asset('el-natural-palabra-crema', width=360, angle=13), 812, 942)
-    place(im, asset('isotipo-crema', width=62), 512, 286)
+    bm = np.zeros(im.shape[:2], 'float32'); bm[110:340, 250:700] = 1
+    bm = cv2.GaussianBlur(bm, (0, 0), 14)[..., None]
+    sm2 = cv2.GaussianBlur(cv2.medianBlur(im, 91), (0, 0), 10).astype(float)
+    g2 = np.random.default_rng(5).normal(0, 2.2, im.shape[:2])[..., None]
+    im = np.clip(im * (1 - bm) + (sm2 + g2) * bm, 0, 255).astype('uint8')
+    place(im, asset('isotipo-crema', width=76), 512, 300)
+    place(im, asset('bajada-el-natural-crema', width=380, angle=4), 490, 205)
     for cx, cy, ang in [(522, 742, 15), (862, 658, 19)]:
         g = stack([asset('isotipo', width=50), asset('el-natural', width=150)], 6)
         place(im, g.rotate(ang, Image.BICUBIC, expand=True), cx, cy, mode='multiply')
