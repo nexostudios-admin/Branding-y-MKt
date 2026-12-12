@@ -33,6 +33,9 @@ def clean(img, mask, dil=5, rad=9, noise=2.5):
 def asset(name, width=None, height=None, angle=0, sx=1.0):
     im = Image.open(N + name + '.png').convert('RGBA') if not name.startswith('ico/') else Image.open(SP + name + '.png').convert('RGBA')
     im = im.crop(im.getbbox())
+    # logo definitivo: isotipo vertical y bajada más alta → conservar la huella visual de la maqueta
+    if width and name.startswith('isotipo'): width = round(width * 0.86)
+    if width and name.startswith('vital-grass-bajada'): width = round(width * 0.86)
     if width: h = round(im.height * width / im.width); im = im.resize((width, h), Image.LANCZOS)
     elif height: w = round(im.width * height / im.height); im = im.resize((w, height), Image.LANCZOS)
     if sx != 1: im = im.resize((round(im.width * sx), im.height), Image.LANCZOS)
