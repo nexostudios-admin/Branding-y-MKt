@@ -117,7 +117,7 @@ CONTINGENCIAS = ["Falla un video: volver a la mesa, silenciar el input y reinten
                  "Se atrasa el programa: se recorta la ventana flexible para que el video salga a las 22:20.",
                  "Falla el video de las 22:20: placa de espera [[G06]] y el juego arranca antes.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
-PENDIENTES = ["Las 30 preguntas con su respuesta correcta, para la web de trivia; compartirla con Diego como Editor y los jugadores como Colaborador.","Que cada uno consiga su máscara o accesorio: Thor, Hulk, Deadpool, Capitán América, Spider-Man y Pantera Negra.", "Diego conduce el juego con Cuervo pero no tiene personaje: confirmar si juega.", "Video promocional Avengers: archivo, duración y si es pieza propia o tráiler oficial.",
+PENDIENTES = ["Revisar las 30 respuestas cargadas en la web de trivia y compartirla: Diego como Editor, los jugadores como Colaborador.","Que cada uno consiga su máscara o accesorio: Thor, Hulk, Deadpool, Capitán América, Spider-Man y Pantera Negra.", "Diego conduce el juego con Cuervo pero no tiene personaje: confirmar si juega.", "Video promocional Avengers: archivo, duración y si es pieza propia o tráiler oficial.",
               "Sponsor del domingo y pases comprometidos.",
               "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
