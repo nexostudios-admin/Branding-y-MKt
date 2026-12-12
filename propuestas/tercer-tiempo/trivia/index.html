@@ -98,6 +98,25 @@ details summary{cursor:pointer;font-weight:700;padding:6px 0}
 body.air .top{display:none}
 body.air .wrap{max-width:none}
 body.air .board{min-height:100vh;align-content:center;padding-inline:3vw}
+/* pantalla vertical sobre el arte */
+body.vert{background:#000}
+body.vert .top{display:none}
+body.vert .wrap{padding:0;max-width:none}
+.vstage{position:relative;height:100vh;width:min(100vw,calc(100vh*1170/2046));margin:0 auto;background:url(img/fondo-vertical.jpg) center/100% 100% no-repeat;container-type:inline-size}
+.vbox{position:absolute;left:4.8%;right:4.7%;top:36.5%;height:16.6%;background:#03080a;border:.35cqw solid #c9b47a;border-radius:2.2cqw;box-shadow:inset 0 0 0 .5cqw #03080a,inset 0 0 0 .75cqw #2f8f4a;display:flex;flex-direction:column;padding:1.6cqw 3.4cqw 2cqw;color:#fff;font-family:Inter,sans-serif}
+.vbox.tall{height:44%}
+.vn{display:flex;justify-content:center;align-items:center;gap:2cqw;font-weight:800;font-size:2.3cqw;color:#b9d4bf;letter-spacing:.02em;text-transform:uppercase}
+.vn .vt{color:#3ff02a;font-variant-numeric:tabular-nums}
+.vq{font-weight:800;font-size:3.2cqw;line-height:1.2;text-align:center;margin:1.2cqw 0 auto;text-wrap:balance}
+.vops{display:grid;grid-template-columns:1fr 1fr;row-gap:1.6cqw;margin-top:1.4cqw}
+.vop{font-weight:800;font-size:2.4cqw;display:flex;justify-content:space-between;gap:1cqw;padding:.5cqw 2.4cqw .5cqw 2.4cqw;border-radius:1cqw}
+.vop:nth-child(even){border-left:.25cqw solid #6b5a33}
+.vop.ok{background:#1d6b25;color:#fff}
+.vop.dim{opacity:.35}
+.vrank{display:grid;gap:1.1cqw;margin-top:1.6cqw}
+.vrow{display:grid;grid-template-columns:4cqw 1fr auto;gap:1.6cqw;align-items:center;font-weight:800;font-size:2.7cqw;padding:.6cqw 1.4cqw;border-bottom:.2cqw solid #1d2a24}
+.vrow:first-child{color:#3ff02a}
+.vrow small{font-weight:500;color:#b9bcb3;font-size:2cqw}
 @media(max-width:820px){.host{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.ops{grid-template-columns:minmax(0,1fr)}.top h1{font-size:22px}.top img{height:34px}.tabs{margin-left:0}}
 @media(prefers-reduced-motion:no-preference){.op{transition:opacity .25s,transform .12s}.op:active{transform:scale(.98)}.bar i,.op .fill{transition:width .6s}}
@@ -110,6 +129,7 @@ body.air .board{min-height:100vh;align-content:center;padding-inline:3vw}
     <nav class="tabs" id="tabs">
       <a href="#" data-v="jugar">Jugar</a>
       <a href="#pantalla" data-v="pantalla">Pantalla</a>
+      <a href="#vertical" data-v="vertical">Vertical</a>
       <a href="#conduccion" data-v="conduccion" id="tabHost" hidden>Conducción</a>
     </nav>
   </header>
@@ -220,12 +240,12 @@ const tick=setInterval(()=>{
 },250);
 
 /* ---------- vistas ---------- */
-function view(){const h=location.hash.slice(1);return h==='pantalla'||h==='aire'?'pantalla':h==='conduccion'?'conduccion':'jugar'}
+function view(){const h=location.hash.slice(1);return h==='pantalla'||h==='aire'||h==='vertical'?'pantalla':h==='conduccion'?'conduccion':'jugar'}
 function route(){
   const v=view();
-  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  const hv=location.hash.slice(1)==='vertical'?'vertical':v;document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===hv));
   $('vJugar').hidden=v!=='jugar';$('vPantalla').hidden=v!=='pantalla';$('vHost').hidden=v!=='conduccion';
-  document.body.classList.toggle('air',location.hash==='#aire');
+  document.body.classList.toggle('air',location.hash==='#aire');document.body.classList.toggle('vert',location.hash==='#vertical');
   render();
 }
 function render(){
@@ -260,7 +280,18 @@ function whoHTML(){
 }
 
 /* ---------- pantalla ---------- */
+function renderVert(){
+  const el=$('screen'),box=(cls,h)=>`<div class="vstage"><div class="vbox ${cls}">${h}</div></div>`;
+  if(!E||E.fase==='lobby'){const n=enJuego().length;el.innerHTML=box('',`<div class="vn">Trivia en vivo</div><div class="vq">${E?`${n} ${n===1?'jugador':'jugadores'} en la mesa. ¡Prepárense!`:'En un momento arranca la trivia'}</div>`);return}
+  if(E.fase==='pregunta'||E.fase==='revelar'){
+    const js=enJuego(),cnt=[0,0,0,0];js.forEach(j=>{const r=(j.resp||{})[E.idx];if(r)cnt[r.o]++});
+    const rv=E.fase==='revelar';
+    el.innerHTML=box('',`<div class="vn">Pregunta ${E.idx+1} / ${E.total}${rv?'':' <span class="vt secs">'+Math.ceil(restante())+'</span>'}</div><div class="vq">${esc(E.q)}</div><div class="vops">${(E.ops||[]).map((o,i)=>`<div class="vop ${rv?(i===E.ok?'ok':'dim'):''}"><span>${L[i]}) ${esc(o)}</span>${rv?`<span>${cnt[i]}</span>`:''}</div>`).join('')}</div>`);return}
+  const r=ranking().slice(0,8);
+  el.innerHTML=box('tall',`<div class="vn">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</div><div class="vrank">${r.map((j,i)=>`<div class="vrow"><span>${i+1}</span><span>${esc(j.apodo||'Jugador')} <small>${esc(pjOf(j.personaje).n)}</small></span><span>${j.p}</span></div>`).join('')||'<div class="vq">Sin jugadores</div>'}</div>`);
+}
 function renderScreen(){
+  if(location.hash==='#vertical')return renderVert();
   const el=$('screen');
   if(!E){el.innerHTML=`<div class="board hero"><h2>Trivia <em>Tercer Tiempo</em></h2><p>La conducción todavía no abrió la partida.</p></div>`;return}
   const n=enJuego().length,resp=enJuego().filter(j=>(j.resp||{})[E.idx]).length;
