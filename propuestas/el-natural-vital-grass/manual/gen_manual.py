@@ -1,5 +1,5 @@
 # Genera el manual de marca El Natural × Vital Grass en A4 vertical y A4 horizontal desde un único contenido.
-# Versión 4: logo definitivo (emblema de pasto y semilla, EL NÁTURAL con tilde), paleta 2026, dos temas por hoja.  Uso: python3 gen_manual.py
+# Versión 4: logo definitivo (emblema de pasto y semilla, EL NATURAL sin tilde), paleta 2026, dos temas por hoja.  Uso: python3 gen_manual.py
 import os
 D = os.path.dirname(os.path.abspath(__file__))
 W = 'img/mock/'
@@ -180,7 +180,7 @@ pag('01 · Identidad', [
   '''<p class="lead">El Natural cultiva su propio pasto de trigo y lo transforma en productos para el día a día. La promesa: volver a lo esencial, al origen, a la tierra.</p>
   <table><tr><td><b>Concepto</b></td><td>Volver a la tierra es volver a vos.</td></tr>
   <tr><td><b>Frase comercial</b></td><td>Salud viva, todos los días.</td></tr>
-  <tr><td><b>Se dice</b></td><td>El NÁtural, como en inglés.</td></tr>
+  <tr><td><b>Se escribe</b></td><td>El Natural, con artículo y sin tilde.</td></tr>
   <tr><td><b>Valores</b></td><td>Natural, auténtica, consciente, premium, cercana.</td></tr>
   <tr><td><b>Instagram</b></td><td>@elnaturalvitalgrass</td></tr></table>''',
   f'''<div class="gr"><img class="ph" src="{W}local.jpg" alt=""></div><p class="cap"><b>Tienda Nordelta.</b> El concepto hecho espacio. Mockup con el logo oficial.</p>'''),
@@ -197,7 +197,7 @@ pag('02 · Logotipo', [
  M('2.1', 'Logotipo principal',
   '''<p class="lead">Un emblema de pasto de trigo que nace de una semilla, sobre el nombre en mayúsculas romanas y la bajada.</p>
   <p><b>Emblema.</b> Brotes de trigo con gotas de rocío que salen de una semilla, dentro de un círculo abierto. Debajo, la tierra en dos trazos.</p>
-  <p><b>Nombre.</b> EL NÁTURAL en serif romana de alto contraste, verde bosque. "EL" va más chico y la tilde sobre la A marca el acento.</p>
+  <p><b>Nombre.</b> EL NATURAL en serif romana de alto contraste, verde bosque, sin tilde. "EL" va más chico.</p>
   <p><b>Bajada.</b> "Volver a la tierra es volver a vos." en mayúsculas espaciadas, entre dos filetes verdes.</p>''',
   f'<div class="gr"><div class="tile">{im(AP,"height:84%;width:auto")}</div></div>'),
  M('2.2', 'Construcción del isotipo',
@@ -209,20 +209,20 @@ pag('02 · Logotipo', [
   f'<div class="gr"><div class="tile" style="background-color:var(--crudo);background-image:linear-gradient(var(--linea) .2mm,transparent .2mm),linear-gradient(90deg,var(--linea) .2mm,transparent .2mm);background-size:5mm 5mm">{CONS}</div></div>')], 'crudo')
 
 pag('02 · Logotipo', [
- M('2.3', 'La tilde marca el acento',
-  '''<p class="lead">Se dice <b>El NÁtural</b>, como si se leyera en inglés. La tilde del logo marca dónde cae la voz.</p>
-  <p class="si">La tilde vive en el logo y en las piezas de marca que lo citan.</p>
-  <p class="si">En textos corridos se escribe "El Natural", con artículo.</p>
+ M('2.3', 'El nombre',
+  '''<p class="lead">EL NATURAL, en mayúsculas romanas y sin tilde. "EL" va más chico y apoyado en la misma base que NATURAL.</p>
+  <p class="si">En el logo, siempre en mayúsculas, tal como está en el archivo.</p>
+  <p class="si">En textos corridos se escribe "El Natural", con artículo y sin tilde.</p>
   <p class="no">Escribir "Natural" solo, sin artículo.</p>
-  <p class="nota">Para contarlo: "Se dice El NÁtural, como en inglés: la tilde del logo marca dónde cae la voz."</p>''',
+  <p class="no">Agregar tildes, comillas o signos al nombre.</p>''',
   f'''<div class="gr" style="grid-template-columns:1.25fr 1fr">
-   {fig(im('acento-a','width:90%;height:auto'),'<b>Detalle.</b> La tilde sobre la A.')}
+   {fig(im('el-natural-palabra','width:92%;height:auto'),'<b>Nombre.</b> EL más chico, NATURAL en altas.')}
    <div class="panel" style="display:flex;flex-direction:column;justify-content:center;gap:3mm;background:var(--noche)">
-    <p class="cap" style="color:var(--brote);font-weight:600;letter-spacing:.12em">SE PRONUNCIA</p>
-    <p style="font:600 30pt/1 Cormorant,serif;color:#f4efdf">el <span style="color:var(--brote)">NÁ</span>·tu·ral</p>
-    <p style="font-size:9pt;line-height:1.45;color:#c9d8c2">La fuerza en la primera sílaba, como <i>natural</i> en inglés.</p></div></div>'''),
+    <p class="cap" style="color:var(--brote);font-weight:600;letter-spacing:.12em">EN TEXTO</p>
+    <p style="font:600 25pt/1 Cormorant,serif;color:#f4efdf;white-space:nowrap">El Natural</p>
+    <p style="font-size:9pt;line-height:1.45;color:#c9d8c2">Con artículo, mayúscula inicial y sin tilde.</p></div></div>'''),
  M('2.4', 'Área de seguridad',
-  '''<p class="lead">La unidad x es la altura de la "N" de NÁTURAL. Alrededor del logo queda libre siempre 1x.</p>
+  '''<p class="lead">La unidad x es la altura de la "N" de NATURAL. Alrededor del logo queda libre siempre 1x.</p>
   <p class="si">Ningún texto, borde o imagen entra en esa zona.</p><p class="si">En el isotipo solo, el área libre es la mitad del círculo.</p>''',
   f'''<div class="gr"><div class="tile" style="background-color:var(--crudo);background-image:linear-gradient(var(--linea) .2mm,transparent .2mm),linear-gradient(90deg,var(--linea) .2mm,transparent .2mm);background-size:5mm 5mm">
    <div style="position:relative;padding:5%;outline:.35mm dashed var(--hoja);height:84%;display:flex;justify-content:center;align-items:center">{im(AP,'height:100%;width:auto')}
@@ -279,7 +279,7 @@ pag('02 · Logotipo', [
    {mal(L+' style="transform:rotate(-14deg)">','Rotado')}
    {mal(L+' style="filter:drop-shadow(1.2mm 1.2mm .8mm rgba(0,0,0,.55))">','Sombra')}
    {mal(f'<img src="{N}el-natural_contorno.png" alt="">','En contorno')}
-   {mal('<span style="font:700 15pt Montserrat;color:var(--bosque);white-space:nowrap">EL NÁTURAL</span>','Otra tipografía')}
+   {mal('<span style="font:700 15pt Montserrat;color:var(--bosque);white-space:nowrap">EL NATURAL</span>','Otra tipografía')}
    {mal(L+'>','Fondo sin contraste',f'background:url(img/mock/pasto.jpg) center/cover')}
    {mal(f'<div style="display:flex;flex-direction:column;align-items:center;gap:2mm;width:80%;height:80%">{im("vital-grass","width:60%;height:auto")}{im("el-natural","width:80%;height:auto")}</div>','Orden invertido')}
    {mal(L+' style="opacity:.3">','Transparencia')}</div>''')], 'crudo')
@@ -367,7 +367,7 @@ pag('03 · Sistema visual', [
  M('3.8', 'Cómo nos diferenciamos',
   '''<p class="lead">Hay otras marcas naturales con serif y verde. Estas reglas hacen que El Natural no se confunda con ninguna.</p>''',
   '''<div class="gr" style="grid-template-columns:1fr 1fr">
-   <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">NOS DISTINGUE</p><p class="si">El emblema de pasto y semilla.</p><p class="si">El acento propio: El NÁtural.</p><p class="si">Siempre "El Natural", con artículo.</p><p class="si">Marfil, bosque, arena y tierra.</p><p class="si">Fotos reales del cultivo y de Nordelta.</p><p class="si">El arco y el sello que gira.</p></div>
+   <div class="panel"><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">NOS DISTINGUE</p><p class="si">El emblema de pasto y semilla.</p><p class="si">"EL" más chico que NATURAL.</p><p class="si">Siempre "El Natural", con artículo.</p><p class="si">Marfil, bosque, arena y tierra.</p><p class="si">Fotos reales del cultivo y de Nordelta.</p><p class="si">El arco y el sello que gira.</p></div>
    <div class="panel"><p class="cap" style="color:var(--mal);font-weight:600;margin-bottom:1mm">EVITAMOS</p><p class="no">Sans gruesa en títulos.</p><p class="no">"Natural" solo, sin artículo.</p><p class="no">Blanco puro y naranja como fondo.</p><p class="no">Paisajes ilustrados y stock genérico.</p><p class="no">Hojas sueltas de clip art.</p><p class="no">Hablar de dietas o promesas de salud.</p></div></div>''')])
 
 # ================= 04 · VITAL GRASS =================
@@ -464,7 +464,7 @@ pag('05 · Aplicaciones · Cierre', [
   '''<p class="lead">Este manual es la referencia para cualquier pieza de El Natural y Vital Grass: impresa, digital o en el espacio físico. Ante una duda, la regla es volver a lo esencial.</p>''',
   f'''<div class="gr arch" style="grid-template-columns:1.25fr 1fr;grid-auto-rows:auto;align-content:start;gap:7mm">
    <div><p class="cap" style="color:var(--hoja);font-weight:600;margin-bottom:1mm">FORMATOS</p><ul class="lista"><li><span>Web, redes y presentaciones</span><span>PNG transparente</span></li><li><span>Fondos oscuros</span><span>Versión crema</span></li><li><span>Imprenta y gran formato</span><span>Vector · pendiente</span></li><li><span>Color impreso / pantalla</span><span>CMYK / HEX · RGB</span></li><li><span>Tipografías</span><span>Google Fonts</span></li></ul></div>
-   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar archivos oficiales, nunca capturas</span></li><li><span>El emblema y la tilde no se tocan</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
+   <div class="pend"><p class="cap" style="color:#a8874a;font-weight:600;margin-bottom:1mm">CÓMO USARLO</p><ul class="lista"><li><span>Usar archivos oficiales, nunca capturas</span></li><li><span>El emblema y el nombre no se tocan</span></li><li><span>Respetar área libre y tamaño mínimo</span></li><li><span>Validar cada pieza antes de publicar</span></li><li><span>Ante una duda, consultar a Nexo</span></li></ul></div>
    <div style="grid-column:span 2;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:4mm">{im('el-natural-horizontal','height:12mm;width:auto')}<p style="font-size:8.5pt;line-height:1.5;color:var(--mut);text-align:right"><b style="color:var(--tx)">Fabricio Benjamín Ortega · Nexo Social Media</b> · Dirección creativa y producción integral<br>Micaela Liporacci · Dirección de Social Media &nbsp;·&nbsp; Federico Aguirre · Dirección general</p></div></div>''', 'st')], 'crudo', r='0.95fr 1.05fr')
 
 # ---------------- RENDER ----------------
@@ -476,8 +476,8 @@ def build(o):
         for m in p['mods']:
             num = m.split('class="num">')[1].split('<')[0]; t = m.split('<h2>')[1].split('<')[0]
             idx.append(f'<div><span>{num}&nbsp;&nbsp;{t}</span><b>{n}</b></div>')
-    out.append(f'''<section class="pag portada"><div class="marca"><span class="lab">Manual de marca<br>Versión 4.0 · definitiva</span><div class="fir"><img class="le" src="{N}el-natural-apilado.png" alt="El Natural"><img class="vg" src="{N}vital-grass-bajada.png" alt="Vital Grass"><span class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@elnaturalvitalgrass</span></div></div>
-<div class="pie"><div><div class="t">Manual de marca</div><div class="s">El Natural × Vital Grass · versión 4.0 · logo definitivo · diciembre 2026</div></div>
+    out.append(f'''<section class="pag portada"><div class="marca"><span class="lab">Manual de marca<br>Versión 4.1 · definitiva</span><div class="fir"><img class="le" src="{N}el-natural-apilado.png" alt="El Natural"><img class="vg" src="{N}vital-grass-bajada.png" alt="Vital Grass"><span class="ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@elnaturalvitalgrass</span></div></div>
+<div class="pie"><div><div class="t">Manual de marca</div><div class="s">El Natural × Vital Grass · versión 4.1 · logo definitivo · diciembre 2026</div></div>
 <div class="idx">{''.join(idx)}</div>
 <div class="cred"><span>Dirección creativa y producción integral<br><strong>Nexo Social Media</strong></span><img src="{N}isotipo-crema.png" style="height:17mm" alt=""></div></div></section>''')
     for n, p in enumerate(P, 2):

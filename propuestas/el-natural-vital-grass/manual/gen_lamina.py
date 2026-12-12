@@ -103,7 +103,7 @@ H = f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><title>El Nat
    <div class="ty"><span style="font:600 15pt/1 Montserrat">Aa</span><span><b>Montserrat</b>Apoyo · textos y datos</span></div>
   </div>
   <div class="col"><span class="et l">Paleta cromática</span>{''.join(sw(*p) for p in PAL)}
-   <p style="font-size:6.2pt;line-height:1.4;color:var(--mut);margin-top:1mm">Se dice <b style="color:var(--b)">El NÁtural</b>: la tilde del logo marca dónde cae la voz.</p></div>
+   <p style="font-size:6.2pt;line-height:1.4;color:var(--mut);margin-top:1mm">En texto se escribe <b style="color:var(--b)">El Natural</b>, con artículo y sin tilde.</p></div>
   <div class="col"><span class="et l">Iconografía</span>
    <div class="ic">{''.join(f'<div><img src="{S}{f}_bosque.svg" alt="">{t}</div>' for f, t in ICO)}</div>
    <span class="et l">Usos correctos</span>

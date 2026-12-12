@@ -235,6 +235,8 @@ if 'kit' in done:
     gr = np.random.default_rng(3).normal(0, 2, im.shape[:2])[..., None]
     im = np.clip(im * (1 - fm) + (sm + gr) * fm, 0, 255).astype('uint8')
     m |= zone_mask(im, 400, 560, 1010, 870, lambda R, G, B: (R + G + B < 520) | ((G - R > 25) & (R + G + B < 580))) & lab & (cv2.GaussianBlur(med, (0, 0), 6).astype(int).sum(-1) > 380)
+    m |= zone_mask(im, 762, 645, 815, 715, lambda R, G, B: R + G + B < 560)  # restos de letras de la escena
+    m |= zone_mask(im, 428, 748, 466, 795, lambda R, G, B: R + G + B < 560)
     im = clean(im, m, dil=3)
     place(im, asset('el-natural-palabra-crema', width=360, angle=13), 812, 942)
     bm = np.zeros(im.shape[:2], 'float32'); bm[110:340, 250:700] = 1
@@ -245,6 +247,8 @@ if 'kit' in done:
     place(im, asset('isotipo-crema', width=76), 512, 300)
     place(im, asset('bajada-el-natural-crema', width=380, angle=4), 490, 205)
     for cx, cy, ang in [(522, 742, 15), (862, 658, 19)]:
-        g = stack([asset('isotipo', width=50), asset('el-natural', width=150)], 6)
+        en = asset('el-natural', width=150); pad = round(150 * 77 / 2400)  # mismo armado que con tilde, sin ella
+        e2 = Image.new('RGBA', (en.width, en.height + pad), (0, 0, 0, 0)); e2.alpha_composite(en, (0, pad))
+        g = stack([asset('isotipo', width=50), e2], 6)
         place(im, g.rotate(ang, Image.BICUBIC, expand=True), cx, cy, mode='multiply')
     save(im, 'kit')

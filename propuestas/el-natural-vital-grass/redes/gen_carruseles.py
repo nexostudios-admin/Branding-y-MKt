@@ -217,8 +217,8 @@ c.add(*txt('El verde de las plantas', '¿Y la <i>clorofila</i>?',
 c.add(*txt('Un ritual simple', 'Se toma fresco, <i>en frío.</i>',
            '<p>El jugo fresco pierde nutrientes con el tiempo, por eso se conserva en la heladera y se toma rápido.</p><p><b>Un shot de 30 ml al día</b>, idealmente por la mañana.</p>',
            big='30<small>ml</small>'))
-c.add(*txt('Dato de marca', 'Se dice <i>El NÁtural.</i>',
-           f'<p>Como en inglés. La tilde del logo marca dónde cae la voz.</p><img src="{N}el-natural.png" style="width:640px;margin-top:56px" alt="El Natural">', cls='crudo'))
+c.add(*txt('Quiénes somos', 'Cultivamos lo que <i>ofrecemos.</i>',
+           f'<p>Sembramos, cosechamos y prensamos en frío nuestro propio pasto de trigo, en Nordelta. De la semilla a la botella.</p><img src="{N}el-natural.png" style="width:640px;margin-top:56px" alt="El Natural">', cls='crudo'))
 c.add(*cta('Guardalo y compartilo.', 'Para quien siempre pregunta qué es ese shot verde.'))
 C.append(c)
 

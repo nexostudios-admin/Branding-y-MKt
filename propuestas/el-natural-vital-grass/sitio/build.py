@@ -133,7 +133,6 @@ pagina('index.html', 'El Natural · Sitio web oficial', 'El Natural cultiva su p
   <div><p class="eyebrow rv">Nosotros</p>
     <p class="manifiesto rv">Cultivamos lo que ofrecemos, <em>de la semilla a la botella.</em></p>
     <p class="lead rv" style="margin-top:24px">El Natural nace para acercar el pasto de trigo a la vida cotidiana, con información clara sobre su origen. Creemos en procesos cortos, origen visible y comunicación honesta.</p>
-    <p class="rv dicho">Se dice <b>El NÁtural</b>, como en inglés: la tilde del logo marca dónde cae la voz.</p>
     <div class="valores"><div class="rv"><b>Origen</b><span>Cultivo propio, de la semilla a la botella.</span></div><div class="rv" style="--d:.08s"><b>Transparencia</b><span>Lo que se sabe, y lo que todavía se estudia.</span></div>
       <div class="rv" style="--d:.16s"><b>Calidad</b><span>Producto fresco y cuidado en cada paso.</span></div><div class="rv" style="--d:.24s"><b>Comunidad</b><span>Personas que eligen lo que comen por su origen.</span></div></div></div>
 </div></section>
