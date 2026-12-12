@@ -1,8 +1,8 @@
 <title>Trivia Tercer Tiempo</title>
-<meta name="claude:search" content="Trivia en vivo para jugar durante un programa de streaming: cada jugador entra desde el celular, elige su personaje y responde preguntas de opción múltiple con tiempo. Tiene una pantalla grande para mostrar al aire con la pregunta, la cuenta regresiva, el reparto de respuestas y el ranking, y un panel de conducción para lanzar preguntas, revelar la respuesta y editar el banco. Estilo concurso de televisión, fondo negro y verde neón.">
+<meta name="claude:search" content="Juego de trivia en vivo «Thor pregunta, Hulk castiga» para un programa de streaming: cada jugador entra desde el celular, elige su personaje y responde preguntas de opción múltiple con tiempo; al que se equivoca, Hulk le sortea un castigo. Tiene pantalla horizontal y vertical para salir al aire con pregunta, cuenta regresiva, reparto de respuestas, castigo y ranking, y un panel de conducción. Estilo arcade de cómic en azul eléctrico y verde.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bungee&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: un concurso de TV en vivo, de la mesa de Tercer Tiempo
    IDEA el tablero de un game show: pregunta grande, cuatro botones de colores, reloj y marcador
@@ -174,12 +174,55 @@ body.air .board{min-height:calc(100vh - 26vh - 6vh);margin:1vh 3vw 2vh;padding-i
 .host>.stack{align-content:start}
 .qlist button{background:#06100f;border-color:var(--gold2)}
 @media(max-width:560px){.top img.logo{max-height:20vh;width:auto}.tabs a{padding:7px 11px;font-size:13px}.ops .op:nth-child(odd){border-right:0}.qhead{flex-direction:column}.qhead .clock,.qhead>.pill{position:static;transform:none}}
+
+/* ===== identidad Thor pregunta & Hulk castiga ===== */
+:root{--lima:#b8ff3c;--gold:#ffffff;--gold2:rgba(255,255,255,.2);--green:#1f7bff;--box:rgba(5,7,10,.9);--soft:#cfe3ff}
+body::before{inset:0;filter:brightness(.5) saturate(1.1);background:radial-gradient(circle,rgba(255,255,255,.08) 2.2px,transparent 2.7px) 0 0/16px 16px,linear-gradient(115deg,#1f7bff 0%,#0a2a7a 47%,#3ff02a 47.2%,#3ff02a 47.6%,#08361a 47.8%,#21b33a 100%)}
+body.vert::before{display:none}
+h1,h2,h3,.big{font-family:Bungee,Anton,sans-serif;letter-spacing:0}
+.top h1{font-family:Inter,sans-serif}
+.top img.logo{-webkit-mask-image:none;mask-image:none;object-fit:contain;width:min(100%,520px);max-height:none}
+body.hostv .top img.logo{max-height:84px;width:auto}
+body.air .top img.logo{max-height:19vh;width:auto}
+.tabs a{border-color:rgba(255,255,255,.3)}
+.tabs a.on{background:#fff;color:#0a2a7a;border-color:#fff}
+.card,.board,.hero{border:3px solid #fff;box-shadow:0 0 0 4px #05070a,0 16px 44px rgba(0,0,0,.6)}
+.hero h2,.result,.hero h2 em,.result.good,.result.bad{background:none;-webkit-background-clip:border-box;background-clip:border-box;text-shadow:0 4px 0 #05070a}
+.hero h2,.result{color:#fff}
+.hero h2 em,.result.good{color:var(--lima)}
+.result.bad{color:#ff6b5a}
+.qnum{color:#cfe3ff}
+.qnum b{color:#7fc0ff;font-weight:800}
+.op .l{color:#9fd0ff}
+.op.ok{background:#1d7a2c}
+.op.pick{background:#0f2a55;box-shadow:inset 0 0 0 2px #7fc0ff}
+.btn{background:linear-gradient(#4fa0ff,#1659c9);color:#fff}
+.btn.alt{background:#06090f;color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn.warn{background:linear-gradient(#ffffff,#cfe3ff);color:#0a2a7a}
+.btn.hulk{background:linear-gradient(#d4ff6b,#21b33a);color:#05170a;font-family:Bungee,sans-serif;font-weight:400}
+.pj button,input,textarea,select{border-color:rgba(255,255,255,.22)}
+.pj button[aria-pressed=true]{border-color:var(--lima);background:#16310f}
+.row:first-child{border-color:var(--lima)}
+.bar i{background:linear-gradient(90deg,#1f7bff,#3ff02a)}
+.pill{border-color:rgba(255,255,255,.22)}
+/* castigo de Hulk */
+.hulk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,44px);align-items:center;padding-block:clamp(8px,2vw,24px)}
+.burst{position:relative;width:clamp(150px,22vw,300px);aspect-ratio:1;background:#05070a;clip-path:polygon(50.0% 0.0%,56.4% 17.6%,69.1% 3.8%,70.6% 19.2%,85.4% 14.6%,77.4% 31.7%,96.2% 30.9%,86.3% 42.8%,100.0% 50.0%,82.4% 56.4%,96.2% 69.1%,80.8% 70.6%,85.4% 85.4%,68.3% 77.4%,69.1% 96.2%,57.2% 86.3%,50.0% 100.0%,43.6% 82.4%,30.9% 96.2%,29.4% 80.8%,14.6% 85.4%,22.6% 68.3%,3.8% 69.1%,13.7% 57.2%,0.0% 50.0%,17.6% 43.6%,3.8% 30.9%,19.2% 29.4%,14.6% 14.6%,31.7% 22.6%,30.9% 3.8%,42.8% 13.7%);display:grid;place-items:center}
+.burst::before{content:"";position:absolute;inset:7%;background:linear-gradient(160deg,#d4ff6b,#21b33a);clip-path:polygon(50.0% 0.0%,56.4% 17.6%,69.1% 3.8%,70.6% 19.2%,85.4% 14.6%,77.4% 31.7%,96.2% 30.9%,86.3% 42.8%,100.0% 50.0%,82.4% 56.4%,96.2% 69.1%,80.8% 70.6%,85.4% 85.4%,68.3% 77.4%,69.1% 96.2%,57.2% 86.3%,50.0% 100.0%,43.6% 82.4%,30.9% 96.2%,29.4% 80.8%,14.6% 85.4%,22.6% 68.3%,3.8% 69.1%,13.7% 57.2%,0.0% 50.0%,17.6% 43.6%,3.8% 30.9%,19.2% 29.4%,14.6% 14.6%,31.7% 22.6%,30.9% 3.8%,42.8% 13.7%)}
+.burst span{position:relative;font-family:Bungee,sans-serif;font-size:clamp(18px,2.5vw,34px);line-height:1.05;text-align:center;color:#05170a;transform:rotate(-8deg)}
+.hk{margin:0;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--lima)}
+.hname{font-size:clamp(40px,6vw,96px);color:#fff;margin:.08em 0;line-height:1.02;overflow-wrap:anywhere}
+.htxt{margin:0;font-size:clamp(20px,2.4vw,34px);font-weight:700;color:#eef6ee;line-height:1.25}
+.htxt.roll,.vq.htxt.roll{visibility:hidden}
+@media(max-width:560px){.hulk{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}}
+@media(prefers-reduced-motion:no-preference){.burst.pop{animation:pum .45s cubic-bezier(.2,1.6,.4,1) infinite alternate}}
+@keyframes pum{from{transform:scale(.86) rotate(-6deg)}to{transform:scale(1.04) rotate(4deg)}}
 </style>
 
 <div class="wrap">
   <header class="top">
-    <img class="logo" src="img/arte-logo.jpg" alt="Tercer Tiempo Streaming">
-    <h1>Trivia en vivo · <span>Especial Doomsday</span></h1>
+    <img class="logo" src="img/thp-compacta.png" alt="Thor pregunta &amp; Hulk castiga">
+    <h1>Trivia en vivo · <span>Tercer Tiempo</span></h1>
     <nav class="tabs" id="tabs">
       <a href="#" data-v="jugar">Jugar</a>
       <a href="#pantalla" data-v="pantalla">Pantalla</a>
@@ -239,6 +282,15 @@ body.air .board{min-height:calc(100vh - 26vh - 6vh);margin:1vh 3vw 2vh;padding-i
             <p class="note" id="bankMsg" hidden></p>
           </div>
         </details>
+        <details class="card">
+          <summary>Castigos de Hulk</summary>
+          <div class="stack" style="margin-top:10px">
+            <p class="help">Uno por línea. Cuando tocás «Hulk castiga», se sortea uno de los que fallaron o no respondieron y uno de estos castigos.</p>
+            <textarea id="castigos" spellcheck="false" aria-label="Castigos" style="min-height:220px"></textarea>
+            <div class="ctrl"><button class="btn" id="saveCast" type="button">Guardar castigos</button></div>
+            <p class="note" id="castMsg" hidden></p>
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -261,6 +313,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const pjOf=k=>PJ.find(p=>p.k===k)||PJ[6];
 const badge=k=>{const p=pjOf(k);return `<span class="badge" style="background:${p.c}" aria-hidden="true">${p.i}</span>`};
 
+const CASTIGOS_BASE=['Hablar como Thor, en tono épico, hasta la próxima pregunta','Imitar a Hulk enojado durante diez segundos','Ponerse la máscara de Hulk hasta la próxima pregunta','Leer la próxima pregunta con voz de villano','El chat elige un apodo nuevo para vos','Contar tu peor anécdota de cancha en treinta segundos','Hacer diez sentadillas en cámara','Responder la próxima pregunta sin mirar al resto de la mesa','Cantar el comienzo del tema de los Avengers','Decir algo lindo del que va primero en la tabla'];
+let CASTIGOS=[],anim={n:0,end:0};
 let timeoutDrawn=false,db=null,U=null,uid=null,admin=false;
 let E=null,JUG=[],BANCO=[],mine=null,pick='thor',shown={key:'',at:0},busy=false,ro=false;
 
@@ -309,6 +363,7 @@ function render(){
   if(v==='jugar')renderPlay();
   else if(v==='pantalla')renderScreen();
   else renderHost();
+  castigoTick();
 }
 
 /* ---------- tablero compartido ---------- */
@@ -334,6 +389,22 @@ function whoHTML(){
   return js.length?`<div class="who">${js.map(j=>`<span class="pill">${badge(j.personaje)}${esc(j.apodo||'Jugador')}</span>`).join('')}</div>`:`<p class="count">Nadie entró todavía.</p>`;
 }
 
+/* ---------- castigo de Hulk ---------- */
+function castigoHTML(hk){
+  const c=E.castigo||{};
+  return `<div class="hulk"><div class="burst"><span>¡Hulk<br>castiga!</span></div><div><p class="hk">${esc(hk||'Hulk castiga a')}</p><h2 class="hname">${esc(c.apodo||'')}</h2><p class="htxt">${esc(c.texto||'')}</p></div></div>`;
+}
+function castigoTick(){
+  if(!E||E.fase!=='castigo'||!E.castigo)return;
+  const c=E.castigo,cands=(c.cands&&c.cands.length)?c.cands:[c.apodo];
+  if(anim.n!==c.n){const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches||Math.abs(Date.now()-c.n)>8000;anim={n:c.n,end:quieto?0:Date.now()+1900}}
+  const rolling=Date.now()<anim.end;
+  document.querySelectorAll('.hname').forEach(h=>{h.textContent=rolling?cands[Math.floor(Date.now()/90)%cands.length]:c.apodo});
+  document.querySelectorAll('.htxt').forEach(t=>t.classList.toggle('roll',rolling));
+  document.querySelectorAll('.burst').forEach(b=>b.classList.toggle('pop',rolling));
+}
+const castTimer=setInterval(castigoTick,90);
+
 /* ---------- pantalla ---------- */
 function renderVert(){
   const el=$('screen'),box=(cls,h)=>`<div class="vstage"><div class="vbox ${cls}">${h}</div></div>`;
@@ -342,6 +413,7 @@ function renderVert(){
     const js=enJuego(),cnt=[0,0,0,0];js.forEach(j=>{const r=(j.resp||{})[E.idx];if(r)cnt[r.o]++});
     const rv=E.fase==='revelar';
     el.innerHTML=box('',`<div class="vn">Pregunta ${E.idx+1} / ${E.total}${rv?'':' <span class="vt secs">'+Math.ceil(restante())+'</span>'}</div><div class="vq">${esc(E.q)}</div><div class="vops">${(E.ops||[]).map((o,i)=>`<div class="vop ${rv?(i===E.ok?'ok':'dim'):''}"><span>${L[i]}) ${esc(o)}</span>${rv?`<span>${cnt[i]}</span>`:''}</div>`).join('')}</div>`);return}
+  if(E.fase==='castigo'){const c=E.castigo||{};el.innerHTML=box('',`<div class="vn" style="color:#b8ff3c">¡Hulk castiga!</div><div class="vq hname" style="margin:1cqw 0 .6cqw;font-size:6.4cqw;font-family:Bungee,sans-serif;font-weight:400">${esc(c.apodo||'')}</div><div class="vq htxt" style="margin:0 0 auto;font-size:3.2cqw">${esc(c.texto||'')}</div>`);return}
   const r=ranking().slice(0,8);
   el.innerHTML=box('tall',`<div class="vn">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</div><div class="vrank">${r.map((j,i)=>`<div class="vrow"><span>${i+1}</span><span>${esc(j.apodo||'Jugador')} <small>${esc(pjOf(j.personaje).n)}</small></span><span>${j.p}</span></div>`).join('')||'<div class="vq">Sin jugadores</div>'}</div>`);
 }
@@ -352,7 +424,8 @@ function renderScreen(){
   const n=enJuego().length,resp=enJuego().filter(j=>(j.resp||{})[E.idx]).length;
   if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>${esc(E.titulo||'Trivia')} <em>en vivo</em></h2><p>Entrá desde el celular, elegí tu personaje y prepará el dedo.</p></div><div class="qhead"><span class="qnum">${n} ${n===1?'jugador':'jugadores'} en la mesa</span></div>${whoHTML()}<img class="elenco" src="img/arte-elenco.jpg" alt=""></div>`;return}
   if(E.fase==='pregunta'||E.fase==='revelar'){
-    el.innerHTML=`<div class="board"><div class="qhead"><span class="qnum">Pregunta ${E.idx+1} de ${E.total}</span>${E.fase==='pregunta'?clockHTML():`<span class="pill">Respuesta correcta: ${L[E.ok]}</span>`}</div><h2 class="qtext">${esc(E.q)}</h2>${opsHTML({reveal:E.fase==='revelar'})}<p class="count">${resp} de ${n} respondieron</p></div>`;return}
+    el.innerHTML=`<div class="board"><div class="qhead"><span class="qnum"><b>Thor pregunta</b> · ${E.idx+1} de ${E.total}</span>${E.fase==='pregunta'?clockHTML():`<span class="pill">Respuesta correcta: ${L[E.ok]}</span>`}</div><h2 class="qtext">${esc(E.q)}</h2>${opsHTML({reveal:E.fase==='revelar'})}<p class="count">${resp} de ${n} respondieron</p></div>`;return}
+  if(E.fase==='castigo'){el.innerHTML=`<div class="board">${castigoHTML()}</div>`;return}
   el.innerHTML=`<div class="board"><div class="qhead"><h2 class="qtext">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</h2><span class="qnum">${E.fase==='podio'?'Final':'Después de la '+(E.idx+1)}</span></div>${rankHTML(E.fase==='podio'?10:8)}</div>`;
 }
 
@@ -372,10 +445,11 @@ function renderPlay(){
   if(E.fase==='lobby'){el.innerHTML=me+`<div class="hero"><h2>Estás <em>adentro</em></h2><p>Esperá la primera pregunta. No cierres esta página.</p></div>`;return}
   if(E.fase==='pregunta'){
     const out=restante()<=0;
-    el.innerHTML=me+`<div class="board"><div class="qhead"><span class="qnum">Pregunta ${E.idx+1} de ${E.total}</span>${clockHTML()}</div><h2 class="qtext" style="font-size:clamp(26px,6vw,44px)">${esc(E.q)}</h2>${r?opsHTML({myPick:r.o}):out?'':opsHTML({clickable:true})}<p class="count">${r?'Respuesta enviada. Esperá a que se revele.':out?'Se terminó el tiempo.':'Tocá tu respuesta.'}</p></div>`;return}
+    el.innerHTML=me+`<div class="board"><div class="qhead"><span class="qnum"><b>Thor pregunta</b> · ${E.idx+1} de ${E.total}</span>${clockHTML()}</div><h2 class="qtext" style="font-size:clamp(26px,6vw,44px)">${esc(E.q)}</h2>${r?opsHTML({myPick:r.o}):out?'':opsHTML({clickable:true})}<p class="count">${r?'Respuesta enviada. Esperá a que se revele.':out?'Se terminó el tiempo.':'Tocá tu respuesta.'}</p></div>`;return}
   if(E.fase==='revelar'){
     const ok=r&&r.o===E.ok;
     el.innerHTML=me+`<div class="board"><p class="result big ${ok?'good':'bad'}">${!r?'Sin respuesta':ok?'¡Correcta!':'Incorrecta'}</p><h2 class="qtext" style="font-size:clamp(22px,5vw,36px)">${esc(E.q)}</h2>${opsHTML({reveal:true})}</div>`;return}
+  if(E.fase==='castigo'){const yo=E.castigo&&E.castigo.id===uid;el.innerHTML=me+`<div class="board">${castigoHTML(yo?'¡Hulk te castiga a vos!':'Hulk castiga a')}</div>`;return}
   const pos=ranking().findIndex(j=>j.id===uid)+1;
   el.innerHTML=me+`<div class="board"><p class="result big good">${pos?'Puesto '+pos:'Marcador'}</p>${rankHTML()}</div>`;
 }
@@ -398,7 +472,7 @@ function parseBank(txt){
   });
 }
 const bankText=l=>l.map(p=>[p.q,...p.ops.map((o,i)=>(i===p.ok?'*':'')+o)].join('\n')).join('\n\n');
-const FASES={lobby:'Sala de espera',pregunta:'Pregunta abierta',revelar:'Respuesta revelada',ranking:'Mostrando tabla',podio:'Podio final'};
+const FASES={lobby:'Sala de espera',pregunta:'Thor pregunta',revelar:'Respuesta revelada',castigo:'Hulk castiga',ranking:'Mostrando tabla',podio:'Podio final'};
 function renderHost(){
   if(!admin){$('vHost').innerHTML=`<p class="msg">La conducción es solo para quien edita la página.</p>`;return}
   $('hFase').textContent=E?FASES[E.fase]:'Sin partida';
@@ -408,8 +482,9 @@ function renderHost(){
   if(E&&has){
     if(f==='lobby')b.push(`<button class="btn" data-a="lanzar" data-i="0">Lanzar pregunta 1</button>`);
     if(f==='pregunta')b.push(`<button class="btn warn" data-a="revelar">Revelar respuesta</button>`);
-    if(f==='revelar'||f==='ranking'){
-      if(f==='revelar')b.push(`<button class="btn alt" data-a="ranking">Mostrar tabla</button>`);
+    if(f==='revelar'||f==='ranking'||f==='castigo'){
+      if(f==='revelar'||f==='castigo')b.push(`<button class="btn hulk" data-a="castigo">${f==='castigo'?'Otro castigo':'Hulk castiga'}</button>`);
+      if(f!=='ranking')b.push(`<button class="btn alt" data-a="ranking">Mostrar tabla</button>`);
       b.push(i+1<has?`<button class="btn" data-a="lanzar" data-i="${i+1}">Pregunta ${i+2}</button>`:`<button class="btn" data-a="podio">Podio final</button>`);
     }
     if(f==='podio')b.push(`<span class="pill">Partida terminada</span>`);
@@ -430,9 +505,17 @@ async function hostAction(a,idx){
   const t=Math.min(120,Math.max(5,+$('tSeg').value||20));
   if(a==='nueva'){
     if(E&&E.fase!=='podio'&&!confirmBox())return;
-    await setE({juego:Date.now().toString(36),titulo:'Trivia Avengers',fase:'lobby',idx:-1,total:BANCO.length,t,oks:{},q:'',ops:[],ok:null});
+    await setE({juego:Date.now().toString(36),titulo:'Thor pregunta & Hulk castiga',castigo:null,fase:'lobby',idx:-1,total:BANCO.length,t,oks:{},q:'',ops:[],ok:null});
   }
-  if(a==='lanzar'){const P=BANCO[idx];if(!P)return;await setE({...E,fase:'pregunta',idx,total:BANCO.length,t,q:P.q,ops:P.ops,ok:null});}
+  if(a==='lanzar'){const P=BANCO[idx];if(!P)return;await setE({...E,fase:'pregunta',idx,total:BANCO.length,t,q:P.q,ops:P.ops,ok:null,castigo:null});}
+  if(a==='castigo'){
+    const pool=enJuego().filter(j=>{const x=(j.resp||{})[E.idx];return !x||x.o!==E.ok});
+    if(!pool.length){$('hFase').textContent='Todos acertaron: Hulk no tiene a quién castigar';return}
+    const v=pool[Math.floor(Math.random()*pool.length)],lista=CASTIGOS.length?CASTIGOS:CASTIGOS_BASE;
+    const prev=E.castigo&&E.castigo.texto;let texto=lista[Math.floor(Math.random()*lista.length)];
+    if(lista.length>1)while(texto===prev)texto=lista[Math.floor(Math.random()*lista.length)];
+    await setE({...E,fase:'castigo',castigo:{id:v.id,apodo:v.apodo||'Jugador',personaje:v.personaje||'otro',texto,n:Date.now(),cands:pool.map(j=>j.apodo||'Jugador').slice(0,12)}});
+  }
   if(a==='revelar'){const P=BANCO[E.idx];await setE({...E,fase:'revelar',ok:P.ok,oks:{...(E.oks||{}),[E.idx]:P.ok}});}
   if(a==='ranking')await setE({...E,fase:'ranking'});
   if(a==='podio')await setE({...E,fase:'podio'});
@@ -471,6 +554,11 @@ $('saveBank').addEventListener('click',async()=>{
   try{await db.doc('banco/preguntas').set({lista:l});m.textContent=`Guardadas ${l.length} preguntas.`}
   catch(e){m.textContent='No se pudo guardar.'}
 });
+$('saveCast').addEventListener('click',async()=>{
+  const l=$('castigos').value.split('\n').map(x=>x.trim()).filter(Boolean),m=$('castMsg');m.hidden=false;
+  try{await db.doc('banco/castigos').set({lista:l});m.textContent=l.length?`Guardados ${l.length} castigos.`:'Lista vacía: se usan los castigos de base.'}
+  catch(e){m.textContent='No se pudieron guardar.'}
+});
 window.addEventListener('hashchange',route);
 
 /* ---------- arranque ---------- */
@@ -495,6 +583,10 @@ window.addEventListener('hashchange',route);
     JUG=s.docs.map(d=>({id:d.id,...d.data()}));
     const m=JUG.find(j=>j.id===uid);if(m&&!busy)mine=m;
     if(!first)render();
+  });
+  if(admin)db.doc('banco/castigos').onSnapshot(s=>{
+    CASTIGOS=s.exists?(s.data().lista||[]):[];
+    if(document.activeElement!==$('castigos'))$('castigos').value=(CASTIGOS.length?CASTIGOS:CASTIGOS_BASE).join('\n');
   });
   if(admin)db.doc('banco/preguntas').onSnapshot(s=>{
     BANCO=s.exists?(s.data().lista||[]):[];
