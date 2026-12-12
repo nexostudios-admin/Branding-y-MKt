@@ -120,12 +120,66 @@ body.vert .wrap{padding:0;max-width:none}
 @media(max-width:820px){.host{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.ops{grid-template-columns:minmax(0,1fr)}.top h1{font-size:22px}.top img{height:34px}.tabs{margin-left:0}}
 @media(prefers-reduced-motion:no-preference){.op{transition:opacity .25s,transform .12s}.op:active{transform:scale(.98)}.bar i,.op .fill{transition:width .6s}}
+
+/* ===== diseño de las placas: arte de fondo, cajas negras con borde dorado y línea verde ===== */
+:root{--gold:#c9b47a;--gold2:#6b5a33;--green:#2f8f4a;--neon:#59d86a;--box:rgba(3,8,10,.92);--soft:#b9d4bf}
+body{background:#020507}
+body::before{content:"";position:fixed;inset:-40px;background:url(img/arte-fondo-chico.jpg) center/cover;filter:blur(16px) brightness(.32) saturate(1.25);z-index:-1}
+body.vert::before{display:none}
+.top{flex-direction:column;justify-content:center;border:0;padding-block:6px 14px;gap:6px}
+.top img.logo{height:auto;width:min(100%,460px);max-height:30vh;object-fit:cover;object-position:center 60%;-webkit-mask-image:radial-gradient(ellipse 70% 62% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 70% 62% at 50% 50%,#000 60%,transparent 100%)}
+body.hostv .top img.logo{max-height:110px;width:auto}
+.top h1{font:800 13px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--soft)}
+.top h1 span{color:var(--neon)}
+.tabs{margin:4px auto 0;justify-content:center}
+.tabs a{background:var(--box);border-color:var(--gold2);color:#e8e2cf}
+.tabs a.on{background:linear-gradient(#6be37b,#2f9a3e);color:#03140a;border-color:var(--gold)}
+.card,.board,.hero{background:var(--box);border:2px solid var(--gold);border-radius:18px;box-shadow:inset 0 0 0 3px #03080a,inset 0 0 0 5px var(--green),0 14px 40px rgba(0,0,0,.55);padding:clamp(16px,2.4vw,30px);margin-block:14px}
+.board .hero,.card .hero{background:none;border:0;box-shadow:none;padding:0;margin:0}
+.host .card{margin:0}
+.hero h2,.result{background:linear-gradient(180deg,#fbf8ee 10%,#b7b1a4 55%,#efe9da 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h2 em{background:linear-gradient(180deg,#a6f5a0,#2f9a3e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.result.good{background:linear-gradient(180deg,#a6f5a0,#2f9a3e);-webkit-background-clip:text;background-clip:text}
+.result.bad{background:linear-gradient(180deg,#ff9d8f,#c4382c);-webkit-background-clip:text;background-clip:text}
+.qhead{justify-content:center;position:relative;min-height:40px}
+.qhead .clock,.qhead>.pill{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+.qnum{font:800 clamp(14px,1.6vw,20px)/1.2 Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--soft)}
+.qtext{font-family:Inter,sans-serif;font-weight:800;text-align:center;max-width:none;line-height:1.18;letter-spacing:-.01em;text-wrap:balance;font-size:clamp(24px,3.6vw,52px)}
+.ops{gap:0;border-top:1px solid var(--gold2)}
+.op{background:transparent;color:#f3f3ee;border-radius:0;border-bottom:1px solid var(--gold2);font-size:clamp(17px,2vw,28px);min-height:clamp(58px,7vw,96px)}
+.ops .op:nth-child(odd){border-right:1px solid var(--gold2)}
+button.op:hover{background:rgba(89,216,106,.08)}
+.op .l{font-family:Inter,sans-serif;font-weight:800;font-size:1em;width:auto;color:var(--soft)}
+.op .fill{background:rgba(89,216,106,.13)}
+.op.ok{background:#1d6b25;outline:none;opacity:1}
+.op.ok .l{color:#fff}
+.op.pick{background:#12301a;outline:none;box-shadow:inset 0 0 0 2px var(--neon)}
+.op.dim{opacity:.3}
+.count{text-align:center}
+.row{background:rgba(6,16,15,.92);border-color:#3a3322}
+.row:first-child{border-color:var(--gold)}
+.bar i{background:linear-gradient(90deg,var(--green),var(--neon))}
+.pj button{background:#06100f;border-color:var(--gold2)}
+.pj button[aria-pressed=true]{border-color:var(--neon);background:#12301a}
+input,textarea,select{background:#06100f;border-color:var(--gold2)}
+.btn{background:linear-gradient(#6be37b,#2f9a3e);color:#03140a;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.btn.alt{background:#06100f;color:#f3f3ee;border:1px solid var(--gold2)}
+.btn.warn{background:linear-gradient(#ffd36b,#c99520)}
+.pill{background:rgba(6,16,15,.92);border-color:var(--gold2)}
+.elenco{display:block;width:100%;max-width:760px;margin:10px auto 0;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 80%,transparent)}
+body.air .top{display:flex;padding-top:1.5vh}
+body.air .tabs,body.air .top h1{display:none}
+body.air .top img.logo{max-height:26vh;width:auto}
+body.air .board{min-height:calc(100vh - 26vh - 6vh);margin:1vh 3vw 2vh;padding-inline:3vw}
+.host>.stack{align-content:start}
+.qlist button{background:#06100f;border-color:var(--gold2)}
+@media(max-width:560px){.top img.logo{max-height:20vh;width:auto}.tabs a{padding:7px 11px;font-size:13px}.ops .op:nth-child(odd){border-right:0}.qhead{flex-direction:column}.qhead .clock,.qhead>.pill{position:static;transform:none}}
 </style>
 
 <div class="wrap">
   <header class="top">
-    <img src="img/tt-logo.png" alt="Tercer Tiempo">
-    <h1>Trivia <span>en vivo</span></h1>
+    <img class="logo" src="img/arte-logo.jpg" alt="Tercer Tiempo Streaming">
+    <h1>Trivia en vivo · <span>Especial Doomsday</span></h1>
     <nav class="tabs" id="tabs">
       <a href="#" data-v="jugar">Jugar</a>
       <a href="#pantalla" data-v="pantalla">Pantalla</a>
@@ -138,7 +192,7 @@ body.vert .wrap{padding:0;max-width:none}
 
   <!-- JUGADOR -->
   <section id="vJugar" hidden>
-    <form id="join" class="stack" style="padding-block:20px" hidden>
+    <form id="join" class="stack card" hidden>
       <div class="hero" style="padding-block:8px">
         <h2>¿Quién <em>jugás</em>?</h2>
         <p>Elegí tu personaje y tu apodo. Las preguntas aparecen acá cuando la conducción las lanza.</p>
@@ -149,6 +203,7 @@ body.vert .wrap{padding:0;max-width:none}
       <p class="note" id="joinErr" hidden></p>
     </form>
     <div id="play"></div>
+    <img class="elenco" src="img/arte-elenco.jpg" alt="El equipo de Tercer Tiempo">
   </section>
 
   <!-- PANTALLA -->
@@ -245,7 +300,7 @@ function route(){
   const v=view();
   const hv=location.hash.slice(1)==='vertical'?'vertical':v;document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===hv));
   $('vJugar').hidden=v!=='jugar';$('vPantalla').hidden=v!=='pantalla';$('vHost').hidden=v!=='conduccion';
-  document.body.classList.toggle('air',location.hash==='#aire');document.body.classList.toggle('vert',location.hash==='#vertical');
+  document.body.classList.toggle('air',location.hash==='#aire');document.body.classList.toggle('vert',location.hash==='#vertical');document.body.classList.toggle('hostv',v==='conduccion');
   render();
 }
 function render(){
@@ -266,7 +321,7 @@ function opsHTML({reveal=false,clickable=false,myPick=null}={}){
     const fill=reveal?`<span class="fill" style="width:${cnt[i]/tot*100}%"></span>`:'';
     const n=reveal?`<span class="n">${cnt[i]}</span>`:'';
     const tag=clickable?'button type="button" data-o="'+i+'"':'div';
-    return `<${tag} class="op ${cls}" style="--c:${OC[i]}">${fill}<span class="l">${L[i]}</span><span class="t">${esc(o)}</span>${n}</${clickable?'button':'div'}>`;
+    return `<${tag} class="op ${cls}" style="--c:${OC[i]}">${fill}<span class="l">${L[i]})</span><span class="t">${esc(o)}</span>${n}</${clickable?'button':'div'}>`;
   }).join('')}</div>`;
 }
 function rankHTML(max=10){
@@ -295,7 +350,7 @@ function renderScreen(){
   const el=$('screen');
   if(!E){el.innerHTML=`<div class="board hero"><h2>Trivia <em>Tercer Tiempo</em></h2><p>La conducción todavía no abrió la partida.</p></div>`;return}
   const n=enJuego().length,resp=enJuego().filter(j=>(j.resp||{})[E.idx]).length;
-  if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>${esc(E.titulo||'Trivia')} <em>en vivo</em></h2><p>Entrá desde el celular, elegí tu personaje y prepará el dedo.</p></div><div class="qhead"><span class="qnum">${n} ${n===1?'jugador':'jugadores'} en la mesa</span></div>${whoHTML()}</div>`;return}
+  if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>${esc(E.titulo||'Trivia')} <em>en vivo</em></h2><p>Entrá desde el celular, elegí tu personaje y prepará el dedo.</p></div><div class="qhead"><span class="qnum">${n} ${n===1?'jugador':'jugadores'} en la mesa</span></div>${whoHTML()}<img class="elenco" src="img/arte-elenco.jpg" alt=""></div>`;return}
   if(E.fase==='pregunta'||E.fase==='revelar'){
     el.innerHTML=`<div class="board"><div class="qhead"><span class="qnum">Pregunta ${E.idx+1} de ${E.total}</span>${E.fase==='pregunta'?clockHTML():`<span class="pill">Respuesta correcta: ${L[E.ok]}</span>`}</div><h2 class="qtext">${esc(E.q)}</h2>${opsHTML({reveal:E.fase==='revelar'})}<p class="count">${resp} de ${n} respondieron</p></div>`;return}
   el.innerHTML=`<div class="board"><div class="qhead"><h2 class="qtext">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</h2><span class="qnum">${E.fase==='podio'?'Final':'Después de la '+(E.idx+1)}</span></div>${rankHTML(E.fase==='podio'?10:8)}</div>`;
