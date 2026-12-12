@@ -4,7 +4,7 @@
 import html
 
 N = '../manual/img/n/'
-F = '../marca/09 Aplicaciones y laminas/'
+F = '../sitio/img/'  # mismas fotos que la web (botella y caja regalo nuevas)
 I = '../sitio/img/'
 
 CSS = '''
@@ -54,12 +54,13 @@ p+p{margin-top:22px}
 .nota{font-size:25px;line-height:1.45;color:var(--mut);margin-top:30px;max-width:880px}
 .bosque .nota{color:rgba(251,248,240,.7)}
 /* portada con foto */
-.ph{position:absolute;left:0;right:0;top:0;height:760px;overflow:hidden}
+.ph{position:absolute;left:0;right:0;top:0;height:810px;overflow:hidden}
+.ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(rgba(18,63,43,0),rgba(18,63,43,.55))}
 .ph img{width:100%;height:100%;object-fit:cover}
-.pan{position:absolute;left:0;right:0;top:760px;bottom:0;background:var(--bosque);color:var(--crudo);padding:64px 96px 0}
-.pan h1{color:var(--crudo);font-size:100px}
+.pan{position:absolute;left:0;right:0;top:810px;bottom:0;background:var(--bosque);color:var(--crudo);padding:52px 96px 0}
+.pan h1{color:var(--crudo);font-size:92px}
 .pan .eb{color:var(--arena);margin-bottom:20px}
-.pan p{color:rgba(251,248,240,.86);font-size:33px;margin-top:22px}
+.pan p{color:rgba(251,248,240,.86);font-size:31px;margin-top:18px}
 .pan .ft{bottom:56px;color:rgba(251,248,240,.8)}.pan .ft b{color:var(--arena)}
 .pan .ft img{height:30px}
 .tagp{position:absolute;top:56px;left:96px;background:var(--crudo);color:var(--bosque);font:600 22px/1 Montserrat;letter-spacing:.12em;padding:16px 22px;border-radius:40px;z-index:3}
@@ -96,6 +97,10 @@ ul.l b{color:var(--ink);font-weight:600}
 /* foto en placa */
 .fr{width:100%;height:560px;border-radius:10px;overflow:hidden;margin-bottom:46px}
 .fr img{width:100%;height:100%;object-fit:cover}
+/* producto: foto vertical + texto */
+.duo{display:grid;grid-template-columns:470px 1fr;gap:56px;align-items:center}
+.duo .fr{height:630px;margin:0;box-shadow:0 18px 40px -24px rgba(18,63,43,.45)}
+.duo p{font-size:36px}
 /* cta */
 .cta{text-align:center;align-items:center}
 .cta img.lg{width:600px;margin:0 auto 60px}
@@ -198,6 +203,10 @@ def sellos(items):
         f'<div class="sel"><img src="{I}{ic}" alt=""><div><b>{t}</b><span>{d}</span></div></div>' for ic, t, d in items) + '</div>'
 
 
+def prod(f, txt, pos='center'):
+    return f'<div class="duo"><div class="fr"><img src="{F}{f}" style="object-position:{pos}" alt=""></div><div><p>{txt}</p></div></div>'
+
+
 def foto(f, pos='center'):
     return f'<div class="fr"><img src="{F}{f}" style="object-position:{pos}" alt=""></div>'
 
@@ -206,7 +215,7 @@ C = []
 
 # 1 · Lunes 14 · Qué es el pasto de trigo
 c = Car('01-que-es', 'Lunes 14 de diciembre', 'Qué es el pasto de trigo')
-c.add(*portada('botella.jpg', 'Universo Natural', '¿Qué es el pasto<br>de trigo?', 'Lo que conviene saber antes de tu primer shot.', pos='center 40%'))
+c.add(*portada('botella.jpg', 'Universo Natural', '¿Qué es el pasto<br>de trigo?', 'Lo que conviene saber antes de tu primer shot.', pos='center 22%'))
 c.add(*txt('Es una planta joven', 'El trigo en sus <i>primeros días.</i>',
            '<p>Es la planta de trigo (<i>Triticum aestivum</i>) recién brotada. Se siembra en bandejas y se cosecha <b>a los 8 a 10 días</b>, antes de que forme el tallo con nudos.</p>',
            big='8–10<small>días</small>'))
@@ -229,12 +238,11 @@ c.add(*txt('Paso uno', 'Semilla.', '<p>Granos de trigo sembrados juntos en bande
 c.add(*txt('Paso dos', 'Brote.', '<p>Crece unos días con <b>luz y agua</b>. Nada más.</p><p>En una semana la bandeja ya es un pasto verde y parejo.</p>'), rom='ii')
 c.add(*txt('Paso tres', 'Cosecha.', '<p>Se corta joven, <b>a los 8 a 10 días</b>, en su verde más intenso y antes de que forme el tallo con nudos.</p>', cls='crudo'), rom='iii')
 c.add(*txt('Paso cuatro', 'Prensado en frío.', '<p>Se extrae el jugo de la hoja y <b>se envasa fresco</b>, sin agua ni aditivos.</p><p>Después, siempre refrigerado hasta tu mañana.</p>', cls='bosque'), rom='iv')
-c.add(*txt('Lo que nos define', 'Cinco <i>sellos.</i>', sellos([
+c.add(*txt('Lo que nos define', 'Cuatro <i>sellos.</i>', sellos([
     ('organico_bosque.svg', 'Cultivo propio', 'De la semilla a la botella, en Nordelta.'),
     ('prensado-en-frio_bosque.svg', 'Prensado en frío', 'Extraído y envasado fresco.'),
     ('100-natural_bosque.svg', '100 % natural', 'Solo jugo de brotes de trigo.'),
-    ('sin-aditivos_bosque.svg', 'Sin aditivos', 'Sin azúcar agregada ni conservantes.'),
-    ('fuente-de-vida_bosque.svg', 'Fuente de vida', 'Clorofila de brotes jóvenes.')]), cls='crudo'))
+    ('sin-aditivos_bosque.svg', 'Sin aditivos', 'Sin azúcar agregada ni conservantes.')]), cls='crudo'))
 c.add(*cta('Origen visible.', 'Sabés de dónde viene cada shot y quién lo cultivó.', legal=False))
 C.append(c)
 
@@ -254,23 +262,23 @@ C.append(c)
 
 # 4 · Lunes 21 · Ritual verde en las fiestas
 c = Car('04-ritual', 'Lunes 21 de diciembre', 'Tu ritual verde en las fiestas')
-c.add(*portada('sachet.jpg', 'Ritual de diciembre', 'Tu ritual verde,<br>también en las fiestas.', 'Cuatro formas de sumar el shot en días de calor y mesas largas.', pos='center 45%'))
+c.add(*portada('sachet.jpg', 'Ritual de diciembre', 'Tu ritual verde,<br>también en las fiestas.', 'Cuatro formas de sumar el shot en días de calor y mesas largas.', pos='center 28%'))
 c.add(*txt('La medida', 'Un shot, <i>30 ml.</i>', '<p>Es todo lo que hace falta. Si es tu primera vez, <b>empezá con medio shot</b> y vas viendo.</p>', big='½<small>para empezar</small>'))
 c.add(*txt('Forma uno', 'Solo, <i>de un trago.</i>', '<p>La versión clásica. Bien frío, apenas sacado de la heladera, para arrancar la mañana.</p>', cls='crudo'), rom='i')
 c.add(*txt('Forma dos', 'En un licuado.', '<p>Con <b>banana y frutos rojos</b>. El sabor a pasto se suaviza y queda un desayuno de verano.</p>'), rom='ii')
 c.add(*txt('Forma tres', 'Con agua de coco <i>bien fría.</i>', '<p>Para las tardes de calor de diciembre: el shot en un vaso de agua de coco con hielo.</p>', cls='bosque'), rom='iii')
-c.add(*txt('Forma cuatro', 'En sachet, <i>para llevar.</i>', f'{foto("sachet.jpg", "center 40%")}<p>Práctico para el freezer y para las escapadas de fin de año.</p>'))
+c.add(*txt('Forma cuatro', 'En sachet, <i>para llevar.</i>', prod('sachet.jpg', 'Práctico para llevar en las escapadas de fin de año. Siempre en frío.')))
 c.add(*txt('Para no olvidar', 'Siempre <i>en frío.</i>', '<ul class="l"><li><span>Guardalo en la <b>heladera</b> y tomalo rápido.</span></li><li><span>El jugo fresco pierde clorofila y vitaminas con el tiempo.</span></li><li><span>La fecha de cada presentación figura <b>en el envase</b>.</span></li></ul>', cls='crudo'))
 c.add(*cta('Felices fiestas, en verde.', 'Contanos cómo lo tomás vos y etiquetanos.'))
 C.append(c)
 
 # 5 · Miércoles 23 · Regalá un ritual
 c = Car('05-regalos', 'Miércoles 23 de diciembre', 'Regalá un ritual')
-c.add(*portada('kit.jpg', 'Guía de regalos', 'Regalá<br>algo vivo.', 'Ideas para regalar un ritual verde esta Navidad.', pos='center 55%'))
-c.add(*txt('Para compartir', 'Caja regalo.', f'{foto("kit.jpg", "center 60%")}<p>El ritual verde listo para regalar, en su caja.</p>'))
-c.add(*txt('Para empezar el año', 'Vital Grass <i>en caja.</i>', f'{foto("caja.jpg", "center 45%")}<p>Nuestra presentación en caja, para la heladera de quien quieras.</p>', cls='crudo'))
-c.add(*txt('Para quien viaja', 'Sachet.', f'{foto("sachet.jpg", "center 40%")}<p>Práctico para llevar o para guardar en el freezer.</p>'))
-c.add(*txt('Para el día a día', 'Shot <i>en botella.</i>', f'{foto("botella.jpg", "center 45%")}<p>Listo para tomar. El ritual de cada mañana.</p>', cls='crudo'))
+c.add(*portada('kit.jpg', 'Guía de regalos', 'Regalá<br>algo vivo.', 'Ideas para regalar un ritual verde esta Navidad.', pos='center 42%'))
+c.add(*txt('Para compartir', 'Caja regalo.', prod('kit.jpg', 'Dos botellas en su caja, listas para regalar el ritual verde.', 'center 50%')))
+c.add(*txt('Para empezar el año', 'Vital Grass <i>en caja.</i>', prod('caja.jpg', 'Nuestra presentación en caja, para la heladera de quien quieras.', 'center 40%'), cls='crudo'))
+c.add(*txt('Para quien viaja', 'Sachet.', prod('sachet.jpg', 'Práctico para llevar a donde vayas.', 'center 40%')))
+c.add(*txt('Para el día a día', 'Shot <i>en botella.</i>', prod('botella.jpg', 'Listo para tomar. El ritual de cada mañana.', 'center 50%'), cls='crudo'))
 c.add(*txt('Cómo pedir', 'En tres pasos.', '''<div class="pasos">
 <div class="paso"><em>i</em><div><b>Escribinos</b><span>Por mensaje: shot, sachet, caja o caja regalo.</span></div></div>
 <div class="paso"><em>ii</em><div><b>Coordinamos</b><span>Te confirmamos stock, forma de pago y entrega en zona norte.</span></div></div>
@@ -290,7 +298,7 @@ C.append(c)
 
 # 7 · Lunes 28 · Qué tiene un shot
 c = Car('07-que-tiene', 'Lunes 28 de diciembre', 'Qué tiene el pasto de trigo')
-c.add(*portada('caja.jpg', 'Ciencia, sin exagerar', 'Qué tiene<br>el brote.', 'Composición, una curiosidad química y lo que todavía se estudia.', pos='center 45%'))
+c.add(*portada('brillo.jpg', 'Ciencia, sin exagerar', 'Qué tiene<br>el brote.', 'Composición, una curiosidad química y lo que todavía se estudia.', pos='center 55%'))
 c.add(*txt('Bien documentado', 'Lo que trae <i>el brote.</i>', '<ul class="l"><li><span><b>Clorofila</b>, el pigmento verde.</span></li><li><span>Vitaminas <b>A, C, E</b> y del <b>grupo B</b>.</span></li><li><span>Potasio, fósforo, magnesio, calcio, hierro y zinc.</span></li><li><span><b>17 aminoácidos</b>, entre ellos los esenciales.</span></li><li><span>Enzimas antioxidantes, como la SOD.</span></li></ul>'))
 c.add(*txt('Valores de referencia', 'Cada 100 g <i>de jugo.</i>', '''<table>
 <tr><td>Energía</td><td>21 kcal</td></tr><tr><td>Clorofila</td><td>42 a 71 mg</td></tr><tr><td>Potasio</td><td>147 mg</td></tr>
@@ -304,7 +312,7 @@ C.append(c)
 
 # 8 · Miércoles 30 · Cultivá en casa
 c = Car('08-cultiva', 'Miércoles 30 de diciembre', 'Cultivá en casa')
-c.add(*portada('tag.jpg', 'Intención 2027', 'Cultivá tu pasto<br>de trigo en casa.', 'Lo que hacemos en Nordelta, en tu ventana. Cinco pasos, unos diez días.'))
+c.add(*portada('botella.jpg', 'Intención 2027', 'Cultivá tu pasto<br>de trigo en casa.', 'Lo que hacemos en Nordelta, en tu ventana. Cinco pasos, unos diez días.', pos='center 100%'))
 c.add(*txt('Lo que necesitás', 'Antes de <i>empezar.</i>', '<ul class="l"><li><span><b>Semillas de trigo</b></span></li><li><span>Una <b>bandeja</b></span></li><li><span><b>Sustrato</b></span></li><li><span>Luz indirecta y unos <b>10 días</b></span></li></ul>', cls='crudo'))
 c.add(*txt('Paso uno', 'Remojo.', '<p>Dejá las semillas en agua de <b>8 a 12 horas</b>.</p>'), rom='i')
 c.add(*txt('Paso dos', 'Siembra.', '<p>Esparcilas <b>bien juntas</b> sobre una bandeja con sustrato húmedo.</p>', cls='crudo'), rom='ii')
