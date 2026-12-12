@@ -225,7 +225,7 @@
 "img/productos/placa-proteccion-ocular"
 ],
 "arandela plana acero inoxidable": [
-"img/productos/placa-arandelas"
+"img/productos/real-arandela-plana-inox-0"
 ],
 "arandela templada d 13": [
 "img/productos/placa-arandelas"
@@ -372,7 +372,7 @@
 "img/productos/placa-bulones"
 ],
 "bulon cabeza redonda cuello cuadrado carrocero": [
-"img/productos/consumible-buloneria"
+"img/productos/real-bulon-carrocero-0"
 ],
 "bulon de expansion fwa 10 x 95": [
 "img/productos/bulon-de-expansion-fwa-10-x-95-of2b30ca"
@@ -384,7 +384,7 @@
 "img/productos/bulon-hexagonal-de-acero-wm"
 ],
 "bulon hexagonal de acero inoxidable": [
-"img/productos/consumible-buloneria"
+"img/productos/real-bulon-hexagonal-inox-0"
 ],
 "bulon hexagonal de hierro": [
 "img/productos/bulon-hexagonal-de-hierro-wm"
@@ -589,7 +589,7 @@
 "img/productos/placa-cintas"
 ],
 "cinta de senalizacion peligro 200 m": [
-"img/productos/placa-senalizacion"
+"img/productos/real-cinta-peligro-200m-0"
 ],
 "cinta doble faz 24 mm x 5 mt": [
 "img/productos/placa-cintas"
@@ -613,13 +613,13 @@
 "img/productos/consumible-clavos"
 ],
 "clavo espiralado": [
-"img/productos/consumible-clavos"
+"img/productos/real-clavo-espiralado-0"
 ],
 "clavo punta paris": [
-"img/productos/consumible-clavos"
+"img/productos/real-clavo-punta-paris-0"
 ],
 "clavo punta paris 6": [
-"img/productos/placa-fijaciones"
+"img/productos/real-clavo-punta-paris-0"
 ],
 "cola vinilica fortex pote 500 grs": [
 "img/productos/real-fortex-cola-vinilica-500g-0"
@@ -1546,13 +1546,13 @@
 "img/productos/portapuntas-pivotante-de-impacto-1-4-milwaukee-48-32-2300-of98cdc4"
 ],
 "poxilina 38ml 70grs": [
-"img/productos/placa-adhesivos"
+"img/productos/real-poxilina-70g-0"
 ],
 "poxipol 14 ml 16 grs transparente": [
-"img/productos/placa-adhesivos"
+"img/productos/real-poxipol-transparente-16g-0"
 ],
 "poxipol 14 ml 21 grs gris": [
-"img/productos/placa-adhesivos"
+"img/productos/real-poxipol-gris-21g-0"
 ],
 "poxipol 700 ml 826 grs transparente": [
 "img/productos/placa-adhesivos"
@@ -1684,13 +1684,13 @@
 "img/productos/real-fischer-crystal-ms-0"
 ],
 "sellador de poliuretano pu40 280 ml": [
-"img/productos/consumible-selladores"
+"img/productos/real-fischer-pu40-0"
 ],
 "sellador de poliuretano pu44 x 310 ml": [
 "img/productos/placa-selladores"
 ],
 "sellador para zingueria 280 ml": [
-"img/productos/consumible-selladores"
+"img/productos/real-fischer-canaletas-0"
 ],
 "semimascara 2 filtros segurind": [
 "img/productos/placa-seguridad-industrial"
@@ -1789,7 +1789,7 @@
 "img/productos/consumible-siliconas"
 ],
 "silicona de alta temperatura 280 ml": [
-"img/productos/consumible-siliconas"
+"img/productos/real-tekbond-alta-temperatura-0"
 ],
 "silicona neutra 280 ml": [
 "img/productos/consumible-siliconas"
@@ -2092,5 +2092,14 @@
 ],
 "macho para roscar acero rapido m10 x 1 50 n 2 osg": [
 "img/productos/real-osg-macho-m10-0"
+],
+"poxipol transparente 10 min 70 ml 82 g": [
+"img/productos/real-poxipol-transparente-70ml-0"
+],
+"poxipol fraguado lento 70 ml 98 g": [
+"img/productos/real-poxipol-fraguado-lento-70ml-0"
+],
+"cartucho de anclaje quimico fischer fis vl 300 t": [
+"img/productos/real-fischer-fis-vl-300t-0"
 ]
 }
