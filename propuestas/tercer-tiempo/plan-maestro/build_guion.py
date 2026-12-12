@@ -18,7 +18,7 @@ ESTRUCTURA = [
     ("21:52", "26'", "Tema principal", "Los seis; modera Fede", "Mesa", "El amor: cómo lo vive el hombre, el enamoramiento y las relaciones. Lo trae Ezequiel; participan todos.", "«El tema lo trae…»: la marca propone la pregunta.", False),
     ("22:18", "2'", "Pase comercial 2", "Conducción", "Mesa", "Mención o pieza.", "La Ronda y La Mesa Visitante.", True),
     ("22:20", "10'", "Video promocional Avengers", "Producción", "Pantalla", "Se corta la mesa y pasa el video por pantalla.", "—", True),
-    ("22:30", "30'", "Juego del día: Avengers", "Nico «Cuervo» y Diego", "Mesa", "Cada uno con la máscara de su personaje. Rondas y puntaje con todos; cierra con resultado y despedida.", "El premio o la prenda los pone la marca.", False),
+    ("22:30", "30'", "Juego del día: Avengers", "Nico «Cuervo» y Diego", "Mesa", "Trivia de 30 preguntas con placas, cada uno con la máscara de su personaje. Cierra con podio y despedida.", "El premio o la prenda los pone la marca.", False),
 ]
 
 BARRA = [("Apertura", "21:00 · 25'", 25, ""), ("S", "", 2, "s"), ("Columna deportiva", "21:27 · 25'", 25, ""),
@@ -54,12 +54,14 @@ GUION = [
         ("22:20", "10'", "Video promocional Avengers", "", "Se corta la mesa y el video pasa por pantalla antes del juego.", "[[V09]] video promocional a pantalla completa", "Audio del video; micrófonos de mesa cerrados", "Mientras corre el video se reparten las máscaras, se acomoda la mesa y se carga [[G06]]. {{Confirmar archivo y duración}}: si dura menos de 10', placa [[G06]] hasta las 22:30. Si es el tráiler oficial, YouTube puede silenciar o bloquear el vivo: mejor una pieza propia o con permiso.", "sep"),
     ]),
     ("Bloque 4 · Juego del día: Avengers · Nico «Cuervo» y Diego", "22:30 a 23:00 · 30 minutos", "juego", [
-        ("22:30", "3'", "Presentación de los personajes y reglas", "", "Avengers: Doomsday se estrena en cines de Argentina el miércoles 16/12. Cada uno entra con su máscara: Taipon es Thor, Cuervo es Hulk, Papá es Deadpool, Juan es Capitán América, Guido es Spider-Man y Fede es Pantera Negra.", "Vuelta del video a la mesa · plano de cada personaje · [[G06]] reglas", "[[Z07]] Juego del día · Avengers · Nico «Cuervo» y Diego · [[Z04]] nombre y personaje", "Al aire: «se estrena este miércoles 16». Las máscaras tapan la boca: Larry sube los niveles de la mesa.", ""),
-        ("22:33", "8'", "Ronda 1 · ¿Quién lo dijo?", "", "", "Plano de participantes · [[G07]] puntaje", "Micrófonos de mesa; efectos solo si están aprobados", "Cuervo marca los turnos; Néstor actualiza el puntaje.", ""),
-        ("22:41", "7'", "Ronda 2 · Defendé a tu personaje", "", "", "Alternar orador y general · [[G07]]", "Micrófonos de mesa", "Encuesta del chat abierta 2'. Aviso del tiempo restante.", ""),
-        ("22:48", "6'", "Ronda final · El chasquido", "", "", "General de mesa · [[G07]]", "Micrófonos de mesa", "Cerrar la dinámica a las 22:54.", ""),
-        ("22:54", "4'", "Resultado, prenda y brindis", "Fede y Guido", "El ganador es el Vengador de la noche; el último paga la prenda {{a definir por Cuervo y Diego}}. Brindis de cierre.", "Plano del ganador → general con todos los personajes", "[[S03]] brindis con el producto · [[Z09]]", "Si no hay sponsor confirmado, brindis sin marca. Foto de los seis personajes para redes.", ""),
-        ("22:58", "2'", "Despedida y aviso del próximo programa", "Fede y Guido", "Domingo 20/12 a las 21 h: edición especial de Navidad. Invitación a mandar historias al foro.", "General → [[V07]] cortina · placa final", "[[Z10]] redes y foro · Larry baja los micrófonos al entrar la cortina", "Finalizar la transmisión en YouTube y verificar la grabación a las 23:00.", ""),
+        ("22:30", "2'", "Presentación de los personajes y reglas", "", "Avengers: Doomsday se estrena en cines de Argentina el miércoles 16/12. Cada uno entra con su máscara: Taipon es Thor, Cuervo es Hulk, Papá es Deadpool, Juan es Capitán América, Guido es Spider-Man y Fede es Pantera Negra. Reglas: 30 preguntas de cuatro opciones, en tres tandas de diez.", "Vuelta del video a la mesa · plano de cada personaje · [[G06]] reglas", "[[Z07]] Trivia Avengers · Nico «Cuervo» y Diego · [[Z04]] nombre y personaje", "Al aire: «se estrena este miércoles 16». Las máscaras tapan la boca: Larry sube los niveles de la mesa. Producción abre la partida en la web de trivia.", ""),
+        ("22:32", "8'", "Preguntas 1 a 10", "", "Cuervo lee cada pregunta con su placa en pantalla; 20 segundos para responder y se revela la correcta. Unos 45 segundos por pregunta.", "[[G10]] placa de la pregunta (Pregunta_01 a 10) · plano de participantes", "Micrófonos de mesa", "Diego lanza y revela cada pregunta desde la conducción de la web. Néstor sigue el número de placa.", ""),
+        ("22:40", "1'", "Tabla parcial", "", "", "[[G07]] tabla de puntaje", "Micrófonos de mesa", "Comentario rápido del que va primero.", ""),
+        ("22:41", "8'", "Preguntas 11 a 20", "", "", "[[G10]] Pregunta_11 a 20 · plano de participantes", "Micrófonos de mesa", "Si vienen atrasados, bajar a 15 segundos por pregunta.", ""),
+        ("22:49", "1'", "Tabla parcial", "", "", "[[G07]] tabla de puntaje", "Micrófonos de mesa", "", ""),
+        ("22:50", "8'", "Preguntas 21 a 30", "", "Tanda final. Al terminar la 30, la web muestra el podio.", "[[G10]] Pregunta_21 a 30 · plano de participantes", "Micrófonos de mesa", "Cerrar las preguntas a las 22:58.", ""),
+        ("22:58", "1'", "Podio y brindis", "Fede y Guido", "El ganador es el Vengador de la noche; el último paga la prenda {{a definir por Cuervo y Diego}}. Brindis corto.", "Plano del ganador → general con todos los personajes", "[[S03]] brindis con el producto · [[Z09]]", "Si no hay sponsor confirmado, brindis sin marca. Foto de los seis personajes para redes.", ""),
+        ("22:59", "1'", "Despedida y aviso del próximo programa", "Fede y Guido", "Domingo 20/12 a las 21 h: edición especial de Navidad. Invitación a mandar historias al foro.", "General → [[V07]] cortina · placa final", "[[Z10]] redes y foro · Larry baja los micrófonos al entrar la cortina", "Finalizar la transmisión en YouTube y verificar la grabación a las 23:00.", ""),
     ]),
 ]
 
@@ -75,9 +77,9 @@ TEMAS = [
     ("Chat y foro", "Las historias del público", "Se pide al chat y al foro que manden cómo conocieron a su pareja. Producción elige una o dos historias para leer en la ventana flexible.", ""),
 ]
 RONDAS = [
-    ("Ronda 1 · 8'", "¿Quién lo dijo?", "Cuervo lee frases de personajes de la saga. El primero que acierta suma un punto. Diez frases."),
-    ("Ronda 2 · 7'", "Defendé a tu personaje", "Cada uno defiende en 30 segundos por qué su héroe es el mejor. El chat vota con una encuesta y el más votado suma dos puntos."),
-    ("Ronda final · 6'", "El chasquido", "Preguntas rápidas a muerte súbita. El que se equivoca queda afuera, hasta que queda uno."),
+    ("Formato · 30 preguntas", "Trivia Avengers", "Treinta preguntas de cuatro opciones sobre la saga, cada una con su placa vertical Pregunta_01 a Pregunta_30. Tres tandas de diez con la tabla entre medio."),
+    ("Cómo se responde", "Desde el celular", "Cada uno responde en la web de trivia con su personaje: 20 segundos por pregunta. La pantalla vertical de la web puede reemplazar a las placas."),
+    ("Puntaje", "Acierto y rapidez", "100 puntos por respuesta correcta y hasta 50 más por rapidez. El que más suma es el Vengador de la noche."),
 ]
 AVISOS = [
     ("Derechos", "El video de las 22:20 tiene que ser una pieza propia o con permiso: con el tráiler oficial, YouTube puede silenciar o bloquear el vivo. En el juego, frases leídas, fotos de la mesa y las máscaras.", True),
@@ -89,8 +91,8 @@ AVISOS = [
 CODIGOS = [
     ("Zócalos", [("Z01", "Tercer Tiempo · Domingos 21 h · YouTube"), ("Z02", "Stand-up · Guido Arrellano"), ("Z03", "Fede Aguirre · Conduce"), ("Z04", "Nombre y @ de cada integrante"), ("Z05", "Columna deportiva · Diego y Juan"), ("Z06", "Tema principal · El amor · lo trae Ezequiel"), ("Z07", "Juego del día · Avengers"), ("Z08", "Reserva"), ("Z09", "@ del sponsor"), ("Z10", "Redes y foro")]),
     ("Videos", [("V01", "Cabecera de apertura"), ("V02", "Separador TT y promo del foro"), ("V03", "Separador Columna deportiva"), ("V05", "Separador Juego del día"), ("V06", "Reserva"), ("V07", "Cortina de cierre y placa final"), ("V08", "Reserva"), ("V09", "Video promocional Avengers · 22:20")]),
-    ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "El amor: título y pregunta"), ("G09", "Suben y bajan: ascensos y descensos"), ("G06", "Reglas del juego"), ("G07", "Puntaje del juego"), ("G08", "Historia del foro")]),
-    ("Sponsor", [("S01", "Pase 1 · 21:25 · 2'"), ("S02", "Pase 2 · 22:18 · 2'"), ("S03", "Brindis · 22:54"), ("Mosca", "Logo fijo las dos horas")]),
+    ("Gráficas", [("G01", "Título Columna deportiva"), ("G02", "Resultado de la final"), ("G03", "Clasificados a copas 2027"), ("G04", "Lo que queda por jugar"), ("G05", "El amor: título y pregunta"), ("G09", "Suben y bajan: ascensos y descensos"), ("G06", "Reglas del juego"), ("G07", "Tabla de puntaje"), ("G10", "Placas Pregunta_01 a 30"), ("G08", "Historia del foro")]),
+    ("Sponsor", [("S01", "Pase 1 · 21:25 · 2'"), ("S02", "Pase 2 · 22:18 · 2'"), ("S03", "Brindis · 22:58"), ("Mosca", "Logo fijo las dos horas")]),
 ]
 
 ROLES = [
@@ -115,11 +117,11 @@ CONTINGENCIAS = ["Falla un video: volver a la mesa, silenciar el input y reinten
                  "Se atrasa el programa: se recorta la ventana flexible para que el video salga a las 22:20.",
                  "Falla el video de las 22:20: placa de espera [[G06]] y el juego arranca antes.",
                  "No hay sponsor confirmado: los pases se usan para la promo del foro y de las redes."]
-PENDIENTES = ["Que cada uno consiga su máscara o accesorio: Thor, Hulk, Deadpool, Capitán América, Spider-Man y Pantera Negra.", "Diego conduce el juego con Cuervo pero no tiene personaje: confirmar si juega.", "Invitado del stand-up, si hay.","Video promocional Avengers: archivo, duración y si es pieza propia o tráiler oficial.",
+PENDIENTES = ["Las 30 preguntas con su respuesta correcta, para la web de trivia; compartirla con Diego como Editor y los jugadores como Colaborador.","Que cada uno consiga su máscara o accesorio: Thor, Hulk, Deadpool, Capitán América, Spider-Man y Pantera Negra.", "Diego conduce el juego con Cuervo pero no tiene personaje: confirmar si juega.", "Video promocional Avengers: archivo, duración y si es pieza propia o tráiler oficial.",
               "Sponsor del domingo y pases comprometidos.",
               "Quién diseña gráficas y zócalos."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados en YouTube Studio.",
-           "Lunes: corte de 6 clips como mínimo. Candidatos: stand-up, el tema del amor, el chasquido y la prenda.",
+           "Lunes: corte de 6 clips como mínimo. Candidatos: stand-up, el tema del amor, la última pregunta de la trivia y la prenda.",
            "Lunes: foto de los seis personajes para redes."]
 
 
@@ -280,15 +282,15 @@ td.opc, td .opc { color:var(--gris); }
 <p>La segunda hora es la más de mesa: participan los seis. La ventana flexible de 6 minutos, con el chat y una historia del foro, es lo primero que se recorta si hay atraso.</p></div>
 {tabla(GUION[2:3])}</section>""")
     h.append(f"""<section class="g"><div class="top"><div><div class="kick">04 · Guion técnico · 22:30 a 23:00</div><h2>Juego<br><span class="h">Avengers.</span></h2></div>
-<p>El juego Avengers aprovecha el estreno de la semana y las máscaras Marvel. Cada uno juega con la máscara de su personaje. Arranca a las 22:30, después del video, y llega hasta las 23:00 con resultado, brindis y despedida.</p></div>
+<p>El juego Avengers aprovecha el estreno de la semana y las máscaras Marvel. Es una trivia de 30 preguntas con placas verticales, y cada uno juega con la máscara de su personaje. Arranca a las 22:30, después del video, y llega hasta las 23:00 con resultado, brindis y despedida.</p></div>
 {tabla(GUION[3:])}<p class="fuente" style="margin-top:1.5mm">Fuentes del estreno: {fuentes(FUENTES_AV)}</p></section>""")
     temas = "".join(f'<div class="card{" n" if i == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p>{f"<p><b>Pregunta:</b> {q}</p>" if q else ""}</div>' for i, (k, t, d, q) in enumerate(TEMAS))
     rondas = "".join(f'<div class="card"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p></div>' for k, t, d in RONDAS)
     avisos = "".join(f'<div class="card{" a" if a else ""}"><div class="k">{k}</div><p>{d}</p></div>' for k, d, a in AVISOS)
     h.append(f"""<section><div class="top"><div><div class="kick">05 · Contenidos del domingo</div><h2>Tema principal<br><span class="h">y mecánica del juego.</span></h2></div>
-<p>El tema principal está confirmado: el amor, y lo trae Ezequiel. La mecánica del juego es una propuesta; Nico «Cuervo» y Diego la definen el jueves 10/12. Cada uno consigue la máscara o algo que represente a su personaje.</p></div>
+<p>El tema principal está confirmado: el amor, y lo trae Ezequiel. El juego es una trivia de 30 preguntas que arman Nico «Cuervo» y Diego. Cada uno consigue la máscara o algo que represente a su personaje.</p></div>
 <h3>Tema principal: <em>el amor</em></h3><div class="grid3">{temas}</div>
-<h3>Propuesta de mecánica para el <em>juego Avengers</em></h3><div class="grid3">{rondas}</div>
+<h3>Formato del <em>juego Avengers</em></h3><div class="grid3">{rondas}</div>
 <div class="grid4" style="margin-top:3mm">{avisos}</div></section>""")
     cods = "".join(f'<div class="card"><div class="k">{k}</div>' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div>" for k, lst in CODIGOS)
     roles = "".join(f'<tr><td><b>{r}</b></td><td class="{cl}"><b>{fmt(q)}</b></td><td>{fmt(d)}</td></tr>' for r, q, d, cl in ROLES)
@@ -422,7 +424,7 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
     rondas = "".join(f'<div class="card"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p></div>' for k, t, d in RONDAS)
     avisos = "".join(f'<div class="card{" a" if a else ""}"><div class="k">{k}</div><p>{d}</p></div>' for k, d, a in AVISOS)
     h.append(f"""<section><div class="kick">09 · A definir</div><h2>Juego<br><span class="h">Avengers.</span></h2>
-<p class="lead">Propuesta de mecánica. Nico «Cuervo» y Diego la definen el jueves 10/12.</p>{rondas}{avisos}</section>""")
+<p class="lead">Trivia de 30 preguntas con placas. La arman Nico «Cuervo» y Diego.</p>{rondas}{avisos}</section>""")
     roles = "".join(f'<div class="rol {cl}"><div class="r">{r}</div><b>{fmt(q)}</b><p>{fmt(d)}</p></div>' for r, q, d, cl in ROLES)
     h.append(f"""<section class="flow"><div class="kick">10 · Equipo</div><h2>Quién hace<br><span class="h">qué.</span></h2>{roles}</section>""")
     cods = "".join(f'<div class="card"><div class="k">{k}</div><div class="cod-l">' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div></div>" for k, lst in CODIGOS)
