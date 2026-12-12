@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 /**
- * Imagen optimizada (WebP en dos anchos, generada por scripts/imagenes.py).
+ * Imagen optimizada (WebP en varios anchos, generada por scripts/imagenes.py).
  * Lee las medidas reales para reservar el espacio y evitar saltos de diseño (CLS).
  */
 const DIR = path.join(process.cwd(), "public/img/fotos");

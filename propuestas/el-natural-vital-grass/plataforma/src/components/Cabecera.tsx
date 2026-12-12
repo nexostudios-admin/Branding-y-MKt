@@ -22,7 +22,7 @@ export default function Cabecera() {
     <header className="cabecera">
       <div className="wrap">
         <Link href="/" className="logo" aria-label="El Natural, inicio">
-          <img src="/img/marca/el-natural-horizontal.png" alt="El Natural" width={900} height={178} />
+          <img src="/img/marca/el-natural-horizontal-480.webp" alt="El Natural" width={480} height={95} />
         </Link>
         <button className="menu-btn" aria-expanded={abierto} aria-controls="nav" onClick={() => setAbierto(!abierto)}>
           {abierto ? "Cerrar" : "Menú"}

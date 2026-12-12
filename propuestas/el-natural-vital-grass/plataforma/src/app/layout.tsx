@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(URL_SITIO),
   title: { default: "El Natural · Vital Grass, jugo de pasto de trigo en Nordelta", template: "%s · El Natural" },
   description: "Cultivamos nuestro propio pasto de trigo en Nordelta y lo prensamos en frío. Vital Grass: jugo de brotes jóvenes de trigo, rico en clorofila.",
-  icons: { icon: "/img/favicon.png", apple: "/img/apple-touch-icon.png" },
+  icons: { icon: "/img/favicon-64.png", apple: "/img/apple-touch-icon.png" },
   formatDetection: { telephone: false },
 };
 

@@ -25,4 +25,5 @@ export const script = localFont({
   src: "../fonts/allura-latin-400-normal.woff2",
   variable: "--f-script",
   display: "swap",
+  preload: false, // decorativa: no compite con la foto principal
 });

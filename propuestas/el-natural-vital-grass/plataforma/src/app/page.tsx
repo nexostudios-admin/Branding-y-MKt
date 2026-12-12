@@ -38,7 +38,7 @@ export default function Inicio() {
               <Link className="btn btn-sec" href="/pasto-de-trigo/">Qué es el pasto de trigo</Link>
             </div>
             <div className="hero-firma">
-              <img src="/img/marca/vital-grass-crema.png" alt="Vital Grass" width={1200} height={328} style={{ height: 48, width: "auto" }} />
+              <img src="/img/marca/vital-grass-crema-400.webp" alt="Vital Grass" width={400} height={109} style={{ height: 48, width: "auto" }} />
             </div>
           </div>
           <div className="hero-foto">

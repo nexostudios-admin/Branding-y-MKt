@@ -8,7 +8,7 @@ export default function Pie() {
       <div className="wrap">
         <div className="pie-grid">
           <div className="pie-marca">
-            <div className="pie-logo"><img src="/img/marca/el-natural-apilado-crema.png" alt="El Natural" width={1200} height={762} loading="lazy" /></div>
+            <div className="pie-logo"><img src="/img/marca/el-natural-apilado-crema-480.webp" alt="El Natural" width={480} height={305} loading="lazy" /></div>
             <p className="lema" style={{ marginTop: 24, color: "var(--color-arena)" }}>{sitio.lemaPrincipal}</p>
           </div>
           <div>
