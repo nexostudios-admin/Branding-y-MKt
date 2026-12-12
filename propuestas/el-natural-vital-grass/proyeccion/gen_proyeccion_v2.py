@@ -5,6 +5,7 @@ import os
 D = os.path.dirname(os.path.abspath(__file__))
 F = '../manual/fonts/'
 S = '../manual/img/svg/'
+N = '../manual/img/n/'
 W = '../web/img/'
 NX_CLARO = '../img/nexo-logo-sin-fondo-claro.png'
 NX_OSCURO = '../img/nexo-logo-sin-fondo-oscuro.png'
@@ -128,7 +129,7 @@ P = []
 P.append(f'''<section class="pag portada"><div class="foto"></div>
 <div class="tit"><div class="k">EL NATURAL × VITAL GRASS</div><h1>Proyección a 12 meses</h1>
 <p>Qué puede generar la marca en su primer año de crecimiento: contactos, clientes, suscriptores y ventas, en pesos y en dólares, en tres escenarios y con la fuente de cada dato.</p></div>
-<div class="pie"><img src="{S}el-natural_color.svg" style="height:30mm" alt="El Natural"><div class="by"><span style="text-align:right">Elaborado por<br><b style="color:var(--tx);font-size:10pt">Nexo Social Media</b><br>diciembre 2026</span><img src="{NX_CLARO}" alt="Nexo Social Media"></div></div></section>''')
+<div class="pie"><img src="{N}el-natural-apilado.png" style="height:30mm" alt="El Natural"><div class="by"><span style="text-align:right">Elaborado por<br><b style="color:var(--tx);font-size:10pt">Nexo Social Media</b><br>diciembre 2026</span><img src="{NX_CLARO}" alt="Nexo Social Media"></div></div></section>''')
 
 # 2 · EN NÚMEROS
 sc_rows = ''.join(f'<tr class="{"hl" if k=="Base" else ""}"><td><b>{k}</b></td><td class="r">{n(R[k]["T"]["cli"])}</td><td class="r">{n(R[k]["T"]["subs12"])}</td><td class="r">{ars(R[k]["T"]["fact"])}</td><td class="u">{usd(R[k]["T"]["fact"])}</td></tr>' for k in R)
@@ -314,7 +315,7 @@ P.append(pag('09', 'Fuentes', 'De dónde sale cada dato',
   <div><b style="color:var(--brote)">Datos de El Natural</b><p class="cap">Lista de precios, costos y capacidad de cultivo para pasar de ventas a margen.</p></div>
   <div><b style="color:var(--brote)">Dólar</b><p class="cap">Las cifras en dólares se recalculan con la cotización del día de cada revisión.</p></div></div>
  <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:6mm;border-top:.3mm solid var(--linea);padding-top:6mm">
-  <img src="{S}el-natural-horizontal_color.svg" style="height:13mm" alt="El Natural">
+  <img src="{N}el-natural-horizontal.png" style="height:13mm" alt="El Natural">
   <div style="display:flex;align-items:center;gap:5mm"><span class="cap" style="text-align:right"><b style="color:var(--tx);font-size:10pt">Nexo Social Media</b><br>Federico Aguirre · Dirección general<br>Micaela Liporacci · Social Media<br>Fabricio Benjamín Ortega · Producción integral</span><img src="{NX_CLARO}" style="height:24mm" alt="Nexo Social Media"></div></div>''', 'crudo', 10))
 
 html = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Proyección · El Natural × Vital Grass</title><style>{CSS}</style></head><body>' + '\n'.join(P) + '</body></html>'
