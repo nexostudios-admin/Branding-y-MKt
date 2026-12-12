@@ -1,0 +1,420 @@
+<title>Trivia Tercer Tiempo</title>
+<meta name="claude:search" content="Trivia en vivo para jugar durante un programa de streaming: cada jugador entra desde el celular, elige su personaje y responde preguntas de opción múltiple con tiempo. Tiene una pantalla grande para mostrar al aire con la pregunta, la cuenta regresiva, el reparto de respuestas y el ranking, y un panel de conducción para lanzar preguntas, revelar la respuesta y editar el banco. Estilo concurso de televisión, fondo negro y verde neón.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: un concurso de TV en vivo, de la mesa de Tercer Tiempo
+   IDEA el tablero de un game show: pregunta grande, cuatro botones de colores, reloj y marcador
+   PICTURE la pregunta en curso con sus cuatro opciones y la cuenta regresiva, enorme en la pantalla de aire
+   COLOUR negro #0a0b0a, verde neón #3ff02a de la marca, opciones rojo, azul, amarillo y verde
+   TYPE Anton para títulos y cifras + Inter para texto
+   LAYOUT laptop: barra de marca arriba y tablero a todo el ancho; celular: una columna con botones grandes */
+:root{color-scheme:dark;--bg:#0a0b0a;--panel:#131512;--panel2:#1a1d19;--line:#2a2e28;--ink:#f3f3ee;--soft:#b9bcb3;--mute:#8a8e85;--neon:#3ff02a;--amber:#ffb400;--red:#ff5a4f}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{min-height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1,h2,h3,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.005em;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;border-radius:12px;min-height:44px}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--neon);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+input,textarea,select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.top{display:flex;align-items:center;gap:16px;padding-block:14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.top img{height:44px;width:auto}
+.top h1{font-size:28px}
+.top h1 span{color:var(--neon)}
+.tabs{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.tabs a{color:var(--soft);text-decoration:none;padding:9px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:14px}
+.tabs a.on{background:var(--neon);color:#071006;border-color:var(--neon)}
+.msg{padding:28px 0;color:var(--soft)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);font-size:14px;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.btn{background:var(--neon);color:#071006;font-weight:800;padding:12px 20px}
+.btn.alt{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}
+.btn.warn{background:var(--amber)}
+/* tablero */
+.board{display:grid;gap:clamp(12px,2vw,22px);padding-block:clamp(16px,3vw,36px)}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.qnum{font-family:Anton,sans-serif;font-size:clamp(20px,2.6vw,32px);color:var(--neon)}
+.qtext{font-size:clamp(30px,4.6vw,64px);max-width:22ch}
+.ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.op{position:relative;display:flex;align-items:center;gap:14px;padding:clamp(14px,2vw,24px);border-radius:16px;background:var(--c);color:#0a0b0a;font-weight:800;font-size:clamp(18px,2.2vw,30px);text-align:left;overflow:hidden;min-height:clamp(64px,9vw,120px)}
+.op .l{font-family:Anton,sans-serif;font-weight:400;font-size:1.3em;width:1.4em;flex:none}
+.op .t{flex:1;position:relative;z-index:1}
+.op .n{position:relative;z-index:1;font-family:Anton,sans-serif;font-weight:400}
+.op .fill{position:absolute;inset:0 auto 0 0;background:rgba(0,0,0,.22)}
+.op.dim{opacity:.28}
+.op.ok{outline:5px solid #fff;outline-offset:3px;opacity:1}
+.op.pick{outline:5px solid #fff;outline-offset:3px}
+.clock{position:relative;width:clamp(70px,9vw,120px);aspect-ratio:1;flex:none}
+.clock svg{width:100%;height:100%;transform:rotate(-90deg)}
+.clock b{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(26px,3.4vw,46px)}
+.count{color:var(--soft);font-weight:600}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+/* ranking */
+.rank{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.row .pos{font-family:Anton,sans-serif;font-size:26px;color:var(--mute)}
+.row:first-child{border-color:var(--neon)}
+.row:first-child .pos{color:var(--neon)}
+.row .nm{font-weight:800;font-size:clamp(17px,2vw,24px);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row .nm small{font-weight:500;color:var(--soft);font-size:14px}
+.row .pt{font-family:Anton,sans-serif;font-size:clamp(22px,2.6vw,34px);white-space:nowrap}
+.bar{height:6px;border-radius:3px;background:var(--line);grid-column:2/4;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--neon)}
+.hero{display:grid;gap:16px;padding-block:clamp(24px,5vw,64px)}
+.hero h2{font-size:clamp(44px,8vw,120px)}
+.hero h2 em{font-style:normal;color:var(--neon)}
+.hero p{font-size:clamp(17px,1.8vw,22px);color:var(--soft);max-width:46ch;margin:0}
+/* jugador */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.pj{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:8px}
+.pj button{background:var(--panel2);border:2px solid var(--line);text-align:left;padding:10px 12px;display:flex;gap:10px;align-items:center;font-weight:700}
+.pj button[aria-pressed=true]{border-color:var(--neon);background:#183014}
+.badge{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:Anton,sans-serif;font-size:15px;color:#0a0b0a;flex:none}
+.stack{display:grid;gap:14px}
+label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+.me{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.result{font-size:clamp(36px,10vw,72px)}
+.result.good{color:var(--neon)}.result.bad{color:var(--red)}
+/* conducción */
+.host{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;padding-block:18px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl td,.tbl th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tbl th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+textarea{min-height:340px;font-family:ui-monospace,Menlo,monospace;font-size:14px;line-height:1.45}
+.help{color:var(--soft);font-size:14px;margin:0}
+.note{color:var(--amber);font-size:14px;margin:0}
+.qlist{display:grid;gap:6px;max-height:420px;overflow:auto;align-content:start}
+.qlist button{background:var(--panel2);border:1px solid var(--line);text-align:left;padding:8px 12px;font-size:14px;display:flex;gap:10px}
+.qlist button.cur{border-color:var(--neon)}
+.qlist button b{color:var(--neon);min-width:2em}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}
+/* pantalla limpia para el aire */
+body.air .top{display:none}
+body.air .wrap{max-width:none}
+body.air .board{min-height:100vh;align-content:center;padding-inline:3vw}
+@media(max-width:820px){.host{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ops{grid-template-columns:minmax(0,1fr)}.top h1{font-size:22px}.top img{height:34px}.tabs{margin-left:0}}
+@media(prefers-reduced-motion:no-preference){.op{transition:opacity .25s,transform .12s}.op:active{transform:scale(.98)}.bar i,.op .fill{transition:width .6s}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <img src="img/tt-logo.png" alt="Tercer Tiempo">
+    <h1>Trivia <span>en vivo</span></h1>
+    <nav class="tabs" id="tabs">
+      <a href="#" data-v="jugar">Jugar</a>
+      <a href="#pantalla" data-v="pantalla">Pantalla</a>
+      <a href="#conduccion" data-v="conduccion" id="tabHost" hidden>Conducción</a>
+    </nav>
+  </header>
+
+  <p class="msg" id="loading">Conectando con la partida…</p>
+
+  <!-- JUGADOR -->
+  <section id="vJugar" hidden>
+    <form id="join" class="stack" style="padding-block:20px" hidden>
+      <div class="hero" style="padding-block:8px">
+        <h2>¿Quién <em>jugás</em>?</h2>
+        <p>Elegí tu personaje y tu apodo. Las preguntas aparecen acá cuando la conducción las lanza.</p>
+      </div>
+      <div class="pj" id="pjList"></div>
+      <div><label for="apodo">Apodo en el marcador</label><input id="apodo" maxlength="20" autocomplete="nickname" placeholder="Por ejemplo, Taipon"></div>
+      <div><button class="btn" type="submit" id="joinBtn">Entrar a la partida</button></div>
+      <p class="note" id="joinErr" hidden></p>
+    </form>
+    <div id="play"></div>
+  </section>
+
+  <!-- PANTALLA -->
+  <section id="vPantalla" hidden><div id="screen"></div></section>
+
+  <!-- CONDUCCIÓN -->
+  <section id="vHost" hidden>
+    <div class="host">
+      <div class="stack">
+        <div class="card stack">
+          <div class="me"><h3 style="font-size:26px">Control de la partida</h3><span class="pill" id="hFase"></span></div>
+          <div class="ctrl" id="hCtrl"></div>
+          <div class="ctrl" style="align-items:center"><label for="tSeg" style="margin:0">Segundos por pregunta</label><input id="tSeg" type="number" min="5" max="120" value="20" style="width:6em"></div>
+          <p class="help">Abrí la pestaña Pantalla en la compu de vMix para el aire. Las respuestas correctas solo se ven acá.</p>
+        </div>
+        <div class="card" id="hPreview"></div>
+        <div class="card stack">
+          <h3 style="font-size:22px">Jugadores</h3>
+          <div class="scroll" id="hPlayers"></div>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="card stack">
+          <h3 style="font-size:22px">Preguntas</h3>
+          <div class="qlist" id="hQList"></div>
+        </div>
+        <details class="card">
+          <summary>Editar el banco de preguntas</summary>
+          <div class="stack" style="margin-top:10px">
+            <p class="help">Una pregunta por bloque, separadas por una línea en blanco. Primera línea: la pregunta. Debajo, de 2 a 4 opciones; marcá la correcta con un asterisco al principio.</p>
+            <textarea id="bank" spellcheck="false" aria-label="Banco de preguntas"></textarea>
+            <div class="ctrl"><button class="btn" id="saveBank" type="button">Guardar preguntas</button></div>
+            <p class="note" id="bankMsg" hidden></p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+{
+const PJ=[
+  {k:'thor',n:'Thor',c:'#5aa9ff',i:'T'},
+  {k:'hulk',n:'Hulk',c:'#3ff02a',i:'H'},
+  {k:'deadpool',n:'Deadpool',c:'#ff4b3e',i:'D'},
+  {k:'cap',n:'Capitán América',c:'#e8e8e8',i:'C'},
+  {k:'spidey',n:'Spider-Man',c:'#ff2d6f',i:'S'},
+  {k:'pantera',n:'Pantera Negra',c:'#b28bff',i:'P'},
+  {k:'otro',n:'Otro héroe',c:'#ffb400',i:'?'}
+];
+const L=['A','B','C','D'], OC=['#ff5a4f','#5aa9ff','#ffc93c','#3ff02a'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pjOf=k=>PJ.find(p=>p.k===k)||PJ[6];
+const badge=k=>{const p=pjOf(k);return `<span class="badge" style="background:${p.c}" aria-hidden="true">${p.i}</span>`};
+
+let timeoutDrawn=false,db=null,U=null,uid=null,admin=false;
+let E=null,JUG=[],BANCO=[],mine=null,pick='thor',shown={key:'',at:0},busy=false,ro=false;
+
+/* ---------- puntaje ---------- */
+function puntos(j){
+  let p=0,ac=0;
+  if(!E||j.juego!==E.juego)return{p,ac};
+  for(const [i,ok] of Object.entries(E.oks||{})){
+    const r=(j.resp||{})[i];
+    if(r&&r.o===ok){ac++;p+=100+Math.round(50*Math.max(0,1-(r.ms||0)/((r.t||20)*1000)))}
+  }
+  return{p,ac};
+}
+const enJuego=()=>E?JUG.filter(j=>j.juego===E.juego):[];
+const ranking=()=>enJuego().map(j=>({...j,...puntos(j)})).sort((a,b)=>b.p-a.p||b.ac-a.ac);
+
+/* ---------- reloj local ---------- */
+function qKey(){return E?`${E.juego}:${E.idx}:${E.fase}`:''}
+function restante(){
+  if(!E||E.fase!=='pregunta')return 0;
+  return Math.max(0,(E.t||20)-(Date.now()-shown.at)/1000);
+}
+function clockHTML(){
+  const t=E.t||20,r=restante(),f=r/t,C=2*Math.PI*44;
+  return `<div class="clock" aria-label="Tiempo restante"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#2a2e28" stroke-width="10"/><circle class="arc" cx="50" cy="50" r="44" fill="none" stroke="${r<5?'#ff5a4f':'#3ff02a'}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-f)}"/></svg><b class="secs">${Math.ceil(r)}</b></div>`;
+}
+const tick=setInterval(()=>{
+  if(!E||E.fase!=='pregunta')return;
+  const r=restante(),t=E.t||20,C=2*Math.PI*44;
+  document.querySelectorAll('.clock').forEach(c=>{c.querySelector('.secs').textContent=Math.ceil(r);const a=c.querySelector('.arc');a.setAttribute('stroke-dashoffset',C*(1-r/t));a.setAttribute('stroke',r<5?'#ff5a4f':'#3ff02a')});
+  if(r<=0&&view()==='jugar'&&!mine?.resp?.[E.idx]&&!timeoutDrawn){timeoutDrawn=true;renderPlay()}
+},250);
+
+/* ---------- vistas ---------- */
+function view(){const h=location.hash.slice(1);return h==='pantalla'||h==='aire'?'pantalla':h==='conduccion'?'conduccion':'jugar'}
+function route(){
+  const v=view();
+  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  $('vJugar').hidden=v!=='jugar';$('vPantalla').hidden=v!=='pantalla';$('vHost').hidden=v!=='conduccion';
+  document.body.classList.toggle('air',location.hash==='#aire');
+  render();
+}
+function render(){
+  if(!db)return;
+  const v=view();
+  if(v==='jugar')renderPlay();
+  else if(v==='pantalla')renderScreen();
+  else renderHost();
+}
+
+/* ---------- tablero compartido ---------- */
+function opsHTML({reveal=false,clickable=false,myPick=null}={}){
+  const js=enJuego(),cnt=[0,0,0,0];
+  js.forEach(j=>{const r=(j.resp||{})[E.idx];if(r)cnt[r.o]++});
+  const tot=Math.max(1,js.filter(j=>(j.resp||{})[E.idx]).length);
+  return `<div class="ops">${(E.ops||[]).map((o,i)=>{
+    const cls=reveal?(i===E.ok?'ok':'dim'):(myPick===i?'pick':'');
+    const fill=reveal?`<span class="fill" style="width:${cnt[i]/tot*100}%"></span>`:'';
+    const n=reveal?`<span class="n">${cnt[i]}</span>`:'';
+    const tag=clickable?'button type="button" data-o="'+i+'"':'div';
+    return `<${tag} class="op ${cls}" style="--c:${OC[i]}">${fill}<span class="l">${L[i]}</span><span class="t">${esc(o)}</span>${n}</${clickable?'button':'div'}>`;
+  }).join('')}</div>`;
+}
+function rankHTML(max=10){
+  const r=ranking().slice(0,max),top=Math.max(1,...r.map(x=>x.p));
+  if(!r.length)return `<p class="msg">Todavía no hay jugadores en esta partida.</p>`;
+  return `<div class="rank">${r.map((j,i)=>`<div class="row"><span class="pos">${i+1}</span><span class="nm">${badge(j.personaje)}${esc(j.apodo||'Jugador')}<small>${esc(pjOf(j.personaje).n)} · ${j.ac} ${j.ac===1?'acierto':'aciertos'}</small></span><span class="pt">${j.p}</span><span class="bar"><i style="width:${j.p/top*100}%"></i></span></div>`).join('')}</div>`;
+}
+function whoHTML(){
+  const js=enJuego();
+  return js.length?`<div class="who">${js.map(j=>`<span class="pill">${badge(j.personaje)}${esc(j.apodo||'Jugador')}</span>`).join('')}</div>`:`<p class="count">Nadie entró todavía.</p>`;
+}
+
+/* ---------- pantalla ---------- */
+function renderScreen(){
+  const el=$('screen');
+  if(!E){el.innerHTML=`<div class="board hero"><h2>Trivia <em>Tercer Tiempo</em></h2><p>La conducción todavía no abrió la partida.</p></div>`;return}
+  const n=enJuego().length,resp=enJuego().filter(j=>(j.resp||{})[E.idx]).length;
+  if(E.fase==='lobby'){el.innerHTML=`<div class="board"><div class="hero" style="padding:0"><h2>${esc(E.titulo||'Trivia')} <em>en vivo</em></h2><p>Entrá desde el celular, elegí tu personaje y prepará el dedo.</p></div><div class="qhead"><span class="qnum">${n} ${n===1?'jugador':'jugadores'} en la mesa</span></div>${whoHTML()}</div>`;return}
+  if(E.fase==='pregunta'||E.fase==='revelar'){
+    el.innerHTML=`<div class="board"><div class="qhead"><span class="qnum">Pregunta ${E.idx+1} de ${E.total}</span>${E.fase==='pregunta'?clockHTML():`<span class="pill">Respuesta correcta: ${L[E.ok]}</span>`}</div><h2 class="qtext">${esc(E.q)}</h2>${opsHTML({reveal:E.fase==='revelar'})}<p class="count">${resp} de ${n} respondieron</p></div>`;return}
+  el.innerHTML=`<div class="board"><div class="qhead"><h2 class="qtext">${E.fase==='podio'?'El Vengador de la noche':'Así va la tabla'}</h2><span class="qnum">${E.fase==='podio'?'Final':'Después de la '+(E.idx+1)}</span></div>${rankHTML(E.fase==='podio'?10:8)}</div>`;
+}
+
+/* ---------- jugador ---------- */
+function drawPJ(){
+  $('pjList').innerHTML=PJ.map(p=>`<button type="button" data-k="${p.k}" aria-pressed="${p.k===pick}">${badge(p.k)}${p.n}</button>`).join('');
+}
+function renderPlay(){
+  const joined=E&&mine&&mine.juego===E.juego;
+  $('join').hidden=!E||joined||ro;
+  const el=$('play');
+  if(!E){el.innerHTML=`<div class="hero"><h2>Trivia <em>en vivo</em></h2><p>Todavía no hay una partida abierta. Cuando la conducción la abra, vas a poder entrar desde acá.</p></div>`;return}
+  if(ro&&!joined){el.innerHTML=`<p class="msg">Con tu acceso podés mirar la partida pero no jugar. Pedile a producción que te comparta la página como Colaborador.</p>`;return}
+  if(!joined){el.innerHTML='';return}
+  const me=`<div class="me" style="padding-top:16px"><span class="pill">${badge(mine.personaje)}${esc(mine.apodo)}</span><span class="pill">${puntos(mine).p} puntos</span></div>`;
+  const r=(mine.resp||{})[E.idx];
+  if(E.fase==='lobby'){el.innerHTML=me+`<div class="hero"><h2>Estás <em>adentro</em></h2><p>Esperá la primera pregunta. No cierres esta página.</p></div>`;return}
+  if(E.fase==='pregunta'){
+    const out=restante()<=0;
+    el.innerHTML=me+`<div class="board"><div class="qhead"><span class="qnum">Pregunta ${E.idx+1} de ${E.total}</span>${clockHTML()}</div><h2 class="qtext" style="font-size:clamp(26px,6vw,44px)">${esc(E.q)}</h2>${r?opsHTML({myPick:r.o}):out?'':opsHTML({clickable:true})}<p class="count">${r?'Respuesta enviada. Esperá a que se revele.':out?'Se terminó el tiempo.':'Tocá tu respuesta.'}</p></div>`;return}
+  if(E.fase==='revelar'){
+    const ok=r&&r.o===E.ok;
+    el.innerHTML=me+`<div class="board"><p class="result big ${ok?'good':'bad'}">${!r?'Sin respuesta':ok?'¡Correcta!':'Incorrecta'}</p><h2 class="qtext" style="font-size:clamp(22px,5vw,36px)">${esc(E.q)}</h2>${opsHTML({reveal:true})}</div>`;return}
+  const pos=ranking().findIndex(j=>j.id===uid)+1;
+  el.innerHTML=me+`<div class="board"><p class="result big good">${pos?'Puesto '+pos:'Marcador'}</p>${rankHTML()}</div>`;
+}
+async function responder(o){
+  if(!mine||busy||restante()<=0||(mine.resp||{})[E.idx])return;
+  busy=true;
+  const next={...mine,resp:{...(mine.resp||{}),[E.idx]:{o,ms:Math.round(Date.now()-shown.at),t:E.t||20}}};
+  mine=next;renderPlay();
+  try{await db.doc('jugadores/'+uid).set({juego:next.juego,apodo:next.apodo,personaje:next.personaje,resp:next.resp})}
+  catch(e){mine={...mine,resp:{...mine.resp}};delete mine.resp[E.idx];alertErr('No se pudo enviar tu respuesta. Probá de nuevo.')}
+  busy=false;renderPlay();
+}
+function alertErr(t){const p=$('play');const n=document.createElement('p');n.className='note';n.textContent=t;p.prepend(n)}
+
+/* ---------- conducción ---------- */
+function parseBank(txt){
+  return txt.split(/\n\s*\n/).map(b=>b.split('\n').map(s=>s.trim()).filter(Boolean)).filter(b=>b.length>=3).map(b=>{
+    const ops=b.slice(1,5);let ok=ops.findIndex(o=>o.startsWith('*'));
+    return{q:b[0],ops:ops.map(o=>o.replace(/^\*\s*/,'')),ok:ok<0?0:ok};
+  });
+}
+const bankText=l=>l.map(p=>[p.q,...p.ops.map((o,i)=>(i===p.ok?'*':'')+o)].join('\n')).join('\n\n');
+const FASES={lobby:'Sala de espera',pregunta:'Pregunta abierta',revelar:'Respuesta revelada',ranking:'Mostrando tabla',podio:'Podio final'};
+function renderHost(){
+  if(!admin){$('vHost').innerHTML=`<p class="msg">La conducción es solo para quien edita la página.</p>`;return}
+  $('hFase').textContent=E?FASES[E.fase]:'Sin partida';
+  const has=BANCO.length,i=E?E.idx:-1,f=E?.fase;
+  const b=[];
+  b.push(`<button class="btn ${E?'alt':''}" data-a="nueva">${E?'Nueva partida':'Abrir partida'}</button>`);
+  if(E&&has){
+    if(f==='lobby')b.push(`<button class="btn" data-a="lanzar" data-i="0">Lanzar pregunta 1</button>`);
+    if(f==='pregunta')b.push(`<button class="btn warn" data-a="revelar">Revelar respuesta</button>`);
+    if(f==='revelar'||f==='ranking'){
+      if(f==='revelar')b.push(`<button class="btn alt" data-a="ranking">Mostrar tabla</button>`);
+      b.push(i+1<has?`<button class="btn" data-a="lanzar" data-i="${i+1}">Pregunta ${i+2}</button>`:`<button class="btn" data-a="podio">Podio final</button>`);
+    }
+    if(f==='podio')b.push(`<span class="pill">Partida terminada</span>`);
+  }
+  $('hCtrl').innerHTML=b.join('');
+  const P=BANCO[i];
+  $('hPreview').innerHTML=E&&P&&(f==='pregunta'||f==='revelar')?`<div class="stack"><span class="qnum">Pregunta ${i+1} de ${E.total}</span><h3 style="font-size:28px">${esc(P.q)}</h3>${P.ops.map((o,k)=>`<div class="pill" style="${k===P.ok?'border-color:#3ff02a;color:#3ff02a':''}">${L[k]} · ${esc(o)}${k===P.ok?' · correcta':''}</div>`).join('')}${f==='pregunta'?clockHTML():''}</div>`:`<p class="help">${E?'Lanzá una pregunta para verla acá con la respuesta correcta.':'Abrí una partida para que los jugadores puedan entrar.'}</p>`;
+  const js=ranking();
+  $('hPlayers').innerHTML=js.length?`<table class="tbl"><thead><tr><th>Jugador</th><th>Personaje</th><th>Puntos</th><th>Esta pregunta</th></tr></thead><tbody>${js.map(j=>{const r=(j.resp||{})[i];return `<tr><td>${esc(j.apodo)}</td><td>${esc(pjOf(j.personaje).n)}</td><td>${j.p}</td><td>${r?L[r.o]+' · '+(r.ms/1000).toFixed(1)+' s':'—'}</td></tr>`}).join('')}</tbody></table>`:`<p class="help">Cuando los jugadores entren desde la pestaña Jugar, aparecen acá.</p>`;
+  $('hQList').innerHTML=has?BANCO.map((p,k)=>`<button type="button" class="${k===i?'cur':''}" data-a="lanzar" data-i="${k}" ${E?'':'disabled'}><b>${k+1}</b><span>${esc(p.q)}</span></button>`).join(''):`<p class="help">El banco está vacío. Cargá preguntas en el editor de abajo.</p>`;
+}
+async function setE(obj){
+  if(busy)return;busy=true;
+  try{await db.doc('partida/estado').set(obj)}catch(e){$('hFase').textContent='No se pudo guardar: '+(e.code||'error')}
+  busy=false;
+}
+async function hostAction(a,idx){
+  const t=Math.min(120,Math.max(5,+$('tSeg').value||20));
+  if(a==='nueva'){
+    if(E&&E.fase!=='podio'&&!confirmBox())return;
+    await setE({juego:Date.now().toString(36),titulo:'Trivia Avengers',fase:'lobby',idx:-1,total:BANCO.length,t,oks:{},q:'',ops:[],ok:null});
+  }
+  if(a==='lanzar'){const P=BANCO[idx];if(!P)return;await setE({...E,fase:'pregunta',idx,total:BANCO.length,t,q:P.q,ops:P.ops,ok:null});}
+  if(a==='revelar'){const P=BANCO[E.idx];await setE({...E,fase:'revelar',ok:P.ok,oks:{...(E.oks||{}),[E.idx]:P.ok}});}
+  if(a==='ranking')await setE({...E,fase:'ranking'});
+  if(a==='podio')await setE({...E,fase:'podio'});
+}
+let armed=0;
+function confirmBox(){
+  if(Date.now()-armed<4000)return true;
+  armed=Date.now();$('hFase').textContent='Tocá de nuevo para reiniciar: se borran los puntos';return false;
+}
+
+/* ---------- eventos ---------- */
+document.addEventListener('click',e=>{
+  const k=e.target.closest('[data-k]');if(k){pick=k.dataset.k;drawPJ();if(!$('apodo').value&&pick!=='otro')$('apodo').placeholder=pjOf(pick).n;return}
+  const o=e.target.closest('[data-o]');if(o){responder(+o.dataset.o);return}
+  const a=e.target.closest('[data-a]');if(a&&admin){hostAction(a.dataset.a,+a.dataset.i);return}
+});
+$('join').addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!E||!uid)return;
+  const apodo=$('apodo').value.trim()||pjOf(pick).n;
+  $('joinBtn').disabled=true;
+  try{
+    const d={juego:E.juego,apodo,personaje:pick,resp:{}};
+    await db.doc('jugadores/'+uid).set(d);mine={id:uid,...d};
+    try{localStorage.setItem('tt-trivia',JSON.stringify({apodo,pick}))}catch(_){}
+  }catch(err){
+    $('joinErr').hidden=false;
+    $('joinErr').textContent=err.code==='invalid_argument'?'Tu acceso no permite jugar. Pedile a producción que te comparta la página como Colaborador.':'No se pudo entrar. Probá de nuevo.';
+    if(err.code==='invalid_argument')ro=true;
+  }
+  $('joinBtn').disabled=false;render();
+});
+$('saveBank').addEventListener('click',async()=>{
+  const l=parseBank($('bank').value),m=$('bankMsg');m.hidden=false;
+  if(!l.length){m.textContent='No encontré preguntas con el formato pedido.';return}
+  try{await db.doc('banco/preguntas').set({lista:l});m.textContent=`Guardadas ${l.length} preguntas.`}
+  catch(e){m.textContent='No se pudo guardar.'}
+});
+window.addEventListener('hashchange',route);
+
+/* ---------- arranque ---------- */
+(async()=>{
+  try{const s=JSON.parse(localStorage.getItem('tt-trivia')||'{}');if(s.pick)pick=s.pick;if(s.apodo)$('apodo').value=s.apodo}catch(_){}
+  drawPJ();
+  const timer=setTimeout(()=>{if(!db)$('loading').textContent='No se pudo conectar. Abrí la página desde claude.ai con tu cuenta.'},10000);
+  db=await window.claude?.use?.('db');U=await window.claude?.use?.('user');
+  if(!db){clearTimeout(timer);$('loading').textContent='Esta página necesita abrirse desde claude.ai con tu cuenta para jugar.';return}
+  uid=U?await U.id():null;admin=U?!!(await U.canEdit()):false;
+  const cw=U?await U.can('data.write'):null;if(cw===false||!uid)ro=true;
+  $('tabHost').hidden=!admin;
+  let first=true;
+  const ready=()=>{if(first){first=false;clearTimeout(timer);$('loading').hidden=true}route()};
+  db.doc('partida/estado').onSnapshot(s=>{
+    E=s.exists?s.data():null;
+    const k=qKey();if(k!==shown.key){shown={key:k,at:Date.now()};timeoutDrawn=false}
+    if(E&&E.fase==='pregunta'&&$('tSeg')&&document.activeElement!==$('tSeg'))$('tSeg').value=E.t||20;
+    ready();
+  },()=>{$('loading').textContent='Se perdió la conexión con la partida. Recargá la página.'});
+  db.collection('jugadores').onSnapshot(s=>{
+    JUG=s.docs.map(d=>({id:d.id,...d.data()}));
+    const m=JUG.find(j=>j.id===uid);if(m&&!busy)mine=m;
+    if(!first)render();
+  });
+  if(admin)db.doc('banco/preguntas').onSnapshot(s=>{
+    BANCO=s.exists?(s.data().lista||[]):[];
+    if(document.activeElement!==$('bank'))$('bank').value=bankText(BANCO);
+    if(!first)render();
+  });
+})();
+}
+</script>
