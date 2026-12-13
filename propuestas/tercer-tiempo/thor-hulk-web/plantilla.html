@@ -209,8 +209,8 @@ document.addEventListener('submit',async e=>{
     document.getElementById('app').innerHTML='';render()}
   catch(_){err.textContent='Usuario o contraseña incorrectos.';bt.disabled=false}
 });
-const L=['A','B','C','D'],EQC=['#ff3b30','#ffffff','#1f7bff','#ffb400'],EQN=['Equipo 1','Equipo 2','Equipo 3','Equipo 4'],VIEJOS=['Equipo Thor','Equipo Hulk','Equipo Rojo','Equipo Dorado'];
-const mig=g=>{if(g&&g.equipos)g.equipos=g.equipos.map((q,i)=>VIEJOS.includes(q.nombre)?{...q,nombre:EQN[i]}:q);return g};
+const L=['A','B','C','D'],EQC=['#ff3b30','#ffffff','#1f7bff','#ffb400'],EQN=['Doom','Vengadores','Equipo 3','Equipo 4'],VIEJOS=['Equipo Thor','Equipo Hulk','Equipo Rojo','Equipo Dorado','Equipo 1','Equipo 2'];
+const mig=g=>{if(g&&g.equipos)g.equipos=g.equipos.map((q,i)=>(VIEJOS.includes(q.nombre)&&!(i>1&&q.nombre===EQN[i]))?{...q,nombre:EQN[i]}:q);return g};
 const STAR='__STAR__';
 document.documentElement.style.setProperty('--star',STAR);
 const KEY='thhc-estado-v1';
@@ -298,7 +298,7 @@ function control(){
   const p=P(),ac=S.aciertos[S.idx]||[],f=S.fase;
   const FN={intro:'Intro animada',portada:'Portada',pregunta:'Pregunta en pantalla',revelar:'Respuesta revelada',castigo:'Hulk castiga',tabla:'Tabla',podio:'Podio'};
   return `<div class="ctrl">
-  <div class="ctop"><img src="img/thp-compacta.png" alt="Thor pregunta y Hulk castiga"><h1>Control del juego · <span class="fase">${FN[f]}</span> <span class="help">versión 13/12-c</span> ${estadoG()}</h1>
+  <div class="ctop"><img src="img/thp-compacta.png" alt="Thor pregunta y Hulk castiga"><h1>Control del juego · <span class="fase">${FN[f]}</span> <span class="help">versión 13/12-d</span> ${estadoG()}</h1>
    <div class="sp"><a class="btn alt" href="#aire" target="thhc-aire" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla horizontal</a><a class="btn alt" href="#vertical" target="thhc-vertical" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla vertical</a><button class="btn alt" data-x="salir">Cerrar sesión</button></div></div>
   <div class="grid">
    <div style="display:grid;gap:16px;align-content:start">
