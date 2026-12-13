@@ -77,6 +77,38 @@ input,textarea{font:inherit;font-size:16px;color:var(--ink);background:#0b0f16;b
 .fade{animation:fin .35s ease-out}
 @keyframes fin{from{opacity:0;transform:translateY(1cqw)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.burst.pop,.fade{animation:none}}
+/* ===== intro animada en loop ===== */
+.intro{position:absolute;inset:0;container-type:size;overflow:hidden;z-index:3}
+.intro *{position:absolute}
+.intro .w{font-family:Bungee,Impact,sans-serif;font-weight:400;line-height:.9;text-align:center;width:50cqw;opacity:0;-webkit-text-stroke:.5cqh #05070a;paint-order:stroke fill;text-shadow:0 1.2cqh 0 #05070a}
+.i-thor{left:0;top:22cqh;font-size:26cqh;color:#fff;animation:inL 9s infinite}
+.i-preg{left:0;top:50cqh;font-size:11cqh;color:#9fd0ff;animation:inL2 9s infinite}
+.i-hulk{right:0;top:22cqh;font-size:26cqh;color:#fff;animation:inR 9s infinite}
+.i-cast{right:0;top:50cqh;font-size:11cqh;color:var(--lima);animation:inR2 9s infinite}
+@keyframes inL{0%,2%{opacity:0;transform:translateX(-60cqw) skewX(-12deg)}6%{opacity:1;transform:translateX(2cqw) skewX(6deg)}8%,44%{opacity:1;transform:none}48%,100%{opacity:0;transform:scale(.6)}}
+@keyframes inL2{0%,8%{opacity:0;transform:translateY(8cqh)}12%,44%{opacity:1;transform:none}48%,100%{opacity:0}}
+@keyframes inR{0%,22%{opacity:0;transform:translateX(60cqw) skewX(12deg)}26%{opacity:1;transform:translateX(-2cqw) skewX(-6deg)}28%,44%{opacity:1;transform:none}48%,100%{opacity:0;transform:scale(.6)}}
+@keyframes inR2{0%,28%{opacity:0;transform:translateY(8cqh)}32%,44%{opacity:1;transform:none}48%,100%{opacity:0}}
+.i-flash{inset:0;background:#fff;opacity:0;animation:flash 9s infinite}
+@keyframes flash{0%,5.5%{opacity:0}6%{opacity:.85}8%,25.5%{opacity:0}26%{opacity:.85}28%,49.5%{opacity:0}50%{opacity:.7}53%,100%{opacity:0}}
+.i-bolt{left:50%;top:-5cqh;height:110cqh;width:auto;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 0 2cqh #b8ff3c);animation:bolt 9s infinite}
+@keyframes bolt{0%,5%{opacity:0}6%{opacity:1}9%{opacity:.2}11%{opacity:1}14%,25%{opacity:0}26%{opacity:1}30%,40%{opacity:.85}46%,100%{opacity:0}}
+.i-burst{left:50%;top:50%;width:70cqh;aspect-ratio:1;margin:-35cqh 0 0 -35cqh;background:#05070a;clip-path:var(--star);opacity:0;animation:ib 9s infinite}
+.i-burst::before{content:"";position:absolute;inset:6%;background:linear-gradient(160deg,#d4ff6b,#21b33a);clip-path:var(--star)}
+@keyframes ib{0%,48%{opacity:0;transform:scale(0) rotate(0)}53%{opacity:1;transform:scale(1.15) rotate(20deg)}56%,90%{opacity:1;transform:scale(1) rotate(30deg)}95%,100%{opacity:0;transform:scale(1.6) rotate(40deg)}}
+.i-logo{left:50%;top:50%;width:min(80cqw,150cqh);transform:translate(-50%,-50%) scale(0);opacity:0;animation:il 9s infinite}
+@keyframes il{0%,50%{opacity:0;transform:translate(-50%,-50%) scale(0) rotate(-8deg)}55%{opacity:1;transform:translate(-50%,-50%) scale(1.12) rotate(2deg)}58%,90%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}}
+.i-sub{left:0;right:0;bottom:9cqh;text-align:center;font:900 6cqh/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;opacity:0;animation:is 9s infinite}
+.i-sub b{color:var(--lima);display:block;font-family:Bungee,sans-serif;font-weight:400;font-size:9cqh;letter-spacing:.04em;margin-top:2cqh;animation:pulse .6s ease-in-out infinite alternate}
+@keyframes is{0%,60%{opacity:0;transform:translateY(5cqh)}64%,90%{opacity:1;transform:none}95%,100%{opacity:0}}
+@keyframes pulse{to{transform:scale(1.08)}}
+.intro.shake{animation:shake 9s infinite}
+@keyframes shake{0%,6%,9%,26%,29%,53%,56%,100%{transform:none}7%,27%,54%{transform:translate(-1cqw,.8cqh)}8%,28%,55%{transform:translate(1cqw,-.8cqh)}}
+.vintro{position:absolute;left:4.8%;right:4.7%;top:35.5%;height:19%;overflow:hidden;background:linear-gradient(115deg,#1f7bff 0%,#0a2a7a 47%,#3ff02a 47.2%,#3ff02a 47.6%,#08361a 47.8%,#21b33a 100%);border:.35cqw solid #c9b47a;border-radius:2.2cqw;box-shadow:0 0 0 .5cqw #03080a}
+.intro .i-sub b{position:static}
+.tiempo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);font-family:Bungee,sans-serif;font-weight:400;font-size:9cqw;color:#ff5a4f;-webkit-text-stroke:.3cqw #05070a;paint-order:stroke fill;text-shadow:0 .6cqw 0 #05070a;animation:pum .35s cubic-bezier(.2,1.6,.4,1) 6 alternate;z-index:4;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.intro *,.intro.shake{animation-duration:0s!important;animation-iteration-count:1!important;opacity:1}.intro .w,.i-flash,.i-bolt,.i-burst{display:none}.i-logo{transform:translate(-50%,-50%)}.tiempo{animation:none}}
+
 
 /* ===== vertical 9:16 sobre el arte ===== */
 .vstage{position:relative;height:100vh;width:min(100vw,calc(100vh*1170/2046));margin:0 auto;background:url(img/fondo-vertical.jpg) center/100% 100% no-repeat;container-type:inline-size}
@@ -180,7 +212,8 @@ const vista=()=>{const h=location.hash.slice(1);return h==='aire'||h==='vertical
 /* ---------- estado ---------- */
 function guardar(){S.v=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}try{bc&&bc.postMessage(S)}catch(_){}render()}
 function recibir(g){if(g&&g.v&&g.v!==S.v){S={...base(),...g};render()}}
-bc&&(bc.onmessage=e=>recibir(e.data));
+let lastHb=0;
+bc&&(bc.onmessage=e=>{if(e.data&&e.data.hb){lastHb=Date.now();return}recibir(e.data)});
 window.addEventListener('storage',e=>{if(e.key===KEY)try{recibir(JSON.parse(e.newValue))}catch(_){}});
 const eqs=()=>S.equipos.slice(0,S.n).map((q,i)=>({...q,i,color:EQC[i]}));
 const valor=k=>S.valores&&S.valores[k]!=null?S.valores[k]:(S.pb||1);
@@ -205,13 +238,14 @@ const A={
   tabla(){S.fase='tabla';S.inicio=null;guardar()},
   podio(){S.fase='podio';S.inicio=null;guardar()},
   portada(){S.fase='portada';S.inicio=null;guardar()},
+  intro(){S.fase='intro';S.inicio=null;guardar()},
   sig(){A.pregunta(S.fase==='portada'?S.idx:S.idx+1)},
   ant(){A.pregunta(S.idx-1)},
 };
 document.addEventListener('keydown',e=>{
   if(!DATA||e.target.matches('input,textarea'))return;
   const k=e.key.toLowerCase();
-  const m={arrowright:A.sig,arrowleft:A.ant,' ':A.reloj,r:A.revelar,h:A.hulk,t:A.tabla,p:A.podio,i:A.portada};
+  const m={arrowright:A.sig,arrowleft:A.ant,' ':A.reloj,r:A.revelar,h:A.hulk,t:A.tabla,p:A.podio,i:A.portada,l:A.intro};
   if(m[k]){e.preventDefault();m[k]()}
   if(['1','2','3','4'].includes(k)&&+k<=S.n)A.acierto(+k-1);
 });
@@ -224,10 +258,11 @@ function chips(){
 }
 function horizontal(){
   const p=P(),logo=`<img class="logo" src="img/thp-grande.png" alt="Thor pregunta y Hulk castiga">`;
+  if(S.fase==='intro')return introHTML();
   if(S.fase==='portada')return logo+`<div class="panel"><div class="center fade"><p class="huge">Thor pregunta<br><em>&amp; Hulk castiga</em></p><p class="sub">Trivia Marvel · ${DATA.length} preguntas · Tercer Tiempo</p><div class="tgrid" style="--n:${S.n}">${eqs().map(q=>`<div class="tcard" style="--c:${q.color}"><h3>${esc(q.nombre)}</h3><p>${esc(q.integrantes.join(' · ')||'—')}</p></div>`).join('')}</div></div></div>`;
   if(S.fase==='pregunta'||S.fase==='revelar'){
     const rv=S.fase==='revelar';
-    return logo+`<div class="panel fade" key="${S.idx}">${S.fase==='pregunta'?clock():''}<div class="qn"><b>Thor pregunta</b> · ${S.idx+1} de ${DATA.length}</div><div class="qt">${esc(p.q)}</div><div class="ops">${p.ops.map((o,i)=>`<div class="op ${rv?(i===p.ok?'ok':'dim'):''}"><span class="l">${L[i]})</span><span>${esc(o)}</span></div>`).join('')}</div></div>`+chips();
+    return logo+`<div class="panel fade" key="${S.idx}">${S.fase==='pregunta'?clock():''}${S.fase==='pregunta'&&S.inicio&&restante()<=0?'<div class="tiempo">¡Tiempo!</div>':''}<div class="qn"><b>Thor pregunta</b> · ${S.idx+1} de ${DATA.length}</div><div class="qt">${esc(p.q)}</div><div class="ops">${p.ops.map((o,i)=>`<div class="op ${rv?(i===p.ok?'ok':'dim'):''}"><span class="l">${L[i]})</span><span>${esc(o)}</span></div>`).join('')}</div></div>`+chips();
   }
   if(S.fase==='castigo'){const c=S.castigo||{};return logo+`<div class="panel"><div class="hulk"><div class="burst"><span>¡Hulk<br>castiga!</span></div><div><p class="hk">Hulk castiga a</p><p class="hname">${esc(c.nombre)}</p><p class="htxt">${esc(c.equipo&&S.n>1?c.equipo+' · ':'')}Castigo sorpresa, en vivo</p></div></div></div>`}
   const r=ranking(),top=Math.max(1,...r.map(x=>x.p));
@@ -237,6 +272,7 @@ function horizontal(){
 function vertical(){
   const p=P(),box=(c,h)=>`<div class="vstage"><div class="vbox ${c}">${h}</div></div>`;
   const vt=()=>`<div class="vteams">${eqs().map(q=>`<span style="--c:${q.color}">${esc(q.nombre)} ${pts(q.i)}</span>`).join('')}</div>`;
+  if(S.fase==='intro')return `<div class="vstage"><div class="vintro">${introHTML()}</div></div>`;
   if(S.fase==='portada')return box('',`<div class="vn">Thor pregunta &amp; Hulk castiga</div><div class="vq">Trivia Marvel · ${DATA.length} preguntas</div>${vt()}`);
   if(S.fase==='pregunta'||S.fase==='revelar'){const rv=S.fase==='revelar';return box('',`<div class="vn">Pregunta ${S.idx+1} / ${DATA.length}${S.fase==='pregunta'&&S.inicio?` <span class="vt secs">${Math.ceil(restante())}</span>`:''}</div><div class="vq">${esc(p.q)}</div><div class="vops">${p.ops.map((o,i)=>`<div class="vop ${rv?(i===p.ok?'ok':'dim'):''}">${L[i]}) ${esc(o)}</div>`).join('')}</div>`)}
   if(S.fase==='castigo'){const c=S.castigo||{};return box('',`<div class="vn" style="color:#b8ff3c">¡Hulk castiga!</div><div class="vq hname" style="font-size:6.4cqw;margin:1cqw 0 .6cqw">${esc(c.nombre)}</div><div class="vq htxt" style="font-size:3cqw;margin:0 0 auto">${esc(c.equipo&&S.n>1?c.equipo+' · ':'')}Castigo sorpresa, en vivo</div>`)}
@@ -247,7 +283,7 @@ function vertical(){
 /* ---------- control ---------- */
 function control(){
   const p=P(),ac=S.aciertos[S.idx]||[],f=S.fase;
-  const FN={portada:'Portada',pregunta:'Pregunta en pantalla',revelar:'Respuesta revelada',castigo:'Hulk castiga',tabla:'Tabla',podio:'Podio'};
+  const FN={intro:'Intro animada',portada:'Portada',pregunta:'Pregunta en pantalla',revelar:'Respuesta revelada',castigo:'Hulk castiga',tabla:'Tabla',podio:'Podio'};
   return `<div class="ctrl">
   <div class="ctop"><img src="img/thp-compacta.png" alt="Thor pregunta y Hulk castiga"><h1>Control del juego · <span class="fase">${FN[f]}</span></h1>
    <div class="sp"><a class="btn alt" href="#aire" target="thhc-aire" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla horizontal</a><a class="btn alt" href="#vertical" target="thhc-vertical" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla vertical</a><button class="btn alt" data-x="salir">Cerrar sesión</button></div></div>
@@ -268,8 +304,9 @@ function control(){
      <div><p class="help" style="margin-bottom:6px">¿Quién acertó esta pregunta? Tocá los equipos (o las teclas 1 a ${S.n}). Hulk sortea entre los integrantes de los que no acertaron.</p>
       <div class="adj" style="margin-bottom:8px"><span>Puntos de esta pregunta:</span>${[1,2,3,5,10].map(v=>`<button class="btn alt" data-val="${v}" aria-pressed="${valor(S.idx)===v}" style="min-height:34px;padding:2px 12px">${v}</button>`).join('')}<input id="valx" type="number" min="0" max="1000" value="${valor(S.idx)}" aria-label="Otro valor de puntos" style="width:5.5em;padding:5px 8px"></div>
       <div class="tm">${eqs().map(q=>`<button style="--c:${q.color}" data-ac="${q.i}" aria-pressed="${ac.includes(q.i)}"><span>${esc(q.nombre)}</span><span>${ac.includes(q.i)?'✓':''} ${pts(q.i)} pts</span></button>`).join('')}</div></div>
-     <div class="row"><button class="btn alt" data-x="portada">Portada</button><button class="btn alt" data-x="tabla">Tabla</button><button class="btn alt" data-x="podio">Podio final</button>
-      <span class="help">Atajos en cualquier ventana: <kbd>→</kbd> <kbd>←</kbd> preguntas · <kbd>Espacio</kbd> reloj · <kbd>R</kbd> revelar · <kbd>H</kbd> Hulk · <kbd>T</kbd> tabla · <kbd>P</kbd> podio · <kbd>I</kbd> portada</span></div>
+     <div class="row"><button class="btn alt" data-x="intro">▶ Intro animada</button><button class="btn alt" data-x="portada">Portada</button><button class="btn alt" data-x="tabla">Tabla</button><button class="btn alt" data-x="podio">Podio final</button>
+      <span class="help">Atajos en cualquier ventana: <kbd>→</kbd> <kbd>←</kbd> preguntas · <kbd>Espacio</kbd> reloj · <kbd>R</kbd> revelar · <kbd>H</kbd> Hulk · <kbd>T</kbd> tabla · <kbd>P</kbd> podio · <kbd>I</kbd> portada · <kbd>L</kbd> intro</span></div>
+     <div class="row"><label class="help" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="snd" ${sonidoOn()?'checked':''} style="width:auto"> Corneta al terminar el tiempo (suena en esta computadora)</label><button class="btn alt" data-x="probar">📯 Probar corneta</button></div>
     </div>
     <div class="card">
      <h2>Equipos</h2>
@@ -292,6 +329,7 @@ document.addEventListener('click',e=>{
     if(x==='guardarEq'){S.equipos=S.equipos.map((q,i)=>i<S.n&&document.getElementById('en'+i)?{nombre:document.getElementById('en'+i).value.trim()||EQN[i],integrantes:document.getElementById('em'+i).value.split(/[\n,]/).map(s=>s.trim()).filter(Boolean)}:q);S.seg=Math.min(120,Math.max(5,+document.getElementById('seg').value||20));guardar();return}
     if(x==='reset'){if(Date.now()-armed>4000){armed=Date.now();document.getElementById('msg').textContent='Tocá de nuevo para borrar todos los puntos.';return}S.aciertos={};S.valores={};S.extra=[0,0,0,0];S.idx=0;S.fase='portada';guardar();return}
     if(x==='salir'){try{localStorage.removeItem(LLAVE)}catch(_){}DATA=null;document.getElementById('app').innerHTML='';render();return}
+    if(x==='probar'){corneta();return}
     if(x==='pregunta'){A.pregunta(S.idx);return}
     A[x]&&A[x]();return}
   if(b.dataset.ver!=null){verOk=b.dataset.ver==='1'?S.idx:-1;render();return}
@@ -324,7 +362,40 @@ function tickCastigo(){
   document.querySelectorAll('.htxt').forEach(t=>t.classList.toggle('roll',rolling));
   document.querySelectorAll('.burst').forEach(b=>b.classList.toggle('pop',rolling));
 }
+function introHTML(){return `<div class="intro shake"><svg class="i-bolt" viewBox="0 0 40 200" aria-hidden="true"><polygon points="24,0 6,92 20,92 10,200 36,80 21,80 32,0" fill="#e9ffb0" stroke="#fff" stroke-width="2"/></svg>
+ <div class="w i-thor">Thor</div><div class="w i-preg">pregunta</div><div class="w i-hulk">Hulk</div><div class="w i-cast">castiga</div>
+ <div class="i-burst"></div><img class="i-logo" src="img/thp-grande.png" alt="Thor pregunta y Hulk castiga"><div class="i-flash"></div>
+ <div class="i-sub">Trivia Marvel · ${DATA.length} preguntas<b>¿Listos?</b></div></div>`}
+/* corneta sintetizada (sin archivos externos) */
+let AC=null;
+const sonidoOn=()=>{try{return localStorage.getItem('thhc-sonido')!=='0'}catch(_){return true}};
+function audio(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(_){}return AC}
+['pointerdown','keydown'].forEach(ev=>document.addEventListener(ev,()=>audio(),{capture:true}));
+function corneta(){
+  const ac=audio();if(!ac)return;const t0=ac.currentTime+.02;
+  const out=ac.createGain();out.gain.value=.5;
+  const ws=ac.createWaveShaper(),cv=new Float32Array(1024);for(let i=0;i<1024;i++){const x=i/512-1;cv[i]=Math.tanh(3*x)}ws.curve=cv;
+  const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=3200;lp.Q.value=2;
+  ws.connect(lp);lp.connect(out);out.connect(ac.destination);
+  [[0,.22],[.3,.22],[.6,1.3]].forEach(([d,len])=>{
+    const g=ac.createGain(),s=t0+d;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(.32,s+.03);g.gain.setValueAtTime(.32,s+len-.08);g.gain.linearRampToValueAtTime(0,s+len);g.connect(ws);
+    [415,420,523,830].forEach((f,k)=>{const o=ac.createOscillator();o.type='sawtooth';o.frequency.setValueAtTime(f*1.03,s);o.frequency.exponentialRampToValueAtTime(f,s+.12);
+      const og=ac.createGain();og.gain.value=[1,.8,.6,.35][k];o.connect(og);og.connect(g);o.start(s);o.stop(s+len+.05)});
+  });
+}
+let sonado=null;
+function chequearTiempo(){
+  if(!DATA||S.fase!=='pregunta'||!S.inicio||restante()>0)return;
+  if(sonado===S.inicio)return;sonado=S.inicio;
+  if(vista()!=='control'&&!document.querySelector('.tiempo'))render();
+  if(!sonidoOn())return;
+  const ctrl=vista()==='control',controlAbierto=Date.now()-lastHb<3000;
+  if(ctrl||(!controlAbierto&&AC&&AC.state==='running'))corneta();
+}
+setInterval(()=>{if(vista()==='control'&&bc)try{bc.postMessage({hb:1})}catch(_){}},1000);
+document.addEventListener('change',e=>{if(e.target.id==='snd'){try{localStorage.setItem('thhc-sonido',e.target.checked?'1':'0')}catch(_){}}});
 setInterval(()=>{
+  chequearTiempo();
   tickCastigo();
   if(DATA&&S.fase==='pregunta'&&S.inicio&&vista()!=='control'){
     const r=restante(),C=2*Math.PI*44;
@@ -337,6 +408,7 @@ window.addEventListener('hashchange',render);
 document.addEventListener('focusout',()=>setTimeout(()=>{if(vista()==='control'&&!(document.activeElement&&/^(en|em|seg)/.test(document.activeElement.id||'')))render()},0));
 (async()=>{let r=null;try{r=localStorage.getItem(LLAVE)}catch(_){}
   if(r){try{DATA=await abrir(b64(r))}catch(_){try{localStorage.removeItem(LLAVE)}catch(__){}}}
+  if(S.inicio&&restante()<=0)sonado=S.inicio;
   render()})();
 }
 </script>
