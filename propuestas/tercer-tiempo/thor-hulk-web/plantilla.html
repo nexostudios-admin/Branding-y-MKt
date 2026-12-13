@@ -129,13 +129,43 @@ kbd{font:700 12px/1 ui-monospace,monospace;background:#1b2230;border:1px solid #
 .adj{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .adj span{font-weight:800}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.login{max-width:380px;margin:8vh auto;padding:28px 24px;background:#0b0f16;border:1px solid rgba(255,255,255,.14);border-radius:16px;display:grid;gap:14px}
+.login img{width:100%;max-width:300px;margin:0 auto}
+.login h1{font-family:Bungee,sans-serif;font-weight:400;font-size:20px;margin:0;text-align:center}
+.login label{display:grid;gap:6px;font-weight:700;font-size:14px;color:var(--soft)}
+.login .help{min-height:1.4em;margin:0;text-align:center}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <script>
 {
-const DATA=JSON.parse(decodeURIComponent(escape(atob('__DATA__'))));
+const CIF='__CIFRADO__',LLAVE='thhc-llave';
+let DATA=null;
+const b64=u=>Uint8Array.from(atob(u),c=>c.charCodeAt(0));
+async function abrir(raw){
+  const all=b64(CIF),iv=all.slice(16,28),ct=all.slice(28);
+  const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv},k,ct);
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+async function derivar(usuario,clave){
+  const salt=b64(CIF).slice(0,16);
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(usuario.trim().toLowerCase()+':'+clave),'PBKDF2',false,['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt,iterations:200000},base,256));
+}
+function login(){return `<form class="login" id="login" autocomplete="on"><img src="img/thp-grande.png" alt="Thor pregunta y Hulk castiga"><h1>Ingreso del operador</h1>
+ <label>Usuario<input id="lu" name="username" autocomplete="username" required></label>
+ <label>Contraseña<input id="lp" name="password" type="password" autocomplete="current-password" required></label>
+ <button class="btn" type="submit">Entrar</button><p class="help" id="lerr" role="alert"></p></form>`}
+document.addEventListener('submit',async e=>{
+  if(e.target.id!=='login')return;e.preventDefault();
+  const err=document.getElementById('lerr'),bt=e.target.querySelector('button');bt.disabled=true;err.textContent='Verificando…';
+  try{const raw=await derivar(document.getElementById('lu').value,document.getElementById('lp').value);DATA=await abrir(raw);
+    try{localStorage.setItem(LLAVE,btoa(String.fromCharCode(...raw)))}catch(_){}
+    document.getElementById('app').innerHTML='';render()}
+  catch(_){err.textContent='Usuario o contraseña incorrectos.';bt.disabled=false}
+});
 const L=['A','B','C','D'],EQC=['#1f7bff','#3ff02a','#ff4b3e','#ffb400'],EQN=['Equipo Thor','Equipo Hulk','Equipo Rojo','Equipo Dorado'];
 const STAR='__STAR__';
 document.documentElement.style.setProperty('--star',STAR);
@@ -179,7 +209,7 @@ const A={
   ant(){A.pregunta(S.idx-1)},
 };
 document.addEventListener('keydown',e=>{
-  if(e.target.matches('input,textarea'))return;
+  if(!DATA||e.target.matches('input,textarea'))return;
   const k=e.key.toLowerCase();
   const m={arrowright:A.sig,arrowleft:A.ant,' ':A.reloj,r:A.revelar,h:A.hulk,t:A.tabla,p:A.podio,i:A.portada};
   if(m[k]){e.preventDefault();m[k]()}
@@ -220,7 +250,7 @@ function control(){
   const FN={portada:'Portada',pregunta:'Pregunta en pantalla',revelar:'Respuesta revelada',castigo:'Hulk castiga',tabla:'Tabla',podio:'Podio'};
   return `<div class="ctrl">
   <div class="ctop"><img src="img/thp-compacta.png" alt="Thor pregunta y Hulk castiga"><h1>Control del juego · <span class="fase">${FN[f]}</span></h1>
-   <div class="sp"><a class="btn alt" href="#aire" target="thhc-aire" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla horizontal</a><a class="btn alt" href="#vertical" target="thhc-vertical" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla vertical</a></div></div>
+   <div class="sp"><a class="btn alt" href="#aire" target="thhc-aire" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla horizontal</a><a class="btn alt" href="#vertical" target="thhc-vertical" style="text-decoration:none;display:inline-flex;align-items:center">Abrir pantalla vertical</a><button class="btn alt" data-x="salir">Cerrar sesión</button></div></div>
   <div class="grid">
    <div style="display:grid;gap:16px;align-content:start">
     <div class="card">
@@ -261,6 +291,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.x){const x=b.dataset.x;
     if(x==='guardarEq'){S.equipos=S.equipos.map((q,i)=>i<S.n&&document.getElementById('en'+i)?{nombre:document.getElementById('en'+i).value.trim()||EQN[i],integrantes:document.getElementById('em'+i).value.split(/[\n,]/).map(s=>s.trim()).filter(Boolean)}:q);S.seg=Math.min(120,Math.max(5,+document.getElementById('seg').value||20));guardar();return}
     if(x==='reset'){if(Date.now()-armed>4000){armed=Date.now();document.getElementById('msg').textContent='Tocá de nuevo para borrar todos los puntos.';return}S.aciertos={};S.valores={};S.extra=[0,0,0,0];S.idx=0;S.fase='portada';guardar();return}
+    if(x==='salir'){try{localStorage.removeItem(LLAVE)}catch(_){}DATA=null;document.getElementById('app').innerHTML='';render();return}
     if(x==='pregunta'){A.pregunta(S.idx);return}
     A[x]&&A[x]();return}
   if(b.dataset.ver!=null){verOk=b.dataset.ver==='1'?S.idx:-1;render();return}
@@ -275,6 +306,7 @@ document.addEventListener('click',e=>{
 let anim={n:0,end:0};
 function render(){
   const v=vista(),app=document.getElementById('app');
+  if(!DATA){if(!document.getElementById('login'))app.innerHTML=login();return}
   if(v==='control'){
     const fo=document.activeElement&&document.activeElement.id,val=fo&&document.activeElement.value;
     if(fo&&/^(en|em|seg)/.test(fo))return; // no pisar lo que se está escribiendo
@@ -284,7 +316,7 @@ function render(){
   tickCastigo();
 }
 function tickCastigo(){
-  if(S.fase!=='castigo'||!S.castigo)return;
+  if(!DATA||S.fase!=='castigo'||!S.castigo)return;
   const c=S.castigo;
   if(anim.n!==c.n){anim={n:c.n,end:(matchMedia('(prefers-reduced-motion: reduce)').matches||Date.now()-c.n>4000)?0:Date.now()+2000}}
   const rolling=Date.now()<anim.end,cands=c.cands&&c.cands.length?c.cands:[c.nombre];
@@ -294,7 +326,7 @@ function tickCastigo(){
 }
 setInterval(()=>{
   tickCastigo();
-  if(S.fase==='pregunta'&&S.inicio&&vista()!=='control'){
+  if(DATA&&S.fase==='pregunta'&&S.inicio&&vista()!=='control'){
     const r=restante(),C=2*Math.PI*44;
     document.querySelectorAll('.secs').forEach(x=>x.textContent=Math.ceil(r));
     document.querySelectorAll('.arc').forEach(a=>{a.setAttribute('stroke-dashoffset',C*(1-r/S.seg));a.setAttribute('stroke',r<5?'#ff5a4f':'#3ff02a')});
@@ -303,7 +335,9 @@ setInterval(()=>{
 document.addEventListener('change',e=>{if(e.target.id==='valx'){const v=Math.max(0,Math.min(1000,Math.round(+e.target.value||0)));S.valores={...S.valores,[S.idx]:v};setTimeout(guardar,0)}});
 window.addEventListener('hashchange',render);
 document.addEventListener('focusout',()=>setTimeout(()=>{if(vista()==='control'&&!(document.activeElement&&/^(en|em|seg)/.test(document.activeElement.id||'')))render()},0));
-render();
+(async()=>{let r=null;try{r=localStorage.getItem(LLAVE)}catch(_){}
+  if(r){try{DATA=await abrir(b64(r))}catch(_){try{localStorage.removeItem(LLAVE)}catch(__){}}}
+  render()})();
 }
 </script>
 </body>
