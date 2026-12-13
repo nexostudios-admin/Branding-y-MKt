@@ -417,6 +417,18 @@ setInterval(()=>{
 },85);
 document.addEventListener('change',e=>{if(e.target.id==='valx'){const v=Math.max(0,Math.min(1000,Math.round(+e.target.value||0)));S.valores={...S.valores,[S.idx]:v};setTimeout(guardar,0)}});
 window.addEventListener('hashchange',render);
+/* autoguardado de equipos mientras se escribe */
+let tAuto=null;
+document.addEventListener('input',e=>{
+  const id=e.target.id||'';const m=id.match(/^(en|em)(\d)$/);
+  if(!m&&id!=='seg')return;
+  if(m){const i=+m[2];const q={...S.equipos[i]};
+    if(m[1]==='en')q.nombre=e.target.value.trim()||EQN[i];
+    else q.integrantes=e.target.value.split(/[\n,]/).map(x=>x.trim()).filter(Boolean);
+    S.equipos=S.equipos.map((x,k)=>k===i?q:x)}
+  else S.seg=Math.min(120,Math.max(5,+e.target.value||20));
+  clearTimeout(tAuto);tAuto=setTimeout(()=>{guardar();const g=document.getElementById('msg');if(g)g.textContent='✓ Equipos guardados.'},350);
+});
 document.addEventListener('focusout',()=>setTimeout(()=>{if(vista()==='control'&&!(document.activeElement&&/^(en|em|seg)/.test(document.activeElement.id||'')))render()},0));
 (async()=>{let r=null;try{r=localStorage.getItem(LLAVE)}catch(_){}
   if(r){try{DATA=await abrir(b64(r))}catch(_){try{localStorage.removeItem(LLAVE)}catch(__){}}}
