@@ -1,0 +1,458 @@
+<title>Crearte · Gráfica en vivo</title>
+<meta name="claude:search" content="Panel de gráfica para transmisión en vivo con zócalos, títulos y mosca animados para vMix. Se eligen y editan los textos en un panel lateral, con teclas o Stream Deck, y una ventana de salida muestra las capas sobre fondo transparente o verde. Estilo de pincelada verde agua con una A multicolor, en 1920 por 1080. Similar a un generador de lower thirds o graphics de broadcast.">
+<style>
+/*{{FUENTES}}*/
+/* Gráfica 16:9 (1920×1080) de Crearte para vMix: zócalos y títulos animados, y mosca.
+   Modos por link: sin nada (control: vista previa + panel), #salida (lo que captura vMix), #mosca (solo la mosca).
+   Branding: la "A" de pincelada, el trazo verde agua y la Saira Semi Condensed de las placas de Instagram. */
+:root {
+  --menta: #b5efce;
+  --menta-osc: #1d5a40;
+  --tinta: #050505;
+  --magenta: #e4135c;
+  --naranja: #ff7a00;
+  --cian: #18c8e0;
+  --violeta: #4b2bb8;
+  --pincelada: linear-gradient(90deg, var(--cian), var(--violeta) 32%, var(--magenta) 66%, var(--naranja));
+  --chroma: #00b140;
+  --fuente: "Saira Semi Condensed", "Arial Narrow", sans-serif;
+  --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fondo: transparent;
+  --ui-bg: #101214; --ui-bg2: #1a1d20; --ui-linea: #2a2f33; --ui-texto: #eef2ef; --ui-gris: #98a29d;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--fondo); color: var(--tinta); font-family: var(--fuente); overflow: hidden; }
+body.bg-negro { --fondo: #000; }
+body.bg-verde { --fondo: var(--chroma); }
+body.bg-transparente { --fondo: transparent; }
+body.modo-control { --fondo: var(--ui-bg); }
+
+/* ---------- Escenario ---------- */
+#marco { position: absolute; inset: 0; overflow: hidden; }
+#escenario { width: 1920px; height: 1080px; position: absolute; left: 50%; top: 50%; transform-origin: center; overflow: hidden; }
+#previa { position: absolute; inset: 0; }
+body.modo-control #escenario { box-shadow: 0 0 0 2px var(--ui-linea); }
+body.modo-control #previa.p-estudio { background: radial-gradient(ellipse at 30% 35%, #6b5a4c, #2a2320 55%, #120f0e); }
+body.modo-control #previa.p-claro { background: linear-gradient(160deg, #e9e4dc, #b9b2a8); }
+body.modo-control #previa.p-verde { background: var(--chroma); }
+
+/* ---------- Trazo de pincel (SVG que se estira con el texto) ---------- */
+.trazo { position: absolute; z-index: 0; }
+.trazo svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+/* ---------- Zócalo ---------- */
+.zocalo { position: absolute; left: 92px; bottom: 92px; display: flex; align-items: center; min-height: 160px; padding: 30px 78px 36px 140px; box-sizing: border-box; visibility: hidden; }
+.zocalo .trazo { left: 52px; right: 0; top: 0; bottom: 0; }
+.zocalo .a { position: absolute; z-index: 2; left: 0; top: 50%; height: 170px; margin-top: -88px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.25)); }
+.zocalo .txt { position: relative; z-index: 1; }
+.zocalo .linea { font-weight: 400; font-size: 62px; line-height: 1.05; white-space: nowrap; letter-spacing: -.005em; }
+.zocalo .linea .usr { font-weight: 400; }
+.zocalo .rol { font-weight: 700; font-size: 25px; line-height: 1; letter-spacing: .16em; text-transform: uppercase; color: var(--menta-osc); margin-top: 6px; white-space: nowrap; }
+.zocalo .rol:empty { display: none; }
+
+/* ---------- Título (volanta + frase) ---------- */
+.titulo { position: absolute; left: 92px; bottom: 290px; max-width: 1500px; visibility: hidden; }
+.titulo .vol { position: relative; display: inline-block; margin-left: 34px; padding: 6px 26px 7px; font-weight: 700; font-size: 28px; letter-spacing: .2em; text-transform: uppercase; color: #fff; border-radius: 4px; background: var(--pincelada); transform: rotate(-1.5deg); box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.titulo .vol:empty { display: none; }
+.titulo .cuerpo { position: relative; margin-top: -10px; padding: 36px 84px 40px 60px; }
+.titulo .cuerpo .trazo { inset: 0; }
+.titulo .frase { position: relative; z-index: 1; font-weight: 700; font-size: 78px; line-height: 1.02; text-transform: uppercase; letter-spacing: -.005em; text-wrap: balance; }
+.titulo .frase em { font-style: normal; color: var(--magenta); }
+
+/* ---------- Mosca ---------- */
+.mosca { position: absolute; right: 64px; top: 40px; display: flex; flex-direction: column; align-items: flex-end; gap: 0; }
+.mosca .logo { width: 250px; filter: drop-shadow(0 4px 14px rgba(0,0,0,.55)); }
+.vivo { display: flex; align-items: center; gap: 10px; margin-right: 14px; padding: 4px 16px 5px 12px; border-radius: 999px; background: rgba(0,0,0,.62); color: #fff; font-weight: 700; font-size: 22px; letter-spacing: .2em; box-shadow: 0 0 0 1.5px rgba(255,255,255,.18); }
+.vivo i { width: 13px; height: 13px; border-radius: 50%; background: #ff2d3d; box-shadow: 0 0 10px #ff2d3d; animation: late 1.6s ease-in-out infinite; }
+@keyframes late { 50% { opacity: .35; } }
+
+/* ---------- Animaciones ---------- */
+/* Entra: la A cae girando, el trazo se pinta de izquierda a derecha y las letras aparecen una tras otra.
+   Sale: las letras se van, el trazo se borra hacia la derecha y la A se achica. */
+.entra, .sale { visibility: visible; }
+.entra .a { animation: aEntra .62s cubic-bezier(.3,1.5,.5,1) both; }
+.entra .trazo { animation: pinta .62s cubic-bezier(.7,0,.25,1) .18s both; }
+.entra .ch { display: inline-block; white-space: pre; animation: letra .42s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(.46s + var(--i) * 13ms); }
+.entra .rol { animation: rolEntra .4s cubic-bezier(.2,.8,.2,1) .62s both; }
+.entra .vol { animation: volEntra .5s cubic-bezier(.3,1.4,.5,1) both; }
+.titulo.entra .trazo { animation-delay: .12s; }
+.titulo.entra .ch { animation-delay: calc(.4s + var(--i) * 11ms); }
+.sale .txt, .sale .frase { animation: chau .26s ease-in both; }
+.sale .trazo { animation: borra .46s cubic-bezier(.6,0,.3,1) .1s both; }
+.sale .a { animation: aSale .38s ease-in .32s both; }
+.sale .vol { animation: volSale .3s ease-in .3s both; }
+.mosca.entra .logo { animation: aEntra .7s cubic-bezier(.3,1.4,.5,1) both; }
+.mosca.entra .vivo { animation: vivoEntra .45s cubic-bezier(.3,1.4,.5,1) .45s both; }
+.mosca.sale { animation: chau .4s ease-in both; }
+.mosca.fuera { visibility: hidden; }
+.mosca .vivo.fuera { display: none; }
+
+@keyframes aEntra { 0% { opacity: 0; transform: translateY(40px) rotate(-28deg) scale(.25); } 55% { opacity: 1; } 100% { opacity: 1; transform: none; } }
+@keyframes aSale { to { opacity: 0; transform: translateY(24px) rotate(-22deg) scale(.3); } }
+@keyframes pinta { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% 0 -20% 0); } }
+@keyframes borra { from { clip-path: inset(-20% 0 -20% 0); } to { clip-path: inset(-20% 0 -20% 100%); } }
+@keyframes letra { from { opacity: 0; transform: translateY(.45em) scale(.9); filter: blur(5px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes rolEntra { from { opacity: 0; transform: translateX(-24px); letter-spacing: .4em; } to { opacity: 1; transform: none; } }
+@keyframes chau { to { opacity: 0; transform: translateX(26px); } }
+@keyframes volEntra { 0% { opacity: 0; transform: translateY(18px) rotate(-8deg) scale(.6); } 100% { opacity: 1; transform: rotate(-1.5deg); } }
+@keyframes vivoEntra { from { opacity: 0; transform: translateY(-10px) scale(.7); } to { opacity: 1; transform: none; } }
+@keyframes volSale { to { opacity: 0; transform: translateY(-14px) rotate(-6deg); } }
+@media (prefers-reduced-motion: reduce) { .entra *, .sale * { animation-duration: .01s !important; animation-delay: 0s !important; } }
+
+/* ---------- Panel ---------- */
+body:not(.modo-control) #panel { display: none !important; }
+body.modo-control #marco { right: 440px; }
+#panel { position: fixed; top: 0; right: 0; bottom: 0; width: 440px; box-sizing: border-box; background: var(--ui-bg); color: var(--ui-texto); font-family: var(--ui); border-left: 1px solid var(--ui-linea); overflow-y: auto; padding: calc(14px + env(safe-area-inset-top, 0px)) 18px calc(24px + env(safe-area-inset-bottom, 0px)); font-size: 14px; }
+@media (max-width: 900px) { body.modo-control #marco { right: 0; bottom: 55%; } #panel { top: 45%; width: 100%; border-left: 0; border-top: 1px solid var(--ui-linea); } }
+#panel h3 { display: flex; align-items: center; gap: 10px; font-family: var(--fuente); font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: .04em; margin: 0; }
+#panel h3 img { height: 34px; }
+#panel h4 { font-family: var(--fuente); font-weight: 700; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--menta); margin: 20px 0 8px; }
+.nota { color: var(--ui-gris); font-size: 12.5px; line-height: 1.45; margin: 6px 0 0; }
+.botones { display: flex; flex-wrap: wrap; gap: 6px; }
+#panel button { font: 600 13px var(--ui); color: var(--ui-texto); background: var(--ui-bg2); border: 1px solid var(--ui-linea); border-radius: 8px; padding: 8px 11px; cursor: pointer; }
+#panel button:hover { border-color: var(--menta); }
+#panel button:focus-visible, #panel input:focus, #panel textarea:focus { outline: 2px solid var(--menta); outline-offset: 1px; }
+#panel button.activo { background: var(--menta); border-color: var(--menta); color: var(--tinta); }
+#panel button kbd { font-family: var(--fuente); font-weight: 700; opacity: .65; margin-left: 4px; }
+#panel input, #panel textarea { width: 100%; box-sizing: border-box; background: #15181a; border: 1px solid var(--ui-linea); border-radius: 8px; color: var(--ui-texto); font: inherit; padding: 7px 9px; }
+#panel label { display: block; font-size: 12px; color: var(--ui-gris); margin: 6px 0 3px; }
+.item { border: 1px solid var(--ui-linea); border-radius: 10px; padding: 8px 10px 10px; margin-bottom: 8px; }
+.item .fila { display: flex; gap: 6px; align-items: center; justify-content: space-between; }
+.item .fila b { font-family: var(--fuente); font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: .06em; }
+#panel button.mini { padding: 4px 8px; font-size: 12px; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.teclas { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; color: var(--ui-gris); font-size: 13px; }
+.teclas kbd { font-family: var(--fuente); font-weight: 700; color: var(--ui-texto); background: var(--ui-bg2); border: 1px solid var(--ui-linea); border-radius: 5px; padding: 1px 7px; text-align: center; }
+.estado { color: var(--menta); font-size: 12px; min-height: 1em; margin-top: 6px; }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Trazo verde agua de las placas, redibujado en vector para que se estire con cualquier nombre -->
+    <symbol id="pincel" viewBox="0 0 1000 150" preserveAspectRatio="none">
+      <path fill-rule="evenodd" d="M44 26C190 14 420 9 640 13C760 15 860 18 930 25C962 28 970 46 955 55C986 62 998 84 988 102C978 120 950 127 900 130C760 139 560 141 360 141C230 141 120 141 70 138C34 136 14 128 10 110C6 92 18 80 34 74C10 66 6 50 16 40C22 32 30 28 44 26Z
+        M560 21C700 22 830 25 935 31L935 33.5C830 28 700 25 560 23.5Z
+        M700 28C800 29.5 880 32 948 36L948 38C880 34.5 800 32 700 30.5Z
+        M430 125C620 126 800 129 952 133L952 135.5C800 132 620 129 430 128Z
+        M160 136.5C360 135 540 135 700 136L700 138.3C540 138 360 138 160 139.5Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="marco">
+  <div id="escenario">
+    <div id="previa"></div>
+
+    <div class="titulo" id="titulo" aria-live="polite">
+      <div class="vol" id="t-vol"></div>
+      <div class="cuerpo">
+        <div class="trazo"><svg viewBox="0 0 1000 150" preserveAspectRatio="none" fill="var(--menta)"><use href="#pincel"/></svg></div>
+        <div class="frase" id="t-frase"></div>
+      </div>
+    </div>
+
+    <div class="zocalo" id="zocalo" aria-live="polite">
+      <div class="trazo"><svg viewBox="0 0 1000 150" preserveAspectRatio="none" fill="var(--menta)"><use href="#pincel"/></svg></div>
+      <img class="a" src="{{IMG:a.png}}" alt="">
+      <div class="txt"><div class="linea" id="z-linea"></div><div class="rol" id="z-rol"></div></div>
+    </div>
+
+    <div class="mosca" id="mosca">
+      <img class="logo" src="{{IMG:logo-blanco.png}}" alt="Crearte">
+      <div class="vivo" id="vivo"><i></i>EN VIVO</div>
+    </div>
+  </div>
+</div>
+
+<aside id="panel" aria-label="Panel de gráfica">
+  <h3><img src="{{IMG:a.png}}" alt="">Crearte · Gráfica</h3>
+  <p class="nota">Esta es la ventana de control. La que captura vMix es el mismo link terminado en <b>#salida</b>; las dos se sincronizan solas en la misma compu.</p>
+
+  <h4>Siempre al aire</h4>
+  <div class="botones">
+    <button type="button" id="b-mosca">Mosca <kbd>M</kbd></button>
+    <button type="button" id="b-vivo">En vivo <kbd>V</kbd></button>
+    <button type="button" id="b-limpiar">Sacar zócalo y título <kbd>L</kbd></button>
+  </div>
+
+  <h4>Zócalos</h4>
+  <div class="botones" id="b-zocalos"></div>
+  <h4>Títulos</h4>
+  <div class="botones" id="b-titulos"></div>
+
+  <h4>Fondo de la salida</h4>
+  <div class="botones" id="b-fondo">
+    <button type="button" data-bg="transparente">Transparente</button>
+    <button type="button" data-bg="verde">Verde chroma</button>
+    <button type="button" data-bg="negro">Negro</button>
+  </div>
+  <p class="nota">Transparente: para cargar el link como Web Browser input en vMix. Verde: Desktop Capture de la ventana de salida con Chroma Key.</p>
+  <h4>Fondo de la vista previa (solo acá)</h4>
+  <div class="botones" id="b-previa">
+    <button type="button" data-previa="estudio">Estudio</button>
+    <button type="button" data-previa="claro">Claro</button>
+    <button type="button" data-previa="verde">Verde</button>
+  </div>
+
+  <h4>Textos de los zócalos</h4>
+  <p class="nota">Sale como en las placas: <b>Nombre - @usuario</b>. El rol va abajo, más chico; si queda vacío no sale.</p>
+  <div id="p-zocalos"></div>
+  <button type="button" id="b-mas-zocalo">Agregar zócalo</button>
+
+  <h4>Textos de los títulos</h4>
+  <p class="nota">Lo que va entre asteriscos sale en magenta: <b>Música *en vivo*</b>.</p>
+  <div id="p-titulos"></div>
+  <button type="button" id="b-mas-titulo">Agregar título</button>
+
+  <h4>Teclado y Stream Deck</h4>
+  <div class="teclas">
+    <kbd>1–9</kbd><span>Zócalo de esa persona (otra vez lo saca)</span>
+    <kbd>Q W E R T Y U I O</kbd><span>Título 1 a 9 (otra vez lo saca)</span>
+    <kbd>0</kbd><span>Saca el zócalo</span>
+    <kbd>P</kbd><span>Saca el título</span>
+    <kbd>L</kbd><span>Saca zócalo y título</span>
+    <kbd>M</kbd><span>Mosca</span>
+    <kbd>V</kbd><span>Cartel "En vivo" de la mosca</span>
+    <kbd>B</kbd><span>Fondo de la salida</span>
+    <kbd>F</kbd><span>Pantalla completa</span>
+  </div>
+
+  <h4>Copiar o cargar los textos</h4>
+  <div class="botones"><button type="button" id="b-copiar">Copiar textos</button><button type="button" id="b-pegar">Cargar textos pegados</button><button type="button" id="b-reset">Volver a los textos de fábrica</button></div>
+  <label for="i-json">Textos</label><textarea id="i-json" rows="3" spellcheck="false"></textarea>
+  <div class="estado" id="estado" role="status"></div>
+</aside>
+
+<script>
+(function () {
+  "use strict";
+  var TECLAS_T = "qwertyuio";
+  var CLAVE = "crearte-grafica-v1";
+  var SALIDA_MS = 720;
+
+  var FABRICA = {
+    zocalos: [
+      { nom: "Damián Pagano", usr: "@damianpagano", rol: "Conducción" },
+      { nom: "Rober Chiussi", usr: "@robertooscarchiussi", rol: "Co-conducción" },
+      { nom: "Nombre del invitado", usr: "@usuario", rol: "Artista invitado" },
+      { nom: "Nombre de la banda", usr: "@usuario", rol: "Música en vivo" },
+      { nom: "CREARTE", usr: "@crearte_san_martin", rol: "" }
+    ],
+    titulos: [
+      { vol: "En vivo", tit: "Esto es *Crearte*" },
+      { vol: "La obra", tit: "Lo que hace *nuestro invitado*" },
+      { vol: "Música en vivo", tit: "Desde el *live set* de Nexo" },
+      { vol: "Agenda cultural", tit: "Lo que pasa esta semana en *San Martín*" },
+      { vol: "Sumate", tit: "Mostrá tu talento en *crearte.ar*" },
+      { vol: "Crearte", tit: "Todos los lunes, *18 h*" }
+    ]
+  };
+
+  var S = { textos: JSON.parse(JSON.stringify(FABRICA)), mosca: true, vivo: true, zocalo: -1, titulo: -1, fondo: "transparente", previa: "estudio" };
+  try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.zocalos)) S = Object.assign(S, g); } catch (e) {}
+  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
+
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
+  /* Parte el texto en letras para la animación; *así* queda resaltado. Las palabras no se cortan. */
+  function letras(t, resaltar) {
+    var i = 0, partes = String(t == null ? "" : t).split(/(\*[^*]+\*)/);
+    return partes.map(function (p) {
+      var em = resaltar && /^\*[^*]+\*$/.test(p); if (em) p = p.slice(1, -1); else p = p.replace(/\*/g, "");
+      var html = p.split(/(\s+)/).map(function (w) {
+        if (!w) return "";
+        if (/^\s+$/.test(w)) { i++; return " "; }
+        return '<span style="display:inline-block;white-space:nowrap">' + Array.from(w).map(function (c) { return '<span class="ch" style="--i:' + (i++) + '">' + esc(c) + "</span>"; }).join("") + "</span>";
+      }).join("");
+      return em ? "<em>" + html + "</em>" : html;
+    }).join("");
+  }
+  function lineaZocalo(z) { return (z.nom || "") + (z.usr ? " - " + z.usr : ""); }
+
+  /* ---------- Modo ---------- */
+  var modo = "control";
+  function leerModo() {
+    modo = location.hash === "#salida" ? "salida" : location.hash === "#mosca" ? "mosca" : location.hash === "#png" ? "png" : "control";
+    document.body.className = "modo-" + modo;
+    escalar(); render(true);
+  }
+  window.addEventListener("hashchange", leerModo);
+  function escalar() {
+    var m = $("marco"), k = Math.min(m.clientWidth / 1920, m.clientHeight / 1080);
+    $("escenario").style.transform = "translate(-50%, -50%) scale(" + k + ")";
+  }
+  window.addEventListener("resize", escalar);
+
+  /* ---------- Capas animadas: si cambia lo que va al aire, primero sale y después entra ---------- */
+  function Capa(el, llenar) { this.el = el; this.llenar = llenar; this.al = null; this.t = null; }
+  Capa.prototype.poner = function (dato, clave) {
+    var c = this;
+    if (clave === c.al) return;
+    clearTimeout(c.t);
+    var entrar = function () {
+      c.al = clave;
+      c.el.classList.remove("sale", "entra");
+      if (dato == null) return;
+      c.llenar(dato); void c.el.offsetWidth; c.el.classList.add("entra");
+    };
+    if (c.al != null && c.el.classList.contains("entra")) {
+      c.el.classList.remove("entra"); void c.el.offsetWidth; c.el.classList.add("sale");
+      c.al = "saliendo";
+      c.t = setTimeout(entrar, SALIDA_MS);
+    } else entrar();
+  };
+  var zoc = new Capa($("zocalo"), function (z) { $("z-linea").innerHTML = letras(lineaZocalo(z), false); $("z-rol").textContent = z.rol || ""; });
+  var tit = new Capa($("titulo"), function (t) { $("t-vol").textContent = t.vol || ""; $("t-frase").innerHTML = letras(t.tit, true); });
+
+  var moscaAl = null;
+  function ponerMosca(si) {
+    if (si === moscaAl) return;
+    var m = $("mosca"); moscaAl = si;
+    m.classList.remove("entra", "sale", "fuera"); void m.offsetWidth;
+    m.classList.add(si ? "entra" : (m.dataset.vista ? "sale" : "fuera")); m.dataset.vista = "1";
+  }
+
+  /* ---------- Render ---------- */
+  function render(forzar) {
+    var b = document.body;
+    if (modo === "salida" || modo === "mosca") { b.classList.remove("bg-negro", "bg-verde", "bg-transparente"); b.classList.add("bg-" + S.fondo); }
+    var soloMosca = modo === "mosca";
+    if (forzar) { zoc.al = tit.al = moscaAl = undefined; }
+    ponerMosca(soloMosca || S.mosca);
+    $("vivo").classList.toggle("fuera", !S.vivo);
+
+    var z = soloMosca ? null : S.textos.zocalos[S.zocalo];
+    zoc.poner(z || null, z ? JSON.stringify(z) : null);
+    var t = soloMosca ? null : S.textos.titulos[S.titulo];
+    tit.poner(t || null, t ? JSON.stringify(t) : null);
+
+    $("previa").className = modo === "control" ? "p-" + S.previa : "";
+    if (modo !== "control") return;
+    $("b-mosca").classList.toggle("activo", S.mosca);
+    $("b-vivo").classList.toggle("activo", S.vivo);
+    $("b-zocalos").innerHTML = S.textos.zocalos.map(function (x, i) {
+      return '<button type="button" data-z="' + i + '" class="' + (S.zocalo === i ? "activo" : "") + '">' + esc(x.nom || "Sin nombre") + (i < 9 ? " <kbd>" + (i + 1) + "</kbd>" : "") + "</button>";
+    }).join("");
+    $("b-titulos").innerHTML = S.textos.titulos.map(function (x, i) {
+      return '<button type="button" data-t="' + i + '" class="' + (S.titulo === i ? "activo" : "") + '">' + esc((x.tit || "Sin título").replace(/\*/g, "")) + (i < 9 ? " <kbd>" + TECLAS_T[i].toUpperCase() + "</kbd>" : "") + "</button>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#b-fondo button"), function (x) { x.classList.toggle("activo", x.dataset.bg === S.fondo); });
+    Array.prototype.forEach.call(document.querySelectorAll("#b-previa button"), function (x) { x.classList.toggle("activo", x.dataset.previa === S.previa); });
+  }
+
+  function armarTextos() {
+    $("p-zocalos").innerHTML = S.textos.zocalos.map(function (x, i) {
+      return '<div class="item"><div class="fila"><b>Zócalo ' + (i + 1) + '</b><button type="button" class="mini" data-borrar-z="' + i + '">Quitar</button></div>' +
+        '<div class="dos"><div><label for="zn-' + i + '">Nombre</label><input id="zn-' + i + '" type="text" autocomplete="off" value="' + esc(x.nom) + '"></div>' +
+        '<div><label for="zu-' + i + '">@usuario</label><input id="zu-' + i + '" type="text" autocomplete="off" value="' + esc(x.usr) + '"></div></div>' +
+        '<label for="zr-' + i + '">Rol (opcional)</label><input id="zr-' + i + '" type="text" autocomplete="off" value="' + esc(x.rol) + '"></div>';
+    }).join("");
+    $("p-titulos").innerHTML = S.textos.titulos.map(function (x, i) {
+      return '<div class="item"><div class="fila"><b>Título ' + (i + 1) + '</b><button type="button" class="mini" data-borrar-t="' + i + '">Quitar</button></div>' +
+        '<label for="tv-' + i + '">Volanta (arriba, chica)</label><input id="tv-' + i + '" type="text" autocomplete="off" value="' + esc(x.vol) + '">' +
+        '<label for="tt-' + i + '">Frase</label><input id="tt-' + i + '" type="text" autocomplete="off" value="' + esc(x.tit) + '"></div>';
+    }).join("");
+  }
+
+  /* ---------- Acciones ---------- */
+  function zocalo(i) { S.zocalo = (S.zocalo === i || i >= S.textos.zocalos.length) ? -1 : i; guardar(); render(); }
+  function titulo(i) { S.titulo = (S.titulo === i || i >= S.textos.titulos.length) ? -1 : i; guardar(); render(); }
+  function aviso(t) { $("estado").textContent = t; clearTimeout(aviso.t); aviso.t = setTimeout(function () { $("estado").textContent = ""; }, 4000); }
+
+  document.addEventListener("keydown", function (ev) {
+    if (modo === "png") return;
+    var tag = (ev.target && ev.target.tagName) || "";
+    if (/INPUT|TEXTAREA|SELECT/.test(tag)) { if (ev.key === "Escape") ev.target.blur(); return; }
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    var k = ev.key.toLowerCase();
+    if (k >= "1" && k <= "9") zocalo(Number(k) - 1);
+    else if (TECLAS_T.indexOf(k) >= 0) titulo(TECLAS_T.indexOf(k));
+    else if (k === "0") { S.zocalo = -1; guardar(); render(); }
+    else if (k === "p") { S.titulo = -1; guardar(); render(); }
+    else if (k === "l" || k === "escape") { S.zocalo = -1; S.titulo = -1; guardar(); render(); }
+    else if (k === "m") { S.mosca = !S.mosca; guardar(); render(); }
+    else if (k === "v") { S.vivo = !S.vivo; guardar(); render(); }
+    else if (k === "b") { var F = ["transparente", "verde", "negro"]; S.fondo = F[(F.indexOf(S.fondo) + 1) % 3]; guardar(); render(); }
+    else if (k === "f") {
+      if (!document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {});
+      else if (document.exitFullscreen) document.exitFullscreen().catch(function () {});
+    }
+  });
+
+  $("panel").addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    if (b.dataset.z) zocalo(Number(b.dataset.z));
+    else if (b.dataset.t) titulo(Number(b.dataset.t));
+    else if (b.dataset.bg) { S.fondo = b.dataset.bg; guardar(); render(); }
+    else if (b.dataset.previa) { S.previa = b.dataset.previa; guardar(); render(); }
+    else if (b.id === "b-mosca") { S.mosca = !S.mosca; guardar(); render(); }
+    else if (b.id === "b-vivo") { S.vivo = !S.vivo; guardar(); render(); }
+    else if (b.id === "b-limpiar") { S.zocalo = -1; S.titulo = -1; guardar(); render(); }
+    else if (b.dataset.borrarZ) { S.textos.zocalos.splice(Number(b.dataset.borrarZ), 1); S.zocalo = -1; guardar(); armarTextos(); render(); }
+    else if (b.dataset.borrarT) { S.textos.titulos.splice(Number(b.dataset.borrarT), 1); S.titulo = -1; guardar(); armarTextos(); render(); }
+    else if (b.id === "b-mas-zocalo") { S.textos.zocalos.push({ nom: "Nombre", usr: "@usuario", rol: "" }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-mas-titulo") { S.textos.titulos.push({ vol: "Volanta", tit: "Frase *resaltada*" }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-copiar") {
+      var txt = JSON.stringify(S.textos); $("i-json").value = txt;
+      try { navigator.clipboard.writeText(txt).then(function () { aviso("Textos copiados."); }, function () { $("i-json").select(); aviso("Seleccioné los textos: copialos con Ctrl+C."); }); }
+      catch (e) { $("i-json").select(); aviso("Seleccioné los textos: copialos con Ctrl+C."); }
+    }
+    else if (b.id === "b-pegar") {
+      try { var d = JSON.parse($("i-json").value); if (!Array.isArray(d.zocalos) || !Array.isArray(d.titulos)) throw 0; S.textos = d; S.zocalo = -1; S.titulo = -1; guardar(); armarTextos(); render(); aviso("Textos cargados."); }
+      catch (e) { aviso("No se pudo leer: pegá el texto completo que copiaste con Copiar textos."); }
+    }
+    else if (b.id === "b-reset") {
+      if (b.dataset.seguro !== "1") { b.dataset.seguro = "1"; b.textContent = "Tocá de nuevo para confirmar"; setTimeout(function () { b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica"; }, 3000); return; }
+      b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica";
+      S.textos = JSON.parse(JSON.stringify(FABRICA)); S.zocalo = -1; S.titulo = -1; guardar(); armarTextos(); render(); aviso("Textos de fábrica cargados.");
+    }
+  });
+  /* Mientras se escribe se actualizan los botones; lo que está al aire cambia cuando se termina de editar el campo */
+  $("panel").addEventListener("input", function (ev) {
+    var id = ev.target.id, v = ev.target.value, m;
+    if ((m = /^zn-(\d+)$/.exec(id))) S.textos.zocalos[+m[1]].nom = v;
+    else if ((m = /^zu-(\d+)$/.exec(id))) S.textos.zocalos[+m[1]].usr = v;
+    else if ((m = /^zr-(\d+)$/.exec(id))) S.textos.zocalos[+m[1]].rol = v;
+    else if ((m = /^tv-(\d+)$/.exec(id))) S.textos.titulos[+m[1]].vol = v;
+    else if ((m = /^tt-(\d+)$/.exec(id))) S.textos.titulos[+m[1]].tit = v;
+    else return;
+    guardar(); clearTimeout(render.t); render.t = setTimeout(render, 500);
+  });
+
+  window.addEventListener("storage", function (ev) {
+    if (ev.key !== CLAVE || !ev.newValue) return;
+    try {
+      S = Object.assign(S, JSON.parse(ev.newValue));
+      var a = document.activeElement;
+      if (!(a && $("panel").contains(a) && /INPUT|TEXTAREA/.test(a.tagName))) armarTextos();
+      render();
+    } catch (e) {}
+  });
+
+  /* Para exportar PNG y video desde exportar.js: muestra una capa y congela la animación en el instante t (segundos) */
+  window.__cuadro = function (o) {
+    var el = o.tipo === "zocalo" ? $("zocalo") : o.tipo === "titulo" ? $("titulo") : $("mosca");
+    if (o.preparar) {
+      document.body.className = "modo-png bg-transparente";
+      ["zocalo", "titulo", "mosca"].forEach(function (k) { $(k).classList.remove("entra", "sale"); $(k).classList.add("fuera"); });
+      $("mosca").classList.remove("fuera");
+      $("mosca").style.visibility = o.tipo === "mosca" ? "" : "hidden";
+      if (o.tipo === "zocalo") zoc.llenar(S.textos.zocalos[o.i]);
+      if (o.tipo === "titulo") tit.llenar(S.textos.titulos[o.i]);
+      $("vivo").classList.toggle("fuera", o.vivo === false);
+    }
+    el.classList.remove("fuera", "entra", "sale"); void el.offsetWidth;
+    el.classList.add(o.fase);
+    document.getAnimations().forEach(function (a) {
+      if (a.animationName === "late") return;
+      a.pause(); a.currentTime = o.t * 1000;
+    });
+  };
+  window.__textos = function () { return S.textos; };
+
+  armarTextos();
+  leerModo();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { render(true); });
+})();
+</script>

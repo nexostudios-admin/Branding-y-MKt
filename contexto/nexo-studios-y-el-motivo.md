@@ -8,6 +8,7 @@ Resumen de referencia armado a partir de los PDFs y piezas gráficas entregadas 
 > - Pequeños Grandes Sabios, piloto 2: grabado, sin público ni transmisión en vivo. Conduce Julián Barreiro, mesa de 2 nenas y 2 nenes, fecha a confirmar (`pilotos/pgs/`).
 > - El Motivo: sale los **miércoles** por Somos Como Somos (horario a confirmar). Piloto grabado el mar 6/10, 19–20 h (el piloto y el programa duran **1 hora**), sale por Somos Como Somos. Paula conectada en vivo desde Bogotá como co-conductora: no hay invitado desde Bogotá, ella hace parte de las preguntas (5 bloques: apertura, El motivo, caja de herramientas, El motivo de la calle y cierre; sin bloque Bogotá ni preguntas de la gente). Invitado: Fede Aguirre. La caja de herramientas es una página online: pública con la caja de cada invitado, y con modos `#control` y `#salida` para la transmisión (`caja-de-herramientas/`). El cierre suma "¿Qué le dirías a tu yo del pasado y a tu yo del futuro?" después de "¿Cuál es tu motivo?".
 > - Exitosa Yo y Sex and the Baires: pilotos esta semana (datos pendientes).
+> - Crearte: sale los lunes a las 18 h, 1 hora en vivo. Conduce Damián Pagano, co-conduce Rober Chiussi. Programa del lun 14/12 con invitado, obra en pantalla, música en vivo y agenda cultural (`pilotos/crearte/`). Gráfica animada en `grafica/crearte/`.
 > - Las escaletas de piloto van en `pilotos/`, en formato para celular.
 
 ## Nexo Studios
@@ -32,7 +33,7 @@ Resumen de referencia armado a partir de los PDFs y piezas gráficas entregadas 
 | Tercer Tiempo | Streaming, mesa de seis, 2 h | Mié y dom 20–22 h | Amigos/fútbol · bebidas, gastronomía, deportivas, automotriz, tecnología, telefonía |
 | **El Motivo** | Magazine urbano en streaming, 1 h (las carpetas dicen 2 h) | **Mar 18–20 h (ARG)** | Gente que armó algo desde cero (AR/CO/ES) · **viajes, remesas y fintech, telecom, educación, marcas regionales** |
 | Pequeños Grandes Sabios | Streaming IRL kids, 45–60 min | A definir | Familias · alimentos, librería, edtech, retail familiar, RSE |
-| Crearte | Programa (formato y duración a confirmar) | **Lun 18 h** | Talentos de General San Martín · plataforma cultural gratuita (IG @crearte_san_martin, crearte.ar). Gráfica en `grafica/crearte/` |
+| Crearte | Streaming en vivo, 1 h · conduce Damián Pagano, co-conduce Rober Chiussi | **Lun 18–19 h** | Talentos de General San Martín · plataforma cultural gratuita (IG @crearte_san_martin, crearte.ar). Gráfica en `grafica/crearte/` |
 
 ### Sponsoreo (tres niveles, todos "a convenir")
 
