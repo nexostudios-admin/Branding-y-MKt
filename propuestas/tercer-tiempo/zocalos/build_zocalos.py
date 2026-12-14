@@ -7,7 +7,7 @@ b = lambda p: base64.b64encode(pathlib.Path(p).read_bytes()).decode()
 IMG = AQUI / 'img'
 FONTS = f"""@font-face{{font-family:Anton;src:url(data:font/ttf;base64,{b(F/'Anton.ttf')})}}
 @font-face{{font-family:Bungee;src:url(data:font/ttf;base64,{b(F/'Bungee.ttf')})}}"""
-LOGO_TT = b(IMG / 'tt-logo-metal.jpg')
+LOGO_TT = b(IMG / 'tt-logo-limpio.png')
 
 PIN = '<svg class="mini" viewBox="0 0 24 32"><path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0zm0 16.5a4.6 4.6 0 1 1 0-9.2 4.6 4.6 0 0 1 0 9.2z" fill="#3ff02a"/></svg>'
 IG = '<svg class="mini" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="#3ff02a" stroke-width="2.4"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="#3ff02a" stroke-width="2.4"/><circle cx="17.6" cy="6.4" r="1.5" fill="#3ff02a"/></svg>'
@@ -25,7 +25,7 @@ ZOCALOS = [
          a=f'{IG}@birrasleon', b_='Venta de bebidas · Flores, CABA', sangria=True),
     dict(id='Sorteo_Avengers', tab='¡SORTEO EN EL VIVO!', panel=PANEL_AV, strip='#1f7bff,#21b33a', sep=None,
          izq=TICKET, a='Sorteamos <em>2 entradas</em> para Avengers: Doomsday',
-         b_='En cines desde el <span>miércoles 16/12</span> · Quedate en el vivo', sangria=False),
+         b_='Comentá en el chat del vivo y participá · En cines desde el <span>16/12</span>', sangria=False),
     dict(id='Despedida_Domingo', tab='¡GRACIAS POR ACOMPAÑARNOS!', panel=PANEL_OSCURO, strip='#b8ff3c,#21b33a', sep=None,
          izq=CAL, a='Los esperamos <em>el domingo que viene</em>',
          b_='<span>Domingo 20/12 · 21 h</span> · Especial de Navidad · YouTube', sangria=False),
@@ -36,11 +36,11 @@ def html(z):
     return f"""<!doctype html><meta charset="utf-8"><style>{FONTS}
 html,body{{margin:0;background:transparent}}
 .f{{position:relative;width:1920px;height:1080px;overflow:hidden}}
-.z{{position:absolute;left:84px;bottom:78px;display:flex;align-items:stretch;animation:salir .6s cubic-bezier(.6,0,.9,.4) 8.8s both}}
+.z{{position:absolute;left:84px;bottom:78px;width:1630px;display:flex;align-items:stretch;animation:salir .6s cubic-bezier(.6,0,.9,.4) 8.8s both}}
 .sh{{position:absolute;inset:0;box-shadow:0 10px 30px rgba(0,0,0,.55);animation:aparece .5s .2s both}}
 .tab{{position:absolute;left:22px;top:-34px;height:34px;padding:0 18px;display:flex;align-items:center;background:#3ff02a;color:#06140a;font:400 19px/1 Bungee;letter-spacing:.06em;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);animation:tab .4s cubic-bezier(.2,1.4,.4,1) .7s both}}
 .strip{{position:relative;width:12px;background:linear-gradient({z['strip']});transform-origin:bottom;animation:strip .35s cubic-bezier(.3,0,.2,1) 0s both}}
-.p{{position:relative;display:flex;align-items:center;gap:30px;height:150px;padding:0 44px 0 26px;overflow:hidden;background:{z['panel']};animation:abre .65s cubic-bezier(.7,0,.2,1) .15s both}}
+.p{{position:relative;flex:1;display:flex;align-items:center;gap:30px;height:150px;padding:0 44px 0 26px;overflow:hidden;background:{z['panel']};animation:abre .65s cubic-bezier(.7,0,.2,1) .15s both}}
 .p::before{{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.06) 1.5px,transparent 2px) 0 0/14px 14px}}
 .p::after{{content:"";position:absolute;top:0;bottom:0;left:0;width:220px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16),transparent);transform:translateX(-260px) skewX(-18deg);animation:brillo 3.5s linear 1.6s 2 both}}
 .p>*{{position:relative}}
@@ -50,14 +50,14 @@ html,body{{margin:0;background:transparent}}
 .plate img{{height:114px}}
 .sep{{width:3px;height:92px;border-radius:2px;transform-origin:center;animation:sep .4s ease-out .75s both}}
 .t{{display:flex;flex-direction:column;gap:8px;color:#fff}}
-.t .a{{font:400 {52 if z['sangria'] else 56}px/1 Anton;text-transform:{'none' if z['sangria'] else 'uppercase'};display:flex;align-items:center;gap:14px;animation:entra .5s cubic-bezier(.2,.8,.2,1) .7s both}}
+.t .a{{font:400 {62 if z['sangria'] else 56}px/1 Anton;text-transform:{'none' if z['sangria'] else 'uppercase'};display:flex;align-items:center;gap:14px;animation:entra .5s cubic-bezier(.2,.8,.2,1) .7s both}}
 .t .a em{{font-style:normal;color:#b8ff3c}}
 .mini{{height:40px;flex:none}}
-.t .b{{font:400 30px/1 Anton;letter-spacing:.06em;color:#d6d6d6;text-transform:uppercase;{'padding-left:54px;' if z['sangria'] else ''}animation:entra .5s cubic-bezier(.2,.8,.2,1) .85s both}}
+.t .b{{font:400 {36 if z['sangria'] else 30}px/1 Anton;letter-spacing:.06em;color:#d6d6d6;text-transform:uppercase;{'padding-left:54px;' if z['sangria'] else ''}animation:entra .5s cubic-bezier(.2,.8,.2,1) .85s both}}
 .t .b span{{color:{'#ffd23f' if z['id']=='Sorteo_Avengers' else '#3ff02a'}}}
-.tt{{position:relative;width:242px;overflow:hidden;background:#05070a;border-left:2px solid rgba(63,240,42,.45);animation:tt .55s cubic-bezier(.7,0,.2,1) .35s both}}
-.tt img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 46%;animation:logo .6s cubic-bezier(.2,1.3,.4,1) .38s both, respira 3s ease-in-out 1.5s infinite alternate}}
-.tt::after{{content:"";position:absolute;inset:0;box-shadow:inset 0 0 18px 6px rgba(0,0,0,.75);pointer-events:none}}
+.tt{{position:relative;width:250px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 50% 45%,rgba(63,240,42,.18),transparent 70%),#0b0f0c;border-left:2px solid rgba(63,240,42,.45);animation:tt .55s cubic-bezier(.7,0,.2,1) .35s both}}
+.tt img{{position:relative;height:124px;width:auto;animation:logo .6s cubic-bezier(.2,1.3,.4,1) .38s both, respira 3s ease-in-out 1.5s infinite alternate}}
+
 @keyframes strip{{from{{transform:scaleY(0)}}to{{transform:none}}}}
 @keyframes abre{{from{{clip-path:inset(0 100% 0 0)}}to{{clip-path:inset(0 0 0 0)}}}}
 @keyframes aparece{{from{{opacity:0}}to{{opacity:1}}}}
@@ -66,13 +66,13 @@ html,body{{margin:0;background:transparent}}
 @keyframes sep{{from{{transform:scaleY(0)}}to{{transform:none}}}}
 @keyframes entra{{from{{transform:translateX(-50px);opacity:0}}to{{transform:none;opacity:1}}}}
 @keyframes tt{{from{{clip-path:inset(0 0 0 100%)}}to{{clip-path:inset(0 0 0 0)}}}}
-@keyframes logo{{from{{transform:scale(1.7);opacity:0;filter:brightness(3)}}to{{transform:scale(1.02);opacity:1;filter:none}}}}
-@keyframes respira{{from{{transform:scale(1.02)}}to{{transform:scale(1.08);filter:brightness(1.15)}}}}
+@keyframes logo{{from{{transform:scale(1.7);opacity:0;filter:brightness(3)}}to{{transform:none;opacity:1;filter:none}}}}
+@keyframes respira{{from{{transform:none}}to{{transform:scale(1.05);filter:brightness(1.15)}}}}
 @keyframes brillo{{0%{{transform:translateX(-260px) skewX(-18deg)}}35%,100%{{transform:translateX(1700px) skewX(-18deg)}}}}
 @keyframes salir{{to{{transform:translateX(-115%);opacity:0}}}}
 </style><div class="f"><div class="z"><div class="sh"></div><div class="tab">{z['tab']}</div><div class="strip"></div>
 <div class="p">{z['izq']}{sep}<div class="t"><div class="a">{z['a']}</div><div class="b">{z['b_']}</div></div></div>
-<div class="tt"><img src="data:image/jpeg;base64,{LOGO_TT}" alt="Tercer Tiempo"></div></div></div>
+<div class="tt"><img src="data:image/png;base64,{LOGO_TT}" alt="Tercer Tiempo"></div></div></div>
 <script>window.setT=t=>document.getAnimations().forEach(a=>{{a.pause();a.currentTime=t*1000}});</script>"""
 
 for z in ZOCALOS:
