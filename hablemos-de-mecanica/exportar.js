@@ -21,6 +21,7 @@ const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().repla
   for (let i = 0; i < T.ctas.length; i++) await toma(`cartel-${i + 1}-${slug(T.ctas[i].tag || T.ctas[i].tit).slice(0, 30)}.png`, { capa: { t: 'c', i } });
   // Vista previa: todo junto sobre el fondo de taller
   await toma('_vista-previa.png', { mosca: true, vivo: true, rot: true, capa: { t: 'c', i: 0 }, previa: 'taller' });
+  fs.renameSync(path.join(salida, '_vista-previa.png'), path.join(aqui, '_vista-previa.png'));
   await b.close();
   console.log('PNG listos en', salida);
 })();
