@@ -20,7 +20,7 @@ Para vMix, en 1920×1080, con el mismo estilo de las placas: la "A" de pincelada
 | Control | `Crearte_grafica.html` (sin nada al final) | Panel para editar textos y sacar o poner cada capa con teclas o con el Stream Deck. |
 | Salida | `Crearte_grafica.html#salida` | La ventana que captura vMix. Se sincroniza sola con la de control. |
 | Solo mosca | `Crearte_grafica.html#mosca` | Logo de Crearte con el cartel "En vivo". |
-| Videos con transparencia | `video/` | `.mov` QuickTime Animation con alfa: entra, queda 6 s y sale. Zócalos de Damián, Rober y Crearte, y los seis títulos. |
+| Videos con transparencia | `video/` | `.mov` QuickTime Animation con alfa: entra, queda 6 s y sale. Zócalos de Damián, Rober, Federico Ferrari, Gonzalo Salaya y Crearte, y los siete títulos. |
 | PNG transparentes | `png/` o `Crearte_grafica_PNG.zip` | Las mismas piezas quietas, más la mosca con y sin "En vivo". |
 
 Online: https://claude.ai/artifact/BRcnHeHdu1ABbf6WvpCjX8 (privada hasta que se comparta; para vMix conviene el archivo local, que funciona sin internet).
@@ -42,9 +42,9 @@ Online: https://claude.ai/artifact/BRcnHeHdu1ABbf6WvpCjX8 (privada hasta que se 
 | `B` | Fondo de la salida: transparente, verde o negro |
 | `F` | Pantalla completa |
 
-**Zócalos de fábrica:** 1 Damián Pagano · @damianpagano (Conducción) · 2 Rober Chiussi · @robertooscarchiussi (Co-conducción) · 3 invitado y 4 banda, para completar en el panel · 5 CREARTE · @crearte_san_martin.
+**Zócalos de fábrica:** 1 Damián Pagano · @damianpagano (Conducción) · 2 Rober Chiussi · @robertooscarchiussi (Co-conducción) · 3 Federico Ferrari (Director de Coral Joven) · 4 Gonzalo Salaya (Guionista) · 5 música en vivo, para completar en el panel · 6 CREARTE · @crearte_san_martin.
 
-**Títulos de fábrica:** Esto es Crearte · Lo que hace nuestro invitado · Desde el live set de Nexo · Lo que pasa esta semana en San Martín · Mostrá tu talento en crearte.ar · Todos los lunes, 18 h. Entre asteriscos va la parte en magenta.
+**Títulos de fábrica:** Esto es Crearte · Dirigir un coro joven · Escribir un guion · Desde el live set de Nexo · Lo que pasa esta semana en San Martín · Mostrá tu talento en crearte.ar · Todos los lunes, 18 h. Entre asteriscos va la parte en magenta.
 
 ### Editar y volver a exportar
 
@@ -70,7 +70,7 @@ PNG de 1080×1350 (4:5, IG): la "A" a la izquierda, trazo de pincel verde agua y
 
 ## Guion técnico
 
-- Lunes 14/12, 18 a 19 h en vivo: `pilotos/crearte/` (página para celular y PDF). Online: https://claude.ai/artifact/MjQzpJTvbmynKkiEgvyBcJ
+- Lunes 14/12, 18 a 19 h en vivo, con entrevistas a Federico Ferrari (Coral Joven) y Gonzalo Salaya (guionista): `pilotos/crearte/` (página para celular y PDF). Online: https://claude.ai/artifact/MjQzpJTvbmynKkiEgvyBcJ
 
 ## Referencias (`referencias/`)
 

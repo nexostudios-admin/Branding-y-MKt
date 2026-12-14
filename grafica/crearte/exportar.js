@@ -7,8 +7,8 @@ const { execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path'), os = require('os');
 const FPS = 30, QUEDA = 6;
 const aqui = __dirname, html = 'file://' + path.join(aqui, 'Crearte_grafica.html') + '#png';
-// Solo los zócalos con datos confirmados; los de invitado y banda se completan en el panel el día del programa
-const ZOCALOS = [0, 1, 4];
+// Solo los zócalos con datos confirmados; el de la música se completa en el panel el día del programa
+const ZOCALOS = [0, 1, 2, 3, 5];
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\*/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
 (async () => {
@@ -21,7 +21,7 @@ const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\*/g, '').
   const foto = f => p.screenshot({ path: f, omitBackground: true });
 
   const piezas = [
-    ...ZOCALOS.map((i, n) => ({ tipo: 'zocalo', i, nombre: `zocalo-${n + 1}-${slug(textos.zocalos[i].nom)}` })),
+    ...ZOCALOS.map(i => ({ tipo: 'zocalo', i, nombre: `zocalo-${i + 1}-${slug(textos.zocalos[i].nom)}` })),
     ...textos.titulos.map((t, i) => ({ tipo: 'titulo', i, nombre: `titulo-${i + 1}-${slug(t.tit)}` })),
   ];
   for (const x of piezas) {
