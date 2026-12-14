@@ -6,9 +6,32 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 > **Estado (dic. 2026): los 12 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, Instituto CEMA —sin logo por ahora— y AKPOT). Faltan los nombres y roles de los panelistas.
 
-## Centro de control
+## Web de producción (para el mago)
 
-**Abrir `index.html`**: una página que junta todo. Tiene botones para abrir la gráfica y la trivia (control y salida), los loops y videos para mirar y descargar, y la galería de PNG. Después de exportar algo nuevo se actualiza con `python3 build-centro.py`.
+**`index.html`** es la web de producción del programa, con la marca de Hablemos de Mecánica y Nexo Studios: los dos paneles (gráfica y trivia), cómo conectar vMix, los zócalos de los sponsors, la tanda, los loops y todas las descargas. Está pensada para publicarse (GitHub Pages) y abrirse desde cualquier compu. Después de exportar algo nuevo se actualiza con `python3 build-centro.py`.
+
+### Cómo se conecta con vMix (sala)
+
+1. El mago abre el **panel de gráfica** (`Hablemos_de_Mecanica_grafica.html`). Arriba de todo aparece la **sala**: un código y el **link de la salida para vMix**.
+2. En vMix: *Add Input → Web Browser*, se pega ese link, 1920×1080, y se usa como overlay (la salida es transparente). Para la trivia es igual, con el link que da su panel (usa el mismo código de sala).
+3. Todo lo que se toca en el panel sale en vMix al instante, **aunque vMix esté en otra compu** y aunque el panel esté en un celular o una tablet (abriendo el panel con el mismo código).
+
+Cómo funciona: el panel manda cada cambio a la sala por internet y la salida de vMix lo recibe. Usa [ntfy.sh](https://ntfy.sh), un servicio público de mensajes que no pide cuenta (`sala.js`). Notas:
+- **El código de sala es la llave:** quien lo tenga puede manejar la gráfica. No se publica en la web; está solo en el panel. Con **Sala nueva** se genera otro.
+- La salida, al abrirse, recupera lo último que se mandó (hasta 12 h atrás), así que se puede recargar el input de vMix en cualquier momento.
+- Los logos no viajan por la sala: van adentro de la página. Si se carga un logo nuevo desde el panel, hay que agregarlo también en `assets/sponsors/` y volver a armar.
+- El servicio gratuito tiene un límite de mensajes por día. El panel junta los cambios (lo que se tipea se manda cuando se deja de tipear), pero si alguna vez aparece “demasiados cambios”, se puede usar un servidor ntfy propio agregando `?relay=https://tu-servidor` al link del panel y de la salida.
+- Sin internet, sigue funcionando como antes: panel y salida en dos ventanas del mismo Chrome, y vMix captura la ventana de salida (fondo verde con la tecla B).
+
+### Zócalo libre (tecla X)
+
+En el panel, “Zócalo libre”: etiqueta roja, título y bajada. Se pone al aire con **Al aire** o la tecla **X**, y si está al aire lo que se escribe se actualiza en pantalla mientras se tipea. Entre asteriscos: rojo en el título, amarillo en la bajada.
+
+### Contador conectado al vivo de YouTube
+
+En el panel, debajo del contador: se pega el **link del vivo** (o el ID del canal, `UC…`, o su `@`) y la **clave de la API de YouTube Data v3**, y se toca **Conectar contador al vivo**. El número se actualiza solo cada 15 segundos, en el panel y en la salida de vMix. **Pasar a manual** vuelve a los botones +10/+50/+100.
+
+La clave se crea gratis en Google Cloud Console (*APIs y servicios → Credenciales → Crear clave de API*, con la *YouTube Data API v3* habilitada). Conviene restringirla a esa API. Con un link de video cada consulta gasta 1 unidad de las 10.000 diarias gratis; buscar el vivo a partir del canal gasta 100, una sola vez al conectar.
 
 ## Qué hay
 
@@ -98,6 +121,7 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 | `Q` `W` `E` `R` `T` `Y` `U` `I` `O` `P` | Zócalo de sponsor 1 a 10 (del 11 en adelante, con los botones del panel) |
 | `A` `S` `D` `F` `G` | Cartel de participación 1 a 5 (A trivia, S mensaje) |
 | `N` | Me gusta · Seguinos · Suscribite |
+| `X` | Zócalo libre (el que escribe el mago) |
 | `0` | Saca el zócalo |
 | `J` | Rotador de sponsors |
 | `C` | Contador de personas viendo |

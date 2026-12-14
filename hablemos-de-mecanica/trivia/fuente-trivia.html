@@ -137,6 +137,10 @@ body:not(.modo-control) #control { display: none !important; }
 #control button.activo { background: var(--rojo); border-color: var(--rojo); color: #fff; }
 #control button.grande { font-size: 15px; padding: 12px 16px; }
 #control button kbd { font-family: var(--cond); font-weight: 700; opacity: .7; margin-left: 4px; }
+.sala { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; color: var(--gris); }
+.sala .punto { width: 10px; height: 10px; border-radius: 50%; background: #6b6f75; flex: none; }
+.sala .punto.ok { background: #2fd16b; box-shadow: 0 0 8px #2fd16b; }
+.copiar { display: flex; gap: 6px; } .copiar input { flex: 1; font-size: 12px !important; }
 #control input[type=text], #control select, #control textarea { width: 100%; box-sizing: border-box; background: #17191b; border: 1px solid var(--linea); border-radius: 8px; color: var(--blanco); font: inherit; padding: 7px 9px; }
 #control textarea { resize: vertical; }
 #control label { display: block; font-size: 12px; color: var(--gris); margin: 6px 0 3px; }
@@ -185,7 +189,13 @@ body:not(.modo-control) #control { display: none !important; }
 
 <aside id="control" aria-label="Control de la trivia">
   <h3>Trivia · Hablemos de Mecánica</h3>
-  <p class="nota">Esta es la ventana de control. La que captura vMix es el mismo link terminado en <b>#salida</b>; se sincronizan solas.</p>
+  <p class="nota">Esta es la ventana de control del mago. vMix carga el <b>link de la salida</b> de acá abajo; todo se sincroniza solo por internet.</p>
+  <h4>Sala para vMix</h4>
+  <div class="sala"><span class="punto" id="sala-punto"></span><span id="sala-estado">Sin sala</span></div>
+  <label for="sala-link">Link de la salida para vMix (Web Browser input, 1920×1080)</label>
+  <div class="copiar"><input id="sala-link" type="text" readonly><button type="button" data-copiar="sala-link">Copiar</button></div>
+  <div class="dos"><div><label for="sala-cod">Código de sala (el mismo que la gráfica)</label><input id="sala-cod" type="text" autocomplete="off" spellcheck="false"></div>
+    <div><label>&nbsp;</label><button type="button" id="b-sala">Usar este código</button></div></div>
 
   <h4>Al aire</h4>
   <div class="botones">
@@ -225,6 +235,9 @@ body:not(.modo-control) #control { display: none !important; }
 </aside>
 
 <script>
+{{JS:sala.js}}
+</script>
+<script>
 (function () {
   "use strict";
   var LOGO = "{{IMG:logo.png}}";
@@ -241,7 +254,7 @@ body:not(.modo-control) #control { display: none !important; }
   function copia(o) { return JSON.parse(JSON.stringify(o)); }
   var S = { d: copia(FABRICA), i: 0, al_aire: false, revelada: false, reloj: null, fondo: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.d && Array.isArray(g.d.preguntas)) S = Object.assign(S, g); } catch (e) {}
-  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
+  function guardar() { salaEnviar(); try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
   var $ = function (id) { return document.getElementById(id); };
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
   function resaltar(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
@@ -466,6 +479,8 @@ body:not(.modo-control) #control { display: none !important; }
   });
   $("control").addEventListener("click", function (ev) {
     var b = ev.target.closest("button"); if (!b) return;
+    if (b.dataset.copiar) { var inp = $(b.dataset.copiar); inp.select(); (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).catch(function () { try { document.execCommand("copy"); } catch (e) {} }); return; }
+    if (b.id === "b-sala") { salaUsar(Sala.limpiar($("sala-cod").value)); return; }
     if (b.id === "b-mostrar") cambiar(function () { S.al_aire = !S.al_aire; if (!S.al_aire) S.reloj = null; });
     else if (b.id === "b-revelar") cambiar(function () { S.revelada = !S.revelada; if (S.revelada && S.reloj && S.reloj.pausa == null) S.reloj.pausa = Date.now(); });
     else if (b.id === "b-reloj") relojAccion();
@@ -491,6 +506,44 @@ body:not(.modo-control) #control { display: none !important; }
     else return;
     guardar(); render();
   });
+  /* ---------- Sala (ver sala.js): mismo código que la gráfica ---------- */
+  var CLAVE_SALA = "hablemos-de-mecanica-sala", sala = null, recibiendo = false;
+  function salaEnviar() {
+    if (!sala || recibiendo || modo !== "control") return;
+    sala.enviar("estado", { i: S.i, al_aire: S.al_aire, revelada: S.revelada, reloj: S.reloj, fondo: S.fondo }, 80);
+    sala.enviar("datos", S.d, 900, true);
+  }
+  function salaRecibir(k, d) {
+    if (!d) return;
+    recibiendo = true;
+    try {
+      if (k === "estado") Object.assign(S, d); else if (k === "datos" && Array.isArray(d.preguntas)) S.d = d; else return;
+      guardar();
+      if (modo === "control") { var a = document.activeElement; if (!(a && $("control").contains(a) && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) armarPanel(); }
+      render();
+    } finally { recibiendo = false; }
+  }
+  function salaPintar(t, ok) { if (modo !== "control") return; $("sala-estado").textContent = t; $("sala-punto").classList.toggle("ok", !!ok); }
+  function salaLinks() {
+    var c = sala.codigo(), q = new URLSearchParams(location.search); q.delete("sala"); if (c) q.set("sala", c);
+    $("sala-link").value = location.href.split(/[?#]/)[0] + (q.toString() ? "?" + q : "") + "#salida"; $("sala-cod").value = c;
+  }
+  function salaUsar(c) {
+    try { localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c);
+    if (modo === "control") { salaLinks(); sala.olvidar("estado"); sala.olvidar("datos"); salaEnviar(); }
+  }
+  function salaIniciar() {
+    if (modo === "png" || sala) return;
+    sala = Sala.crear("hablemos-de-mecanica-trivia", salaRecibir, salaPintar);
+    var c = Sala.limpiar(Sala.param("sala")), g = "";
+    try { g = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
+    c = c || g || (modo === "control" ? Sala.nuevoCodigo() : "");
+    try { if (c) localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c);
+    if (modo === "control") { salaLinks(); salaEnviar(); }
+  }
+
   window.addEventListener("storage", function (ev) {
     if (ev.key !== CLAVE || !ev.newValue) return;
     try { S = Object.assign(S, JSON.parse(ev.newValue)); var a = document.activeElement; if (!(a && $("control").contains(a) && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) armarPanel(); render(); } catch (e) {}
@@ -510,6 +563,7 @@ body:not(.modo-control) #control { display: none !important; }
 
   armarPanel();
   leerModo();
+  salaIniciar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (modo !== "png") { vivo.firma = ""; render(true); } });
 })();
 </script>

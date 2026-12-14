@@ -16,8 +16,10 @@ def portada(r):
     dest = os.path.join("centro", "portadas", r.replace("/", "__").rsplit(".", 1)[0] + ".jpg")
     abs_ = os.path.join(aqui, dest); os.makedirs(os.path.dirname(abs_), exist_ok=True)
     if not os.path.exists(abs_) or os.path.getmtime(abs_) < os.path.getmtime(os.path.join(aqui, r)):
-        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(aqui, r)], capture_output=True, text=True).stdout or 4)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(min(5.0, dur * .45)), "-i", os.path.join(aqui, r), "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4", abs_], check=True)
+        try: dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(aqui, r)], capture_output=True, text=True).stdout or 4)
+        except ValueError: dur = 4
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(min(5.0, dur * .45)), "-i", os.path.join(aqui, r), "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4", abs_], check=False)
+        if not os.path.exists(abs_): return ""
     return dest
 def tarjeta_video(r, titulo, nota, loop=True):
     return f'''<figure class="vid"><video src="{r}" poster="{portada(r)}" controls preload="none" {"loop" if loop else ""} playsinline></video>
@@ -30,16 +32,28 @@ anim = lista("video/muestras", ".mp4")
 pngs = lista("png", ".png")
 
 partes = []
-partes.append('''<section id="vivo"><h2><span class="tag">En vivo</span> Para operar el programa</h2>
-<p class="nota">Abrí el <b>control</b> en una ventana de Chrome y la <b>salida</b> en otra, en la misma compu: se sincronizan solas. En vMix, la salida va como <i>Web Browser</i> (1920×1080).</p>
+nexo = "data:image/png;base64," + base64.b64encode(open(os.path.join(aqui, "assets", "nexo.png"), "rb").read()).decode()
+TECLAS = "QWERTYUIOP"
+sponsors = sorted((f for f in pngs if f.startswith("sponsor-")), key=lambda f: int(f.split("-")[1]))
+partes.append(f'''<section id="vivo" class="hero"><div class="hero-txt"><span class="tag">Al aire</span>
+<h2 class="grande">Todo el programa, desde un panel</h2>
+<p class="nota">El mago abre el panel en cualquier navegador (la compu de vMix, otra compu, una tablet o el celular) y todo lo que toca sale en vMix al instante: zócalos, sponsors, el zócalo libre que escribe en el momento, la trivia y el contador de gente viendo conectado al vivo de YouTube.</p>
 <div class="grilla dos">
-<article class="card"><h3>Gráfica en vivo</h3><p>Mosca, zócalos de panelistas y sponsors, trivia y mensaje por WhatsApp, redes (me gusta, seguinos, suscribite), rotador de sponsors y contador de personas.</p>
-<div class="acciones"><a class="btn rojo" href="Hablemos_de_Mecanica_grafica.html" target="_blank">Abrir control</a><a class="btn" href="Hablemos_de_Mecanica_grafica.html#salida" target="_blank">Salida para vMix</a><a class="btn" href="Hablemos_de_Mecanica_grafica.html#mosca" target="_blank">Solo mosca</a></div>
-<dl class="teclas"><dt>1–9</dt><dd>Panelistas</dd><dt>Q–P</dt><dd>Sponsors</dd><dt>A · S</dt><dd>Trivia · Mensaje</dd><dt>N</dt><dd>Redes</dd><dt>J</dt><dd>Rotador</dd><dt>C</dt><dd>Contador</dd><dt>M · V</dt><dd>Mosca · En vivo</dd><dt>0 · L</dt><dd>Sacar zócalo · todo</dd></dl></article>
-<article class="card"><h3>Trivia</h3><p>Pantalla completa con la pregunta, opciones A a D, WhatsApp, cuenta regresiva y la respuesta correcta revelada en dorado. Se cargan varias preguntas y se pasa de una a otra.</p>
-<div class="acciones"><a class="btn rojo" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank">Abrir control</a><a class="btn" href="trivia/Hablemos_de_Mecanica_trivia.html#salida" target="_blank">Salida para vMix</a></div>
-<dl class="teclas"><dt>T</dt><dd>Mostrar / sacar</dd><dt>R</dt><dd>Revelar respuesta</dd><dt>C</dt><dd>Cuenta regresiva</dd><dt>← →</dt><dd>Otra pregunta</dd><dt>B</dt><dd>Fondo: taller, transparente, verde</dd></dl></article>
-</div></section>''')
+<article class="card"><h3>Gráfica en vivo</h3><p>Mosca, panelistas, sponsors, zócalo libre, trivia y WhatsApp, redes, rotador de sponsors y contador de personas.</p>
+<div class="acciones"><a class="btn rojo" href="Hablemos_de_Mecanica_grafica.html" target="_blank">Abrir panel de gráfica</a></div>
+<dl class="teclas"><dt>1–9</dt><dd>Panelistas</dd><dt>Q–P</dt><dd>Sponsors</dd><dt>X</dt><dd>Zócalo libre</dd><dt>A · S</dt><dd>Trivia · Mensaje</dd><dt>N</dt><dd>Redes</dd><dt>J</dt><dd>Rotador</dd><dt>C</dt><dd>Contador</dd><dt>0 · L</dt><dd>Sacar zócalo · todo</dd></dl></article>
+<article class="card"><h3>Trivia</h3><p>Pantalla completa con la pregunta, opciones, WhatsApp, cuenta regresiva y la respuesta correcta revelada en dorado.</p>
+<div class="acciones"><a class="btn rojo" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank">Abrir panel de trivia</a></div>
+<dl class="teclas"><dt>T</dt><dd>Mostrar · sacar</dd><dt>R</dt><dd>Revelar respuesta</dd><dt>C</dt><dd>Cuenta regresiva</dd><dt>← →</dt><dd>Otra pregunta</dd></dl></article>
+</div></div>
+<ol class="pasos"><li><span><b>Abrí el panel</b> y copiá el <i>link de la salida para vMix</i> que aparece arriba de todo (trae el código de sala).</span></li>
+<li><span><b>En vMix:</b> Add Input → <i>Web Browser</i>, pegá el link, 1920×1080. Queda transparente: ponelo como overlay.</span></li>
+<li><span><b>Operá desde el panel</b>, con el mouse o con el teclado. Con el mismo código de sala lo podés manejar desde el celular.</span></li>
+<li><span><b>Contador:</b> en el panel pegá el link del vivo de YouTube y la clave de la API, y tocá <i>Conectar</i>: se actualiza solo cada 15 s.</span></li></ol>
+</section>''')
+if sponsors:
+    partes.append('<section id="sponsors"><h2><span class="tag">Sponsors</span> Zócalos para pasar durante el programa</h2><p class="nota">Cada sponsor tiene su zócalo con la marca del programa. En el panel de gráfica salen con su tecla (o con su botón) y el <b>rotador</b> (tecla J) los va pasando solo abajo a la derecha. Tocá uno para bajar el PNG.</p><div class="grilla tres">' +
+        "".join(f'<a class="png" href="png/{f}" download><img class="zp" src="png/{f}" alt="" loading="lazy"><span>{html.escape(nombre(f)[len(f.split("-")[1]) + 9:].title())}<kbd>{TECLAS[int(f.split("-")[1]) - 1] if int(f.split("-")[1]) <= 10 else "Panel"}</kbd></span></a>' for f in sponsors) + "</div></section>")
 partes.append('<section id="loops"><h2><span class="tag">Loops</span> Pantalla completa con sonido</h2><p class="nota">En vMix: <i>Add Input → Video</i> y tildar <b>Loop</b>. Empalman sin corte.</p><div class="grilla dos">' +
               "".join(tarjeta_video(r, t, n) for r, t, n in loops if hay(r)) + "</div></section>")
 if trivia:
@@ -55,11 +69,13 @@ if any(hay(r) for r, _, _ in tanda):
 partes.append('<section id="anim"><h2><span class="tag">Zócalos animados</span> Videos con transparencia</h2><p class="nota">Acá se ven sobre gris. Para vMix: el <b>.mov</b> (ProRes 4444 con alfa, se genera con <code>node exportar-video.js</code>) o el <b>.webm</b> con alfa de la carpeta <code>video/</code>.</p><div class="grilla tres">' +
               "".join(tarjeta_video("video/muestras/" + f, nombre(f).capitalize(), ("en loop" if "loop" in f else "entra, queda y sale"), "loop" in f).replace(f'<a href="video/muestras/{f}" download>', f'<a href="video/{f[:-4]}.webm" download>WebM con alfa · ' if hay("video/" + f[:-4] + ".webm") else f'<a href="video/muestras/{f}" download>').replace("Descargar · ", "", 1 if hay("video/" + f[:-4] + ".webm") else 0) for f in anim) + "</div></section>")
 partes.append('<section id="png"><h2><span class="tag">PNG</span> Fijos, con transparencia</h2><p class="nota">Para cargar en vMix como imagen. Todos juntos en <a href="Hablemos_de_Mecanica_PNG.zip" download>Hablemos_de_Mecanica_PNG.zip</a>.</p><div class="grilla cuatro">' +
-              "".join(f'<a class="png" href="png/{f}" download><img src="png/{f}" alt="" loading="lazy"><span>{html.escape(nombre(f))}</span></a>' for f in pngs) + "</div></section>")
+              "".join(f'<a class="png" href="png/{f}" download><img src="png/{f}" alt="" loading="lazy"><span>{html.escape(nombre(f))}</span></a>' for f in pngs if not f.startswith("sponsor-")) + "</div></section>")
 
 pagina = f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hablemos de Mecánica · Centro de control</title>
+<title>Hablemos de Mecánica · Producción</title>
+<meta name="description" content="Producción en vivo de Hablemos de Mecánica (Nexo Studios): panel de gráfica y trivia para vMix, sponsors, tanda, loops y descargas.">
+<link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -109,12 +125,28 @@ a {{ color: var(--amarillo); }}
 .png img {{ display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: repeating-conic-gradient(#2a2d31 0 25%, #212327 0 50%) 0 0 / 22px 22px; }}
 .png span {{ display: block; padding: 8px 12px; font: 700 14px "Barlow Condensed", sans-serif; letter-spacing: .04em; text-transform: uppercase; }}
 .png:hover, .png:focus-visible {{ border-color: var(--rojo); outline: none; }}
-@media (max-width: 720px) {{ header {{ flex-wrap: wrap; }} nav {{ margin-left: 0; }} .teclas {{ grid-template-columns: auto 1fr; }} }}
+.nexo {{ display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-decoration: none; color: var(--gris); }}
+.nexo small {{ font: 800 10px "Barlow Condensed", sans-serif; letter-spacing: .18em; text-transform: uppercase; }}
+.nexo img {{ width: 120px; }}
+.hero {{ display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: start; padding-top: 30px; }}
+.hero .grande {{ font-size: clamp(30px, 4vw, 48px); line-height: 1.05; margin: 12px 0 10px; display: block; }}
+.pasos {{ list-style: none; counter-reset: p; margin: 0; padding: 22px; background: var(--panel); border: 1px solid var(--linea); border-radius: 14px; display: grid; gap: 16px; align-self: start; align-content: start; }}
+.pasos li {{ counter-increment: p; display: grid; grid-template-columns: 40px 1fr; gap: 12px; color: #c9cdd1; }}
+.pasos li::before {{ content: counter(p); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: var(--rojo); font: 400 20px "Russo One", sans-serif; color: #fff; }}
+.png img.zp {{ aspect-ratio: 1150 / 280; object-fit: cover; object-position: 0 97%; }}
+.pasos b {{ color: var(--blanco); }}
+.png span kbd {{ float: right; font: 700 13px "Barlow Condensed", sans-serif; background: #1e2023; border: 1px solid var(--linea); border-radius: 5px; padding: 0 7px; color: var(--amarillo); }}
+footer {{ display: flex; align-items: center; gap: 18px; flex-wrap: wrap; max-width: 1400px; margin: 30px auto 0; padding: 26px 20px 40px; border-top: 1px solid var(--linea); color: var(--gris); }}
+footer div {{ display: grid; flex: 1; }} footer b {{ color: var(--blanco); font: 400 18px "Russo One", sans-serif; text-transform: uppercase; }}
+.f-hdm {{ width: 80px; }} .f-nexo {{ width: 170px; }}
+@media (max-width: 960px) {{ .hero {{ grid-template-columns: 1fr; }} }}
+@media (max-width: 720px) {{ .nexo {{ display: none; }} header {{ flex-wrap: wrap; }} nav {{ margin-left: 0; }} .teclas {{ grid-template-columns: auto 1fr; }} }}
 </style></head>
 <body>
-<header><img src="{logo}" alt="Hablemos de Mecánica"><h1>Hablemos de Mecánica<small>Centro de control · Nexo Studios · Lunes 20 h</small></h1>
-<nav aria-label="Secciones"><a href="#vivo">En vivo</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#tanda">Tanda</a><a href="#anim">Zócalos animados</a><a href="#png">PNG</a></nav></header>
+<header><img src="{logo}" alt="Hablemos de Mecánica"><h1>Hablemos de Mecánica<small>Producción en vivo · Lunes 20 h</small></h1>
+<nav aria-label="Secciones"><a href="#vivo">Al aire</a><a href="#sponsors">Sponsors</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#tanda">Tanda</a><a href="#anim">Animados</a><a href="#png">PNG</a></nav><a class="nexo" href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><small>Una producción de</small><img src="{nexo}" alt="Nexo Studios"></a></header>
 <main>{"".join(partes)}</main>
+<footer><img src="{logo}" alt="" class="f-hdm"><div><b>Hablemos de Mecánica</b><span>Lunes 20 h · En vivo por @vowstreaming</span></div><a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><img src="{nexo}" alt="Nexo Studios" class="f-nexo"></a></footer>
 </body></html>
 '''
 open(os.path.join(aqui, "index.html"), "w").write(pagina)

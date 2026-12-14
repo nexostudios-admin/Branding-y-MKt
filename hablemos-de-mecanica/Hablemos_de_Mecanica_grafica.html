@@ -110,6 +110,8 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 .zoc .promo em { font-style: normal; color: var(--amarillo); }
 
 /* Cartel de participación */
+.zoc .sub-libre { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1.08; color: var(--blanco); max-width: 1000px; text-wrap: balance; }
+.zoc .sub-libre em { font-style: normal; color: var(--amarillo); }
 .zoc .tit { font-family: var(--display); font-size: 58px; line-height: 1.02; text-transform: uppercase; max-width: 1000px; text-wrap: balance; padding-bottom: 4px; }
 .zoc .wa { display: flex; align-items: center; gap: 14px; font-family: var(--cond); font-weight: 700; font-size: 32px; color: var(--gris); white-space: nowrap; }
 .zoc .wa svg { width: 40px; height: 40px; flex: none; }
@@ -206,6 +208,11 @@ body.modo-control #marco { right: 460px; }
 #panel button.activo { background: var(--rojo); border-color: var(--rojo); color: #fff; }
 #panel button kbd { font-family: var(--cond); font-weight: 700; opacity: .7; margin-left: 4px; }
 #panel input[type=text], #panel select, #panel textarea { width: 100%; box-sizing: border-box; background: #17191b; border: 1px solid var(--linea); border-radius: 8px; color: var(--blanco); font: inherit; padding: 7px 9px; }
+.sala { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; color: var(--gris); }
+.sala .punto { width: 10px; height: 10px; border-radius: 50%; background: #6b6f75; flex: none; }
+.sala .punto.ok { background: #2fd16b; box-shadow: 0 0 8px #2fd16b; }
+.copiar { display: flex; gap: 6px; } .copiar input { flex: 1; font-size: 12px !important; }
+#panel input[type=password] { width: 100%; box-sizing: border-box; background: #17191b; border: 1px solid var(--linea); border-radius: 8px; color: var(--blanco); font: inherit; padding: 7px 9px; }
 #panel input[type=file] { font-size: 12px; color: var(--gris); max-width: 100%; }
 #panel label { display: block; font-size: 12px; color: var(--gris); margin: 6px 0 3px; }
 #panel label.chk { display: flex; gap: 6px; align-items: center; margin-top: 8px; }
@@ -254,7 +261,28 @@ body.modo-control #marco { right: 460px; }
 
 <aside id="panel" aria-label="Panel de gráfica">
   <h3>Hablemos de Mecánica · Gráfica</h3>
-  <p class="nota">Esta es la ventana de control. La que captura vMix es el mismo link terminado en <b>#salida</b>; las dos se sincronizan solas.</p>
+  <p class="nota">Esta es la ventana de control del mago. vMix carga el <b>link de la salida</b> de acá abajo; todo se sincroniza solo por internet.</p>
+
+  <h4>Sala para vMix</h4>
+  <div class="sala"><span class="punto" id="sala-punto"></span><span id="sala-estado">Sin sala</span></div>
+  <label for="sala-link">Link de la salida para vMix (Web Browser input, 1920×1080)</label>
+  <div class="copiar"><input id="sala-link" type="text" readonly><button type="button" data-copiar="sala-link">Copiar</button></div>
+  <label for="sala-mosca">Solo la mosca (opcional, otro input)</label>
+  <div class="copiar"><input id="sala-mosca" type="text" readonly><button type="button" data-copiar="sala-mosca">Copiar</button></div>
+  <div class="dos">
+    <div><label for="sala-cod">Código de sala</label><input id="sala-cod" type="text" autocomplete="off" spellcheck="false"></div>
+    <div><label>&nbsp;</label><div class="botones"><button type="button" id="b-sala">Usar este código</button><button type="button" id="b-sala-nueva">Sala nueva</button></div></div>
+  </div>
+  <p class="nota">Todo lo que tocás acá sale en vMix al instante, aunque vMix esté en otra compu. Para manejar desde el celular o una tablet, abrí este mismo panel con el código de sala. Cualquiera que tenga el código puede manejar la gráfica: no lo compartas fuera del equipo.</p>
+
+  <h4>Zócalo libre (lo escribe el mago)</h4>
+  <div class="dos">
+    <div><label for="x-tag">Etiqueta roja</label><input id="x-tag" type="text" autocomplete="off"></div>
+    <div><label>&nbsp;</label><div class="botones"><button type="button" id="b-libre" data-capa="x" data-i="0">Al aire <kbd>X</kbd></button></div></div>
+  </div>
+  <label for="x-tit">Título (entre *asteriscos* va en rojo)</label><input id="x-tit" type="text" autocomplete="off">
+  <label for="x-sub">Bajada (entre *asteriscos* va en amarillo; vacía no sale)</label><input id="x-sub" type="text" autocomplete="off">
+  <p class="nota">Si el zócalo está al aire, lo que escribís se actualiza en pantalla mientras tipeás.</p>
 
   <h4>Siempre al aire</h4>
   <div class="botones">
@@ -272,7 +300,11 @@ body.modo-control #marco { right: 460px; }
       <button type="button" data-sumar="-10">−10</button><button type="button" data-sumar="10">+10</button><button type="button" data-sumar="50">+50</button><button type="button" data-sumar="100">+100</button>
     </div></div>
   </div>
-  <p class="nota">Copiá el número que marca la plataforma del vivo; los dígitos ruedan hasta el nuevo valor. Prendelo y apagalo con la <b>C</b>.</p>
+  <p class="nota">A mano: copiá el número que marca la plataforma. Automático: conectalo a YouTube acá abajo y se actualiza solo cada 15 segundos. Prendelo y apagalo con la <b>C</b>.</p>
+  <label for="yt-fuente">Link del vivo de YouTube (o el ID del canal, UC…, o su @)</label><input id="yt-fuente" type="text" autocomplete="off" spellcheck="false">
+  <label for="yt-key">Clave de la API de YouTube (YouTube Data API v3)</label><input id="yt-key" type="password" autocomplete="off" spellcheck="false">
+  <div class="botones" style="margin-top:6px"><button type="button" id="b-yt">Conectar contador al vivo</button><button type="button" id="b-yt-off">Pasar a manual</button></div>
+  <div class="sala"><span class="punto" id="yt-punto"></span><span id="yt-estado">Contador manual</span></div>
 
   <h4>Panelistas</h4>
   <div class="botones" id="b-personas"></div>
@@ -334,6 +366,7 @@ body.modo-control #marco { right: 460px; }
     <kbd>Q W E R T Y U I O P</kbd><span>Zócalo de sponsor 1 a 10</span>
     <kbd>A S D F G</kbd><span>Cartel de participación 1 a 5 (trivia, mensaje…)</span>
     <kbd>N</kbd><span>Me gusta · Seguinos · Suscribite (se anima solo)</span>
+    <kbd>X</kbd><span>Zócalo libre (el que escribe el mago)</span>
     <kbd>0</kbd><span>Saca el zócalo</span>
     <kbd>J</kbd><span>Rotador de sponsors</span>
     <kbd>C</kbd><span>Contador de personas viendo</span>
@@ -350,6 +383,88 @@ body.modo-control #marco { right: 460px; }
   <div class="estado" id="estado" role="status"></div>
 </aside>
 
+<script>
+/* Sala: sincroniza el panel del mago con las salidas de vMix por internet, sin servidor propio.
+   Usa ntfy.sh (servicio público de mensajes; no hace falta cuenta). El código de sala es la "llave": quien no lo sabe no ve ni toca nada.
+   Cada mensaje es JSON {k: tipo, d: datos, o: origen, p: [parte, total]}. Los mensajes grandes se parten (ntfy acepta hasta 4 KB por mensaje).
+   ?relay=https://otro-servidor cambia el servicio (sirve para un ntfy propio o para pruebas). */
+var Sala = (function () {
+  "use strict";
+  var Q = new URLSearchParams(location.search);
+  var BASE = (Q.get("relay") || "https://ntfy.sh").replace(/\/+$/, "");
+  var ORIGEN = Math.random().toString(36).slice(2, 10);
+  var LETRAS = "abcdefghjkmnpqrstuvwxyz23456789";
+  function nuevoCodigo() { var s = ""; var r = new Uint8Array(10); (window.crypto || window.msCrypto).getRandomValues(r); for (var i = 0; i < r.length; i++) s += LETRAS[r[i] % LETRAS.length]; return s; }
+  function limpiar(c) { return String(c || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 32); }
+
+  function crear(prefijo, alRecibir, alEstado) {
+    var codigo = "", es = null, ultimoId = "", partes = {}, colas = {}, reintento = null;
+    function tema() { return prefijo + "-" + codigo; }
+    function estado(t, ok) { if (alEstado) alEstado(t, ok); }
+    function conectar(c) {
+      codigo = limpiar(c);
+      if (es) { es.close(); es = null; }
+      clearTimeout(reintento);
+      if (!codigo) { estado("Sin sala: solo funciona en esta compu", false); return; }
+      if (!window.EventSource) { estado("Este navegador no puede conectarse a la sala", false); return; }
+      abrir();
+    }
+    function abrir() {
+      var url = BASE + "/" + tema() + "/sse?since=" + (ultimoId || "12h");
+      estado("Conectando a la sala…", false);
+      es = new EventSource(url);
+      es.onopen = function () { estado("Conectado a la sala " + codigo, true); };
+      es.onmessage = function (ev) {
+        var m; try { m = JSON.parse(ev.data); } catch (e) { return; }
+        if (m.event !== "message" || !m.message) return;
+        ultimoId = m.id || ultimoId;
+        var x; try { x = JSON.parse(m.message); } catch (e) { return; }
+        if (!x || x.o === ORIGEN) return;
+        if (x.p) { /* mensaje partido: se arma cuando llegan todas las partes */
+          var cl = x.o + x.k + x.p[2], b = partes[cl] || (partes[cl] = []);
+          b[x.p[0]] = x.d;
+          for (var i = 0; i < x.p[1]; i++) if (b[i] == null) return;
+          delete partes[cl];
+          try { x.d = JSON.parse(b.join("")); } catch (e) { return; }
+        }
+        alRecibir(x.k, x.d);
+      };
+      es.onerror = function () {
+        estado("Sin conexión con la sala: reintentando…", false);
+        if (es) es.close(); es = null;
+        clearTimeout(reintento); reintento = setTimeout(abrir, 3000);
+      };
+    }
+    function post(cuerpo) {
+      return fetch(BASE + "/" + tema(), { method: "POST", body: cuerpo, headers: { "Content-Type": "text/plain" } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); estado("Conectado a la sala " + codigo, true); })
+        .catch(function (e) { estado(String(e.message) === "429" ? "La sala está mandando demasiados cambios: esperá unos segundos" : "No se pudo mandar el cambio a la sala", false); });
+    }
+    /* Manda lo último de cada tipo, como mucho una vez cada `espera` ms */
+    /* rebote: espera a que se dejen de hacer cambios (sirve para lo que se tipea), pero nunca más de 2,5 s */
+    function enviar(k, d, espera, rebote) {
+      if (!codigo) return;
+      var c = colas[k] || (colas[k] = { t: null, d: null, ult: "", desde: 0 });
+      c.d = d;
+      if (c.t && !(rebote && Date.now() - c.desde < 2500)) return;
+      if (c.t) clearTimeout(c.t); else c.desde = Date.now();
+      c.t = setTimeout(function () {
+        c.t = null;
+        var json = JSON.stringify(c.d);
+        if (json === c.ult) return;
+        c.ult = json;
+        if (json.length < 3400) { post(JSON.stringify({ k: k, d: c.d, o: ORIGEN })); return; }
+        var n = Math.ceil(json.length / 3000), id = Date.now().toString(36), cadena = Promise.resolve();
+        for (var i = 0; i < n; i++) (function (i) { cadena = cadena.then(function () { return post(JSON.stringify({ k: k, d: json.slice(i * 3000, (i + 1) * 3000), o: ORIGEN, p: [i, n, id] })); }); })(i);
+      }, espera == null ? 120 : espera);
+    }
+    function olvidar(k) { if (colas[k]) colas[k].ult = ""; }
+    return { conectar: conectar, enviar: enviar, olvidar: olvidar, codigo: function () { return codigo; } };
+  }
+  return { crear: crear, nuevoCodigo: nuevoCodigo, limpiar: limpiar, param: function (n) { return Q.get(n); } };
+})();
+
+</script>
 <script>
 (function () {
   "use strict";
@@ -398,13 +513,16 @@ body.modo-control #marco { right: 460px; }
     ctas: [
       { tag: "Trivia", tit: "¡Participá de la *trivia*!", txt: "Mandá tu respuesta al" },
       { tag: "Tu mensaje", tit: "Dejá tu *mensaje*", txt: "Escribinos por WhatsApp al" }
-    ]
+    ],
+    libre: { tag: "Último momento", tit: "Escribí el *título* acá", sub: "Y una bajada si hace falta" }
   };
 
   function copia(o) { return JSON.parse(JSON.stringify(o)); }
   var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
-  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con logos más livianos."); } }
+  if (!S.textos.libre) S.textos.libre = copia(FABRICA.libre);
+  if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
+  function guardar() { salaEnviar(); try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con logos más livianos."); } }
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
@@ -447,6 +565,10 @@ body.modo-control #marco { right: 460px; }
       return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
         '<div class="tit cromo">' + resaltar(x.tit) + "</div>" +
         '<div class="wa">' + ICONO_WA + (x.txt ? "<span>" + esc(x.txt) + "</span>" : "") + '<span class="num">' + esc(T.wa) + "</span>" + ONDA + "</div>";
+    }
+    if (c.t === "x" && (x = T.libre)) {
+      return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
+        '<div class="tit cromo">' + resaltar(x.tit || " ") + "</div>" + (x.sub ? '<div class="sub-libre">' + resaltar(x.sub) + "</div>" : "");
     }
     if (c.t === "r") {
       return '<div class="fila"><span class="tag">' + esc(T.redesTag || "Sumate") + "</span></div>" +
@@ -654,15 +776,17 @@ body.modo-control #marco { right: 460px; }
   var vivo = { zoc: null, zTok: 0, mosca: null, rot: null, cont: null, redesRepite: true };
   function zocRender(clave, h) {
     var z = $("zoc"), bar = $("z-barra");
-    if (clave === vivo.zoc) { if (h && bar.dataset.h !== h) { bar.innerHTML = h; bar.dataset.h = h; } return; }
+    vivo.zH = h; /* si el texto cambia mientras sale el zócalo anterior, entra el último */
+    if (clave === vivo.zoc) { if (h && bar.dataset.h !== h && !vivo.zEspera) { bar.innerHTML = h; bar.dataset.h = h; } return; }
     var tok = ++vivo.zTok, habia = vivo.zoc && !z.classList.contains("fuera"); vivo.zoc = clave;
     function poner() {
       if (tok !== vivo.zTok) return;
+      vivo.zEspera = false; h = vivo.zH;
       cancelar(z);
       if (!h) { z.classList.add("fuera"); return; }
       bar.innerHTML = h; bar.dataset.h = h; z.classList.remove("fuera"); zocEntrada(0);
     }
-    if (habia) fin(zocSalida(0)).then(poner, poner); else poner();
+    if (habia) { vivo.zEspera = true; fin(zocSalida(0)).then(poner, poner); } else poner();
   }
   function capaRender(id, on, clave, entrada, salida, extra) {
     var el = $(id);
@@ -698,6 +822,7 @@ body.modo-control #marco { right: 460px; }
     $("b-vivo").classList.toggle("activo", S.vivo);
     $("b-rot").classList.toggle("activo", S.rot);
     $("b-cont").classList.toggle("activo", S.cont);
+    $("b-libre").classList.toggle("activo", !!(S.capa && S.capa.t === "x"));
     if (document.activeElement !== $("c-valor")) $("c-valor").value = fmtNum.format(S.vistas || 0);
     function es(t, i) { return S.capa && S.capa.t === t && S.capa.i === i ? "activo" : ""; }
     $("b-personas").innerHTML = T.personas.map(function (x, i) {
@@ -717,6 +842,8 @@ body.modo-control #marco { right: 460px; }
   function campo(id, et, v) { return '<label for="' + id + '">' + et + '</label><input id="' + id + '" type="text" autocomplete="off" value="' + esc(v) + '">'; }
   function armarTextos() {
     var T = S.textos;
+    $("x-tag").value = T.libre.tag || ""; $("x-tit").value = T.libre.tit || ""; $("x-sub").value = T.libre.sub || "";
+    $("yt-fuente").value = S.yt.fuente || ""; $("yt-key").value = S.yt.key || "";
     $("g-wa").value = T.wa; $("g-vivo").value = T.vivo; $("g-rot-tag").value = T.rotTag; $("g-rot-seg").value = T.rotSeg; $("g-c1").value = T.cont1 || ""; $("g-ig").value = T.ig || ""; $("g-yt").value = T.yt || ""; $("g-c2").value = T.cont2 || "";
     $("p-personas").innerHTML = T.personas.map(function (x, i) {
       return '<div class="item"><div class="fila"><b>Panelista ' + (i + 1) + '</b><button type="button" data-borrar="personas" data-i="' + i + '">Quitar</button></div>' +
@@ -779,6 +906,7 @@ body.modo-control #marco { right: 460px; }
     else if (TECLAS_SP.indexOf(k) >= 0) capa("s", TECLAS_SP.indexOf(k));
     else if (TECLAS_CTA.indexOf(k) >= 0) capa("c", TECLAS_CTA.indexOf(k));
     else if (k === "n") capa("r", 0);
+    else if (k === "x") capa("x", 0);
     else if (k === "0") cambiar(function () { S.capa = null; });
     else if (k === "l" || k === "escape") cambiar(function () { S.capa = null; S.rot = false; });
     else if (k === "j") cambiar(function () { S.rot = !S.rot; });
@@ -804,6 +932,11 @@ body.modo-control #marco { right: 460px; }
     else if (b.id === "b-cont") cambiar(function () { S.cont = !S.cont; });
     else if (b.dataset.sumar) cambiar(function () { S.vistas = Math.max(0, (Number(S.vistas) || 0) + Number(b.dataset.sumar)); });
     else if (b.id === "b-limpiar") cambiar(function () { S.capa = null; });
+    else if (b.dataset.copiar) { var inp = $(b.dataset.copiar); inp.select(); (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).then(function () { aviso("Link copiado."); }, function () { try { document.execCommand("copy"); aviso("Link copiado."); } catch (e) { aviso("Seleccioná el link y copialo a mano."); } }); }
+    else if (b.id === "b-sala") salaUsar(Sala.limpiar($("sala-cod").value));
+    else if (b.id === "b-sala-nueva") salaUsar(Sala.nuevoCodigo());
+    else if (b.id === "b-yt") ytConectar();
+    else if (b.id === "b-yt-off") { S.yt.on = false; ytEstado("Contador manual", false); guardar(); salaYt(); }
     else if (b.dataset.borrar) { T[b.dataset.borrar].splice(Number(b.dataset.i), 1); S.capa = null; guardar(); armarTextos(); render(); }
     else if (b.dataset.sinLogo) { T.sponsors[Number(b.dataset.sinLogo)].logo = ""; guardar(); armarTextos(); render(); }
     else if (b.id === "b-mas-persona") { T.personas.push({ nom: "Nombre Apellido", rol: "Panelista", extra: "" }); guardar(); armarTextos(); render(); }
@@ -830,7 +963,12 @@ body.modo-control #marco { right: 460px; }
                  ce: ["ctas", "tag"], ct: ["ctas", "tit"], cx: ["ctas", "txt"] };
   $("panel").addEventListener("input", function (ev) {
     var el = ev.target, id = el.id, T = S.textos, m = /^([a-z]{2})-(\d+)$/.exec(id);
-    if (id === "g-wa") T.wa = el.value;
+    if (id === "x-tag") T.libre.tag = el.value;
+    else if (id === "x-tit") T.libre.tit = el.value;
+    else if (id === "x-sub") T.libre.sub = el.value;
+    else if (id === "yt-fuente") { S.yt.fuente = el.value; guardar(); return; }
+    else if (id === "yt-key") { S.yt.key = el.value.trim(); guardar(); return; }
+    else if (id === "g-wa") T.wa = el.value;
     else if (id === "g-vivo") T.vivo = el.value;
     else if (id === "g-rot-tag") T.rotTag = el.value;
     else if (id === "g-rot-seg") T.rotSeg = el.value;
@@ -850,6 +988,115 @@ body.modo-control #marco { right: 460px; }
     else if (m[1] === "so") { S.textos.sponsors[i].fondo = el.value; guardar(); render(); }
     else if (m[1] === "sr") { S.textos.sponsors[i].rot = el.checked; guardar(); render(); }
   });
+
+  /* ---------- Sala: panel y salidas sincronizados por internet (ver sala.js) ---------- */
+  var CLAVE_SALA = "hablemos-de-mecanica-sala", sala = null, recibiendo = false;
+  function sinLogos(T) { var t = copia(T); delete t.libre; t.sponsors.forEach(function (x) { if (/^data:/.test(x.logo || "")) x.logo = "#"; }); return t; }
+  function conLogos(t) {
+    t.sponsors.forEach(function (x, i) {
+      if (x.logo !== "#") return;
+      var v = S.textos.sponsors.filter(function (y) { return y.nom === x.nom && y.logo; })[0] || FABRICA.sponsors.filter(function (y) { return y.nom === x.nom && y.logo; })[0] ||
+              (S.textos.sponsors[i] && S.textos.sponsors[i].logo ? S.textos.sponsors[i] : null);
+      x.logo = v ? v.logo : "";
+    });
+    return t;
+  }
+  function estadoAlAire() { var e = { capa: S.capa, mosca: S.mosca, vivo: S.vivo, rot: S.rot, cont: S.cont, fondo: S.fondo }; if (!S.yt.on) e.vistas = S.vistas; return e; }
+  function salaEnviar() {
+    if (!sala || recibiendo || modo !== "control") return;
+    sala.enviar("estado", estadoAlAire(), 80);
+    sala.enviar("textos", sinLogos(S.textos), 900, true);
+    sala.enviar("libre", S.textos.libre, 500, true);
+  }
+  function salaYt() { if (sala && modo === "control") sala.enviar("yt", S.yt, 50); }
+  function salaRecibir(k, d) {
+    recibiendo = true;
+    try {
+      if (k === "estado") Object.assign(S, d);
+      else if (k === "textos" && d && Array.isArray(d.sponsors)) { var lib = S.textos.libre; S.textos = Object.assign(copia(FABRICA), conLogos(d)); S.textos.libre = lib || copia(FABRICA.libre); }
+      else if (k === "libre" && d) S.textos.libre = d;
+      else if (k === "yt" && d) { S.yt = d; ytPrender(); }
+      else return;
+      guardar();
+      if (modo === "control") { var a = document.activeElement; if (!(a && $("panel").contains(a) && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) armarTextos(); }
+      render();
+    } finally { recibiendo = false; }
+  }
+  function salaPintar(t, ok) {
+    if (modo !== "control") return;
+    $("sala-estado").textContent = t; $("sala-punto").classList.toggle("ok", !!ok);
+  }
+  function salaLinks() {
+    var c = sala ? sala.codigo() : "", base = location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
+    q.delete("sala"); if (c) q.set("sala", c);
+    var qs = q.toString() ? "?" + q.toString() : "";
+    $("sala-link").value = base + qs + "#salida"; $("sala-mosca").value = base + qs + "#mosca"; $("sala-cod").value = c;
+  }
+  function salaUsar(c) {
+    try { localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c);
+    if (modo === "control") { salaLinks(); sala.olvidar("estado"); sala.olvidar("textos"); sala.olvidar("libre"); if (c) { salaEnviar(); salaYt(); } }
+  }
+  function salaIniciar() {
+    if (modo === "png" || sala) return;
+    sala = Sala.crear("hablemos-de-mecanica-grafica", salaRecibir, salaPintar);
+    var c = Sala.limpiar(Sala.param("sala")), guardada = "";
+    try { guardada = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
+    if (!c) c = guardada;
+    if (!c && modo === "control") c = Sala.nuevoCodigo();
+    try { if (c) localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c);
+    if (modo === "control") salaLinks();
+    /* La salida que recién se abre pide el estado: el panel vuelve a mandar todo */
+    if (modo === "control" && c) salaEnviar(), salaYt();
+  }
+
+  /* ---------- Contador conectado al vivo de YouTube ---------- */
+  var ytReloj = null, ytUlt = 0;
+  var API = "https://www.googleapis.com/youtube/v3/";
+  function ytEstado(t, ok) { if (modo !== "control") return; $("yt-estado").textContent = t; $("yt-punto").classList.toggle("ok", !!ok); }
+  function ytIdDeLink(x) {
+    x = String(x || "").trim();
+    var m = /(?:v=|youtu\.be\/|\/live\/|\/shorts\/|\/embed\/)([\w-]{11})/.exec(x);
+    if (m) return { vid: m[1] };
+    if (/^[\w-]{11}$/.test(x)) return { vid: x };
+    m = /(UC[\w-]{22})/.exec(x); if (m) return { canal: m[1] };
+    m = /@([\w.-]+)/.exec(x); if (m) return { handle: m[1] };
+    return null;
+  }
+  function ytGet(ruta) {
+    return fetch(API + ruta + "&key=" + encodeURIComponent(S.yt.key)).then(function (r) {
+      return r.json().then(function (j) { if (!r.ok) throw new Error((j.error && j.error.message) || ("Error " + r.status)); return j; });
+    });
+  }
+  function ytConectar() {
+    var f = ytIdDeLink(S.yt.fuente);
+    if (!S.yt.key) { ytEstado("Falta la clave de la API de YouTube", false); return; }
+    if (!f) { ytEstado("No reconozco ese link: pegá el link del vivo o el ID del canal", false); return; }
+    ytEstado("Buscando el vivo…", false);
+    var p = f.vid ? Promise.resolve(f.vid)
+      : (f.handle ? ytGet("channels?part=id&forHandle=" + encodeURIComponent("@" + f.handle)).then(function (j) { if (!j.items || !j.items[0]) throw new Error("No encontré ese canal"); return j.items[0].id; }) : Promise.resolve(f.canal))
+        .then(function (canal) { return ytGet("search?part=id&type=video&eventType=live&channelId=" + canal); })
+        .then(function (j) { if (!j.items || !j.items[0]) throw new Error("El canal no está en vivo ahora"); return j.items[0].id.videoId; });
+    p.then(function (vid) { S.yt.vid = vid; S.yt.on = true; guardar(); salaYt(); ytPrender(); }, function (e) { ytEstado(e.message, false); });
+  }
+  function ytLeer() {
+    if (!S.yt.on || !S.yt.vid || !S.yt.key) return;
+    ytGet("videos?part=liveStreamingDetails&id=" + S.yt.vid).then(function (j) {
+      var d = j.items && j.items[0] && j.items[0].liveStreamingDetails;
+      if (!d) { ytEstado("No encuentro ese video", false); return; }
+      if (d.concurrentViewers == null) { ytEstado(d.actualEndTime ? "El vivo terminó" : "Todavía no está en vivo", false); return; }
+      ytUlt = Date.now();
+      var n = Number(d.concurrentViewers) || 0;
+      ytEstado("Conectado al vivo: " + fmtNum.format(n) + " viendo · se actualiza cada 15 s", true);
+      if (n !== S.vistas) { S.vistas = n; recibiendo = true; try { guardar(); } finally { recibiendo = false; } render(); }
+    }, function (e) { ytEstado("YouTube: " + e.message, false); });
+  }
+  function ytPrender() {
+    clearInterval(ytReloj); ytReloj = null;
+    if (modo === "png" || !S.yt.on || !S.yt.vid) return;
+    ytLeer(); ytReloj = setInterval(ytLeer, 15000);
+  }
 
   /* Control y salida en la misma compu */
   window.addEventListener("storage", function (ev) {
@@ -887,6 +1134,8 @@ body.modo-control #marco { right: 460px; }
 
   armarTextos();
   leerModo();
+  salaIniciar();
+  ytPrender();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
 })();
 </script>
