@@ -1,0 +1,546 @@
+<title>Hablemos de Mecánica · Gráfica en vivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Gráfica 16:9 (1920×1080) para vMix: mosca, zócalos de panelistas, zócalos de sponsors,
+   carteles de participación (trivia / mensaje por WhatsApp) y rotador de sponsors.
+   Modos por link: sin nada (control: vista previa + panel), #salida (capas elegidas), #mosca (solo la mosca), #png (exportar).
+   Una sola capa abajo a la izquierda a la vez (panelista, sponsor o cartel). El rotador de sponsors va abajo a la derecha y convive.
+   Look oscuro a propósito: es la paleta del logo (negro, cromo, rojo, bandera a cuadros, onda amarilla). */
+:root {
+  color-scheme: dark;
+  --negro: #060606;
+  --carbon: #111214;
+  --acero: #2a2d31;
+  --rojo: #e3161f;
+  --rojo-osc: #8f0a10;
+  --amarillo: #ffc21a;
+  --naranja: #ff6a00;
+  --blanco: #f4f6f7;
+  --gris: #9aa1a8;
+  --linea: #2b2e33;
+  --chroma: #00b140;
+  --cromo: linear-gradient(180deg, #ffffff 0%, #eef1f3 38%, #a9b1b8 49%, #7f878e 52%, #dfe4e7 64%, #ffffff 100%);
+  --cromo-borde: linear-gradient(90deg, #6d747a, #ffffff 30%, #9aa1a8 55%, #ffffff 80%, #6d747a);
+  --cuadros: conic-gradient(#f4f6f7 25%, #0c0c0c 0 50%, #f4f6f7 0 75%, #0c0c0c 0);
+  --display: "Russo One", "Arial Black", Impact, sans-serif;
+  --cond: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --texto: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fondo: transparent;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--fondo); color: var(--blanco); font-family: var(--texto); overflow: hidden; }
+body.bg-negro { --fondo: var(--negro); }
+body.bg-verde { --fondo: var(--chroma); }
+body.bg-transparente { --fondo: transparent; }
+body.modo-control { --fondo: #0a0a0b; }
+
+/* ---------- Escenario ---------- */
+#marco { position: absolute; inset: 0; overflow: hidden; }
+#escenario { width: 1920px; height: 1080px; position: absolute; left: 50%; top: 50%; transform-origin: center; overflow: hidden; }
+#previa { position: absolute; inset: 0; }
+body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
+#previa.taller { background:
+  radial-gradient(ellipse 60% 50% at 50% 38%, rgba(227,22,31,.18), transparent 70%),
+  repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 2px, transparent 2px 120px),
+  linear-gradient(180deg, #1d1f22, #0b0c0d 70%); }
+#previa.taller::after { content: "VISTA PREVIA"; position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); font: 400 120px var(--display); color: rgba(255,255,255,.04); letter-spacing: .06em; }
+#previa.verde { background: var(--chroma); }
+
+.cromo { background: var(--cromo); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 3px 0 var(--rojo-osc)) drop-shadow(0 6px 10px rgba(0,0,0,.65)); }
+.cromo em { font-style: normal; background: linear-gradient(180deg, #ff6b6b, var(--rojo) 50%, #a80c12); -webkit-background-clip: text; background-clip: text; }
+.tag { display: inline-block; font-family: var(--cond); font-weight: 800; font-style: italic; font-size: 26px; letter-spacing: .16em; text-transform: uppercase;
+  color: #fff; background: linear-gradient(180deg, #ff2a32, var(--rojo) 55%, #b30f16); padding: 3px 22px 2px 16px; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35); white-space: nowrap; }
+
+/* ---------- Mosca ---------- */
+.mosca { position: absolute; right: 56px; top: 36px; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: opacity .5s ease, transform .5s ease; }
+.mosca.fuera { opacity: 0; transform: translateY(-14px); }
+.mosca img { width: 250px; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
+.vivo { display: flex; align-items: center; gap: 10px; font-family: var(--cond); font-weight: 800; font-size: 24px; letter-spacing: .18em; text-transform: uppercase;
+  background: rgba(8,8,9,.82); border: 1.5px solid rgba(255,255,255,.35); border-radius: 999px; padding: 4px 16px 4px 12px; box-shadow: 0 8px 22px rgba(0,0,0,.5); transition: opacity .4s; white-space: nowrap; }
+.vivo.fuera { opacity: 0; }
+.vivo i { width: 14px; height: 14px; border-radius: 50%; background: var(--rojo); box-shadow: 0 0 10px var(--rojo); animation: latido 1.4s ease-in-out infinite; }
+.vivo span { color: var(--gris); font-weight: 700; letter-spacing: .1em; }
+@keyframes latido { 50% { opacity: .35; } }
+
+/* ---------- Zócalo (panelista, sponsor o cartel) ---------- */
+.zoc { position: absolute; left: 70px; bottom: 58px; display: flex; align-items: flex-end; max-width: 1360px;
+  transition: clip-path .65s cubic-bezier(.2,.8,.2,1), opacity .4s; clip-path: inset(-120px -40px -40px -40px); }
+.zoc.fuera { clip-path: inset(-120px 100% -40px -40px); opacity: 0; }
+.zoc .insignia { position: relative; z-index: 3; width: 236px; height: 150px; flex: none; margin-right: -46px; }
+.zoc .insignia img { position: absolute; left: 0; bottom: -14px; width: 236px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.75)); }
+.zoc .barra { position: relative; z-index: 2; min-height: 150px; box-sizing: border-box; min-width: 720px; padding: 16px 86px 22px 72px;
+  display: flex; flex-direction: column; justify-content: center; gap: 6px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.022) 0 1px, transparent 1px 5px),
+    linear-gradient(180deg, #24272b, #0d0e10 55%, #060607);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 52px) 100%, 0 100%);
+  box-shadow: 0 16px 40px rgba(0,0,0,.6); }
+.zoc .barra::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--cromo-borde); }
+.zoc .barra::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, var(--rojo-osc), var(--rojo) 30%, #ff3a40 60%, var(--rojo)); }
+.zoc .cuadros { position: relative; z-index: 1; align-self: stretch; width: 96px; margin-left: -50px; flex: none;
+  background: var(--cuadros) 0 0 / 25px 25px; clip-path: polygon(52px 0, 100% 0, calc(100% - 52px) 100%, 0 100%); opacity: .95; }
+.zoc .cuadros::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.55), transparent 60%); }
+.zoc .fila { display: flex; align-items: center; gap: 16px; }
+.zoc .nom { font-family: var(--display); font-size: 62px; line-height: 1.02; text-transform: uppercase; white-space: nowrap; padding-bottom: 4px; }
+.zoc .sub { font-family: var(--cond); font-weight: 700; font-size: 30px; letter-spacing: .06em; color: var(--gris); white-space: nowrap; }
+.zoc .sub b { color: var(--blanco); font-weight: 700; }
+
+/* Sponsor */
+.zoc .logo-sp { height: 96px; min-width: 96px; max-width: 330px; box-sizing: border-box; padding: 8px 16px; border-radius: 10px; background: #fff;
+  display: grid; place-items: center; box-shadow: 0 0 0 3px rgba(255,255,255,.25), 0 8px 18px rgba(0,0,0,.5); flex: none; }
+.zoc .logo-sp img { max-height: 80px; max-width: 298px; object-fit: contain; display: block; }
+.zoc .logo-sp.oscuro { background: #0c0c0d; }
+.zoc .promo { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1.05; color: var(--blanco); max-width: 700px; text-wrap: balance; }
+.zoc .promo em { font-style: normal; color: var(--amarillo); }
+
+/* Cartel de participación */
+.zoc .tit { font-family: var(--display); font-size: 58px; line-height: 1.02; text-transform: uppercase; max-width: 1000px; text-wrap: balance; padding-bottom: 4px; }
+.zoc .wa { display: flex; align-items: center; gap: 14px; font-family: var(--cond); font-weight: 700; font-size: 32px; color: var(--gris); white-space: nowrap; }
+.zoc .wa svg { width: 40px; height: 40px; flex: none; }
+.zoc .wa .num { font-family: var(--display); font-weight: 400; font-size: 40px; letter-spacing: .02em; color: var(--amarillo); text-shadow: 0 0 18px rgba(255,194,26,.35); }
+.onda { display: flex; align-items: center; gap: 4px; height: 40px; margin-left: 6px; }
+.onda i { width: 5px; border-radius: 3px; background: linear-gradient(180deg, var(--amarillo), var(--naranja) 60%, var(--rojo)); height: 30%; animation: onda 1s ease-in-out infinite; }
+.onda i:nth-child(2) { animation-delay: -.2s; } .onda i:nth-child(3) { animation-delay: -.5s; } .onda i:nth-child(4) { animation-delay: -.1s; }
+.onda i:nth-child(5) { animation-delay: -.7s; } .onda i:nth-child(6) { animation-delay: -.35s; } .onda i:nth-child(7) { animation-delay: -.6s; }
+@keyframes onda { 0%, 100% { height: 25%; } 50% { height: 100%; } }
+
+/* ---------- Rotador de sponsors ---------- */
+.rot { position: absolute; right: 56px; bottom: 58px; width: 360px; transition: opacity .5s, transform .5s; }
+.rot.fuera { opacity: 0; transform: translateY(20px); }
+.rot .cab { display: flex; align-items: center; gap: 10px; margin-bottom: -2px; }
+.rot .cab .tag { font-size: 20px; padding: 2px 18px 1px 12px; }
+.rot .cab b { flex: 1; height: 12px; background: var(--cuadros) 0 0 / 12px 12px; opacity: .9; }
+.rot .caja { position: relative; height: 132px; border-radius: 0 0 12px 12px; background: #fff; border-top: 4px solid transparent;
+  border-image: var(--cromo-borde) 1; box-shadow: 0 14px 34px rgba(0,0,0,.55); overflow: hidden; }
+.rot .item-rot { position: absolute; inset: 0; display: grid; place-items: center; padding: 14px 22px; box-sizing: border-box; opacity: 0; transition: opacity .7s; }
+.rot .item-rot.ve { opacity: 1; }
+.rot .item-rot img { max-width: 316px; max-height: 100px; object-fit: contain; display: block; }
+.rot .item-rot b { font-family: var(--display); font-weight: 400; font-size: 40px; color: var(--negro); text-transform: uppercase; text-align: center; line-height: 1; }
+.rot .caja::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--rojo); }
+
+/* ---------- Animaciones ---------- */
+body.sin-anim *, body.sin-anim *::before, body.sin-anim *::after { transition: none !important; animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .mosca, .vivo, .zoc, .rot, .item-rot { transition: none; } .onda i, .vivo i { animation: none; } }
+
+/* ---------- Panel ---------- */
+body:not(.modo-control) #panel { display: none !important; }
+body.modo-control #marco { right: 460px; }
+#panel { position: fixed; top: 0; right: 0; bottom: 0; width: 460px; box-sizing: border-box; background: #0f1012; border-left: 1px solid var(--linea); overflow-y: auto;
+  padding: calc(14px + env(safe-area-inset-top, 0px)) 18px calc(24px + env(safe-area-inset-bottom, 0px)); font-size: 14px; }
+@media (max-width: 900px) { body.modo-control #marco { right: 0; bottom: 55%; } #panel { top: 45%; width: 100%; border-left: 0; border-top: 1px solid var(--linea); } }
+#panel h3 { font-family: var(--display); font-weight: 400; font-size: 21px; text-transform: uppercase; margin: 0; }
+#panel h4 { font-family: var(--cond); font-weight: 800; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #ff4a50; margin: 22px 0 8px; }
+.nota { color: var(--gris); font-size: 12.5px; line-height: 1.45; margin: 6px 0 0; }
+.botones { display: flex; flex-wrap: wrap; gap: 6px; }
+#panel button { font: 600 13px var(--texto); color: var(--blanco); background: #1e2023; border: 1px solid var(--linea); border-radius: 8px; padding: 8px 11px; cursor: pointer; }
+#panel button:hover { border-color: var(--rojo); }
+#panel button:focus-visible, #panel input:focus, #panel select:focus, #panel textarea:focus { outline: 2px solid var(--rojo); outline-offset: 1px; }
+#panel button.activo { background: var(--rojo); border-color: var(--rojo); color: #fff; }
+#panel button kbd { font-family: var(--cond); font-weight: 700; opacity: .7; margin-left: 4px; }
+#panel input[type=text], #panel select, #panel textarea { width: 100%; box-sizing: border-box; background: #17191b; border: 1px solid var(--linea); border-radius: 8px; color: var(--blanco); font: inherit; padding: 7px 9px; }
+#panel input[type=file] { font-size: 12px; color: var(--gris); max-width: 100%; }
+#panel label { display: block; font-size: 12px; color: var(--gris); margin: 6px 0 3px; }
+#panel label.chk { display: flex; gap: 6px; align-items: center; margin-top: 8px; }
+.item { border: 1px solid var(--linea); border-radius: 10px; padding: 8px 10px 10px; margin-bottom: 8px; }
+.item .fila { display: flex; gap: 6px; align-items: center; justify-content: space-between; }
+.item .fila b { font-family: var(--display); font-weight: 400; font-size: 15px; text-transform: uppercase; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.mini-logo { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+.mini-logo img { height: 34px; max-width: 120px; object-fit: contain; background: #fff; border-radius: 5px; padding: 3px 6px; }
+.teclas { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; color: var(--gris); font-size: 13px; }
+.teclas kbd { font-family: var(--cond); font-weight: 700; color: var(--blanco); background: #1e2023; border: 1px solid var(--linea); border-radius: 5px; padding: 1px 7px; text-align: center; }
+.estado { color: var(--amarillo); font-size: 12px; min-height: 1em; margin-top: 6px; }
+</style>
+
+<div id="marco">
+  <div id="escenario">
+    <div id="previa"></div>
+
+    <div class="zoc fuera" id="zoc" aria-live="polite">
+      <div class="insignia"><img data-logo alt="Hablemos de Mecánica"></div>
+      <div class="barra" id="z-barra"></div>
+      <div class="cuadros"></div>
+    </div>
+
+    <div class="rot fuera" id="rot" aria-live="off">
+      <div class="cab"><span class="tag" id="rot-tag">Acompañan</span><b></b></div>
+      <div class="caja" id="rot-caja"></div>
+    </div>
+
+    <div class="mosca" id="mosca">
+      <img data-logo alt="Hablemos de Mecánica">
+      <div class="vivo" id="vivo"><i></i>En vivo <span id="vivo-txt"></span></div>
+    </div>
+  </div>
+</div>
+
+<aside id="panel" aria-label="Panel de gráfica">
+  <h3>Hablemos de Mecánica · Gráfica</h3>
+  <p class="nota">Esta es la ventana de control. La que captura vMix es el mismo link terminado en <b>#salida</b>; las dos se sincronizan solas.</p>
+
+  <h4>Siempre al aire</h4>
+  <div class="botones">
+    <button type="button" id="b-mosca">Mosca <kbd>M</kbd></button>
+    <button type="button" id="b-vivo">Cartel En vivo <kbd>V</kbd></button>
+    <button type="button" id="b-rot">Rotador de sponsors <kbd>J</kbd></button>
+    <button type="button" id="b-limpiar">Sacar zócalo <kbd>0</kbd></button>
+  </div>
+
+  <h4>Panelistas</h4>
+  <div class="botones" id="b-personas"></div>
+  <h4>Sponsors</h4>
+  <div class="botones" id="b-sponsors"></div>
+  <h4>Participá</h4>
+  <div class="botones" id="b-ctas"></div>
+
+  <h4>Fondo de la salida</h4>
+  <div class="botones" id="b-fondo">
+    <button type="button" data-bg="transparente">Transparente</button>
+    <button type="button" data-bg="verde">Verde chroma</button>
+    <button type="button" data-bg="negro">Negro</button>
+  </div>
+  <p class="nota">Verde: en vMix, Desktop Capture de la ventana de salida con Chroma Key. Transparente: para usar el link como Web Browser input.</p>
+  <h4>Fondo de la vista previa (solo acá)</h4>
+  <div class="botones" id="b-previa">
+    <button type="button" data-previa="taller">Taller</button>
+    <button type="button" data-previa="verde">Verde</button>
+    <button type="button" data-previa="">Ninguno</button>
+  </div>
+
+  <h4>Datos generales</h4>
+  <div class="dos">
+    <div><label for="g-wa">WhatsApp</label><input id="g-wa" type="text" autocomplete="off"></div>
+    <div><label for="g-vivo">Al lado de “En vivo”</label><input id="g-vivo" type="text" autocomplete="off"></div>
+  </div>
+  <div class="dos">
+    <div><label for="g-rot-tag">Título del rotador</label><input id="g-rot-tag" type="text" autocomplete="off"></div>
+    <div><label for="g-rot-seg">Segundos por sponsor</label><input id="g-rot-seg" type="text" inputmode="numeric" autocomplete="off"></div>
+  </div>
+
+  <h4>Textos de los panelistas</h4>
+  <div id="p-personas"></div>
+  <button type="button" id="b-mas-persona">Agregar panelista</button>
+
+  <h4>Sponsors</h4>
+  <p class="nota">Cargá el logo de cada uno (PNG con fondo transparente va mejor). Si no hay logo, sale el nombre. En la promo, lo que va entre asteriscos sale en amarillo: <b>10% off con el código *HDM*</b>.</p>
+  <div id="p-sponsors"></div>
+  <button type="button" id="b-mas-sponsor">Agregar sponsor</button>
+
+  <h4>Carteles de participación</h4>
+  <p class="nota">Lo que va entre asteriscos sale en rojo: <b>Participá de la *trivia*</b>. El número es el de WhatsApp de arriba.</p>
+  <div id="p-ctas"></div>
+  <button type="button" id="b-mas-cta">Agregar cartel</button>
+
+  <h4>Teclado y Stream Deck</h4>
+  <div class="teclas">
+    <kbd>1–9</kbd><span>Zócalo de ese panelista (otra vez lo saca)</span>
+    <kbd>Q W E R T Y U I O</kbd><span>Zócalo de sponsor 1 a 9</span>
+    <kbd>A S D F G</kbd><span>Cartel de participación 1 a 5 (trivia, mensaje…)</span>
+    <kbd>0</kbd><span>Saca el zócalo</span>
+    <kbd>J</kbd><span>Rotador de sponsors</span>
+    <kbd>L</kbd><span>Saca zócalo y rotador</span>
+    <kbd>M</kbd><span>Mosca</span>
+    <kbd>V</kbd><span>Cartel “En vivo” debajo de la mosca</span>
+    <kbd>B</kbd><span>Fondo de la salida</span>
+    <kbd>F</kbd><span>Pantalla completa</span>
+  </div>
+
+  <h4>Copiar o cargar los textos</h4>
+  <div class="botones"><button type="button" id="b-copiar">Copiar textos</button><button type="button" id="b-pegar">Cargar textos pegados</button><button type="button" id="b-reset">Volver a los textos de fábrica</button></div>
+  <label for="i-json">Textos (incluye los logos cargados)</label><textarea id="i-json" rows="3" spellcheck="false"></textarea>
+  <div class="estado" id="estado" role="status"></div>
+</aside>
+
+<script>
+(function () {
+  "use strict";
+  var LOGO = "{{IMG:logo.png}}";
+  var TECLAS_SP = "qwertyuio", TECLAS_CTA = "asdfg";
+  var CLAVE = "hablemos-de-mecanica-grafica-v1";
+  var ICONO_WA = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><path fill="#fff" d="M20 8.5a11.5 11.5 0 0 0-9.9 17.3L8.6 31.4l5.8-1.5A11.5 11.5 0 1 0 20 8.5Zm0 2.1a9.4 9.4 0 1 1-4.8 17.5l-.4-.2-3.3.9.9-3.2-.2-.4A9.4 9.4 0 0 1 20 10.6Zm-3.8 4.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.3-1.1c-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.6-2.8-1.8-1-.9-1.7-2-1.9-2.4-.2-.4 0-.5.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.6l-1.1-2.6c-.2-.6-.5-.6-.7-.6h-.6Z"/></svg>';
+  var ONDA = '<span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>';
+
+  var FABRICA = {
+    wa: "+54 9 11 7343-4292",
+    vivo: "· Lunes 20 h",
+    rotTag: "Acompañan",
+    rotSeg: 8,
+    personas: [
+      { nom: "Nombre Apellido", rol: "Conducción", extra: "" },
+      { nom: "Nombre Apellido", rol: "Panelista", extra: "" },
+      { nom: "Nombre Apellido", rol: "Panelista", extra: "" },
+      { nom: "Nombre Apellido", rol: "Invitado", extra: "" }
+    ],
+    sponsors: [
+      { vol: "Auspicia", nom: "Sponsor 1", promo: "Texto o promo del sponsor", logo: "", oscuro: false, rot: true },
+      { vol: "Auspicia", nom: "Sponsor 2", promo: "Texto o promo del sponsor", logo: "", oscuro: false, rot: true },
+      { vol: "Acompaña", nom: "Sponsor 3", promo: "Texto o promo del sponsor", logo: "", oscuro: false, rot: true }
+    ],
+    ctas: [
+      { tag: "Trivia", tit: "¡Participá de la *trivia*!", txt: "Mandá tu respuesta al" },
+      { tag: "Tu mensaje", tit: "Dejá tu *mensaje*", txt: "Escribinos por WhatsApp al" }
+    ]
+  };
+
+  function copia(o) { return JSON.parse(JSON.stringify(o)); }
+  var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, capa: null, fondo: "transparente", previa: "taller" };
+  try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
+  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con logos más livianos."); } }
+
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
+  function resaltar(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  function sinAst(t) { return String(t || "").replace(/\*/g, ""); }
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-logo]"), function (i) { i.src = LOGO; });
+
+  /* ---------- Modo ---------- */
+  var modo = "control";
+  function leerModo() {
+    var h = location.hash;
+    modo = h === "#salida" ? "salida" : h === "#mosca" ? "mosca" : h === "#png" ? "png" : "control";
+    document.body.className = "modo-" + modo;
+    escalar(); render();
+  }
+  window.addEventListener("hashchange", leerModo);
+  function escalar() {
+    var m = $("marco"), k = Math.min(m.clientWidth / 1920, m.clientHeight / 1080);
+    $("escenario").style.transform = "translate(-50%, -50%) scale(" + k + ")";
+  }
+  window.addEventListener("resize", escalar);
+
+  /* ---------- Contenido del zócalo ---------- */
+  function htmlCapa(c) {
+    var T = S.textos, x;
+    if (!c) return null;
+    if (c.t === "p" && (x = T.personas[c.i])) {
+      return '<div class="nom cromo">' + esc(x.nom) + '</div>' +
+        '<div class="fila">' + (x.rol ? '<span class="tag">' + esc(x.rol) + '</span>' : "") + (x.extra ? '<span class="sub">' + esc(x.extra) + "</span>" : "") + "</div>";
+    }
+    if (c.t === "s" && (x = T.sponsors[c.i])) {
+      var cab = x.vol ? '<div class="fila"><span class="tag">' + esc(x.vol) + "</span></div>" : "";
+      var marca = x.logo ? '<div class="logo-sp' + (x.oscuro ? " oscuro" : "") + '"><img src="' + x.logo + '" alt="' + esc(x.nom) + '"></div>'
+                         : '<div class="nom cromo">' + esc(x.nom) + "</div>";
+      return cab + '<div class="fila">' + marca + (x.promo ? '<div class="promo">' + resaltar(x.promo) + "</div>" : "") + "</div>";
+    }
+    if (c.t === "c" && (x = T.ctas[c.i])) {
+      return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
+        '<div class="tit cromo">' + resaltar(x.tit) + "</div>" +
+        '<div class="wa">' + ICONO_WA + (x.txt ? "<span>" + esc(x.txt) + "</span>" : "") + '<span class="num">' + esc(T.wa) + "</span>" + ONDA + "</div>";
+    }
+    return null;
+  }
+
+  /* ---------- Rotador ---------- */
+  var rotI = 0, rotT = null, rotFirma = "";
+  function rotLista() { return S.textos.sponsors.filter(function (x) { return x.rot !== false && (x.logo || x.nom); }); }
+  function rotArmar() {
+    var L = rotLista(), firma = JSON.stringify(L.map(function (x) { return [x.nom, x.logo.length, x.logo.slice(-40)]; }));
+    if (firma === rotFirma) return;
+    rotFirma = firma; rotI = 0;
+    $("rot-caja").innerHTML = L.map(function (x, i) {
+      return '<div class="item-rot' + (i === 0 ? " ve" : "") + '">' + (x.logo ? '<img src="' + x.logo + '" alt="' + esc(x.nom) + '">' : "<b>" + esc(x.nom) + "</b>") + "</div>";
+    }).join("");
+  }
+  function rotPaso() {
+    clearTimeout(rotT);
+    var it = $("rot-caja").children;
+    if (S.rot && it.length > 1 && modo !== "png") {
+      rotT = setTimeout(function () {
+        it[rotI % it.length].classList.remove("ve"); rotI = (rotI + 1) % it.length; it[rotI].classList.add("ve"); rotPaso();
+      }, Math.max(2, Number(S.textos.rotSeg) || 8) * 1000);
+    }
+  }
+
+  /* ---------- Render ---------- */
+  function render() {
+    var b = document.body, T = S.textos;
+    if (modo !== "control") { b.classList.remove("bg-negro", "bg-verde", "bg-transparente"); b.classList.add("bg-" + S.fondo); }
+    var soloMosca = modo === "mosca";
+    $("mosca").classList.toggle("fuera", !S.mosca && !soloMosca);
+    $("vivo").classList.toggle("fuera", !S.vivo);
+    $("vivo-txt").textContent = T.vivo || "";
+
+    var h = soloMosca ? null : htmlCapa(S.capa);
+    $("zoc").classList.toggle("fuera", !h);
+    if (h) $("z-barra").innerHTML = h;
+
+    rotArmar();
+    $("rot-tag").textContent = T.rotTag || ""; $("rot-tag").hidden = !T.rotTag;
+    $("rot").classList.toggle("fuera", soloMosca || !S.rot || !$("rot-caja").children.length);
+    rotPaso();
+
+    $("previa").className = modo === "control" ? S.previa : "";
+
+    if (modo !== "control") return;
+    $("b-mosca").classList.toggle("activo", S.mosca);
+    $("b-vivo").classList.toggle("activo", S.vivo);
+    $("b-rot").classList.toggle("activo", S.rot);
+    function es(t, i) { return S.capa && S.capa.t === t && S.capa.i === i ? "activo" : ""; }
+    $("b-personas").innerHTML = T.personas.map(function (x, i) {
+      return '<button type="button" data-capa="p" data-i="' + i + '" class="' + es("p", i) + '">' + esc(x.nom || "Sin nombre") + (i < 9 ? " <kbd>" + (i + 1) + "</kbd>" : "") + "</button>";
+    }).join("");
+    $("b-sponsors").innerHTML = T.sponsors.map(function (x, i) {
+      return '<button type="button" data-capa="s" data-i="' + i + '" class="' + es("s", i) + '">' + esc(x.nom || "Sponsor") + (i < 9 ? " <kbd>" + TECLAS_SP[i].toUpperCase() + "</kbd>" : "") + "</button>";
+    }).join("");
+    $("b-ctas").innerHTML = T.ctas.map(function (x, i) {
+      return '<button type="button" data-capa="c" data-i="' + i + '" class="' + es("c", i) + '">' + esc(sinAst(x.tit) || "Cartel") + (i < 5 ? " <kbd>" + TECLAS_CTA[i].toUpperCase() + "</kbd>" : "") + "</button>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#b-fondo button"), function (x) { x.classList.toggle("activo", x.dataset.bg === S.fondo); });
+    Array.prototype.forEach.call(document.querySelectorAll("#b-previa button"), function (x) { x.classList.toggle("activo", x.dataset.previa === S.previa); });
+  }
+
+  function campo(id, et, v) { return '<label for="' + id + '">' + et + '</label><input id="' + id + '" type="text" autocomplete="off" value="' + esc(v) + '">'; }
+  function armarTextos() {
+    var T = S.textos;
+    $("g-wa").value = T.wa; $("g-vivo").value = T.vivo; $("g-rot-tag").value = T.rotTag; $("g-rot-seg").value = T.rotSeg;
+    $("p-personas").innerHTML = T.personas.map(function (x, i) {
+      return '<div class="item"><div class="fila"><b>Panelista ' + (i + 1) + '</b><button type="button" data-borrar="personas" data-i="' + i + '">Quitar</button></div>' +
+        campo("pn-" + i, "Nombre", x.nom) + '<div class="dos"><div>' + campo("pr-" + i, "Rol (en rojo)", x.rol) + "</div><div>" + campo("px-" + i, "Extra (ej. @usuario)", x.extra) + "</div></div></div>";
+    }).join("");
+    $("p-sponsors").innerHTML = T.sponsors.map(function (x, i) {
+      return '<div class="item"><div class="fila"><b>Sponsor ' + (i + 1) + '</b><button type="button" data-borrar="sponsors" data-i="' + i + '">Quitar</button></div>' +
+        '<div class="dos"><div>' + campo("sn-" + i, "Nombre", x.nom) + "</div><div>" + campo("sv-" + i, "Etiqueta (Auspicia…)", x.vol) + "</div></div>" +
+        campo("sp-" + i, "Promo / texto", x.promo) +
+        '<label for="sl-' + i + '">Logo</label><div class="mini-logo">' + (x.logo ? '<img src="' + x.logo + '" alt="">' : "") +
+        '<input id="sl-' + i + '" type="file" accept="image/*">' + (x.logo ? '<button type="button" data-sin-logo="' + i + '">Sacar logo</button>' : "") + "</div>" +
+        '<label class="chk"><input id="so-' + i + '" type="checkbox"' + (x.oscuro ? " checked" : "") + "> Logo claro: caja negra en vez de blanca</label>" +
+        '<label class="chk"><input id="sr-' + i + '" type="checkbox"' + (x.rot !== false ? " checked" : "") + "> Va en el rotador</label></div>";
+    }).join("");
+    $("p-ctas").innerHTML = T.ctas.map(function (x, i) {
+      return '<div class="item"><div class="fila"><b>Cartel ' + (i + 1) + '</b><button type="button" data-borrar="ctas" data-i="' + i + '">Quitar</button></div>' +
+        '<div class="dos"><div>' + campo("ce-" + i, "Etiqueta", x.tag) + "</div><div>" + campo("cx-" + i, "Antes del número", x.txt) + "</div></div>" +
+        campo("ct-" + i, "Título", x.tit) + "</div>";
+    }).join("");
+  }
+
+  /* ---------- Logos: se achican antes de guardarlos ---------- */
+  function cargarLogo(i, archivo) {
+    if (!archivo) return;
+    var fr = new FileReader();
+    fr.onload = function () {
+      var im = new Image();
+      im.onload = function () {
+        var k = Math.min(1, 640 / im.width, 260 / im.height), c = document.createElement("canvas");
+        c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+        c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+        S.textos.sponsors[i].logo = c.toDataURL("image/png");
+        guardar(); armarTextos(); render(); aviso("Logo cargado.");
+      };
+      im.onerror = function () { aviso("No se pudo abrir esa imagen."); };
+      im.src = fr.result;
+    };
+    fr.readAsDataURL(archivo);
+  }
+
+  /* ---------- Acciones ---------- */
+  function capa(t, i) {
+    var lista = { p: "personas", s: "sponsors", c: "ctas" }[t];
+    if (i >= S.textos[lista].length) return;
+    S.capa = S.capa && S.capa.t === t && S.capa.i === i ? null : { t: t, i: i };
+    guardar(); render();
+  }
+  function aviso(t) { $("estado").textContent = t; clearTimeout(aviso.t); aviso.t = setTimeout(function () { $("estado").textContent = ""; }, 4000); }
+  function cambiar(fn) { fn(); guardar(); render(); }
+
+  document.addEventListener("keydown", function (ev) {
+    if (modo === "png") return;
+    var tag = (ev.target && ev.target.tagName) || "";
+    if (/INPUT|TEXTAREA|SELECT/.test(tag)) { if (ev.key === "Escape") ev.target.blur(); return; }
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    var k = ev.key.toLowerCase();
+    if (k >= "1" && k <= "9") capa("p", Number(k) - 1);
+    else if (TECLAS_SP.indexOf(k) >= 0) capa("s", TECLAS_SP.indexOf(k));
+    else if (TECLAS_CTA.indexOf(k) >= 0) capa("c", TECLAS_CTA.indexOf(k));
+    else if (k === "0") cambiar(function () { S.capa = null; });
+    else if (k === "l" || k === "escape") cambiar(function () { S.capa = null; S.rot = false; });
+    else if (k === "j") cambiar(function () { S.rot = !S.rot; });
+    else if (k === "m") cambiar(function () { S.mosca = !S.mosca; });
+    else if (k === "v") cambiar(function () { S.vivo = !S.vivo; });
+    else if (k === "b") cambiar(function () { var F = ["transparente", "verde", "negro"]; S.fondo = F[(F.indexOf(S.fondo) + 1) % 3]; });
+    else if (k === "f") {
+      if (!document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function () {});
+      else if (document.exitFullscreen) document.exitFullscreen().catch(function () {});
+    }
+  });
+
+  $("panel").addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return;
+    var T = S.textos;
+    if (b.dataset.capa) capa(b.dataset.capa, Number(b.dataset.i));
+    else if (b.dataset.bg) cambiar(function () { S.fondo = b.dataset.bg; });
+    else if (b.dataset.previa !== undefined) cambiar(function () { S.previa = b.dataset.previa; });
+    else if (b.id === "b-mosca") cambiar(function () { S.mosca = !S.mosca; });
+    else if (b.id === "b-vivo") cambiar(function () { S.vivo = !S.vivo; });
+    else if (b.id === "b-rot") cambiar(function () { S.rot = !S.rot; });
+    else if (b.id === "b-limpiar") cambiar(function () { S.capa = null; });
+    else if (b.dataset.borrar) { T[b.dataset.borrar].splice(Number(b.dataset.i), 1); S.capa = null; guardar(); armarTextos(); render(); }
+    else if (b.dataset.sinLogo) { T.sponsors[Number(b.dataset.sinLogo)].logo = ""; guardar(); armarTextos(); render(); }
+    else if (b.id === "b-mas-persona") { T.personas.push({ nom: "Nombre Apellido", rol: "Panelista", extra: "" }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-mas-sponsor") { T.sponsors.push({ vol: "Auspicia", nom: "Sponsor", promo: "", logo: "", oscuro: false, rot: true }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-mas-cta") { T.ctas.push({ tag: "Participá", tit: "Título *resaltado*", txt: "Escribinos al" }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-copiar") {
+      var txt = JSON.stringify(T); $("i-json").value = txt;
+      try { navigator.clipboard.writeText(txt).then(function () { aviso("Textos copiados."); }, function () { $("i-json").select(); aviso("Seleccioné los textos: copialos con Ctrl+C."); }); }
+      catch (e) { $("i-json").select(); aviso("Seleccioné los textos: copialos con Ctrl+C."); }
+    }
+    else if (b.id === "b-pegar") {
+      try { var d = JSON.parse($("i-json").value); if (!Array.isArray(d.personas) || !Array.isArray(d.sponsors) || !Array.isArray(d.ctas)) throw 0; S.textos = Object.assign(copia(FABRICA), d); S.capa = null; guardar(); armarTextos(); render(); aviso("Textos cargados."); }
+      catch (e) { aviso("No se pudo leer: pegá el texto completo que copiaste con Copiar textos."); }
+    }
+    else if (b.id === "b-reset") {
+      if (b.dataset.seguro !== "1") { b.dataset.seguro = "1"; b.textContent = "Tocá de nuevo para confirmar"; setTimeout(function () { b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica"; }, 3000); return; }
+      b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica";
+      S.textos = copia(FABRICA); S.capa = null; guardar(); armarTextos(); render(); aviso("Textos de fábrica cargados.");
+    }
+  });
+
+  var CAMPOS = { pn: ["personas", "nom"], pr: ["personas", "rol"], px: ["personas", "extra"],
+                 sn: ["sponsors", "nom"], sv: ["sponsors", "vol"], sp: ["sponsors", "promo"],
+                 ce: ["ctas", "tag"], ct: ["ctas", "tit"], cx: ["ctas", "txt"] };
+  $("panel").addEventListener("input", function (ev) {
+    var el = ev.target, id = el.id, T = S.textos, m = /^([a-z]{2})-(\d+)$/.exec(id);
+    if (id === "g-wa") T.wa = el.value;
+    else if (id === "g-vivo") T.vivo = el.value;
+    else if (id === "g-rot-tag") T.rotTag = el.value;
+    else if (id === "g-rot-seg") T.rotSeg = el.value;
+    else if (m && CAMPOS[m[1]]) T[CAMPOS[m[1]][0]][+m[2]][CAMPOS[m[1]][1]] = el.value;
+    else return;
+    guardar(); render();
+  });
+  $("panel").addEventListener("change", function (ev) {
+    var el = ev.target, m = /^(s[lor])-(\d+)$/.exec(el.id); if (!m) return;
+    var i = +m[2];
+    if (m[1] === "sl") cargarLogo(i, el.files && el.files[0]);
+    else if (m[1] === "so") { S.textos.sponsors[i].oscuro = el.checked; guardar(); render(); }
+    else if (m[1] === "sr") { S.textos.sponsors[i].rot = el.checked; guardar(); render(); }
+  });
+
+  /* Control y salida en la misma compu */
+  window.addEventListener("storage", function (ev) {
+    if (ev.key !== CLAVE || !ev.newValue) return;
+    try {
+      S = Object.assign(S, JSON.parse(ev.newValue));
+      var a = document.activeElement;
+      if (!(a && $("panel").contains(a) && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) armarTextos();
+      render();
+    } catch (e) {}
+  });
+
+  /* Para exportar PNG desde el script */
+  window.__mostrar = function (o) {
+    document.body.classList.add("sin-anim");
+    S.mosca = !!o.mosca; S.vivo = !!o.vivo; S.rot = !!o.rot; S.capa = o.capa || null;
+    rotFirma = ""; render();
+    if (o.previa) $("previa").className = o.previa;
+  };
+  window.__textos = function () { return S.textos; };
+
+  armarTextos();
+  leerModo();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
+})();
+</script>
