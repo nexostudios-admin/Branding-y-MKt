@@ -56,7 +56,7 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
   const final = path.join(sal, 'Hablemos_de_Mecanica_tanda_publicitaria.mp4');
   run('ffmpeg', ['-v', 'error', '-y', ...VIDEOS.flatMap(f => ['-i', f]), '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'lista.txt'), '-i', BOXES,
     '-filter_complex', filtro, '-map', '[v]', '-map', '[a]',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '4M', '-bufsize', '8M', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', final]);
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log('listo', final, dura(final).toFixed(1) + ' s');
