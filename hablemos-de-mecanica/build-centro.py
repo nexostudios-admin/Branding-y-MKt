@@ -146,7 +146,7 @@ footer div {{ display: grid; flex: 1; }} footer b {{ color: var(--blanco); font:
 <header><img src="{logo}" alt="Hablemos de Mecánica"><h1>Hablemos de Mecánica<small>Producción en vivo · Lunes 20 h</small></h1>
 <nav aria-label="Secciones"><a href="#vivo">Al aire</a><a href="#sponsors">Sponsors</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#tanda">Tanda</a><a href="#anim">Animados</a><a href="#png">PNG</a></nav><a class="nexo" href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><small>Una producción de</small><img src="{nexo}" alt="Nexo Studios"></a></header>
 <main>{"".join(partes)}</main>
-<footer><img src="{logo}" alt="" class="f-hdm"><div><b>Hablemos de Mecánica</b><span>Lunes 20 h · En vivo por @vowstreaming</span></div><a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><img src="{nexo}" alt="Nexo Studios" class="f-nexo"></a></footer>
+<footer><img src="{logo}" alt="" class="f-hdm"><div><b>Hablemos de Mecánica</b><span>Lunes 20 h · En vivo desde Nexo Studios por el canal de Hablemos de Mecánica</span></div><a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><img src="{nexo}" alt="Nexo Studios" class="f-nexo"></a></footer>
 </body></html>
 '''
 open(os.path.join(aqui, "index.html"), "w").write(pagina)

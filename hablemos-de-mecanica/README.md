@@ -1,6 +1,6 @@
 # Hablemos de Mecánica · Gráfica en vivo
 
-Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación (trivia y mensajes por WhatsApp) y rotador de sponsors para vMix, en 1920×1080. Programa de Nexo Studios, **lunes 20 h**, en vivo por @vowstreaming.
+Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación (trivia y mensajes por WhatsApp) y rotador de sponsors para vMix, en 1920×1080. Programa de Nexo Studios, **lunes 20 h**, en vivo desde Nexo Studios por el canal de YouTube de Hablemos de Mecánica.
 
 ![Vista previa](vista-previa.jpg)
 
