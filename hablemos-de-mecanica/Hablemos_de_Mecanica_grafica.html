@@ -137,6 +137,33 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 /* Entradas, salidas y brillos van por JS (Web Animations), así la salida en vivo y los videos exportados son idénticos. */
 @media (prefers-reduced-motion: reduce) { .onda i, .vivo i { animation: none; } }
 
+/* ---------- Contador de personas viendo ---------- */
+.cont { position: absolute; left: 56px; top: 48px; display: flex; align-items: stretch; height: 104px; }
+.cont.fuera { visibility: hidden; }
+.cont .ojo { position: relative; z-index: 3; width: 112px; flex: none; display: grid; place-items: center; padding-right: 14px; box-sizing: border-box;
+  background: linear-gradient(180deg, #ff2a32, var(--rojo) 55%, #a70d14); clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.35); }
+.cont .ojo svg { width: 58px; height: 58px; filter: drop-shadow(0 2px 3px rgba(0,0,0,.4)); }
+.cont .ojo .pupila { animation: mira 8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes mira { 0%, 40%, 100% { transform: translateX(0); } 48%, 58% { transform: translateX(-3px); } 66%, 76% { transform: translateX(3px); } 84% { transform: translateX(0); } }
+.cont .cuerpo { position: relative; z-index: 2; margin-left: -26px; padding: 0 70px 0 50px; display: flex; align-items: center; gap: 20px;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.022) 0 1px, transparent 1px 5px), linear-gradient(180deg, #24272b, #0d0e10 55%, #060607);
+  clip-path: polygon(26px 0, 100% 0, calc(100% - 40px) 100%, 0 100%); box-shadow: 0 14px 34px rgba(0,0,0,.55); }
+.cont .cuerpo::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--cromo-borde); }
+.cont .cuerpo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; transform-origin: left; background: linear-gradient(90deg, var(--rojo-osc), var(--rojo) 30%, #ff3a40 60%, var(--rojo)); }
+.cont .cuadros { position: relative; z-index: 1; width: 74px; margin-left: -38px; flex: none; background: var(--cuadros) 0 0 / 20px 20px; clip-path: polygon(40px 0, 100% 0, calc(100% - 40px) 100%, 0 100%); }
+.cont .cuadros::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.55), transparent 60%); }
+.cont .num { display: flex; font-family: var(--display); font-size: 66px; line-height: 1; height: 1.04em; padding-top: 4px;
+  filter: drop-shadow(0 3px 0 var(--rojo-osc)) drop-shadow(0 6px 10px rgba(0,0,0,.65)); }
+.cont .dig { display: block; height: 1em; overflow: hidden; }
+.cont .dig .col { display: flex; flex-direction: column; transition: transform 1.1s cubic-bezier(.25,.9,.25,1); }
+.cont .dig i, .cont .sep { display: block; height: 1em; font-style: normal; text-align: center; background: var(--cromo); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.cont .sep { width: .3em; }
+.cont .txt { display: flex; flex-direction: column; font-family: var(--cond); text-transform: uppercase; line-height: 1; white-space: nowrap; }
+.cont .txt span { font-weight: 700; font-size: 26px; letter-spacing: .14em; color: var(--gris); }
+.cont .txt b { font-weight: 800; font-style: italic; font-size: 30px; letter-spacing: .08em; color: var(--blanco); display: flex; align-items: center; gap: 8px; }
+.cont .txt b::before { content: ""; width: 11px; height: 11px; border-radius: 50%; background: var(--rojo); box-shadow: 0 0 8px var(--rojo); animation: latido 1.6s ease-in-out infinite; }
+
 /* ---------- Panel ---------- */
 body:not(.modo-control) #panel { display: none !important; }
 body.modo-control #marco { right: 460px; }
@@ -185,6 +212,12 @@ body.modo-control #marco { right: 460px; }
       <div class="caja" id="rot-caja"></div>
     </div>
 
+    <div class="cont fuera" id="cont" role="status" aria-live="off">
+      <div class="ojo"><svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M32 14C18 14 7.5 23.6 3 32c4.5 8.4 15 18 29 18s24.5-9.6 29-18c-4.5-8.4-15-18-29-18Zm0 30.5A12.5 12.5 0 1 1 32 19.5a12.5 12.5 0 0 1 0 25Z"/><g class="pupila"><circle cx="32" cy="32" r="7.5" fill="#fff"/><circle cx="35" cy="29" r="2.4" fill="#e3161f"/></g></svg></div>
+      <div class="cuerpo"><div class="num" id="c-num"></div><div class="txt"><span id="c-l1"></span><b id="c-l2"></b></div></div>
+      <div class="cuadros"></div>
+    </div>
+
     <div class="mosca" id="mosca">
       <div class="logo-wrap"><img data-logo alt="Hablemos de Mecánica"><i class="brillo-logo"></i></div>
       <div class="vivo" id="vivo"><i></i>En vivo <span id="vivo-txt"></span></div>
@@ -201,8 +234,18 @@ body.modo-control #marco { right: 460px; }
     <button type="button" id="b-mosca">Mosca <kbd>M</kbd></button>
     <button type="button" id="b-vivo">Cartel En vivo <kbd>V</kbd></button>
     <button type="button" id="b-rot">Rotador de sponsors <kbd>J</kbd></button>
+    <button type="button" id="b-cont">Contador de personas <kbd>C</kbd></button>
     <button type="button" id="b-limpiar">Sacar zócalo <kbd>0</kbd></button>
   </div>
+
+  <h4>Personas viendo el vivo</h4>
+  <div class="dos">
+    <div><label for="c-valor">Cantidad (se ve al instante)</label><input id="c-valor" type="text" inputmode="numeric" autocomplete="off"></div>
+    <div><label>&nbsp;</label><div class="botones" id="b-sumar">
+      <button type="button" data-sumar="-10">−10</button><button type="button" data-sumar="10">+10</button><button type="button" data-sumar="50">+50</button><button type="button" data-sumar="100">+100</button>
+    </div></div>
+  </div>
+  <p class="nota">Copiá el número que marca la plataforma del vivo; los dígitos ruedan hasta el nuevo valor. Prendelo y apagalo con la <b>C</b>.</p>
 
   <h4>Panelistas</h4>
   <div class="botones" id="b-personas"></div>
@@ -234,6 +277,10 @@ body.modo-control #marco { right: 460px; }
     <div><label for="g-rot-tag">Título del rotador</label><input id="g-rot-tag" type="text" autocomplete="off"></div>
     <div><label for="g-rot-seg">Segundos por sponsor</label><input id="g-rot-seg" type="text" inputmode="numeric" autocomplete="off"></div>
   </div>
+  <div class="dos">
+    <div><label for="g-c1">Contador, línea 1</label><input id="g-c1" type="text" autocomplete="off"></div>
+    <div><label for="g-c2">Contador, línea 2</label><input id="g-c2" type="text" autocomplete="off"></div>
+  </div>
 
   <h4>Textos de los panelistas</h4>
   <div id="p-personas"></div>
@@ -256,6 +303,7 @@ body.modo-control #marco { right: 460px; }
     <kbd>A S D F G</kbd><span>Cartel de participación 1 a 5 (trivia, mensaje…)</span>
     <kbd>0</kbd><span>Saca el zócalo</span>
     <kbd>J</kbd><span>Rotador de sponsors</span>
+    <kbd>C</kbd><span>Contador de personas viendo</span>
     <kbd>L</kbd><span>Saca zócalo y rotador</span>
     <kbd>M</kbd><span>Mosca</span>
     <kbd>V</kbd><span>Cartel “En vivo” debajo de la mosca</span>
@@ -283,6 +331,8 @@ body.modo-control #marco { right: 460px; }
     vivo: "· Lunes 20 h",
     rotTag: "Acompañan",
     rotSeg: 8,
+    cont1: "Personas",
+    cont2: "Viendo ahora",
     personas: [
       { nom: "Nombre Apellido", rol: "Conducción", extra: "" },
       { nom: "Nombre Apellido", rol: "Panelista", extra: "" },
@@ -301,7 +351,7 @@ body.modo-control #marco { right: 460px; }
   };
 
   function copia(o) { return JSON.parse(JSON.stringify(o)); }
-  var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, capa: null, fondo: "transparente", previa: "taller" };
+  var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
   function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con logos más livianos."); } }
 
@@ -356,7 +406,7 @@ body.modo-control #marco { right: 460px; }
     var op = Object.assign({ fill: "both", easing: SUAVE }, o); if (pseudo) op.pseudoElement = pseudo;
     return [el.animate(kf, op)];
   }
-  function esCSS(a) { return typeof a.animationName === "string"; }
+  function esCSS(a) { return typeof a.animationName === "string" || typeof a.transitionProperty === "string"; }
   function cancelar(root) { root.getAnimations({ subtree: true }).forEach(function (a) { if (!esCSS(a)) a.cancel(); }); }
   function fin(lista) { return Promise.all(lista.map(function (a) { return a.finished; })); }
   /* Un barrido de brillo cada `periodo` ms (el barrido ocupa los primeros `dura` ms) */
@@ -405,6 +455,40 @@ body.modo-control #marco { right: 460px; }
       .concat(anima(m.querySelector(".logo-wrap"), [{ transform: "none", opacity: 1 }, { transform: "translateY(-30px) scale(.8)", opacity: 0 }], Object.assign({ duration: 420, delay: d + 120 }, o)));
   }
   function moscaBrillo(d) { brillo($("mosca").querySelector(".brillo-logo"), "backgroundPosition", "150% 0", "-50% 0", 8000, 1100, d); }
+  function contEntrada(d) {
+    var c = $("cont"), cu = c.querySelector(".cuerpo"), w = cu.offsetWidth;
+    return anima(c.querySelector(".ojo"), [{ transform: "translateX(-40px) scale(.4)", opacity: 0 }, { transform: "scale(1.1)", opacity: 1, offset: .65 }, { transform: "none", opacity: 1 }], { duration: 600, delay: d })
+      .concat(anima(cu, [{ clipPath: "polygon(26px 0, 26px 0, 0 100%, 0 100%)" }, { clipPath: "polygon(26px 0, 100% 0, calc(100% - 40px) 100%, 0 100%)" }], { duration: 600, delay: d + 150 }))
+      .concat(anima(c.querySelector(".cuadros"), [{ transform: "translateX(" + (-w) + "px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 600, delay: d + 150 }))
+      .concat(anima(cu, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 700, delay: d + 300 }, "::after"))
+      .concat(anima(cu.querySelector(".txt"), [{ transform: "translateX(-24px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 450, delay: d + 500 }));
+  }
+  function contSalida(d) {
+    var c = $("cont"), cu = c.querySelector(".cuerpo"), w = cu.offsetWidth, o = { fill: "forwards", easing: SALE };
+    return anima(cu, [{ clipPath: "polygon(26px 0, 100% 0, calc(100% - 40px) 100%, 0 100%)" }, { clipPath: "polygon(26px 0, 26px 0, 0 100%, 0 100%)" }], Object.assign({ duration: 420, delay: d }, o))
+      .concat(anima(c.querySelector(".cuadros"), [{ transform: "none", opacity: 1 }, { transform: "translateX(" + (-w) + "px)", opacity: 0 }], Object.assign({ duration: 420, delay: d }, o)))
+      .concat(anima(c.querySelector(".ojo"), [{ transform: "none", opacity: 1 }, { transform: "scale(.4)", opacity: 0 }], Object.assign({ duration: 350, delay: d + 250 }, o)));
+  }
+  /* Odómetro: cada dígito es una columna 0–9 que rueda hasta su valor */
+  var fmtNum = new Intl.NumberFormat("es-AR");
+  function contNumero(n, sinRodar) {
+    var txt = fmtNum.format(Math.max(0, Math.round(Number(n) || 0))), caja = $("c-num");
+    if (caja.dataset.forma !== txt.replace(/\d/g, "0")) {
+      caja.dataset.forma = txt.replace(/\d/g, "0");
+      caja.innerHTML = txt.split("").map(function (ch) {
+        return /\d/.test(ch) ? '<span class="dig"><span class="col">' + "0123456789".split("").map(function (d) { return "<i>" + d + "</i>"; }).join("") + "</span></span>" : '<span class="sep">' + esc(ch) + "</span>";
+      }).join("");
+      caja.offsetWidth;
+    }
+    var cols = caja.querySelectorAll(".col"), dig = txt.replace(/\D/g, "");
+    Array.prototype.forEach.call(cols, function (c, i) {
+      if (sinRodar) c.style.transition = "none";
+      c.style.transform = "translateY(" + (-Number(dig[i])) + "em)";
+      if (sinRodar) { c.offsetWidth; c.style.transition = ""; }
+    });
+    caja.setAttribute("aria-label", txt);
+  }
+
   function rotEntrada(d) {
     var r = $("rot");
     return anima(r.querySelector(".cab"), [{ transform: "translateX(60px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 500, delay: d })
@@ -441,7 +525,7 @@ body.modo-control #marco { right: 460px; }
   }
 
   /* ---------- Mostrar y sacar capas en vivo (sale la anterior, entra la nueva) ---------- */
-  var vivo = { zoc: null, zTok: 0, mosca: null, rot: null };
+  var vivo = { zoc: null, zTok: 0, mosca: null, rot: null, cont: null };
   function zocRender(clave, h) {
     var z = $("zoc"), bar = $("z-barra");
     if (clave === vivo.zoc) { if (h && bar.dataset.h !== h) { bar.innerHTML = h; bar.dataset.h = h; } return; }
@@ -477,6 +561,9 @@ body.modo-control #marco { right: 460px; }
     rotArmar();
     $("rot-tag").textContent = T.rotTag || ""; $("rot-tag").hidden = !T.rotTag;
     capaRender("rot", !soloMosca && S.rot && $("rot-caja").children.length > 0, "rot", rotEntrada, rotSalida);
+    $("c-l1").textContent = T.cont1 || ""; $("c-l2").textContent = T.cont2 || "";
+    contNumero(S.vistas);
+    capaRender("cont", !soloMosca && S.cont, "cont", contEntrada, contSalida);
 
     $("previa").className = modo === "control" ? S.previa : "";
 
@@ -484,6 +571,8 @@ body.modo-control #marco { right: 460px; }
     $("b-mosca").classList.toggle("activo", S.mosca);
     $("b-vivo").classList.toggle("activo", S.vivo);
     $("b-rot").classList.toggle("activo", S.rot);
+    $("b-cont").classList.toggle("activo", S.cont);
+    if (document.activeElement !== $("c-valor")) $("c-valor").value = fmtNum.format(S.vistas || 0);
     function es(t, i) { return S.capa && S.capa.t === t && S.capa.i === i ? "activo" : ""; }
     $("b-personas").innerHTML = T.personas.map(function (x, i) {
       return '<button type="button" data-capa="p" data-i="' + i + '" class="' + es("p", i) + '">' + esc(x.nom || "Sin nombre") + (i < 9 ? " <kbd>" + (i + 1) + "</kbd>" : "") + "</button>";
@@ -501,7 +590,7 @@ body.modo-control #marco { right: 460px; }
   function campo(id, et, v) { return '<label for="' + id + '">' + et + '</label><input id="' + id + '" type="text" autocomplete="off" value="' + esc(v) + '">'; }
   function armarTextos() {
     var T = S.textos;
-    $("g-wa").value = T.wa; $("g-vivo").value = T.vivo; $("g-rot-tag").value = T.rotTag; $("g-rot-seg").value = T.rotSeg;
+    $("g-wa").value = T.wa; $("g-vivo").value = T.vivo; $("g-rot-tag").value = T.rotTag; $("g-rot-seg").value = T.rotSeg; $("g-c1").value = T.cont1 || ""; $("g-c2").value = T.cont2 || "";
     $("p-personas").innerHTML = T.personas.map(function (x, i) {
       return '<div class="item"><div class="fila"><b>Panelista ' + (i + 1) + '</b><button type="button" data-borrar="personas" data-i="' + i + '">Quitar</button></div>' +
         campo("pn-" + i, "Nombre", x.nom) + '<div class="dos"><div>' + campo("pr-" + i, "Rol (en rojo)", x.rol) + "</div><div>" + campo("px-" + i, "Extra (ej. @usuario)", x.extra) + "</div></div></div>";
@@ -563,6 +652,7 @@ body.modo-control #marco { right: 460px; }
     else if (k === "0") cambiar(function () { S.capa = null; });
     else if (k === "l" || k === "escape") cambiar(function () { S.capa = null; S.rot = false; });
     else if (k === "j") cambiar(function () { S.rot = !S.rot; });
+    else if (k === "c") cambiar(function () { S.cont = !S.cont; });
     else if (k === "m") cambiar(function () { S.mosca = !S.mosca; });
     else if (k === "v") cambiar(function () { S.vivo = !S.vivo; });
     else if (k === "b") cambiar(function () { var F = ["transparente", "verde", "negro"]; S.fondo = F[(F.indexOf(S.fondo) + 1) % 3]; });
@@ -581,6 +671,8 @@ body.modo-control #marco { right: 460px; }
     else if (b.id === "b-mosca") cambiar(function () { S.mosca = !S.mosca; });
     else if (b.id === "b-vivo") cambiar(function () { S.vivo = !S.vivo; });
     else if (b.id === "b-rot") cambiar(function () { S.rot = !S.rot; });
+    else if (b.id === "b-cont") cambiar(function () { S.cont = !S.cont; });
+    else if (b.dataset.sumar) cambiar(function () { S.vistas = Math.max(0, (Number(S.vistas) || 0) + Number(b.dataset.sumar)); });
     else if (b.id === "b-limpiar") cambiar(function () { S.capa = null; });
     else if (b.dataset.borrar) { T[b.dataset.borrar].splice(Number(b.dataset.i), 1); S.capa = null; guardar(); armarTextos(); render(); }
     else if (b.dataset.sinLogo) { T.sponsors[Number(b.dataset.sinLogo)].logo = ""; guardar(); armarTextos(); render(); }
@@ -612,6 +704,9 @@ body.modo-control #marco { right: 460px; }
     else if (id === "g-vivo") T.vivo = el.value;
     else if (id === "g-rot-tag") T.rotTag = el.value;
     else if (id === "g-rot-seg") T.rotSeg = el.value;
+    else if (id === "g-c1") T.cont1 = el.value;
+    else if (id === "g-c2") T.cont2 = el.value;
+    else if (id === "c-valor") S.vistas = Number(el.value.replace(/\D/g, "")) || 0;
     else if (m && CAMPOS[m[1]]) T[CAMPOS[m[1]][0]][+m[2]][CAMPOS[m[1]][1]] = el.value;
     else return;
     guardar(); render();
@@ -639,7 +734,7 @@ body.modo-control #marco { right: 460px; }
      o = { capa, mosca, vivo, rot, entrada (true: las capas entran en t=0), salida (ms en que salen), previa } */
   window.__preparar = function (o) {
     document.getAnimations().forEach(function (a) { if (!esCSS(a)) a.cancel(); });
-    S.mosca = !!o.mosca; S.vivo = !!o.vivo; S.rot = !!o.rot; S.capa = o.capa || null;
+    S.mosca = !!o.mosca; S.vivo = !!o.vivo; S.rot = !!o.rot; S.cont = !!o.cont; S.capa = o.capa || null;
     render();
     $("previa").className = o.previa || "";
     var h = htmlCapa(S.capa), d = o.entrada ? 0 : -5000;
@@ -651,6 +746,8 @@ body.modo-control #marco { right: 460px; }
     if (S.mosca) { if (o.entrada) moscaEntrada(0); moscaBrillo(o.entrada ? 1200 : 0); if (o.salida) moscaSalida(o.salida); }
     if (h) { zocEntrada(d); if (o.salida) zocSalida(o.salida); }
     if (S.rot) { if (o.entrada) rotEntrada(0); if (o.salida) rotSalida(o.salida); }
+    $("cont").classList.toggle("fuera", !S.cont);
+    if (S.cont) { $("c-l1").textContent = S.textos.cont1 || ""; $("c-l2").textContent = S.textos.cont2 || ""; contNumero(o.vistas || 0, true); if (o.entrada) contEntrada(0); if (o.salida) contSalida(o.salida); }
     document.getAnimations().forEach(function (a) { a.pause(); });
   };
   window.__t = function (ms) { document.getAnimations().forEach(function (a) { a.currentTime = ms; }); };

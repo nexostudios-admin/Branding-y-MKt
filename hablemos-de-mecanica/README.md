@@ -23,6 +23,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
   - **Panelista:** nombre en cromo, rol en etiqueta roja y un extra opcional (ej. @usuario).
   - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en caja blanca (o negra si el logo es claro) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
   - **Participá:** “¡Participá de la trivia!” y “Dejá tu mensaje”, con el WhatsApp de Nexo **+54 9 11 7343-4292**. Se pueden agregar más carteles.
+- **Arriba a la izquierda:** contador de personas viendo el vivo. Ojo rojo, número en cromo y “Personas · Viendo ahora”. El número se carga a mano en el panel (o con los botones +10, +50, +100, −10) copiando lo que marca la plataforma, y los dígitos ruedan como un odómetro hasta el valor nuevo. Las dos líneas de texto se pueden cambiar.
 - **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 8 segundos. Convive con los zócalos.
 
 ## Videos animados
@@ -40,6 +41,8 @@ Formatos (1920×1080, 30 cuadros por segundo, con canal alfa):
 
 - **`.webm` (VP9 con alfa):** pesan menos de 0,5 MB y están en el repo. Sirven en OBS y en navegadores.
 - **`.mov` (ProRes 4444 con alfa):** el formato más seguro para vMix, Premiere o Resolve. Pesan unos 40 MB cada uno, así que no se suben al repo: se generan con `node exportar-video.js` (hace falta Node con Playwright y ffmpeg).
+
+El contador no tiene video porque su número cambia en vivo: va siempre por el HTML (opción B de abajo). En `png/` hay un ejemplo con 1.234 solo para ver el diseño.
 
 En vMix: Add Input → Video, tildar **Loop** en los que dicen loop, y prenderlos como overlay. Los de 8 s entran y salen solos.
 
@@ -61,6 +64,7 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 | `A` `S` `D` `F` `G` | Cartel de participación 1 a 5 (A trivia, S mensaje) |
 | `0` | Saca el zócalo |
 | `J` | Rotador de sponsors |
+| `C` | Contador de personas viendo |
 | `L` | Saca zócalo y rotador |
 | `M` | Mosca |
 | `V` | Cartel “En vivo” debajo de la mosca |
