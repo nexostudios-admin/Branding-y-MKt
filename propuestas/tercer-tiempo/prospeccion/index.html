@@ -233,7 +233,7 @@ footer img{height:22px;vertical-align:middle;margin-right:10px}
       <li><b>Filtrá lo que vas a trabajar hoy</b><span>Usá los botones de rubro, el filtro de prioridad (empezá por la A) o buscá por calle para armar un recorrido a pie.</span></li>
       <li><b>Leé la tarjeta antes de ir</b><span>Tiene dirección, Instagram, teléfono si es público y la columna que le proponemos. «Ver recorrido» abre Google Maps con el camino desde el estudio. Mirá su Instagram para hablarle de algo que hayan publicado.</span></li>
       <li><b>Después de cada contacto, actualizá</b><span>Cambiá el estado, poné tu nombre como responsable, la próxima acción con fecha y una nota corta. Tocá «Guardar». El equipo lo ve al instante.</span></li>
-      <li><b>Mandá su PDF</b><span>Cada tarjeta tiene el botón «PDF de la propuesta», hecho para ese comercio: su columna, su zócalo de muestra, los niveles y el servicio de redes. Abrilo y compartí el link por WhatsApp.</span></li>
+      <li><b>Mandá su PDF</b><span>Cada tarjeta tiene su PDF, hecho para ese comercio, en versión para celular y horizontal: su columna, su zócalo de muestra, los niveles y el servicio de redes. Abrilo y compartí el link por WhatsApp.</span></li>
       <li><b>Usá los mensajes listos</b><span>En «Mensajes» hay un WhatsApp de primer contacto, el guion de 30 segundos para la visita y el seguimiento. Tocá «Copiar».</span></li>
       <li><b>Proponé con la escalera</b><span>Si dudan, ofrecé el domingo de prueba o la columna del mes con producto. Si ya confían, La Ronda o La Mesa Visitante.</span></li>
       <li><b>Agregá comercios nuevos</b><span>Si pasás por uno que no está, tocá «+ Agregar comercio», cargá nombre, rubro, dirección, Instagram y la idea de columna.</span></li>
@@ -381,7 +381,7 @@ function card(p){
     <label class="full">Notas<textarea data-f="notas" placeholder="Con quién hablaste, qué dijeron">${esc(e.notas||"")}</textarea></label>
    </div>
    <div class="row" style="justify-content:space-between"><span class="saved">${upd}</span><button class="btn" type="button" data-save>Guardar</button></div></details>
-   ${safeUrl(p.pdf)?`<a class="btn" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none" href="${esc(p.pdf)}" target="_blank" rel="noopener">⬇ PDF de la propuesta para ${esc(p.nombre)}</a>`:""}
+   ${safeUrl(p.pdf)?`<div class="row" style="gap:8px"><a class="btn" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;flex:1" href="${esc(p.pdfCel||p.pdf)}" target="_blank" rel="noopener">📱 PDF para celular</a><a class="btn ghost" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;flex:1" href="${esc(p.pdf)}" target="_blank" rel="noopener">🖥 PDF horizontal</a></div>`:""}
    ${src?`<div class="src">Datos: ${src}</div>`:""}
   </article>`;
 }
