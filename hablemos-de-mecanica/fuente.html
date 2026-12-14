@@ -397,7 +397,7 @@ body.modo-control #marco { right: 460px; }
     wa: "+54 9 11 7343-4292",
     vivo: "· Lunes 20 h",
     ig: "@hablemosdemecanica06",
-    yt: "Hablemos de Mecánica",
+    yt: "@HablemosDeMecanica06",
     redesTag: "Sumate a la comunidad",
     rotTag: "Acompañan",
     rotSeg: 6,
@@ -437,6 +437,8 @@ body.modo-control #marco { right: 460px; }
   if (S.textos && S.textos.ig === "@hablemosdemecanica") S.textos.ig = FABRICA.ig;
   if (!S.textos.libre) S.textos.libre = copia(FABRICA.libre);
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
+  if (!S.yt.fuente) S.yt.fuente = "@HablemosDeMecanica06"; // el canal del programa: con la clave de la API alcanza
+  if (S.textos && S.textos.yt === "Hablemos de Mecánica") S.textos.yt = FABRICA.yt;
   function guardar() { salaEnviar(); try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con logos más livianos."); } }
 
   var $ = function (id) { return document.getElementById(id); };
