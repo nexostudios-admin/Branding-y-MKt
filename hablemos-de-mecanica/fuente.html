@@ -410,7 +410,9 @@ body.modo-control #marco { right: 460px; }
       { nom: "Jorge Cejas", rol: "Panelista", extra: "" },
       { nom: "Yesica Miranda", rol: "Panelista", extra: "" },
       { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
-      { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" }
+      { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" },
+      { nom: "Luciano Emanuel Garello", rol: "Invitado", extra: "Instituto CEMA" },
+      { nom: "Leonel Hernán González", rol: "Invitado", extra: "Instituto CEMA" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -439,7 +441,9 @@ body.modo-control #marco { right: 460px; }
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
   if (S.textos && S.textos.ig === "@hablemosdemecanica") S.textos.ig = FABRICA.ig;
   /* Lo que se sumó de fábrica después de que el panel ya se usó: el equipo (si seguían los nombres de ejemplo) y los sponsors nuevos */
-  if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido"; })) S.textos.personas = copia(FABRICA.personas);
+  /* el equipo: si seguían los nombres de ejemplo, o si solo tiene gente de la lista de fábrica, se completa con la lista de fábrica */
+  if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido" || FABRICA.personas.some(function (f) { return f.nom === x.nom; }); }) &&
+      S.textos.personas.length < FABRICA.personas.length) S.textos.personas = copia(FABRICA.personas);
   if (S.textos && Array.isArray(S.textos.sponsors)) FABRICA.sponsors.forEach(function (f) {
     if (!S.textos.sponsors.some(function (x) { return x.nom === f.nom; })) S.textos.sponsors.push(copia(f));
   });
