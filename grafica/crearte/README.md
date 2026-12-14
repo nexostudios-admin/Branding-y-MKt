@@ -1,5 +1,7 @@
 # Crearte
 
+**Programa que sale los lunes a las 18 h por Nexo Studios.**
+
 Plataforma cultural, integrada y totalmente gratuita para los talentos de General San Martín.
 IG [@crearte_san_martin](https://www.instagram.com/crearte_san_martin/) · [crearte.ar](https://crearte.ar)
 

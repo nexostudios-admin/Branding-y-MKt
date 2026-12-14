@@ -32,6 +32,7 @@ Resumen de referencia armado a partir de los PDFs y piezas gráficas entregadas 
 | Tercer Tiempo | Streaming, mesa de seis, 2 h | Mié y dom 20–22 h | Amigos/fútbol · bebidas, gastronomía, deportivas, automotriz, tecnología, telefonía |
 | **El Motivo** | Magazine urbano en streaming, 1 h (las carpetas dicen 2 h) | **Mar 18–20 h (ARG)** | Gente que armó algo desde cero (AR/CO/ES) · **viajes, remesas y fintech, telecom, educación, marcas regionales** |
 | Pequeños Grandes Sabios | Streaming IRL kids, 45–60 min | A definir | Familias · alimentos, librería, edtech, retail familiar, RSE |
+| Crearte | Programa (formato y duración a confirmar) | **Lun 18 h** | Talentos de General San Martín · plataforma cultural gratuita (IG @crearte_san_martin, crearte.ar). Gráfica en `grafica/crearte/` |
 
 ### Sponsoreo (tres niveles, todos "a convenir")
 
