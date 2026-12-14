@@ -12,7 +12,7 @@ const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().repla
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(800);
   const salida = path.join(aqui, 'png'); fs.rmSync(salida, { recursive: true, force: true }); fs.mkdirSync(salida, { recursive: true });
-  const toma = async (nombre, o) => { await p.evaluate(o => window.__mostrar(o), o); await p.waitForTimeout(150); await p.screenshot({ path: path.join(salida, nombre), omitBackground: true }); };
+  const toma = async (nombre, o) => { await p.evaluate(o => { window.__preparar(Object.assign({ entrada: true }, o)); window.__t(3000); }, o); await p.waitForTimeout(100); await p.screenshot({ path: path.join(salida, nombre), omitBackground: true }); };
   const T = await p.evaluate(() => window.__textos());
   await toma('mosca.png', { mosca: true, vivo: true });
   await toma('mosca-sin-cartel.png', { mosca: true, vivo: false });

@@ -14,6 +14,8 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 | Control | `Hablemos_de_Mecanica_grafica.html` (sin nada al final) | Panel para editar textos, cargar logos y sacar o poner cada capa con teclas o con el Stream Deck. |
 | Salida | `Hablemos_de_Mecanica_grafica.html#salida` | La ventana que captura vMix. Se sincroniza con la de control. |
 | PNG transparentes | `png/` o `Hablemos_de_Mecanica_PNG.zip` | Para cargar en vMix como imagen y usarlos como overlay. |
+| Videos animados | `video/` | Las mismas piezas en movimiento, con transparencia. Ver abajo. |
+| Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
 
 ### Capas
 
@@ -22,6 +24,24 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
   - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en caja blanca (o negra si el logo es claro) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
   - **Participá:** “¡Participá de la trivia!” y “Dejá tu mensaje”, con el WhatsApp de Nexo **+54 9 11 7343-4292**. Se pueden agregar más carteles.
 - **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 8 segundos. Convive con los zócalos.
+
+## Videos animados
+
+Todas las piezas entran, quedan y salen con la misma animación que la salida en vivo del HTML: el logo entra girando, la barra se abre de izquierda a derecha arrastrando la bandera a cuadros, los textos entran escalonados, la línea roja se dibuja y pasa un brillo por la barra y por el logo.
+
+| Video | Duración | Qué tiene |
+| --- | --- | --- |
+| `panelista-N-…`, `sponsor-N-…`, `cartel-N-…` | 8 s | Entra (1 s), queda, y sale a los 7 s. |
+| `mosca-loop` | 8 s, en loop | La mosca quieta con un brillo que la barre y el punto de “En vivo” latiendo. |
+| `mosca-entrada-y-salida` | 8 s | La mosca entrando y saliendo. |
+| `rotador-sponsors-loop` | 8 s por sponsor, en loop | Los sponsors del rotador, uno detrás de otro. |
+
+Formatos (1920×1080, 30 cuadros por segundo, con canal alfa):
+
+- **`.webm` (VP9 con alfa):** pesan menos de 0,5 MB y están en el repo. Sirven en OBS y en navegadores.
+- **`.mov` (ProRes 4444 con alfa):** el formato más seguro para vMix, Premiere o Resolve. Pesan unos 40 MB cada uno, así que no se suben al repo: se generan con `node exportar-video.js` (hace falta Node con Playwright y ffmpeg).
+
+En vMix: Add Input → Video, tildar **Loop** en los que dicen loop, y prenderlos como overlay. Los de 8 s entran y salen solos.
 
 ## Armado sugerido en vMix
 
@@ -50,5 +70,6 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 ## Editar y volver a exportar
 
 - Se edita `fuente.html` y se corre `python3 build.py` (arma la versión online y el archivo local con las imágenes de `assets/` adentro).
+- `node exportar-video.js` vuelve a generar los videos (`node exportar-video.js panelista-1` genera solo ese; `FPS=60 node exportar-video.js` los hace a 60 cuadros).
 - `node exportar.js` vuelve a generar los PNG con los textos de fábrica (los que están en `FABRICA`, dentro de `fuente.html`).
 - `assets/logo.png` es el logo achicado que va en la gráfica; `assets/logo-original.png` es el original en alta.

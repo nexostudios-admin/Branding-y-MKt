@@ -61,22 +61,27 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
   box-shadow: inset 0 1px 0 rgba(255,255,255,.35); white-space: nowrap; }
 
 /* ---------- Mosca ---------- */
-.mosca { position: absolute; right: 56px; top: 36px; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: opacity .5s ease, transform .5s ease; }
-.mosca.fuera { opacity: 0; transform: translateY(-14px); }
-.mosca img { width: 250px; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
+.mosca { position: absolute; right: 56px; top: 36px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.mosca.fuera, .zoc.fuera, .rot.fuera { visibility: hidden; }
+.mosca .logo-wrap { position: relative; width: 250px; height: 188px; }
+.mosca img { width: 250px; display: block; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
+/* Brillo que barre el logo: una banda clara recortada con la forma del logo */
+.brillo-logo { position: absolute; pointer-events: none; -webkit-mask: var(--mask-logo) center / contain no-repeat; mask: var(--mask-logo) center / contain no-repeat;
+  background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.85) 50%, transparent 62%) 0 0 / 300% 100% no-repeat; background-position: 150% 0; }
+.mosca .brillo-logo { inset: 0; }
 .vivo { display: flex; align-items: center; gap: 10px; font-family: var(--cond); font-weight: 800; font-size: 24px; letter-spacing: .18em; text-transform: uppercase;
   background: rgba(8,8,9,.82); border: 1.5px solid rgba(255,255,255,.35); border-radius: 999px; padding: 4px 16px 4px 12px; box-shadow: 0 8px 22px rgba(0,0,0,.5); transition: opacity .4s; white-space: nowrap; }
 .vivo.fuera { opacity: 0; }
-.vivo i { width: 14px; height: 14px; border-radius: 50%; background: var(--rojo); box-shadow: 0 0 10px var(--rojo); animation: latido 1.4s ease-in-out infinite; }
+.vivo i { width: 14px; height: 14px; border-radius: 50%; background: var(--rojo); box-shadow: 0 0 10px var(--rojo); animation: latido 1.6s ease-in-out infinite; }
 .vivo span { color: var(--gris); font-weight: 700; letter-spacing: .1em; }
 @keyframes latido { 50% { opacity: .35; } }
 
 /* ---------- Zócalo (panelista, sponsor o cartel) ---------- */
 .zoc { position: absolute; left: 70px; bottom: 58px; display: flex; align-items: flex-end; max-width: 1360px;
-  transition: clip-path .65s cubic-bezier(.2,.8,.2,1), opacity .4s; clip-path: inset(-120px -40px -40px -40px); }
-.zoc.fuera { clip-path: inset(-120px 100% -40px -40px); opacity: 0; }
+}
 .zoc .insignia { position: relative; z-index: 3; width: 236px; height: 150px; flex: none; margin-right: -46px; }
 .zoc .insignia img { position: absolute; left: 0; bottom: -14px; width: 236px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.75)); }
+.zoc .insignia .brillo-logo { left: 0; bottom: -14px; width: 236px; height: 177px; }
 .zoc .barra { position: relative; z-index: 2; min-height: 150px; box-sizing: border-box; min-width: 720px; padding: 16px 86px 22px 72px;
   display: flex; flex-direction: column; justify-content: center; gap: 6px;
   background:
@@ -85,7 +90,9 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
   clip-path: polygon(0 0, 100% 0, calc(100% - 52px) 100%, 0 100%);
   box-shadow: 0 16px 40px rgba(0,0,0,.6); }
 .zoc .barra::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--cromo-borde); }
-.zoc .barra::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, var(--rojo-osc), var(--rojo) 30%, #ff3a40 60%, var(--rojo)); }
+.zoc .barra::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; transform-origin: left; background: linear-gradient(90deg, var(--rojo-osc), var(--rojo) 30%, #ff3a40 60%, var(--rojo)); }
+.zoc .brillo { position: absolute; top: 0; bottom: 0; left: 0; width: 220px; pointer-events: none; transform: translateX(-300px);
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.10) 40%, rgba(255,255,255,.28) 50%, rgba(255,255,255,.10) 60%, transparent); }
 .zoc .cuadros { position: relative; z-index: 1; align-self: stretch; width: 96px; margin-left: -50px; flex: none;
   background: var(--cuadros) 0 0 / 25px 25px; clip-path: polygon(52px 0, 100% 0, calc(100% - 52px) 100%, 0 100%); opacity: .95; }
 .zoc .cuadros::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.55), transparent 60%); }
@@ -114,22 +121,21 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 @keyframes onda { 0%, 100% { height: 25%; } 50% { height: 100%; } }
 
 /* ---------- Rotador de sponsors ---------- */
-.rot { position: absolute; right: 56px; bottom: 58px; width: 360px; transition: opacity .5s, transform .5s; }
-.rot.fuera { opacity: 0; transform: translateY(20px); }
+.rot { position: absolute; right: 56px; bottom: 58px; width: 360px; }
 .rot .cab { display: flex; align-items: center; gap: 10px; margin-bottom: -2px; }
 .rot .cab .tag { font-size: 20px; padding: 2px 18px 1px 12px; }
 .rot .cab b { flex: 1; height: 12px; background: var(--cuadros) 0 0 / 12px 12px; opacity: .9; }
 .rot .caja { position: relative; height: 132px; border-radius: 0 0 12px 12px; background: #fff; border-top: 4px solid transparent;
   border-image: var(--cromo-borde) 1; box-shadow: 0 14px 34px rgba(0,0,0,.55); overflow: hidden; }
-.rot .item-rot { position: absolute; inset: 0; display: grid; place-items: center; padding: 14px 22px; box-sizing: border-box; opacity: 0; transition: opacity .7s; }
-.rot .item-rot.ve { opacity: 1; }
+.rot .item-rot { position: absolute; inset: 0; display: grid; place-items: center; padding: 14px 22px; box-sizing: border-box; opacity: 0; }
+.rot .item-rot.solo { opacity: 1; }
 .rot .item-rot img { max-width: 316px; max-height: 100px; object-fit: contain; display: block; }
 .rot .item-rot b { font-family: var(--display); font-weight: 400; font-size: 40px; color: var(--negro); text-transform: uppercase; text-align: center; line-height: 1; }
 .rot .caja::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--rojo); }
 
 /* ---------- Animaciones ---------- */
-body.sin-anim *, body.sin-anim *::before, body.sin-anim *::after { transition: none !important; animation: none !important; }
-@media (prefers-reduced-motion: reduce) { .mosca, .vivo, .zoc, .rot, .item-rot { transition: none; } .onda i, .vivo i { animation: none; } }
+/* Entradas, salidas y brillos van por JS (Web Animations), así la salida en vivo y los videos exportados son idénticos. */
+@media (prefers-reduced-motion: reduce) { .onda i, .vivo i { animation: none; } }
 
 /* ---------- Panel ---------- */
 body:not(.modo-control) #panel { display: none !important; }
@@ -169,7 +175,7 @@ body.modo-control #marco { right: 460px; }
     <div id="previa"></div>
 
     <div class="zoc fuera" id="zoc" aria-live="polite">
-      <div class="insignia"><img data-logo alt="Hablemos de Mecánica"></div>
+      <div class="insignia"><img data-logo alt="Hablemos de Mecánica"><i class="brillo-logo"></i></div>
       <div class="barra" id="z-barra"></div>
       <div class="cuadros"></div>
     </div>
@@ -180,7 +186,7 @@ body.modo-control #marco { right: 460px; }
     </div>
 
     <div class="mosca" id="mosca">
-      <img data-logo alt="Hablemos de Mecánica">
+      <div class="logo-wrap"><img data-logo alt="Hablemos de Mecánica"><i class="brillo-logo"></i></div>
       <div class="vivo" id="vivo"><i></i>En vivo <span id="vivo-txt"></span></div>
     </div>
   </div>
@@ -304,6 +310,7 @@ body.modo-control #marco { right: 460px; }
   function resaltar(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
   function sinAst(t) { return String(t || "").replace(/\*/g, ""); }
   Array.prototype.forEach.call(document.querySelectorAll("img[data-logo]"), function (i) { i.src = LOGO; });
+  document.documentElement.style.setProperty("--mask-logo", "url(" + LOGO + ")");
 
   /* ---------- Modo ---------- */
   var modo = "control";
@@ -342,25 +349,117 @@ body.modo-control #marco { right: 460px; }
     return null;
   }
 
-  /* ---------- Rotador ---------- */
-  var rotI = 0, rotT = null, rotFirma = "";
-  function rotLista() { return S.textos.sponsors.filter(function (x) { return x.rot !== false && (x.logo || x.nom); }); }
-  function rotArmar() {
-    var L = rotLista(), firma = JSON.stringify(L.map(function (x) { return [x.nom, x.logo.length, x.logo.slice(-40)]; }));
-    if (firma === rotFirma) return;
-    rotFirma = firma; rotI = 0;
-    $("rot-caja").innerHTML = L.map(function (x, i) {
-      return '<div class="item-rot' + (i === 0 ? " ve" : "") + '">' + (x.logo ? '<img src="' + x.logo + '" alt="' + esc(x.nom) + '">' : "<b>" + esc(x.nom) + "</b>") + "</div>";
-    }).join("");
+  /* ---------- Animaciones (Web Animations: se pueden pausar y llevar a cualquier instante para exportar video) ---------- */
+  var SUAVE = "cubic-bezier(.2,.8,.2,1)", SALE = "cubic-bezier(.6,0,.8,.3)";
+  function anima(el, kf, o, pseudo) {
+    if (!el || !el.animate) return [];
+    var op = Object.assign({ fill: "both", easing: SUAVE }, o); if (pseudo) op.pseudoElement = pseudo;
+    return [el.animate(kf, op)];
   }
-  function rotPaso() {
-    clearTimeout(rotT);
-    var it = $("rot-caja").children;
-    if (S.rot && it.length > 1 && modo !== "png") {
-      rotT = setTimeout(function () {
-        it[rotI % it.length].classList.remove("ve"); rotI = (rotI + 1) % it.length; it[rotI].classList.add("ve"); rotPaso();
-      }, Math.max(2, Number(S.textos.rotSeg) || 8) * 1000);
+  function esCSS(a) { return typeof a.animationName === "string"; }
+  function cancelar(root) { root.getAnimations({ subtree: true }).forEach(function (a) { if (!esCSS(a)) a.cancel(); }); }
+  function fin(lista) { return Promise.all(lista.map(function (a) { return a.finished; })); }
+  /* Un barrido de brillo cada `periodo` ms (el barrido ocupa los primeros `dura` ms) */
+  function brillo(el, prop, desde, hasta, periodo, dura, delay) {
+    var k1 = {}, k2 = {}, k3 = {}; k1[prop] = desde; k2[prop] = hasta; k3[prop] = hasta;
+    k1.offset = 0; k1.easing = "ease-in-out"; k2.offset = dura / periodo; k3.offset = 1;
+    return anima(el, [k1, k2, k3], { duration: periodo, delay: delay || 0, iterations: Infinity, easing: "linear" });
+  }
+  var POLY_CERRADO = "polygon(0 0, 0 0, 0 100%, 0 100%)", POLY_ABIERTO = "polygon(0 0, 100% 0, calc(100% - 52px) 100%, 0 100%)";
+  function hijos() { return Array.prototype.filter.call($("z-barra").children, function (c) { return !c.classList.contains("brillo"); }); }
+
+  function zocEntrada(d) {
+    var z = $("zoc"), bar = $("z-barra"), w = bar.offsetWidth, r = [];
+    r = r.concat(anima(z.querySelector(".insignia img"), [
+      { transform: "translateX(-40px) scale(.25) rotate(-35deg)", opacity: 0 },
+      { transform: "scale(1.12) rotate(5deg)", opacity: 1, offset: .65 },
+      { transform: "none", opacity: 1 }], { duration: 700, delay: d }));
+    r = r.concat(anima(bar, [{ clipPath: POLY_CERRADO }, { clipPath: POLY_ABIERTO }], { duration: 650, delay: d + 180 }));
+    r = r.concat(anima(z.querySelector(".cuadros"), [{ transform: "translateX(" + (-w) + "px)", opacity: 0 }, { transform: "none", opacity: .95 }], { duration: 650, delay: d + 180 }));
+    r = r.concat(anima(bar, [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], { duration: 750, delay: d + 330 }, "::after"));
+    hijos().forEach(function (c, i) {
+      r = r.concat(anima(c, [{ transform: "translateX(-36px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 480, delay: d + 430 + i * 110 }));
+    });
+    brillo(bar.querySelector(".brillo"), "transform", "translateX(-300px)", "translateX(" + (w + 100) + "px)", 6000, 900, d + 900);
+    brillo(z.querySelector(".brillo-logo"), "backgroundPosition", "150% 0", "-50% 0", 6000, 1000, d + 650);
+    return r;
+  }
+  function zocSalida(d) {
+    var z = $("zoc"), bar = $("z-barra"), w = bar.offsetWidth, r = [], o = { fill: "forwards", easing: SALE };
+    hijos().forEach(function (c) { r = r.concat(anima(c, [{ opacity: 1 }, { opacity: 0, transform: "translateX(24px)" }], Object.assign({ duration: 260, delay: d }, o))); });
+    r = r.concat(anima(bar, [{ clipPath: POLY_ABIERTO }, { clipPath: POLY_CERRADO }], Object.assign({ duration: 450, delay: d + 140 }, o)));
+    r = r.concat(anima(z.querySelector(".cuadros"), [{ transform: "none", opacity: .95 }, { transform: "translateX(" + (-w) + "px)", opacity: 0 }], Object.assign({ duration: 450, delay: d + 140 }, o)));
+    r = r.concat(anima(z.querySelector(".insignia img"), [{ transform: "none", opacity: 1 }, { transform: "scale(.3) rotate(-25deg)", opacity: 0 }], Object.assign({ duration: 380, delay: d + 330 }, o)));
+    return r;
+  }
+  function moscaEntrada(d) {
+    var m = $("mosca"), r = [];
+    r = r.concat(anima(m.querySelector(".logo-wrap"), [
+      { transform: "translateY(-40px) scale(.6)", opacity: 0 }, { transform: "scale(1.06)", opacity: 1, offset: .7 }, { transform: "none", opacity: 1 }], { duration: 700, delay: d }));
+    r = r.concat(anima($("vivo"), [{ transform: "translateY(-12px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 450, delay: d + 350 }));
+    return r;
+  }
+  function moscaSalida(d) {
+    var m = $("mosca"), o = { fill: "forwards", easing: SALE };
+    return anima($("vivo"), [{ opacity: 1 }, { opacity: 0 }], Object.assign({ duration: 250, delay: d }, o))
+      .concat(anima(m.querySelector(".logo-wrap"), [{ transform: "none", opacity: 1 }, { transform: "translateY(-30px) scale(.8)", opacity: 0 }], Object.assign({ duration: 420, delay: d + 120 }, o)));
+  }
+  function moscaBrillo(d) { brillo($("mosca").querySelector(".brillo-logo"), "backgroundPosition", "150% 0", "-50% 0", 8000, 1100, d); }
+  function rotEntrada(d) {
+    var r = $("rot");
+    return anima(r.querySelector(".cab"), [{ transform: "translateX(60px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 500, delay: d })
+      .concat(anima(r.querySelector(".caja"), [{ clipPath: "inset(0 0 100% 0)" }, { clipPath: "inset(0 0 0 0)" }], { duration: 550, delay: d + 150 }));
+  }
+  function rotSalida(d) {
+    var r = $("rot"), o = { fill: "forwards", easing: SALE };
+    return anima(r.querySelector(".caja"), [{ clipPath: "inset(0 0 0 0)" }, { clipPath: "inset(0 0 100% 0)" }], Object.assign({ duration: 400, delay: d }, o))
+      .concat(anima(r.querySelector(".cab"), [{ opacity: 1 }, { transform: "translateX(60px)", opacity: 0 }], Object.assign({ duration: 400, delay: d + 150 }, o)));
+  }
+
+  /* ---------- Rotador: cada sponsor `seg` segundos, fundido de 0,7 s; el ciclo cierra justo (sirve de loop) ---------- */
+  var rotFirma = "";
+  function rotLista() { return S.textos.sponsors.filter(function (x) { return x.rot !== false && (x.logo || x.nom); }); }
+  function rotSeg() { return Math.max(2, Number(S.textos.rotSeg) || 8) * 1000; }
+  function rotArmar(forzar) {
+    var L = rotLista(), firma = JSON.stringify([rotSeg(), L.map(function (x) { return [x.nom, x.logo.length, x.logo.slice(-40)]; })]);
+    if (firma === rotFirma && !forzar) return;
+    rotFirma = firma;
+    var caja = $("rot-caja");
+    caja.innerHTML = L.map(function (x) {
+      return '<div class="item-rot">' + (x.logo ? '<img src="' + x.logo + '" alt="' + esc(x.nom) + '">' : "<b>" + esc(x.nom) + "</b>") + "</div>";
+    }).join("");
+    var it = caja.children, n = it.length, seg = rotSeg(), P = n * seg, f = 700;
+    if (n === 1) it[0].classList.add("solo");
+    if (n < 2) return;
+    var h = f / 2; /* primero se va el que está y después entra el siguiente */
+    Array.prototype.forEach.call(it, function (el, i) {
+      var k = i === 0
+        ? [{ opacity: 1, offset: 0 }, { opacity: 1, offset: (seg - f) / P }, { opacity: 0, offset: (seg - h) / P }, { opacity: 0, offset: (P - h) / P }, { opacity: 1, offset: 1 }]
+        : [{ opacity: 0, offset: 0 }, { opacity: 0, offset: (i * seg - h) / P }, { opacity: 1, offset: i * seg / P }, { opacity: 1, offset: ((i + 1) * seg - f) / P }, { opacity: 0, offset: ((i + 1) * seg - h) / P }, { opacity: 0, offset: 1 }];
+      anima(el, k, { duration: P, iterations: Infinity, easing: "linear" });
+    });
+  }
+
+  /* ---------- Mostrar y sacar capas en vivo (sale la anterior, entra la nueva) ---------- */
+  var vivo = { zoc: null, zTok: 0, mosca: null, rot: null };
+  function zocRender(clave, h) {
+    var z = $("zoc"), bar = $("z-barra");
+    if (clave === vivo.zoc) { if (h && bar.dataset.h !== h) { bar.innerHTML = h; bar.dataset.h = h; } return; }
+    var tok = ++vivo.zTok, habia = vivo.zoc && !z.classList.contains("fuera"); vivo.zoc = clave;
+    function poner() {
+      if (tok !== vivo.zTok) return;
+      cancelar(z);
+      if (!h) { z.classList.add("fuera"); return; }
+      bar.innerHTML = h; bar.dataset.h = h; z.classList.remove("fuera"); zocEntrada(0);
     }
+    if (habia) fin(zocSalida(0)).then(poner, poner); else poner();
+  }
+  function capaRender(id, on, clave, entrada, salida, extra) {
+    var el = $(id);
+    if (vivo[clave] === on) return;
+    vivo[clave] = on;
+    if (on) { cancelar(el); if (clave === "rot") rotArmar(true); el.classList.remove("fuera"); entrada(0); if (extra) extra(0); }
+    else if (!el.classList.contains("fuera")) fin(salida(0)).then(function () { if (vivo[clave] === false) { el.classList.add("fuera"); cancelar(el); if (clave === "rot") rotArmar(true); } }, function () {});
   }
 
   /* ---------- Render ---------- */
@@ -368,18 +467,16 @@ body.modo-control #marco { right: 460px; }
     var b = document.body, T = S.textos;
     if (modo !== "control") { b.classList.remove("bg-negro", "bg-verde", "bg-transparente"); b.classList.add("bg-" + S.fondo); }
     var soloMosca = modo === "mosca";
-    $("mosca").classList.toggle("fuera", !S.mosca && !soloMosca);
+    if (modo !== "png") capaRender("mosca", S.mosca || soloMosca, "mosca", moscaEntrada, moscaSalida, moscaBrillo);
     $("vivo").classList.toggle("fuera", !S.vivo);
     $("vivo-txt").textContent = T.vivo || "";
 
+    if (modo === "png") return;
     var h = soloMosca ? null : htmlCapa(S.capa);
-    $("zoc").classList.toggle("fuera", !h);
-    if (h) $("z-barra").innerHTML = h;
-
+    zocRender(h ? S.capa.t + S.capa.i : null, h ? '<i class="brillo"></i>' + h : null);
     rotArmar();
     $("rot-tag").textContent = T.rotTag || ""; $("rot-tag").hidden = !T.rotTag;
-    $("rot").classList.toggle("fuera", soloMosca || !S.rot || !$("rot-caja").children.length);
-    rotPaso();
+    capaRender("rot", !soloMosca && S.rot && $("rot-caja").children.length > 0, "rot", rotEntrada, rotSalida);
 
     $("previa").className = modo === "control" ? S.previa : "";
 
@@ -538,13 +635,25 @@ body.modo-control #marco { right: 460px; }
     } catch (e) {}
   });
 
-  /* Para exportar PNG desde el script */
-  window.__mostrar = function (o) {
-    document.body.classList.add("sin-anim");
+  /* Para exportar PNG y video: arma una línea de tiempo pausada y la lleva a cualquier instante.
+     o = { capa, mosca, vivo, rot, entrada (true: las capas entran en t=0), salida (ms en que salen), previa } */
+  window.__preparar = function (o) {
+    document.getAnimations().forEach(function (a) { if (!esCSS(a)) a.cancel(); });
     S.mosca = !!o.mosca; S.vivo = !!o.vivo; S.rot = !!o.rot; S.capa = o.capa || null;
-    rotFirma = ""; render();
-    if (o.previa) $("previa").className = o.previa;
+    render();
+    $("previa").className = o.previa || "";
+    var h = htmlCapa(S.capa), d = o.entrada ? 0 : -5000;
+    $("mosca").classList.toggle("fuera", !S.mosca);
+    $("zoc").classList.toggle("fuera", !h);
+    if (h) $("z-barra").innerHTML = '<i class="brillo"></i>' + h;
+    rotFirma = ""; rotArmar();
+    $("rot").classList.toggle("fuera", !S.rot);
+    if (S.mosca) { if (o.entrada) moscaEntrada(0); moscaBrillo(o.entrada ? 1200 : 0); if (o.salida) moscaSalida(o.salida); }
+    if (h) { zocEntrada(d); if (o.salida) zocSalida(o.salida); }
+    if (S.rot) { if (o.entrada) rotEntrada(0); if (o.salida) rotSalida(o.salida); }
+    document.getAnimations().forEach(function (a) { a.pause(); });
   };
+  window.__t = function (ms) { document.getAnimations().forEach(function (a) { a.currentTime = ms; }); };
   window.__textos = function () { return S.textos; };
 
   armarTextos();
