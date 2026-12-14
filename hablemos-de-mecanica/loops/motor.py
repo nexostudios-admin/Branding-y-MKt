@@ -12,13 +12,13 @@ ev = json.load(open(os.path.join(aqui, "eventos.json")))[cual]
 DUR, CRUCE = float(ev["dur"]), 2.0
 n = int((DUR + CRUCE) * FS)
 t = np.arange(n) / FS
-rng = np.random.default_rng(7)
+rng = np.random.default_rng(ev.get("semilla", 7))
 
 def lento(x, hz):  # ruido suave para que nada suene perfecto
     k = max(1, int(FS / hz)); pts = rng.standard_normal(n // k + 3)
     return np.interp(np.arange(n) / k, np.arange(len(pts)), pts)
 
-RAL = 820.0
+RAL = float(ev.get("ral", 820))
 rpm = RAL + 18 * lento(None, 2.2)
 acel = np.zeros(n)
 for ini, tope, baja in ev["revs"]:
