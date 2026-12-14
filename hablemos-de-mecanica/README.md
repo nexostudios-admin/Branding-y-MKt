@@ -6,6 +6,10 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 > **Estado (dic. 2026): estructura armada con textos de prueba.** Faltan nombres y roles de panelistas, y nombres, logos y promos de los sponsors.
 
+## Centro de control
+
+**Abrir `index.html`**: una página que junta todo. Tiene botones para abrir la gráfica y la trivia (control y salida), los loops y videos para mirar y descargar, y la galería de PNG. Después de exportar algo nuevo se actualiza con `python3 build-centro.py`.
+
 ## Qué hay
 
 | Pieza | Dónde | Cómo se usa |
@@ -15,6 +19,8 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 | Salida | `Hablemos_de_Mecanica_grafica.html#salida` | La ventana que captura vMix. Se sincroniza con la de control. |
 | PNG transparentes | `png/` o `Hablemos_de_Mecanica_PNG.zip` | Para cargar en vMix como imagen y usarlos como overlay. |
 | Videos animados | `video/` | Las mismas piezas en movimiento, con transparencia. Ver abajo. |
+| Trivia | `trivia/Hablemos_de_Mecanica_trivia.html` (control) y `#salida` | Pantalla completa premium: pregunta, opciones A a D, WhatsApp, cuenta regresiva y respuesta correcta revelada en dorado. |
+| Trivia en video | `trivia/exportado/` | Para la pregunta de esta semana: entrada (4 s), loop (14 s) y respuesta (8 s), en 1080p60, más los PNG de pregunta y respuesta. |
 | Loop de previa | `loops/Hablemos_de_Mecanica_loop_previa.mp4` | Pantalla completa con sonido de motor, para antes de salir al aire. |
 | Loop de tanda | `loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | “Ya volvemos · No te desconectes”, con sonido de motor. |
 | Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
@@ -26,7 +32,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
   - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en caja blanca (o negra si el logo es claro) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
   - **Participá:** “¡Participá de la trivia!” y “Dejá tu mensaje”, con el WhatsApp de Nexo **+54 9 11 7343-4292**. Se pueden agregar más carteles.
 - **Arriba a la izquierda:** contador de personas viendo el vivo. Ojo rojo, número en cromo y “Personas · Viendo ahora”. El número se carga a mano en el panel (o con los botones +10, +50, +100, −10) copiando lo que marca la plataforma, y los dígitos ruedan como un odómetro hasta el valor nuevo. Las dos líneas de texto se pueden cambiar.
-  - **Redes:** “Sumate a la comunidad”. Un cursor toca *Me gusta* (el pulgar se llena de rojo), pasa por *Seguinos @instagram* y aprieta *Suscribite*, que pasa a *Suscripto* y suena la campanita. Se anima solo con la tecla `N`.
+  - **Redes:** “Sumate a la comunidad”. Un cursor toca *Me gusta* (el pulgar se llena de rojo), pasa por *Seguinos @instagram* y aprieta *Suscribite*, que pasa a *Suscripto* y suena la campanita. Se anima solo con la tecla `N` y se repite cada 12 s mientras esté al aire (también está como `video/redes-loop`).
 - **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 8 segundos. Convive con los zócalos.
 
 ## Videos animados
@@ -64,6 +70,14 @@ Los dos llevan abajo la barra de redes (Instagram y YouTube), engranajes que gir
 **El sonido del motor** es un V8 sintetizado desde cero (`loops/motor.py`), sin samples: es propio y libre de derechos. Ralentí con el “lope” de un V8, aceleradas y petardeos al soltar, con un poco de eco de taller. La imagen sigue al motor: en cada acelerada el logo vibra más, se agranda y brilla, el fondo se pone rojo, saltan chispas y la onda sube. Las aceleradas están en `loops/eventos.json`.
 
 Para cambiar redes o textos: editar `REDES` y `FRASES` en `loops/fuente-loops.html` y correr `python3 loops/build-loops.py && node loops/exportar-loops.js` (unos 9 minutos; hace falta Python con numpy y scipy). `loops/Hablemos_de_Mecanica_loops.html#previa` o `#volvemos` también se pueden abrir en el navegador para ver el loop en vivo (sin sonido).
+
+## Trivia
+
+`trivia/Hablemos_de_Mecanica_trivia.html`: control con panel; con `#salida` al final, la pantalla para vMix (Web Browser, 1920×1080).
+
+- **Preguntas:** se cargan en el panel (2 a 4 opciones), con la correcta marcada. Entre asteriscos va en amarillo. Viene cargada la del lunes: *¿Cuál es la función de la bieleta en el vehículo?* (correcta: A).
+- **Teclas:** `T` mostrar o sacar · `R` revelar la respuesta (la correcta pasa a dorado con “Respuesta correcta” y la otra se apaga) · `C` cuenta regresiva (arranca, pausa, sigue; los segundos se eligen en el panel) · `←` `→` cambiar de pregunta · `B` fondo (taller, transparente sobre cámaras o verde).
+- **Video:** `python3 trivia/build-trivia.py && node trivia/exportar-trivia.js` exporta cada pregunta en `trivia/exportado/` (unos 5 minutos por pregunta).
 
 ## Armado sugerido en vMix
 

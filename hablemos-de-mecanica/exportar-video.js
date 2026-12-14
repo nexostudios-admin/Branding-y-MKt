@@ -49,6 +49,7 @@ async function grabar(p, pieza) {
     ...T.sponsors.map((x, i) => Object.assign({ nombre: `sponsor-${i + 1}-${slug(x.nom)}` }, zoc({ t: 's', i }))),
     ...T.ctas.map((x, i) => Object.assign({ nombre: `cartel-${i + 1}-${slug(x.tag || x.tit).slice(0, 30)}` }, zoc({ t: 'c', i }))),
     { nombre: 'redes-me-gusta-seguinos-suscribite', dur: 10000, o: { capa: { t: 'r', i: 0 }, entrada: true, salida: 9200 } },
+    { nombre: 'redes-loop', dur: 12000, o: { capa: { t: 'r', i: 0 }, repetir: true } },
     { nombre: 'rotador-sponsors-loop', dur: rotDur, o: { rot: true } }
   ];
   if (process.argv[2]) piezas = piezas.filter(x => x.nombre.startsWith(process.argv[2]));
