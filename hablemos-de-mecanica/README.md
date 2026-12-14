@@ -15,6 +15,8 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 | Salida | `Hablemos_de_Mecanica_grafica.html#salida` | La ventana que captura vMix. Se sincroniza con la de control. |
 | PNG transparentes | `png/` o `Hablemos_de_Mecanica_PNG.zip` | Para cargar en vMix como imagen y usarlos como overlay. |
 | Videos animados | `video/` | Las mismas piezas en movimiento, con transparencia. Ver abajo. |
+| Loop de previa | `loops/Hablemos_de_Mecanica_loop_previa.mp4` | Pantalla completa con sonido de motor, para antes de salir al aire. |
+| Loop de tanda | `loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | “Ya volvemos · No te desconectes”, con sonido de motor. |
 | Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
 
 ### Capas
@@ -24,6 +26,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
   - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en caja blanca (o negra si el logo es claro) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
   - **Participá:** “¡Participá de la trivia!” y “Dejá tu mensaje”, con el WhatsApp de Nexo **+54 9 11 7343-4292**. Se pueden agregar más carteles.
 - **Arriba a la izquierda:** contador de personas viendo el vivo. Ojo rojo, número en cromo y “Personas · Viendo ahora”. El número se carga a mano en el panel (o con los botones +10, +50, +100, −10) copiando lo que marca la plataforma, y los dígitos ruedan como un odómetro hasta el valor nuevo. Las dos líneas de texto se pueden cambiar.
+  - **Redes:** “Sumate a la comunidad”. Un cursor toca *Me gusta* (el pulgar se llena de rojo), pasa por *Seguinos @instagram* y aprieta *Suscribite*, que pasa a *Suscripto* y suena la campanita. Se anima solo con la tecla `N`.
 - **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 8 segundos. Convive con los zócalos.
 
 ## Videos animados
@@ -33,6 +36,7 @@ Todas las piezas entran, quedan y salen con la misma animación que la salida en
 | Video | Duración | Qué tiene |
 | --- | --- | --- |
 | `panelista-N-…`, `sponsor-N-…`, `cartel-N-…` | 8 s | Entra (1 s), queda, y sale a los 7 s. |
+| `redes-me-gusta-seguinos-suscribite` | 10 s | Entra, el cursor hace las tres acciones y sale a los 9,2 s. |
 | `mosca-loop` | 8 s, en loop | La mosca quieta con un brillo que la barre y el punto de “En vivo” latiendo. |
 | `mosca-entrada-y-salida` | 8 s | La mosca entrando y saliendo. |
 | `rotador-sponsors-loop` | 8 s por sponsor, en loop | Los sponsors del rotador, uno detrás de otro. |
@@ -45,6 +49,21 @@ Formatos (1920×1080, 30 cuadros por segundo, con canal alfa):
 El contador no tiene video porque su número cambia en vivo: va siempre por el HTML (opción B de abajo). En `png/` hay un ejemplo con 1.234 solo para ver el diseño.
 
 En vMix: Add Input → Video, tildar **Loop** en los que dicen loop, y prenderlos como overlay. Los de 8 s entran y salen solos.
+
+## Loops de pantalla completa (previa y tanda)
+
+En `loops/`, 1920×1080 a 60 cuadros, H.264 de alta calidad (CRF 14, unos 11 Mbps) con audio AAC 320 kbps a -16 LUFS (lo estándar para streaming). Empalman sin corte: en vMix se cargan como Video con **Loop** tildado.
+
+| Loop | Duración | Qué tiene |
+| --- | --- | --- |
+| `Hablemos_de_Mecanica_loop_previa.mp4` | 30 s | Logo grande, “En vivo · Lunes 20 h” y tres frases que van rotando (Arrancamos en instantes · Mecánica, autos y cultura taller · Invitados, debates y comunidad). |
+| `Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | 20 s | Logo, “Ya volvemos” y “No te desconectes · Seguimos con más Hablemos de Mecánica”. |
+
+Los dos llevan abajo la barra de redes (Instagram y YouTube), engranajes que giran, banderas a cuadros, brasas, rayas de velocidad y una onda como la del logo.
+
+**El sonido del motor** es un V8 sintetizado desde cero (`loops/motor.py`), sin samples: es propio y libre de derechos. Ralentí con el “lope” de un V8, aceleradas y petardeos al soltar, con un poco de eco de taller. La imagen sigue al motor: en cada acelerada el logo vibra más, se agranda y brilla, el fondo se pone rojo, saltan chispas y la onda sube. Las aceleradas están en `loops/eventos.json`.
+
+Para cambiar redes o textos: editar `REDES` y `FRASES` en `loops/fuente-loops.html` y correr `python3 loops/build-loops.py && node loops/exportar-loops.js` (unos 9 minutos; hace falta Python con numpy y scipy). `loops/Hablemos_de_Mecanica_loops.html#previa` o `#volvemos` también se pueden abrir en el navegador para ver el loop en vivo (sin sonido).
 
 ## Armado sugerido en vMix
 
@@ -62,6 +81,7 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 | `1`–`9` | Zócalo de ese panelista (otra vez lo saca) |
 | `Q` `W` `E` `R` `T` `Y` `U` `I` `O` | Zócalo de sponsor 1 a 9 |
 | `A` `S` `D` `F` `G` | Cartel de participación 1 a 5 (A trivia, S mensaje) |
+| `N` | Me gusta · Seguinos · Suscribite |
 | `0` | Saca el zócalo |
 | `J` | Rotador de sponsors |
 | `C` | Contador de personas viendo |

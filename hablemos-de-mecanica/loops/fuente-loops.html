@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hablemos de Mecánica · Loops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+/* Loops de pantalla completa (1920×1080): #previa (antes de salir al aire) y #volvemos (tanda).
+   Todo el movimiento sale de pose(t): una función del tiempo que repite exacto cada `dur` segundos
+   y sigue las aceleradas de eventos.json, las mismas que usa el audio del motor. */
+:root {
+  --rojo: #e3161f; --rojo-osc: #8f0a10; --amarillo: #ffc21a; --naranja: #ff6a00; --blanco: #f4f6f7; --gris: #9aa1a8;
+  --cromo: linear-gradient(180deg, #ffffff 0%, #eef1f3 38%, #a9b1b8 49%, #7f878e 52%, #dfe4e7 64%, #ffffff 100%);
+  --cromo-borde: linear-gradient(90deg, #6d747a, #ffffff 30%, #9aa1a8 55%, #ffffff 80%, #6d747a);
+  --cuadros: conic-gradient(#f4f6f7 25%, #0c0c0c 0 50%, #f4f6f7 0 75%, #0c0c0c 0);
+  --display: "Russo One", "Arial Black", Impact, sans-serif;
+  --cond: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+#escenario { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center; overflow: hidden; color: var(--blanco);
+  background: radial-gradient(ellipse 90% 80% at 50% 45%, #1b1d21, #08090a 70%); }
+.capa { position: absolute; inset: 0; }
+#luz { background: radial-gradient(ellipse 42% 46% at 50% 40%, rgba(227,22,31,.55), rgba(143,10,16,.18) 55%, transparent 75%); }
+#piso { background:
+  repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 2px, transparent 2px 160px),
+  linear-gradient(180deg, transparent 62%, rgba(0,0,0,.6)); }
+#vineta { background: radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(0,0,0,.75)); }
+#engranaje { position: absolute; left: 50%; top: 40%; width: 1500px; height: 1500px; margin: -750px 0 0 -750px; opacity: .07; }
+#engranaje2 { position: absolute; left: 50%; top: 40%; width: 640px; height: 640px; margin: -320px 0 0 -320px; opacity: .06; }
+.raya { position: absolute; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); }
+.chispa { position: absolute; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: #fff2b0; box-shadow: 0 0 8px 3px rgba(255,150,30,.8); }
+.brasa { position: absolute; width: 4px; height: 4px; margin: -2px; border-radius: 50%; background: #ff8a3a; box-shadow: 0 0 6px 2px rgba(255,90,20,.6); }
+.bandera { position: absolute; width: 900px; height: 84px; background: var(--cuadros) 0 0 / 42px 42px; opacity: .9; box-shadow: 0 10px 30px rgba(0,0,0,.6); }
+.bandera::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.85), transparent 45%, transparent 70%, rgba(0,0,0,.6)); }
+#b1 { left: -260px; top: 70px; transform: rotate(-14deg); }
+#b2 { right: -330px; bottom: 165px; width: 760px; transform: rotate(-14deg); }
+
+#logo-caja { position: absolute; left: 50%; width: 860px; margin-left: -430px; }
+#logo-caja img { width: 100%; display: block; }
+#logo-brillo { position: absolute; inset: 0; -webkit-mask: var(--mask-logo) center / contain no-repeat; mask: var(--mask-logo) center / contain no-repeat;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.9) 50%, transparent 60%) 0 0 / 300% 100% no-repeat; }
+
+.cromo { background: var(--cromo); -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 4px 0 var(--rojo-osc)) drop-shadow(0 10px 18px rgba(0,0,0,.7)); }
+.cromo em { font-style: normal; background: linear-gradient(180deg, #ff6b6b, var(--rojo) 50%, #a80c12); -webkit-background-clip: text; background-clip: text; }
+.tag { display: inline-block; font-family: var(--cond); font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: .14em; color: #fff;
+  background: linear-gradient(180deg, #ff2a32, var(--rojo) 55%, #b30f16); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35); white-space: nowrap; }
+
+/* Previa */
+.frases { position: absolute; left: 0; right: 0; top: 745px; height: 90px; text-align: center; }
+.frase { position: absolute; left: 0; right: 0; top: 0; font-family: var(--display); font-size: 64px; text-transform: uppercase; letter-spacing: .02em; }
+.dato { position: absolute; left: 0; right: 0; top: 655px; text-align: center; }
+.dato .tag { font-size: 40px; padding: 6px 40px 4px; }
+
+/* Volvemos */
+.vuelve { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font-family: var(--display); font-size: 176px; line-height: 1; text-transform: uppercase; letter-spacing: .01em; }
+.sub { position: absolute; left: 0; right: 0; top: 735px; text-align: center; font-family: var(--cond); font-weight: 700; font-size: 50px; letter-spacing: .04em; color: var(--blanco); }
+.sub b { font-family: var(--display); font-weight: 400; color: var(--amarillo); letter-spacing: 0; }
+.sub .tag { font-size: 38px; padding: 4px 30px 2px; margin-right: 18px; vertical-align: 6px; }
+
+/* Onda (como la del logo) */
+#onda { position: absolute; left: 50%; top: 850px; width: 860px; height: 60px; margin-left: -430px; display: flex; align-items: center; justify-content: space-between; }
+#onda i { width: 7px; border-radius: 4px; background: linear-gradient(180deg, var(--amarillo), var(--naranja) 55%, var(--rojo)); box-shadow: 0 0 10px rgba(255,120,20,.45); }
+
+/* Redes */
+#redes { position: absolute; left: 0; right: 0; bottom: 0; height: 128px; display: flex; align-items: center; justify-content: center; gap: 70px;
+  background: linear-gradient(180deg, #1f2226, #0a0b0c); box-shadow: 0 -10px 40px rgba(0,0,0,.6); }
+#redes::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--cromo-borde); }
+#redes::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, var(--rojo-osc), var(--rojo) 30%, #ff3a40 60%, var(--rojo)); }
+#redes .tag { font-size: 34px; padding: 4px 30px 2px; }
+.red { display: flex; align-items: center; gap: 18px; }
+.red svg { width: 62px; height: 62px; flex: none; filter: drop-shadow(0 4px 8px rgba(0,0,0,.5)); }
+.red div { display: flex; flex-direction: column; line-height: 1.05; }
+.red small { font-family: var(--cond); font-weight: 700; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); }
+.red b { font-family: var(--display); font-weight: 400; font-size: 42px; color: var(--blanco); }
+.sep { width: 2px; height: 70px; background: linear-gradient(transparent, rgba(255,255,255,.35), transparent); }
+</style>
+</head>
+<body>
+<div id="escenario">
+  <div class="capa" id="piso"></div>
+  <div class="capa" id="luz"></div>
+  <svg id="engranaje" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  <svg id="engranaje2" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  <div class="capa" id="rayas"></div>
+  <div class="bandera" id="b1"></div>
+  <div class="bandera" id="b2"></div>
+  <div class="capa" id="brasas"></div>
+  <div id="logo-caja"><img id="logo" alt="Hablemos de Mecánica"><i id="logo-brillo"></i></div>
+  <div class="capa" id="chispas"></div>
+  <div class="capa" id="textos"></div>
+  <div id="onda" aria-hidden="true"></div>
+  <div id="redes"></div>
+  <div class="capa" id="vineta"></div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var LOGO = "{{IMG:logo-loop.png}}";
+  var EVENTOS = {{EVENTOS}};
+  /* Redes: cambiar acá y volver a correr build-loops.py + exportar-loops.js */
+  var REDES = { instagram: "@hablemosdemecanica", youtube: "Hablemos de Mecánica" };
+  var FRASES = ["Arrancamos *en instantes*", "Mecánica, autos y *cultura taller*", "Invitados, debates y *comunidad*"];
+
+  var $ = function (id) { return document.getElementById(id); };
+  addEventListener("hashchange", function () { location.reload(); });
+  var modo = location.hash === "#volvemos" ? "volvemos" : "previa";
+  var EV = EVENTOS[modo], L = EV.dur;
+  $("logo").src = LOGO;
+  document.documentElement.style.setProperty("--mask-logo", "url(" + LOGO + ")");
+  function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+  function resaltar(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+
+  /* Azar fijo: mismo resultado en cada cuadro y en cada exportación */
+  var semilla = 11; function azar() { semilla = (semilla * 16807) % 2147483647; return (semilla - 1) / 2147483646; }
+  function entre(a, b) { return a + (b - a) * azar(); }
+
+  /* Acelerada del motor (0 = ralentí, 1 = a fondo), igual que en motor.py */
+  var RAL = 820;
+  function rpm(t) {
+    var r = RAL;
+    EV.revs.forEach(function (e) {
+      [-L, 0, L].forEach(function (desp) {
+        var s = e[0] + desp, sube = .16 + .04 * (e[1] / 5000), a = Math.min(1, Math.max(0, (t - s) / sube));
+        a = a * a * (3 - 2 * a);
+        var d = t > s + sube ? Math.exp(-(t - s - sube) / (e[2] / 2.6)) : 1;
+        r = Math.max(r, RAL + (e[1] - RAL) * a * d);
+      });
+    });
+    return r;
+  }
+  function env(t) { return Math.min(1, (rpm(t) - RAL) / 4800); }
+  /* Giro que se apura con cada acelerada pero da vueltas exactas por loop */
+  var N = 600, acum = [0];
+  for (var i = 1; i <= N; i++) acum.push(acum[i - 1] + (1 + 6 * env((i - .5) * L / N)) * L / N);
+  function giro(t) { var x = ((t % L) + L) % L / L * N, i = Math.floor(x); return (acum[i] + (acum[Math.min(N, i + 1)] - acum[i]) * (x - i)) / acum[N]; }
+
+  /* ---------- Armado ---------- */
+  function engranaje(svg, dientes, r1, r2, hueco) {
+    var p = [];
+    for (var i = 0; i < dientes; i++) {
+      var a = i / dientes * Math.PI * 2, d = Math.PI / dientes;
+      [[a - d * .9, r1], [a - d * .45, r2], [a + d * .45, r2], [a + d * .9, r1]].forEach(function (q) { p.push((Math.cos(q[0]) * q[1]).toFixed(2) + "," + (Math.sin(q[0]) * q[1]).toFixed(2)); });
+    }
+    svg.innerHTML = '<polygon points="' + p.join(" ") + '" fill="#fff"/><circle r="' + hueco + '" fill="#000"/>' +
+      [0, 1, 2, 3, 4, 5].map(function (k) { var a = k * Math.PI / 3; return '<circle cx="' + (Math.cos(a) * (hueco + (r1 - hueco) / 2)).toFixed(1) + '" cy="' + (Math.sin(a) * (hueco + (r1 - hueco) / 2)).toFixed(1) + '" r="' + ((r1 - hueco) / 5).toFixed(1) + '" fill="#000"/>'; }).join("");
+    svg.style.mixBlendMode = "screen";
+  }
+  engranaje($("engranaje"), 24, 86, 98, 40);
+  engranaje($("engranaje2"), 14, 80, 98, 34);
+
+  var rayas = [];
+  for (var k = 0; k < 26; k++) {
+    var el = document.createElement("i"); el.className = "raya"; $("rayas").appendChild(el);
+    rayas.push({ el: el, y: entre(60, 1000), w: entre(160, 520), f: entre(0, 1), v: Math.round(entre(2, 6)), o: entre(.15, .5) });
+  }
+  var brasas = [];
+  for (k = 0; k < 46; k++) {
+    var b = document.createElement("i"); b.className = "brasa"; $("brasas").appendChild(b);
+    brasas.push({ el: b, x: entre(0, 1920), f: entre(0, 1), v: Math.round(entre(1, 3)), amp: entre(10, 40), fw: Math.round(entre(1, 4)), o: entre(.3, .9) });
+  }
+  var chispas = [];
+  EV.revs.forEach(function (e) {
+    var cuantas = Math.round(10 + 22 * Math.min(1, (e[1] - 1500) / 4000));
+    for (var c = 0; c < cuantas; c++) {
+      var s = document.createElement("i"); s.className = "chispa"; $("chispas").appendChild(s);
+      var lado = azar() < .5 ? -1 : 1;
+      chispas.push({ el: s, t0: e[0] + .12 + entre(0, .25), x: 960 + lado * entre(60, 330), y: 0, vx: lado * entre(150, 650), vy: -entre(300, 900), vida: entre(.7, 1.4) });
+    }
+  });
+  var barras = [];
+  for (k = 0; k < 64; k++) {
+    var bi = document.createElement("i"); $("onda").appendChild(bi);
+    var centro = 1 - Math.abs(k - 31.5) / 32;
+    barras.push({ el: bi, c: .25 + .75 * Math.pow(centro, 1.3), f1: Math.round(entre(8, 30)), f2: Math.round(entre(31, 70)), p1: entre(0, 6.3), p2: entre(0, 6.3) });
+  }
+
+  var ICONOS = {
+    instagram: '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".08" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="64" height="64" rx="16" fill="url(#ig)"/><rect x="14" y="14" width="36" height="36" rx="11" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="32" cy="32" r="8.5" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="43" cy="21" r="2.8" fill="#fff"/></svg>',
+    youtube: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="12" width="60" height="40" rx="12" fill="#ff0000"/><path d="M26 22v20l17-10z" fill="#fff"/></svg>'
+  };
+  $("redes").innerHTML = '<span class="tag">Seguinos</span>' +
+    '<div class="red">' + ICONOS.instagram + '<div><small>Instagram</small><b>' + esc(REDES.instagram) + '</b></div></div><span class="sep"></span>' +
+    '<div class="red">' + ICONOS.youtube + '<div><small>Suscribite en YouTube</small><b>' + esc(REDES.youtube) + "</b></div></div>";
+
+  var frases = [];
+  if (modo === "previa") {
+    $("logo-caja").style.top = "40px";
+    $("textos").innerHTML = '<div class="dato"><span class="tag">En vivo · Lunes 20 h</span></div><div class="frases">' +
+      FRASES.map(function (f) { return '<div class="frase cromo">' + resaltar(f) + "</div>"; }).join("") + "</div>";
+    frases = Array.prototype.slice.call(document.querySelectorAll(".frase"));
+  } else {
+    $("logo-caja").style.cssText = "top: 50px; width: 600px; margin-left: -300px;";
+    $("engranaje").style.top = $("engranaje2").style.top = "27%";
+    $("luz").style.background = "radial-gradient(ellipse 42% 40% at 50% 28%, rgba(227,22,31,.55), rgba(143,10,16,.18) 55%, transparent 75%)";
+    $("textos").innerHTML = '<div class="vuelve cromo">Ya <em>volvemos</em></div>' +
+      '<div class="sub"><span class="tag">No te desconectes</span>Seguimos con más <b>Hablemos de Mecánica</b></div>';
+  }
+
+  /* ---------- Pose en el instante t (segundos) ---------- */
+  var TAU = Math.PI * 2;
+  function pose(t) {
+    t = ((t % L) + L) % L;
+    var e = env(t), g = giro(t);
+    $("luz").style.opacity = (.55 + .45 * e + .05 * Math.sin(TAU * 3 * t / L)).toFixed(3);
+    $("engranaje").style.transform = "rotate(" + (g * 360 * 2).toFixed(2) + "deg)";
+    $("engranaje2").style.transform = "rotate(" + (-g * 360 * 4).toFixed(2) + "deg)";
+    $("engranaje").style.opacity = (.06 + .06 * e).toFixed(3);
+
+    rayas.forEach(function (r) {
+      var x = 2400 - (((r.f + r.v * t / L) % 1) * 3000);
+      r.el.style.cssText = "left:" + x.toFixed(1) + "px;top:" + r.y.toFixed(1) + "px;width:" + (r.w * (1 + 1.5 * e)).toFixed(1) + "px;opacity:" + (r.o * (.4 + 1.2 * e)).toFixed(3);
+    });
+    brasas.forEach(function (b) {
+      var u = (b.f + b.v * t / L) % 1, y = 1100 - u * 1250, x = b.x + b.amp * Math.sin(TAU * (b.fw * t / L + b.f));
+      b.el.style.cssText = "left:" + x.toFixed(1) + "px;top:" + y.toFixed(1) + "px;opacity:" + (b.o * Math.sin(Math.PI * u)).toFixed(3);
+    });
+    var bandera = (t / L * 12) % 1 * 84;
+    $("b1").style.backgroundPosition = bandera.toFixed(2) + "px 0";
+    $("b2").style.backgroundPosition = (-bandera).toFixed(2) + "px 0";
+
+    /* Logo: vibra en ralentí, se agranda y brilla al acelerar */
+    var r = rpm(t), vib = (1.2 + 5 * e), hz = r / 60;
+    var dx = vib * Math.sin(TAU * hz * t * .5), dy = vib * .7 * Math.sin(TAU * hz * t * .37 + 1);
+    var esc_ = 1 + .05 * e + .006 * Math.sin(TAU * 4 * t / L);
+    $("logo-caja").style.transform = "translate(" + dx.toFixed(2) + "px," + dy.toFixed(2) + "px) scale(" + esc_.toFixed(4) + ")";
+    $("logo").style.filter = "drop-shadow(0 0 " + (20 + 60 * e).toFixed(1) + "px rgba(227,22,31," + (.35 + .5 * e).toFixed(2) + ")) drop-shadow(0 18px 30px rgba(0,0,0,.7))";
+    /* Brillo: barre el logo en cada acelerada fuerte */
+    var bp = 150;
+    EV.revs.forEach(function (ev_) { if (ev_[1] >= 3000) { var u = (t - ev_[0] - .1) / .9; if (u >= 0 && u <= 1) bp = 150 - 200 * (u * u * (3 - 2 * u)); } });
+    $("logo-brillo").style.backgroundPosition = bp.toFixed(1) + "% 0";
+
+    $("chispas").style.top = (modo === "previa" ? 560 : 400) + "px";
+    chispas.forEach(function (c) {
+      var u = ((t - c.t0) % L + L) % L;
+      if (u > c.vida) { c.el.style.opacity = 0; return; }
+      var x = c.x + c.vx * u, y = c.vy * u + 900 * u * u;
+      c.el.style.cssText = "left:" + x.toFixed(1) + "px;top:" + y.toFixed(1) + "px;opacity:" + (1 - u / c.vida).toFixed(3);
+    });
+    barras.forEach(function (b) {
+      var h = b.c * (.18 + .82 * (.25 + .75 * e)) * (.55 + .45 * Math.abs(Math.sin(TAU * b.f1 * t / L + b.p1)) * (.6 + .4 * Math.sin(TAU * b.f2 * t / L + b.p2)));
+      b.el.style.height = Math.max(9, h * 60).toFixed(1) + "px";
+    });
+
+    /* Frases de la previa: 3 frases, 10 s cada una, con fundido */
+    if (frases.length) {
+      var seg = L / frases.length;
+      frases.forEach(function (f, i) {
+        var u = ((t - i * seg) % L + L) % L, a;
+        if (u < .6) a = u / .6; else if (u < seg - .6) a = 1; else if (u < seg) a = (seg - u) / .6; else a = 0;
+        var ea = a * a * (3 - 2 * a);
+        f.style.opacity = ea.toFixed(3);
+        f.style.transform = "translateY(" + ((1 - ea) * (u < seg / 2 ? 24 : -24)).toFixed(1) + "px)";
+        f.style.letterSpacing = (.02 + .03 * (1 - ea)).toFixed(3) + "em";
+      });
+    }
+  }
+
+  function escalar() { var k = Math.min(innerWidth / 1920, innerHeight / 1080); $("escenario").style.transform = "translate(-50%,-50%) scale(" + k + ")"; }
+  addEventListener("resize", escalar); escalar();
+
+  var exportando = /exportar/.test(location.search);
+  window.__duracion = L;
+  window.__t = function (ms) { pose(ms / 1000); };
+  if (!exportando) {
+    var t0 = performance.now();
+    (function cuadro(ahora) { pose((ahora - t0) / 1000); requestAnimationFrame(cuadro); })(t0);
+  } else pose(0);
+})();
+</script>
+</body>
+</html>

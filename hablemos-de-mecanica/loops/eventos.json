@@ -1,0 +1,5 @@
+{
+  "_nota": "Momentos en que el motor acelera (segundos, rpm máximas, segundos que tarda en volver al ralentí). La animación se sincroniza con esto.",
+  "previa":   { "dur": 30, "revs": [[3.5, 2600, 1.0], [10.0, 3400, 1.2], [16.5, 4300, 1.0], [17.5, 5600, 1.6], [24.0, 2800, 1.0]] },
+  "volvemos": { "dur": 20, "revs": [[4.0, 2500, 1.0], [11.0, 4000, 1.0], [12.0, 5200, 1.5]] }
+}
