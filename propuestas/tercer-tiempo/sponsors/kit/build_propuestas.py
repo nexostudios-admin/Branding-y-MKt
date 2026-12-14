@@ -3,7 +3,7 @@
 Uso: python3 build_propuestas.py <carpeta_fuentes> <carpeta_salida>  -> <salida>/html/<id>.html"""
 import base64, json, pathlib, sys, html as H
 AQUI = pathlib.Path(__file__).parent
-F = pathlib.Path(sys.argv[1]); OUT = pathlib.Path(sys.argv[2]); (OUT / 'html').mkdir(parents=True, exist_ok=True)
+F = pathlib.Path(sys.argv[1]); OUT = pathlib.Path(sys.argv[2]); VERT = len(sys.argv) > 3 and sys.argv[3] == 'vertical'; (OUT / 'html').mkdir(parents=True, exist_ok=True)
 L = AQUI / 'img' / 'lite'
 def b(n):
     p = L / n; mime = 'image/png' if n.endswith('.png') else 'image/jpeg'
@@ -97,6 +97,24 @@ h1.nom{color:#3ff02a;margin:0 0 10px}
 .precio{margin-top:14px;padding-top:12px;border-top:1px solid rgba(63,240,42,.35);display:flex;justify-content:space-between;align-items:center;font-size:18px;color:#cfd8cf}
 .precio b{white-space:nowrap;font:400 28px/1 Anton;color:#ffd23f;text-transform:uppercase}
 .cta{margin-top:12px;font:400 26px/1.15 Anton;text-transform:uppercase}.cta em{font-style:normal;color:#3ff02a}"""
+
+VCSS = """@page{size:1080px 1920px;margin:0}
+.pg{width:1080px;height:1920px;padding:70px 64px 0}
+.pie{height:110px;padding:0 64px;flex-wrap:wrap;gap:4px 24px;align-content:center;font-size:19px}.pie img{height:34px}.pie i{position:absolute;right:64px;top:38px}
+.p1{display:block}.logo{width:300px;margin:0 0 10px}
+.lead{font-size:31px}.ficha{font-size:26px}h1.nom{font-size:calc(var(--n)*1.25)!important}.para{font-size:26px;margin-top:26px}
+.datos{gap:14px}.dato b{font-size:52px}.dato span{font-size:20px}
+.foto{margin-top:90px}.foto p{font-size:27px}.dato span{font-size:22px}
+h2{font-size:72px}
+.p2{display:block;margin-top:26px}.idea h3{margin-top:12px}.idea p{font-size:28px}.idea .ap{font-size:24px}
+.zw{margin-top:40px}.zw .lab{font-size:20px}
+.z{height:118px}.z .n{font-size:34px;max-width:330px}.z .n.s{font-size:27px}.z .n.xs{font-size:22px}.z .a{font-size:30px}.z .a.s{font-size:24px}.z .bb{font-size:19px;padding-left:44px}.z .tt{width:140px}.z .tt img{height:86px}.z .p{gap:18px;padding:0 20px}.z .sep{height:70px}.mini{height:30px}
+.otros{flex-wrap:wrap}.otros span{width:100%}.otros img{height:auto;width:460px}
+.pasos{margin-top:44px;gap:18px}.paso{padding:22px 24px}.paso b{font-size:34px}.paso p{font-size:24px}.paso span{width:52px;height:52px;font-size:20px}
+.p3{display:block;margin-top:0}.nv{padding:24px 24px}.nv b{font-size:40px}.nv em{font-size:32px}.nv ul{font-size:22px}.nota{font-size:19px}
+.social{margin-top:30px;padding:28px 34px}.social h2{font-size:58px}.social .lead{font-size:22px}.sm b{font-size:30px}.sm p{font-size:21px}.sm{margin-top:18px}.precio{font-size:21px}.precio b{font-size:32px}.cta{font-size:32px}
+"""
+
 PIE = '<div class="pie"><img src="{nexo}"><span>Nexo Studios · Hipólito Yrigoyen 4716, San Martín</span><span>WhatsApp <b>+54 9 11 6745-1909</b> · <b>@nexo.studios.ar</b></span><i>{n} / 3</i></div>'
 ORD = {1: 'primer', 2: 'segundo', 3: 'tercer', 4: 'cuarto'}
 
@@ -124,7 +142,7 @@ def doc(p):
     niveles = ''.join(f'<div class="nv{" sug" if t == nivel else ""}">{"<span class=rec>PARA ARRANCAR</span>" if t == nivel else ""}<small>{lv}</small><b>{t}</b><em>{pr}</em><ul>{"".join(f"<li>{x}</li>" for x in it)}</ul></div>' for lv, t, pr, it in NIVELES)
     pie = lambda n: PIE.format(nexo=IMG['nexo'], n=n)
     return f"""<!doctype html><html lang="es"><meta charset="utf-8"><title>Tercer Tiempo · Propuesta para {e(nombre)}</title><style>{FONTS}{CSS}
-h1.nom{{font-size:{nom_size(nombre)}px}}</style><body>
+h1.nom{{--n:{nom_size(nombre)}px;font-size:{nom_size(nombre)}px}}{VCSS if VERT else ''}</style><body>
 <section class="pg"><div class="p1"><div>
  <img class="logo" src="{IMG['tt']}" alt="Tercer Tiempo Streaming">
  <span class="tag">SPONSORS DE BARRIO</span>
