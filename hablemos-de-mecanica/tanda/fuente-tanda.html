@@ -78,6 +78,16 @@ em { font-style: normal; color: var(--amarillo); }
   box-shadow: 0 0 70px rgba(227,22,31,.45), 0 24px 50px rgba(0,0,0,.7); }
 .vtag { position: absolute; left: 1314px; top: 18px; width: 552px; display: flex; justify-content: center; }
 .vtag .tag { font-size: 26px; padding: 4px 28px 3px 20px; }
+/* ?grande: los sponsors ocupan toda la pantalla, sin el marco de video al costado */
+.grande .slot { width: 1920px; gap: 24px; padding: 120px 0 70px; }
+.grande .slot .caja { width: 1180px; height: 500px; padding: 44px 70px; }
+.grande .slot .caja img { max-width: 1040px; max-height: 412px; }
+.grande .slot .caja .sin-logo { font-size: 150px; }
+.grande .slot .nombre { font-size: 80px; }
+.grande .slot .dato { font-size: 46px; max-width: 1600px; }
+.grande .slot .chip { font-size: 46px; }
+.grande .puntos { bottom: 34px; }
+.grande .slot .barra-t, .grande .puntos { width: 1920px; }
 </style>
 </head>
 <body>
@@ -100,11 +110,12 @@ em { font-style: normal; color: var(--amarillo); }
   function res(s) { return esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
   function a(el, k, o) { if (!el) return; var an = el.animate(k, Object.assign({ fill: "both", easing: "cubic-bezier(.2,.8,.2,1)" }, o)); an.pause(); anims.push(an); }
   var ENTRA = [{ opacity: 0, transform: "translateY(40px)" }, { opacity: 1, transform: "none" }];
-  var LOGO = "../assets/logo-loop.png";
+  var LOGO = "../assets/logo-loop.png", LOGOS = "../assets/sponsors/hd/"; /* logos en alta (assets/sponsors/hd) */
+  var GRANDE = q.has("grande"); if (GRANDE) document.body.classList.add("grande");
 
   function tarjeta(x) {
     return '<div class="marco"><div class="caja" style="background:' + x.fondo + '">' +
-      (x.logo ? '<img src="../assets/sponsors/' + x.logo + '" alt="">' : '<div class="sin-logo cromo">' + esc(x.nom) + "</div>") + '<div class="brillo"></div></div></div>' +
+      (x.logo ? '<img src="' + LOGOS + x.logo + '" alt="">' : '<div class="sin-logo cromo">' + esc(x.nom) + "</div>") + '<div class="brillo"></div></div></div>' +
       (x.logo ? '<div class="nombre cromo">' + esc(x.nom) + "</div>" : "") +
       (x.dato ? '<div class="dato">' + res(x.dato) + "</div>" : "") +
       '<div class="chips">' + (x.ig ? '<div class="chip ig">' + IG + "<span>@" + esc(x.ig) + "</span></div>" : "") +
@@ -131,7 +142,7 @@ em { font-style: normal; color: var(--amarillo); }
     c.innerHTML = S.map(function (x) { return '<div class="slot">' + tarjeta(x) + '<div class="barra-t"></div></div>'; }).join("") +
       '<div class="cab-rot"><img src="' + LOGO + '" alt=""><div><span class="tag">Tanda publicitaria</span><div class="sub">Estas marcas hacen posible <em>Hablemos de Mecánica</em></div></div></div>' +
       '<div class="puntos">' + S.map(function () { return "<i></i>"; }).join("") + "</div>" +
-      '<div class="vtag"><span class="tag">Espacio publicitario</span></div><div class="vmarco"></div>';
+      (GRANDE ? "" : '<div class="vtag"><span class="tag">Espacio publicitario</span></div><div class="vmarco"></div>');
     c.querySelectorAll(".slot").forEach(function (el, k) {
       var b = k * T;
       a(el, ventana(b, T, DUR), { duration: DUR, easing: "linear" });
@@ -146,7 +157,7 @@ em { font-style: normal; color: var(--amarillo); }
     c.innerHTML = '<img class="mosca" src="' + LOGO + '" alt="">' +
       '<div class="arriba"><span class="tag">' + (x.vol || "Nos acompaña") + "</span></div>" +
       '<div class="centro"><div class="marco"><div class="caja" style="background:' + x.fondo + '">' +
-      (x.logo ? '<img src="../assets/sponsors/' + x.logo + '" alt="">' : '<div class="sin-logo cromo">' + esc(x.nom) + "</div>") + '<div class="brillo"></div></div></div>' +
+      (x.logo ? '<img src="' + LOGOS + x.logo + '" alt="">' : '<div class="sin-logo cromo">' + esc(x.nom) + "</div>") + '<div class="brillo"></div></div></div>' +
       (x.logo ? '<div class="nombre cromo">' + esc(x.nom) + "</div>" : "") +
       (x.dato ? '<div class="dato">' + res(x.dato) + "</div>" : "") +
       '<div class="chips">' + (x.ig ? '<div class="chip ig">' + IG + "<span>@" + esc(x.ig) + "</span></div>" : "") +
@@ -171,7 +182,7 @@ em { font-style: normal; color: var(--amarillo); }
   } else {
     c.innerHTML = '<div class="centro" style="gap:34px"><img src="' + LOGO + '" alt="" style="width:300px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.7))">' +
       '<div class="titulo cromo">Gracias a nuestros sponsors</div><div class="grilla">' +
-      S.map(function (x) { return '<div class="g" style="background:' + x.fondo + '">' + (x.logo ? '<img src="../assets/sponsors/' + x.logo + '" alt="">' : '<b class="cromo">' + esc(x.nom) + "</b>") + "</div>"; }).join("") +
+      S.map(function (x) { return '<div class="g" style="background:' + x.fondo + '">' + (x.logo ? '<img src="' + LOGOS + x.logo + '" alt="">' : '<b class="cromo">' + esc(x.nom) + "</b>") + "</div>"; }).join("") +
       '</div><span class="tag">Ya volvemos · No te desconectes</span></div>';
     a(c.querySelector("img"), [{ opacity: 0, transform: "scale(.7)" }, { opacity: 1, transform: "none" }], { duration: 700, delay: 100 });
     a(c.querySelector(".titulo"), ENTRA, { duration: 700, delay: 300 });
