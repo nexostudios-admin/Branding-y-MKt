@@ -33,6 +33,10 @@ ZOCALOS = [
     dict(id='Ganador_Sorteo', tab='¡TENEMOS GANADOR!', panel=PANEL_AV, strip='#1f7bff,#21b33a', sep=None,
          izq=TROFEO, a='<span>¡Felicitaciones <em class="g">MALVI</em>!</span>',
          b_='Ganó <span>2 entradas</span> para Avengers: Doomsday · En cines desde el <span>16/12</span>', sangria=False),
+    dict(id='Ganador_BirrasLeon', tab='¡TENEMOS GANADOR!', panel=PANEL_OSCURO, strip='#b8ff3c,#21b33a', sep='#e8301c',
+         izq=f'<div class="ico plate"><img src="data:image/png;base64,{b(IMG/"birras-leon-logo-rojo.png")}" alt="Birras León"></div>',
+         a='<span>¡Felicitaciones <em class="g">FRANQUITO</em>!</span>',
+         b_='Ganó el premio de <span>Birras León</span> · Seguilos en <span>@birrasleon</span>', sangria=False),
 ]
 
 def html(z):
