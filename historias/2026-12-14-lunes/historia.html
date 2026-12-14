@@ -175,8 +175,8 @@ function buildGrilla(){
   const c1=card(500,'18','assets/crearte-blanco.png',500,'#ff2e88','linear-gradient(120deg,#ff2238,#ff8a00,#ffd000,#00d4ff,#3a3dff,#c400ff)',true);
   const c2=card(1080,'20','assets/mecanica.png',540,'#ff2238','linear-gradient(120deg,#e8ecf2,#8a929e,#ff2238,#e8ecf2)',false);
 
-  const foot=el('div','abs barlow','¡ACTIVÁ LA CAMPANITA Y NO TE LOS PERDÁS!',scene);
-  css(foot,{left:'0',right:'0',top:'1650px',textAlign:'center',fontSize:'44px',letterSpacing:'.08em',color:'#dfe9ff'});
+  const foot=el('div','abs barlow','¡NO TE LO PIERDAS!',scene);
+  css(foot,{left:'0',right:'0',top:'1640px',textAlign:'center',fontSize:'60px',letterSpacing:'.1em',color:'#dfe9ff'});
 
   return (t)=>{
     streaks.forEach(s=>{const x=((t*s.sp+s.off)%(1080+s.w*2))-s.w;s.e.style.left=(s.dir>0?x:1080-x-s.w)+'px'});
