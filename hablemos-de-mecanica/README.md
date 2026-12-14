@@ -4,7 +4,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 ![Vista previa](vista-previa.jpg)
 
-> **Estado (dic. 2026): los 11 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos e Instituto CEMA, este último sin logo por ahora). Faltan los nombres y roles de los panelistas.
+> **Estado (dic. 2026): los 12 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, Instituto CEMA —sin logo por ahora— y AKPOT). Faltan los nombres y roles de los panelistas.
 
 ## Centro de control
 
@@ -23,7 +23,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 | Trivia en video | `trivia/exportado/` | Para la pregunta de esta semana: entrada (4 s), loop (14 s) y respuesta (8 s), en 1080p60, más los PNG de pregunta y respuesta. |
 | Loop de previa | `loops/Hablemos_de_Mecanica_loop_previa.mp4` | Pantalla completa con sonido de motor, para antes de salir al aire. |
 | Loop de tanda | `loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | “Ya volvemos · No te desconectes”, con sonido de motor. |
-| Tanda completa | `tanda/exportado/Hablemos_de_Mecanica_tanda_completa.mp4` | Pantalla completa, 2 min 39 s: apertura, una placa por sponsor (logo, Instagram o WhatsApp y su dato), los videos de Volks-Tootal y Liqui Moly intercalados, y cierre con todos los logos y “Ya volvemos”. Se rearma con `node tanda/exportar-tanda-completa.js`; los datos de cada placa están en `tanda/sponsors.js`. |
+| Tanda completa | `tanda/exportado/Hablemos_de_Mecanica_tanda_completa.mp4` | Pantalla completa, unos 2 min 45 s: apertura, una placa por sponsor (logo, Instagram o WhatsApp y su dato), los videos de Volks-Tootal y Liqui Moly intercalados, y cierre con todos los logos y “Ya volvemos”. Se rearma con `node tanda/exportar-tanda-completa.js`; los datos de cada placa están en `tanda/sponsors.js`. |
 | Videos de sponsors | `tanda/exportado/` | Los videos verticales de los sponsors pasados a 1920×1080 con el marco del programa (logo, “Espacio publicitario” y el logo del sponsor o “Ya volvemos”). |
 | Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
 

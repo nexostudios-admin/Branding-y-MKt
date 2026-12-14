@@ -9,7 +9,7 @@ const ORDEN = [
   ['placa', 'e=apertura'], ['placa', 'e=sponsor&i=0'], ['video', 'tanda-volks-tootal.mp4'],
   ['placa', 'e=sponsor&i=1'], ['placa', 'e=sponsor&i=2'], ['placa', 'e=sponsor&i=3'], ['placa', 'e=sponsor&i=4'], ['placa', 'e=sponsor&i=5'],
   ['video', 'tanda-liqui-moly.mp4'],
-  ['placa', 'e=sponsor&i=6'], ['placa', 'e=sponsor&i=7'], ['placa', 'e=sponsor&i=8'], ['placa', 'e=sponsor&i=9'], ['placa', 'e=sponsor&i=10'],
+  ['placa', 'e=sponsor&i=6'], ['placa', 'e=sponsor&i=7'], ['placa', 'e=sponsor&i=8'], ['placa', 'e=sponsor&i=9'], ['placa', 'e=sponsor&i=10'], ['placa', 'e=sponsor&i=11'],
   ['placa', 'e=cierre']
 ];
 async function placa(b, q, archivo, desde) {

@@ -46,7 +46,7 @@ if trivia:
     desc = {"entrada": "La pregunta entrando · 4 s", "loop": "La pregunta en pantalla, en movimiento · 14 s · en loop", "respuesta": "Se revela la respuesta correcta · 8 s"}
     partes.append('<section id="trivia"><h2><span class="tag">Trivia del lunes</span> En video</h2><p class="nota">Por si se prefiere el video en vez del HTML: <i>entrada</i>, después <i>loop</i> mientras la gente responde, y <i>respuesta</i> al revelar. Los PNG están en <code>trivia/exportado/</code>.</p><div class="grilla tres">' +
                   "".join(tarjeta_video("trivia/exportado/" + f, nombre(f).capitalize(), next((v for k, v in desc.items() if k in f), ""), "loop" in f) for f in trivia) + "</div></section>")
-tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_completa.mp4", "Tanda completa · pantalla grande", "2 min 39 s · 1080p · apertura, los 11 sponsors, los dos videos y cierre"),
+tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_completa.mp4", "Tanda completa · pantalla grande", "1080p · apertura, los 12 sponsors, los dos videos y cierre"),
          ("tanda/exportado/tanda-volks-tootal.mp4", "Volks-Tootal · publicidad", "78 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly.mp4", "Liqui Moly · publicidad", "9 s · 1080p · video vertical en marco horizontal")]
 if any(hay(r) for r, _, _ in tanda):
