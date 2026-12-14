@@ -404,10 +404,13 @@ body.modo-control #marco { right: 460px; }
     cont1: "Personas",
     cont2: "Viendo ahora",
     personas: [
-      { nom: "Nombre Apellido", rol: "Conducción", extra: "" },
-      { nom: "Nombre Apellido", rol: "Panelista", extra: "" },
-      { nom: "Nombre Apellido", rol: "Panelista", extra: "" },
-      { nom: "Nombre Apellido", rol: "Invitado", extra: "" }
+      { nom: "Alejandro Moyano", rol: "Conductor", extra: "" },
+      { nom: "Cristian Adrián Sendra", rol: "Co-conductor", extra: "" },
+      { nom: "Duka Mariano", rol: "Panelista", extra: "" },
+      { nom: "Jorge Cejas", rol: "Panelista", extra: "" },
+      { nom: "Yesica Miranda", rol: "Panelista", extra: "" },
+      { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
+      { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -435,6 +438,11 @@ body.modo-control #marco { right: 460px; }
   var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
   if (S.textos && S.textos.ig === "@hablemosdemecanica") S.textos.ig = FABRICA.ig;
+  /* Lo que se sumó de fábrica después de que el panel ya se usó: el equipo (si seguían los nombres de ejemplo) y los sponsors nuevos */
+  if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido"; })) S.textos.personas = copia(FABRICA.personas);
+  if (S.textos && Array.isArray(S.textos.sponsors)) FABRICA.sponsors.forEach(function (f) {
+    if (!S.textos.sponsors.some(function (x) { return x.nom === f.nom; })) S.textos.sponsors.push(copia(f));
+  });
   if (!S.textos.libre) S.textos.libre = copia(FABRICA.libre);
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
   if (!S.yt.fuente) S.yt.fuente = "@HablemosDeMecanica06"; // el canal del programa: con la clave de la API alcanza
