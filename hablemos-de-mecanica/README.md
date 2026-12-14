@@ -4,7 +4,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 ![Vista previa](vista-previa.jpg)
 
-> **Estado (dic. 2026): los 12 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, Instituto CEMA —sin logo por ahora— y AKPOT). Faltan los nombres y roles de los panelistas.
+> **Estado (dic. 2026): los 13 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, Instituto CEMA —sin logo por ahora—, AKPOT y Liqui Moly). Faltan los nombres y roles de los panelistas.
 
 ## Web de producción (para el mago)
 
@@ -46,8 +46,8 @@ La clave se crea gratis en Google Cloud Console (*APIs y servicios → Credencia
 | Trivia en video | `trivia/exportado/` | Para la pregunta de esta semana: entrada (4 s), loop (14 s) y respuesta (8 s), en 1080p60, más los PNG de pregunta y respuesta. |
 | Loop de previa | `loops/Hablemos_de_Mecanica_loop_previa.mp4` | Pantalla completa con sonido de motor, para antes de salir al aire. |
 | Loop de tanda | `loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | “Ya volvemos · No te desconectes”, con sonido de motor. |
-| Tanda publicitaria | `tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4` | Pantalla completa, 1 min 28 s, **en loop**: a la izquierda pasan los 12 sponsors en grande, uno por vez (logo, nombre, Instagram o WhatsApp y su dato); a la derecha corren los videos de Volks-Tootal y Liqui Moly; de fondo, ambiente de boxes sintetizado (dos autos en ralentí con alguna acelerada, pistola neumática, criquet, herramientas y aire comprimido; libre de derechos). Dura lo mismo que los dos videos juntos, así todo empalma. Se rearma con `node tanda/exportar-tanda-loop.js`; los datos de cada sponsor están en `tanda/sponsors.js` y el sonido en `tanda/boxes.py`. |
-| Videos de sponsors | `tanda/exportado/` | Los videos verticales de los sponsors pasados a 1920×1080 con el marco del programa (logo, “Espacio publicitario” y el logo del sponsor o “Ya volvemos”). |
+| Tanda publicitaria | `tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4` | Pantalla completa, 2 min, **en loop**: a la izquierda pasan los 13 sponsors en grande, uno por vez (logo, nombre, Instagram o WhatsApp y su dato); a la derecha corren los videos de Volks-Tootal y los tres de Liqui Moly (el horizontal, centrado sobre una copia desenfocada); de fondo, ambiente de boxes sintetizado (dos autos en ralentí con alguna acelerada, pistola neumática, criquet, herramientas y aire comprimido; libre de derechos). Dura lo mismo que los videos juntos, así todo empalma. Se rearma con `node tanda/exportar-tanda-loop.js`; los datos de cada sponsor están en `tanda/sponsors.js` y el sonido en `tanda/boxes.py`. |
+| Videos de sponsors | `tanda/exportado/` | Los videos verticales de los sponsors pasados a 1920×1080 con el marco del programa (el de Liqui Moly que ya es horizontal va a pantalla completa) (logo, “Espacio publicitario” y el logo del sponsor o “Ya volvemos”). |
 | Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
 
 ### Capas

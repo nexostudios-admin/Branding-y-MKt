@@ -5,7 +5,7 @@
 const path = require('path'), fs = require('fs'), { spawn, execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const aqui = __dirname, sal = path.join(aqui, 'exportado'), tmp = path.join(aqui, '_partes'), FPS = 30;
-const VIDEOS = ['volks-tootal.mp4', 'liqui-moly.mov'].map(f => path.join(aqui, 'originales', f));
+const VIDEOS = ['volks-tootal.mp4', 'liqui-moly.mov', 'liqui-moly-2.mov', 'liqui-moly-horizontal.mov'].map(f => path.join(aqui, 'originales', f));
 const VID = { x: 1320, y: 72, w: 540, h: 960 }; // el hueco del marco de la derecha (ver .vmarco en fuente-tanda.html)
 const dura = f => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -42,7 +42,11 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
   fs.writeFileSync(path.join(tmp, 'lista.txt'), tramos.map((_, k) => `file 'placas-${k}.mp4'`).join('\n'));
 
   // 3) Todo junto: placas + videos de las marcas en el marco + sonido (a -18 LUFS, sin picos)
-  const v = VIDEOS.map((_, k) => `[${k + 2}:v]fps=${FPS},scale=${VID.w}:${VID.h}:force_original_aspect_ratio=decrease,pad=${VID.w}:${VID.h}:(ow-iw)/2:(oh-ih)/2,setsar=1[m${k}]`).join(';');
+  // cada video llena el hueco; si no es vertical (ej. 16:9) va centrado sobre una copia suya desenfocada
+  const v = VIDEOS.map((_, k) => `[${k + 2}:v]fps=${FPS},setsar=1,split[f${k}][d${k}];` +
+    `[f${k}]scale=${VID.w}:${VID.h}:force_original_aspect_ratio=increase,crop=${VID.w}:${VID.h},boxblur=24:2,eq=brightness=-0.15[b${k}];` +
+    `[d${k}]scale=${VID.w}:${VID.h}:force_original_aspect_ratio=decrease:flags=lanczos[g${k}];` +
+    `[b${k}][g${k}]overlay=(W-w)/2:(H-h)/2,setsar=1[m${k}]`).join(';');
   const filtro = `${v};${VIDEOS.map((_, k) => `[m${k}]`).join('')}concat=n=${VIDEOS.length}:v=1:a=0,trim=0:${D},setpts=PTS-STARTPTS[marcas];` +
     `[0:v][marcas]overlay=${VID.x}:${VID.y}:shortest=1,format=yuv420p[v];` +
     `[1:a]loudnorm=I=-18:TP=-2:LRA=9,alimiter=limit=0.75,aresample=48000[a]`;
