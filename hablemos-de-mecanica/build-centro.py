@@ -35,7 +35,7 @@ partes.append('''<section id="vivo"><h2><span class="tag">En vivo</span> Para op
 <div class="grilla dos">
 <article class="card"><h3>Gráfica en vivo</h3><p>Mosca, zócalos de panelistas y sponsors, trivia y mensaje por WhatsApp, redes (me gusta, seguinos, suscribite), rotador de sponsors y contador de personas.</p>
 <div class="acciones"><a class="btn rojo" href="Hablemos_de_Mecanica_grafica.html" target="_blank">Abrir control</a><a class="btn" href="Hablemos_de_Mecanica_grafica.html#salida" target="_blank">Salida para vMix</a><a class="btn" href="Hablemos_de_Mecanica_grafica.html#mosca" target="_blank">Solo mosca</a></div>
-<dl class="teclas"><dt>1–9</dt><dd>Panelistas</dd><dt>Q–O</dt><dd>Sponsors</dd><dt>A · S</dt><dd>Trivia · Mensaje</dd><dt>N</dt><dd>Redes</dd><dt>J</dt><dd>Rotador</dd><dt>C</dt><dd>Contador</dd><dt>M · V</dt><dd>Mosca · En vivo</dd><dt>0 · L</dt><dd>Sacar zócalo · todo</dd></dl></article>
+<dl class="teclas"><dt>1–9</dt><dd>Panelistas</dd><dt>Q–P</dt><dd>Sponsors</dd><dt>A · S</dt><dd>Trivia · Mensaje</dd><dt>N</dt><dd>Redes</dd><dt>J</dt><dd>Rotador</dd><dt>C</dt><dd>Contador</dd><dt>M · V</dt><dd>Mosca · En vivo</dd><dt>0 · L</dt><dd>Sacar zócalo · todo</dd></dl></article>
 <article class="card"><h3>Trivia</h3><p>Pantalla completa con la pregunta, opciones A a D, WhatsApp, cuenta regresiva y la respuesta correcta revelada en dorado. Se cargan varias preguntas y se pasa de una a otra.</p>
 <div class="acciones"><a class="btn rojo" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank">Abrir control</a><a class="btn" href="trivia/Hablemos_de_Mecanica_trivia.html#salida" target="_blank">Salida para vMix</a></div>
 <dl class="teclas"><dt>T</dt><dd>Mostrar / sacar</dd><dt>R</dt><dd>Revelar respuesta</dd><dt>C</dt><dd>Cuenta regresiva</dd><dt>← →</dt><dd>Otra pregunta</dd><dt>B</dt><dd>Fondo: taller, transparente, verde</dd></dl></article>
@@ -46,6 +46,11 @@ if trivia:
     desc = {"entrada": "La pregunta entrando · 4 s", "loop": "La pregunta en pantalla, en movimiento · 14 s · en loop", "respuesta": "Se revela la respuesta correcta · 8 s"}
     partes.append('<section id="trivia"><h2><span class="tag">Trivia del lunes</span> En video</h2><p class="nota">Por si se prefiere el video en vez del HTML: <i>entrada</i>, después <i>loop</i> mientras la gente responde, y <i>respuesta</i> al revelar. Los PNG están en <code>trivia/exportado/</code>.</p><div class="grilla tres">' +
                   "".join(tarjeta_video("trivia/exportado/" + f, nombre(f).capitalize(), next((v for k, v in desc.items() if k in f), ""), "loop" in f) for f in trivia) + "</div></section>")
+tanda = [("tanda/exportado/tanda-volks-tootal.mp4", "Volks-Tootal · publicidad", "78 s · 1080p · video vertical en marco horizontal"),
+         ("tanda/exportado/tanda-liqui-moly.mp4", "Liqui Moly · publicidad", "9 s · 1080p · video vertical en marco horizontal")]
+if any(hay(r) for r, _, _ in tanda):
+    partes.append('<section id="tanda"><h2><span class="tag">Tanda</span> Publicidad de sponsors</h2><p class="nota">Los videos verticales de los sponsors, pasados a 16:9 con el marco del programa. Se rearman con <code>node tanda/exportar-tanda.js</code>.</p><div class="grilla dos">' +
+                  "".join(tarjeta_video(r, t, n, False) for r, t, n in tanda if hay(r)) + "</div></section>")
 partes.append('<section id="anim"><h2><span class="tag">Zócalos animados</span> Videos con transparencia</h2><p class="nota">Acá se ven sobre gris. Para vMix: el <b>.mov</b> (ProRes 4444 con alfa, se genera con <code>node exportar-video.js</code>) o el <b>.webm</b> con alfa de la carpeta <code>video/</code>.</p><div class="grilla tres">' +
               "".join(tarjeta_video("video/muestras/" + f, nombre(f).capitalize(), ("en loop" if "loop" in f else "entra, queda y sale"), "loop" in f).replace(f'<a href="video/muestras/{f}" download>', f'<a href="video/{f[:-4]}.webm" download>WebM con alfa · ' if hay("video/" + f[:-4] + ".webm") else f'<a href="video/muestras/{f}" download>').replace("Descargar · ", "", 1 if hay("video/" + f[:-4] + ".webm") else 0) for f in anim) + "</div></section>")
 partes.append('<section id="png"><h2><span class="tag">PNG</span> Fijos, con transparencia</h2><p class="nota">Para cargar en vMix como imagen. Todos juntos en <a href="Hablemos_de_Mecanica_PNG.zip" download>Hablemos_de_Mecanica_PNG.zip</a>.</p><div class="grilla cuatro">' +
@@ -107,7 +112,7 @@ a {{ color: var(--amarillo); }}
 </style></head>
 <body>
 <header><img src="{logo}" alt="Hablemos de Mecánica"><h1>Hablemos de Mecánica<small>Centro de control · Nexo Studios · Lunes 20 h</small></h1>
-<nav aria-label="Secciones"><a href="#vivo">En vivo</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#anim">Zócalos animados</a><a href="#png">PNG</a></nav></header>
+<nav aria-label="Secciones"><a href="#vivo">En vivo</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#tanda">Tanda</a><a href="#anim">Zócalos animados</a><a href="#png">PNG</a></nav></header>
 <main>{"".join(partes)}</main>
 </body></html>
 '''

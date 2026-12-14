@@ -4,7 +4,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 ![Vista previa](vista-previa.jpg)
 
-> **Estado (dic. 2026): estructura armada con textos de prueba.** Faltan nombres y roles de panelistas, y nombres, logos y promos de los sponsors.
+> **Estado (dic. 2026): los 10 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore y Ricos). Faltan los nombres y roles de los panelistas.
 
 ## Centro de control
 
@@ -23,17 +23,18 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 | Trivia en video | `trivia/exportado/` | Para la pregunta de esta semana: entrada (4 s), loop (14 s) y respuesta (8 s), en 1080p60, más los PNG de pregunta y respuesta. |
 | Loop de previa | `loops/Hablemos_de_Mecanica_loop_previa.mp4` | Pantalla completa con sonido de motor, para antes de salir al aire. |
 | Loop de tanda | `loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4` | “Ya volvemos · No te desconectes”, con sonido de motor. |
+| Tanda de sponsors | `tanda/exportado/` | Los videos verticales de los sponsors pasados a 1920×1080 con el marco del programa (logo, “Espacio publicitario” y el logo del sponsor o “Ya volvemos”). |
 | Muestra | `muestra-animaciones.mp4` y `video/muestras/` | Las animaciones sobre fondo gris, para mirarlas en el celular. |
 
 ### Capas
 
 - **Abajo a la izquierda, una a la vez:**
   - **Panelista:** nombre en cromo, rol en etiqueta roja y un extra opcional (ej. @usuario).
-  - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en caja blanca (o negra si el logo es claro) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
+  - **Sponsor:** etiqueta (Auspicia / Acompaña), logo en una caja del color de fondo del propio logo (se toma solo al cargarlo y se puede cambiar en el panel) o el nombre si no hay logo, y una promo (entre asteriscos va en amarillo: `15% off con el código *HDM*`).
   - **Participá:** “¡Participá de la trivia!” y “Dejá tu mensaje”, con el WhatsApp de Nexo **+54 9 11 7343-4292**. Se pueden agregar más carteles.
 - **Arriba a la izquierda:** contador de personas viendo el vivo. Ojo rojo, número en cromo y “Personas · Viendo ahora”. El número se carga a mano en el panel (o con los botones +10, +50, +100, −10) copiando lo que marca la plataforma, y los dígitos ruedan como un odómetro hasta el valor nuevo. Las dos líneas de texto se pueden cambiar.
   - **Redes:** “Sumate a la comunidad”. Un cursor toca *Me gusta* (el pulgar se llena de rojo), pasa por *Seguinos @instagram* y aprieta *Suscribite*, que pasa a *Suscripto* y suena la campanita. Se anima solo con la tecla `N` y se repite cada 12 s mientras esté al aire (también está como `video/redes-loop`).
-- **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 8 segundos. Convive con los zócalos.
+- **Abajo a la derecha:** rotador de sponsors (“Acompañan”), cambia cada 6 segundos (10 sponsors: una vuelta por minuto). Convive con los zócalos.
 
 ## Videos animados
 
@@ -45,7 +46,7 @@ Todas las piezas entran, quedan y salen con la misma animación que la salida en
 | `redes-me-gusta-seguinos-suscribite` | 10 s | Entra, el cursor hace las tres acciones y sale a los 9,2 s. |
 | `mosca-loop` | 8 s, en loop | La mosca quieta con un brillo que la barre y el punto de “En vivo” latiendo. |
 | `mosca-entrada-y-salida` | 8 s | La mosca entrando y saliendo. |
-| `rotador-sponsors-loop` | 8 s por sponsor, en loop | Los sponsors del rotador, uno detrás de otro. |
+| `rotador-sponsors-loop` | 6 s por sponsor (60 s), en loop | Los sponsors del rotador, uno detrás de otro. |
 
 Formatos (1920×1080, 30 cuadros por segundo, con canal alfa):
 
@@ -93,7 +94,7 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 | Tecla | Qué hace |
 | --- | --- |
 | `1`–`9` | Zócalo de ese panelista (otra vez lo saca) |
-| `Q` `W` `E` `R` `T` `Y` `U` `I` `O` | Zócalo de sponsor 1 a 9 |
+| `Q` `W` `E` `R` `T` `Y` `U` `I` `O` `P` | Zócalo de sponsor 1 a 10 |
 | `A` `S` `D` `F` `G` | Cartel de participación 1 a 5 (A trivia, S mensaje) |
 | `N` | Me gusta · Seguinos · Suscribite |
 | `0` | Saca el zócalo |
@@ -110,4 +111,6 @@ Los logos de sponsors se cargan desde el panel de control y quedan guardados en 
 - Se edita `fuente.html` y se corre `python3 build.py` (arma la versión online y el archivo local con las imágenes de `assets/` adentro).
 - `node exportar-video.js` vuelve a generar los videos (`node exportar-video.js panelista-1` genera solo ese; `FPS=60 node exportar-video.js` los hace a 60 cuadros).
 - `node exportar.js` vuelve a generar los PNG con los textos de fábrica (los que están en `FABRICA`, dentro de `fuente.html`).
+- Los logos de sponsors de fábrica están en `assets/sponsors/` (recortados de los originales).
+- `node tanda/exportar-tanda.js` rearma los videos de la tanda a partir de `tanda/originales/`; los sponsors y textos de cada uno están al principio del script.
 - `assets/logo.png` es el logo achicado que va en la gráfica; `assets/logo-original.png` es el original en alta.
