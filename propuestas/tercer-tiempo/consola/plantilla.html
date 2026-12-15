@@ -169,7 +169,7 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 /* ---------- créditos de cierre (pantalla completa) ---------- */
 .cred{position:absolute;inset:0;z-index:4;overflow:hidden;color:#fff;font-family:Anton;background:radial-gradient(60% 70% at 15% 10%,rgba(63,240,42,.18),transparent 60%),radial-gradient(50% 60% at 90% 95%,rgba(33,179,58,.22),transparent 60%),#05070a;animation:credIn .8s ease-out both}
 .cred::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.06) 1.5px,transparent 2px) 0 0/18px 18px}
-.cred .col{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:54px;transform:translateY(1080px);animation:credRoll var(--dur,24s) linear 1s both}
+.cred .col{position:absolute;z-index:1;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:54px;transform:translateY(1080px);animation:credRoll var(--dur,24s) linear 1s both}
 .cred .col .top{height:300px}
 .cred .k{font:400 28px/1 Bungee;letter-spacing:.3em;color:#3ff02a;margin-top:-30px}
 .cred .c{text-align:center}
@@ -206,6 +206,74 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 .cred .luces circle:nth-of-type(2n){animation-delay:.6s}
 @keyframes foco{from{opacity:.35}to{opacity:1}}
 .mosca{z-index:5}
+
+/* ---------- estilos de temporada (se aplican a todo el aire) ---------- */
+.t-navidad .z .tab,.t-navidad .cartel .tab{background:linear-gradient(90deg,#ff4b57,#c0121f);color:#fff}
+.t-navidad .z .strip,.t-navidad .cartel .bar{background:linear-gradient(#ff4b57,#21b33a)}
+.t-navidad .z .p::before{background:radial-gradient(circle,rgba(255,255,255,.28) 1.8px,transparent 2.4px) 0 0/40px 40px,radial-gradient(circle,rgba(255,255,255,.14) 1.2px,transparent 1.8px) 20px 20px/40px 40px;animation:nieveZ 5s linear infinite}
+@keyframes nieveZ{to{background-position:6px 40px,14px 60px}}
+.t-navidad .z .tt img{content:url(img/mosca-navidad.png);height:136px}
+.t-navidad .cinta .lb{background:linear-gradient(#ff4b57,#c0121f);color:#fff}
+.t-navidad .z .ini{background:linear-gradient(140deg,#ff6b75,#c0121f);color:#fff;box-shadow:0 0 0 5px #06140a,0 0 0 8px #3ff02a}
+.t-findeano .z .tab,.t-findeano .cartel .tab{background:linear-gradient(90deg,#ffe58a,#f0a500);color:#1a1200}
+.t-findeano .z .strip,.t-findeano .cartel .bar{background:linear-gradient(#ffe58a,#b87a00)}
+.t-findeano .z .p{background:linear-gradient(100deg,rgba(10,9,6,.97),rgba(28,24,12,.95))}
+.t-findeano .z .p::before{background:radial-gradient(circle,#ffd23f 2px,transparent 2.6px) 0 0/90px 60px,radial-gradient(circle,#3ff02a 1.8px,transparent 2.4px) 45px 30px/90px 60px,radial-gradient(circle,#ff3d7f 1.6px,transparent 2.2px) 22px 48px/90px 60px,radial-gradient(circle,#fff 1.4px,transparent 2px) 68px 12px/90px 60px;opacity:.55;animation:confZ 4s linear infinite}
+@keyframes confZ{to{background-position:0 60px,45px 90px,22px 108px,68px 72px}}
+.t-findeano .z .t .a em,.t-findeano .z .t .b span,.t-findeano .cartel .au{color:#ffd23f}
+.t-findeano .z .tt{background:radial-gradient(circle at 50% 45%,rgba(255,210,63,.22),transparent 70%),#0b0a06;border-left-color:rgba(255,210,63,.55)}
+.t-findeano .z .tt img{content:url(img/mosca-findeano.png);height:134px}
+.t-findeano .cinta .lb{background:linear-gradient(#ffe58a,#f0a500)}.t-findeano .cinta .rio i{color:#ffd23f}
+.t-findeano .z .ini{background:linear-gradient(140deg,#ffe58a,#d99400);box-shadow:0 0 0 5px #0b0a06,0 0 0 8px #ffd23f}
+.t-summer .z .tab,.t-summer .cartel .tab{background:linear-gradient(90deg,#ff9a2f,#ff3d7f);color:#fff}
+.t-summer .z .strip,.t-summer .cartel .bar{background:linear-gradient(#2fd4e0,#ffb03b)}
+.t-summer .z .p,.t-summer .cartel .cj{background:linear-gradient(100deg,rgba(5,38,62,.97),rgba(8,78,100,.95))}
+.t-summer .z .p::before{background:radial-gradient(circle at 50% 100%,transparent 9px,rgba(255,255,255,.07) 10px,rgba(255,255,255,.07) 12px,transparent 13px) 0 0/34px 18px;animation:olaZ 3s linear infinite}
+@keyframes olaZ{to{background-position:34px 0}}
+.t-summer .z .t .a em,.t-summer .z .t .b span,.t-summer .cartel .au{color:#ffc44d}
+.t-summer .z.nombre .t .b{color:#7fe9f2}
+.t-summer .z .tt{background:radial-gradient(circle at 50% 70%,rgba(255,138,42,.35),transparent 70%),#05263e;border-left-color:rgba(47,212,224,.6)}
+.t-summer .z .tt img{content:url(img/tt-summer-logo.png);height:120px}
+.t-summer .cinta{background:#05263e}.t-summer .cinta .lb{background:linear-gradient(90deg,#ff9a2f,#ff3d7f);color:#fff}.t-summer .cinta .rio i{color:#ffc44d}
+.t-summer .z .ini{background:linear-gradient(140deg,#ffc44d,#ff5a5f);color:#2a0d00;box-shadow:0 0 0 5px #05263e,0 0 0 8px #2fd4e0}
+.z .ico.navi,.z .ico.fa,.z .ico.sol{height:118px;--rot:-6deg}
+.estilos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:600px){.estilos{grid-template-columns:1fr 1fr}}
+.estilos button{border:2px solid var(--linea);border-radius:12px;padding:10px 6px;font:400 12px/1.1 Bungee,sans-serif;color:#fff;min-height:56px}
+.estilos button.sel{border-color:#fff;box-shadow:0 0 0 2px var(--lima)}
+.estilos [data-tm="clasico"]{background:linear-gradient(135deg,#0f1411,#1f5d1a)}
+.estilos [data-tm="navidad"]{background:linear-gradient(135deg,#8a1018,#1d6b25)}
+.estilos [data-tm="findeano"]{background:linear-gradient(135deg,#17140a,#a77200);color:#ffe58a}
+.estilos [data-tm="summer"]{background:linear-gradient(135deg,#0a5a76,#ff8a2a 70%,#ff3d7f)}
+/* moscas de temporada */
+.mosca.fa img{animation:mGlowFa 1.8s ease-in-out infinite alternate}
+@keyframes mGlowFa{from{filter:drop-shadow(0 0 6px rgba(255,210,63,.5))}to{filter:drop-shadow(0 0 22px rgba(255,210,63,.95))}}
+.mosca .fw{position:absolute;width:5px;height:5px;border-radius:50%;opacity:0;animation:fw 2.8s ease-out infinite;
+ box-shadow:0 -40px #ffd23f,28px -28px #3ff02a,40px 0 #ff3d7f,28px 28px #ffd23f,0 40px #fff,-28px 28px #3ff02a,-40px 0 #ff3d7f,-28px -28px #fff}
+@keyframes fw{0%{transform:scale(.1);opacity:1}70%{opacity:1}100%{transform:scale(1.15);opacity:0}}
+.mosca.sum .m2{animation:mOla 3.6s ease-in-out infinite alternate}
+@keyframes mOla{from{transform:rotate(-5deg) translateY(0)}to{transform:rotate(5deg) translateY(-6px)}}
+.mosca .rayos{position:absolute;inset:-24%;border-radius:50%;background:repeating-conic-gradient(rgba(255,196,77,.6) 0 7deg,transparent 7deg 18deg);-webkit-mask:radial-gradient(circle,#000 38%,transparent 70%);mask:radial-gradient(circle,#000 38%,transparent 70%);animation:gira 16s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.mosca.sum img{animation:mGlowSum 2.4s ease-in-out infinite alternate}
+@keyframes mGlowSum{from{filter:drop-shadow(0 0 6px rgba(255,170,60,.5))}to{filter:drop-shadow(0 0 20px rgba(255,170,60,.9))}}
+.moscas.cuatro{grid-template-columns:repeat(4,1fr)}
+@media(max-width:600px){.moscas.cuatro{grid-template-columns:1fr 1fr}}
+/* créditos de temporada */
+.cred{--fbg:#05070a}.cred.nav{--fbg:#06080b}
+.cred .fade.t{background:linear-gradient(var(--fbg),transparent)}.cred .fade.b{background:linear-gradient(transparent,var(--fbg))}
+.cred.fa{--fbg:#070604;background:radial-gradient(55% 60% at 15% 10%,rgba(255,210,63,.20),transparent 60%),radial-gradient(50% 60% at 88% 92%,rgba(63,240,42,.16),transparent 60%),#070604}
+.cred.fa .r,.cred.fa .k{color:#ffd23f}.cred.fa .fin .a em{color:#ffd23f}.cred.fa .fin .b{color:#3ff02a}
+.cred .fuegos{position:absolute;inset:0;z-index:3;pointer-events:none}
+.cred .fuegos .fw{width:9px;height:9px;box-shadow:0 -120px #ffd23f,85px -85px #3ff02a,120px 0 #ff3d7f,85px 85px #ffd23f,0 120px #fff,-85px 85px #3ff02a,-120px 0 #ff3d7f,-85px -85px #fff,0 -70px #fff,50px -50px #ffd23f,70px 0 #fff,50px 50px #ff3d7f,0 70px #ffd23f,-50px 50px #fff,-70px 0 #3ff02a,-50px -50px #ffd23f}
+.cred .conf{position:absolute;top:-30px;width:12px;height:20px;border-radius:2px;animation:conf linear infinite}
+@keyframes conf{from{transform:translateY(-30px) rotate(0)}to{transform:translateY(1140px) rotate(720deg)}}
+.cred.sum{--fbg:#04263b;background:radial-gradient(70% 45% at 50% 108%,rgba(255,138,42,.55),transparent 70%),radial-gradient(40% 40% at 85% 10%,rgba(47,212,224,.18),transparent 70%),linear-gradient(#04263b,#06334d 70%,#0a4560)}
+.cred.sum .r,.cred.sum .k{color:#ffc44d}.cred.sum .fin .a em{color:#ffc44d}.cred.sum .fin .b{color:#7fe9f2}
+.cred .sol{position:absolute;left:50%;bottom:-260px;width:520px;height:520px;margin-left:-260px;border-radius:50%;background:radial-gradient(circle,#ffd36b,#ff8a2a 60%,rgba(255,61,127,0) 72%);opacity:.55;z-index:0;animation:respira 4s ease-in-out infinite alternate}
+.cred .olas{position:absolute;left:0;bottom:0;width:3840px;height:120px;z-index:3;pointer-events:none;animation:olas 9s linear infinite}
+.cred .olas.o2{height:90px;opacity:.6;animation-duration:14s;animation-direction:reverse}
+@keyframes olas{to{transform:translateX(-1920px)}}
 /* ---------- mosca ---------- */
 .mosca{position:absolute;top:40px;right:52px;width:200px;animation:moscaIn 1s cubic-bezier(.2,1.3,.4,1) both;perspective:900px}
 .mosca.ai{right:auto;left:52px}
@@ -276,6 +344,9 @@ const SVG={
  qrwa:'<div class="ico qrw">__QRWA__</div>',
  subs:'<div class="ico subs"><div class="sb"><span class="t1">SUSCRIBIRME</span><span class="t2">✓ SUSCRIPTO</span></div><svg class="bell" viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v4.5L3.5 18v1h17v-1l-2-2.5V11A6.5 6.5 0 0 0 14 4.6V4a2 2 0 0 0-2-2zm-2.5 18a2.5 2.5 0 0 0 5 0z" fill="#fff"/></svg><svg class="cur" viewBox="0 0 24 24"><path d="M5 2v18l5-5 3.5 7 3-1.5-3.5-7H20z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg></div>',
  redes:'<div class="ico redes">'+['yt','kick','tw','igr'].map(k=>'__'+k).join('')+'</div>',
+ navi:'<img class="ico img navi" src="img/mosca-navidad.png" alt="">',
+ fa:'<img class="ico img fa" src="img/mosca-findeano.png" alt="">',
+ sol:'<img class="ico img sol" src="img/mosca-summer.png" alt="">',
  birras:'<div class="ico plate"><img src="img/birras-leon-logo-rojo.png" alt="Birras León"></div>',
 };
 // a/b vienen con marcas {pin} {ig}; los textos escritos por el operador ya llegan escapados
@@ -288,7 +359,9 @@ const MINI={yt:'<svg class="mini" viewBox="0 0 28 20"><rect width="28" height="2
 const limpio=s=>String(s??'').replace(/<(?!\/?(em|span)( class="g")?>)[^>]*>/g,'');
 const marcas=s=>limpio(s).replace(/\{(pin|ig|wa|yt|kick|tw)\}/g,(_,k)=>MINI[k]||SVG[k]);
 function zHTML(z){
-  const izq=z.izq&&z.izq.startsWith('ini:')?`<div class="ico ini">${esc(z.izq.slice(4))}</div>`:(SVG[z.izq]||'');
+  const cal=/^cal:([A-Z]{3}):(\d{1,2})$/.exec(z.izq||'');
+  const izq=cal?`<svg class="ico cal" viewBox="0 0 100 100"><rect x="6" y="14" width="88" height="80" rx="12" fill="#fff"/><rect x="6" y="14" width="88" height="26" rx="12" fill="#3ff02a"/><rect x="6" y="30" width="88" height="10" fill="#3ff02a"/><rect x="24" y="4" width="10" height="20" rx="4" fill="#05070a"/><rect x="66" y="4" width="10" height="20" rx="4" fill="#05070a"/><text x="50" y="35" text-anchor="middle" font-family="Bungee" font-size="16" fill="#06140a">${cal[1]}</text><text x="50" y="84" text-anchor="middle" font-family="Anton" font-size="46" fill="#05070a">${cal[2]}</text></svg>`
+    :z.izq&&z.izq.startsWith('ini:')?`<div class="ico ini">${esc(z.izq.slice(4))}</div>`:(SVG[z.izq]||'');
   const cls=['z',z.av?'av':'',z.sangria?'sangria':'',z.nombre?'nombre':'',z.oro?'oro':'',z.handle?'handle':'',z.min?'min':''].join(' ');
   return `<div class="${cls}"><div class="sh"></div><div class="tab">${esc(z.tab)}</div><div class="strip"></div>
   <div class="p">${izq}${/^#[0-9a-f]{3,6}$/i.test(z.sep||'')?`<div class="sep" style="background:${z.sep}"></div>`:''}<div class="t"><div class="a">${marcas(z.a)}</div><div class="b">${marcas(z.b)}</div></div></div>
@@ -296,26 +369,38 @@ function zHTML(z){
 const cintaHTML=c=>{const t=esc(c.texto);return `<div class="cinta"><div class="lb">${esc(c.lb||'TERCER TIEMPO')}</div><div class="rio"><div><span>${t}</span><i>●</i><span>${t}</span><i>●</i></div></div></div>`};
 const cartelHTML=c=>`<div class="cartel"><div class="tab">${esc(c.tab||'DESDE EL CHAT')}</div><div class="cj"><div class="bar"></div><div class="in">${c.autor?`<div class="au">${esc(c.autor)}</div>`:''}<div class="tx">${esc(c.texto)}</div></div></div></div>`;
 const ESTRELLA='<svg viewBox="-50 -50 100 100"><path d="M0 -50 C 6 -8, 8 -6, 50 0 C 8 6, 6 8, 0 50 C -6 8, -8 6, -50 0 C -8 -6, -6 -8, 0 -50Z" fill="#fff"/></svg>';
-const MOSCAS={tt:'img/mosca-tt.png',navidad:'img/mosca-navidad.png'};
-function moscaHTML(m){const src=MOSCAS[m.logo]||MOSCAS.tt,nav=m.logo==='navidad',w=Math.max(120,Math.min(320,+m.tam||200));
+const MOSCAS={tt:'img/mosca-tt.png',navidad:'img/mosca-navidad.png',findeano:'img/mosca-findeano.png',summer:'img/mosca-summer.png'};
+const TEMAS=['clasico','navidad','findeano','summer'];
+function moscaHTML(m){const src=MOSCAS[m.logo]||MOSCAS.tt,nav=m.logo==='navidad',fa=m.logo==='findeano',sum=m.logo==='summer',w=Math.max(120,Math.min(320,+m.tam||200));
   const ch=nav?[[8,20,0],[86,30,.6],[14,74,1.2],[80,82,1.8],[52,2,.9]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
-  return `<div class="mosca${nav?' nav':''}${m.pos==='ai'?' ai':''}" style="width:${w}px;--mk:url(${src})"><div class="m1"><div class="m2"><img src="${src}" alt="Tercer Tiempo"><i class="br"></i>${ch}</div></div></div>`}
-function credHTML(c){const nav=c.tipo==='navidad';
+  const fw=fa?[[10,12,0,'.7'],[88,18,.9,'.55'],[50,-6,1.7,'.8'],[92,70,2.3,'.5']].map(([x,y,d,s])=>`<i class="fw" style="left:${x}%;top:${y}%;animation-delay:${d}s;scale:${s}"></i>`).join('')+[[6,40,.4],[84,46,1.4],[40,86,2]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
+  return `<div class="mosca${nav?' nav':''}${fa?' fa':''}${sum?' sum':''}${m.pos==='ai'?' ai':''}" style="width:${w}px;--mk:url(${src})"><div class="m1"><div class="m2">${sum?'<i class="rayos"></i>':''}<img src="${src}" alt="Tercer Tiempo"><i class="br"></i>${ch}${fw}</div></div></div>`}
+function credHTML(c){const nav=c.tipo==='navidad',fa=c.tipo==='findeano',sum=c.tipo==='summer';
   const items=(Array.isArray(c.cr)?c.cr:[]).map(([r,ns])=>`<div class="c"><div class="r">${esc(r)}</div>${(Array.isArray(ns)?ns:[]).map(n=>`<div class="n">${esc(n)}</div>`).join('')}</div>`).join('');
   let deco='';
   if(nav){let f='';for(let i=0;i<70;i++){const s=3+(i*7%9),x=(i*137.5)%1920,du=7+(i*13%9),de=-(i*1.7%12),dx=((i*29%60)-30);f+=`<i style="left:${x.toFixed(0)}px;width:${s}px;height:${s}px;animation-duration:${du}s;animation-delay:${de.toFixed(1)}s;--dx:${dx}px;opacity:${(.45+(i%5)*.1).toFixed(2)}"></i>`}
     const col=['#ff3b4a','#ffd23f','#3ff02a','#4aa8ff','#ff8a2a'];let b='';for(let i=0;i<25;i++){const x=40+i*76,y=30+Math.sin(i*.9)*0+((i%2)?18:6);b+=`<circle cx="${x}" cy="${y+14}" r="9" fill="${col[i%5]}" style="filter:drop-shadow(0 0 8px ${col[i%5]})"/>`}
     deco=`<div class="luces"><svg viewBox="0 0 1920 120" preserveAspectRatio="none"><path d="M0 20 Q 38 50 76 26 T 152 26 T 228 26 T 304 26 T 380 26 T 456 26 T 532 26 T 608 26 T 684 26 T 760 26 T 836 26 T 912 26 T 988 26 T 1064 26 T 1140 26 T 1216 26 T 1292 26 T 1368 26 T 1444 26 T 1520 26 T 1596 26 T 1672 26 T 1748 26 T 1824 26 T 1920 20" fill="none" stroke="#1d4d22" stroke-width="4"/>${b}</svg></div><div class="nieve">${f}</div>`}
-  const top=nav?'img/mosca-navidad.png':'img/tt-logo-limpio.png';
-  const fin=nav?`<img src="img/mosca-navidad.png" alt="Tercer Tiempo"><div class="a">¡Felices fiestas!<br><em>Gracias por acompañarnos</em></div><div class="b">TERCER TIEMPO · DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`
+  if(fa){let f='';const col=['#ffd23f','#3ff02a','#ff3d7f','#fff','#4aa8ff'];
+    for(let i=0;i<46;i++){f+=`<i class="conf" style="left:${((i*151.3)%1900).toFixed(0)}px;background:${col[i%5]};animation-duration:${6+(i*7%6)}s;animation-delay:${-(i*1.3%10).toFixed(1)}s;opacity:.8"></i>`}
+    f+=[[260,200,0],[1640,240,1.1],[960,150,2.0],[420,620,2.7],[1500,640,.6]].map(([x,y,d])=>`<i class="fw" style="left:${x}px;top:${y}px;animation-delay:${d}s;animation-duration:2.6s"></i>`).join('');
+    deco=`<div class="fuegos">${f}</div>`}
+  if(sum){const ola=(c,y)=>`<svg class="olas${y?' o2':''}" viewBox="0 0 3840 120" preserveAspectRatio="none"><path d="M0 60 ${Array.from({length:16},(_,i)=>`Q ${120+i*240} ${y?30:20} ${240+i*240} 60`).join(' ')} V120 H0Z" fill="${c}"/></svg>`;
+    deco=`<div class="sol"></div>${ola('rgba(47,212,224,.35)',1)}${ola('#0a5a76',0)}`}
+  const top=nav?'img/mosca-navidad.png':fa?'img/mosca-findeano.png':sum?'img/tt-summer-logo.png':'img/tt-logo-limpio.png';
+  const fin=fa?`<img src="img/mosca-findeano.png" alt="Tercer Tiempo"><div class="a">¡Feliz 2027!<br><em>Gracias por acompañarnos este año</em></div><div class="b">SE VIENE LA TEMPORADA SUMMER 2027 · DOMINGOS 21 A 23 H</div>`
+    :sum?`<img src="img/tt-summer-logo.png" alt="Tercer Tiempo"><div class="a">¡Gracias por acompañarnos!<br><em>Los esperamos el domingo que viene</em></div><div class="b">TEMPORADA SUMMER 2027 · DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`
+    :nav?`<img src="img/mosca-navidad.png" alt="Tercer Tiempo"><div class="a">¡Felices fiestas!<br><em>Gracias por acompañarnos</em></div><div class="b">TERCER TIEMPO · DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`
     :`<img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><div class="a">¡Gracias por acompañarnos!<br><em>Los esperamos el domingo que viene</em></div><div class="b">DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`;
-  return `<div class="cred${nav?' nav':''}"><div class="col"><img class="top" src="${top}" alt="Tercer Tiempo"><div class="k">${nav?'<i>❄</i>CRÉDITOS<i>❄</i>':'CRÉDITOS'}</div>${items}
+  return `<div class="cred${nav?' nav':''}${fa?' fa':''}${sum?' sum':''}"><div class="col"><img class="top" src="${top}" alt="Tercer Tiempo"><div class="k">${nav?'<i>❄</i>CRÉDITOS<i>❄</i>':sum?'TEMPORADA SUMMER 2027 · CRÉDITOS':'CRÉDITOS'}</div>${items}
   <div class="nexo">UNA PRODUCCIÓN DE<img src="img/nexo.png" alt="Nexo Studios"></div></div><div class="fade t"></div><div class="fade b"></div><div class="fin">${fin}</div>${deco}</div>`}
 function ajustar(root){root.querySelectorAll('.z .t').forEach(t=>{const max=1630-12-250-26-44-(t.parentElement.querySelector('.ico')?.offsetWidth||0)-60;
   ['.a','.b'].forEach(s=>{const e=t.querySelector(s);if(!e)return;e.style.fontSize='';let fs=parseFloat(getComputedStyle(e).fontSize),n=0;while(e.scrollWidth>max&&n++<40){fs-=2;e.style.fontSize=fs+'px'}})})}
 // pone o saca una capa (z = zócalo, cinta, cartel) con su animación de entrada/salida
-const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca',creditos:'cred'};
+const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca',creditos:'cred',tema:'tema'};
+const ponerTema=(cont,t)=>{TEMAS.forEach(k=>cont.classList.remove('t-'+k));if(TEMAS.includes(t)&&t!=='clasico')cont.classList.add('t-'+t)};
 function capa(cont,tipo,dato,anim){
+  if(tipo==='tema'){ponerTema(cont,dato&&dato.t);return}
   const K='_p'+tipo;if(cont[K]){cont[K].dato=dato;cont[K].anim=anim;return}
   const vieja=[...cont.children].find(n=>n.classList.contains(CLS[tipo])&&!n.classList.contains('sale'));
   const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):tipo==='creditos'?credHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
@@ -331,7 +416,7 @@ const RELAY=(HQ.get('relay')||'https://ntfy.sh').replace(/\/$/,'');
 function escuchar(canal,on,estadoCx){
   try{const b=new BroadcastChannel('tt-consola');b.onmessage=m=>on(m.data)}catch(_){}
   addEventListener('storage',ev=>{if(ev.key&&ev.key.startsWith(EST))try{on(JSON.parse(ev.newValue))}catch(_){}});
-  ['z','cinta','cartel','mosca','creditos'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
+  ['tema','z','cinta','cartel','mosca','creditos'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
   if(!canal)return;
   fetch(`${RELAY}/${canal}/json?poll=1&since=12h`).then(r=>r.text()).then(t=>t.trim().split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')on(JSON.parse(m.message),true)}catch(_){}})).catch(()=>{});
   let es,reint=0;const abrir=()=>{es=new EventSource(`${RELAY}/${canal}/sse`);
@@ -353,6 +438,7 @@ if(ruta.startsWith('aire')){
   const e=document.getElementById('esc');
   const fit=()=>{const s=Math.min(innerWidth/1920,innerHeight/1080);e.style.transform=`translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`};
   addEventListener('resize',fit);fit();
+  if(HQ.get('tema'))ponerTema(e,HQ.get('tema'));
   if(HQ.get('z')){ // link fijo para vMix: un zócalo que queda al aire
     try{const z=JSON.parse(decodeURIComponent(escape(atob(HQ.get('z').replace(/-/g,'+').replace(/_/g,'/')))));capa(e,'z',z,true)}catch(_){}
   }else if(HQ.get('cr')){try{capa(e,'creditos',JSON.parse(decodeURIComponent(escape(atob(HQ.get('cr').replace(/-/g,'+').replace(/_/g,'/'))))),true)}catch(_){}
@@ -390,7 +476,7 @@ function iniciar(D){
     a:esc(p.nombre),b:'{ig}'+esc('@'+String(p.ig||'').replace(/^@/,'')),card:{k:p.rol,n:p.nombre,s:'@'+String(p.ig||'').replace(/^@/,'')}});
   const grupos=()=>[['Integrantes',INT.map(zInt).concat(D.extra)],...D.grupos.map(g=>[g.titulo,g.items])];
   const todos=()=>grupos().flatMap(g=>g[1]);
-  const AIRE={z:null,cinta:null,cartel:null,mosca:null,creditos:null},ULT={};let auto=null,tab='zl',mLogoSet=null;
+  const AIRE={z:null,cinta:null,cartel:null,mosca:null,creditos:null,tema:null},ULT={};let auto=null,tab='zl',mLogoSet=null,tema='clasico';
   let GU=[];try{GU=JSON.parse(localStorage.getItem(GUA)||'[]')}catch(_){}
   const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
   const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
@@ -404,15 +490,18 @@ function iniciar(D){
       <div class="estado" id="estado"><span class="punto"></span><span id="estTxt">Nada al aire</span></div>
       <div class="opc"><label>Salida automática del zócalo <select id="auto"><option value="0">No, lo saco yo</option><option value="8">a los 8 s</option><option value="10" selected>a los 10 s</option><option value="15">a los 15 s</option><option value="30">a los 30 s</option></select></label>
        <span class="conex" id="conex"><span class="led"></span><span id="conTxt">Conectando con el celular…</span></span></div></div>
+     <div class="caja"><h2>Estilo del aire (temporada)</h2>
+      <div class="estilos"><button data-tm="clasico">Clásico</button><button data-tm="navidad">🎄 Navidad</button><button data-tm="findeano">🥂 Fin de año</button><button data-tm="summer">☀️ Summer</button></div>
+      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Cambia los colores de zócalos, cinta y comentarios al aire. Domingo 20/12: Navidad · Domingo 27/12: Fin de año · Desde enero: Summer. Al cambiarlo, la mosca y los créditos toman el mismo estilo.</div></div>
      <div class="caja"><h2>Mosca (logo en pantalla)</h2>
-      <div class="moscas" id="moscas"><button data-ml="tt" class="sel"><img src="img/mosca-tt.png" alt="">Tercer Tiempo</button><button data-ml="navidad"><img src="img/mosca-navidad.png" alt="">Navidad</button></div>
+      <div class="moscas cuatro" id="moscas"><button data-ml="tt" class="sel"><img src="img/mosca-tt.png" alt="">Tercer Tiempo</button><button data-ml="navidad"><img src="img/mosca-navidad.png" alt="">Navidad</button><button data-ml="findeano"><img src="img/mosca-findeano.png" alt="">Fin de año</button><button data-ml="summer"><img src="img/mosca-summer.png" alt="">Summer</button></div>
       <div class="opc"><label>Posición <select id="mPos"><option value="ad">Arriba a la derecha</option><option value="ai">Arriba a la izquierda</option></select></label>
        <label>Tamaño <select id="mTam"><option value="160">Chica</option><option value="200" selected>Mediana</option><option value="260">Grande</option></select></label></div>
       <div class="botones" style="margin-top:10px"><button class="aire-btn" id="mGo">PONER MOSCA</button><button class="quitar" data-q="mosca">SACAR</button><button class="b2" id="mLnk" title="Link fijo de la mosca para vMix">🔗 vMix</button></div></div>
      <div class="caja"><h2>Créditos de cierre (pantalla completa)</h2>
-      <div class="moscas"><button data-cr="tt"><img src="img/tt-logo-limpio.png" alt="">Créditos Tercer Tiempo</button><button data-cr="navidad"><img src="img/mosca-navidad.png" alt="">Créditos navideños</button></div>
+      <div class="moscas cuatro"><button data-cr="tt"><img src="img/tt-logo-limpio.png" alt="">Tercer Tiempo</button><button data-cr="navidad"><img src="img/mosca-navidad.png" alt="">Navidad</button><button data-cr="findeano"><img src="img/mosca-findeano.png" alt="">Fin de año</button><button data-cr="summer"><img src="img/mosca-summer.png" alt="">Summer</button></div>
       <div class="botones" style="margin-top:10px"><button class="quitar" data-q="creditos">SACAR CRÉDITOS</button><button class="b2" id="crLnk" title="Link fijo de los créditos para vMix">🔗 vMix</button></div>
-      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Los nombres suben solos (unos 30 s) y queda la placa final hasta que los saques.</div></div>
+      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Tocá uno para ponerlo al aire. Los nombres suben solos (unos 25 s) y queda la placa final hasta que los saques.</div></div>
      <div class="caja"><h2>Textos en vivo</h2>
       <div class="tabs" id="tabs"><button data-t="zl">Zócalo libre</button><button data-t="cinta">Cinta que corre</button><button data-t="cartel">Comentario del chat</button></div>
       <div class="form" id="fzl"><div class="f2"><label>Etiqueta (arriba, en verde)<input id="zTab" maxlength="40" placeholder="Ej: ÚLTIMO MOMENTO"></label><label>Bajada (texto chico)<input id="zB" maxlength="90" placeholder="Ej: Muy pronto en YouTube, Twitch y Kick"></label></div>
@@ -437,8 +526,9 @@ function iniciar(D){
       <li>Desde el <b>celular</b>: escaneá el código, entrá y usá <b>Textos en vivo</b> o los botones de zócalos. Lo que mandes se ve en la vista previa de todos los aparatos.</li>
       <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca zócalo, cinta y comentario (la mosca queda).</li>
       <li><b>Mosca</b>: elegí el logo (normal o navideño), posición y tamaño y tocá PONER MOSCA. Si cambiás el logo con la mosca al aire, se actualiza sola. Su <b>🔗 vMix</b> da un link fijo solo con la mosca.</li>
-      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> WhatsApp · <kbd>D</kbd> suscribite · <kbd>F</kbd> redes · <kbd>G</kbd> despedida.</li>
-      <li><b>Créditos</b>: tocá Créditos Tercer Tiempo o Créditos navideños. Tapan toda la pantalla; SACAR CRÉDITOS o SACAR TODO los sacan.</li>
+      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> WhatsApp · <kbd>D</kbd> suscribite · <kbd>F</kbd> redes · <kbd>G</kbd> <kbd>H</kbd> Feliz Navidad / Feliz 2027 · <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> próximo programa (27/12, 3/1, Summer).</li>
+      <li><b>Estilo del aire</b>: elegí Navidad, Fin de año o Summer y todo lo que salga al aire toma esos colores, en la PC, el celular y vMix.</li>
+      <li><b>Créditos</b>: tocá el de la temporada (Tercer Tiempo, Navidad, Fin de año o Summer). Tapan toda la pantalla; SACAR CRÉDITOS o SACAR TODO los sacan.</li>
       <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>
     </div>
     <div id="secs"></div>
@@ -447,12 +537,12 @@ function iniciar(D){
   const pesc=$('pesc'),prev=$('prev');
   const fit=()=>{pesc.style.transform=`scale(${prev.clientWidth/1920})`};addEventListener('resize',fit);fit();
   const toast=m=>{const t=$('toast');t.textContent=m;t.style.opacity=1;clearTimeout(t._t);t._t=setTimeout(()=>t.style.opacity=0,2400)};
-  const TECLAS=['1','2','3','4','5','6','7','q','w','a','s','d','f','g','h'];
+  const TECLAS=['1','2','3','4','5','6','7','q','w','a','s','d','f','g','h','j','k','l','z','x'];
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');
-    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca',creditos:AIRE.creditos&&(AIRE.creditos.tipo==='navidad'?'Créditos navideños':'Créditos')};
-    const lst=Object.values(nom).filter(Boolean);$('estado').classList.toggle('on',lst.length>0);
+    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca',creditos:AIRE.creditos&&('Créditos '+({navidad:'navideños',findeano:'de fin de año',summer:'summer'}[AIRE.creditos.tipo]||'Tercer Tiempo'))};
+    const lst=Object.values(nom).filter(Boolean);if(!document.querySelector('[data-tm].sel'))document.querySelectorAll('[data-tm]').forEach(b=>b.classList.toggle('sel',b.dataset.tm===tema));$('estado').classList.toggle('on',lst.length>0);
     $('estTxt').innerHTML=lst.length?'AL AIRE: <b>'+lst.map(esc).join(' · ')+'</b>':'Nada al aire';
     document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('sel',b.dataset.t===tab);b.classList.toggle('vivo',!!AIRE[b.dataset.t==='zl'?'z':b.dataset.t]&&(b.dataset.t!=='zl'||String(AIRE.z?.id).startsWith('libre')))});
     $('guard').innerHTML=GU.filter(g=>g.t===tab).map((g,i)=>`<span class="chip" data-u="${GU.indexOf(g)}" title="Cargar">${esc(g.r)}<b data-x="${GU.indexOf(g)}" title="Borrar">✕</b></span>`).join('')}
@@ -460,6 +550,7 @@ function iniciar(D){
   function aplicar(m,carga){if(!m||!CLS[m.capa]||!(m.seq>(ULT[m.capa]||0)))return;ULT[m.capa]=m.seq;
     if(carga&&m.capa==='z'&&m.d&&m.fin&&Date.now()>m.fin)return;
     AIRE[m.capa]=m.d||null;capa(pesc,m.capa,m.d||null,!carga);
+    if(m.capa==='tema'){tema=(m.d&&TEMAS.includes(m.d.t))?m.d.t:'clasico';document.querySelectorAll('[data-tm]').forEach(b=>b.classList.toggle('sel',b.dataset.tm===tema))}
     if(m.capa==='creditos')document.querySelectorAll('[data-cr]').forEach(b=>b.classList.toggle('sel',!!m.d&&b.dataset.cr===m.d.tipo));
     if(m.capa==='mosca'&&m.d){mLogoSet&&mLogoSet(m.d);$('mGo').textContent='ACTUALIZAR MOSCA'}else if(m.capa==='mosca')$('mGo').textContent='PONER MOSCA';pintar()}
   async function enviar(c,d,fin){const m={capa:c,seq:Date.now()*1000+Math.floor(Math.random()*1000),d:d||null,fin:fin||0};aplicar(m);
@@ -472,7 +563,7 @@ function iniciar(D){
   document.addEventListener('click',ev=>{const g=ev.target.closest('[data-go]'),l=ev.target.closest('[data-lnk]'),q=ev.target.closest('[data-q]'),t=ev.target.closest('[data-t]'),gu=ev.target.closest('[data-g]'),x=ev.target.closest('[data-x]'),u=ev.target.closest('[data-u]');
     if(g){const z=porId(g.dataset.go);zocalo(AIRE.z&&AIRE.z.id===z.id?null:z)}
     if(l){const z=porId(l.dataset.lnk);const o={...z};delete o.card;const j=btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-      const url=location.href.split('#')[0]+'#aire?fondo=transparente&z='+j;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo copiado: '+z.card.n),()=>prompt('Copiá este link para vMix:',url))}
+      const url=location.href.split('#')[0]+'#aire?fondo=transparente'+temaQ()+'&z='+j;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo copiado: '+z.card.n),()=>prompt('Copiá este link para vMix:',url))}
     if(q){q.dataset.q==='z'?zocalo(null):enviar(q.dataset.q,null)}
     if(t){tab=t.dataset.t;['zl','cinta','cartel'].forEach(k=>$('f'+k).hidden=k!==tab);pintar()}
     if(x){ev.stopPropagation();GU.splice(+x.dataset.x,1);try{localStorage.setItem(GUA,JSON.stringify(GU))}catch(_){}pintar();return}
@@ -490,11 +581,16 @@ function iniciar(D){
   document.querySelectorAll('[data-ml]').forEach(b=>b.onclick=()=>{mLogo=b.dataset.ml;document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x===b));if(AIRE.mosca)enviar('mosca',mDato())});
   ['mPos','mTam'].forEach(id=>$(id).onchange=()=>{if(AIRE.mosca)enviar('mosca',mDato())});
   $('mGo').onclick=()=>enviar('mosca',mDato());
+  const temaQ=()=>tema!=='clasico'?'&tema='+tema:'';
+  const TEMA_LOGO={clasico:'tt',navidad:'navidad',findeano:'findeano',summer:'summer'};
+  document.querySelectorAll('[data-tm]').forEach(b=>b.onclick=()=>{const t=b.dataset.tm;enviar('tema',{t});
+    mLogo=TEMA_LOGO[t];crTipo=TEMA_LOGO[t];document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x.dataset.ml===mLogo));
+    if(AIRE.mosca)enviar('mosca',mDato());toast('Estilo '+b.textContent.trim()+' al aire')});
   let crTipo='tt';const crDato=t=>({tipo:t,cr:D.creditos||[]});
   document.querySelectorAll('[data-cr]').forEach(b=>b.onclick=()=>{crTipo=b.dataset.cr;enviar('creditos',crDato(crTipo))});
-  $('crLnk').onclick=()=>{const j=btoa(unescape(encodeURIComponent(JSON.stringify(crDato(crTipo))))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');const url=location.href.split('#')[0]+'#aire?fondo=transparente&cr='+j;
-    (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de créditos ('+(crTipo==='navidad'?'navideños':'Tercer Tiempo')+') copiado'),()=>prompt('Copiá este link para vMix:',url))};
-  $('mLnk').onclick=()=>{const d=mDato();const url=location.href.split('#')[0]+`#aire?fondo=transparente&mosca=${d.logo}&pos=${d.pos}&tam=${d.tam}`;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de la mosca copiado'),()=>prompt('Copiá este link para vMix:',url))};
+  $('crLnk').onclick=()=>{const j=btoa(unescape(encodeURIComponent(JSON.stringify(crDato(crTipo))))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');const url=location.href.split('#')[0]+'#aire?fondo=transparente'+temaQ()+'&cr='+j;
+    (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de créditos copiado'),()=>prompt('Copiá este link para vMix:',url))};
+  $('mLnk').onclick=()=>{const d=mDato();const url=location.href.split('#')[0]+`#aire?fondo=transparente${temaQ()}&mosca=${d.logo}&pos=${d.pos}&tam=${d.tam}`;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de la mosca copiado'),()=>prompt('Copiá este link para vMix:',url))};
   $('abrirAire').onclick=()=>window.open(linkAire('verde'),'tt-aire','width=1280,height=720');
   $('cpAire').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText($('lAire').value):Promise.reject()).then(()=>toast('Link de AIRE copiado'),()=>{$('lAire').select()})};
   const pintarEd=()=>{$('edit').innerHTML=INT.map((p,i)=>`<div class="f3"><label>Nombre<input data-e="${i}" data-c="nombre" value="${esc(p.nombre)}"></label><label>Rol<input data-e="${i}" data-c="rol" value="${esc(p.rol)}"></label><label>Instagram<input data-e="${i}" data-c="ig" value="${esc(p.ig)}"></label></div>`).join('')};pintarEd();

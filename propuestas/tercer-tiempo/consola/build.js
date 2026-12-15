@@ -37,9 +37,19 @@ const DATA = {
       { id: 'redes', tab: 'SEGUINOS EN REDES', izq: 'redes', min: true, a: 'Seguinos, suscribite y <em>comentá</em>',
         b: '{yt}@nexostudiosar {kick}tercertiempok {tw}tercertiempok {ig}@tercertiempo.nx', card: { k: 'Redes', n: 'Seguinos en redes', s: 'YouTube · Kick · Twitch · Instagram' } },
     ] },
-    { titulo: 'Cierre', items: [
-      { id: 'despedida', tab: '¡GRACIAS POR ACOMPAÑARNOS!', izq: 'cal', a: 'Los esperamos <em>el domingo que viene</em>',
-        b: '<span>Domingo 20/12 · 21 h</span> · Especial de Navidad · YouTube', card: { k: 'Cierre', n: 'Los esperamos el domingo', s: 'Domingo 20/12 · 21 h · Especial de Navidad' } },
+    { titulo: 'Fechas especiales', items: [
+      { id: 'feliz-navidad', tab: '¡FELIZ NAVIDAD!', izq: 'navi', a: '¡Feliz Navidad <em>les desea Tercer Tiempo</em>!',
+        b: 'Gracias por acompañarnos cada domingo', card: { k: 'Domingo 20/12', n: '¡Feliz Navidad!', s: 'Saludo del Especial de Navidad' } },
+      { id: 'feliz-2027', tab: '¡FELIZ AÑO NUEVO!', izq: 'fa', a: 'Brindamos con ustedes: <em>¡Feliz 2027!</em>',
+        b: 'Gracias por acompañarnos este año · <span>Se viene la Temporada Summer 2027</span>', card: { k: 'Domingo 27/12', n: '¡Feliz 2027!', s: 'Saludo del Especial de Fin de Año' } },
+    ] },
+    { titulo: 'Cierre: próximo programa', items: [
+      { id: 'desp-27', tab: '¡GRACIAS POR ACOMPAÑARNOS!', izq: 'cal:DIC:27', a: 'Los esperamos <em>el domingo que viene</em>',
+        b: '<span>Domingo 27/12 · 21 h</span> · Especial de Fin de Año · YouTube · Kick · Twitch', card: { k: 'Al cierre del 20/12', n: 'Próximo: Domingo 27/12', s: 'Especial de Fin de Año · 21 h' } },
+      { id: 'desp-3', tab: '¡GRACIAS POR ACOMPAÑARNOS!', izq: 'cal:ENE:3', a: 'Los esperamos <em>el domingo que viene</em>',
+        b: '<span>Domingo 3/1 · 21 h</span> · Arranca la Temporada Summer 2027', card: { k: 'Al cierre del 27/12', n: 'Próximo: Domingo 3/1', s: 'Arranca la Temporada Summer 2027' } },
+      { id: 'desp-summer', tab: '¡GRACIAS POR ACOMPAÑARNOS!', izq: 'sol', a: 'Los esperamos <em>el domingo que viene</em>',
+        b: '<span>Domingos 21 a 23 h</span> · Temporada Summer 2027 · YouTube · Kick · Twitch', card: { k: 'Cierre de enero', n: 'Todos los domingos', s: 'Temporada Summer 2027 · 21 h' } },
     ] },
   ],
   creditos: [
