@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:1024px;height:1024px;overflow:hidden;background:#000}
+.c{position:relative;width:1024px;height:1024px;
+ background:radial-gradient(circle at 50% 42%,#3a0b0e 0%,#16080a 45%,#050506 75%)}
+.cuadros{position:absolute;inset:0;opacity:.13;
+ background:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/64px 64px;
+ -webkit-mask:radial-gradient(circle at 50% 45%,transparent 46%,#000 80%);mask:radial-gradient(circle at 50% 45%,transparent 46%,#000 80%)}
+.aro{position:absolute;left:50%;top:50%;width:930px;height:930px;transform:translate(-50%,-50%);border-radius:50%;
+ border:10px solid transparent;background:linear-gradient(#0000,#0000) padding-box,linear-gradient(135deg,#f4f6f8,#7c848c 35%,#e3161f 55%,#ffc21a 80%,#f4f6f8) border-box;
+ -webkit-mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);opacity:.9}
+.logo{position:absolute;left:50%;top:115px;width:780px;transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.7))}
+.banda{position:absolute;left:50%;top:700px;transform:translateX(-50%) skewX(-10deg);background:linear-gradient(90deg,#b80d15,#e3161f 50%,#b80d15);
+ padding:14px 46px 12px;border-radius:10px;box-shadow:0 10px 30px rgba(227,22,31,.45),inset 0 2px 0 rgba(255,255,255,.25);white-space:nowrap}
+.banda span{display:block;transform:skewX(10deg);font:400 68px/1 'Russo One';color:#fff;letter-spacing:.02em;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.sub{position:absolute;left:0;right:0;top:808px;text-align:center;font:400 58px/1 'Russo One';letter-spacing:.38em;text-indent:.38em;color:#ffc21a;text-transform:uppercase}
+</style></head><body><div class="c">
+<div class="cuadros"></div><div class="aro"></div>
+<img class="logo" src="../assets/logo.png">
+<div class="banda"><span>PRODUCCIÓN</span></div>
+<div class="sub">General</div>
+</div></body></html>
