@@ -1,0 +1,40 @@
+// Arma index.html de la botonera cifrando la lista de pads con el usuario y la clave del operador.
+// Uso: BOT_USER=... BOT_PASS=... node build.js   (la clave no se guarda en el repo)
+const fs = require('fs'), path = require('path'), { webcrypto: c } = require('crypto');
+const AQUI = __dirname;
+const C = { rosa: ['#ff6aa8', '#e2357f', '#8e1a4c'], sol: ['#ffd23f', '#f0a21a', '#9a6206'], mar: ['#2fd0dc', '#139aa8', '#0a5a63'], nar: ['#ff9e5c', '#f06a2a', '#93360c'],
+  azul: ['#4f8cff', '#2a5fd6', '#173477'], verde: ['#5ee07a', '#2fae4c', '#17652a'], lila: ['#b07cff', '#7f49e0', '#43207f'], gris: ['#7d8a96', '#56636f', '#2b343c'], rojo: ['#ff5a63', '#e0303c', '#7c1018'] };
+const DATA = {
+  media: [
+    { id: 'cancion', tipo: 'audio', titulo: 'Canción oficial', sub: 'Tercer Tiempo · 2:46', src: 'cancion-oficial-tercer-tiempo.mp3', ico: '🎵', c: C.rosa, key: '1' },
+    { id: 'intro', tipo: 'video', titulo: 'Intro Summer 2027', sub: 'Loop 15 s · sin sonido', src: '../summer-2027/Intro_Summer2027_v2_loop_1920x1080.mp4', loop: true, ico: '🌅', c: C.sol, key: '2' },
+    { id: 'trailerh', tipo: 'video', titulo: 'Tráiler horizontal', sub: '38 s · con música', src: '../summer-2027/Trailer_Summer2027_v2_horizontal_1920x1080.mp4', sonido: true, ico: '🎬', c: C.nar, key: '3' },
+    { id: 'trailerv', tipo: 'video', titulo: 'Tráiler vertical', sub: '38 s · para celular', src: '../summer-2027/Trailer_Summer2027_v2_vertical_1080x1920.mp4', sonido: true, ico: '📱', c: C.mar, key: '4' },
+    { id: 'creditos', tipo: 'video', titulo: 'Créditos finales', sub: '28 s · cierre del programa', src: '../zocalos-vmix/Creditos_TercerTiempo_vMix.mp4', ico: '🎞', c: C.azul, key: '5' },
+  ],
+  fx: [
+    { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },
+    { id: 'redoble', titulo: 'Redoble', sub: '+ platillo', ico: '🥁', c: C.nar, key: 'W', dur: 3.6 },
+    { id: 'badum', titulo: 'Ba-dum-tss', sub: 'Chiste malo', ico: '😆', c: C.sol, key: 'E', dur: 1.8 },
+    { id: 'correcto', titulo: 'Correcto', sub: 'Ding ding', ico: '✅', c: C.verde, key: 'R', dur: 0.7 },
+    { id: 'error', titulo: 'Error', sub: 'Chicharra', ico: '❌', c: C.lila, key: 'T', dur: 0.9 },
+    { id: 'impacto', titulo: 'Impacto', sub: 'Golpe grave', ico: '💥', c: C.azul, key: 'Y', dur: 1.4 },
+    { id: 'suspenso', titulo: 'Suspenso', sub: 'Latidos', ico: '💓', c: C.rosa, key: 'U', dur: 3.2 },
+    { id: 'aplausos', titulo: 'Aplausos', sub: '3 s', ico: '👏', c: C.mar, key: 'I', dur: 2.7 },
+    { id: 'grillos', titulo: 'Grillos', sub: 'Silencio incómodo', ico: '🦗', c: C.gris, key: 'O', dur: 3.3 },
+    { id: 'cuenta', titulo: 'Cuenta 3-2-1', sub: 'Pitidos', ico: '⏱', c: C.verde, key: 'P', dur: 3.7 },
+  ],
+};
+(async () => {
+  const u = process.env.BOT_USER, p = process.env.BOT_PASS;
+  if (!u || !p) { console.error('Faltan BOT_USER / BOT_PASS'); process.exit(1); }
+  const salt = c.getRandomValues(new Uint8Array(16)), iv = c.getRandomValues(new Uint8Array(12));
+  const base = await c.subtle.importKey('raw', new TextEncoder().encode(u.trim().toLowerCase() + ':' + p), 'PBKDF2', false, ['deriveBits']);
+  const raw = new Uint8Array(await c.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: 200000 }, base, 256));
+  const k = await c.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt']);
+  const ct = new Uint8Array(await c.subtle.encrypt({ name: 'AES-GCM', iv }, k, new TextEncoder().encode(JSON.stringify(DATA))));
+  const cif = Buffer.concat([salt, iv, ct]).toString('base64');
+  const html = fs.readFileSync(path.join(AQUI, 'plantilla.html'), 'utf8').replace('__CIF__', cif);
+  fs.writeFileSync(path.join(AQUI, 'index.html'), html);
+  console.log('ok index.html', html.length);
+})();
