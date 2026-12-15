@@ -248,13 +248,12 @@ t_dorso = f'''
 <div class="abs" style="right:7mm;top:7.5mm">{img("isotipo.png", h=19)}</div>
 <div class="abs" style="right:0;bottom:0;left:0;height:1.6mm;background:{C["bosque"]}"></div>'''
 t_inst = f'''
-<div class="abs" style="left:7mm;top:8mm">
+<div class="abs" style="left:7mm;top:6.5mm">
  <div style="font:600 13pt/1.05 Cormorant;color:{C["bosque"]}">Jugo de pasto de trigo<br><i style="font-weight:500;color:{C["hoja"]}">prensado en frío.</i></div>
- <div style="font:500 6.2pt Montserrat;color:{C["tinta"]};margin-top:3mm">Cultivo propio en Nordelta.</div>
+ <div style="font:500 6.2pt Montserrat;color:{C["tinta"]};margin-top:2mm">Cultivo propio en Nordelta.</div>
 </div>
-<div class="abs" style="left:7mm;bottom:6.5mm">{dato("PEDIDOS", "por mensaje directo")}{dato("IG", "@elnaturalvitalgrass")}{dato("WEB", "elnatural.netlify.app")}</div>
-<div class="abs" style="right:7mm;top:8mm">{img("isotipo.png", h=19)}</div>
-<div class="abs" style="right:7mm;bottom:6.5mm">{logo("vital-grass-bajada", C["hoja"], w=26)}</div>
+<div class="abs" style="left:7mm;bottom:6.5mm">{dato("WHATSAPP", "+54 9 223 669-2345")}{dato("E-MAIL", "elnaturaltalvitalgrass@gmail.com")}{dato("IG", "@elnaturalvitalgrass")}{dato("WEB", "elnatural.netlify.app")}</div>
+<div class="abs" style="right:7mm;top:5.5mm;display:flex;flex-direction:column;align-items:center;gap:1.2mm">{img("isotipo.png", h=15)}{logo("vital-grass-bajada", C["hoja"], w=21)}</div>
 <div class="abs" style="right:0;bottom:0;left:0;height:1.6mm;background:{C["bosque"]}"></div>'''
 rect = lambda w, h: f'M0,0 H{w} V{h} H0 Z'
 doc(T, 'tarjeta-personal-PLANTILLA', 'Tarjeta personal (plantilla)', tw, th,
