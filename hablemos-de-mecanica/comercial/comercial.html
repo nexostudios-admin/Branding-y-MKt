@@ -5,194 +5,263 @@
 <title>Hablemos de Mecánica · Propuesta comercial</title>
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Propuesta comercial: 1920×1080 por página. Se pasa a PDF con: node comercial/exportar-pdf.js */
-@page { size: 1920px 1080px; margin: 0; }
+/* Propuesta comercial en dos formatos: horizontal (1920×1080, por defecto) y vertical (1080×1920, con ?v).
+   Se pasa a PDF con: node comercial/exportar-pdf.js */
 :root { --rojo: #e3161f; --amarillo: #ffc21a; --blanco: #f4f6f7; --gris: #9aa1a8; --linea: #2b2e33;
   --cromo: linear-gradient(180deg, #ffffff 0%, #eef1f3 38%, #a9b1b8 49%, #7f878e 52%, #dfe4e7 64%, #ffffff 100%);
   --cuadros: conic-gradient(#f4f6f7 25%, #0c0c0c 0 50%, #f4f6f7 0 75%, #0c0c0c 0);
-  --display: "Russo One", "Arial Black", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --texto: "Inter", system-ui, sans-serif; }
+  --display: "Russo One", "Arial Black", sans-serif; --cond: "Barlow Condensed", "Arial Narrow", sans-serif; --texto: "Inter", system-ui, sans-serif;
+  --W: 1920px; --H: 1080px; --pad: 96px 120px; }
+.v { --W: 1080px; --H: 1920px; --pad: 110px 80px; }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: #060606; color: var(--blanco); font-family: var(--texto); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.pag { position: relative; width: 1920px; height: 1080px; overflow: hidden; page-break-after: always; break-after: page;
-  background: radial-gradient(1400px 700px at 85% -10%, rgba(227,22,31,.22), transparent 60%), radial-gradient(900px 600px at -5% 110%, rgba(227,22,31,.14), transparent 60%), #08090a; padding: 96px 120px; }
-.pag:last-child { page-break-after: auto; break-after: auto; }
+.pag { position: relative; width: var(--W); height: var(--H); overflow: hidden; break-after: page; padding: var(--pad); display: flex; flex-direction: column;
+  background: radial-gradient(1400px 700px at 85% -10%, rgba(227,22,31,.22), transparent 60%), radial-gradient(900px 600px at -5% 110%, rgba(227,22,31,.14), transparent 60%), #08090a; }
+.pag:last-child { break-after: auto; }
 .pag::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: var(--cuadros) 0 0 / 28px 28px; opacity: .9; }
 .pag::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: linear-gradient(90deg, var(--rojo), #ff6a00 60%, var(--amarillo)); }
+.pag > .fondo { position: absolute; inset: 0; background: url(img/previa.jpg) center / cover; opacity: .2; filter: blur(3px); }
+.pag > * { position: relative; }
 .cromo { background: var(--cromo); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 4px 0 rgba(0,0,0,.6)); }
-.tag { display: inline-block; font: 800 italic 26px var(--cond); letter-spacing: .2em; text-transform: uppercase; background: var(--rojo); color: #fff; padding: 6px 30px 5px 20px; clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
+.tag { align-self: flex-start; display: inline-block; font: 800 italic 26px var(--cond); letter-spacing: .2em; text-transform: uppercase; background: var(--rojo); color: #fff; padding: 6px 30px 5px 20px; clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
 h1, h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; margin: 0; line-height: .98; }
 h2 { font-size: 84px; margin-top: 22px; }
+.v h2 { font-size: 78px; }
 h2 em, h1 em { font-style: normal; color: var(--rojo); -webkit-text-fill-color: var(--rojo); }
-.bajada { font: 600 34px/1.35 var(--cond); color: #c9ced3; max-width: 1300px; margin: 22px 0 0; }
+.bajada { font: 600 34px/1.35 var(--cond); color: #c9ced3; max-width: 1400px; margin: 22px 0 0; }
 .bajada b { color: var(--amarillo); font-weight: 700; }
-.num { position: absolute; right: 120px; bottom: 44px; font: 700 20px var(--cond); letter-spacing: .2em; color: #5f656c; text-transform: uppercase; }
-.marca-pie { position: absolute; left: 120px; bottom: 36px; display: flex; align-items: center; gap: 14px; font: 600 18px var(--texto); color: #6f757c; }
-.marca-pie img { height: 30px; }
+.num { position: absolute; right: 120px; bottom: 40px; font: 700 20px var(--cond); letter-spacing: .2em; color: #5f656c; }
+.v .num { right: 80px; }
+.pie { margin-top: auto; display: flex; align-items: center; gap: 14px; font: 600 20px var(--texto); color: #6f757c; }
+.pie img { height: 32px; }
 
 /* Portada */
-.portada { display: grid; grid-template-columns: 1fr 640px; align-items: center; gap: 60px; padding-top: 70px; }
-.portada .fondo { position: absolute; inset: 0; background: url(img/previa.jpg) center / cover; opacity: .28; filter: blur(2px); }
-.portada > * { position: relative; }
-.portada h1 { font-size: 118px; }
+.portada { flex: 1; display: grid; grid-template-columns: 1fr 640px; align-items: center; gap: 60px; }
+.v .portada { grid-template-columns: 1fr; align-content: center; justify-items: start; gap: 40px; }
+.portada h1 { font-size: 118px; margin-top: 28px; }
+.v .portada h1 { font-size: 124px; }
 .portada .logo { width: 640px; filter: drop-shadow(0 30px 50px rgba(0,0,0,.8)); }
+.v .portada .logo { width: 760px; justify-self: center; order: -1; }
 .chips { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
 .chip { font: 700 30px var(--cond); letter-spacing: .06em; text-transform: uppercase; padding: 12px 26px; border-radius: 999px; background: rgba(12,12,14,.85); border: 2px solid #3a3f45; display: flex; align-items: center; gap: 12px; }
 .chip i { width: 14px; height: 14px; border-radius: 50%; background: var(--rojo); box-shadow: 0 0 14px var(--rojo); }
 
 /* Números */
 .datos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 56px; }
+.v .datos { grid-template-columns: 1fr 1fr; }
 .dato { background: linear-gradient(180deg, #17191c, #0f1012); border: 1px solid #2c3035; border-radius: 22px; padding: 34px 32px 30px; position: relative; overflow: hidden; }
 .dato::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 8px; background: var(--rojo); }
-.dato b { display: block; font: 400 120px/1 var(--display); }
-.dato b small { font-size: 46px; }
+.dato b { display: block; font: 400 108px/1 var(--display); white-space: nowrap; }
+.dato b small { font-size: 50px; }
 .dato span { display: block; margin-top: 14px; font: 700 28px/1.2 var(--cond); letter-spacing: .06em; text-transform: uppercase; color: #c9ced3; }
 .temas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
-.temas span { font: 700 30px var(--cond); letter-spacing: .08em; text-transform: uppercase; color: #fff; padding: 10px 22px; border-radius: 10px; background: #1a1c1f; border: 1px solid #33373c; }
+.temas span { font: 700 30px var(--cond); letter-spacing: .08em; text-transform: uppercase; padding: 10px 22px; border-radius: 10px; background: #1a1c1f; border: 1px solid #33373c; }
 
-/* Equipo */
-.equipo { display: grid; grid-template-columns: 1.05fr 1fr; gap: 60px; margin-top: 56px; }
-.persona { display: flex; align-items: center; gap: 22px; padding: 22px 26px; border-radius: 18px; background: #121416; border: 1px solid #2a2e33; margin-bottom: 14px; }
-.persona .ini { flex: none; width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center; font: 400 28px var(--display); background: linear-gradient(180deg, #2b2f34, #16181b); border: 2px solid #4a5058; }
+/* Staff */
+.staff { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+.v .staff { grid-template-columns: 1fr; gap: 20px; }
+.persona { display: flex; align-items: center; gap: 26px; padding: 30px 32px; border-radius: 20px; background: #121416; border: 1px solid #2a2e33; }
+.persona .ini { flex: none; width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center; font: 400 36px var(--display); background: linear-gradient(180deg, #2b2f34, #16181b); border: 2px solid #4a5058; }
+.persona.lider { grid-column: span 3; background: linear-gradient(90deg, rgba(227,22,31,.25), #121416 60%); border-color: #5a2226; }
+.v .persona.lider { grid-column: auto; }
 .persona.lider .ini { background: linear-gradient(180deg, #ff2b33, #a10c12); border-color: #ff6a70; }
-.persona b { display: block; font: 400 34px/1.05 var(--display); text-transform: uppercase; }
-.persona span { display: block; margin-top: 6px; font: 800 italic 22px var(--cond); letter-spacing: .16em; text-transform: uppercase; color: #ff4a50; }
-.col-t { font: 800 24px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gris); margin: 0 0 16px; }
-.invitado { padding: 20px 26px; border-left: 6px solid var(--amarillo); background: #121416; border-radius: 0 16px 16px 0; margin-bottom: 14px; }
-.invitado b { display: block; font: 400 30px var(--display); text-transform: uppercase; }
-.invitado span { font: 700 26px var(--cond); color: var(--amarillo); letter-spacing: .06em; text-transform: uppercase; }
+.persona b { display: block; font: 400 40px/1.05 var(--display); text-transform: uppercase; }
+.persona.lider b { font-size: 54px; }
+.persona span { display: block; margin-top: 8px; font: 800 italic 26px var(--cond); letter-spacing: .16em; text-transform: uppercase; color: #ff4a50; }
+.persona.nexo-p .ini { background: #0b0c0e; border-color: #2f6fd8; }
+.persona.nexo-p .ini img { width: 72px; }
+
+/* Redes */
+.redes { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 56px; }
+.v .redes { grid-template-columns: 1fr; }
+.red { border-radius: 26px; padding: 44px 46px; background: #121416; border: 1px solid #2c3035; }
+.red svg { width: 110px; height: 110px; }
+.red small { display: block; margin-top: 26px; font: 800 26px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
+.red b { display: block; margin-top: 6px; font: 400 52px/1.1 var(--display); word-break: break-all; }
+.red p { margin: 18px 0 0; font: 500 26px/1.45 var(--texto); color: #c3c9ce; }
+.red a { color: inherit; text-decoration: none; }
 
 /* Sponsors */
-.logos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; margin-top: 64px; }
+.logos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 26px; margin-top: 60px; }
+.v .logos { grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .logo-c { height: 196px; border-radius: 18px; display: grid; place-items: center; padding: 22px 30px; box-shadow: 0 0 0 3px rgba(255,255,255,.18), 0 18px 30px rgba(0,0,0,.6); }
+.v .logo-c { height: 200px; padding: 20px 24px; }
 .logo-c img { max-width: 100%; max-height: 150px; object-fit: contain; }
 .logo-c b { font: 400 34px/1 var(--display); text-transform: uppercase; text-align: center; }
 
-/* Formatos */
-.formatos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 60px; }
+/* Tu marca al aire */
+.formatos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 56px; }
+.v .formatos { grid-template-columns: 1fr; gap: 26px; }
 .fmt { background: #111315; border: 1px solid #2a2e33; border-radius: 20px; overflow: hidden; }
+.v .fmt { display: grid; grid-template-columns: 440px 1fr; }
 .fmt img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; border-bottom: 3px solid var(--rojo); }
-.fmt div { padding: 22px 26px 26px; }
+.v .fmt img { height: 100%; border-bottom: 0; border-right: 3px solid var(--rojo); }
+.fmt div { padding: 24px 28px 28px; }
 .fmt b { display: block; font: 400 36px/1.05 var(--display); text-transform: uppercase; }
 .fmt p { margin: 12px 0 0; font: 500 24px/1.45 var(--texto); color: #bfc5ca; }
+
+/* Proyección */
+.linea { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 60px; position: relative; }
+.v .linea { grid-template-columns: 1fr; gap: 24px; }
+.hito { position: relative; padding: 36px 36px 34px; border-radius: 22px; background: #121416; border: 1px solid #2c3035; }
+.hito.ahora { border-color: #5a2226; background: linear-gradient(180deg, rgba(227,22,31,.22), #121416 70%); }
+.hito.viene { border: 2px dashed #ffc21a; background: linear-gradient(180deg, rgba(255,194,26,.10), #121416 70%); }
+.hito small { font: 800 26px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
+.hito.viene small { color: var(--amarillo); }
+.hito b { display: block; margin-top: 10px; font: 400 54px/1.02 var(--display); text-transform: uppercase; }
+.hito p { margin: 16px 0 0; font: 500 25px/1.45 var(--texto); color: #c3c9ce; }
+.objetivos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 30px; }
+.v .objetivos { grid-template-columns: 1fr 1fr; }
+.objetivos div { padding: 22px 24px; border-radius: 16px; background: #111315; border: 1px solid #2a2e33; font: 700 27px/1.25 var(--cond); letter-spacing: .03em; }
+.objetivos div::before { content: "▸ "; color: var(--rojo); }
+
+/* Formatos */
 .lista { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px 26px; margin-top: 44px; }
-.lista div { padding: 28px 30px; min-height: 178px; border-radius: 16px; background: #121416; border: 1px solid #2a2e33; }
+.v .lista { grid-template-columns: 1fr 1fr; gap: 20px; }
+.lista div { padding: 28px 30px; border-radius: 16px; background: #121416; border: 1px solid #2a2e33; }
 .lista b { display: block; font: 400 32px var(--display); text-transform: uppercase; }
 .lista span { display: block; margin-top: 12px; font: 500 24px/1.4 var(--texto); color: #bfc5ca; }
 .lista b::before { content: "▸ "; color: var(--rojo); }
 
 /* Contacto */
-.contacto { display: grid; grid-template-columns: 1fr 600px; gap: 80px; align-items: center; margin-top: 0; }
+.contacto { flex: 1; display: grid; grid-template-columns: 1fr 600px; gap: 80px; align-items: center; }
+.v .contacto { grid-template-columns: 1fr; gap: 40px; align-content: center; }
 .contacto h2 { font-size: 78px; }
-.ct { display: flex; align-items: center; gap: 26px; margin-top: 20px; padding: 20px 34px; border-radius: 22px; background: #121416; border: 1px solid #2c3035; }
+.ct { display: flex; align-items: center; gap: 26px; margin-top: 20px; padding: 22px 34px; border-radius: 22px; background: #121416; border: 1px solid #2c3035; }
 .ct svg { flex: none; width: 76px; height: 76px; }
 .ct small { display: block; font: 800 22px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
-.ct b { display: block; font: 400 48px/1.1 var(--display); }
+.ct b { display: block; font: 400 46px/1.1 var(--display); }
 .ct a { color: inherit; text-decoration: none; }
 .quien { font: 700 34px var(--cond); letter-spacing: .04em; margin-top: 22px; color: #dfe3e6; }
 .quien b { color: #fff; font-family: var(--display); font-weight: 400; text-transform: uppercase; }
 .contacto .logo { width: 580px; filter: drop-shadow(0 30px 50px rgba(0,0,0,.8)); }
-.nexo { margin-top: 30px; display: flex; align-items: center; justify-content: center; gap: 18px; font: 600 24px var(--texto); color: #8d939a; }
+.v .contacto .marca { order: -1; }
+.v .contacto .logo { width: 520px; }
+.nexo { margin-top: 26px; display: flex; align-items: center; justify-content: center; gap: 18px; font: 600 24px var(--texto); color: #8d939a; }
 .nexo img { height: 54px; }
 </style>
+<script>if (location.search.indexOf("v") >= 0) document.documentElement.className = "v";</script>
 </head>
 <body>
 
 <!-- 1 · Portada -->
 <section class="pag">
-  <div class="fondo" style="position:absolute;inset:0;background:url(img/previa.jpg) center/cover;opacity:.22;filter:blur(3px)"></div>
+  <div class="fondo"></div>
   <div class="portada">
     <div>
-      <span class="tag">Propuesta comercial 2027</span>
-      <h1 class="cromo" style="margin-top:30px">Hablemos de<br>Mecánica</h1>
-      <p class="bajada" style="font-size:40px">Mecánica, autos y <b>cultura taller</b>. El programa en vivo que junta al taller, la industria y la comunidad fierrera.</p>
-      <div class="chips"><div class="chip"><i></i>En vivo · Lunes 20 h</div><div class="chip">45 episodios</div><div class="chip">Desde Nexo Studios</div></div>
+      <span class="tag">Propuesta comercial · Proyección 2027</span>
+      <h1 class="cromo">Hablemos de<br>Mecánica</h1>
+      <p class="bajada" style="font-size:40px">Mecánica, autos y <b>cultura taller</b>. Un proyecto que crece cada lunes, en vivo, con la comunidad fierrera.</p>
+      <div class="chips"><div class="chip"><i></i>En vivo · Lunes 20 h</div><div class="chip">+40 emisiones</div><div class="chip">Al aire desde marzo</div></div>
     </div>
     <img class="logo" src="../assets/logo.png" alt="Hablemos de Mecánica">
   </div>
-  <div class="marca-pie">Una producción de <img src="../assets/nexo.png" alt="Nexo Studios"></div>
+  <div class="pie">Una producción de <img src="../assets/nexo.png" alt="Nexo Studios"></div>
 </section>
 
-<!-- 2 · El programa -->
+<!-- 2 · El proyecto -->
 <section class="pag">
-  <span class="tag">El programa</span>
-  <h2 class="cromo">Un vivo semanal <em>con todo el taller</em></h2>
-  <p class="bajada">Cada lunes a las 20 h, <b>Hablemos de Mecánica</b> sale en vivo por YouTube desde los estudios de Nexo. Un conductor, un co-conductor y panelistas que saben de fierros, con <b>invitados de la industria</b>, debate, consultas del público por WhatsApp y trivia en vivo.</p>
+  <span class="tag">El proyecto</span>
+  <h2 class="cromo">De marzo a hoy, <em>todos los lunes</em> en vivo</h2>
+  <p class="bajada">Desde marzo, <b>Hablemos de Mecánica</b> sale en vivo cada lunes a las 20 h desde los estudios de Nexo. En cada emisión, el staff y los invitados de la industria hablan de fierros con el público, que participa en vivo por WhatsApp y en la trivia.</p>
   <div class="datos">
-    <div class="dato"><b>45</b><span>Episodios al aire</span></div>
+    <div class="dato"><b>+40</b><span>Emisiones al aire</span></div>
+    <div class="dato"><b>Mar.</b><span>Al aire desde marzo</span></div>
     <div class="dato"><b>20<small> h</small></b><span>Todos los lunes, en vivo</span></div>
-    <div class="dato"><b>13</b><span>Marcas que ya nos acompañan</span></div>
-    <div class="dato"><b>2</b><span>Canales: YouTube en vivo + Instagram</span></div>
+    <div class="dato"><b>13</b><span>Marcas que hoy acompañan</span></div>
   </div>
   <div class="temas"><span>Mecánica</span><span>Diagnóstico</span><span>Electrónica y reprogramación</span><span>Repuestos</span><span>Lubricantes</span><span>Cultura taller</span><span>Formación técnica</span><span>Consultas en vivo</span></div>
-  <div class="marca-pie">YouTube <b style="color:#c9ced3">@HablemosDeMecanica06</b> · Instagram <b style="color:#c9ced3">@hablemosdemecanica06</b></div>
   <div class="num">02</div>
 </section>
 
-<!-- 3 · Equipo -->
+<!-- 3 · Staff -->
 <section class="pag">
-  <span class="tag">El equipo</span>
+  <span class="tag">El staff</span>
   <h2 class="cromo">Caras que el <em>taller conoce</em></h2>
-  <div class="equipo">
-    <div>
-      <p class="col-t">En la mesa</p>
-      <div class="persona lider"><div class="ini">AM</div><div><b>Alejandro Moyano</b><span>Conductor</span></div></div>
-      <div class="persona"><div class="ini">CS</div><div><b>Cristian Adrián Sendra</b><span>Co-conductor</span></div></div>
-      <div class="persona"><div class="ini">DM</div><div><b>Duka Mariano</b><span>Panelista</span></div></div>
-      <div class="persona"><div class="ini">JC</div><div><b>Jorge Cejas</b><span>Panelista</span></div></div>
-      <div class="persona"><div class="ini">YM</div><div><b>Yesica Miranda</b><span>Panelista</span></div></div>
-    </div>
-    <div>
-      <p class="col-t">Invitados de la industria</p>
-      <div class="invitado"><b>Cristian Gobernatore</b><span>EPROM</span></div>
-      <div class="invitado"><b>Alejandro Garay</b><span>Condistelec</span></div>
-      <div class="invitado"><b>Luciano Emanuel Garello</b><span>Instituto CEMA</span></div>
-      <div class="invitado"><b>Leonel Hernán González</b><span>Instituto CEMA</span></div>
-      <p class="bajada" style="font-size:28px;margin-top:26px">Las marcas que nos acompañan también se sientan en la mesa: <b>cuentan qué hacen, en vivo, a su público</b>.</p>
-    </div>
+  <div class="staff">
+    <div class="persona lider"><div class="ini">AM</div><div><b>Alejandro Moyano</b><span>Conductor</span></div></div>
+    <div class="persona"><div class="ini">CS</div><div><b>Cristian Adrián Sendra</b><span>Co-conductor</span></div></div>
+    <div class="persona"><div class="ini">DM</div><div><b>Duka Mariano</b><span>Panelista</span></div></div>
+    <div class="persona"><div class="ini">JC</div><div><b>Jorge Cejas</b><span>Panelista</span></div></div>
+    <div class="persona"><div class="ini">YM</div><div><b>Yesica Miranda</b><span>Panelista</span></div></div>
+    <div class="persona nexo-p"><div class="ini"><img src="../assets/nexo.png" alt=""></div><div><b>Nexo Studios</b><span>Producción y transmisión</span></div></div>
   </div>
+  <p class="bajada" style="margin-top:40px">Y en cada emisión, <b>invitados de la industria</b>: talleres, especialistas, escuelas técnicas y las marcas que acompañan.</p>
   <div class="num">03</div>
 </section>
 
-<!-- 4 · Sponsors -->
+<!-- 4 · Redes -->
 <section class="pag">
-  <span class="tag">Ya nos acompañan</span>
-  <h2 class="cromo">Marcas que <em>confían</em> en el programa</h2>
-  <div class="logos" id="logos"></div>
+  <span class="tag">Redes</span>
+  <h2 class="cromo">Dónde nos <em>encontrás</em></h2>
+  <div class="redes">
+    <div class="red"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="12" width="60" height="40" rx="12" fill="#ff0000"/><path d="M26 22v20l17-10z" fill="#fff"/></svg>
+      <small>YouTube · en vivo</small><b><a href="https://www.youtube.com/@HablemosDeMecanica06">@HablemosDeMecanica06</a></b>
+      <p>El programa completo, en vivo todos los lunes a las 20 h, con chat, trivia y consultas. Cada emisión queda en el canal.</p></div>
+    <div class="red"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="ig1" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".08" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="64" height="64" rx="16" fill="url(#ig1)"/><rect x="14" y="14" width="36" height="36" rx="11" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="32" cy="32" r="8.5" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="43" cy="21" r="2.8" fill="#fff"/></svg>
+      <small>Instagram</small><b><a href="https://www.instagram.com/hablemosdemecanica06/">@hablemosdemecanica06</a></b>
+      <p>La previa de cada lunes, los mejores momentos del vivo y la comunidad del programa.</p></div>
+  </div>
   <div class="num">04</div>
 </section>
 
-<!-- 5 · Tu marca al aire -->
+<!-- 5 · Marcas -->
+<section class="pag">
+  <span class="tag">Hoy acompañan</span>
+  <h2 class="cromo">Las marcas que <em>hacen posible</em> el proyecto</h2>
+  <div class="logos" id="logos"></div>
+  <div class="num">05</div>
+</section>
+
+<!-- 6 · Tu marca al aire -->
 <section class="pag">
   <span class="tag">Tu marca al aire</span>
   <h2 class="cromo">Así se ve <em>tu marca</em> en el vivo</h2>
   <div class="formatos">
-    <div class="fmt"><img src="img/grafica-sp.jpg" alt=""><div><b>Zócalo de sponsor</b><p>Tu logo y tu mensaje en pantalla, animado y con la identidad del programa, mientras se habla del tema. Más el rotador de “Acompañan” durante todo el vivo.</p></div></div>
+    <div class="fmt"><img src="img/grafica-sp.jpg" alt=""><div><b>Zócalo de sponsor</b><p>Tu logo y tu mensaje en pantalla, animados con la identidad del programa. Más el rotador “Acompañan” durante todo el vivo.</p></div></div>
     <div class="fmt"><img src="img/tanda-video.jpg" alt=""><div><b>Tu spot en la tanda</b><p>Tu video en pantalla completa en cada corte. Si es vertical, lo adaptamos al marco del programa.</p></div></div>
-    <div class="fmt"><img src="img/tanda-logo.jpg" alt=""><div><b>Placa en pantalla grande</b><p>Tu logo en alta, con tu Instagram o WhatsApp y una línea sobre lo que hacés, en la tanda de cada programa.</p></div></div>
-  </div>
-  <div class="num">05</div>
-</section>
-
-<!-- 6 · Más formatos -->
-<section class="pag">
-  <span class="tag">Formatos</span>
-  <h2 class="cromo">Armamos el paquete <em>a tu medida</em></h2>
-  <p class="bajada">Combinamos formatos según lo que necesite tu marca: presencia, contenido o venta directa.</p>
-  <div class="lista">
-    <div><b>Zócalo animado</b><span>Logo, nombre y mensaje con el branding del programa, cuando lo pida la charla.</span></div>
-    <div><b>Rotador “Acompañan”</b><span>Tu logo en pantalla durante todo el vivo, rotando con las demás marcas.</span></div>
-    <div><b>Spot en la tanda</b><span>Tu video en pantalla completa, en loop en cada corte del programa.</span></div>
-    <div><b>Invitado en la mesa</b><span>Un referente de tu marca en el programa, como EPROM, Condistelec o Instituto CEMA.</span></div>
-    <div><b>Mención del conductor</b><span>Alejandro Moyano presenta tu marca en vivo, con tus datos en pantalla.</span></div>
-    <div><b>Trivia auspiciada</b><span>La trivia del programa con tu marca y premios para la audiencia, que participa por WhatsApp.</span></div>
-    <div><b>Instagram del programa</b><span>Tu marca en las publicaciones y cortes del programa en @hablemosdemecanica06.</span></div>
-    <div><b>Producción Nexo Studios</b><span>Gráfica en vivo, spots adaptados y placas en alta: tu marca siempre bien presentada.</span></div>
-    <div><b>Programa a programa</b><span>Presencia semanal, todos los lunes a las 20 h, frente a un público que vive el taller.</span></div>
+    <div class="fmt"><img src="img/tanda-logo.jpg" alt=""><div><b>Placa en pantalla grande</b><p>Tu logo en alta, con tu Instagram o WhatsApp y una línea sobre lo que hacés.</p></div></div>
   </div>
   <div class="num">06</div>
 </section>
 
-<!-- 7 · Contacto -->
+<!-- 7 · Proyección -->
+<section class="pag">
+  <span class="tag">Proyección</span>
+  <h2 class="cromo">Lo que hicimos y <em>lo que viene</em></h2>
+  <div class="linea">
+    <div class="hito"><small>Marzo</small><b>Primer vivo</b><p>Arranca Hablemos de Mecánica, en vivo desde Nexo Studios, todos los lunes a las 20 h.</p></div>
+    <div class="hito ahora"><small>Hoy</small><b>+40 emisiones</b><p>Staff estable, invitados de la industria en cada programa y 13 marcas que acompañan.</p></div>
+    <div class="hito viene"><small>2027</small><b>Temporada 2027</b><p>Más emisiones, más contenido en redes y lugar para nuevas marcas que quieran crecer con el programa.</p></div>
+  </div>
+  <div class="objetivos">
+    <div>Continuidad: todos los lunes en vivo</div>
+    <div>Más cortes del vivo en Instagram</div>
+    <div>Nuevas secciones y trivias con premios</div>
+    <div>Paquetes de marca a medida</div>
+  </div>
+  <div class="num">07</div>
+</section>
+
+<!-- 8 · Formatos -->
+<section class="pag">
+  <span class="tag">Formatos</span>
+  <h2 class="cromo">Armamos el paquete <em>a tu medida</em></h2>
+  <div class="lista">
+    <div><b>Zócalo animado</b><span>Logo, nombre y mensaje con el branding del programa, cuando lo pida la charla.</span></div>
+    <div><b>Rotador “Acompañan”</b><span>Tu logo en pantalla durante todo el vivo.</span></div>
+    <div><b>Spot en la tanda</b><span>Tu video en pantalla completa en cada corte.</span></div>
+    <div><b>Invitado en la mesa</b><span>Un referente de tu marca en el programa, contando qué hace.</span></div>
+    <div><b>Mención del conductor</b><span>Alejandro Moyano presenta tu marca en vivo, con tus datos en pantalla.</span></div>
+    <div><b>Trivia auspiciada</b><span>La trivia del programa con tu marca y premios para el público.</span></div>
+    <div><b>Instagram</b><span>Tu marca en la previa y los cortes del vivo en @hablemosdemecanica06.</span></div>
+    <div><b>Producción Nexo</b><span>Gráfica en vivo, spots adaptados y placas en alta.</span></div>
+    <div><b>Todo el año</b><span>Presencia semanal, cada lunes a las 20 h.</span></div>
+  </div>
+  <div class="num">08</div>
+</section>
+
+<!-- 9 · Contacto -->
 <section class="pag">
   <div class="contacto">
     <div>
@@ -201,12 +270,12 @@ h2 em, h1 em { font-style: normal; color: var(--rojo); -webkit-text-fill-color: 
       <p class="quien">Hablá directo con <b>Alejandro Moyano</b>, conductor del programa.</p>
       <div class="ct"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#25d366"/><path fill="#fff" d="M24 11.5c-6.9 0-12.5 5.5-12.5 12.3 0 2.3.7 4.5 1.8 6.3L11.5 36.5l6.6-1.7c1.8 1 3.8 1.5 5.9 1.5 6.9 0 12.5-5.5 12.5-12.3S30.9 11.5 24 11.5zm0 22.5c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.9 1 1-3.8-.3-.4c-1.1-1.6-1.6-3.4-1.6-5.3 0-5.6 4.6-10.2 10.4-10.2s10.4 4.6 10.4 10.2S29.8 34 24 34z"/></svg>
         <div><small>WhatsApp · Alejandro Moyano</small><b><a href="https://wa.me/5491162433317">+54 9 11 6243-3317</a></b></div></div>
-      <div class="ct"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".08" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="64" height="64" rx="16" fill="url(#ig)"/><rect x="14" y="14" width="36" height="36" rx="11" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="32" cy="32" r="8.5" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="43" cy="21" r="2.8" fill="#fff"/></svg>
+      <div class="ct"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="ig2" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".08" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="64" height="64" rx="16" fill="url(#ig2)"/><rect x="14" y="14" width="36" height="36" rx="11" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="32" cy="32" r="8.5" fill="none" stroke="#fff" stroke-width="4.5"/><circle cx="43" cy="21" r="2.8" fill="#fff"/></svg>
         <div><small>Instagram</small><b><a href="https://www.instagram.com/hablemosdemecanica06/">@hablemosdemecanica06</a></b></div></div>
       <div class="ct"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="12" width="60" height="40" rx="12" fill="#ff0000"/><path d="M26 22v20l17-10z" fill="#fff"/></svg>
-        <div><small>YouTube · en vivo los lunes 20 h</small><b><a href="https://www.youtube.com/@HablemosDeMecanica06">@HablemosDeMecanica06</a></b></div></div>
+        <div><small>YouTube · lunes 20 h</small><b><a href="https://www.youtube.com/@HablemosDeMecanica06">@HablemosDeMecanica06</a></b></div></div>
     </div>
-    <div style="text-align:center"><img class="logo" src="../assets/logo.png" alt=""><div class="nexo">Una producción de <img src="../assets/nexo.png" alt="Nexo Studios"></div></div>
+    <div class="marca" style="text-align:center"><img class="logo" src="../assets/logo.png" alt=""><div class="nexo">Una producción de <img src="../assets/nexo.png" alt="Nexo Studios"></div></div>
   </div>
 </section>
 
