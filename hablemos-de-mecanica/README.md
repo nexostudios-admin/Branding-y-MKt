@@ -6,6 +6,17 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 > **Estado (dic. 2026): los 13 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, MCA Mecánica, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, Instituto CEMA —sin logo por ahora—, AKPOT y Liqui Moly). El equipo ya está cargado: Alejandro Moyano (conductor), Cristian Adrián Sendra (co-conductor), Duka Mariano, Jorge Cejas y Yesica Miranda (panelistas), y los invitados Cristian Gobernatore (EPROM) Alejandro Garay (Condistelec), y Luciano Emanuel Garello y Leonel Hernán González (Instituto CEMA).
 
+## Botonera (lo que usa el mago)
+
+`Hablemos_de_Mecanica_grafica.html#botonera`: botones grandes para todo (equipo 1–9, sponsors, zócalo libre, trivia, redes, mosca, rotador, contador, sacar) y, aparte, botones para cortar en vMix a la previa, “ya volvemos”, la tanda o la cámara.
+Le habla a vMix **directo por su API** (puerto 8088, función `BrowserNavigate`): lleva el Web Browser input de la gráfica al link de la salida con todo el estado adentro (`#salida=…`). No depende de internet ni del código de sala (la sala queda de respaldo).
+
+1. vMix: Settings → Web Controller → Enable (8088).
+2. Abrir la botonera en la compu de vMix → “Conectar con vMix” → copiar el link de la gráfica.
+3. vMix: Add Input → Web Browser, pegar el link, 1920×1080, título **Grafica** (o poner su número en la botonera). Tocar “Gráfica al Overlay 1”.
+4. Arriba tiene que decir **vMix conectado** en verde. Si Chrome pregunta por dispositivos de la red local, Permitir.
+Si vMix está en otra compu: poner su IP en la botonera y abrir el archivo descargado (desde la web https el navegador no deja hablar con otra compu de la red).
+
 ## Web de producción (para el mago)
 
 **`index.html`** es la web de producción del programa, con la marca de Hablemos de Mecánica y Nexo Studios: los dos paneles (gráfica y trivia), cómo conectar vMix, los zócalos de los sponsors, la tanda, los loops y todas las descargas. Está pensada para publicarse (GitHub Pages) y abrirse desde cualquier compu. Después de exportar algo nuevo se actualiza con `python3 build-centro.py`.
