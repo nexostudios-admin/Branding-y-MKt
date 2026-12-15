@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El Natural · Resumen de lo hecho</title>
+<style>
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(../manual/fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:Cormorant;font-weight:600;src:url(../manual/fonts/cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:Cormorant;font-weight:700;src:url(../manual/fonts/cormorant-garamond-latin-700-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:400;src:url(../manual/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:500;src:url(../manual/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:600;src:url(../manual/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Allura;src:url(../manual/fonts/allura-latin-400-normal.woff2)}
+@page{size:1080px 1920px;margin:0}
+:root{--bosque:#123F2B;--hoja:#397D3A;--brote:#88C34A;--arena:#EBD091;--marfil:#F4EFDF;--crudo:#FBF8F0;--rio:#1E4D4F;--tx:#17261D;--tx2:#4b5b50}
+*{box-sizing:border-box}
+html,body{margin:0;font-family:Montserrat,sans-serif;color:var(--tx)}
+.h{width:1080px;height:1920px;position:relative;overflow:hidden;break-after:page;background:var(--crudo);padding:110px 80px 0}
+.h:last-child{break-after:auto}
+.osc{background:var(--bosque);color:var(--marfil)}
+.rio{background:var(--rio);color:var(--marfil)}
+.alt{background:var(--marfil)}
+h1,h2{font-family:Cormorant,serif;font-weight:600;line-height:1.02;letter-spacing:-.01em;margin:0}
+h1{font-size:104px}
+h2{font-size:84px;margin-bottom:24px}
+h1 em,h2 em{font-style:italic;font-weight:500}
+.cap{font-weight:600;font-size:24px;color:var(--hoja);margin-bottom:16px}
+.osc .cap,.rio .cap{color:var(--arena)}
+.lead{font-size:31px;line-height:1.45;color:var(--tx2);margin:0 0 30px}
+.osc .lead,.rio .lead{color:#d3ddd2}
+ul.l{list-style:none;padding:0;margin:0}
+ul.l li{font-size:27px;line-height:1.45;padding:20px 0;border-top:1.5px solid rgba(18,63,43,.16)}
+.osc ul.l li,.rio ul.l li{border-color:rgba(235,208,145,.22)}
+ul.l b{font-weight:700}
+.g{display:grid;gap:14px}
+.g img{width:100%;height:100%;object-fit:cover;border-radius:16px;display:block}
+.pie{position:absolute;left:80px;right:80px;bottom:54px;display:flex;justify-content:space-between;font-size:20px;opacity:.7;border-top:1.5px solid currentColor;padding-top:16px}
+.num{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.num div{padding:26px 0;border-top:1.5px solid rgba(235,208,145,.28)}
+.num b{display:block;font-family:Cormorant,serif;font-size:104px;line-height:.9;color:var(--arena)}
+.num span{font-size:25px;color:#d3ddd2}
+.pal{display:flex;gap:10px;margin:0 0 26px}
+.pal i{flex:1;height:64px;border-radius:12px}
+.score{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.score div{border:1.5px solid rgba(18,63,43,.18);border-radius:16px;padding:18px 10px;text-align:center}
+.score b{display:block;font-family:Cormorant,serif;font-size:56px;line-height:1;color:var(--hoja);white-space:nowrap}
+.score span{font-size:19px;color:var(--tx2)}
+.pend{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pend div{border:2px solid rgba(18,63,43,.16);border-radius:20px;padding:26px}
+.pend b{display:block;font-family:Cormorant,serif;font-size:40px;line-height:1.05;margin-bottom:6px}
+.pend span{font-size:23px;line-height:1.45;color:var(--tx2)}
+.etapa{display:grid;grid-template-columns:150px 1fr;gap:30px;padding:24px 0;border-top:1.5px solid rgba(18,63,43,.16);align-items:baseline}
+.etapa b{font-family:Cormorant,serif;font-size:34px;color:var(--hoja);line-height:1}
+.etapa span{font-family:Cormorant,serif;font-size:46px;font-weight:600;line-height:1.05}
+</style>
+</head>
+<body>
+
+<!-- 1 portada -->
+<section class="h osc">
+  <img src="img/logo-crema.png" style="width:330px;display:block;margin-bottom:60px">
+  <div class="cap">Nexo Social Media × El Natural · Diciembre 2026</div>
+  <h1>Todo lo que hicimos, <em>en un solo lugar.</em></h1>
+  <p class="lead" style="margin-top:34px">En dos semanas pasamos del acuerdo a una marca completa: identidad, contenido para redes, la web publicada, archivos para imprenta y una nueva unidad de negocio.</p>
+  <div class="g" style="grid-template-columns:1.3fr 1fr;grid-template-rows:300px 300px;margin:40px 0 40px">
+    <img src="img/web-inicio.jpg" style="grid-row:span 2">
+    <img src="img/botella.jpg"><img src="img/kit.jpg">
+  </div>
+  <div class="num">
+    <div><b>58</b><span>placas de carruseles para diciembre</span></div>
+    <div><b>27</b><span>páginas web publicadas</span></div>
+    <div><b>52</b><span>piezas listas para imprenta</span></div>
+    <div><b>1</b><span>nueva unidad: La Isla del Natural</span></div>
+  </div>
+  <div class="pie"><span>Resumen de lo hecho</span><span>01</span></div>
+</section>
+
+<!-- 2 recorrido -->
+<section class="h">
+  <div class="cap">El recorrido</div>
+  <h2>Del acuerdo <em>a La Isla</em></h2>
+  <p class="lead">Seis frentes de trabajo, en orden. Cada uno tiene su hoja en este resumen.</p>
+  <div style="margin-top:20px">
+    <div class="etapa"><b>3–8 dic</b><span>Acuerdo y proyección</span></div>
+    <div class="etapa"><b>7–12 dic</b><span>Identidad de marca</span></div>
+    <div class="etapa"><b>12 dic</b><span>Carruseles para redes</span></div>
+    <div class="etapa"><b>8–15 dic</b><span>Plataforma web publicada</span></div>
+    <div class="etapa"><b>12–15 dic</b><span>Impresión y packaging</span></div>
+    <div class="etapa"><b>15 dic</b><span>La Isla del Natural</span></div>
+  </div>
+  <div class="g" style="grid-template-columns:1fr 1fr 1fr;height:420px;margin-top:40px">
+    <img src="img/local.jpg"><img src="img/sachet.jpg"><img src="img/tarjetas.jpg">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>02</span></div>
+</section>
+
+<!-- 3 acuerdo -->
+<section class="h alt">
+  <div class="cap">1 · Acuerdo y proyección</div>
+  <h2>Un plan claro <em>antes de diseñar</em></h2>
+  <p class="lead">Ordenamos el trabajo en tres etapas y lo dejamos por escrito.</p>
+  <ul class="l">
+    <li><b>Devolución y acuerdo comercial</b>, un PDF por etapa: branding; contenido; gestión de redes y Meta.</li>
+    <li><b>Análisis de presencia digital</b> y del mercado de clorofila y pasto de trigo.</li>
+    <li><b>Proyección a 12 meses</b> en pesos y dólares, con escenarios y fuentes, en versión vertical y horizontal.</li>
+    <li><b>Jornada de rodaje en Nordelta</b> planificada para la Etapa 2.</li>
+  </ul>
+  <div class="g" style="height:640px;margin-top:40px"><img src="img/local.jpg"></div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>03</span></div>
+</section>
+
+<!-- 4 marca -->
+<section class="h">
+  <div class="cap">2 · Identidad de marca</div>
+  <h2>EL NATURAL, <em>definitivo</em></h2>
+  <p class="lead">Cerramos el logo definitivo, sin tilde, y construimos todo el sistema alrededor.</p>
+  <div class="pal"><i style="background:#123F2B"></i><i style="background:#397D3A"></i><i style="background:#88C34A"></i><i style="background:#EBD091"></i><i style="background:#6C4A28"></i><i style="background:#F4EFDF;border:2px solid #ddd6c4"></i></div>
+  <ul class="l">
+    <li><b>Logo, isotipo y Vital Grass</b> en color, crema y una tinta. PNG y vectores para imprenta y bordado.</li>
+    <li><b>Manual de marca 4.1</b>, vertical y horizontal, más la lámina de identidad.</li>
+    <li><b>Paleta 2026</b> con HEX y CMYK. Cormorant Garamond, Montserrat y Allura.</li>
+    <li><b>Iconografía propia</b> y <b>mockups</b> de botella, sachet, caja regalo, tarjetas, gorra, tote y local.</li>
+  </ul>
+  <div class="g" style="grid-template-columns:1.6fr 1fr;grid-template-rows:250px 250px;margin-top:30px">
+    <img src="img/lamina.jpg" style="grid-row:span 2;object-fit:cover;object-position:top"><img src="img/gorra.jpg"><img src="img/tote.jpg">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>04</span></div>
+</section>
+
+<!-- 5 redes -->
+<section class="h osc">
+  <div class="cap">3 · Contenido para redes</div>
+  <h2>Diciembre, <em>resuelto</em></h2>
+  <p class="lead">Carruseles de aporte de valor con el branding nuevo, para lo que queda del mes.</p>
+  <ul class="l">
+    <li><b>8 carruseles, 58 placas</b> en 1080 × 1350: qué es, el proceso, mitos y verdades, el ritual, regalos, la historia, qué tiene y cómo cultivarlo.</li>
+    <li><b>Copys y calendario</b> de publicación, listos para cargar.</li>
+    <li><b>Revisados</b> para que no haya afirmaciones de salud sin respaldo.</li>
+  </ul>
+  <div class="g" style="grid-template-columns:1fr 1fr;margin-top:34px">
+    <img src="img/car-01-que-es.jpg" style="aspect-ratio:4/5;height:auto"><img src="img/car-04-ritual.jpg" style="aspect-ratio:4/5;height:auto">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>05</span></div>
+</section>
+
+<!-- 6 web -->
+<section class="h">
+  <div class="cap">4 · Plataforma web</div>
+  <h2>La web, <em>publicada</em></h2>
+  <p class="lead">Una plataforma rápida y premium en <b>elnatural.netlify.app</b>. Reemplaza al sitio anterior, y las direcciones viejas redirigen a las nuevas.</p>
+  <ul class="l">
+    <li><b>27 páginas</b>: inicio, historia, el pasto de trigo, catálogo de 4 productos, cómo comprar, preguntas frecuentes, comunidad, contacto, legales e inglés.</li>
+    <li><b>Centro de conocimiento</b>, con el nivel de evidencia y las fuentes de cada nota.</li>
+    <li><b>Pedidos por WhatsApp</b>, e-mail y formulario. Lista para sumar Liberty.</li>
+  </ul>
+  <div class="score">
+    <div><b>94–96</b><span>rendimiento celular</span></div><div><b>100</b><span>rendimiento computadora</span></div>
+    <div><b>100</b><span>accesibilidad</span></div><div><b>100</b><span>SEO y buenas prácticas</span></div>
+  </div>
+  <div class="g" style="grid-template-columns:1fr 190px;align-items:start">
+    <img src="img/web-conocimiento.jpg" style="height:auto">
+    <img src="img/web-celular.jpg" style="height:auto;border-radius:20px">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>06</span></div>
+</section>
+
+<!-- 7 impresión -->
+<section class="h alt">
+  <div class="cap">5 · Impresión y packaging</div>
+  <h2>Listo para <em>la imprenta</em></h2>
+  <p class="lead">Cada pieza tiene PDF para imprenta en CMYK con sangrado y marcas de corte, PDF RGB, PNG a 300 dpi y una guía para el proveedor.</p>
+  <ul class="l">
+    <li><b>Etiquetas</b>: botella (frente y dorso), sachet, faja de caja, sticker de cierre y colgante de caja regalo.</li>
+    <li><b>Tarjetas</b>: institucional con WhatsApp, e-mail, Instagram y web, y una plantilla personal.</li>
+    <li><b>Indumentaria</b> en verde y en arena: gorras, remeras, delantales y tote.</li>
+    <li><b>Logos vectoriales</b> en 6 colores y guía de impresión A3.</li>
+  </ul>
+  <div class="g" style="grid-template-columns:1fr 1fr;grid-template-rows:330px 260px;margin-top:30px">
+    <img src="img/imp-etiqueta.jpg" style="object-fit:contain;background:#fff"><img src="img/imp-gorra.jpg" style="object-fit:contain;background:#fff">
+    <img src="img/imp-tarjeta.jpg" style="object-fit:contain;background:#fff"><img src="img/imp-tote.jpg" style="object-fit:contain;background:#fff">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>07</span></div>
+</section>
+
+<!-- 8 la isla -->
+<section class="h rio">
+  <div class="cap">6 · Nueva unidad de negocio</div>
+  <h2>La Isla <em>del Natural</em></h2>
+  <p class="lead">La idea de abrir un espacio en una isla del Delta de Tigre se convirtió en una propuesta con identidad propia.</p>
+  <ul class="l">
+    <li><b>Propuesta</b> en PDF vertical y online: la cuenta, Stream desde la Isla, encuentros, mentorías, landing con CRM y hoja de ruta hasta enero.</li>
+    <li><b>Logo y sistema propio</b>: el brote, la isla y el río. Incluye 22 versiones en vector, sello, paleta con Río y Atardecer, manual y lámina de diseño.</li>
+    <li><b>Instagram listo para abrir</b>: perfil, 6 destacados, 9 posteos con copys, 4 historias y placas del Stream.</li>
+    <li><b>En la web</b>: “La Isla · Próximamente”, con aviso por WhatsApp.</li>
+  </ul>
+  <div class="g" style="grid-template-columns:1fr 1fr;margin-top:30px;align-items:center">
+    <img src="img/isla-propuesta.jpg" style="height:auto"><img src="img/isla-perfil.jpg" style="height:auto">
+  </div>
+  <div class="pie"><span>Resumen de lo hecho · Nexo Social Media</span><span>08</span></div>
+</section>
+
+<!-- 9 pendientes -->
+<section class="h">
+  <div class="cap">Para seguir</div>
+  <h2>Lo que necesitamos <em>de El Natural</em></h2>
+  <p class="lead">Con estos datos cerramos lo que quedó abierto. Todo lo demás ya está entregado y ordenado en carpetas.</p>
+  <div class="pend">
+    <div><b>E-mail</b><span>Confirmar si es elnaturaltalvitalgrass o elnaturalvitalgrass. Figura en la web y en la tarjeta.</span></div>
+    <div><b>Precios y Liberty</b><span>Precios de los productos y enlaces de la tienda.</span></div>
+    <div><b>Datos legales</b><span>Razón social, CUIT, RNE y RNPA para el dorso de las etiquetas.</span></div>
+    <div><b>Fotos reales</b><span>Producto, local e isla, para reemplazar mockups y fotos de referencia.</span></div>
+    <div><b>Dominio</b><span>Elegir el dominio propio para la web.</span></div>
+    <div><b>La Isla</b><span>Reservar @laisladelnatural, confirmar el nombre y definir el kit y las fechas.</span></div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:var(--bosque);color:var(--marfil);padding:80px">
+    <div style="font-family:Allura;font-size:96px;line-height:1;color:var(--arena)">Volver a la tierra es volver a vos.</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:60px;font-size:22px">
+      <span>Nexo Social Media · Federico Aguirre, Micaela Liporacci<br>y Fabricio Benjamín Ortega</span>
+      <img src="../img/nexo-logo-sin-fondo-oscuro.png" style="height:60px">
+    </div>
+  </div>
+</section>
+</body>
+</html>
