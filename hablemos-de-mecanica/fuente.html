@@ -453,7 +453,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     personas: [
       { nom: "Alejandro Moyano", rol: "Conductor", extra: "" },
       { nom: "Cristian Adrián Sendra", rol: "Co-conductor", extra: "" },
-      { nom: "Duka Mariano", rol: "Panelista", extra: "" },
+      { nom: "Duca Mariano", rol: "Panelista", extra: "" },
       { nom: "Jorge Cejas", rol: "Panelista", extra: "" },
       { nom: "Yesica Miranda", rol: "Panelista", extra: "" },
       { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
@@ -467,12 +467,10 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       { vol: "Acompaña", nom: "TurboGama", promo: "", logo: "{{IMG:sponsors/turbogama.jpg}}", fondo: "#ffffff", rot: true },
       { vol: "Acompaña", nom: "EPROM", promo: "Seguilos en Instagram · *@epromchiptuning*", logo: "{{IMG:sponsors/eprom.jpg}}", fondo: "#ffffff", rot: true },
       { vol: "Acompaña", nom: "Condistelec", promo: "Seguilos en Instagram · *@condistelec*", logo: "{{IMG:sponsors/condistelec.jpg}}", fondo: "#0360b0", rot: true },
-      { vol: "Acompaña", nom: "MCA Mecánica", promo: "", logo: "{{IMG:sponsors/mca.jpg}}", fondo: "#020202", rot: true },
       { vol: "Acompaña", nom: "Autodiagnóstico", promo: "", logo: "{{IMG:sponsors/autodiagnostico.jpg}}", fondo: "#000000", rot: true },
       { vol: "Acompaña", nom: "Car Detailing", promo: "", logo: "{{IMG:sponsors/sird.jpg}}", fondo: "#000000", rot: true },
       { vol: "Acompaña", nom: "Red Eyes Gamestore", promo: "Seguilos en Instagram · *@red_eyes_gamestore*", logo: "{{IMG:sponsors/red-eyes.jpg}}", fondo: "#010000", rot: true },
       { vol: "Acompaña", nom: "Ricos", promo: "Servicio de lunch · *15-6002-2077*", logo: "{{IMG:sponsors/ricos.jpg}}", fondo: "#fcea13", rot: true },
-      { vol: "Acompaña", nom: "Instituto CEMA", promo: "Seguilos en Instagram · *@institutocema*", logo: "", fondo: "#ffffff", rot: true },
       { vol: "Acompaña", nom: "AKPOT", promo: "Amortiguadores para *capot*", logo: "{{IMG:sponsors/akpot.png}}", fondo: "#111216", rot: true },
       { vol: "Acompaña", nom: "Liqui Moly", promo: "Aceites, aditivos y *cuidado del auto*", logo: "{{IMG:sponsors/liqui-moly.jpg}}", fondo: "#ffffff", rot: true }
     ],
@@ -487,6 +485,9 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
   if (S.textos && S.textos.ig === "@hablemosdemecanica") S.textos.ig = FABRICA.ig;
+  /* Correcciones: Duca (no Duka); MCA Mecánica e Instituto CEMA ya no son sponsors */
+  if (S.textos && Array.isArray(S.textos.personas)) S.textos.personas.forEach(function (x) { if (x.nom === "Duka Mariano") x.nom = "Duca Mariano"; });
+  if (S.textos && Array.isArray(S.textos.sponsors)) S.textos.sponsors = S.textos.sponsors.filter(function (x) { return x.nom !== "MCA Mecánica" && x.nom !== "Instituto CEMA"; });
   /* Lo que se sumó de fábrica después de que el panel ya se usó: el equipo (si seguían los nombres de ejemplo) y los sponsors nuevos */
   /* el equipo: si seguían los nombres de ejemplo, o si solo tiene gente de la lista de fábrica, se completa con la lista de fábrica */
   if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido" || FABRICA.personas.some(function (f) { return f.nom === x.nom; }); }) &&

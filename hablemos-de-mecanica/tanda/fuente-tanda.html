@@ -132,8 +132,8 @@ em { font-style: normal; color: var(--amarillo); }
   function ventana(b, T, D) { /* visible solo en [b, b+T), con fundidos; una sola animación del largo total, así el loop cierra */
     var k = [{ opacity: 0, offset: 0 }];
     if (b > 0) k.push({ opacity: 0, offset: b / D });
-    k.push({ opacity: 1, offset: (b + 450) / D }, { opacity: 1, offset: (b + T - 350) / D }, { opacity: 0, offset: (b + T) / D });
-    if (b + T < D) k.push({ opacity: 0, offset: 1 });
+    k.push({ opacity: 1, offset: (b + 450) / D }, { opacity: 1, offset: (b + T - 350) / D }, { opacity: 0, offset: Math.min(1, (b + T) / D) });
+    if (b + T < D - 1) k.push({ opacity: 0, offset: 1 });
     return k;
   }
 
