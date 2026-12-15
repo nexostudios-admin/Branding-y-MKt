@@ -141,6 +141,31 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 .cartel.sale{animation:cartOut .5s ease-in both}
 @keyframes cartIn{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes cartOut{to{transform:translateX(-110%);opacity:0}}
+/* ---------- mosca ---------- */
+.mosca{position:absolute;top:40px;right:52px;width:200px;animation:moscaIn 1s cubic-bezier(.2,1.3,.4,1) both;perspective:900px}
+.mosca.ai{right:auto;left:52px}
+.mosca .m1{animation:mFlota 4s ease-in-out infinite alternate}
+.mosca .m2{position:relative;animation:mGiro 20s ease-in-out 3s infinite}
+.mosca img{width:100%;display:block;animation:mGlow 2.5s ease-in-out infinite alternate}
+.mosca .br{position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.7) 50%,transparent 58%) no-repeat;background-size:300% 100%;-webkit-mask:var(--mk) center/100% 100% no-repeat;mask:var(--mk) center/100% 100% no-repeat;animation:mBrillo 8s linear 1.2s infinite;mix-blend-mode:screen}
+.mosca.nav .m2{transform-origin:50% 0;animation:mBalanceo 3.2s ease-in-out infinite alternate}
+.mosca.nav img{animation:mGlowNav 1.6s ease-in-out infinite alternate}
+.mosca .chispa{position:absolute;width:13%;aspect-ratio:1;opacity:0;animation:mChispa 2.4s ease-in-out infinite}
+.mosca .chispa svg{width:100%;height:100%;display:block;filter:drop-shadow(0 0 6px #fff4b0)}
+.mosca.sale{animation:moscaOut .5s ease-in both}
+@keyframes moscaIn{from{transform:scale(0) rotate(-200deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes moscaOut{to{transform:scale(0) rotate(120deg);opacity:0}}
+@keyframes mFlota{from{transform:translateY(-4px)}to{transform:translateY(4px)}}
+@keyframes mGiro{0%,90%{transform:none}95%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@keyframes mGlow{from{filter:drop-shadow(0 0 6px rgba(63,240,42,.35)) drop-shadow(0 4px 10px rgba(0,0,0,.5))}to{filter:drop-shadow(0 0 18px rgba(63,240,42,.8)) drop-shadow(0 4px 10px rgba(0,0,0,.5))}}
+@keyframes mGlowNav{from{filter:drop-shadow(0 0 6px rgba(255,210,90,.35)) drop-shadow(0 4px 10px rgba(0,0,0,.5)) brightness(1)}to{filter:drop-shadow(0 0 16px rgba(255,210,90,.8)) drop-shadow(0 4px 10px rgba(0,0,0,.5)) brightness(1.08)}}
+@keyframes mBrillo{0%{background-position:100% 0}22%,100%{background-position:-50% 0}}
+@keyframes mBalanceo{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes mChispa{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+.moscas{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.moscas button{background:#0b0f0c;border:2px solid var(--linea);border-radius:12px;padding:8px;display:grid;gap:6px;justify-items:center;font-size:12px;color:var(--soft)}
+.moscas button img{width:72px;height:72px;object-fit:contain}
+.moscas button.sel{border-color:var(--lima);color:var(--lima)}
 /* ---------- textos en vivo (control) ---------- */
 .tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
 .tabs button{flex:1;min-width:90px;background:#0f1411;border:1px solid var(--linea);border-radius:10px;padding:10px 8px;font:400 12px/1.1 Bungee,sans-serif;color:var(--soft)}
@@ -195,17 +220,23 @@ function zHTML(z){
   <div class="tt"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"></div></div>`}
 const cintaHTML=c=>{const t=esc(c.texto);return `<div class="cinta"><div class="lb">${esc(c.lb||'TERCER TIEMPO')}</div><div class="rio"><div><span>${t}</span><i>●</i><span>${t}</span><i>●</i></div></div></div>`};
 const cartelHTML=c=>`<div class="cartel"><div class="tab">${esc(c.tab||'DESDE EL CHAT')}</div><div class="cj"><div class="bar"></div><div class="in">${c.autor?`<div class="au">${esc(c.autor)}</div>`:''}<div class="tx">${esc(c.texto)}</div></div></div></div>`;
+const ESTRELLA='<svg viewBox="-50 -50 100 100"><path d="M0 -50 C 6 -8, 8 -6, 50 0 C 8 6, 6 8, 0 50 C -6 8, -8 6, -50 0 C -8 -6, -6 -8, 0 -50Z" fill="#fff"/></svg>';
+const MOSCAS={tt:'img/mosca-tt.png',navidad:'img/mosca-navidad.png'};
+function moscaHTML(m){const src=MOSCAS[m.logo]||MOSCAS.tt,nav=m.logo==='navidad',w=Math.max(120,Math.min(320,+m.tam||200));
+  const ch=nav?[[8,20,0],[86,30,.6],[14,74,1.2],[80,82,1.8],[52,2,.9]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
+  return `<div class="mosca${nav?' nav':''}${m.pos==='ai'?' ai':''}" style="width:${w}px;--mk:url(${src})"><div class="m1"><div class="m2"><img src="${src}" alt="Tercer Tiempo"><i class="br"></i>${ch}</div></div></div>`}
 function ajustar(root){root.querySelectorAll('.z .t').forEach(t=>{const max=1630-12-250-26-44-(t.parentElement.querySelector('.ico')?.offsetWidth||0)-60;
   ['.a','.b'].forEach(s=>{const e=t.querySelector(s);if(!e)return;e.style.fontSize='';let fs=parseFloat(getComputedStyle(e).fontSize),n=0;while(e.scrollWidth>max&&n++<40){fs-=2;e.style.fontSize=fs+'px'}})})}
 // pone o saca una capa (z = zócalo, cinta, cartel) con su animación de entrada/salida
-const CLS={z:'z',cinta:'cinta',cartel:'cartel'};
+const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca'};
 function capa(cont,tipo,dato,anim){
+  const K='_p'+tipo;if(cont[K]){cont[K].dato=dato;cont[K].anim=anim;return}
   const vieja=[...cont.children].find(n=>n.classList.contains(CLS[tipo])&&!n.classList.contains('sale'));
-  const poner=()=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
+  const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
     if(tipo==='z')ajustar(cont);
     if(tipo==='cinta'){const r=n.querySelector('.rio div');r.style.animationDuration=Math.max(8,r.scrollWidth/2/130)+'s'}
     if(!anim)n.getAnimations({subtree:true}).forEach(a=>{if(a.effect.getTiming().iterations===1)a.finish()})};
-  if(vieja){vieja.classList.add('sale');setTimeout(()=>{vieja.remove();poner()},dato?420:650)}else poner()}
+  if(vieja){vieja.classList.add('sale');const p=cont[K]={dato,anim};setTimeout(()=>{vieja.remove();cont[K]=null;poner(p.dato,p.anim)},dato?420:650)}else poner(dato,anim)}
 
 // ----- enlace entre aparatos: misma PC (BroadcastChannel) + celular/otra PC (relevo ntfy) -----
 let bc=null;try{bc=new BroadcastChannel('tt-consola')}catch(_){}
@@ -213,7 +244,7 @@ const RELAY=(HQ.get('relay')||'https://ntfy.sh').replace(/\/$/,'');
 function escuchar(canal,on,estadoCx){
   try{const b=new BroadcastChannel('tt-consola');b.onmessage=m=>on(m.data)}catch(_){}
   addEventListener('storage',ev=>{if(ev.key&&ev.key.startsWith(EST))try{on(JSON.parse(ev.newValue))}catch(_){}});
-  ['z','cinta','cartel'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
+  ['z','cinta','cartel','mosca'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
   if(!canal)return;
   fetch(`${RELAY}/${canal}/json?poll=1&since=12h`).then(r=>r.text()).then(t=>t.trim().split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')on(JSON.parse(m.message),true)}catch(_){}})).catch(()=>{});
   let es,reint=0;const abrir=()=>{es=new EventSource(`${RELAY}/${canal}/sse`);
@@ -237,6 +268,7 @@ if(ruta.startsWith('aire')){
   addEventListener('resize',fit);fit();
   if(HQ.get('z')){ // link fijo para vMix: un zócalo que queda al aire
     try{const z=JSON.parse(decodeURIComponent(escape(atob(HQ.get('z').replace(/-/g,'+').replace(/_/g,'/')))));capa(e,'z',z,true)}catch(_){}
+  }else if(HQ.get('mosca')){capa(e,'mosca',{logo:HQ.get('mosca'),pos:HQ.get('pos')||'ad',tam:+HQ.get('tam')||200},true)
   }else{
     const ult={};
     escuchar(HQ.get('canal'),(m,carga)=>{if(!m||!CLS[m.capa]||!(m.seq>(ult[m.capa]||0)))return;ult[m.capa]=m.seq;
@@ -270,7 +302,7 @@ function iniciar(D){
     a:esc(p.nombre),b:'{ig}'+esc('@'+String(p.ig||'').replace(/^@/,'')),card:{k:p.rol,n:p.nombre,s:'@'+String(p.ig||'').replace(/^@/,'')}});
   const grupos=()=>[['Integrantes',INT.map(zInt).concat(D.extra)],...D.grupos.map(g=>[g.titulo,g.items])];
   const todos=()=>grupos().flatMap(g=>g[1]);
-  const AIRE={z:null,cinta:null,cartel:null},ULT={};let auto=null,tab='zl';
+  const AIRE={z:null,cinta:null,cartel:null,mosca:null},ULT={};let auto=null,tab='zl',mLogoSet=null;
   let GU=[];try{GU=JSON.parse(localStorage.getItem(GUA)||'[]')}catch(_){}
   const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
   const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
@@ -284,6 +316,11 @@ function iniciar(D){
       <div class="estado" id="estado"><span class="punto"></span><span id="estTxt">Nada al aire</span></div>
       <div class="opc"><label>Salida automática del zócalo <select id="auto"><option value="0">No, lo saco yo</option><option value="8">a los 8 s</option><option value="10" selected>a los 10 s</option><option value="15">a los 15 s</option><option value="30">a los 30 s</option></select></label>
        <span class="conex" id="conex"><span class="led"></span><span id="conTxt">Conectando con el celular…</span></span></div></div>
+     <div class="caja"><h2>Mosca (logo en pantalla)</h2>
+      <div class="moscas" id="moscas"><button data-ml="tt" class="sel"><img src="img/mosca-tt.png" alt="">Tercer Tiempo</button><button data-ml="navidad"><img src="img/mosca-navidad.png" alt="">Navidad</button></div>
+      <div class="opc"><label>Posición <select id="mPos"><option value="ad">Arriba a la derecha</option><option value="ai">Arriba a la izquierda</option></select></label>
+       <label>Tamaño <select id="mTam"><option value="160">Chica</option><option value="200" selected>Mediana</option><option value="260">Grande</option></select></label></div>
+      <div class="botones" style="margin-top:10px"><button class="aire-btn" id="mGo">PONER MOSCA</button><button class="quitar" data-q="mosca">SACAR</button><button class="b2" id="mLnk" title="Link fijo de la mosca para vMix">🔗 vMix</button></div></div>
      <div class="caja"><h2>Textos en vivo</h2>
       <div class="tabs" id="tabs"><button data-t="zl">Zócalo libre</button><button data-t="cinta">Cinta que corre</button><button data-t="cartel">Comentario del chat</button></div>
       <div class="form" id="fzl"><div class="f2"><label>Etiqueta (arriba, en verde)<input id="zTab" maxlength="40" placeholder="Ej: ÚLTIMO MOMENTO"></label><label>Bajada (texto chico)<input id="zB" maxlength="90" placeholder="Ej: Muy pronto en YouTube, Twitch y Kick"></label></div>
@@ -306,7 +343,8 @@ function iniciar(D){
       <li><b>En vMix</b>: agregá un input <b>Web Browser</b> con el <b>Link de AIRE para vMix</b> (1920x1080). Muestra zócalos, cinta y comentarios con fondo transparente, mandados desde la PC o el celular.</li>
       <li>Sin internet en vMix: <b>Abrir ventana de AIRE</b> en esta misma PC, capturala y aplicale chroma key verde.</li>
       <li>Desde el <b>celular</b>: escaneá el código, entrá y usá <b>Textos en vivo</b> o los botones de zócalos. Lo que mandes se ve en la vista previa de todos los aparatos.</li>
-      <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca todo.</li>
+      <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca zócalo, cinta y comentario (la mosca queda).</li>
+      <li><b>Mosca</b>: elegí el logo (normal o navideño), posición y tamaño y tocá PONER MOSCA. Si cambiás el logo con la mosca al aire, se actualiza sola. Su <b>🔗 vMix</b> da un link fijo solo con la mosca.</li>
       <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> sorteo, ganadores y despedida.</li>
       <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>
     </div>
@@ -320,7 +358,7 @@ function iniciar(D){
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');
-    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario'};
+    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca'};
     const lst=Object.values(nom).filter(Boolean);$('estado').classList.toggle('on',lst.length>0);
     $('estTxt').innerHTML=lst.length?'AL AIRE: <b>'+lst.map(esc).join(' · ')+'</b>':'Nada al aire';
     document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('sel',b.dataset.t===tab);b.classList.toggle('vivo',!!AIRE[b.dataset.t==='zl'?'z':b.dataset.t]&&(b.dataset.t!=='zl'||String(AIRE.z?.id).startsWith('libre')))});
@@ -328,7 +366,8 @@ function iniciar(D){
   // aplica un mensaje (propio o llegado de otro aparato)
   function aplicar(m,carga){if(!m||!CLS[m.capa]||!(m.seq>(ULT[m.capa]||0)))return;ULT[m.capa]=m.seq;
     if(carga&&m.capa==='z'&&m.d&&m.fin&&Date.now()>m.fin)return;
-    AIRE[m.capa]=m.d||null;capa(pesc,m.capa,m.d||null,!carga);pintar()}
+    AIRE[m.capa]=m.d||null;capa(pesc,m.capa,m.d||null,!carga);
+    if(m.capa==='mosca'&&m.d){mLogoSet&&mLogoSet(m.d);$('mGo').textContent='ACTUALIZAR MOSCA'}else if(m.capa==='mosca')$('mGo').textContent='PONER MOSCA';pintar()}
   async function enviar(c,d,fin){const m={capa:c,seq:Date.now()*1000+Math.floor(Math.random()*1000),d:d||null,fin:fin||0};aplicar(m);
     const ok=await publicar(CANAL,m);if(!ok)toast('Sin conexión con el aire remoto: solo se ve en esta PC')}
   function zocalo(z){clearTimeout(auto);const seg=+$('auto').value;const d=z?{...z}:null;if(d)delete d.card;
@@ -353,6 +392,11 @@ function iniciar(D){
   $('cGo').onclick=()=>{const t=cTx.value.trim().replace(/\s+/g,' ');if(!t){toast('Escribí el texto de la cinta');return}enviar('cinta',{lb:cLb.value.trim()||'TERCER TIEMPO',texto:t})};
   $('kGo').onclick=()=>{const t=kTx.value.trim();if(!t){toast('Escribí el comentario');return}enviar('cartel',{tab:kTab.value.trim()||'DESDE EL CHAT',autor:kAu.value.trim(),texto:t})};
   $('sacar').onclick=()=>{zocalo(null);enviar('cinta',null);enviar('cartel',null)};
+  let mLogo='tt';mLogoSet=d=>{mLogo=d.logo;document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x.dataset.ml===d.logo));$('mPos').value=d.pos;$('mTam').value=String(d.tam)};const mDato=()=>({logo:mLogo,pos:$('mPos').value,tam:+$('mTam').value});
+  document.querySelectorAll('[data-ml]').forEach(b=>b.onclick=()=>{mLogo=b.dataset.ml;document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x===b));if(AIRE.mosca)enviar('mosca',mDato())});
+  ['mPos','mTam'].forEach(id=>$(id).onchange=()=>{if(AIRE.mosca)enviar('mosca',mDato())});
+  $('mGo').onclick=()=>enviar('mosca',mDato());
+  $('mLnk').onclick=()=>{const d=mDato();const url=location.href.split('#')[0]+`#aire?fondo=transparente&mosca=${d.logo}&pos=${d.pos}&tam=${d.tam}`;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de la mosca copiado'),()=>prompt('Copiá este link para vMix:',url))};
   $('abrirAire').onclick=()=>window.open(linkAire('verde'),'tt-aire','width=1280,height=720');
   $('cpAire').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText($('lAire').value):Promise.reject()).then(()=>toast('Link de AIRE copiado'),()=>{$('lAire').select()})};
   const pintarEd=()=>{$('edit').innerHTML=INT.map((p,i)=>`<div class="f3"><label>Nombre<input data-e="${i}" data-c="nombre" value="${esc(p.nombre)}"></label><label>Rol<input data-e="${i}" data-c="rol" value="${esc(p.rol)}"></label><label>Instagram<input data-e="${i}" data-c="ig" value="${esc(p.ig)}"></label></div>`).join('')};pintarEd();
