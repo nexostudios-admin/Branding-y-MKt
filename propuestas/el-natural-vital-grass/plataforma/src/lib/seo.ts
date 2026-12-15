@@ -33,6 +33,8 @@ export const organizacion = {
   logo: `${URL_SITIO}/img/marca/el-natural-apilado.png`,
   slogan: sitio.lemaPrincipal,
   sameAs: [sitio.instagram.url],
+  ...(sitio.whatsapp.numero ? { telephone: `+${sitio.whatsapp.numero.replace(/\D/g, "")}` } : {}),
+  ...(sitio.email ? { email: sitio.email } : {}),
   address: { "@type": "PostalAddress", addressLocality: "Nordelta", addressRegion: "Buenos Aires", addressCountry: "AR" },
   brand: { "@type": "Brand", name: "Vital Grass", slogan: sitio.lemaProducto },
 };

@@ -6,10 +6,10 @@ El sitio funciona con lo confirmado; estos campos se muestran como "a confirmar"
 | --- | --- | --- |
 | Precio, contenido (ml/g) y disponibilidad de cada presentación | Panel → Productos | "Precio a confirmar", "A confirmar" |
 | Vida útil, temperatura y si se puede congelar | Panel → Productos → Conservación | Se muestra "Siempre refrigerado" |
-| Número de WhatsApp de pedidos | Panel → Ajustes | Los pedidos van a Instagram |
+| ~~Número de WhatsApp de pedidos~~ | Cargado: +54 9 223 669-2345 | — |
 | URL de la tienda y de cada producto en Liberty | Panel → Productos / Ajustes | Sin botón de Liberty |
 | Razón social, CUIT, RNE, RNPA | Panel → Ajustes → Legales | No aparecen en el pie; legales marcados como borrador |
-| E-mail institucional | Panel → Ajustes | No aparece |
+| ~~E-mail institucional~~ | Cargado (confirmar ortografía) | — |
 | Historia: año de inicio, fundadores, fotos del equipo | `src/app/nuestra-historia/page.tsx` | Bloque "contenido en preparación" |
 | Fotos reales de producto y cultivo | `public/img/fotos` | Se usan las maquetas de identidad |
 | Análisis nutricional propio | Panel → Productos → Información nutricional | Se muestran valores bibliográficos, rotulados así |

@@ -1,3 +1,4 @@
+import { enlaceWhatsApp } from "@/lib/contenido";
 import Link from "next/link";
 import { meta } from "@/lib/seo";
 
@@ -16,7 +17,8 @@ export default function English() {
           <h1 className="display">Back to the earth, <em>back to you.</em></h1>
           <p className="lead" style={{ marginTop: 26 }}>We grow our own wheatgrass in Nordelta, Buenos Aires, and cold-press it into Vital Grass: a single-ingredient juice made from young wheat shoots, harvested at 8 to 10 days.</p>
           <div className="acciones" style={{ marginTop: 32 }}>
-            <a className="btn" href="https://www.instagram.com/elnaturalvitalgrass/" target="_blank" rel="noopener">Follow us on Instagram</a>
+            <a className="btn" href={enlaceWhatsApp("Hi! I would like to know more about Vital Grass")} target="_blank" rel="noopener">Message us on WhatsApp</a>
+            <a className="btn btn-sec" href="https://www.instagram.com/elnaturalvitalgrass/" target="_blank" rel="noopener">Follow us on Instagram</a>
             <Link className="btn btn-sec" href="/" hrefLang="es-AR">Versión en español</Link>
           </div>
         </div>

@@ -163,6 +163,9 @@ export function enlaceWhatsApp(texto?: string) {
   return n ? `https://wa.me/${n}?text=${msg}` : `https://ig.me/m/${sitio.instagram.usuario}`;
 }
 export const canalPedido = () => (sitio.whatsapp.numero ? "WhatsApp" : "Instagram");
+/** Número para mostrar y para enlaces tel: (solo dígitos con +). */
+export const telefono = () => sitio.whatsapp.numero;
+export const telefonoTel = () => (sitio.whatsapp.numero ? `+${sitio.whatsapp.numero.replace(/\D/g, "")}` : "");
 
 export function fechaLarga(iso: string) {
   const [y, m, d] = iso.split("-").map(Number);
