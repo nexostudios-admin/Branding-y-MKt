@@ -275,3 +275,16 @@ p:last-child { margin-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- La Isla del Natural (próximamente) ---------- */
+.banda-rio { --color-rio: #1E4D4F; background: var(--color-rio); }
+.isla-pronto { display: inline-flex; align-items: center; gap: 10px; font: 600 .8125rem/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--color-bosque); background: var(--color-arena); padding: 9px 16px; border-radius: 999px; margin-bottom: 22px; }
+.isla-pronto::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #D9783F; }
+.isla-logo { width: min(360px, 72vw); height: auto; }
+.isla-items { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.isla-items li { border-top: 1.5px solid color-mix(in srgb, var(--color-arena) 35%, transparent); padding-top: 16px; }
+.isla-items h3 { font-size: 1.5rem; color: var(--color-arena); margin-bottom: 6px; }
+.isla-firma { font-family: var(--font-script); color: var(--color-arena); font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 1; }
+.isla-kit { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.isla-kit li { background: var(--color-arena); color: var(--color-bosque); font-weight: 600; font-size: .9375rem; padding: 8px 16px; border-radius: 999px; }
+@media (max-width: 860px) { .isla-items { grid-template-columns: 1fr; } }

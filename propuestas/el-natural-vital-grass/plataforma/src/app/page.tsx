@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Foto from "@/components/Foto";
 import { TarjetaProducto, TarjetaNota, BotonesCompra } from "@/components/Piezas";
-import { productos, notas, sitio } from "@/lib/contenido";
+import { productos, notas, sitio, enlaceWhatsApp } from "@/lib/contenido";
 import { meta } from "@/lib/seo";
 
 export const metadata = meta({
@@ -122,6 +122,23 @@ export default function Inicio() {
             <h2>Cultivamos lo que <span className="it">ofrecemos.</span></h2>
             <p className="lead suave" style={{ marginTop: 22 }}>El Natural nace para acercar el pasto de trigo a la vida cotidiana, con información clara sobre su origen. Creemos en procesos cortos, origen visible y comunicación honesta.</p>
             <div className="acciones" style={{ marginTop: 28 }}><Link className="btn btn-sec" href="/nuestra-historia/">Conocer la historia</Link></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="banda banda-bosque banda-rio" aria-labelledby="isla-titulo">
+        <div className="wrap duo">
+          <div style={{ display: "grid", placeItems: "center" }}>
+            <img className="isla-logo" src="/img/marca/la-isla-principal-crema-600.webp" alt="La Isla del Natural" width={600} height={648} loading="lazy" />
+          </div>
+          <div>
+            <p className="isla-pronto">Próximamente</p>
+            <h2 id="isla-titulo">La Isla <span className="it">del Natural.</span></h2>
+            <p className="lead suave" style={{ marginTop: 22 }}>Estamos preparando un lugar propio en el Delta de Tigre: encuentros, un programa en vivo y mentorías para que cultives tu propio pasto de trigo.</p>
+            <div className="acciones" style={{ marginTop: 28 }}>
+              <Link className="btn" href="/la-isla/">Conocer La Isla</Link>
+              <a className="btn btn-sec" href={enlaceWhatsApp("Hola, quiero que me avisen cuando abra La Isla del Natural.")} rel="noopener" target="_blank">Quiero que me avisen</a>
+            </div>
           </div>
         </div>
       </section>

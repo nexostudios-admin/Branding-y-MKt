@@ -28,6 +28,7 @@ export default function Pie() {
               <li><Link href="/contacto/">Contacto</Link></li>
               <li><Link href="/contacto/#distribuidores">Distribuidores</Link></li>
               <li><Link href="/comunidad/">Comunidad</Link></li>
+              <li><Link href="/la-isla/">La Isla del Natural (próximamente)</Link></li>
               <li><a href={sitio.instagram.url} rel="noopener" target="_blank">Instagram @{sitio.instagram.usuario}</a></li>
               {telefono() && <li><a href={enlaceWhatsApp()} rel="noopener" target="_blank">WhatsApp {telefono()}</a></li>}
               {sitio.email && <li><a href={`mailto:${sitio.email}`} style={{ overflowWrap: "anywhere" }}>{sitio.email}</a></li>}
