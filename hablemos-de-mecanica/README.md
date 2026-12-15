@@ -4,7 +4,7 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 ![Vista previa](vista-previa.jpg)
 
-> **Estado (dic. 2026): los 11 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, AKPOT y Liqui Moly). El equipo ya está cargado: Alejandro Moyano (conductor), Cristian Adrián Sendra (co-conductor), Duka Mariano, Jorge Cejas y Yesica Miranda (panelistas), y los invitados Cristian Gobernatore (EPROM) Alejandro Garay (Condistelec), y Luciano Emanuel Garello y Leonel Hernán González (Instituto CEMA).
+> **Estado (dic. 2026): los 11 sponsors ya están cargados** (Volks-Tootal, Mariano Climatización Automotriz, TurboGama, EPROM, Condistelec, Autodiagnóstico, Car Detailing, Red Eyes Gamestore, Ricos, AKPOT y Liqui Moly). El equipo ya está cargado: Alejandro Moyano, Cristian Adrián Sendra, Duca Mariano, Jorge Cejas y Yesica Miranda (todos conductores) y los invitados Cristian Gobernatore (EPROM), Alejandro Garay (Condistelec), Luciano Emanuel Garello y Leonel Hernán González (Instituto CEMA).
 
 ## Botonera (lo que usa el mago)
 
