@@ -141,6 +141,71 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 .cartel.sale{animation:cartOut .5s ease-in both}
 @keyframes cartIn{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
 @keyframes cartOut{to{transform:translateX(-110%);opacity:0}}
+
+/* ---------- íconos nuevos de zócalos ---------- */
+.z.min .t .b{text-transform:none;letter-spacing:.03em}
+.z .ico.wa{height:108px;--rot:-6deg}
+.z .ico.wa .tel{transform-origin:50px 50px;animation:waTel 2.4s ease-in-out 1.4s infinite}
+@keyframes waTel{0%,60%,100%{transform:none}66%{transform:rotate(-12deg)}72%{transform:rotate(10deg)}78%{transform:rotate(-8deg)}84%{transform:rotate(5deg)}}
+.z .qrw{width:132px;height:132px;padding:6px;background:#fff;border-radius:12px;box-shadow:0 0 0 4px #25d366,0 0 22px rgba(37,211,102,.45);animation:pop .55s cubic-bezier(.2,1.5,.4,1) .5s both,qrLat 2s ease-in-out 1.4s infinite alternate}
+.z .qrw svg{width:100%;height:100%;display:block}
+@keyframes qrLat{to{box-shadow:0 0 0 4px #25d366,0 0 40px rgba(37,211,102,.85)}}
+.z .subs{position:relative;width:264px;height:110px;display:flex;align-items:center;gap:12px}
+.z .subs .sb{position:relative;width:196px;height:62px;border-radius:31px;background:#ff1f2d;display:grid;place-items:center;font:400 19px/1 Bungee;color:#fff;letter-spacing:.02em;animation:sbBtn 4.5s 1.2s infinite both}
+.z .subs .sb span{grid-area:1/1;transition:none}
+.z .subs .sb .t2{opacity:0;animation:sbT2 4.5s 1.2s infinite both}.z .subs .sb .t1{animation:sbT1 4.5s 1.2s infinite both}
+.z .subs .bell{width:50px;height:50px;transform-origin:50% 8%;animation:bell 4.5s 1.2s infinite both}
+.z .subs .cur{position:absolute;width:40px;left:0;top:0;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6));animation:cur 4.5s 1.2s infinite both}
+@keyframes sbBtn{0%,40%{background:#ff1f2d;transform:none}46%{transform:scale(.9)}50%,92%{background:#3b3f3c;transform:none}100%{background:#ff1f2d}}
+@keyframes sbT1{0%,47%{opacity:1}49%,94%{opacity:0}100%{opacity:1}}
+@keyframes sbT2{0%,47%{opacity:0}49%,94%{opacity:1}100%{opacity:0}}
+@keyframes bell{0%,52%{transform:none}56%{transform:rotate(22deg)}60%{transform:rotate(-20deg)}64%{transform:rotate(14deg)}68%{transform:rotate(-10deg)}72%,100%{transform:none}}
+@keyframes cur{0%{transform:translate(230px,90px);opacity:0}10%{opacity:1}40%{transform:translate(120px,42px)}46%{transform:translate(120px,42px) scale(.82)}50%{transform:translate(120px,42px)}80%{transform:translate(120px,42px);opacity:1}92%,100%{transform:translate(240px,100px);opacity:0}}
+.z .redes{display:grid;grid-template-columns:52px 52px;gap:8px}
+.z .redes svg{width:52px;height:52px;display:block;animation:pop .5s cubic-bezier(.2,1.5,.4,1) both,salta 3.2s ease-in-out infinite}
+.z .redes svg:nth-child(1){animation-delay:.5s,1.6s}.z .redes svg:nth-child(2){animation-delay:.62s,1.9s}.z .redes svg:nth-child(3){animation-delay:.74s,2.2s}.z .redes svg:nth-child(4){animation-delay:.86s,2.5s}
+@keyframes salta{0%,20%,100%{transform:none}8%{transform:translateY(-12px) scale(1.08)}}
+
+/* ---------- créditos de cierre (pantalla completa) ---------- */
+.cred{position:absolute;inset:0;z-index:4;overflow:hidden;color:#fff;font-family:Anton;background:radial-gradient(60% 70% at 15% 10%,rgba(63,240,42,.18),transparent 60%),radial-gradient(50% 60% at 90% 95%,rgba(33,179,58,.22),transparent 60%),#05070a;animation:credIn .8s ease-out both}
+.cred::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.06) 1.5px,transparent 2px) 0 0/18px 18px}
+.cred .col{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:54px;transform:translateY(1080px);animation:credRoll var(--dur,24s) linear 1s both}
+.cred .col .top{height:300px}
+.cred .k{font:400 28px/1 Bungee;letter-spacing:.3em;color:#3ff02a;margin-top:-30px}
+.cred .c{text-align:center}
+.cred .r{font:400 24px/1 Bungee;letter-spacing:.16em;color:#3ff02a;text-transform:uppercase;margin-bottom:14px}
+.cred .n{font-size:64px;line-height:1.1;text-transform:uppercase;letter-spacing:.02em}
+.cred .nexo{display:flex;flex-direction:column;align-items:center;gap:18px;font:400 22px/1 Bungee;letter-spacing:.2em;color:#9aa49c}
+.cred .nexo img{height:80px}
+.cred .fade{position:absolute;left:0;right:0;height:160px;pointer-events:none;z-index:1}
+.cred .fade.t{top:0;background:linear-gradient(#05070a,transparent)}.cred .fade.b{bottom:0;background:linear-gradient(transparent,#05070a)}
+.cred .fin{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;animation:finIn 1.2s ease-out calc(var(--dur,24s) + .6s) both}
+.cred .fin img{height:330px;animation:respira 3s ease-in-out infinite alternate}
+.cred .fin .a{font-size:78px;text-transform:uppercase;text-align:center;line-height:1.05}
+.cred .fin .a em{font-style:normal;color:#b8ff3c}
+.cred .fin .b{font:400 30px/1 Bungee;letter-spacing:.1em;color:#3ff02a;text-align:center}
+.cred.sale{animation:credOut .7s ease-in both}
+@keyframes credIn{from{opacity:0}to{opacity:1}}
+@keyframes credOut{to{opacity:0}}
+@keyframes credRoll{from{transform:translateY(1080px)}to{transform:translateY(calc(-1px * var(--h,3000)))}}
+@keyframes finIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+/* versión navideña */
+.cred.nav{background:radial-gradient(55% 60% at 12% 8%,rgba(214,32,44,.30),transparent 60%),radial-gradient(55% 60% at 90% 95%,rgba(33,179,58,.28),transparent 60%),radial-gradient(40% 40% at 50% 50%,rgba(255,210,63,.07),transparent 70%),#06080b}
+.cred.nav .r{color:#ffd23f}
+.cred.nav .k{color:#ff4b57;text-shadow:0 0 18px rgba(255,75,87,.5)}
+.cred.nav .k i{font-style:normal;color:#fff;padding:0 14px}
+.cred.nav .fade.t{background:linear-gradient(#06080b 30%,transparent)}.cred.nav .fade.b{background:linear-gradient(transparent,#06080b)}
+.cred.nav .fin .a em{color:#ff4b57}
+.cred.nav .fin .b{color:#ffd23f}
+.cred .nieve{position:absolute;inset:0;z-index:3;pointer-events:none}
+.cred .nieve i{position:absolute;top:-20px;border-radius:50%;background:#fff;opacity:.85;animation:cae linear infinite}
+@keyframes cae{from{transform:translate(0,-20px)}50%{transform:translate(var(--dx),560px)}to{transform:translate(0,1120px)}}
+.cred .luces{position:absolute;left:0;right:0;top:0;height:120px;z-index:3;pointer-events:none}
+.cred .luces svg{width:100%;height:100%;display:block}
+.cred .luces circle{animation:foco 1.2s ease-in-out infinite alternate}
+.cred .luces circle:nth-of-type(2n){animation-delay:.6s}
+@keyframes foco{from{opacity:.35}to{opacity:1}}
+.mosca{z-index:5}
 /* ---------- mosca ---------- */
 .mosca{position:absolute;top:40px;right:52px;width:200px;animation:moscaIn 1s cubic-bezier(.2,1.3,.4,1) both;perspective:900px}
 .mosca.ai{right:auto;left:52px}
@@ -195,7 +260,7 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 <div id="app"></div>
 <script>
 {
-const CIF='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',LLAVE='tt-consola-llave',EST='tt-consola-',EDI='tt-consola-integrantes',GUA='tt-consola-guardados';
+const CIF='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',LLAVE='tt-consola-llave',EST='tt-consola-',EDI='tt-consola-integrantes',GUA='tt-consola-guardados';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const HQ=new URLSearchParams((location.hash.split('?')[1])||'');
 // ----- íconos -----
@@ -207,14 +272,24 @@ const SVG={
  cal:'<svg class="ico cal" viewBox="0 0 100 100"><rect x="6" y="14" width="88" height="80" rx="12" fill="#fff"/><rect x="6" y="14" width="88" height="26" rx="12" fill="#3ff02a"/><rect x="6" y="30" width="88" height="10" fill="#3ff02a"/><rect x="24" y="4" width="10" height="20" rx="4" fill="#05070a"/><rect x="66" y="4" width="10" height="20" rx="4" fill="#05070a"/><text x="50" y="35" text-anchor="middle" font-family="Bungee" font-size="16" fill="#06140a">DIC</text><text x="50" y="84" text-anchor="middle" font-family="Anton" font-size="46" fill="#05070a">20</text></svg>',
  trofeo:'<svg class="ico tr" viewBox="0 0 100 100"><path d="M28 10h44v26a22 22 0 0 1-44 0z" fill="#ffd23f" stroke="#05070a" stroke-width="4"/><path d="M28 18H14v8a16 16 0 0 0 16 16M72 18h14v8a16 16 0 0 1-16 16" fill="none" stroke="#ffd23f" stroke-width="6"/><rect x="44" y="56" width="12" height="14" fill="#ffd23f" stroke="#05070a" stroke-width="3"/><rect x="30" y="70" width="40" height="18" rx="4" fill="#ffd23f" stroke="#05070a" stroke-width="4"/><path d="M50 18l4 8 9 1-6.5 6 1.5 9-8-4.5-8 4.5 1.5-9-6.5-6 9-1z" fill="#05070a"/></svg>',
  tostado:'<img class="ico img" src="img/tostado-logo-blanco.png" alt="Tostado Café Club">',
+ wa:'<svg class="ico wa" viewBox="0 0 100 100"><path d="M50 6a43 43 0 0 0-37 65L7 93l23-6A43 43 0 1 0 50 6z" fill="#25d366" stroke="#fff" stroke-width="5"/><path class="tel" d="M36 27c-2 0-5 1-6 4-2 5-1 10 3 16 5 8 12 14 20 17 5 2 9 1 12-2 2-2 2-5 1-6l-8-4c-2-1-3 0-4 1l-2 3c-4-1-10-7-12-11l2-2c1-1 2-3 1-4l-4-9c0-1-2-3-3-3z" fill="#fff"/></svg>',
+ qrwa:'<div class="ico qrw"><svg viewBox="-2 -2 33 33" shape-rendering="crispEdges"><rect x="-2" y="-2" width="33" height="33" fill="#fff"/><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM17 0h1v1h-1zM20 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM15 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM15 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM0 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM27 8h1v1h-1zM0 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM14 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM1 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM10 11h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM27 13h1v1h-1zM28 13h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM1 15h1v1h-1zM2 15h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM26 15h1v1h-1zM28 15h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM0 17h1v1h-1zM1 17h1v1h-1zM3 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM27 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM28 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM0 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM11 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM28 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM10 25h1v1h-1zM16 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM23 27h1v1h-1zM25 27h1v1h-1zM26 27h1v1h-1zM28 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1z" fill="#06140a"/></svg></div>',
+ subs:'<div class="ico subs"><div class="sb"><span class="t1">SUSCRIBIRME</span><span class="t2">✓ SUSCRIPTO</span></div><svg class="bell" viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 0-2 2v.6A6.5 6.5 0 0 0 5.5 11v4.5L3.5 18v1h17v-1l-2-2.5V11A6.5 6.5 0 0 0 14 4.6V4a2 2 0 0 0-2-2zm-2.5 18a2.5 2.5 0 0 0 5 0z" fill="#fff"/></svg><svg class="cur" viewBox="0 0 24 24"><path d="M5 2v18l5-5 3.5 7 3-1.5-3.5-7H20z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg></div>',
+ redes:'<div class="ico redes">'+['yt','kick','tw','igr'].map(k=>'__'+k).join('')+'</div>',
  birras:'<div class="ico plate"><img src="img/birras-leon-logo-rojo.png" alt="Birras León"></div>',
 };
 // a/b vienen con marcas {pin} {ig}; los textos escritos por el operador ya llegan escapados
+const MINI={yt:'<svg class="mini" viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>',
+ kick:'<svg class="mini" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#53fc18"/><path d="M6 5h4v5h2V8h2V6h4v5h-2v2h2v5h-4v-2h-2v-2h-2v4H6z" fill="#000"/></svg>',
+ tw:'<svg class="mini" viewBox="0 0 24 26"><path d="M3 1h20v14l-6 6h-5l-3 3H6v-3H1V5z" fill="#9146ff"/><path d="M10 6h2v6h-2zM16 6h2v6h-2z" fill="#fff"/></svg>',
+ wa:'<svg class="mini" viewBox="0 0 100 100"><path d="M50 6a43 43 0 0 0-37 65L7 93l23-6A43 43 0 1 0 50 6z" fill="#25d366"/><path d="M36 27c-2 0-5 1-6 4-2 5-1 10 3 16 5 8 12 14 20 17 5 2 9 1 12-2 2-2 2-5 1-6l-8-4c-2-1-3 0-4 1l-2 3c-4-1-10-7-12-11l2-2c1-1 2-3 1-4l-4-9c0-1-2-3-3-3z" fill="#fff"/></svg>'};
+{const M=MINI;const IGR=SVG.igg.replace('class="ico igg"','');
+ SVG.redes=SVG.redes.replace(/__(yt|kick|tw|igr)/g,(_,k)=>k==='igr'?IGR:M[k].replace('class="mini"',''))}
 const limpio=s=>String(s??'').replace(/<(?!\/?(em|span)( class="g")?>)[^>]*>/g,'');
-const marcas=s=>limpio(s).replace(/\{(pin|ig)\}/g,(_,k)=>SVG[k]);
+const marcas=s=>limpio(s).replace(/\{(pin|ig|wa|yt|kick|tw)\}/g,(_,k)=>MINI[k]||SVG[k]);
 function zHTML(z){
   const izq=z.izq&&z.izq.startsWith('ini:')?`<div class="ico ini">${esc(z.izq.slice(4))}</div>`:(SVG[z.izq]||'');
-  const cls=['z',z.av?'av':'',z.sangria?'sangria':'',z.nombre?'nombre':'',z.oro?'oro':'',z.handle?'handle':''].join(' ');
+  const cls=['z',z.av?'av':'',z.sangria?'sangria':'',z.nombre?'nombre':'',z.oro?'oro':'',z.handle?'handle':'',z.min?'min':''].join(' ');
   return `<div class="${cls}"><div class="sh"></div><div class="tab">${esc(z.tab)}</div><div class="strip"></div>
   <div class="p">${izq}${/^#[0-9a-f]{3,6}$/i.test(z.sep||'')?`<div class="sep" style="background:${z.sep}"></div>`:''}<div class="t"><div class="a">${marcas(z.a)}</div><div class="b">${marcas(z.b)}</div></div></div>
   <div class="tt"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"></div></div>`}
@@ -225,16 +300,28 @@ const MOSCAS={tt:'img/mosca-tt.png',navidad:'img/mosca-navidad.png'};
 function moscaHTML(m){const src=MOSCAS[m.logo]||MOSCAS.tt,nav=m.logo==='navidad',w=Math.max(120,Math.min(320,+m.tam||200));
   const ch=nav?[[8,20,0],[86,30,.6],[14,74,1.2],[80,82,1.8],[52,2,.9]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
   return `<div class="mosca${nav?' nav':''}${m.pos==='ai'?' ai':''}" style="width:${w}px;--mk:url(${src})"><div class="m1"><div class="m2"><img src="${src}" alt="Tercer Tiempo"><i class="br"></i>${ch}</div></div></div>`}
+function credHTML(c){const nav=c.tipo==='navidad';
+  const items=(Array.isArray(c.cr)?c.cr:[]).map(([r,ns])=>`<div class="c"><div class="r">${esc(r)}</div>${(Array.isArray(ns)?ns:[]).map(n=>`<div class="n">${esc(n)}</div>`).join('')}</div>`).join('');
+  let deco='';
+  if(nav){let f='';for(let i=0;i<70;i++){const s=3+(i*7%9),x=(i*137.5)%1920,du=7+(i*13%9),de=-(i*1.7%12),dx=((i*29%60)-30);f+=`<i style="left:${x.toFixed(0)}px;width:${s}px;height:${s}px;animation-duration:${du}s;animation-delay:${de.toFixed(1)}s;--dx:${dx}px;opacity:${(.45+(i%5)*.1).toFixed(2)}"></i>`}
+    const col=['#ff3b4a','#ffd23f','#3ff02a','#4aa8ff','#ff8a2a'];let b='';for(let i=0;i<25;i++){const x=40+i*76,y=30+Math.sin(i*.9)*0+((i%2)?18:6);b+=`<circle cx="${x}" cy="${y+14}" r="9" fill="${col[i%5]}" style="filter:drop-shadow(0 0 8px ${col[i%5]})"/>`}
+    deco=`<div class="luces"><svg viewBox="0 0 1920 120" preserveAspectRatio="none"><path d="M0 20 Q 38 50 76 26 T 152 26 T 228 26 T 304 26 T 380 26 T 456 26 T 532 26 T 608 26 T 684 26 T 760 26 T 836 26 T 912 26 T 988 26 T 1064 26 T 1140 26 T 1216 26 T 1292 26 T 1368 26 T 1444 26 T 1520 26 T 1596 26 T 1672 26 T 1748 26 T 1824 26 T 1920 20" fill="none" stroke="#1d4d22" stroke-width="4"/>${b}</svg></div><div class="nieve">${f}</div>`}
+  const top=nav?'img/mosca-navidad.png':'img/tt-logo-limpio.png';
+  const fin=nav?`<img src="img/mosca-navidad.png" alt="Tercer Tiempo"><div class="a">¡Felices fiestas!<br><em>Gracias por acompañarnos</em></div><div class="b">TERCER TIEMPO · DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`
+    :`<img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><div class="a">¡Gracias por acompañarnos!<br><em>Los esperamos el domingo que viene</em></div><div class="b">DOMINGOS 21 A 23 H · YOUTUBE · KICK · TWITCH</div>`;
+  return `<div class="cred${nav?' nav':''}"><div class="col"><img class="top" src="${top}" alt="Tercer Tiempo"><div class="k">${nav?'<i>❄</i>CRÉDITOS<i>❄</i>':'CRÉDITOS'}</div>${items}
+  <div class="nexo">UNA PRODUCCIÓN DE<img src="img/nexo.png" alt="Nexo Studios"></div></div><div class="fade t"></div><div class="fade b"></div><div class="fin">${fin}</div>${deco}</div>`}
 function ajustar(root){root.querySelectorAll('.z .t').forEach(t=>{const max=1630-12-250-26-44-(t.parentElement.querySelector('.ico')?.offsetWidth||0)-60;
   ['.a','.b'].forEach(s=>{const e=t.querySelector(s);if(!e)return;e.style.fontSize='';let fs=parseFloat(getComputedStyle(e).fontSize),n=0;while(e.scrollWidth>max&&n++<40){fs-=2;e.style.fontSize=fs+'px'}})})}
 // pone o saca una capa (z = zócalo, cinta, cartel) con su animación de entrada/salida
-const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca'};
+const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca',creditos:'cred'};
 function capa(cont,tipo,dato,anim){
   const K='_p'+tipo;if(cont[K]){cont[K].dato=dato;cont[K].anim=anim;return}
   const vieja=[...cont.children].find(n=>n.classList.contains(CLS[tipo])&&!n.classList.contains('sale'));
-  const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
+  const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):tipo==='creditos'?credHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
     if(tipo==='z')ajustar(cont);
     if(tipo==='cinta'){const r=n.querySelector('.rio div');r.style.animationDuration=Math.max(8,r.scrollWidth/2/130)+'s'}
+    if(tipo==='creditos'){const col=n.querySelector('.col');const h=col.scrollHeight;n.style.setProperty('--h',h);n.style.setProperty('--dur',Math.max(18,Math.min(40,(1080+h)/150)).toFixed(1)+'s')}
     if(!anim)n.getAnimations({subtree:true}).forEach(a=>{if(a.effect.getTiming().iterations===1)a.finish()})};
   if(vieja){vieja.classList.add('sale');const p=cont[K]={dato,anim};setTimeout(()=>{vieja.remove();cont[K]=null;poner(p.dato,p.anim)},dato?420:650)}else poner(dato,anim)}
 
@@ -244,7 +331,7 @@ const RELAY=(HQ.get('relay')||'https://ntfy.sh').replace(/\/$/,'');
 function escuchar(canal,on,estadoCx){
   try{const b=new BroadcastChannel('tt-consola');b.onmessage=m=>on(m.data)}catch(_){}
   addEventListener('storage',ev=>{if(ev.key&&ev.key.startsWith(EST))try{on(JSON.parse(ev.newValue))}catch(_){}});
-  ['z','cinta','cartel','mosca'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
+  ['z','cinta','cartel','mosca','creditos'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
   if(!canal)return;
   fetch(`${RELAY}/${canal}/json?poll=1&since=12h`).then(r=>r.text()).then(t=>t.trim().split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')on(JSON.parse(m.message),true)}catch(_){}})).catch(()=>{});
   let es,reint=0;const abrir=()=>{es=new EventSource(`${RELAY}/${canal}/sse`);
@@ -268,6 +355,7 @@ if(ruta.startsWith('aire')){
   addEventListener('resize',fit);fit();
   if(HQ.get('z')){ // link fijo para vMix: un zócalo que queda al aire
     try{const z=JSON.parse(decodeURIComponent(escape(atob(HQ.get('z').replace(/-/g,'+').replace(/_/g,'/')))));capa(e,'z',z,true)}catch(_){}
+  }else if(HQ.get('cr')){try{capa(e,'creditos',JSON.parse(decodeURIComponent(escape(atob(HQ.get('cr').replace(/-/g,'+').replace(/_/g,'/'))))),true)}catch(_){}
   }else if(HQ.get('mosca')){capa(e,'mosca',{logo:HQ.get('mosca'),pos:HQ.get('pos')||'ad',tam:+HQ.get('tam')||200},true)
   }else{
     const ult={};
@@ -302,7 +390,7 @@ function iniciar(D){
     a:esc(p.nombre),b:'{ig}'+esc('@'+String(p.ig||'').replace(/^@/,'')),card:{k:p.rol,n:p.nombre,s:'@'+String(p.ig||'').replace(/^@/,'')}});
   const grupos=()=>[['Integrantes',INT.map(zInt).concat(D.extra)],...D.grupos.map(g=>[g.titulo,g.items])];
   const todos=()=>grupos().flatMap(g=>g[1]);
-  const AIRE={z:null,cinta:null,cartel:null,mosca:null},ULT={};let auto=null,tab='zl',mLogoSet=null;
+  const AIRE={z:null,cinta:null,cartel:null,mosca:null,creditos:null},ULT={};let auto=null,tab='zl',mLogoSet=null;
   let GU=[];try{GU=JSON.parse(localStorage.getItem(GUA)||'[]')}catch(_){}
   const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
   const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
@@ -321,6 +409,10 @@ function iniciar(D){
       <div class="opc"><label>Posición <select id="mPos"><option value="ad">Arriba a la derecha</option><option value="ai">Arriba a la izquierda</option></select></label>
        <label>Tamaño <select id="mTam"><option value="160">Chica</option><option value="200" selected>Mediana</option><option value="260">Grande</option></select></label></div>
       <div class="botones" style="margin-top:10px"><button class="aire-btn" id="mGo">PONER MOSCA</button><button class="quitar" data-q="mosca">SACAR</button><button class="b2" id="mLnk" title="Link fijo de la mosca para vMix">🔗 vMix</button></div></div>
+     <div class="caja"><h2>Créditos de cierre (pantalla completa)</h2>
+      <div class="moscas"><button data-cr="tt"><img src="img/tt-logo-limpio.png" alt="">Créditos Tercer Tiempo</button><button data-cr="navidad"><img src="img/mosca-navidad.png" alt="">Créditos navideños</button></div>
+      <div class="botones" style="margin-top:10px"><button class="quitar" data-q="creditos">SACAR CRÉDITOS</button><button class="b2" id="crLnk" title="Link fijo de los créditos para vMix">🔗 vMix</button></div>
+      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Los nombres suben solos (unos 30 s) y queda la placa final hasta que los saques.</div></div>
      <div class="caja"><h2>Textos en vivo</h2>
       <div class="tabs" id="tabs"><button data-t="zl">Zócalo libre</button><button data-t="cinta">Cinta que corre</button><button data-t="cartel">Comentario del chat</button></div>
       <div class="form" id="fzl"><div class="f2"><label>Etiqueta (arriba, en verde)<input id="zTab" maxlength="40" placeholder="Ej: ÚLTIMO MOMENTO"></label><label>Bajada (texto chico)<input id="zB" maxlength="90" placeholder="Ej: Muy pronto en YouTube, Twitch y Kick"></label></div>
@@ -345,7 +437,8 @@ function iniciar(D){
       <li>Desde el <b>celular</b>: escaneá el código, entrá y usá <b>Textos en vivo</b> o los botones de zócalos. Lo que mandes se ve en la vista previa de todos los aparatos.</li>
       <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca zócalo, cinta y comentario (la mosca queda).</li>
       <li><b>Mosca</b>: elegí el logo (normal o navideño), posición y tamaño y tocá PONER MOSCA. Si cambiás el logo con la mosca al aire, se actualiza sola. Su <b>🔗 vMix</b> da un link fijo solo con la mosca.</li>
-      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> sorteo, ganadores y despedida.</li>
+      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> WhatsApp · <kbd>D</kbd> suscribite · <kbd>F</kbd> redes · <kbd>G</kbd> despedida.</li>
+      <li><b>Créditos</b>: tocá Créditos Tercer Tiempo o Créditos navideños. Tapan toda la pantalla; SACAR CRÉDITOS o SACAR TODO los sacan.</li>
       <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>
     </div>
     <div id="secs"></div>
@@ -358,7 +451,7 @@ function iniciar(D){
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');
-    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca'};
+    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca',creditos:AIRE.creditos&&(AIRE.creditos.tipo==='navidad'?'Créditos navideños':'Créditos')};
     const lst=Object.values(nom).filter(Boolean);$('estado').classList.toggle('on',lst.length>0);
     $('estTxt').innerHTML=lst.length?'AL AIRE: <b>'+lst.map(esc).join(' · ')+'</b>':'Nada al aire';
     document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('sel',b.dataset.t===tab);b.classList.toggle('vivo',!!AIRE[b.dataset.t==='zl'?'z':b.dataset.t]&&(b.dataset.t!=='zl'||String(AIRE.z?.id).startsWith('libre')))});
@@ -367,6 +460,7 @@ function iniciar(D){
   function aplicar(m,carga){if(!m||!CLS[m.capa]||!(m.seq>(ULT[m.capa]||0)))return;ULT[m.capa]=m.seq;
     if(carga&&m.capa==='z'&&m.d&&m.fin&&Date.now()>m.fin)return;
     AIRE[m.capa]=m.d||null;capa(pesc,m.capa,m.d||null,!carga);
+    if(m.capa==='creditos')document.querySelectorAll('[data-cr]').forEach(b=>b.classList.toggle('sel',!!m.d&&b.dataset.cr===m.d.tipo));
     if(m.capa==='mosca'&&m.d){mLogoSet&&mLogoSet(m.d);$('mGo').textContent='ACTUALIZAR MOSCA'}else if(m.capa==='mosca')$('mGo').textContent='PONER MOSCA';pintar()}
   async function enviar(c,d,fin){const m={capa:c,seq:Date.now()*1000+Math.floor(Math.random()*1000),d:d||null,fin:fin||0};aplicar(m);
     const ok=await publicar(CANAL,m);if(!ok)toast('Sin conexión con el aire remoto: solo se ve en esta PC')}
@@ -391,11 +485,15 @@ function iniciar(D){
     zocalo({id:'libre-'+Date.now(),tab:zTab.value.trim()||'TERCER TIEMPO',izq:'',a:esc(a),b:esc(zB.value.trim()),card:{n:a}})};
   $('cGo').onclick=()=>{const t=cTx.value.trim().replace(/\s+/g,' ');if(!t){toast('Escribí el texto de la cinta');return}enviar('cinta',{lb:cLb.value.trim()||'TERCER TIEMPO',texto:t})};
   $('kGo').onclick=()=>{const t=kTx.value.trim();if(!t){toast('Escribí el comentario');return}enviar('cartel',{tab:kTab.value.trim()||'DESDE EL CHAT',autor:kAu.value.trim(),texto:t})};
-  $('sacar').onclick=()=>{zocalo(null);enviar('cinta',null);enviar('cartel',null)};
+  $('sacar').onclick=()=>{zocalo(null);enviar('cinta',null);enviar('cartel',null);if(AIRE.creditos)enviar('creditos',null)};
   let mLogo='tt';mLogoSet=d=>{mLogo=d.logo;document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x.dataset.ml===d.logo));$('mPos').value=d.pos;$('mTam').value=String(d.tam)};const mDato=()=>({logo:mLogo,pos:$('mPos').value,tam:+$('mTam').value});
   document.querySelectorAll('[data-ml]').forEach(b=>b.onclick=()=>{mLogo=b.dataset.ml;document.querySelectorAll('[data-ml]').forEach(x=>x.classList.toggle('sel',x===b));if(AIRE.mosca)enviar('mosca',mDato())});
   ['mPos','mTam'].forEach(id=>$(id).onchange=()=>{if(AIRE.mosca)enviar('mosca',mDato())});
   $('mGo').onclick=()=>enviar('mosca',mDato());
+  let crTipo='tt';const crDato=t=>({tipo:t,cr:D.creditos||[]});
+  document.querySelectorAll('[data-cr]').forEach(b=>b.onclick=()=>{crTipo=b.dataset.cr;enviar('creditos',crDato(crTipo))});
+  $('crLnk').onclick=()=>{const j=btoa(unescape(encodeURIComponent(JSON.stringify(crDato(crTipo))))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');const url=location.href.split('#')[0]+'#aire?fondo=transparente&cr='+j;
+    (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de créditos ('+(crTipo==='navidad'?'navideños':'Tercer Tiempo')+') copiado'),()=>prompt('Copiá este link para vMix:',url))};
   $('mLnk').onclick=()=>{const d=mDato();const url=location.href.split('#')[0]+`#aire?fondo=transparente&mosca=${d.logo}&pos=${d.pos}&tam=${d.tam}`;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo de la mosca copiado'),()=>prompt('Copiá este link para vMix:',url))};
   $('abrirAire').onclick=()=>window.open(linkAire('verde'),'tt-aire','width=1280,height=720');
   $('cpAire').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText($('lAire').value):Promise.reject()).then(()=>toast('Link de AIRE copiado'),()=>{$('lAire').select()})};
