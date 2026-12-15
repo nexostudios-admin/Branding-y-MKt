@@ -101,14 +101,15 @@ h2 em, h1 em { font-style: normal; color: var(--rojo); -webkit-text-fill-color: 
 .fmt p { margin: 12px 0 0; font: 500 24px/1.45 var(--texto); color: #bfc5ca; }
 
 /* Proyección */
-.linea { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 60px; position: relative; }
-.v .linea { grid-template-columns: 1fr; gap: 24px; }
+.linea { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-top: 60px; position: relative; }
+.v .linea { grid-template-columns: 1fr; gap: 20px; }
+.v .hito { padding: 28px 32px 26px; }
 .hito { position: relative; padding: 36px 36px 34px; border-radius: 22px; background: #121416; border: 1px solid #2c3035; }
 .hito.ahora { border-color: #5a2226; background: linear-gradient(180deg, rgba(227,22,31,.22), #121416 70%); }
 .hito.viene { border: 2px dashed #ffc21a; background: linear-gradient(180deg, rgba(255,194,26,.10), #121416 70%); }
 .hito small { font: 800 26px var(--cond); letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
 .hito.viene small { color: var(--amarillo); }
-.hito b { display: block; margin-top: 10px; font: 400 54px/1.02 var(--display); text-transform: uppercase; }
+.hito b { display: block; margin-top: 10px; font: 400 46px/1.02 var(--display); text-transform: uppercase; }
 .hito p { margin: 16px 0 0; font: 500 25px/1.45 var(--texto); color: #c3c9ce; }
 .objetivos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 30px; }
 .v .objetivos { grid-template-columns: 1fr 1fr; }
@@ -163,7 +164,7 @@ h2 em, h1 em { font-style: normal; color: var(--rojo); -webkit-text-fill-color: 
 <section class="pag">
   <span class="tag">El proyecto</span>
   <h2 class="cromo">De marzo a hoy, <em>todos los lunes</em> en vivo</h2>
-  <p class="bajada">Desde marzo, <b>Hablemos de Mecánica</b> sale en vivo cada lunes a las 20 h desde los estudios de Nexo. En cada emisión, el staff y los invitados de la industria hablan de fierros con el público, que participa en vivo por WhatsApp y en la trivia.</p>
+  <p class="bajada">Desde marzo, <b>Hablemos de Mecánica</b> sale en vivo cada lunes a las 20 h: arrancó en Vow Streaming y desde diciembre se produce y transmite desde los estudios de Nexo. En cada emisión, el staff y los invitados de la industria hablan de fierros con el público, que participa en vivo por WhatsApp y en la trivia.</p>
   <div class="datos">
     <div class="dato"><b>+40</b><span>Emisiones al aire</span></div>
     <div class="dato"><b>Mar.</b><span>Al aire desde marzo</span></div>
@@ -230,7 +231,8 @@ h2 em, h1 em { font-style: normal; color: var(--rojo); -webkit-text-fill-color: 
   <span class="tag">Proyección</span>
   <h2 class="cromo">Lo que hicimos y <em>lo que viene</em></h2>
   <div class="linea">
-    <div class="hito"><small>Marzo</small><b>Primer vivo</b><p>Arranca Hablemos de Mecánica, en vivo desde Nexo Studios, todos los lunes a las 20 h.</p></div>
+    <div class="hito"><small>Marzo</small><b>Primer vivo</b><p>Arranca Hablemos de Mecánica en Vow Streaming, todos los lunes a las 20 h.</p></div>
+    <div class="hito"><small>Diciembre</small><b>Nexo Studios</b><p>El programa pasa a Nexo Studios: nueva producción, gráfica en vivo y tanda propia.</p></div>
     <div class="hito ahora"><small>Hoy</small><b>+40 emisiones</b><p>Staff estable, invitados de la industria en cada programa y 13 marcas que acompañan.</p></div>
     <div class="hito viene"><small>2027</small><b>Temporada 2027</b><p>Más emisiones, más contenido en redes y lugar para nuevas marcas que quieran crecer con el programa.</p></div>
   </div>
