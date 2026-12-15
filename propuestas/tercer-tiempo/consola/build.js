@@ -64,6 +64,7 @@ const DATA = {
     ['Community manager', ['Mica Liporacci']],
   ],
 };
+if (require.main !== module) { module.exports = DATA; return; }
 (async () => {
   const u = process.env.BOT_USER, p = process.env.BOT_PASS;
   if (!u || !p) { console.error('Faltan BOT_USER / BOT_PASS'); process.exit(1); }
