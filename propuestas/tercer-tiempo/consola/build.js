@@ -2,7 +2,12 @@
 // Uso: BOT_USER=... BOT_PASS=... node build.js   (la clave no se guarda en el repo)
 const fs = require('fs'), path = require('path'), { webcrypto: c } = require('crypto');
 const AQUI = __dirname;
+// canal secreto del relevo (ntfy): se crea una vez y se guarda fuera del repo para que los links de vMix no cambien
+const FCANAL = path.join(AQUI, '.canal');
+if (!fs.existsSync(FCANAL)) fs.writeFileSync(FCANAL, 'tt-' + require('crypto').randomBytes(12).toString('hex'));
+const CANAL = process.env.BOT_CANAL || fs.readFileSync(FCANAL, 'utf8').trim();
 const DATA = {
+  canal: CANAL,
   integrantes: [
     { id: 'fede', nombre: 'Fede Aguirre', rol: 'Conducción', ig: 'fedeaguirreshow' },
     { id: 'guido', nombre: 'Guido Arellano', rol: 'Co-conducción', ig: 'garellano99_' },

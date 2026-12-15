@@ -103,6 +103,7 @@ header h1 small{display:block;font:600 13px/1.6 system-ui,sans-serif;color:var(-
 .card.on .aire-btn{background:linear-gradient(#ff6b75,#e0303c);color:#fff;box-shadow:0 4px 0 #8a1520}
 .lnk{background:transparent;border:1px solid var(--linea);border-radius:10px;padding:0 10px;font-size:12px;color:var(--soft)}
 .form{display:grid;gap:8px}
+.form[hidden]{display:none}
 .form label{min-width:0;display:grid;gap:4px;font-size:12px;color:var(--soft);font-weight:700}
 .form input{min-width:0;width:100%;background:#0b0f0c;border:1px solid var(--linea);border-radius:8px;padding:9px;font-size:14px}
 .f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
@@ -119,14 +120,59 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 .login input{padding:12px;border-radius:10px;border:1px solid var(--linea);background:#0b0f0c}
 .login .go{background:var(--lima);color:#06140a;border:0;border-radius:12px;padding:13px;font:400 16px/1 Bungee,sans-serif;box-shadow:0 5px 0 #137a0e}
 .login .help{min-height:1.4em;margin:0;text-align:center;color:#ffb3b9}
+
+/* ---------- cinta y comentario ---------- */
+.cinta{position:absolute;left:84px;width:1630px;bottom:14px;height:54px;display:flex;background:#0b0f0c;box-shadow:0 8px 24px rgba(0,0,0,.5);overflow:hidden;animation:cintaIn .55s cubic-bezier(.2,.9,.3,1) both}
+.cinta .lb{flex:none;display:flex;align-items:center;padding:0 34px 0 22px;background:linear-gradient(#b8ff3c,#21b33a);color:#06140a;font:400 22px/1 Bungee;letter-spacing:.05em;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%);white-space:nowrap}
+.cinta .rio{flex:1;position:relative;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.cinta .rio div{position:absolute;left:0;top:0;height:54px;display:flex;align-items:center;white-space:nowrap;font:400 32px/1 Anton;color:#fff;text-transform:uppercase;letter-spacing:.04em;animation:rio 20s linear infinite}
+.cinta .rio i{font-style:normal;color:var(--lima);padding:0 40px}
+.cinta.sale{animation:cintaOut .45s ease-in both}
+@keyframes cintaIn{from{transform:translateY(90px)}to{transform:none}}
+@keyframes cintaOut{to{transform:translateY(90px)}}
+@keyframes rio{to{transform:translateX(-50%)}}
+.cartel{position:absolute;left:84px;top:96px;max-width:1150px;animation:cartIn .6s cubic-bezier(.2,.9,.3,1) both}
+.cartel .tab{position:absolute;left:18px;top:-34px;height:34px;padding:0 30px 0 18px;display:flex;align-items:center;background:var(--lima);color:#06140a;font:400 19px/1 Bungee;letter-spacing:.06em;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%);white-space:nowrap}
+.cartel .cj{display:flex;gap:0;background:linear-gradient(100deg,rgba(18,18,18,.96),rgba(30,30,30,.94));box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.cartel .bar{width:12px;flex:none;background:linear-gradient(#b8ff3c,#21b33a)}
+.cartel .in{padding:22px 34px 24px 26px;display:grid;gap:10px}
+.cartel .au{font:400 26px/1 Bungee;color:var(--lima2)}
+.cartel .tx{font:400 46px/1.12 Anton;color:#fff;letter-spacing:.02em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cartel.sale{animation:cartOut .5s ease-in both}
+@keyframes cartIn{from{transform:translateX(-110%);opacity:0}to{transform:none;opacity:1}}
+@keyframes cartOut{to{transform:translateX(-110%);opacity:0}}
+/* ---------- textos en vivo (control) ---------- */
+.tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.tabs button{flex:1;min-width:90px;background:#0f1411;border:1px solid var(--linea);border-radius:10px;padding:10px 8px;font:400 12px/1.1 Bungee,sans-serif;color:var(--soft)}
+.tabs button.sel{background:#06140a;border-color:var(--lima);color:var(--lima)}
+.tabs button.vivo::after{content:" ●";color:var(--rojo)}
+.form textarea{min-width:0;width:100%;background:#0b0f0c;border:1px solid var(--linea);border-radius:8px;padding:9px;font-size:15px;color:var(--txt);resize:vertical;min-height:70px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.botones{display:flex;gap:8px}
+.botones .aire-btn{flex:2}
+.quitar{flex:1;background:#2a1013;border:1px solid #6b1c24;border-radius:10px;padding:10px;font:400 13px/1 Bungee,sans-serif;color:#ffb3b9}
+.guard{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.chip{background:#0f1411;border:1px solid var(--linea);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--txt);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip b{color:var(--soft);margin-left:6px}
+.conex{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);flex-wrap:wrap}
+.conex .led{width:10px;height:10px;border-radius:50%;background:#777}
+.conex.ok .led{background:var(--lima);box-shadow:0 0 0 3px rgba(63,240,42,.2)}
+.conex.mal .led{background:var(--rojo)}
+.qr{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--soft)}
+.qr #qr{background:#fff;padding:8px;border-radius:10px;line-height:0}
+.qr #qr img,.qr #qr svg{width:132px;height:132px}
+.linkaire{display:flex;gap:6px;margin-top:8px}
+.linkaire input{flex:1;min-width:0;background:#0b0f0c;border:1px solid var(--linea);border-radius:8px;padding:8px;font-size:12px;color:var(--soft)}
+@media(max-width:600px){.f2{grid-template-columns:1fr}header img{height:44px}header h1{font-size:17px}.sacar{padding:11px 14px;font-size:14px}}
 </style>
 </head>
 <body>
 <div id="app"></div>
 <script>
 {
-const CIF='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',LLAVE='tt-consola-llave',EST='tt-consola-estado',EDI='tt-consola-integrantes';
+const CIF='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',LLAVE='tt-consola-llave',EST='tt-consola-',EDI='tt-consola-integrantes',GUA='tt-consola-guardados';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HQ=new URLSearchParams((location.hash.split('?')[1])||'');
 // ----- íconos -----
 const SVG={
  pin:'<svg class="mini" viewBox="0 0 24 32"><path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0zm0 16.5a4.6 4.6 0 1 1 0-9.2 4.6 4.6 0 0 1 0 9.2z" fill="#3ff02a"/></svg>',
@@ -138,43 +184,68 @@ const SVG={
  tostado:'<img class="ico img" src="img/tostado-logo-blanco.png" alt="Tostado Café Club">',
  birras:'<div class="ico plate"><img src="img/birras-leon-logo-rojo.png" alt="Birras León"></div>',
 };
-// a/b vienen con marcas {pin} {ig}; los textos escritos por el operador se escapan antes
-const marcas=s=>String(s).replace(/\{(pin|ig)\}/g,(_,k)=>SVG[k]);
+// a/b vienen con marcas {pin} {ig}; los textos escritos por el operador ya llegan escapados
+const limpio=s=>String(s??'').replace(/<(?!\/?(em|span)( class="g")?>)[^>]*>/g,'');
+const marcas=s=>limpio(s).replace(/\{(pin|ig)\}/g,(_,k)=>SVG[k]);
 function zHTML(z){
   const izq=z.izq&&z.izq.startsWith('ini:')?`<div class="ico ini">${esc(z.izq.slice(4))}</div>`:(SVG[z.izq]||'');
   const cls=['z',z.av?'av':'',z.sangria?'sangria':'',z.nombre?'nombre':'',z.oro?'oro':'',z.handle?'handle':''].join(' ');
   return `<div class="${cls}"><div class="sh"></div><div class="tab">${esc(z.tab)}</div><div class="strip"></div>
-  <div class="p">${izq}${z.sep?`<div class="sep" style="background:${esc(z.sep)}"></div>`:''}<div class="t"><div class="a">${marcas(z.a)}</div><div class="b">${marcas(z.b)}</div></div></div>
+  <div class="p">${izq}${/^#[0-9a-f]{3,6}$/i.test(z.sep||'')?`<div class="sep" style="background:${z.sep}"></div>`:''}<div class="t"><div class="a">${marcas(z.a)}</div><div class="b">${marcas(z.b)}</div></div></div>
   <div class="tt"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"></div></div>`}
-// encaja un texto largo achicando la letra
+const cintaHTML=c=>{const t=esc(c.texto);return `<div class="cinta"><div class="lb">${esc(c.lb||'TERCER TIEMPO')}</div><div class="rio"><div><span>${t}</span><i>●</i><span>${t}</span><i>●</i></div></div></div>`};
+const cartelHTML=c=>`<div class="cartel"><div class="tab">${esc(c.tab||'DESDE EL CHAT')}</div><div class="cj"><div class="bar"></div><div class="in">${c.autor?`<div class="au">${esc(c.autor)}</div>`:''}<div class="tx">${esc(c.texto)}</div></div></div></div>`;
 function ajustar(root){root.querySelectorAll('.z .t').forEach(t=>{const max=1630-12-250-26-44-(t.parentElement.querySelector('.ico')?.offsetWidth||0)-60;
   ['.a','.b'].forEach(s=>{const e=t.querySelector(s);if(!e)return;e.style.fontSize='';let fs=parseFloat(getComputedStyle(e).fontSize),n=0;while(e.scrollWidth>max&&n++<40){fs-=2;e.style.fontSize=fs+'px'}})})}
-function montar(cont,z,anim){
-  const vieja=cont.querySelector('.z:not(.sale)');
-  const poner=()=>{if(!z)return;cont.insertAdjacentHTML('beforeend',zHTML(z));const n=cont.lastElementChild;ajustar(cont);if(!anim)n.getAnimations({subtree:true}).forEach(a=>{if(a.effect.getTiming().iterations===1)a.finish()})};
-  if(vieja){vieja.classList.add('sale');setTimeout(()=>{vieja.remove();poner()},z?420:650)}else poner()}
+// pone o saca una capa (z = zócalo, cinta, cartel) con su animación de entrada/salida
+const CLS={z:'z',cinta:'cinta',cartel:'cartel'};
+function capa(cont,tipo,dato,anim){
+  const vieja=[...cont.children].find(n=>n.classList.contains(CLS[tipo])&&!n.classList.contains('sale'));
+  const poner=()=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
+    if(tipo==='z')ajustar(cont);
+    if(tipo==='cinta'){const r=n.querySelector('.rio div');r.style.animationDuration=Math.max(8,r.scrollWidth/2/130)+'s'}
+    if(!anim)n.getAnimations({subtree:true}).forEach(a=>{if(a.effect.getTiming().iterations===1)a.finish()})};
+  if(vieja){vieja.classList.add('sale');setTimeout(()=>{vieja.remove();poner()},dato?420:650)}else poner()}
 
-// ---------- vista AIRE (sin login: recibe el zócalo desde el control) ----------
+// ----- enlace entre aparatos: misma PC (BroadcastChannel) + celular/otra PC (relevo ntfy) -----
+let bc=null;try{bc=new BroadcastChannel('tt-consola')}catch(_){}
+const RELAY=(HQ.get('relay')||'https://ntfy.sh').replace(/\/$/,'');
+function escuchar(canal,on,estadoCx){
+  try{const b=new BroadcastChannel('tt-consola');b.onmessage=m=>on(m.data)}catch(_){}
+  addEventListener('storage',ev=>{if(ev.key&&ev.key.startsWith(EST))try{on(JSON.parse(ev.newValue))}catch(_){}});
+  ['z','cinta','cartel'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
+  if(!canal)return;
+  fetch(`${RELAY}/${canal}/json?poll=1&since=12h`).then(r=>r.text()).then(t=>t.trim().split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')on(JSON.parse(m.message),true)}catch(_){}})).catch(()=>{});
+  let es,reint=0;const abrir=()=>{es=new EventSource(`${RELAY}/${canal}/sse`);
+    es.onopen=()=>{reint=0;estadoCx&&estadoCx(true)};
+    es.onmessage=e=>{try{const m=JSON.parse(e.data);if(m.event==='message')on(JSON.parse(m.message))}catch(_){}};
+    es.onerror=()=>{estadoCx&&estadoCx(false)}};abrir();
+}
+async function publicar(canal,msg){
+  try{localStorage.setItem(EST+msg.capa,JSON.stringify(msg))}catch(_){}
+  try{bc&&bc.postMessage(msg)}catch(_){}
+  if(!canal)return true;
+  try{const r=await fetch(`${RELAY}/${canal}`,{method:'POST',body:JSON.stringify(msg)});return r.ok}catch(_){return false}}
+
+// ---------- vista AIRE (sin login: recibe los textos desde la consola o el celular) ----------
 const ruta=location.hash.replace(/^#/,'');
 if(ruta.startsWith('aire')){
-  const q=new URLSearchParams(ruta.split('?')[1]||'');
-  document.body.className='aire '+(q.get('fondo')||'verde');
+  document.body.className='aire '+(HQ.get('fondo')||'verde');
   const app=document.getElementById('app');app.innerHTML='<div class="esc" id="esc"></div>';
   const e=document.getElementById('esc');
   const fit=()=>{const s=Math.min(innerWidth/1920,innerHeight/1080);e.style.transform=`translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`};
   addEventListener('resize',fit);fit();
-  if(q.get('z')){ // link fijo para vMix: un zócalo que queda al aire
-    try{const z=JSON.parse(decodeURIComponent(escape(atob(q.get('z').replace(/-/g,'+').replace(/_/g,'/')))));montar(e,z,true)}catch(_){}
+  if(HQ.get('z')){ // link fijo para vMix: un zócalo que queda al aire
+    try{const z=JSON.parse(decodeURIComponent(escape(atob(HQ.get('z').replace(/-/g,'+').replace(/_/g,'/')))));capa(e,'z',z,true)}catch(_){}
   }else{
-    let ult=0;
-    const aplicar=(s,anim)=>{if(!s||s.seq===ult)return;ult=s.seq;montar(e,s.z||null,anim)};
-    try{aplicar(JSON.parse(localStorage.getItem(EST)||'null'),true)}catch(_){}
-    addEventListener('storage',ev=>{if(ev.key===EST)try{aplicar(JSON.parse(ev.newValue),true)}catch(_){}});
-    try{new BroadcastChannel('tt-consola').onmessage=m=>aplicar(m.data,true)}catch(_){}
-    if(q.get('fondo')!=='transparente'){const a=document.createElement('div');a.className='aviso';a.textContent='Ventana de AIRE · esperando zócalos de la consola';document.body.appendChild(a);setTimeout(()=>a.style.opacity=0,4000)}
+    const ult={};
+    escuchar(HQ.get('canal'),(m,carga)=>{if(!m||!CLS[m.capa]||!(m.seq>(ult[m.capa]||0)))return;ult[m.capa]=m.seq;
+      // al abrir la ventana no se repone un zócalo viejo con salida automática ya vencida
+      if(carga&&m.capa==='z'&&m.d&&m.fin&&Date.now()>m.fin)return;capa(e,m.capa,m.d||null,true)});
+    if(HQ.get('fondo')!=='transparente'){const a=document.createElement('div');a.className='aviso';a.textContent='Ventana de AIRE · esperando textos de la consola';document.body.appendChild(a);setTimeout(()=>a.style.opacity=0,4000)}
   }
 }else{
-// ---------- CONTROL ----------
+// ---------- CONTROL (PC o celular) ----------
 document.body.className='ctl';
 const b64=u=>Uint8Array.from(atob(u),c=>c.charCodeAt(0));
 async function abrir(raw){const all=b64(CIF),iv=all.slice(16,28),ct=all.slice(28);
@@ -185,74 +256,115 @@ async function derivar(u,c){const salt=b64(CIF).slice(0,16);
   return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt,iterations:200000},base,256))}
 const app=document.getElementById('app');
 function pantallaLogin(){app.innerHTML=`<form class="login" id="login" autocomplete="on"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola de zócalos</h1>
- <label>Usuario<input id="lu" name="username" autocomplete="username" required></label>
+ <label>Usuario<input id="lu" name="username" autocomplete="username" autocapitalize="none" required></label>
  <label>Contraseña<input id="lp" name="password" type="password" autocomplete="current-password" required></label>
  <button class="go" type="submit">Entrar</button><p class="help" id="lerr" role="alert"></p></form>`;
  document.getElementById('login').addEventListener('submit',async ev=>{ev.preventDefault();const err=document.getElementById('lerr'),bt=ev.target.querySelector('button');bt.disabled=true;err.textContent='Verificando…';
   try{const raw=await derivar(lu.value,lp.value);const d=await abrir(raw);try{localStorage.setItem(LLAVE,btoa(String.fromCharCode(...raw)))}catch(_){}iniciar(d)}
   catch(_){err.textContent='Usuario o contraseña incorrectos.';bt.disabled=false}})}
 
-let bc=null;try{bc=new BroadcastChannel('tt-consola')}catch(_){}
 function iniciar(D){
-  // integrantes editables (se guardan en esta PC)
+  const CANAL=D.canal;
   let INT=D.integrantes;try{const g=JSON.parse(localStorage.getItem(EDI)||'null');if(Array.isArray(g)&&g.length===INT.length)INT=g}catch(_){}
   const zInt=p=>({id:'int-'+p.id,tab:(p.rol||'').toUpperCase(),izq:'ini:'+p.nombre.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase(),nombre:true,
     a:esc(p.nombre),b:'{ig}'+esc('@'+String(p.ig||'').replace(/^@/,'')),card:{k:p.rol,n:p.nombre,s:'@'+String(p.ig||'').replace(/^@/,'')}});
   const grupos=()=>[['Integrantes',INT.map(zInt).concat(D.extra)],...D.grupos.map(g=>[g.titulo,g.items])];
   const todos=()=>grupos().flatMap(g=>g[1]);
-  let alAire=null,auto=null,seq=Date.now();
+  const AIRE={z:null,cinta:null,cartel:null},ULT={};let auto=null,tab='zl';
+  let GU=[];try{GU=JSON.parse(localStorage.getItem(GUA)||'[]')}catch(_){}
+  const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
+  const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
   app.innerHTML=`<div class="wrap">
-   <header><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola de zócalos<small>Operación técnica · todos los zócalos animados</small></h1><span class="sp"></span>
+   <header><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola de zócalos<small>Zócalos y textos en vivo · desde la PC o el celular</small></h1><span class="sp"></span>
     <a class="b2" href="../botonera/" target="_blank" rel="noopener" style="text-decoration:none">🎵 Botonera</a><button class="b2" id="abrirAire">↗ Abrir ventana de AIRE</button>
-    <button class="sacar" id="sacar" title="Tecla Esc">■ SACAR ZÓCALO</button><button class="b2" id="salir">Salir</button></header>
+    <button class="sacar" id="sacar" title="Tecla Esc: saca todo">■ SACAR TODO</button><button class="b2" id="salir">Salir</button></header>
    <div class="grid">
     <div>
      <div class="caja"><h2>Vista previa del aire</h2><div class="prev" id="prev"><div class="esc" id="pesc"></div></div>
       <div class="estado" id="estado"><span class="punto"></span><span id="estTxt">Nada al aire</span></div>
-      <div class="opc"><label>Salida automática <select id="auto"><option value="0">No, lo saco yo</option><option value="8">a los 8 s</option><option value="10" selected>a los 10 s</option><option value="15">a los 15 s</option><option value="30">a los 30 s</option></select></label>
-       <label>Fondo de la ventana de AIRE <select id="fondo"><option value="verde">Verde (chroma)</option><option value="transparente">Transparente</option><option value="negro">Negro</option><option value="azul">Azul (chroma)</option></select></label></div></div>
-     <div class="caja"><h2>Zócalo personalizado</h2><div class="form">
-      <div class="f3"><label>Etiqueta<input id="cTab" maxlength="40" placeholder="EJ: ÚLTIMO MOMENTO"></label><label>Título<input id="cA" maxlength="70" placeholder="Texto grande"></label><label>Bajada<input id="cB" maxlength="90" placeholder="Texto chico"></label></div>
-      <button class="aire-btn" id="cGo">AL AIRE</button></div></div>
+      <div class="opc"><label>Salida automática del zócalo <select id="auto"><option value="0">No, lo saco yo</option><option value="8">a los 8 s</option><option value="10" selected>a los 10 s</option><option value="15">a los 15 s</option><option value="30">a los 30 s</option></select></label>
+       <span class="conex" id="conex"><span class="led"></span><span id="conTxt">Conectando con el celular…</span></span></div></div>
+     <div class="caja"><h2>Textos en vivo</h2>
+      <div class="tabs" id="tabs"><button data-t="zl">Zócalo libre</button><button data-t="cinta">Cinta que corre</button><button data-t="cartel">Comentario del chat</button></div>
+      <div class="form" id="fzl"><div class="f2"><label>Etiqueta (arriba, en verde)<input id="zTab" maxlength="40" placeholder="Ej: ÚLTIMO MOMENTO"></label><label>Bajada (texto chico)<input id="zB" maxlength="90" placeholder="Ej: Muy pronto en YouTube, Twitch y Kick"></label></div>
+       <label>Título (texto grande)<input id="zA" maxlength="70" placeholder="Ej: Se viene la Temporada Summer 2027"></label>
+       <div class="botones"><button class="aire-btn" id="zGo">AL AIRE</button><button class="quitar" data-q="z">SACAR</button><button class="b2" data-g="zl" title="Guardar en esta lista">☆ Guardar</button></div></div>
+      <div class="form" id="fcinta" hidden><label>Etiqueta de la cinta<input id="cLb" maxlength="24" placeholder="TERCER TIEMPO"></label>
+       <label>Texto que corre<textarea id="cTx" maxlength="400" placeholder="Ej: Comentá en el chat y participá del sorteo · Seguinos en @tercertiempo.nx"></textarea></label>
+       <div class="botones"><button class="aire-btn" id="cGo">AL AIRE / ACTUALIZAR</button><button class="quitar" data-q="cinta">SACAR</button><button class="b2" data-g="cinta">☆ Guardar</button></div></div>
+      <div class="form" id="fcartel" hidden><div class="f2"><label>Etiqueta<input id="kTab" maxlength="30" placeholder="DESDE EL CHAT"></label><label>Usuario / autor<input id="kAu" maxlength="40" placeholder="Ej: @malvi"></label></div>
+       <label>Comentario o pregunta<textarea id="kTx" maxlength="220" placeholder="Ej: ¿Quién gana el clásico del domingo?"></textarea></label>
+       <div class="botones"><button class="aire-btn" id="kGo">AL AIRE / ACTUALIZAR</button><button class="quitar" data-q="cartel">SACAR</button><button class="b2" data-g="cartel">☆ Guardar</button></div></div>
+      <div class="guard" id="guard"></div></div>
+     <div class="caja"><h2>Celular y vMix</h2>
+      <div class="qr"><div id="qr"></div><div>Escaneá con el celular para abrir esta consola y mandar textos al aire.<br>Entrás con el mismo usuario y contraseña.<br><a href="${esc(linkCel)}" style="color:var(--lima)">Link de la consola</a></div></div>
+      <div style="margin-top:12px;font-size:13px;color:var(--soft)">Link de AIRE para vMix (Web Browser, fondo transparente). Recibe todo lo que se mande desde la PC o el celular:</div>
+      <div class="linkaire"><input id="lAire" readonly value="${esc(linkAire('transparente'))}"><button class="b2" id="cpAire">Copiar</button></div></div>
      <details class="caja edit"><summary>Editar nombres, roles e Instagram de los integrantes</summary><div class="form" id="edit"></div>
       <div class="opc"><button class="b2" id="gEd">Guardar cambios</button><button class="b2" id="rEd">Volver a los datos originales</button></div></details>
      <div class="caja ayuda"><h2>Cómo se usa</h2><ul>
-      <li>Tocá <b>Abrir ventana de AIRE</b> (en esta misma PC y navegador). En vMix capturá esa ventana y aplicale <b>chroma key verde</b>. Con fondo transparente sirve para OBS o captura con alfa.</li>
-      <li>Tocá <b>AL AIRE</b> en cualquier zócalo: entra con su animación. Si mandás otro, el anterior sale solo y entra el nuevo.</li>
-      <li><b>SACAR ZÓCALO</b> o <kbd>Esc</kbd> lo saca con la animación de salida. Con salida automática se va solo.</li>
-      <li>Atajos: <kbd>1</kbd> a <kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> sorteo, ganadores y despedida.</li>
-      <li><b>🔗 vMix</b> copia un link fijo de ese zócalo con fondo transparente, para cargarlo como <b>Web Browser</b> input en vMix (queda siempre al aire; lo prendés y apagás como overlay).</li></ul></div>
+      <li><b>En vMix</b>: agregá un input <b>Web Browser</b> con el <b>Link de AIRE para vMix</b> (1920x1080). Muestra zócalos, cinta y comentarios con fondo transparente, mandados desde la PC o el celular.</li>
+      <li>Sin internet en vMix: <b>Abrir ventana de AIRE</b> en esta misma PC, capturala y aplicale chroma key verde.</li>
+      <li>Desde el <b>celular</b>: escaneá el código, entrá y usá <b>Textos en vivo</b> o los botones de zócalos. Lo que mandes se ve en la vista previa de todos los aparatos.</li>
+      <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca todo.</li>
+      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> sorteo, ganadores y despedida.</li>
+      <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>
     </div>
     <div id="secs"></div>
    </div></div><div class="toast" id="toast"></div>`;
-  const pesc=document.getElementById('pesc'),prev=document.getElementById('prev');
+  const $=id=>document.getElementById(id);
+  const pesc=$('pesc'),prev=$('prev');
   const fit=()=>{pesc.style.transform=`scale(${prev.clientWidth/1920})`};addEventListener('resize',fit);fit();
-  const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.style.opacity=1;clearTimeout(t._t);t._t=setTimeout(()=>t.style.opacity=0,2200)};
+  const toast=m=>{const t=$('toast');t.textContent=m;t.style.opacity=1;clearTimeout(t._t);t._t=setTimeout(()=>t.style.opacity=0,2400)};
   const TECLAS=['1','2','3','4','5','6','7','q','w','a','s','d','f','g','h'];
-  function pintar(){let i=0;document.getElementById('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';
-    return `<div class="card${alAire&&alAire.id===z.id?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
-     <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${alAire&&alAire.id===z.id?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('')}
-  function enviar(z){seq++;const s={seq,z:z?{...z,card:undefined}:null};try{localStorage.setItem(EST,JSON.stringify(s))}catch(_){}try{bc&&bc.postMessage(s)}catch(_){}
-    montar(pesc,s.z,true);alAire=z;clearTimeout(auto);
-    const seg=+document.getElementById('auto').value;if(z&&seg)auto=setTimeout(()=>enviar(null),seg*1000);
-    const e=document.getElementById('estado');e.classList.toggle('on',!!z);document.getElementById('estTxt').innerHTML=z?'AL AIRE: <b>'+esc(z.card.n)+'</b>'+(seg?` · sale solo en ${seg} s`:''):'Nada al aire';pintar()}
+  function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
+    return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
+     <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');
+    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario'};
+    const lst=Object.values(nom).filter(Boolean);$('estado').classList.toggle('on',lst.length>0);
+    $('estTxt').innerHTML=lst.length?'AL AIRE: <b>'+lst.map(esc).join(' · ')+'</b>':'Nada al aire';
+    document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('sel',b.dataset.t===tab);b.classList.toggle('vivo',!!AIRE[b.dataset.t==='zl'?'z':b.dataset.t]&&(b.dataset.t!=='zl'||String(AIRE.z?.id).startsWith('libre')))});
+    $('guard').innerHTML=GU.filter(g=>g.t===tab).map((g,i)=>`<span class="chip" data-u="${GU.indexOf(g)}" title="Cargar">${esc(g.r)}<b data-x="${GU.indexOf(g)}" title="Borrar">✕</b></span>`).join('')}
+  // aplica un mensaje (propio o llegado de otro aparato)
+  function aplicar(m,carga){if(!m||!CLS[m.capa]||!(m.seq>(ULT[m.capa]||0)))return;ULT[m.capa]=m.seq;
+    if(carga&&m.capa==='z'&&m.d&&m.fin&&Date.now()>m.fin)return;
+    AIRE[m.capa]=m.d||null;capa(pesc,m.capa,m.d||null,!carga);pintar()}
+  async function enviar(c,d,fin){const m={capa:c,seq:Date.now()*1000+Math.floor(Math.random()*1000),d:d||null,fin:fin||0};aplicar(m);
+    const ok=await publicar(CANAL,m);if(!ok)toast('Sin conexión con el aire remoto: solo se ve en esta PC')}
+  function zocalo(z){clearTimeout(auto);const seg=+$('auto').value;const d=z?{...z}:null;if(d)delete d.card;
+    if(d)d.card={n:z.card?.n||''};
+    enviar('z',d,z&&seg?Date.now()+seg*1000:0);if(z&&seg)auto=setTimeout(()=>enviar('z',null),seg*1000)}
+  escuchar(CANAL,aplicar,ok=>{$('conex').className='conex '+(ok?'ok':'mal');$('conTxt').textContent=ok?'Conectado: celular y vMix sincronizados':'Sin conexión con el celular (se reintenta solo)'});
   const porId=id=>todos().find(z=>z.id===id);
-  document.addEventListener('click',ev=>{const g=ev.target.closest('[data-go]'),l=ev.target.closest('[data-lnk]');
-    if(g){const z=porId(g.dataset.go);enviar(alAire&&alAire.id===z.id?null:z)}
-    if(l){const z=porId(l.dataset.lnk);const j=btoa(unescape(encodeURIComponent(JSON.stringify({...z,card:undefined})))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
-      const url=location.href.split('#')[0]+'#aire?fondo=transparente&z='+j;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link de vMix copiado: '+z.card.n),()=>prompt('Copiá este link para vMix:',url))}});
-  document.getElementById('sacar').onclick=()=>enviar(null);
-  document.getElementById('abrirAire').onclick=()=>window.open(location.href.split('#')[0]+'#aire?fondo='+document.getElementById('fondo').value,'tt-aire','width=1280,height=720');
-  document.getElementById('cGo').onclick=()=>{const t=cTab.value.trim()||'TERCER TIEMPO',a=cA.value.trim(),b=cB.value.trim();if(!a){toast('Escribí al menos el título');return}
-    enviar({id:'custom-'+Date.now(),tab:t,izq:'',a:esc(a),b:esc(b),card:{k:'Personalizado',n:a,s:b}})};
-  const pintarEd=()=>{document.getElementById('edit').innerHTML=INT.map((p,i)=>`<div class="f3"><label>Nombre<input data-e="${i}" data-c="nombre" value="${esc(p.nombre)}"></label><label>Rol<input data-e="${i}" data-c="rol" value="${esc(p.rol)}"></label><label>Instagram<input data-e="${i}" data-c="ig" value="${esc(p.ig)}"></label></div>`).join('')};pintarEd();
-  document.getElementById('gEd').onclick=()=>{INT=INT.map((p,i)=>{const o={...p};document.querySelectorAll(`[data-e="${i}"]`).forEach(x=>o[x.dataset.c]=x.value.trim());return o});try{localStorage.setItem(EDI,JSON.stringify(INT))}catch(_){}pintar();toast('Integrantes guardados')};
-  document.getElementById('rEd').onclick=()=>{INT=D.integrantes;try{localStorage.removeItem(EDI)}catch(_){}pintarEd();pintar();toast('Datos originales restaurados')};
-  document.getElementById('salir').onclick=()=>{try{localStorage.removeItem(LLAVE)}catch(_){}location.reload()};
-  document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,select'))return;if(ev.key==='Escape'){enviar(null);return}
-    const i=TECLAS.indexOf(ev.key.toLowerCase());const t=todos();if(i>=0&&t[i]&&!ev.repeat){ev.preventDefault();enviar(alAire&&alAire.id===t[i].id?null:t[i])}});
+  document.addEventListener('click',ev=>{const g=ev.target.closest('[data-go]'),l=ev.target.closest('[data-lnk]'),q=ev.target.closest('[data-q]'),t=ev.target.closest('[data-t]'),gu=ev.target.closest('[data-g]'),x=ev.target.closest('[data-x]'),u=ev.target.closest('[data-u]');
+    if(g){const z=porId(g.dataset.go);zocalo(AIRE.z&&AIRE.z.id===z.id?null:z)}
+    if(l){const z=porId(l.dataset.lnk);const o={...z};delete o.card;const j=btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+      const url=location.href.split('#')[0]+'#aire?fondo=transparente&z='+j;(navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link fijo copiado: '+z.card.n),()=>prompt('Copiá este link para vMix:',url))}
+    if(q){q.dataset.q==='z'?zocalo(null):enviar(q.dataset.q,null)}
+    if(t){tab=t.dataset.t;['zl','cinta','cartel'].forEach(k=>$('f'+k).hidden=k!==tab);pintar()}
+    if(x){ev.stopPropagation();GU.splice(+x.dataset.x,1);try{localStorage.setItem(GUA,JSON.stringify(GU))}catch(_){}pintar();return}
+    if(u){const g2=GU[+u.dataset.u];if(g2.t==='zl'){zTab.value=g2.v[0];zA.value=g2.v[1];zB.value=g2.v[2]}if(g2.t==='cinta'){cLb.value=g2.v[0];cTx.value=g2.v[1]}if(g2.t==='cartel'){kTab.value=g2.v[0];kAu.value=g2.v[1];kTx.value=g2.v[2]}toast('Texto cargado: tocá AL AIRE')}
+    if(gu){const k=gu.dataset.g;const v=k==='zl'?[zTab.value,zA.value,zB.value]:k==='cinta'?[cLb.value,cTx.value]:[kTab.value,kAu.value,kTx.value];
+      const r=(k==='zl'?v[1]:k==='cinta'?v[1]:v[2]).trim();if(!r){toast('Primero escribí el texto');return}
+      GU.unshift({t:k,v,r:r.slice(0,40)});GU=GU.slice(0,30);try{localStorage.setItem(GUA,JSON.stringify(GU))}catch(_){}pintar();toast('Guardado en la lista')}
+  });
+  $('zGo').onclick=()=>{const a=zA.value.trim();if(!a){toast('Escribí al menos el título');return}
+    zocalo({id:'libre-'+Date.now(),tab:zTab.value.trim()||'TERCER TIEMPO',izq:'',a:esc(a),b:esc(zB.value.trim()),card:{n:a}})};
+  $('cGo').onclick=()=>{const t=cTx.value.trim().replace(/\s+/g,' ');if(!t){toast('Escribí el texto de la cinta');return}enviar('cinta',{lb:cLb.value.trim()||'TERCER TIEMPO',texto:t})};
+  $('kGo').onclick=()=>{const t=kTx.value.trim();if(!t){toast('Escribí el comentario');return}enviar('cartel',{tab:kTab.value.trim()||'DESDE EL CHAT',autor:kAu.value.trim(),texto:t})};
+  $('sacar').onclick=()=>{zocalo(null);enviar('cinta',null);enviar('cartel',null)};
+  $('abrirAire').onclick=()=>window.open(linkAire('verde'),'tt-aire','width=1280,height=720');
+  $('cpAire').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText($('lAire').value):Promise.reject()).then(()=>toast('Link de AIRE copiado'),()=>{$('lAire').select()})};
+  const pintarEd=()=>{$('edit').innerHTML=INT.map((p,i)=>`<div class="f3"><label>Nombre<input data-e="${i}" data-c="nombre" value="${esc(p.nombre)}"></label><label>Rol<input data-e="${i}" data-c="rol" value="${esc(p.rol)}"></label><label>Instagram<input data-e="${i}" data-c="ig" value="${esc(p.ig)}"></label></div>`).join('')};pintarEd();
+  $('gEd').onclick=()=>{INT=INT.map((p,i)=>{const o={...p};document.querySelectorAll(`[data-e="${i}"]`).forEach(x=>o[x.dataset.c]=x.value.trim());return o});try{localStorage.setItem(EDI,JSON.stringify(INT))}catch(_){}pintar();toast('Integrantes guardados')};
+  $('rEd').onclick=()=>{INT=D.integrantes;try{localStorage.removeItem(EDI)}catch(_){}pintarEd();pintar();toast('Datos originales restaurados')};
+  $('salir').onclick=()=>{try{localStorage.removeItem(LLAVE)}catch(_){}location.reload()};
+  document.addEventListener('keydown',ev=>{if(ev.target.matches('input,textarea,select'))return;if(ev.key==='Escape'){$('sacar').click();return}
+    const i=TECLAS.indexOf(ev.key.toLowerCase());const t=todos();if(i>=0&&t[i]&&!ev.repeat){ev.preventDefault();zocalo(AIRE.z&&AIRE.z.id===t[i].id?null:t[i])}});
   pintar();
-  try{const s=JSON.parse(localStorage.getItem(EST)||'null');if(s&&s.z){montar(pesc,s.z,false);alAire=todos().find(z=>z.id===s.z.id)||{...s.z,card:{n:s.z.id}};const e=document.getElementById('estado');e.classList.add('on');document.getElementById('estTxt').innerHTML='AL AIRE: <b>'+esc(alAire.card.n)+'</b>';pintar()}}catch(_){}
+  // código QR para abrir la consola en el celular
+  const s=document.createElement('script');s.src='js/qrcode.js';
+  s.onload=()=>{try{const q=qrcode(0,'M');q.addData(linkCel);q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0})}catch(_){}};document.head.appendChild(s);
 }
 (async()=>{let r=null;try{r=localStorage.getItem(LLAVE)}catch(_){}
   if(r){try{iniciar(await abrir(b64(r)));return}catch(_){try{localStorage.removeItem(LLAVE)}catch(__){}}}
