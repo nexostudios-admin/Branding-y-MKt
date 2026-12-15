@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude como equipo digital</title>
+<meta name="claude:search" content="Guía práctica en español para organizar el trabajo con Claude en siete áreas: desarrollo, diseño, marketing, contenido, finanzas, operaciones y legal, con 42 skills. Incluye un mapa filtrable, cinco pasos de uso, una plantilla que arma la petición lista para copiar, un ejemplo, reglas, checklist y una prueba de siete días con registro. Estilo de horario suizo: blanco, negro y rojo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5c5c5c,#a8a8a8);--rule:light-dark(#d9d9d9,#2c2c2c);--soft:light-dark(#f3f3f3,#181818);--red:#e4002b;--redink:light-dark(#c10024,#ff4d6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);max-width:16ch}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:20px}
+h3{font-size:19px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--redink)}
+.top{border-top:10px solid var(--red)}
+.kick{font-weight:600;color:var(--redink);margin-bottom:12px}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--mut);margin-top:16px;max-width:60ch}
+.nav{display:flex;gap:6px 18px;padding:12px max(5vw,16px);border-block:1px solid var(--rule);white-space:nowrap;background:var(--bg)}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+.nav a:hover{color:var(--redink)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+
+/* mapa */
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.filt button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer;border-radius:0}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));border-top:4px solid var(--ink)}
+.area{padding:18px 18px 22px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 12px;transition:opacity .2s}
+.area .n{font-stretch:112%;font-weight:800;font-size:64px;line-height:.85;color:var(--red)}
+.area h3{margin:4px 0 10px}
+.area ul{list-style:none;margin:0;padding:0;grid-column:2}
+.area li{padding:5px 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.35}
+.area li b{font-weight:700;display:block}
+.area li span{color:var(--mut)}
+.area.off{opacity:.18}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+
+/* reto */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px}
+.two h3{border-top:4px solid var(--ink);padding-top:10px;margin-bottom:8px}
+.promise{margin-top:32px;padding:22px;background:var(--red);color:#fff}
+.promise p{max-width:none;margin:0;font-size:17px}
+.promise b{display:block;font-stretch:112%;font-size:20px;margin-bottom:6px}
+
+/* pasos */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:clamp(56px,9vw,110px) minmax(0,1fr);gap:0 18px;padding:16px 0;border-top:1px solid var(--rule)}
+.steps li::before{content:counter(s);font-stretch:112%;font-weight:800;font-size:clamp(44px,7vw,84px);line-height:.85;color:var(--red)}
+.steps h3{margin-bottom:6px}
+.steps p{color:var(--mut);margin:0}
+
+/* plantilla */
+.soft{background:var(--soft)}
+.tpl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 40px;align-items:start}
+.f{display:grid;gap:14px}
+label{display:block;font-weight:700;font-size:15px;margin-bottom:4px}
+label small{font-weight:400;color:var(--mut);font-size:14px}
+input,textarea,select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--mut);background:var(--bg);color:var(--ink);border-radius:0;min-height:44px}
+textarea{resize:vertical;min-height:72px}
+.out{border-top:4px solid var(--ink);padding-top:12px}
+.out pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--rule);padding:16px;margin:10px 0 0;font:15px/1.5 Archivo,Arial,sans-serif;min-height:220px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:0;background:var(--red);color:#fff;cursor:pointer;border-radius:0}
+.btn.g{background:none;color:var(--ink);border:2px solid var(--ink)}
+.msg{font-size:14px;color:var(--mut)}
+
+/* ejemplo */
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px}
+.ex dl{margin:0}
+.ex dt{font-weight:700;border-top:4px solid var(--ink);padding-top:10px}
+.ex dd{margin:4px 0 22px;color:var(--mut)}
+blockquote{margin:0;border-left:6px solid var(--red);padding:4px 0 4px 18px;font-size:clamp(17px,1.7vw,20px);line-height:1.5}
+
+/* reglas + checklist */
+.rules{list-style:none;margin:0;padding:0}
+.rules li{padding:12px 0 12px 34px;border-top:1px solid var(--rule);position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:21px;width:20px;height:4px;background:var(--red)}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{border-top:1px solid var(--rule)}
+.chk label{display:flex;gap:12px;align-items:center;font-weight:500;font-size:16px;min-height:48px;margin:0;cursor:pointer}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--red);flex:none}
+.bar{height:10px;background:var(--rule);margin:14px 0 6px}
+.bar i{display:block;height:100%;background:var(--red);width:0;transition:width .25s}
+
+/* prueba */
+.big{font-stretch:112%;font-weight:800;font-size:clamp(64px,11vw,140px);line-height:.85;color:var(--red)}
+.trial{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 40px;align-items:start}
+@media(max-width:700px){.trial{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+th,td{text-align:left;padding:8px 8px 8px 0;border-top:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600}
+td input{min-height:40px;padding:6px 8px}
+
+.res a{display:block;padding:14px 0;border-top:1px solid var(--rule);font-weight:700;text-decoration:none;color:var(--ink)}
+.res a span{display:block;font-weight:400;color:var(--mut)}
+.res a:hover{color:var(--redink)}
+footer{font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band top">
+  <div class="in">
+    <div class="kick">Guía práctica · Equipos digitales</div>
+    <h1>Cómo convertir Claude en un equipo digital</h1>
+    <p class="lede">42 skills, 7 áreas y un primer flujo para probar con claridad y control. Para pasar de pedir respuestas sueltas a organizar tareas repetibles.</p>
+  </div>
+</header>
+
+<nav class="nav scroll" aria-label="Secciones">
+  <a href="#mapa">Mapa</a><a href="#reto">Reto y promesa</a><a href="#pasos">Cómo usarlo</a><a href="#plantilla">Plantilla</a><a href="#ejemplo">Ejemplo</a><a href="#reglas">Reglas</a><a href="#checklist">Checklist</a><a href="#prueba">Prueba de 7 días</a><a href="#recursos">Recursos</a>
+</nav>
+
+<section class="band" id="mapa">
+  <div class="in">
+    <h2>Siete áreas, seis skills cada una</h2>
+    <p>Usá los nombres como categorías de trabajo. Antes de depender de una, verificá qué está instalado, qué requiere configuración y qué pertenece a terceros.</p>
+    <div class="filt" id="filt" role="group" aria-label="Filtrar por área"></div>
+    <div class="map" id="map"></div>
+    <p class="note">El nombre de una skill no confirma que esté instalada.</p>
+  </div>
+</section>
+
+<section class="band soft" id="reto">
+  <div class="in">
+    <h2>El reto no es tener más herramientas</h2>
+    <div class="two">
+      <div><h3>Para quién</h3><p>Personas creadoras, profesionales y equipos pequeños que ya usan Claude, pero necesitan separar mejor sus tareas y elegir el tipo de ayuda adecuado para cada problema.</p></div>
+      <div><h3>Reto</h3><p>Convertir una conversación general en un flujo concreto: definir el objetivo, elegir una skill, aportar el contexto correcto y comprobar el resultado.</p></div>
+      <div><h3>Impacto</h3><p>Cuando cada tarea tiene un punto de partida y una revisión, reducís la fricción de explicar lo mismo, encontrás antes los errores y podés repetir lo que sí funciona.</p></div>
+      <div><h3>Mecanismo</h3><p>Una <b>skill</b> empaqueta instrucciones y pasos para un trabajo específico. <b>MCP</b> conecta una aplicación de IA con fuentes de datos, herramientas o flujos externos. Juntos convierten una petición amplia en un proceso más legible, siempre que revises permisos, entradas y salidas.</p></div>
+    </div>
+    <div class="promise">
+      <p><b>Promesa realista</b>Este mapa no garantiza automatizaciones, calidad ni resultados de negocio. Sí te da una forma ordenada de decidir qué área probar, qué contexto entregar y qué señal observar antes de ampliar el sistema.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pasos">
+  <div class="in">
+    <h2>Primero el resultado, después la herramienta</h2>
+    <ol class="steps">
+      <li><div><h3>Elegí un resultado, no una herramienta</h3><p>Escribí qué debe quedar resuelto al final. Ejemplo: «Quiero una lista de cinco errores de mi página y una prioridad de corrección».</p></div></li>
+      <li><div><h3>Escogé un área y limitá el alcance</h3><p>Relacioná la tarea con una sola área. Si mezclás marketing, diseño y desarrollo en el primer intento, será difícil saber qué parte produjo el resultado.</p></div></li>
+      <li><div><h3>Entregá contexto verificable</h3><p>Archivos, enlaces, datos, audiencia, restricciones y formato de salida. Si falta contexto, pedí primero una lista de supuestos en vez de aceptar una respuesta genérica.</p></div></li>
+      <li><div><h3>Definí la revisión</h3><p>Cómo se comprobará el trabajo: una prueba en navegador, una comparación con una fuente, una fórmula revisada, una lectura humana o una lista de criterios.</p></div></li>
+      <li><div><h3>Guardá lo que se repite</h3><p>Cuando el flujo funcione varias veces, convertilo en una skill o una instrucción reutilizable. No empaquetes una mala práctica solo porque ahorra tiempo.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band soft" id="plantilla">
+  <div class="in">
+    <h2>Plantilla de trabajo: completala y copiá la petición</h2>
+    <div class="tpl">
+      <form class="f" id="form" autocomplete="off">
+        <div><label for="t-obj">Objetivo <small>qué debe cambiar o quedar listo</small></label><textarea id="t-obj"></textarea></div>
+        <div><label for="t-ent">Entrada <small>archivos, datos, enlaces y contexto</small></label><textarea id="t-ent"></textarea></div>
+        <div><label for="t-area">Área</label><select id="t-area"></select></div>
+        <div><label for="t-skill">Skill <small>cuál y por qué encaja</small></label><select id="t-skill"></select></div>
+        <div><label for="t-por">Por qué esa skill</label><input id="t-por" type="text"></div>
+        <div><label for="t-res">Restricciones <small>tiempo, tono, formato, permisos o fuentes</small></label><textarea id="t-res"></textarea></div>
+        <div><label for="t-ver">Verificación <small>prueba concreta que debe pasar</small></label><textarea id="t-ver"></textarea></div>
+        <div><label for="t-sig">Siguiente acción <small>qué harás si pasa la revisión</small></label><input id="t-sig" type="text"></div>
+      </form>
+      <div class="out">
+        <div class="row"><button class="btn" id="copy" type="button">Copiar petición</button><button class="btn g" id="ej" type="button">Cargar el ejemplo</button><button class="btn g" id="clr" type="button">Vaciar</button><span class="msg" id="msg" aria-live="polite"></span></div>
+        <pre id="pre"></pre>
+        <p class="note">Lo que escribas queda guardado solo en este navegador.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ejemplo">
+  <div class="in">
+    <h2>Ejemplo: una página de lanzamiento</h2>
+    <div class="ex">
+      <dl>
+        <dt>Objetivo</dt><dd>Preparar una página de lanzamiento para una nueva oferta.</dd>
+        <dt>Área</dt><dd>Marketing, con apoyo de diseño.</dd>
+        <dt>Verificación</dt><dd>Comprobar que cada recomendación apunta a un elemento visible y probar una sola modificación antes de cambiar toda la página.</dd>
+      </dl>
+      <div>
+        <blockquote>«Analiza esta página, señala las tres fricciones más importantes para convertir y propón una variante de titular, subtítulo y llamada a la acción. Separa hechos observables de hipótesis. No inventes datos de conversión. Devuelve una tabla con problema, evidencia, cambio y prueba sugerida».</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="reglas">
+  <div class="in two">
+    <div>
+      <h2>Reglas y errores frecuentes</h2>
+      <ul class="rules">
+        <li>No confundas el nombre de una skill con una instalación confirmada.</li>
+        <li>No conectes datos privados o herramientas externas sin revisar permisos y alcance.</li>
+        <li>No aceptes una promesa de precisión sin una fuente o una prueba.</li>
+        <li>No pidas una automatización completa cuando todavía no validaste el flujo manual.</li>
+        <li>No mezcles cinco objetivos en una sola petición.</li>
+        <li>No guardes instrucciones contradictorias en varios archivos.</li>
+      </ul>
+    </div>
+    <div id="checklist">
+      <h2>Checklist antes de pedir</h2>
+      <ul class="chk" id="chk"></ul>
+      <div class="bar"><i id="barI"></i></div>
+      <div class="row"><span class="msg" id="chkN"></span><button class="btn g" id="chkR" type="button">Desmarcar todo</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="prueba">
+  <div class="in trial">
+    <div class="big">7 días</div>
+    <div>
+      <h2>Una tarea, tres intentos, misma plantilla</h2>
+      <p>Durante siete días, elegí una sola tarea repetitiva y probala tres veces con la misma plantilla. Registrá tiempo invertido, correcciones necesarias, claridad del resultado y la señal que te importe: guardados, respuestas, errores evitados o tiempo ahorrado.</p>
+      <p><b>Continuá solo si la prueba mejora la claridad o reduce una fricción concreta</b> frente a tu proceso actual. Si no mejora, cambiá el alcance o la entrada antes de añadir más skills.</p>
+      <label for="p-tarea" style="margin-top:18px">Tarea elegida</label><input id="p-tarea" type="text">
+      <div class="scroll">
+        <table class="stack" id="log">
+          <thead><tr><th>Intento</th><th>Fecha</th><th>Minutos</th><th>Correcciones</th><th>Claridad (1–5)</th><th>Señal</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="recursos">
+  <div class="in">
+    <h2>Recursos oficiales</h2>
+    <div class="res two">
+      <a href="https://code.claude.com/docs/en/overview">Claude Code<span>Visión general y superficies disponibles.</span></a>
+      <a href="https://code.claude.com/docs/en/skills">Extender Claude Code con skills<span>Estructura, activación y ubicación.</span></a>
+      <a href="https://modelcontextprotocol.io">Model Context Protocol<span>Estándar para conectar aplicaciones de IA con datos, herramientas y flujos.</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="in">Guía práctica · Equipos digitales. Los nombres de skills son categorías de referencia: confirmá su disponibilidad antes de usarlas.</div></footer>
+
+<script>
+{
+const A=[
+ ["Desarrollo",[["Superpowers","planificación y TDD"],["Context7","documentación actual y con versión exacta"],["MCP Builder","conexión de Claude con herramientas"],["Skill Creator","creación de skills propias"],["Webapp Testing","pruebas de una app desde el navegador"],["Claude-Mem","memoria entre sesiones"]]],
+ ["Diseño",[["frontend-design","interfaces en React y Tailwind con personalidad"],["web-artifacts","artefactos HTML con shadcn"],["canvas-design","piezas visuales exportables a PNG o PDF"],["algorithmic-art","arte generativo con p5.js"],["ui-ux-pro-max","sistema de diseño y criterio UX/UI"],["slack-gif","GIFs animados listos para Slack"]]],
+ ["Marketing",[["seo-audit","diagnóstico de SEO on-page"],["programmatic-seo","páginas a escala desde datos"],["ai-seo","posicionamiento en respuestas de IA"],["cro","mejora de conversión de una página"],["ad-creative","variaciones de anuncios"],["mktg-psychology","disparadores de comportamiento"]]],
+ ["Social y contenido",[["social","publicaciones adaptadas a cada plataforma"],["copywriting","reescritura de textos de página"],["content-strategy","mapa de temas y prioridades"],["video","guiones y producción de video"],["pillar-content","contenido central y piezas satélite"],["email-sequences","secuencias de email para el ciclo completo"]]],
+ ["Finanzas",[["dcf-model","valoración por flujo de caja descontado"],["3-statements","modelo de tres estados financieros"],["lbo-model","matemáticas de una compra apalancada"],["comps-analysis","análisis de comparables"],["pricing","paquetes y monetización"],["pitch-deck","presentación para inversores"]]],
+ ["Operaciones",[["sop-builder","procedimientos operativos claros"],["incident-postmortem","revisión de incidentes sin culpas"],["business-case","ROI y casos de negocio"],["launch-runbook","salida en vivo y conversión"],["internal-comms","informes de estado y preguntas frecuentes"],["xlsx","Excel con fórmulas en vivo"]]],
+ ["Legal",[["contract-review","revisión cláusula por cláusula"],["nda-triage","clasificación de NDAs"],["legal-risk","detección de exposición legal"],["compliance","comprobaciones normativas"],["docx","trabajo con archivos de Word"],["sql-queries","consultas de datos con SQL"]]]
+];
+const CK=["El objetivo cabe en una frase.","La tarea pertenece a un área principal.","Entregué el contexto que la skill necesita.","Separé hechos, supuestos y decisiones.","Definí una prueba de salida.","Revisé permisos, fuentes y datos sensibles.","Sé cuál será el siguiente paso si el resultado funciona."];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const KEY="guia-equipo-digital";
+let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* mapa */
+$("map").innerHTML=A.map(([n,l],i)=>`<div class="area" data-i="${i}"><div class="n">${i+1}</div><div><h3>${n}</h3></div><ul>${l.map(([k,d])=>`<li><b>${k}</b><span>${d}</span></li>`).join("")}</ul></div>`).join("");
+$("filt").innerHTML=`<button type="button" data-i="-1" aria-pressed="true">Todas</button>`+A.map(([n],i)=>`<button type="button" data-i="${i}" aria-pressed="false">${n}</button>`).join("");
+$("filt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i;
+ for(const x of $("filt").children)x.setAttribute("aria-pressed",x===b);
+ for(const a of document.querySelectorAll(".area"))a.classList.toggle("off",i>=0&&+a.dataset.i!==i);});
+
+/* plantilla */
+const F=["obj","ent","area","skill","por","res","ver","sig"];
+S.t=S.t||{};
+$("t-area").innerHTML=`<option value="">Elegí un área</option>`+A.map(([n],i)=>`<option value="${i}">${n}</option>`).join("");
+const fillSkills=()=>{const i=$("t-area").value;$("t-skill").innerHTML=`<option value="">Elegí una skill</option>`+(i===""?"":A[i][1].map(([k,d])=>`<option value="${esc(k)}">${esc(k)} — ${esc(d)}</option>`).join(""))+`<option value="Otra">Otra / sin skill</option>`;};
+const load=()=>{$("t-area").value=S.t.area??"";fillSkills();for(const k of F)if(k!=="area")$("t-"+k).value=S.t[k]??"";render();};
+const render=()=>{const t=S.t,v=k=>(t[k]||"").trim()||"—";const ar=t.area!==undefined&&t.area!==""?A[t.area][0]:"—";
+ $("pre").textContent=`Objetivo: ${v("obj")}\nEntrada: ${v("ent")}\nÁrea: ${ar}\nSkill: ${v("skill")}${t.por?` (porque ${t.por.trim()})`:""}\nRestricciones: ${v("res")}\nVerificación: ${v("ver")}\nSiguiente acción: ${v("sig")}\n\nSi falta contexto, primero devolveme una lista de supuestos. Separá hechos observables de hipótesis y no inventes datos.`;};
+$("form").addEventListener("input",e=>{const k=e.target.id.slice(2);S.t[k]=e.target.value;if(k==="area"){fillSkills();S.t.skill="";}render();save();});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("pre").textContent);$("msg").textContent="Copiada."}catch(e){$("msg").textContent="No se pudo copiar: seleccioná el texto."}});
+$("ej").addEventListener("click",()=>{S.t={obj:"Preparar una página de lanzamiento para una nueva oferta.",ent:"Enlace a la página actual, público objetivo y la oferta en dos líneas.",area:"2",skill:"cro",por:"busca fricciones que frenan la conversión",res:"Señalar solo las tres fricciones más importantes. No inventar datos de conversión. Devolver una tabla con problema, evidencia, cambio y prueba sugerida.",ver:"Cada recomendación apunta a un elemento visible; se prueba una sola modificación antes de cambiar toda la página.",sig:"Lanzar la variante de titular y medir durante una semana."};load();save();$("msg").textContent="";});
+$("clr").addEventListener("click",()=>{S.t={};load();save();$("msg").textContent="";});
+load();
+
+/* checklist */
+S.c=S.c||[];
+const drawC=()=>{const n=S.c.filter(Boolean).length;$("barI").style.width=n/CK.length*100+"%";$("chkN").textContent=`${n} de ${CK.length}`;};
+$("chk").innerHTML=CK.map((c,i)=>`<li><label for="c${i}"><input type="checkbox" id="c${i}" ${S.c[i]?"checked":""}>${c}</label></li>`).join("");
+$("chk").addEventListener("change",e=>{S.c[+e.target.id.slice(1)]=e.target.checked;drawC();save();});
+$("chkR").addEventListener("click",()=>{S.c=[];for(const x of $("chk").querySelectorAll("input"))x.checked=false;drawC();save();});
+drawC();
+
+/* prueba */
+S.p=S.p||{tarea:"",r:[{},{},{}]};
+const cols=[["f","date"],["m","number"],["c","number"],["q","number"],["s","text"]];
+$("log").tBodies[0].innerHTML=[0,1,2].map(r=>`<tr><td><b>${r+1}</b></td>${cols.map(([k,t])=>`<td><input id="p${r}${k}" type="${t}" ${t==="number"?'inputmode="numeric" min="0"'+(k==="q"?' max="5"':""):""} aria-label="Intento ${r+1}"></td>`).join("")}</tr>`).join("");
+$("p-tarea").value=S.p.tarea;
+for(let r=0;r<3;r++)for(const [k] of cols)$(`p${r}${k}`).value=S.p.r[r][k]??"";
+$("prueba").addEventListener("input",e=>{const id=e.target.id;if(id==="p-tarea")S.p.tarea=e.target.value;else if(/^p\d/.test(id))S.p.r[+id[1]][id.slice(2)]=e.target.value;save();});
+}
+</script>
+</body>
+</html>
