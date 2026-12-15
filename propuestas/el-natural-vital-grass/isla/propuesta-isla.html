@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La Isla del Natural · Propuesta</title>
+<style>
+/* VOICE  propuesta de unidad de negocio, para leer en el celular (formato 1080×1920, como las devoluciones anteriores)
+   IDEA   bitácora de la isla: hojas de cuaderno de campo con las fotos del lugar y la marca El Natural
+   PICTURE fotos reales de la ficha + mockup del perfil @laisladelnatural + recorrido de la mentoría
+   COLOUR bosque, marfil, brote y arena de la paleta aprobada
+   TYPE   Cormorant Garamond (títulos), Montserrat (texto), Allura (firma "La Isla")
+   LAYOUT una idea por hoja, foto arriba y contenido abajo */
+@font-face{font-family:Cormorant;font-weight:500;src:url(../manual/fonts/cormorant-garamond-latin-500-normal.woff2)}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(../manual/fonts/cormorant-garamond-latin-500-italic.woff2)}
+@font-face{font-family:Cormorant;font-weight:600;src:url(../manual/fonts/cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:Cormorant;font-weight:700;src:url(../manual/fonts/cormorant-garamond-latin-700-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:400;src:url(../manual/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:500;src:url(../manual/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:600;src:url(../manual/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(../manual/fonts/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Allura;src:url(../manual/fonts/allura-latin-400-normal.woff2)}
+@page{size:1080px 1920px;margin:0}
+:root{--bosque:#123F2B;--hoja:#397D3A;--brote:#88C34A;--arena:#EBD091;--tierra:#6C4A28;--marfil:#F4EFDF;--crudo:#FBF8F0;--tx:#1d2a22;--tx2:#4a5a4f}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--marfil);font-family:Montserrat,sans-serif;color:var(--tx)}
+.h{width:1080px;height:1920px;position:relative;overflow:hidden;break-after:page;background:var(--marfil)}
+.h:last-child{break-after:auto}
+.osc{background:var(--bosque);color:var(--marfil)}
+.pad{padding:0 80px}
+.foto{position:relative;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+h1,h2{font-family:Cormorant,serif;font-weight:600;letter-spacing:-.01em;line-height:1.02;margin:0}
+h2{font-size:84px;margin-bottom:26px}
+h3{font-family:Cormorant,serif;font-weight:700;font-size:44px;line-height:1.1;margin:0 0 8px}
+p{font-size:29px;line-height:1.5;margin:0 0 22px}
+.lead{font-size:33px;line-height:1.45;color:var(--tx2)}
+.osc .lead{color:#d9e3d6}
+.n{font-family:Cormorant,serif;font-weight:700;color:var(--hoja)}
+.cap{font-family:Montserrat;font-weight:600;font-size:22px;color:var(--hoja);margin-bottom:14px}
+.osc .cap{color:var(--brote)}
+.script{font-family:Allura,cursive;font-weight:400}
+.pie{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:20px;color:#7b867d;border-top:1.5px solid rgba(18,63,43,.18);padding-top:18px}
+.osc .pie{color:#a9bba9;border-color:rgba(244,239,223,.22)}
+.pie img{height:40px}
+.nota{font-size:21px;line-height:1.45;color:#6f7a71}
+.osc .nota{color:#a9bba9}
+/* tarjetas */
+.lista{display:grid;gap:22px}
+.it{display:grid;grid-template-columns:86px 1fr;gap:26px;align-items:start;padding:26px 0;border-top:1.5px solid rgba(18,63,43,.16)}
+.osc .it{border-color:rgba(244,239,223,.18)}
+.it .k{font-family:Cormorant,serif;font-weight:700;font-size:64px;line-height:.9;color:var(--hoja)}
+.osc .it .k{color:var(--brote)}
+.it p{margin:0;font-size:27px}
+.cita{font-family:Cormorant,serif;font-style:italic;font-weight:500;font-size:40px;line-height:1.2;margin:0 0 10px}
+.quien{font-size:22px;font-weight:600;color:var(--brote);margin-bottom:28px}
+.dato{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.dato div{padding:22px 0;border-top:1.5px solid rgba(18,63,43,.16)}
+.dato b{display:block;font-family:Cormorant,serif;font-size:56px;font-weight:700;line-height:1;color:var(--bosque)}
+.dato span{font-size:24px;color:var(--tx2)}
+.tag{display:inline-block;background:var(--arena);color:var(--bosque);font-weight:600;font-size:21px;padding:8px 16px;border-radius:40px;margin:0 8px 10px 0}
+.osc .tag{background:rgba(235,208,145,.16);color:var(--arena)}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="h osc">
+  <div class="foto" style="position:absolute;inset:0"><img src="img/muelle-deck.jpg" style="object-position:50% 60%"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,63,43,.15) 0%,rgba(18,63,43,0) 30%,rgba(18,63,43,.75) 58%,#123F2B 76%)"></div>
+  <div style="position:absolute;left:80px;top:80px;display:flex;align-items:center;gap:22px">
+    <img src="img/el-natural-horizontal-crema.png" style="height:84px">
+  </div>
+  <div class="pad" style="position:absolute;left:0;right:0;top:1030px">
+    <div class="cap" style="font-size:26px">Propuesta · Nueva unidad de negocio</div>
+    <div style="display:flex;align-items:flex-end;gap:30px;margin-bottom:34px">
+      <img src="img/isotipo-crema.png" style="height:200px">
+      <div>
+        <div class="script" style="font-size:190px;line-height:.8;color:var(--arena)">La Isla</div>
+        <div style="font-family:Cormorant;font-weight:600;font-size:58px;letter-spacing:.2em;margin-top:14px">DEL NATURAL</div>
+      </div>
+    </div>
+    <p class="lead" style="max-width:880px">Una cuenta nueva de Instagram, eventos, el programa <b style="color:var(--marfil)">Stream desde la Isla</b> y el lanzamiento de las mentorías de cultivo. Todo desde una isla del Delta de Tigre.</p>
+  </div>
+  <div class="pie"><span>Nexo Social Media para El Natural · Diciembre 2026</span><img src="img/nexo-logo-sin-fondo-oscuro.png"></div>
+</section>
+
+<!-- 2 · LA IDEA -->
+<section class="h">
+  <div class="pad" style="padding-top:120px">
+    <div class="cap">De dónde sale</div>
+    <h2 style="font-size:76px">Una idea que salió del grupo, ordenada para avanzar</h2>
+    <p class="lead">En el grupo de El Natural surgió una cuenta nueva con todo el proceso de la isla. Ese mismo día se sumó el plan de las mentorías. Esta propuesta junta las dos ideas en un solo proyecto.</p>
+  </div>
+  <div class="pad" style="margin-top:30px;background:var(--bosque);color:var(--marfil);padding-top:56px;padding-bottom:30px">
+    <div class="cita">“Hacemos un IG que se llame @laisladelnatural y ponemos todo el proceso: la llegada, el desarrollo… y después lo usamos para eventos.”</div>
+    <div class="quien">El Natural</div>
+    <div class="cita">“Otra unidad de negocio paralela. Prima hermana de la otra cuenta. Retroalimentada. La Isla sería eventos y stream.”</div>
+    <div class="quien">El Natural</div>
+    <div class="cita">“La Isla del Natural me gusta hasta para nombre de mi programa: Stream desde la Isla.”</div>
+    <div class="quien">El Natural</div>
+    <div class="cita">“¡De una! ¿Cuándo lanzamos mentorías a la venta?”</div>
+    <div class="quien" style="margin-bottom:24px">Flor · Vital Grass El Natural</div>
+  </div>
+  <div class="pad" style="margin-top:40px">
+    <div class="lista">
+      <div class="it" style="border-top:0;padding-top:0"><div class="k">1</div><p><b>@laisladelnatural:</b> la bitácora de la isla, desde la llegada.</p></div>
+      <div class="it"><div class="k">2</div><p><b>Stream desde la Isla:</b> el programa propio, en vivo.</p></div>
+      <div class="it"><div class="k">3</div><p><b>Mentorías:</b> un video gratis, el kit y las máquinas en Liberty, y seguimiento 1 a 1.</p></div>
+    </div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>02</span></div>
+</section>
+
+<!-- 3 · LA ISLA -->
+<section class="h">
+  <div style="display:grid;grid-template-columns:2fr 1fr;grid-template-rows:520px 300px;gap:10px;height:830px">
+    <div class="foto" style="grid-row:span 2"><img src="img/atardecer.jpg" style="object-position:50% 55%"></div>
+    <div class="foto"><img src="img/casa.jpg"></div>
+    <div class="foto"><img src="img/rio-muelle.jpg"></div>
+  </div>
+  <div class="pad" style="padding-top:64px">
+    <div class="cap">El lugar</div>
+    <h2 style="font-size:76px">Río Urión, primera sección del Delta</h2>
+    <p class="lead" style="margin-bottom:34px">Una isla privada a 20 minutos en lancha del Puerto de Tigre. Ya tiene casas, muelles y bosque: se puede grabar desde el primer día.</p>
+    <div class="dato">
+      <div><b>4,5 ha</b><span>100 m de frente × 416 m de fondo</span></div>
+      <div><b>20 min</b><span>en lancha desde el Puerto de Tigre</span></div>
+      <div><b>2 casas</b><span>principal de 4 habitaciones y casa de huéspedes</span></div>
+      <div><b>3 muelles</b><span>y dársena propia</span></div>
+    </div>
+    <p style="font-size:25px;margin-top:22px;color:var(--tx2)">Tiene bosque de bambú, árboles frutales, living con chimenea, tablestacado de granito y electricidad. Se llega solo por agua.</p>
+    <p class="nota" style="margin-top:8px">Fuente: ficha publicada de la propiedad. Las fotos son de esa publicación y sirven solo para esta propuesta: antes de publicar hay que reemplazarlas por fotos propias.</p>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>03</span></div>
+</section>
+
+<!-- 4 · ARQUITECTURA -->
+<section class="h osc">
+  <div class="pad" style="padding-top:120px">
+    <div class="cap">Cómo se ordenan las marcas</div>
+    <h2>Tres marcas que se alimentan entre sí</h2>
+    <p class="lead">El Natural es la casa madre. Vital Grass es el producto. La Isla del Natural es el lugar de las experiencias. Cada una tiene su tarea y deriva público a las otras dos.</p>
+  </div>
+  <svg width="1080" height="760" viewBox="0 0 1080 760" style="display:block;margin-top:20px">
+    <defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#88C34A"/></marker></defs>
+    <rect x="290" y="20" width="500" height="150" rx="75" fill="#F4EFDF"/>
+    <text x="540" y="88" text-anchor="middle" font-family="Cormorant" font-weight="700" font-size="52" fill="#123F2B">El Natural</text>
+    <text x="540" y="132" text-anchor="middle" font-family="Montserrat" font-weight="500" font-size="24" fill="#397D3A">casa madre · tienda en Nordelta</text>
+    <path d="M430 175 L250 340" stroke="#88C34A" stroke-width="4" fill="none" marker-end="url(#fl)"/>
+    <path d="M650 175 L830 340" stroke="#88C34A" stroke-width="4" fill="none" marker-end="url(#fl)"/>
+    <rect x="60" y="350" width="420" height="190" rx="24" fill="none" stroke="#88C34A" stroke-width="3"/>
+    <text x="270" y="420" text-anchor="middle" font-family="Allura" font-size="76" fill="#EBD091">Vital Grass</text>
+    <text x="270" y="470" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="24" fill="#F4EFDF">@elnaturalvitalgrass</text>
+    <text x="270" y="508" text-anchor="middle" font-family="Montserrat" font-size="22" fill="#a9bba9">producto, pedidos, día a día</text>
+    <rect x="600" y="350" width="420" height="190" rx="24" fill="#EBD091"/>
+    <text x="810" y="420" text-anchor="middle" font-family="Allura" font-size="76" fill="#123F2B">La Isla</text>
+    <text x="810" y="470" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="24" fill="#123F2B">@laisladelnatural</text>
+    <text x="810" y="508" text-anchor="middle" font-family="Montserrat" font-size="22" fill="#397D3A">proceso, eventos, stream, mentorías</text>
+    <path d="M490 425 C 540 395, 560 395, 590 425" stroke="#88C34A" stroke-width="4" fill="none" marker-end="url(#fl)"/>
+    <path d="M590 470 C 560 500, 540 500, 490 470" stroke="#88C34A" stroke-width="4" fill="none" marker-end="url(#fl)"/>
+    <text x="270" y="600" text-anchor="middle" font-family="Montserrat" font-size="23" fill="#d9e3d6">lleva a quien compra</text>
+    <text x="270" y="632" text-anchor="middle" font-family="Montserrat" font-size="23" fill="#d9e3d6">a vivir la experiencia</text>
+    <text x="810" y="600" text-anchor="middle" font-family="Montserrat" font-size="23" fill="#d9e3d6">lleva a quien se entusiasma</text>
+    <text x="810" y="632" text-anchor="middle" font-family="Montserrat" font-size="23" fill="#d9e3d6">a comprar el jugo y el kit</text>
+  </svg>
+  <div class="pad" style="margin-top:10px">
+    <div class="cap">Cómo se cruzan las cuentas</div>
+    <div class="lista" style="gap:0">
+      <div class="it"><div class="k">·</div><p>Publicaciones en colaboración (Collab de Instagram): el mismo posteo aparece en las dos cuentas.</p></div>
+      <div class="it"><div class="k">·</div><p>Cada bio menciona a la otra cuenta. Además, cada una tiene un destacado fijo que lleva a la otra.</p></div>
+      <div class="it"><div class="k">·</div><p>Los cortes del stream se publican en las dos cuentas, cada uno con su llamado a la acción.</p></div>
+    </div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>04</span></div>
+</section>
+
+<!-- 5 · PERFIL -->
+<section class="h">
+  <div class="pad" style="padding-top:110px">
+    <div class="cap">Identidad y perfil</div>
+    <h2 style="font-size:76px">Familia de El Natural, con voz propia</h2>
+    <p class="lead" style="font-size:30px">Mantiene la tipografía, la paleta y el isotipo de El Natural. Suma la palabra “Isla” en la letra manuscrita de Vital Grass: se reconoce como parte de la misma casa.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:560px 1fr;gap:44px;padding:10px 80px 0">
+    <!-- teléfono -->
+    <div style="width:560px;height:1080px;border-radius:64px;background:#0d0f0e;padding:18px;box-shadow:0 30px 60px rgba(18,63,43,.25)">
+      <div style="width:100%;height:100%;border-radius:48px;background:#fff;overflow:hidden;position:relative;font-family:Montserrat;color:#111">
+        <div style="display:flex;justify-content:space-between;padding:20px 34px 6px;font-size:19px;font-weight:600"><span>9:41</span><span>●●● ▮</span></div>
+        <div style="text-align:center;font-weight:700;font-size:22px;padding:8px 0 14px">laisladelnatural</div>
+        <div style="display:flex;align-items:center;gap:24px;padding:0 26px">
+          <div style="width:128px;height:128px;border-radius:50%;background:var(--bosque);display:grid;place-items:center;flex:none;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--brote)">
+            <div style="text-align:center;line-height:.8"><img src="img/isotipo-crema.png" style="height:56px;display:block;margin:0 auto 2px"><span class="script" style="font-size:40px;color:var(--arena)">La Isla</span></div>
+          </div>
+          <div style="flex:1;display:flex;justify-content:space-around;text-align:center;font-size:17px;color:#444"><div><b style="display:block;font-size:22px;color:#111">0</b>posts</div><div><b style="display:block;font-size:22px;color:#111">—</b>seguidores</div><div><b style="display:block;font-size:22px;color:#111">—</b>seguidos</div></div>
+        </div>
+        <div style="padding:16px 26px 0;font-size:18px;line-height:1.42">
+          <b>La Isla del Natural</b><br>
+          Delta de Tigre · Río Urión<br>
+          La isla de El Natural: proceso, encuentros y Stream desde la Isla.<br>
+          Mentorías de cultivo, enero 2027.<br>
+          <span style="color:#00376b">@elnaturalvitalgrass</span>
+        </div>
+        <div style="display:flex;gap:8px;padding:14px 26px"><div style="flex:1;background:#efefef;border-radius:10px;text-align:center;padding:10px;font-size:17px;font-weight:600">Seguir</div><div style="flex:1;background:#efefef;border-radius:10px;text-align:center;padding:10px;font-size:17px;font-weight:600">Mensaje</div></div>
+        <div style="display:flex;gap:16px;padding:4px 20px 14px;overflow:hidden">
+          <div style="text-align:center;font-size:14px"><div style="width:78px;height:78px;border-radius:50%;overflow:hidden;border:2px solid #ddd;padding:3px"><img src="img/atardecer.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></div>Llegada</div>
+          <div style="text-align:center;font-size:14px"><div style="width:78px;height:78px;border-radius:50%;overflow:hidden;border:2px solid #ddd;padding:3px"><img src="img/casa-jardin.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></div>La isla</div>
+          <div style="text-align:center;font-size:14px"><div style="width:78px;height:78px;border-radius:50%;border:2px solid #ddd;padding:3px"><div style="width:100%;height:100%;border-radius:50%;background:var(--bosque);display:grid;place-items:center;color:var(--arena);font-weight:700;font-size:15px">LIVE</div></div>Stream</div>
+          <div style="text-align:center;font-size:14px"><div style="width:78px;height:78px;border-radius:50%;overflow:hidden;border:2px solid #ddd;padding:3px"><img src="img/mesa-rio.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:50%"></div>Encuentros</div>
+          <div style="text-align:center;font-size:14px"><div style="width:78px;height:78px;border-radius:50%;border:2px solid #ddd;padding:3px"><div style="width:100%;height:100%;border-radius:50%;background:var(--arena);display:grid;place-items:center"><img src="img/isotipo.png" style="height:44px"></div></div>Mentorías</div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px">
+          <div style="aspect-ratio:4/5;position:relative;background:var(--bosque);color:var(--marfil);display:grid;place-items:center;text-align:center;padding:10px"><div><div class="script" style="font-size:44px;color:var(--arena);line-height:.9">La llegada</div><div style="font-size:13px;margin-top:6px">Capítulo 1</div></div></div>
+          <div style="aspect-ratio:4/5"><img src="img/rio-muelle.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+          <div style="aspect-ratio:4/5"><img src="img/casa.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+          <div style="aspect-ratio:4/5"><img src="img/fogon.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+          <div style="aspect-ratio:4/5;background:var(--arena);color:var(--bosque);display:grid;place-items:center;text-align:center;padding:10px"><div><div style="font-family:Cormorant;font-weight:700;font-size:30px;line-height:1">Stream desde la Isla</div><div style="font-size:13px;margin-top:8px">Episodio 1 · en vivo</div></div></div>
+          <div style="aspect-ratio:4/5"><img src="img/bosque-luz.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+        </div>
+      </div>
+    </div>
+    <!-- notas -->
+    <div style="padding-top:10px">
+      <div style="background:var(--bosque);border-radius:28px;padding:40px 30px;text-align:center;margin-bottom:34px">
+        <img src="img/isotipo-crema.png" style="height:120px">
+        <div class="script" style="font-size:120px;line-height:.85;color:var(--arena);margin-top:6px">La Isla</div>
+        <div style="font-family:Cormorant;font-weight:600;font-size:34px;letter-spacing:.2em;color:var(--marfil);margin-top:8px">DEL NATURAL</div>
+      </div>
+      <h3>Logotipo propuesto</h3>
+      <p style="font-size:24px">Isotipo de El Natural, “La Isla” en Allura y “DEL NATURAL” en Cormorant. No se crean colores ni tipografías nuevas.</p>
+      <h3 style="margin-top:26px">Bio y destacados</h3>
+      <p style="font-size:24px">Los destacados son Llegada, La isla, Stream, Encuentros y Mentorías. La bio siempre lleva a @elnaturalvitalgrass.</p>
+      <p class="nota">Es una propuesta y falta validarla. Usuario, bio y logotipo quedan sujetos a disponibilidad y a la aprobación de El Natural y Flor.</p>
+    </div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>05</span></div>
+</section>
+
+<!-- 6 · CONTENIDO -->
+<section class="h">
+  <div class="foto" style="height:400px"><img src="img/sendero.jpg" style="object-position:50% 45%"></div>
+  <div class="pad" style="padding-top:60px">
+    <div class="cap">Qué se publica</div>
+    <h2 style="font-size:76px">Cinco temas, contados en orden</h2>
+    <p class="lead" style="font-size:30px">La cuenta funciona como una serie. Arranca con la llegada y crece junto con la isla.</p>
+    <div class="lista" style="gap:0">
+      <div class="it"><div class="k">1</div><div><h3>La llegada</h3><p>El primer día, la lancha, recorrer el terreno y lo que encontramos. La cuenta arranca por acá.</p></div></div>
+      <div class="it"><div class="k">2</div><div><h3>Construir la isla</h3><p>El antes y después de cada espacio: la huerta, el lugar de cultivo, la mesa y los muelles.</p></div></div>
+      <div class="it"><div class="k">3</div><div><h3>Cultivo vivo</h3><p>Bandejas, siembra, riego y corte del pasto de trigo. Es el puente directo a Vital Grass y a las mentorías.</p></div></div>
+      <div class="it"><div class="k">4</div><div><h3>Stream desde la Isla</h3><p>El programa en vivo y sus cortes para reels.</p></div></div>
+      <div class="it"><div class="k">5</div><div><h3>Encuentros</h3><p>Convocatorias, preparación y resumen de cada evento en la isla.</p></div></div>
+    </div>
+    <div style="margin-top:26px"><span class="tag">3 posteos por semana</span><span class="tag">1 reel de bitácora</span><span class="tag">1 carrusel</span><span class="tag">1 corte o reel</span><span class="tag">Historias en días de isla</span></div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>06</span></div>
+</section>
+
+<!-- 7 · STREAM Y EVENTOS -->
+<section class="h osc">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;height:560px">
+    <div class="foto"><img src="img/living-pizarra.jpg"></div>
+    <div class="foto"><img src="img/mesa-rio.jpg"></div>
+  </div>
+  <div class="pad" style="padding-top:60px">
+    <div class="cap">El programa</div>
+    <h2 style="font-size:80px"><span class="script" style="color:var(--arena);font-size:104px;font-weight:400">Stream</span> desde la Isla</h2>
+    <p class="lead" style="font-size:30px">Es el programa de El Natural: en vivo, conversado y grabado en la isla. Cada emisión deja contenido para toda la semana.</p>
+    <div class="lista" style="gap:0">
+      <div class="it"><div class="k">·</div><p><b>Formato:</b> 45 a 60 minutos cada 15 días, en vivo por YouTube e Instagram.</p></div>
+      <div class="it"><div class="k">·</div><p><b>Bloques:</b> “Lo que crece” (cultivo), “La mesa” (jugos y cocina), un invitado de la isla y preguntas en vivo.</p></div>
+      <div class="it"><div class="k">·</div><p><b>Después:</b> de cada emisión salen 3 a 5 cortes para reels en las dos cuentas.</p></div>
+    </div>
+    <div class="cap" style="margin-top:40px">Encuentros en la isla</div>
+    <div><span class="tag">Jornadas de cosecha</span><span class="tag">Desayunos verdes</span><span class="tag">Taller presencial de cultivo</span><span class="tag">Atardecer en el muelle</span><span class="tag">Encuentros de la comunidad</span></div>
+    <p class="nota" style="margin-top:18px">Antes del primer vivo y del primer evento falta resolver dos cosas. La conectividad de la isla no figura en la ficha, así que hay que probar señal o servicio satelital. Y hay que averiguar las habilitaciones necesarias para recibir público.</p>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>07</span></div>
+</section>
+
+<!-- 8 · MENTORÍAS -->
+<section class="h">
+  <div class="pad" style="padding-top:110px">
+    <div class="cap">Mentorías · lanzamiento en enero</div>
+    <h2>De un video gratis a un cliente acompañado</h2>
+    <p class="lead" style="font-size:30px">Así lo planteó El Natural: se lanza gratis un video en YouTube con el paso a paso, y en Liberty se venden el kit para armar tu cajón y las máquinas para hacer el jugo.</p>
+  </div>
+  <div class="pad" style="margin-top:20px">
+    <div id="ruta"></div>
+  </div>
+  <div class="pad" style="margin-top:16px">
+    <div style="background:var(--bosque);color:var(--marfil);border-radius:28px;padding:40px 44px">
+      <div class="cap">Qué trae el kit · todo personalizado con la marca</div>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px;font-size:26px">
+        <div>▪ Bandeja</div><div>▪ Semillas</div><div>▪ Tierra</div><div>▪ Botellita</div><div>▪ Cuchara de madera</div><div>▪ PDF paso a paso</div>
+      </div>
+      <p style="font-size:23px;color:#d9e3d6;margin:22px 0 0">El PDF trae imágenes que no están en YouTube: es lo que le da valor al kit frente al video gratis. Nexo puede diseñarlo con el mismo sistema de marca.</p>
+    </div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>08</span></div>
+</section>
+
+<!-- 9 · LANDING Y CRM -->
+<section class="h">
+  <div class="pad" style="padding-top:110px">
+    <div class="cap">Landing y seguimiento</div>
+    <h2 style="font-size:78px">Una landing que vende y no pierde a nadie</h2>
+    <p class="lead" style="font-size:30px">La landing va dentro de la web que ya está publicada, en <b>/mentorias</b>. Muestra el video, presenta el kit y las máquinas, y lleva a comprar a Liberty. Cada interesado entra a un CRM para seguirlo 1 a 1.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:430px 1fr;gap:44px;padding:16px 80px 0">
+    <div style="border:2px solid rgba(18,63,43,.2);border-radius:30px;overflow:hidden;background:var(--crudo);font-size:18px">
+      <div style="background:var(--bosque);color:var(--marfil);padding:26px 24px">
+        <div style="font-size:14px;color:var(--brote);font-weight:600;margin-bottom:8px">elnatural.netlify.app/mentorias</div>
+        <div style="font-family:Cormorant;font-weight:700;font-size:38px;line-height:1.02">Cultivá tu propio pasto de trigo</div>
+        <div style="margin-top:14px;height:150px;border-radius:12px;background:url(img/bosque-luz.jpg) center/cover;display:grid;place-items:center"><div style="width:62px;height:62px;border-radius:50%;background:rgba(244,239,223,.92);display:grid;place-items:center;color:var(--bosque);font-size:26px">▶</div></div>
+      </div>
+      <div style="padding:20px 24px;display:grid;gap:12px">
+        <div style="font-weight:600;color:var(--hoja)">1 · El video completo, gratis</div>
+        <div style="font-weight:600;color:var(--hoja)">2 · El kit, pieza por pieza</div>
+        <div style="font-weight:600;color:var(--hoja)">3 · Las máquinas para el jugo</div>
+        <div style="font-weight:600;color:var(--hoja)">4 · Preguntas frecuentes</div>
+        <div style="background:var(--hoja);color:#fff;border-radius:40px;text-align:center;padding:14px;font-weight:700">Comprar el kit en Liberty</div>
+        <div style="border:2px solid var(--hoja);color:var(--hoja);border-radius:40px;text-align:center;padding:12px;font-weight:700">Quiero que me acompañen</div>
+      </div>
+    </div>
+    <div>
+      <h3>Qué conecta con qué</h3>
+      <div class="lista" style="gap:0">
+        <div class="it" style="grid-template-columns:40px 1fr;gap:16px"><div class="k" style="font-size:44px">·</div><p style="font-size:24px"><b>Liberty:</b> botones directos a cada producto, con seguimiento de origen (UTM) para saber cuántas ventas trae la landing.</p></div>
+        <div class="it" style="grid-template-columns:40px 1fr;gap:16px"><div class="k" style="font-size:44px">·</div><p style="font-size:24px"><b>CRM:</b> el formulario carga nombre, WhatsApp, etapa y origen. Desde ahí se hace el seguimiento.</p></div>
+        <div class="it" style="grid-template-columns:40px 1fr;gap:16px"><div class="k" style="font-size:44px">·</div><p style="font-size:24px"><b>WhatsApp:</b> el contacto 1 a 1 sale del número de El Natural.</p></div>
+      </div>
+      <h3 style="margin-top:22px">Etapas del seguimiento</h3>
+      <div><span class="tag">Interesado</span><span class="tag">Vio el video</span><span class="tag">Compró el kit</span><span class="tag">Primera siembra</span><span class="tag">Primer jugo</span><span class="tag">Cliente de Vital Grass</span></div>
+    </div>
+  </div>
+  <div class="pad" style="margin-top:34px">
+    <p style="font-size:25px;color:var(--tx2)"><b style="color:var(--bosque)">CRM recomendado:</b> arrancar con HubSpot CRM, que tiene un plan gratuito, o con Kommo si se quiere todo dentro de WhatsApp (es pago). Se decide junto con el equipo antes de enero.</p>
+    <p class="nota">Por ahora no confirmamos que Liberty ofrezca API para registrar las compras de forma automática; se verifica con la plataforma. Mientras tanto, la conexión es por enlaces con seguimiento y la carga de ventas es manual o semiautomática.</p>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>09</span></div>
+</section>
+
+<!-- 10 · HOJA DE RUTA -->
+<section class="h osc">
+  <div class="foto" style="height:470px"><img src="img/fogon.jpg" style="object-position:50% 60%"></div>
+  <div class="pad" style="padding-top:60px">
+    <div class="cap">Hoja de ruta propuesta</div>
+    <h2 style="font-size:78px">De hoy al lanzamiento de enero</h2>
+    <div id="ruta2"></div>
+  </div>
+  <div class="pie"><span>La Isla del Natural · Propuesta</span><span>10</span></div>
+</section>
+
+<!-- 11 · DECISIONES -->
+<section class="h">
+  <div class="pad" style="padding-top:120px">
+    <div class="cap">Para avanzar</div>
+    <h2>Lo que necesitamos de ustedes</h2>
+    <p class="lead">Con estas respuestas, Nexo arma el perfil, el logotipo final, la landing y el primer mes de contenido.</p>
+    <div class="lista" style="gap:0;margin-top:20px">
+      <div class="it"><div class="k">1</div><p><b>Nombre y usuario.</b> ¿Confirmamos “La Isla del Natural” y @laisladelnatural? Falta la opinión de Flor y Benja, y verificar que el usuario esté libre en Instagram, YouTube y TikTok.</p></div>
+      <div class="it"><div class="k">2</div><p><b>Mentorías.</b> Contenido final del kit, precios y enlaces de Liberty, y qué máquinas se venden.</p></div>
+      <div class="it"><div class="k">3</div><p><b>Quién conduce y cuándo.</b> Quién hace el Stream desde la Isla, cada cuánto, y quién responde el seguimiento 1 a 1.</p></div>
+      <div class="it"><div class="k">4</div><p><b>La isla.</b> Fechas de llegada para grabar el capítulo 1, conectividad y permisos para eventos.</p></div>
+      <div class="it"><div class="k">5</div><p><b>CRM.</b> Elegir entre la opción gratuita y la integrada a WhatsApp.</p></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:150px;height:400px" class="foto"><img src="img/atardecer.jpg" style="object-position:50% 70%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,63,43,.7),rgba(18,63,43,0) 75%)"></div></div>
+  <div style="position:absolute;left:80px;bottom:210px;right:300px;color:var(--marfil)">
+    <div class="script" style="font-size:84px;line-height:1;color:var(--arena)">Volver a la tierra es volver a vos.</div>
+  </div>
+  <div class="pie"><span>Nexo Social Media · Federico Aguirre, Micaela Liporacci y Fabricio Benjamín Ortega</span><img src="img/nexo-logo-sin-fondo-claro.png"></div>
+</section>
+
+<script>
+{
+const pasos=[
+ ['YouTube','Video gratis','El paso a paso para armar tu cajón.'],
+ ['Landing','/mentorias','Video, kit, máquinas y formulario.'],
+ ['Liberty','Compra','El kit y las máquinas para el jugo.'],
+ ['CRM','Registro','Cada interesado queda con su etapa.'],
+ ['1 a 1','Acompañamiento','Seguimiento por WhatsApp hasta el primer jugo.'],
+ ['La Isla','Comunidad','Stream, talleres y encuentros.']];
+document.getElementById('ruta').innerHTML=pasos.map((p,i)=>`
+ <div style="display:grid;grid-template-columns:120px 1fr;gap:28px;align-items:center;position:relative;padding:12px 0">
+  ${i<pasos.length-1?'<div style="position:absolute;left:58px;top:96px;width:4px;height:60px;background:#88C34A"></div>':''}
+  <div style="width:120px;height:84px;border-radius:42px;background:${i==2?'#397D3A':'#123F2B'};color:#F4EFDF;display:grid;place-items:center;font-weight:700;font-size:21px">${p[0]}</div>
+  <div><div style="font-family:Cormorant;font-weight:700;font-size:40px;line-height:1">${p[1]}</div><div style="font-size:24px;color:#4a5a4f;margin-top:4px">${p[2]}</div></div>
+ </div>`).join('');
+const r=[
+ ['15 al 21 de diciembre','Validar nombre y usuario con el equipo. Reservar @laisladelnatural en Instagram, YouTube y TikTok. Aprobar el logotipo.'],
+ ['22 de dic. al 4 de enero','Grabar “La llegada”. Armar el perfil, los destacados y 9 posteos de base. Escribir el guion del video de YouTube.'],
+ ['5 al 18 de enero','Grabar el video del paso a paso. Diseñar el PDF del kit. Publicar la landing /mentorias con el CRM conectado.'],
+ ['19 al 31 de enero','Lanzar las mentorías: video, landing y kit en Liberty. Primer Stream desde la Isla como episodio piloto.'],
+ ['Febrero','Primer encuentro en la isla, con fecha a definir según permisos y logística.']];
+document.getElementById('ruta2').innerHTML=r.map((x,i)=>`
+ <div style="display:grid;grid-template-columns:28px 1fr;gap:26px;padding:20px 0;border-top:1.5px solid rgba(244,239,223,.18)">
+  <div style="width:24px;height:24px;border-radius:50%;margin-top:6px;background:${i==3?'#EBD091':'#88C34A'}"></div>
+  <div><div style="font-family:Cormorant;font-weight:700;font-size:40px;line-height:1.05;color:${i==3?'#EBD091':'#F4EFDF'}">${x[0]}</div><div style="font-size:25px;line-height:1.45;color:#d9e3d6;margin-top:6px">${x[1]}</div></div>
+ </div>`).join('');
+}
+</script>
+</body>
+</html>
