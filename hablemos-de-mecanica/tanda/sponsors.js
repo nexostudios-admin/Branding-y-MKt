@@ -6,12 +6,10 @@ window.SPONSORS = [
   { nom: "TurboGama", logo: "turbogama.jpg", fondo: "#ffffff" },
   { nom: "EPROM", logo: "eprom.jpg", fondo: "#ffffff", ig: "epromchiptuning" },
   { nom: "Condistelec", logo: "condistelec.jpg", fondo: "#0360b0", ig: "condistelec" },
-  { nom: "MCA Mecánica", logo: "mca.jpg", fondo: "#020202" },
   { nom: "Autodiagnóstico", logo: "autodiagnostico.jpg", fondo: "#000000" },
   { nom: "Car Detailing", logo: "sird.jpg", fondo: "#000000" },
   { nom: "Red Eyes Gamestore", logo: "red-eyes.jpg", fondo: "#010000", ig: "red_eyes_gamestore" },
   { nom: "Ricos", logo: "ricos.jpg", fondo: "#fcea13", dato: "Servicio de *lunch*", wa: "15-6002-2077" },
   { nom: "AKPOT", logo: "akpot.png", fondo: "#111216", dato: "Amortiguadores para *capot*" },
-  { nom: "Liqui Moly", logo: "liqui-moly.jpg", fondo: "#ffffff", dato: "Aceites, aditivos y *cuidado del auto*" },
-  { nom: "Instituto CEMA", logo: "", fondo: "#0c0d10", ig: "institutocema" }
+  { nom: "Liqui Moly", logo: "liqui-moly.jpg", fondo: "#ffffff", dato: "Aceites, aditivos y *cuidado del auto*" }
 ];
