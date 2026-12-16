@@ -1,50 +1,59 @@
 # FABBenok × Huelga Afectiva · operación editorial
 
-Plan dic 2026 – mar 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles, 3 reels), 1.926 en total. Se trabaja por semana: primero los textos para aprobar, después la producción.
+Plan del 15 de diciembre de 2026 al 31 de marzo de 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles y 3 reels). **Están escritas las 1.926 piezas** (642 de cada formato) en 16 semanas, con imágenes, música original y reels en video.
+
+Web privada (usuario y clave): https://nexostudios-admin.github.io/Branding-y-MKt/fabbenok/ — elegí la semana arriba (agrupadas por mes) y después el día.
 
 ## Qué hay
 
 | Carpeta | Qué es |
 |---|---|
-| `semana-01/grilla.md` | Ejes por día, textos aprobados asignados y plano maestro de cada lugar (15–21 dic). |
-| `semana-01/FABBenok.md` · `semana-01/HUELGA_AFECTIVA.md` | **Documento para aprobar**: las 63 piezas de cada marca con texto, diapositivas, guion, storyboard, caption y hashtags. Cada pieza dice si es ✅ aprobada (de la biblioteca) o 📝 borrador. |
-| `semana-01/hoja_contacto_*.jpg` | Vista de toda la semana de cada marca en una imagen. |
-| `semana-01/datos/*.json` | La fuente: un archivo por marca y formato (esquema en `semana-01/esquema.md`). Se edita acá y se regenera todo. |
-| `PROYECTO/<MARCA>/DICIEMBRE/SEMANA_01/` | Las imágenes finales en JPG: posts 1080×1350, carruseles 1080×1350 por diapositiva, portadas de reel 1080×1920 (texto dentro del área segura). Nombre: `MARCA_FECHA_FORMATO_NUMERO`. |
-| `PROYECTO/.../REELS/*_MUSICA.mp3` | **Música original de cada reel** (42 pistas + 2 de los reels animados, que ya la tienen mezclada en el MP4). Sin copyright de terceros: ver `direccion/sonido.md`. |
-| `web/` | Web privada con usuario y clave: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). Publicada en https://nexostudios-admin.github.io/Branding-y-MKt/fabbenok/ (rama `gh-pages`, carpeta `fabbenok/`): para actualizarla, copiar `web/dist/` ahí. |
-| `direccion/` | **Dirección creativa:** relevamiento de tendencias, laboratorio A/B/C de piezas clave (las elegidas reemplazan a las de plantilla) y prototipos de reels animados. |
-| `plantillas/` | Los 12 planos maestros (`render.html`), ilustraciones de línea, exportador y generadores. |
+| `plan/temporada.json` · `plan/semanas/semana-NN.json` | El plan de la temporada: tema del mes, subtema de cada semana, fechas especiales y cada lugar (fecha, hora, formato, plano, foto y texto aprobado asignado). Lo genera `plan/temporada.py`. |
+| `plan/brief_redaccion.md` · `plan/validar.py` | La guía de redacción (voces, reglas, campos de cada plano) y el validador que se corre en cada semana: `python3 plan/validar.py semana-NN fab|ha`. |
+| `semana-NN/datos/*.json` | **La fuente de todo**: un archivo por marca y formato. Se edita acá y se regenera lo demás. |
+| `PROYECTO/<MARCA>/<MES>/SEMANA_NN/` | Las piezas finales: posts y diapositivas 1080×1350, portadas 1080×1920, reels MP4 1080×1920 con música. En el repo está solo la semana 01; las demás se generan con `plantillas/producir.sh` y se publican cifradas en la web. |
+| `plantillas/render.html` | Los 20 planos maestros (12 originales + 8 de tendencia) y el encuadre de fotos por punto focal. |
+| `plantillas/reel.html` · `exportar_reels.js` | El motor de reels: arma cada video cuadro a cuadro a partir del storyboard con tipografía cinética. |
+| `plantillas/sonido/` | Música original: `componer.py` (semana 01, recetas a mano) y `temporada.py` (semanas 02–16, receta según la indicación musical de cada reel). |
+| `assets/fotos/catalogo.js` | Las fotos reales con su punto focal (dónde está la cara) y qué evitar del fondo; `bn/` son las versiones en blanco y negro para video. |
+| `web/` | La web: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). Para publicar, copiar `web/dist/` a la carpeta `fabbenok/` de la rama `gh-pages`. |
+| `direccion/` | Dirección creativa: tendencias, laboratorio A/B/C de piezas clave y sonido. |
 
-## Cómo se regenera
+## Formatos de tendencia (nuevos desde la semana 02)
+
+| FABBenok | Huelga Afectiva |
+|---|---|
+| **FB-07 Revista:** tapa editorial con volanta, titular gigante, bajada en serif y número de serie. | **HA-07 Ticket:** lo que costó un vínculo, impreso como ticket de almacén. |
+| **FB-08 Proceso visible:** texto a máquina con una palabra tachada y la corrección a mano. | **HA-08 Notas del celular:** el borrador que no se mandó, con una línea tachada. |
+| **FB-09 Collage:** recorte de Fabricio con borde blanco, bloque azul y tira de papel con cinta. | **HA-09 Poema borrado:** una prosa cotidiana tapada en negro que deja ver el poema. |
+| **FB-10 Fotocopia:** foto en alto contraste con trama, texto en tiras y sello amarillo. | **HA-10 Definición:** una palabra como entrada de diccionario íntimo. |
+
+En los reels, cada escena tiene su animación: golpe, tachado, máquina, foto, lista, contador y subrayado (FABBenok); palabra, pincel, carta, notas, ticket, afiche, foto y borrado (Huelga). Todos cierran con la placa de firma.
+
+## Cómo se produce una semana
 
 ```bash
-node plantillas/exportar.js semana-01            # todas las imágenes (o un filtro: ... semana-01 2026-12-15)
-node plantillas/exportar_lab.js                  # laboratorio A/B/C (correr antes que exportar.js si cambió)
-node plantillas/exportar_motion.js               # reels animados MP4 (después, correr componer.py motion para volver a mezclar la música)
-python plantillas/sonido/componer.py semana-01   # música original de los reels (requiere numpy y scipy)
-node plantillas/documento.js semana-01           # los dos documentos de aprobación
-python3 plantillas/hoja_contacto.py semana-01    # hojas de contacto
+python3 plan/validar.py semana-NN fab && python3 plan/validar.py semana-NN ha
+plantillas/producir.sh semana-NN      # imágenes + música + reels en video
+USUARIO=… CLAVE=… node web/build.js   # web cifrada (solo cambia lo que cambió)
 ```
 
-Fotos reales: van en `assets/fotos/` y se asignan en `plantillas/fotos.js` (`"<id>"` para posts y reels, `"<id>#<n>"` para una diapositiva), con el encuadre en `pos`. FB-02, FB-06 y HA-03 las usan de fondo; FB-06 y HA-03 las pasan a blanco y negro. Las fotos no se retocan: el rostro queda como está.
+## Reglas que cuida la producción
 
-## Estado de la semana 01
+- Los textos aprobados van palabra por palabra y **nunca se intervienen en pantalla**: si un plano tacha o borra, en un texto aprobado no lo hace.
+- La firma del autor no se toca; las fotos de Fabricio no se retocan y se encuadran por la cara, sin deformar.
+- Sin cigarrillos ni alcohol (el validador rechaza esas palabras), sin marcas ni política. En Huelga Afectiva no hay azul, dorado ni sepia.
 
-- **126 piezas escritas** · 375 imágenes · 291 diapositivas.
-- **Aprobadas (31):** las 12 frases de FABBenok, los 6 poemas y «No todo amor necesita un lugar donde quedarse», las dos frases de reel del lunes 15 y 10 frases de las colecciones de la referencia («Pensar diferente» y «Lo que sentimos»). Van palabra por palabra; los captions de esas 10 están en borrador.
-- **Borrador (95):** todo lo demás lo escribió Claude siguiendo la grilla. El plan dice que no se publica texto inventado: **nada en borrador sale sin aprobación de la dirección creativa.**
+## Decisiones pendientes para la dirección creativa
 
-## Pendientes y decisiones
-
-1. **Fechas:** la semana arranca el lun 15/12 y hoy es 16/12. Lo del 15 ya no se publica a tiempo: correr la semana un día o publicar el 15 y 16 juntos.
-2. **Fotos de Fabricio:** con el book de Drive y las dos fotos sueltas, cada portada FB-06 tiene su foto (7 piezas, sin repetir). Las del book son de 2017. Los reels igual hay que filmarlos, salvo los dos prototipos animados.
-3. **Textos en primera persona:** esos FB-06 cuentan vivencias de Fabricio (sets, guiones viejos, por qué escribe en dos cuentas) que Claude no conoce: confirmarlas o reescribirlas.
-4. **Fotografía cinematográfica:** FB-02 y HA-03 tienen la foto descrita en cada pieza; mientras no esté, sale una atmósfera de color y grano.
-5. **Ilustración:** los 6 posts FB-03/HA-05 tienen dibujo de línea propio; en carruseles y portadas de esos planos hay un motivo geométrico provisorio para un ilustrador.
-6. **Formato de Huelga:** el plan pide «afiches cuadrados negros» y a la vez posts 1080×1350. Se exportó todo a 1080×1350; si el afiche tiene que ser cuadrado, es un cambio de una línea.
-7. **Repeticiones a revisar:** la imagen del abrigo aparece tres veces en Huelga (post 16/12, carrusel y reel del 20/12).
-8. **Volumen:** 9 piezas diarias por cuenta es mucho; conviene medir retención por franja desde la semana 01 y recortar lo que no rinda.
+1. **Aprobación de textos:** 119 piezas usan texto aprobado de la biblioteca; las otras 1.807 son borradores escritos siguiendo la guía. Nada en borrador debería salir sin aprobación.
+2. **La biblioteca aprobada es chica:** 12 frases, 6 poemas y algunas frases de colecciones para 16 semanas, así que cada texto aprobado vuelve varias veces en la temporada. Sumar textos aprobados reduce la repetición.
+3. **Primera persona:** los FB-06 de FABBenok y varias cartas de Huelga hablan en primera persona con escenas generales (un andén, una abuela, un hermano). No son datos de la vida real, pero conviene que cada autor confirme que se siente cómodo diciéndolas.
+4. **Fe y fechas religiosas:** hay referencias bíblicas parafraseadas (como mucho una o dos por semana) y piezas para Miércoles de Ceniza, Domingo de Ramos y Semana Santa. En Huelga Afectiva se tratan desde lo familiar.
+5. **Fotos:** hay 15 fotos reales en el catálogo para 16 semanas, así que se repiten. Con más fotos del book alcanza con sumarlas a `assets/fotos/catalogo.js` y marcar el punto de la cara.
+6. **Reels:** los videos son versiones en motion graphics (tipografía cinética, fotos y música). Los storyboards siguen sirviendo para filmar versiones con cámara.
+7. **Voz en off:** donde el guion tiene voz, va como subtítulo; la música ya está mezclada más baja para dejarle lugar cuando se grabe.
+8. **Web:** las imágenes se ven en calidad completa y los videos a 720×1280, para que el sitio entre en el límite de 1 GB de GitHub Pages. Los originales a 1080×1920 se regeneran con `producir.sh`.
 
 ## Referencia (conversación de estrategia)
 

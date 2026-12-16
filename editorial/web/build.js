@@ -28,7 +28,7 @@ const cifrar = buf => {
 
 // ---------- versiones para la web (con caché) ----------
 fs.mkdirSync(cacheDir, { recursive: true });
-const JPG_Q = '5', VIDEO_CRF = '28', VIDEO_ALTO = 1280;   // JPG ≈ calidad 80; video 720×1280
+const JPG_Q = '5', VIDEO_CRF = '30', VIDEO_ALTO = 1280;   // JPG ≈ calidad 80; video 720×1280 (el sitio tiene que entrar en 1 GB)
 function paraWeb(ruta){
   const st = fs.statSync(ruta), ext = path.extname(ruta).toLowerCase();
   if (ext === '.mp3') return fs.readFileSync(ruta);
@@ -36,7 +36,7 @@ function paraWeb(ruta){
   const out = path.join(cacheDir, h + ext);
   if (!fs.existsSync(out)) {
     const tmp = out + '.tmp' + ext;
-    if (ext === '.mp4') execFileSync('ffmpeg', ['-y','-loglevel','error','-i',ruta,'-vf',`scale=-2:${VIDEO_ALTO}`,'-c:v','libx264','-preset','medium','-crf',VIDEO_CRF,'-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart',tmp]);
+    if (ext === '.mp4') execFileSync('ffmpeg', ['-y','-loglevel','error','-i',ruta,'-vf',`scale=-2:${VIDEO_ALTO}`,'-c:v','libx264','-preset','medium','-crf',VIDEO_CRF,'-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart',tmp]);
     else execFileSync('ffmpeg', ['-y','-loglevel','error','-i',ruta,'-q:v',JPG_Q,tmp]);
     if (fs.statSync(tmp).size >= st.size) fs.copyFileSync(ruta, tmp);   // si recomprimir no achica, va el original
     fs.renameSync(tmp, out);
