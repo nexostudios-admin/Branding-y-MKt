@@ -1,0 +1,719 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-23_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Lo que me enseñaron sin decírmelo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Anotado debajo de la higuera",
+    "titulo_nota": "debajo de la higuera · 23/3",
+    "texto": "Amar sin pertenecer.",
+    "arte": {
+      "composicion": "Captura de la app de notas en modo claro, una sola línea en el centro y mucho blanco abajo; hora de edición arriba. El texto aprobado va limpio, sin tachaduras, borrados ni resaltados."
+    },
+    "caption": "Mi abuela dejaba que los pájaros se comieran los higos de arriba.\nDecía que el árbol estaba en su patio, no que era suyo.\nLo anoté años después, cuando entendí de qué me estaba hablando.\n¿Quién te enseñó a querer sin agarrar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#abuela",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-23_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "Lo que me enseñaron sin decírmelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de lo que aprendí mirando",
+    "ticket": {
+      "comercio": "ALMACÉN DE LA CUADRA · SE FÍA A CONOCIDOS · SAN MARTÍN",
+      "lineas": [
+        [
+          "Ver a mi viejo dejar la milanesa más grande en otro plato",
+          "sin cargo"
+        ],
+        [
+          "Ver a mi vieja bajar la voz en vez de subirla",
+          "años"
+        ],
+        [
+          "Silla corrida para el que llega tarde",
+          "siempre"
+        ],
+        [
+          "Fuente prestada devuelta con algo adentro",
+          "1 u."
+        ],
+        [
+          "Explicaciones",
+          "$ 0"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "lo pago haciéndolo"
+      ],
+      "pie": "Conserve este ticket: lo aprendido no se cambia."
+    },
+    "texto": "Nadie me dio la lección: me dejaron mirar cómo se hacía.",
+    "destacado": "me dejaron mirar",
+    "arte": {
+      "composicion": "Ticket térmico largo sobre el mostrador de madera de un almacén, con la punta enrulada; «Explicaciones · $ 0» marcado con birome y el total con resaltador amarillo; el remate en serif debajo."
+    },
+    "caption": "Nadie me sentó a explicarme nada.\nMe dejaron mirar, que es otra forma de enseñar.\nMandáselo a quien te enseñó algo con las manos ocupadas.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#memoria",
+      "#familia",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-23_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Lo que me enseñaron sin decírmelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me enseñó a cerrar la puerta despacio",
+    "fecha_carta": "San Martín, 23 de marzo de 2027",
+    "texto": "A quien me enseñó a cerrar la puerta despacio:\nnunca me dijiste que la casa dormía la siesta. Te vi hacerlo cien veces, con la mano abierta sobre la madera, acompañando el pestillo hasta el final. Hoy vivo solo y nadie duerme del otro lado. Igual la cierro así. Hay cuidados que se aprenden antes que las palabras y se quedan después de las personas.",
+    "destacado": "se quedan después de las personas",
+    "arte": {
+      "composicion": "Hoja de carta con renglones tenues y la fecha manuscrita arriba a la derecha; en el margen, a lápiz, una mano abierta apoyada en una puerta entornada; subrayado amarillo bajo «se quedan después de las personas»."
+    },
+    "caption": "Hay cuidados que nadie te explica: los ves cien veces y un día son tuyos.\nEste me lo dejó una mano abierta sobre una puerta.\n¿Qué gesto de tu casa hacés sin darte cuenta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#memoria",
+      "#familia",
+      "#prosapoetica"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-24_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Las frases de casa que todavía me hablan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La tarde siempre engaña (poema borrado)",
+    "fuente_borrado": "Cada vez que salía de casa, aunque fuera hasta la esquina, mi abuela me gritaba desde la cocina que llevara un abrigo, que la tarde siempre engaña. Yo me iba en remera, convencido de que el calor de marzo iba a durar. Hoy tengo casi la edad que tenía ella entonces y, antes de cerrar la puerta, agarro el buzo sin pensarlo. La tarde siempre engaña: ahora lo digo yo.",
+    "texto": "llevara un abrigo\nla tarde siempre engaña\nhoy\nagarro el buzo\nahora lo digo yo",
+    "destacado": "ahora lo digo yo",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y, en el margen, un buzo doblado dibujado a lápiz con un trazo amarillo en el cuello."
+    },
+    "caption": "Escribí lo que me gritaba mi abuela desde la cocina y tapé lo que sobraba.\nQuedó su frase en mi boca.\n¿Qué frase de tu casa ahora decís vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#abuela",
+      "#memoria",
+      "#frasesdecasa"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-24_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Las frases de casa que todavía me hablan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que dice mi vieja",
+    "titulo_nota": "cosas que dice mi vieja (y ahora digo yo)",
+    "texto": "«comé algo antes de salir»\n«avisá cuando llegás»\n«no te vayas a dormir enojado»\n«dejá la luz de afuera prendida»\nse lo dije hoy a alguien\ny me di vuelta a ver si era ella",
+    "destacado": "me di vuelta a ver si era ella",
+    "arte": {
+      "composicion": "Pantalla de la app de notas en modo claro, renglones cortos entre comillas; resaltador amarillo sobre la última línea y la hora de edición arriba."
+    },
+    "caption": "Las anoté para no olvidarlas.\nDespués me di cuenta de que no hacía falta: me las escucho decir.\nMandáselo a quien te dice «avisá cuando llegás».\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#madre",
+      "#memoria",
+      "#frasesdecasa"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-24_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Las frases de casa que todavía me hablan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Contra la reja",
+    "texto": "Contra esta reja me decían «no te apoyes, que se despinta». Me apoyo igual. Pero cuando me voy, paso la mano.",
+    "destacado": "paso la mano",
+    "arte": {
+      "composicion": "Foto contra la reja de madera en blanco y negro con grano; el verso en serif blanca en el tercio inferior y una pincelada amarilla bajo «paso la mano»."
+    },
+    "caption": "De chico me retaban por apoyarme ahí.\nAhora la reja es otra y yo también, pero la mano se acuerda.\n¿Qué te decían en tu casa que no hicieras y ahora hacés con cuidado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#memoria",
+      "#frasesdecasa",
+      "#barrio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-25_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Jueves Santo: la mesa donde aprendimos a compartir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La panera",
+    "titulo_poema": "La panera",
+    "texto": "En casa el pan no se cortaba:\nse partía con la mano,\ny el primer pedazo\nera para el que estaba más lejos.\n\nNadie lo explicó.\nPasaba la panera\nhasta que volvía casi vacía.\n\nTodavía, cuando como solo,\nparto el pan\ny dejo una punta\npara alguien.",
+    "destacado": "dejo una punta",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con márgenes generosos; una panera de mimbre dibujada a lápiz en la esquina inferior y pincelada amarilla bajo «dejo una punta»."
+    },
+    "caption": "En casa el pan se partía con la mano.\nY el primer pedazo viajaba hasta la otra punta de la mesa.\n¿A quién le pasabas vos el primer pedazo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#jueves",
+      "#mesa",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-25_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-10",
+    "eje": "Jueves Santo: la mesa donde aprendimos a compartir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Migas (definición)",
+    "termino": "migas",
+    "categoria": "s. f. pl.",
+    "acepciones": [
+      "Restos del pan que quedan sobre la mesa cuando todos ya se levantaron, y que alguien junta con el costado de la mano.",
+      "Prueba de que se comió acompañado: nadie deja tantas comiendo solo.",
+      "fig. Lo poco que uno se lleva de una mesa y que alcanza para encontrarla de nuevo."
+    ],
+    "ejemplo": "De aquellos jueves en lo de mi abuela no me acuerdo el menú; me acuerdo de su mano empujando las migas hacia el borde.",
+    "texto": "Restos del pan que quedan sobre la mesa cuando todos ya se levantaron, y que alguien junta con el costado de la mano.",
+    "destacado": "alguien junta con el costado de la mano",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado, término en negrita; abajo, unas migas dibujadas con puntos de lápiz y el canto de una mano empujándolas; resaltador amarillo en «alguien junta con el costado de la mano»."
+    },
+    "caption": "De aquellas mesas largas no me acuerdo el menú.\nMe acuerdo de una mano juntando migas hacia el borde.\nMandáselo a quien juntaba las migas en tu casa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#mesa",
+      "#memoria",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-25_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Jueves Santo: la mesa donde aprendimos a compartir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "En el medio",
+    "texto": "NADIE ME ENSEÑÓ A COMPARTIR. ME SENTARON EN EL MEDIO.",
+    "destacado": "ME SENTARON EN EL MEDIO",
+    "arte": {
+      "composicion": "Afiche negro cuadrado, condensada blanca en dos bloques; un rectángulo de mesa vista desde arriba trazado a mano en amarillo, con un punto en el centro, debajo de «ME SENTARON EN EL MEDIO»."
+    },
+    "caption": "No me dieron clases de compartir.\nMe pusieron en el medio de la mesa y todo pasaba por mis manos.\n¿Dónde te sentaban a vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#mesa",
+      "#familia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-26_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-04",
+    "eje": "Viernes Santo: el día quieto que nos enseñó a esperar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Un silencio entre varios",
+    "texto": "«Ese viernes la casa hablaba bajito. La persiana a medio bajar, la radio apagada, mi abuela cosiendo. Aprendí que un silencio también se hace entre varios.»",
+    "destacado": "un silencio también se hace entre varios",
+    "arte": {
+      "composicion": "Fondo negro, fragmento en serif blanca entre comillas grandes, centrado con mucho aire; subrayado amarillo a mano bajo «un silencio también se hace entre varios»."
+    },
+    "caption": "De chico ese viernes me parecía eterno.\nAhora entiendo que estábamos haciendo algo juntos: callarnos.\n¿Cómo era ese día en tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#poesia",
+      "#viernes",
+      "#memoria",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-26_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "Viernes Santo: el día quieto que nos enseñó a esperar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de un día quieto",
+    "ticket": {
+      "comercio": "PANADERÍA DE LA ESQUINA · HOY CIERRA A LAS 13 · SAN MARTÍN",
+      "lineas": [
+        [
+          "Persianas a media altura",
+          "todo el día"
+        ],
+        [
+          "Tarta de acelga para el almuerzo",
+          "1 fuente"
+        ],
+        [
+          "Radio apagada sin que nadie explique por qué",
+          "—"
+        ],
+        [
+          "Siesta obligatoria",
+          "2 h"
+        ],
+        [
+          "«¿Qué hacemos?»",
+          "sin respuesta"
+        ],
+        [
+          "Aprender a esperar",
+          "incluido"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "una tarde entera"
+      ],
+      "pie": "No se entregan apuros."
+    },
+    "texto": "De chico odiaba ese viernes quieto. Ahora lo busco a propósito.",
+    "destacado": "lo busco a propósito",
+    "arte": {
+      "composicion": "Ticket térmico con el borde dentado sobre una mesa de fórmica, cortado por una franja de luz de persiana; «Aprender a esperar · incluido» con resaltador amarillo y el remate en serif debajo."
+    },
+    "caption": "De chico odiaba ese viernes.\nAhora pagaría por una tarde así.\nMandáselo a quien se aburría con vos en el pasillo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#viernes",
+      "#memoria",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-26_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Viernes Santo: el día quieto que nos enseñó a esperar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El pasillo (poema borrado)",
+    "fuente_borrado": "Ese viernes en la casa de mis viejos no se hacía nada: ni ruido, ni mandados, ni visitas. Yo me aburría tirado en el piso fresco del pasillo, mirando la luz que entraba por la persiana y se movía despacio por la pared. Nadie me explicaba por qué había que esperar. Tardé en entender que esperar juntos, sin hacer nada, también era una forma de estar en familia.",
+    "texto": "no se hacía nada\nmirando la luz\nque entraba\nesperar juntos\nsin hacer nada\ntambién era\nfamilia",
+    "destacado": "esperar juntos",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y una franja oblicua de luz dibujada a lápiz cruza la hoja, con «esperar juntos» en amarillo."
+    },
+    "caption": "Escribí un viernes de mi infancia y tapé lo que sobraba.\nQuedó lo que no entendía a los diez años.\n¿Con quién esperabas vos sin hacer nada?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#viernes",
+      "#memoria",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-27_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Sábado Santo: descansar donde nos quisieron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El sillón",
+    "titulo_poema": "El sillón",
+    "texto": "En lo de mis abuelos había un sillón\nque se hundía del lado izquierdo.\nAhí me dormía los sábados\ncon la tele prendida\ny alguien me tapaba\nsin despertarme.\n\nNunca vi quién.\nSolo me despertaba tapado.\n\nDesde entonces busco eso:\nno que me cuiden,\nun lugar donde pueda cerrar los ojos.",
+    "destacado": "un lugar donde pueda cerrar los ojos",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con márgenes generosos; un sillón hundido de un lado dibujado a lápiz con una manta cayendo, y pincelada amarilla bajo «un lugar donde pueda cerrar los ojos»."
+    },
+    "caption": "En esa casa se podía cerrar los ojos.\nNunca supe quién me tapaba. Sé que alguien lo hacía.\n¿Dónde podías dormirte vos sin pedir permiso?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#sabado",
+      "#abuelos",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-27_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-10",
+    "eje": "Sábado Santo: descansar donde nos quisieron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Regazo (definición)",
+    "termino": "regazo",
+    "categoria": "s. m.",
+    "acepciones": [
+      "Hueco que se forma entre la cintura y las rodillas de alguien sentado, donde un chico puede dormirse sin pedir permiso.",
+      "Primer lugar donde uno aprende que se puede descansar en otro.",
+      "fig. Lo que se busca, ya grande, en ciertas casas a la hora de la siesta."
+    ],
+    "ejemplo": "Ya no entro en ningún regazo, pero hay casas donde me saco las zapatillas sin preguntar.",
+    "texto": "Hueco que se forma entre la cintura y las rodillas de alguien sentado, donde un chico puede dormirse sin pedir permiso.",
+    "destacado": "dormirse sin pedir permiso",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado, término en negrita; al pie, dibujo de línea de unas rodillas con una cabeza chica apoyada; resaltador amarillo en «dormirse sin pedir permiso»."
+    },
+    "caption": "Es el primer lugar donde uno aprende que se puede descansar en otro.\nDespués crecemos y lo buscamos en casas, en personas.\nMandáselo a quien fue tu primer regazo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#sabado",
+      "#memoria",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-27_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Sábado Santo: descansar donde nos quisieron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día del medio (poema borrado)",
+    "fuente_borrado": "El sábado de esa semana era raro: ya no era el viernes callado y todavía no era el domingo de la mesa llena. Mi vieja lavaba los manteles en el patio y yo la ayudaba a colgarlos al sol. Me acuerdo de que, entre mantel y mantel, nos mirábamos sin decir nada. Era el día del medio, y en el medio también se puede estar bien.",
+    "texto": "todavía no era\ncolgarlos al sol\nnos mirábamos\nsin decir nada\nen el medio\ntambién se puede estar bien",
+    "destacado": "también se puede estar bien",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y, arriba, una soga con dos manteles dibujados a lápiz; «también se puede estar bien» en amarillo."
+    },
+    "caption": "Escribí un sábado de manteles colgados y tapé lo que sobraba.\nQuedó el día del medio, el que nunca sale en las fotos.\n¿Qué hacías vos los días en que no pasaba nada?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#sabado",
+      "#madre",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-28_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-05",
+    "eje": "Pascua: volver distinto a la misma mesa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La rosca",
+    "texto": "La rosca tiene un agujero en el medio\ny nadie dice que le falta algo.\nAsí fue la mesa este año:\nredonda igual.",
+    "destacado": "redonda igual",
+    "arte": {
+      "composicion": "Dibujo de una sola línea negra: una rosca vista desde arriba sobre un plato, con algunas frutas abrillantadas apenas sugeridas; el hueco del centro rodeado por un trazo amarillo."
+    },
+    "caption": "Este año la mesa fue distinta.\nFaltaba alguien y llegó alguien. La rosca, igual, estaba entera.\n¿Cómo fue tu mesa este domingo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#metaforas",
+      "#poesia",
+      "#pascua",
+      "#mesa",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-28_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-10",
+    "eje": "Pascua: volver distinto a la misma mesa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Retoño (definición)",
+    "termino": "retoño",
+    "categoria": "s. m.",
+    "acepciones": [
+      "Brote que sale de un tronco que todos daban por terminado.",
+      "Hijo, nieto; lo que una familia manda hacia adelante sin saber cómo va a crecer.",
+      "fig. Lo que asoma en uno, un domingo cualquiera, de una persona que ya no está."
+    ],
+    "ejemplo": "Este domingo me reí con la risa de mi abuelo y mi vieja se dio vuelta, como quien ve un retoño en el árbol que había podado.",
+    "texto": "Brote que sale de un tronco que todos daban por terminado.",
+    "destacado": "que todos daban por terminado",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado, término en negrita; al pie, dibujo de línea de un tronco cortado con una ramita nueva; la ramita trazada en amarillo."
+    },
+    "caption": "Hay gestos de los que ya no están que vuelven a salir en otra cara.\nEste domingo me pasó en la mesa.\nMandáselo a quien se parece a alguien que extrañás.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#pascua",
+      "#memoria",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-28_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "Pascua: volver distinto a la misma mesa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Donde los escondía yo",
+    "texto": "«Este año los huevos los escondió mi sobrina, en los mismos lugares donde los escondía yo: la maceta grande, el horno apagado. Nadie le enseñó.»",
+    "destacado": "Nadie le enseñó.",
+    "arte": {
+      "composicion": "Fondo negro, fragmento en serif blanca entre comillas grandes, centrado con mucho aire; subrayado amarillo a mano bajo «Nadie le enseñó.»."
+    },
+    "caption": "Este domingo no busqué nada: miré.\nY vi a mi sobrina repetir un camino que nadie le mostró.\nMandáselo a quien escondía los huevos en tu casa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#poesia",
+      "#pascua",
+      "#familia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-29_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Lo heredado que elijo seguir haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que hago como mi viejo",
+    "titulo_nota": "cosas que hago como mi viejo (y no sabía)",
+    "texto": "silbo cuando busco las llaves\nme toco el bolsillo antes de cerrar\nleo el diario de atrás para adelante\ndigo «a ver, a ver» antes de arreglar algo\nme parezco\nme elijo parecido",
+    "tachado": "me parezco",
+    "destacado": "me elijo parecido",
+    "arte": {
+      "composicion": "Pantalla de la app de notas en modo claro; «me parezco» tachado con un trazo de dedo y la línea siguiente con resaltador amarillo; hora de edición arriba."
+    },
+    "caption": "Un día te escuchás silbar y es otro el que silba.\nAl principio molesta. Después se elige.\n¿Qué hacés igual que alguien de tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#padre",
+      "#herencia",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-29_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "Lo heredado que elijo seguir haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de la mudanza",
+    "ticket": {
+      "comercio": "FLETES DEL BARRIO · MUDANZAS CHICAS · SAN MARTÍN",
+      "lineas": [
+        [
+          "Doblar las toallas en tres",
+          "heredado"
+        ],
+        [
+          "Guardar las bolsas adentro de una bolsa",
+          "de sobra"
+        ],
+        [
+          "Las tijeras siempre en el mismo cajón",
+          "1 u."
+        ],
+        [
+          "Silbar bajito mientras se lava",
+          "incluido"
+        ],
+        [
+          "El mal genio de los lunes",
+          "devuelto"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "elegido a mano"
+      ],
+      "pie": "Lo que no sirve se devuelve sin culpa."
+    },
+    "texto": "No me llevé todo de casa: elegí qué subir al flete.",
+    "destacado": "elegí qué subir al flete",
+    "arte": {
+      "composicion": "Ticket térmico arrugado apoyado sobre una caja de cartón cerrada con cinta; «El mal genio de los lunes · devuelto» marcado con birome y el total con resaltador amarillo; el remate en serif debajo."
+    },
+    "caption": "No me llevé todo de casa.\nAlgunas cosas las cargué a propósito y otras las dejé en la vereda.\nMandáselo a quien te ayudó a elegir qué cargar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#herencia",
+      "#mudanza",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-29_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Lo heredado que elijo seguir haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A mi vieja, un lunes",
+    "fecha_carta": "San Martín, 29 de marzo de 2027",
+    "texto": "A mi vieja:\nme enseñaste a dejar la cocina limpia antes de dormir y a no contestar enojado. La primera la cumplo siempre. La segunda me costó años y todavía fallo. Hay una cosa que no es tuya: canto mientras cocino, mal y fuerte. Eso lo traje yo. Te lo cuento porque esta casa tiene las dos cosas: tu cocina limpia y mi canto desafinado.",
+    "destacado": "tu cocina limpia y mi canto desafinado",
+    "arte": {
+      "composicion": "Hoja de carta con renglones tenues y la fecha manuscrita arriba a la derecha; en el margen, a lápiz, una canilla con un repasador colgado y unas notas musicales torcidas; subrayado amarillo bajo «tu cocina limpia y mi canto desafinado»."
+    },
+    "caption": "Lo que heredamos y lo que traemos pueden vivir en la misma cocina.\nEn la mía conviven bastante bien.\n¿Qué trajiste vos que no era de tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#madre",
+      "#herencia",
+      "#prosapoetica"
+    ]
+  }
+]
