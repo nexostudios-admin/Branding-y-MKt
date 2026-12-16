@@ -63,7 +63,16 @@
       "#carnaval",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-09_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 67,
+      "tonalidad": "Si♭ menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-09_REEL_02",
@@ -132,7 +141,16 @@
       "#carnaval",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-09_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 66,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-09_REEL_03",
@@ -197,7 +215,16 @@
       "#carnaval",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-09_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 82,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-10_REEL_01",
@@ -266,7 +293,16 @@
       "#miercolesdeceniza",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-10_REEL_01_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 64,
+      "tonalidad": "Si♭ menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-10_REEL_02",
@@ -287,7 +323,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_b",
+        "motion": "clip",
+        "clip": "fabricio_auto_b",
         "texto_pantalla": "El miércoles la ciudad amanece como si nada.",
         "foto": "book_muro_torre",
         "vo": "El miércoles la ciudad amanece como si nada."
@@ -338,7 +375,16 @@
       "#miercolesdeceniza",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-10_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 92,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-10_REEL_03",
@@ -402,7 +448,16 @@
       "#miercolesdeceniza",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-10_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 68,
+      "tonalidad": "Fa menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-11_REEL_01",
@@ -466,7 +521,16 @@
       "#verano",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-11_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 72,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-11_REEL_02",
@@ -487,7 +551,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "Durante un año hicimos la misma combinación.",
         "foto": "fabricio_ventana",
         "vo": "Durante un año hicimos la misma combinación."
@@ -538,7 +603,16 @@
       "#cinematico",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-11_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 87,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-11_REEL_03",
@@ -602,7 +676,16 @@
       "#memoria",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-11_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 91,
+      "tonalidad": "La mayor",
+      "lufs": -20,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-12_REEL_01",
@@ -667,7 +750,16 @@
       "#vinculos",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-12_REEL_01_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 65,
+      "tonalidad": "Fa menor",
+      "lufs": -20,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-12_REEL_02",
@@ -736,7 +828,16 @@
       "#vinculos",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-12_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 98,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-12_REEL_03",
@@ -805,7 +906,16 @@
       "#vinculos",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-12_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Do menor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-13_REEL_01",
@@ -870,7 +980,16 @@
       "#reciprocidad",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-13_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 70,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-13_REEL_02",
@@ -942,7 +1061,16 @@
       "#reciprocidad",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-13_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 92,
+      "tonalidad": "Si♭ menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-13_REEL_03",
@@ -1014,7 +1142,16 @@
       "#reciprocidad",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-13_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 92,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-14_REEL_01",
@@ -1035,7 +1172,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_b",
+        "motion": "clip",
+        "clip": "fabricio_auto_b",
         "texto_pantalla": "No te prometo la palmera entera.",
         "foto": "fabricio_palmera",
         "vo": "No te prometo la palmera entera."
@@ -1080,7 +1218,16 @@
       "#sanvalentin",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-14_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 92,
+      "tonalidad": "Do menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-14_REEL_02",
@@ -1149,7 +1296,16 @@
       "#sanvalentin",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-14_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 95,
+      "tonalidad": "La menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-14_REEL_03",
@@ -1218,7 +1374,16 @@
       "#sanvalentin",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-14_REEL_03_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 112,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-15_REEL_01",
@@ -1288,7 +1453,16 @@
       "#lunes",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-15_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 71,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-15_REEL_02",
@@ -1354,7 +1528,16 @@
       "#lunes",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-15_REEL_02_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 88,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-02-15_REEL_03",
@@ -1419,6 +1602,15 @@
       "#lunes",
       "#amorsincontrato",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-02-15_REEL_03_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 63,
+      "tonalidad": "Si♭ menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]
