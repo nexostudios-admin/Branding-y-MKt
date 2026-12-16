@@ -287,7 +287,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "El miércoles la ciudad amanece como si nada.",
         "foto": "book_muro_torre",
         "vo": "El miércoles la ciudad amanece como si nada."
@@ -476,7 +476,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "Lo que fue verdad aunque no haya durado",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -487,16 +487,16 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Durante un año hicimos la misma combinación.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "vo": "Durante un año hicimos la misma combinación."
       },
       {
         "tiempo": "5–9 s",
         "motion": "foto",
         "texto_pantalla": "Vos bajabas una estación antes.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "vo": "Vos bajabas una estación antes."
       },
       {
@@ -1035,7 +1035,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "No te prometo la palmera entera.",
         "foto": "fabricio_palmera",
         "vo": "No te prometo la palmera entera."
@@ -1298,7 +1298,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_reja",
+    "foto": "fabricio_ventana",
     "eje": "Volver a elegirse un lunes cualquiera",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1311,14 +1311,14 @@
         "tiempo": "0–5 s",
         "motion": "foto",
         "texto_pantalla": "El lunes no hay música de fondo.",
-        "foto": "book_reja",
+        "foto": "fabricio_ventana",
         "vo": "El lunes no hay música de fondo."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Hay mails, el colectivo, una reja que hay que pintar.",
-        "foto": "book_reja",
+        "foto": "fabricio_ventana",
         "vo": "Hay mails, el colectivo, una reja que hay que pintar."
       },
       {

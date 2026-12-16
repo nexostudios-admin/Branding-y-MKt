@@ -93,6 +93,8 @@ html,body{background:#222;width:1080px;height:1920px;overflow:hidden}
 <div id="reel"></div>
 <script src="../assets/fotos/catalogo.js"></script>
 <script src="fotos.js"></script>
+<script src="../assets/video/clips.js"></script>
+<script src="../assets/video/cuadros/indice.js"></script>
 <script src="encuadre.js"></script>
 <script>
 /* ============================================================================
@@ -273,27 +275,46 @@ ESC.contador = (nodo, e, item) => {
   return (lt, d) => { const p = eio(lt / Math.min(1.6, d*.5)); const v = Math.round(meta * p); n.textContent = v.toLocaleString('es-AR') + suf;
     const a = eo((lt - Math.min(1.6, d*.5))/.4); t.style.opacity = a; t.style.transform = `translateY(${q((1-a)*30)}px)`; return v + ',' + q(a); };
 };
-ESC.foto = (nodo, e, item) => {
-  const f = fotoCat(e.foto || item.foto) || fotoCat('book_avenida');
+/* velo y texto encima de una foto o un clip */
+function sobreImagen(nodo, e, item){
   const fab = item.marca === 'FABBenok';
-  const capa = document.createElement('div'); capa.className = 'foto'; nodo.appendChild(capa);
-  const enc = window.encuadre(Object.assign({}, f, { zoom:1.06 }), W, H, .5, .3, 0); capa.style.cssText += ';' + enc.css;
   const velo = document.createElement('div'); velo.className = 'velo';
   velo.style.background = fab ? 'linear-gradient(180deg,rgba(8,18,56,.5),rgba(0,0,0,.14) 30%,rgba(0,0,0,.28) 55%,rgba(0,0,0,.9) 85%)' : 'linear-gradient(180deg,rgba(0,0,0,.36),rgba(0,0,0,.16) 30%,rgba(0,0,0,.36) 55%,rgba(0,0,0,.88) 85%)';
   nodo.appendChild(velo); nodo.classList.add('oscuro');
-  let pintarTxt = () => '';
-  if (TXT(e)) {
-    const caja = document.createElement('div'); caja.className = 'caja'; caja.style.top = '1000px'; caja.style.bottom = '520px'; caja.style.justifyContent = 'flex-end'; nodo.appendChild(caja);
-    const t = document.createElement('div'); caja.appendChild(t);
-    t.style.cssText = fab ? 'font:400 110px/.95 Anton;text-transform:uppercase;color:#fff' : 'font:italic 400 80px/1.2 "EB Garamond";color:#F4F3EF';
-    const ps = palabras(fab ? TXT(e).toUpperCase() : TXT(e), e.destacado || item.destacado);
-    t.innerHTML = ps.map(p => p.esp ? p.tok : `<span class="w" ${p.d ? `style="color:${fab ? 'var(--am)' : 'var(--ham)'}"` : ''}>${esc(p.tok)}</span>`).join('');
-    encajar(t, caja, fab ? 120 : 84, 40);
-    const ws = [...t.querySelectorAll('.w')];
-    pintarTxt = (lt, d) => { let s = ''; const ent = Math.min(.18, d*.4/ws.length); ws.forEach((w,i) => { const p = eo((lt - .5 - i*ent)/.35); w.style.opacity = p; w.style.transform = `translateY(${q((1-p)*24)}px)`; s += q(p); }); return s; };
-  }
+  if (!TXT(e)) return () => '';
+  const caja = document.createElement('div'); caja.className = 'caja'; caja.style.top = '1000px'; caja.style.bottom = '520px'; caja.style.justifyContent = 'flex-end'; nodo.appendChild(caja);
+  const t = document.createElement('div'); caja.appendChild(t);
+  t.style.cssText = fab ? 'font:400 110px/.95 Anton;text-transform:uppercase;color:#fff' : 'font:italic 400 80px/1.2 "EB Garamond";color:#F4F3EF';
+  const ps = palabras(fab ? TXT(e).toUpperCase() : TXT(e), e.destacado || item.destacado);
+  t.innerHTML = ps.map(p => p.esp ? p.tok : `<span class="w" ${p.d ? `style="color:${fab ? 'var(--am)' : 'var(--ham)'}"` : ''}>${esc(p.tok)}</span>`).join('');
+  encajar(t, caja, fab ? 120 : 84, 40);
+  const ws = [...t.querySelectorAll('.w')];
+  return (lt, d) => { let s = ''; const ent = Math.min(.18, d*.4/ws.length); ws.forEach((w,i) => { const p = eo((lt - .5 - i*ent)/.35); w.style.opacity = p; w.style.transform = `translateY(${q((1-p)*24)}px)`; s += q(p); }); return s; };
+}
+ESC.foto = (nodo, e, item) => {
+  const f = fotoCat(e.foto || item.foto) || fotoCat('book_avenida');
+  const capa = document.createElement('div'); capa.className = 'foto'; nodo.appendChild(capa);
+  const enc = window.encuadre(Object.assign({}, f, { zoom:1.06 }), W, H, .5, .3, 0); capa.style.cssText += ';' + enc.css;
+  const pintarTxt = sobreImagen(nodo, e, item);
   const sigue = !!e.continua;
   return (lt, d) => { const z = 1.08 - .08 * (lt / Math.max(d, .1)); const a = sigue ? 1 : eo(lt/.4); capa.style.transform = `scale(${z.toFixed(4)})`; capa.style.opacity = a; return z.toFixed(4) + pintarTxt(lt, d); };
+};
+/* clip: video real de Fabricio, cuadro a cuadro (plantillas/clips.js los prepara en blanco y negro).
+   Si el clip es más corto que la escena, va y vuelve (ida y vuelta) en vez de cortar. */
+let ESPERAS = [];
+ESC.clip = (nodo, e, item) => {
+  const n = (window.CLIP_CUADROS || {})[e.clip];
+  if (!n) return ESC.foto(nodo, e, item);
+  const img = document.createElement('img'); img.className = 'foto'; img.style.cssText = 'width:1080px;height:1920px;object-fit:cover'; nodo.appendChild(img);
+  const pintarTxt = sobreImagen(nodo, e, item);
+  let actual = 0;
+  return (lt, d) => {
+    const k = Math.max(0, Math.floor(lt * 24 + 1e-6)), P = Math.max(1, 2 * (n - 1)), m = k % P, i = (m < n ? m : P - m) + 1;
+    if (i !== actual) { actual = i; img.src = `../assets/video/cuadros/${e.clip}/${String(i).padStart(4, '0')}.jpg`; ESPERAS.push(img.decode().catch(() => {})); }
+    const z = 1.04 - .04 * (lt / Math.max(d, .1)), a = eo(lt/.3);
+    img.style.transform = `scale(${z.toFixed(4)})`; img.style.opacity = a;
+    return i + ',' + z.toFixed(4) + ',' + q(a) + pintarTxt(lt, d);
+  };
 };
 ESC.carta = (nodo, e, item) => {
   const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
@@ -371,7 +392,7 @@ window.cargar = function(item){
   ESCENAS = sb.map((e, i) => {
     const nodo = document.createElement('div'); nodo.className = 'esc'; R.appendChild(nodo);
     const tipo = ESC[e.motion] ? e.motion : (fab ? 'golpe' : 'palabra');
-    const pintar = (TXT(e) || ['firma','foto','ticket','borrado','lista','contador'].includes(tipo)) ? ESC[tipo](nodo, e, item) : (() => '');
+    const pintar = (TXT(e) || ['firma','foto','clip','ticket','borrado','lista','contador'].includes(tipo)) ? ESC[tipo](nodo, e, item) : (() => '');
     const vo = String(e.vo || '').trim(), mismo = norm(vo) && norm(TXT(e)).includes(norm(vo).slice(0, 40));
     return { nodo, pintar, continua: !!e.continua, a:tt[i][0], b:tt[i][1], vo: (vo && !mismo && tipo !== 'firma') ? vo : '', tipo };
   });
@@ -399,6 +420,7 @@ window.irA = function(t){
       cab.style.color = (oscura && ITEM.marca !== 'FABBenok' && s.tipo !== 'firma') ? '#F4F3EF' : '';
     }
   });
+  if (ESPERAS.length) { const w = ESPERAS; ESPERAS = []; return Promise.all(w).then(() => firma); }
   return firma;
 };
 </script>

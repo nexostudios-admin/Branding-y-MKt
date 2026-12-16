@@ -84,7 +84,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Desde acá arriba se ve tu barrio.",
         "vo": "Desde acá arriba se ve tu barrio.",
         "foto": "book_muro_torre"
@@ -202,7 +202,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "Pasar por tu cuadra sin tocar el timbre",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -216,14 +216,14 @@
         "motion": "foto",
         "texto_pantalla": "Estoy en la parada de siempre.",
         "vo": "Estoy en la parada de siempre.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Hablo con mi hermana. Le digo que estoy bien.",
         "vo": "Hablo con mi hermana. Le digo que estoy bien.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
@@ -532,7 +532,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "Antes te esperaba así: al borde del cordón.",
         "vo": "Antes te esperaba así: al borde del cordón,",
         "foto": "ha_espera_bn"
@@ -1116,7 +1116,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "book_reja",
+    "foto": "fabricio_ventana",
     "eje": "Lo que guardo sin mostrar",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1130,14 +1130,14 @@
         "motion": "foto",
         "texto_pantalla": "Hay cosas tuyas que guardo atrás de una reja.",
         "vo": "Hay cosas tuyas que guardo atrás de una reja.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "No para que no se escapen.",
         "vo": "No para que no se escapen.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–16 s",

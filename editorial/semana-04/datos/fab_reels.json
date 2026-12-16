@@ -7,7 +7,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_corbata",
     "eje": "Construir lo propio, de a un ladrillo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -19,7 +19,7 @@
       {
         "tiempo": "0–4 s",
         "motion": "foto",
-        "foto": "book_muro_torre",
+        "foto": "fabricio_corbata",
         "texto_pantalla": "Toda torre fue un pozo.",
         "vo": "Toda torre fue, alguna vez, un pozo con un cartel."
       },
@@ -39,7 +39,7 @@
       {
         "tiempo": "15–21 s",
         "motion": "foto",
-        "foto": "book_muro_torre",
+        "foto": "fabricio_corbata",
         "texto_pantalla": "Si hoy lo tuyo parece un pozo, estás en la parte que no se fotografía.",
         "vo": "Si hoy lo tuyo parece un pozo, estás en la parte que no se fotografía."
       },
@@ -250,7 +250,7 @@
       },
       {
         "tiempo": "9–14 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "foto": "book_pared_calle",
         "texto_pantalla": "De grandes esperamos con las manos en los bolsillos.",
         "vo": "De grandes esperamos con las manos en los bolsillos."
@@ -450,7 +450,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-10",
-    "foto": "book_reja",
+    "foto": "fabricio_espejo",
     "eje": "La primera versión puede ser fea",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -479,8 +479,8 @@
       },
       {
         "tiempo": "12–17 s",
-        "motion": "foto",
-        "foto": "book_reja",
+        "motion": "clip", "clip": "fabricio_traje_b",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "Nada sale final de entrada. Para eso existe la versión uno.",
         "vo": null
       },
@@ -611,7 +611,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_silla_blanca",
         "texto_pantalla": "Mostrar algo a medio hacer da vergüenza.",
         "vo": "Mostrar algo a medio hacer da vergüenza."
@@ -997,7 +997,7 @@
       },
       {
         "tiempo": "8–13 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_cuclillas",
         "texto_pantalla": "Ahí, sin público, a la altura del piso, se construye todo.",
         "vo": null
@@ -1058,7 +1058,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "foto": "book_estacion_anteojos",
         "texto_pantalla": "Me gustan las cosas que vuelven.",
         "vo": "Me gustan las cosas que vuelven."
@@ -1154,7 +1154,7 @@
       },
       {
         "tiempo": "8–12 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "foto": "book_camara",
         "texto_pantalla": "Atarte las zapatillas ya es salir a la vereda.",
         "vo": null
@@ -1215,7 +1215,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "foto": "book_parada_colectivo",
         "texto_pantalla": "Dejé de hacerme promesas enormes.",
         "vo": "Dejé de hacerme promesas enormes."
@@ -1382,7 +1382,7 @@
       },
       {
         "tiempo": "7–12 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_silla_blanca",
         "texto_pantalla": "Es sentarte a hacerla. Lo demás viene solo.",
         "vo": "Es sentarte a hacerla. Lo demás viene solo."

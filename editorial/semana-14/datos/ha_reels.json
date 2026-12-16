@@ -73,7 +73,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Lo que cae antes de que llegue el frío",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -87,21 +87,21 @@
         "motion": "foto",
         "texto_pantalla": "Bajo una palmera el otoño no se nota.",
         "vo": "Bajo una palmera el otoño no se nota.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Ella no suelta nada: guarda todo arriba, verde, quieto.",
         "vo": "Ella no suelta nada: guarda todo arriba, verde, quieto.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
         "motion": "foto",
         "texto_pantalla": "Yo este año aprendí a soltar como los plátanos de mi cuadra.",
         "vo": "Yo este año aprendí a soltar como los plátanos de mi cuadra.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "15–21 s",
@@ -548,7 +548,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Desde el muro se ven los árboles de la avenida empezando a soltar.",
         "vo": "Desde el muro se ven los árboles de la avenida empezando a soltar.",
         "foto": "book_muro_torre"
@@ -800,7 +800,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "Equinoccio: el día y la noche, empatados",
     "estado": "aprobado",
     "fuente": "Biblioteca Huelga Afectiva, poema 04",
@@ -816,24 +816,24 @@
       },
       {
         "tiempo": "3–10 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
         "vo": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–16 s",
         "motion": "foto",
         "texto_pantalla": "Una canción, una manera de mirar la lluvia,",
         "vo": "Una canción, una manera de mirar la lluvia,",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "16–22 s",
         "motion": "foto",
         "texto_pantalla": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
         "vo": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "22–29 s",
@@ -1086,7 +1086,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "Domingo a la tarde. Las botas al borde del cordón.",
         "vo": "Domingo a la tarde. Las botas al borde del cordón.",
         "foto": "ha_espera_bn"
@@ -1286,7 +1286,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "Esta columna tenía un afiche viejo pegado desde hace años.",
         "vo": "Esta columna tenía un afiche viejo pegado desde hace años.",
         "foto": "book_pared_calle_2"

@@ -201,7 +201,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Coser a mano lo que todavía sirve",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -212,17 +212,17 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "La palmera no cose sus hojas rotas.",
         "vo": "La palmera no cose sus hojas rotas.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Las deja colgar un verano entero, secas, contra el tronco.",
         "vo": "Las deja colgar un verano entero, secas, contra el tronco.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
@@ -404,7 +404,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Clavé la misma tabla de la reja tres veranos seguidos.",
         "vo": "Clavé la misma tabla de la reja tres veranos seguidos.",
         "foto": "book_reja"
@@ -852,7 +852,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "Soltar sin desmentir lo que fue",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -863,17 +863,17 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "No corrí atrás del subte. Lo vi cerrar las puertas.",
         "vo": "No corrí atrás del subte. Lo vi cerrar las puertas.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Iba lleno de gente que no sabía nada de nosotros.",
         "vo": "Iba lleno de gente que no sabía nada de nosotros.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
@@ -1060,7 +1060,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
         "vo": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
         "foto": "ha_espera_bn"

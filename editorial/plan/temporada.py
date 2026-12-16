@@ -94,9 +94,9 @@ PLANOS = {
 CON_FOTO = {'FB-02', 'FB-06', 'FB-09', 'FB-10', 'HA-03'}
 FOTOS = ['book_avenida', 'book_camara', 'book_cuclillas', 'book_estacion_anteojos', 'book_muro_torre', 'book_parada_colectivo',
          'book_pared_calle', 'book_pared_calle_2', 'book_reja', 'book_silla_blanca', 'fabricio_atardecer', 'fabricio_palmera',
-         'book_anden_subte', 'book_avenida_2']
+         'book_anden_subte', 'book_avenida_2', 'fabricio_corbata', 'fabricio_espejo']
 RECORTES = ['book_avenida', 'book_camara', 'book_estacion_anteojos', 'book_muro_torre', 'book_pared_calle', 'book_silla_blanca']
-HA_FOTOS = ['ha_espera_bn', 'book_pared_calle_2', 'fabricio_palmera', 'book_reja', 'book_muro_torre', 'book_anden_subte', 'book_parada_colectivo']
+HA_FOTOS = ['ha_espera_bn', 'book_pared_calle_2', 'fabricio_palmera', 'book_reja', 'book_muro_torre', 'book_anden_subte', 'book_parada_colectivo', 'fabricio_ventana']
 HORAS = {'fab': {'post': '09:00', 'carrusel': '14:00', 'reel': '21:00'}, 'ha': {'post': '10:00', 'carrusel': '16:00', 'reel': '22:00'}}
 PREF = {'fab': 'FABBENOK', 'ha': 'HUELGA_AFECTIVA'}
 FMT = {'post': 'POST', 'carrusel': 'CARRUSEL', 'reel': 'REEL'}

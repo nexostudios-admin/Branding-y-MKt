@@ -7,7 +7,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-02",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_corbata",
     "eje": "El cambio que no hace ruido",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -16,8 +16,8 @@
     "duracion_s": 20,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "Mismo andén. Misma hora.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "Desde afuera parece alguien esperando.", "vo": null, "destacado": "esperando"},
+      {"tiempo": "0–4 s", "motion": "clip", "clip": "fabricio_auto_a", "foto": "fabricio_corbata", "texto_pantalla": "Mismo andén. Misma hora.", "vo": null},
+      {"tiempo": "4–9 s", "motion": "foto", "foto": "fabricio_corbata", "texto_pantalla": "Desde afuera parece alguien esperando.", "vo": null, "destacado": "esperando"},
       {"tiempo": "9–14 s", "motion": "subrayado", "texto_pantalla": "Nadie ve que estás yendo hacia algo que todavía no existe.", "vo": null, "destacado": "todavía no existe"},
       {"tiempo": "14–18 s", "motion": "golpe", "texto_pantalla": "Mañana, mismo andén.", "vo": null},
       {"tiempo": "18–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
@@ -256,7 +256,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-02",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_espejo",
     "eje": "Construir sin público",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -265,10 +265,10 @@
     "duracion_s": 22,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Mirás al costado.", "vo": null},
+      {"tiempo": "0–4 s", "motion": "clip", "clip": "fabricio_traje_b", "foto": "fabricio_espejo", "texto_pantalla": "Mirás al costado.", "vo": null},
       {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Ves el avance de otros: prolijo, editado, con música.", "vo": null},
       {"tiempo": "9–14 s", "motion": "tachado", "texto_pantalla": "Yo no estoy avanzando.", "tachado": "no estoy avanzando", "correccion": "no lo estoy editando", "vo": null},
-      {"tiempo": "14–19 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Volvé a lo tuyo. Sin música también avanza.", "destacado": "también avanza", "vo": null},
+      {"tiempo": "14–19 s", "motion": "foto", "foto": "fabricio_espejo", "texto_pantalla": "Volvé a lo tuyo. Sin música también avanza.", "destacado": "también avanza", "vo": null},
       {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": null}
     ],
     "musica": "Arranca con un tema pop genérico de fondo que se corta de golpe en el segundo 9; sigue solo ambiente de calle hasta la firma.",
@@ -432,7 +432,7 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_avenida_2", "texto_pantalla": "Domingo. Avenida vacía.", "vo": null},
+      {"tiempo": "0–4 s", "motion": "clip", "clip": "fabricio_golf", "foto": "book_avenida_2", "texto_pantalla": "Domingo. Avenida vacía.", "vo": null},
       {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Nadie mira. Igual cuidás el detalle.", "vo": null},
       {"tiempo": "9–14 s", "motion": "maquina", "texto_pantalla": "El margen prolijo. El mensaje contestado. La promesa chica cumplida.", "vo": null},
       {"tiempo": "14–19 s", "motion": "foto", "foto": "book_avenida_2", "texto_pantalla": "La fidelidad empieza en la parte que nadie revisa.", "destacado": "nadie revisa", "vo": null},
@@ -515,7 +515,7 @@
     "duracion_s": 27,
     "voz_en_off": "Cada tanto dejo algo por la mitad. Y el problema nunca es el día que lo dejo. Es la vuelta. Porque volver significa mirar todo lo que no hice. Lo que aprendí es a no mirar tanto. Agarro la cámara, salgo y hago la primera foto mala del día. Después, ya estoy de vuelta.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_camara", "texto_pantalla": "Cada tanto dejo algo por la mitad.", "vo": "Cada tanto dejo algo por la mitad."},
+      {"tiempo": "0–5 s", "motion": "clip", "clip": "fabricio_auto_a", "foto": "book_camara", "texto_pantalla": "Cada tanto dejo algo por la mitad.", "vo": "Cada tanto dejo algo por la mitad."},
       {"tiempo": "5–11 s", "motion": "subrayado", "texto_pantalla": "El problema nunca es dejarlo. Es volver.", "destacado": "Es volver.", "vo": "Y el problema nunca es el día que lo dejo. Es la vuelta. Porque volver significa mirar todo lo que no hice."},
       {"tiempo": "11–17 s", "motion": "tachado", "texto_pantalla": "Primero tengo que ponerme al día.", "tachado": "ponerme al día", "correccion": "hacer una sola cosa", "vo": "Lo que aprendí es a no mirar tanto."},
       {"tiempo": "17–24 s", "motion": "foto", "foto": "book_camara", "texto_pantalla": "La primera foto del día sale mala. Después, ya volví.", "destacado": "ya volví", "vo": "Agarro la cámara, salgo y hago la primera foto mala del día. Después, ya estoy de vuelta."},

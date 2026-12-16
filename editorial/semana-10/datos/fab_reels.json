@@ -289,7 +289,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-06",
-    "foto": "book_reja",
+    "foto": "fabricio_corbata",
     "eje": "Decir «no sé» en voz alta",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -303,7 +303,7 @@
         "motion": "foto",
         "texto_pantalla": "Me agarro la cabeza cuando no entiendo algo.",
         "vo": "Me agarro la cabeza cuando no entiendo algo.",
-        "foto": "book_reja"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",
@@ -442,7 +442,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Pensé que ser honesto era contarlo todo.",
         "vo": "Pensé que ser honesto era contarlo todo.",
         "foto": "book_avenida_2"
@@ -662,7 +662,7 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Me costó el doble subir este muro sin pedir que me hicieran pie.",
         "vo": null,
         "foto": "book_muro_torre"
@@ -733,7 +733,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Tengo una cara de «todo bajo control» muy bien ensayada.",
         "vo": "Tengo una cara de todo bajo control muy bien ensayada.",
         "foto": "book_estacion_anteojos"
@@ -1077,7 +1077,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Domingo. Silla, silencio y una pregunta que no se va.",
         "vo": null,
         "foto": "book_silla_blanca"
@@ -1230,7 +1230,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Al atardecer me siento y no pido nada.",
         "vo": "Al atardecer me siento y no pido nada.",
         "foto": "fabricio_atardecer"
@@ -1285,7 +1285,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_corbata",
     "eje": "Decir «me equivoqué» y seguir trabajando",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1299,7 +1299,7 @@
         "motion": "foto",
         "texto_pantalla": "Me equivoqué de andén. Me di cuenta cuando el subte ya arrancaba.",
         "vo": "Me equivoqué de andén. Me di cuenta cuando el subte ya arrancaba.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",
@@ -1368,7 +1368,7 @@
       },
       {
         "tiempo": "3–9 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Lo vi a las nueve y cinco. Podía taparlo o contarlo.",
         "vo": "Lo vi a las nueve y cinco. Podía taparlo o contarlo.",
         "foto": "book_avenida_2"

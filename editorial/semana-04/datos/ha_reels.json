@@ -90,7 +90,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_pared_calle_2",
         "texto_pantalla": "Toda la vida esperé cosas que llegan:",
         "vo": "Toda la vida esperé cosas que llegan:"
@@ -369,7 +369,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Dejar agua para lo que todavía no llegó",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -380,15 +380,15 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
-        "foto": "fabricio_palmera",
+        "motion": "clip", "clip": "fabricio_auto_b",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Esta palmera tiene más años que yo.",
         "vo": "Esta palmera tiene más años que yo."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Alguien la regó cuando era un palo flaco en la vereda.",
         "vo": "Alguien la regó cuando era un palo flaco en la vereda."
       },
@@ -676,7 +676,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_muro_torre",
         "texto_pantalla": "La torre de atrás la levantaron en un año.",
         "vo": "La torre de atrás la levantaron en un año."
@@ -1039,7 +1039,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "Regarse a uno también",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1051,14 +1051,14 @@
       {
         "tiempo": "0–5 s",
         "motion": "foto",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Sábado, en la parada. Llamé para decir que no iba.",
         "vo": "Sábado, en la parada. Llamé para decir que no iba."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Del otro lado no entendían: siempre iba.",
         "vo": "Del otro lado no entendían: siempre iba."
       },

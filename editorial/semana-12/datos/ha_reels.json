@@ -986,7 +986,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_reja",
+    "foto": "fabricio_ventana",
     "eje": "Enterarme por otros de que cambié",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -997,24 +997,24 @@
     "storyboard": [
       {
         "tiempo": "0–6 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Alguien me sacó esta foto contra una reja de madera.",
         "vo": "Alguien me sacó esta foto contra una reja de madera.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "6–12 s",
         "motion": "foto",
         "texto_pantalla": "Cuando la vi, tardé en reconocerme.",
         "vo": "Cuando la vi, tardé en reconocerme.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "12–18 s",
         "motion": "foto",
         "texto_pantalla": "Esa mirada no la tenía en diciembre.",
         "vo": "Esa mirada no la tenía en diciembre.",
-        "foto": "book_reja",
+        "foto": "fabricio_ventana",
         "destacado": "en diciembre"
       },
       {

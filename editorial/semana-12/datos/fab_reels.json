@@ -84,7 +84,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "En enero me senté a pensar qué quería.",
         "vo": "En enero me senté a pensar qué quería para este año.",
         "foto": "book_silla_blanca"
@@ -293,7 +293,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "ESCENA 2 · MIÉRCOLES 8:20",
         "vo": null,
         "foto": "book_anden_subte"
@@ -757,7 +757,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-02",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_espejo",
     "eje": "Cambiar en serio es lo que repetís cuando nadie mira",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -771,7 +771,7 @@
         "motion": "foto",
         "texto_pantalla": "ESCENA 5 · VIERNES 20:00",
         "vo": null,
-        "foto": "book_muro_torre"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "4–9 s",
@@ -791,7 +791,7 @@
         "motion": "foto",
         "texto_pantalla": "Vos tampoco te vas a ver cambiar en una semana. Seguí igual.",
         "vo": null,
-        "foto": "book_muro_torre",
+        "foto": "fabricio_espejo",
         "destacado": "Seguí igual."
       },
       {
@@ -902,7 +902,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "ESCENA 7 · SÁBADO 17:30",
         "vo": null,
         "foto": "book_pared_calle_2"
@@ -963,7 +963,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Plan de enero, versión dos.",
         "vo": null,
         "foto": "book_reja"
@@ -1023,7 +1023,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_corbata",
     "eje": "Lo nuevo empieza antes de que se note",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1034,10 +1034,10 @@
     "storyboard": [
       {
         "tiempo": "0–6 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Nadie vio crecer esta palmera.",
         "vo": "Nadie vio crecer esta palmera. Un día ya estaba, enorme.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "6–11 s",
@@ -1057,7 +1057,7 @@
         "motion": "foto",
         "texto_pantalla": "Pero sigue creciendo mientras seguís regando.",
         "vo": "Pero sigue creciendo mientras vos seguís regando.",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_corbata",
         "destacado": "seguís regando"
       },
       {
@@ -1233,7 +1233,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Lunes. Todo parece listo.",
         "vo": null,
         "foto": "book_pared_calle"

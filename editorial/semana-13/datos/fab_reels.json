@@ -24,7 +24,7 @@
       },
       {
         "tiempo": "4–9 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Mismo tipo. Otra idea en la cabeza.",
         "vo": null,
         "foto": "book_avenida",
@@ -211,7 +211,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-02",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_corbata",
     "eje": "Escuchar antes de tener razón",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -222,10 +222,10 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Arriba del muro todo se ve claro.",
         "vo": null,
-        "foto": "book_muro_torre"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",
@@ -245,7 +245,7 @@
         "motion": "foto",
         "texto_pantalla": "Bajar a escuchar no es perder altura. Es ganar voces.",
         "vo": null,
-        "foto": "book_muro_torre",
+        "foto": "fabricio_corbata",
         "destacado": "ganar voces"
       },
       {
@@ -558,7 +558,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Revisar lo que pensás no tiene épica.",
         "vo": null,
         "foto": "book_silla_blanca"
@@ -618,7 +618,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-02",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_espejo",
     "eje": "Corregir el rumbo en movimiento",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -632,7 +632,7 @@
         "motion": "foto",
         "texto_pantalla": "Cielo nublado. No se ve lejos.",
         "vo": null,
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "4–9 s",
@@ -654,7 +654,7 @@
         "motion": "foto",
         "texto_pantalla": "El rumbo se corrige mejor si ya estás andando.",
         "vo": null,
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_espejo",
         "destacado": "si ya estás andando"
       },
       {
@@ -1034,7 +1034,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Vos ves tu idea desde un solo lugar.",
         "vo": null,
         "foto": "book_estacion_anteojos"
@@ -1225,7 +1225,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-02",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Cambiar el cómo sin soltar el para qué",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1239,7 +1239,7 @@
         "motion": "foto",
         "texto_pantalla": "Mirar al costado no es distraerse.",
         "vo": null,
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",
@@ -1260,7 +1260,7 @@
         "motion": "foto",
         "texto_pantalla": "Mismo para qué. Otro cómo.",
         "vo": null,
-        "foto": "book_pared_calle_2",
+        "foto": "fabricio_corbata",
         "destacado": "Otro cómo."
       },
       {

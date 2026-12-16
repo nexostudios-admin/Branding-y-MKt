@@ -1,12 +1,13 @@
 // Renderiza reels a MP4 (1080x1920, 24 fps, H.264) con el motor plantillas/reel.html y les mezcla la música.
-// Uso: node plantillas/exportar_reels.js <semana-NN|ruta.json> [filtro] [--salida dir] [--workers N] [--crf N]
+// Uso: node plantillas/exportar_reels.js <semana-NN|ruta.json> [filtro] [--salida dir] [--workers N] [--crf N] [--lista ids.txt] [--forzar]
+// --lista: solo los ids que figuran en ese archivo (por ejemplo plan/material_nuevo_cambios.txt).
 // Sin --salida, deja cada video en PROYECTO/<MARCA>/<MES>/SEMANA_NN/REELS/<id>.mp4
 const path = require('path'), fs = require('fs'), { spawn } = require('child_process');
 let chromium; try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require('/opt/node-tools/node_modules/playwright')); }
 const raiz = path.resolve(__dirname, '..');
 const args = process.argv.slice(2), opt = k => { const i = args.indexOf(k); return i >= 0 ? args.splice(i, 2)[1] : null; };
-const salida = opt('--salida'), WORKERS = Number(opt('--workers') || 3), CRF = opt('--crf') || '23', FPS = 24;
-const [fuente, filtro = ''] = args;
+const lista = opt('--lista'), salida = opt('--salida'), WORKERS = Number(opt('--workers') || 3), CRF = opt('--crf') || '23', FPS = 24;
+const [fuente, filtro = ''] = args.filter(a => !a.startsWith('--'));
 const MESES = ['ENERO','FEBRERO','MARZO','ABRIL','MAYO','JUNIO','JULIO','AGOSTO','SEPTIEMBRE','OCTUBRE','NOVIEMBRE','DICIEMBRE'];
 
 function cargarItems(){
@@ -46,7 +47,9 @@ async function renderReel(page, item){
   return { out, n, tomadas, mp3: !!mp3 };
 }
 (async () => {
-  const items = cargarItems().filter(i => !filtro || i.id.includes(filtro));
+  require('./clips.js')();                            // cuadros de los clips de video (solo si faltan)
+  const ids = lista ? new Set(fs.readFileSync(lista, 'utf8').split(/\s+/).filter(Boolean)) : null;
+  const items = cargarItems().filter(i => (!filtro || i.id.includes(filtro)) && (!ids || ids.has(i.id)));
   const pend = items.filter(i => !fs.existsSync(destino(i)) || args.includes('--forzar'));
   console.log(`${items.length} reels, ${pend.length} por renderizar`);
   const b = await chromium.launch();

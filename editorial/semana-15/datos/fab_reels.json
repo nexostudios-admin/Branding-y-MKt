@@ -219,7 +219,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Hábito viejo, anotado a máquina.",
         "vo": null,
         "foto": "book_muro_torre"
@@ -282,7 +282,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-06",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_espejo",
     "eje": "Un hábito viejo no se borra: se reemplaza",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -293,10 +293,10 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "En la parada siempre hago lo mismo.",
         "vo": "En la parada siempre hago lo mismo: saco el teléfono sin pensar.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "5–10 s",
@@ -320,7 +320,7 @@
         "motion": "foto",
         "texto_pantalla": "No siempre sale. Pero el hueco ya tiene dueño.",
         "vo": "No siempre sale. Pero el hueco ya tiene dueño.",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_espejo",
         "destacado": "ya tiene dueño"
       },
       {
@@ -363,7 +363,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "ESCENA 2 · MIÉRCOLES 18:30",
         "vo": null,
         "foto": "book_pared_calle"
@@ -436,7 +436,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Me gusta que me atiendan bien.",
         "vo": "Me gusta que me atiendan bien.",
         "foto": "book_silla_blanca"
@@ -502,7 +502,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "ESCENA 4 · JUEVES 19:40",
         "vo": null,
         "foto": "fabricio_atardecer"
@@ -643,7 +643,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "El día en que todos se fueron de la idea.",
         "vo": null,
         "foto": "book_avenida"
@@ -721,7 +721,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "ESCENA 5 · VIERNES 15:00",
         "vo": null,
         "foto": "book_anden_subte"
@@ -793,7 +793,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "No me gustan los finales.",
         "vo": "No me gustan los finales.",
         "foto": "book_avenida_2"
@@ -1198,7 +1198,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Pascua. Vuelvo a la estación de siempre.",
         "vo": null,
         "foto": "book_estacion_anteojos"
@@ -1327,7 +1327,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-10",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Después de Pascua: cuidar lo que recién empieza",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1341,7 +1341,7 @@
         "motion": "foto",
         "texto_pantalla": "Nota para mí, lunes.",
         "vo": null,
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–10 s",
@@ -1366,7 +1366,7 @@
         "motion": "foto",
         "texto_pantalla": "Despacio también cuenta.",
         "vo": null,
-        "foto": "book_pared_calle_2",
+        "foto": "fabricio_corbata",
         "destacado": "también cuenta"
       },
       {
@@ -1409,7 +1409,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Me entusiasmo fácil con lo nuevo.",
         "vo": "Me entusiasmo fácil con lo nuevo.",
         "foto": "book_reja"

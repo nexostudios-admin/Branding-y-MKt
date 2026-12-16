@@ -93,7 +93,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Martes. Vereda. La cámara todavía apagada.",
         "vo": null,
         "foto": "book_camara"
@@ -159,7 +159,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Escuchar también es una postura.",
         "vo": "Escuchar también es una postura.",
         "foto": "book_cuclillas"
@@ -298,7 +298,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Miércoles, 19:10. Una llamada en la parada.",
         "vo": null,
         "foto": "book_parada_colectivo"
@@ -368,7 +368,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Cosas que solo se escuchan cuando dejás de hablar:",
         "vo": null,
         "foto": "book_pared_calle"
@@ -514,7 +514,7 @@
       },
       {
         "tiempo": "3–6 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Lo que te dijeron esta semana:",
         "vo": null,
         "foto": "book_estacion_anteojos"
@@ -573,7 +573,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Escuchar una crítica sin que te defina",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -584,10 +584,10 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Algunas críticas tardan una semana en entrar.",
         "vo": "Hay críticas que tardan una semana en entrar.",
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "5–8 s",
@@ -657,7 +657,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Viernes. Se apaga la semana.",
         "vo": null,
         "foto": "fabricio_atardecer"
@@ -1214,7 +1214,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Oraba como quien manda un audio largo y corta.",
         "vo": "Oraba como quien manda un audio largo y corta.",
         "foto": "book_muro_torre"
@@ -1357,7 +1357,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Primer lunes de marzo. La calle vuelve a hacer ruido.",
         "vo": null,
         "foto": "book_pared_calle"
@@ -1416,7 +1416,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Marzo: escucharte antes de llenar la agenda",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1430,7 +1430,7 @@
         "motion": "foto",
         "texto_pantalla": "Este marzo no hice lista de metas.",
         "vo": "Este marzo no hice una lista de metas.",
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–7 s",

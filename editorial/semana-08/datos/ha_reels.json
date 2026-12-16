@@ -70,7 +70,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Las manos saben el camino",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -84,14 +84,14 @@
         "motion": "foto",
         "texto_pantalla": "Me siento bajo la palmera donde me enseñaste a trenzar hojas.",
         "vo": "Me siento bajo la palmera donde me enseñaste a trenzar hojas.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "6–12 s",
         "motion": "foto",
         "texto_pantalla": "Ya no me acuerdo de cómo era tu risa.",
         "vo": "Ya no me acuerdo de cómo era tu risa.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "12–18 s",
@@ -199,7 +199,7 @@
     "storyboard": [
       {
         "tiempo": "0–6 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "La reja del club huele a madera mojada después de la lluvia.",
         "vo": "La reja del club huele a madera mojada después de la lluvia.",
         "foto": "book_reja"
@@ -808,7 +808,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "Lo que queda en la piel",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -822,14 +822,14 @@
         "motion": "foto",
         "texto_pantalla": "Te esperé en esta parada todo enero, a la hora de más sol.",
         "vo": "Te esperé en esta parada todo enero, a la hora de más sol.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "6–12 s",
         "motion": "foto",
         "texto_pantalla": "Me quedó el brazo izquierdo más quemado que el derecho.",
         "vo": "Me quedó el brazo izquierdo más quemado que el derecho.",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "destacado": "más quemado que el derecho"
       },
       {

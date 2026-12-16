@@ -76,7 +76,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Andén lleno. Nadie sabe lo que sabés hacer.",
         "foto": "book_anden_subte",
         "vo": null
@@ -335,7 +335,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Cuando saco una foto pienso en quién la va a mirar.",
         "foto": "book_camara",
         "vo": "Cuando saco una foto pienso en quién la va a mirar."
@@ -667,7 +667,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-02",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Seguir a todos no es tener rumbo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -678,16 +678,16 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Todos miran para el mismo lado.",
-        "foto": "book_pared_calle_2",
+        "foto": "fabricio_corbata",
         "vo": null
       },
       {
         "tiempo": "4–9 s",
         "motion": "foto",
         "texto_pantalla": "Yo miro al costado.",
-        "foto": "book_pared_calle_2",
+        "foto": "fabricio_corbata",
         "destacado": "al costado",
         "vo": null
       },
@@ -938,7 +938,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Misma avenida. Segundo intento.",
         "foto": "book_avenida",
         "vo": null
@@ -993,7 +993,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_espejo",
     "eje": "Descansar también es confiar",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1004,9 +1004,9 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Si paro un día, se viene todo abajo.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_espejo",
         "vo": "Durante un tiempo sentí que si paraba un día, se venía todo abajo."
       },
       {
@@ -1028,7 +1028,7 @@
         "tiempo": "16–22 s",
         "motion": "foto",
         "texto_pantalla": "Parar es acordarme de quién lo sostiene.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_espejo",
         "destacado": "quién lo sostiene",
         "vo": "Parar el domingo no es abandonar lo que construyo. Es acordarme de quién lo sostiene."
       },
@@ -1275,7 +1275,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Anteojos negros. Cara de nada.",
         "foto": "book_estacion_anteojos",
         "vo": null

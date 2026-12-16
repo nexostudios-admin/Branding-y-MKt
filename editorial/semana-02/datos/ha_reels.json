@@ -229,7 +229,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Cocinar para los que faltan",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -243,7 +243,7 @@
         "motion": "foto",
         "texto_pantalla": "La cocina hervía. Salí a sentarme bajo la palmera del fondo.",
         "vo": "La cocina hervía. Salí a sentarme bajo la palmera del fondo.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "4–9 s",
@@ -257,7 +257,7 @@
         "texto_pantalla": "Tan chico al lado del árbol, me acuerdo de quién lo plantó.",
         "vo": "Tan chico al lado del árbol, me acuerdo de quién lo plantó.",
         "destacado": "quién lo plantó",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "14–18 s",
@@ -613,7 +613,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "Salí al portón para llamarte. Adentro no se escuchaba nada.",
         "vo": "Salí al portón para llamarte. Adentro no se escuchaba nada.",
         "foto": "book_reja"
@@ -1059,7 +1059,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "Lo que la casa guarda de los que se fueron",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1073,7 +1073,7 @@
         "motion": "foto",
         "texto_pantalla": "26 de diciembre. Andén casi vacío, olor a frenos y a verano.",
         "vo": "26 de diciembre. Andén casi vacío, olor a frenos y a verano.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "4–8 s",
@@ -1086,7 +1086,7 @@
         "motion": "foto",
         "texto_pantalla": "Fuentes tapadas con aluminio, un pan dulce empezado, una planta en maceta.",
         "vo": "Fuentes tapadas con papel de aluminio, un pan dulce empezado, una planta en maceta.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "13–17 s",

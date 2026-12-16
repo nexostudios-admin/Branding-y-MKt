@@ -169,7 +169,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_reja",
+    "foto": "fabricio_ventana",
     "eje": "Lo que la casa todavía escucha",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -178,8 +178,8 @@
     "duracion_s": 27,
     "voz_en_off": "La reja de casa chirría desde siempre. Nunca la aceité: era la manera de saber que llegabas. Ahora chirría con el viento, y yo me doy vuelta igual.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "La reja de casa chirría desde siempre.", "vo": "La reja de casa chirría desde siempre."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "Nunca la aceité: era la manera de saber que llegabas.", "vo": "Nunca la aceité: era la manera de saber que llegabas.", "destacado": "saber que llegabas"},
+      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "La reja de casa chirría desde siempre.", "vo": "La reja de casa chirría desde siempre."},
+      {"tiempo": "5–11 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Nunca la aceité: era la manera de saber que llegabas.", "vo": "Nunca la aceité: era la manera de saber que llegabas.", "destacado": "saber que llegabas"},
       {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Ahora chirría con el viento,", "vo": "Ahora chirría con el viento,"},
       {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "y yo me doy vuelta igual.", "vo": "y yo me doy vuelta igual.", "destacado": "me doy vuelta igual"},
       {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
@@ -472,7 +472,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "La mesa del domingo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -481,8 +481,8 @@
     "duracion_s": 27,
     "voz_en_off": "Domingo. La parada. El colectivo que no llega. Llamo para avisar que voy tarde al almuerzo. Del otro lado: «Andá tranquilo, te tapamos el plato». Una casa es un plato tapado con otro plato, esperándote.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_parada_colectivo", "texto_pantalla": "Domingo. La parada. El colectivo que no llega.", "vo": "Domingo. La parada. El colectivo que no llega."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_parada_colectivo", "texto_pantalla": "Llamo para avisar que voy tarde al almuerzo.", "vo": "Llamo para avisar que voy tarde al almuerzo."},
+      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Domingo. La parada. El colectivo que no llega.", "vo": "Domingo. La parada. El colectivo que no llega."},
+      {"tiempo": "5–11 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Llamo para avisar que voy tarde al almuerzo.", "vo": "Llamo para avisar que voy tarde al almuerzo."},
       {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Del otro lado: «Andá tranquilo, te tapamos el plato».", "vo": "Del otro lado: «Andá tranquilo, te tapamos el plato»."},
       {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Una casa es un plato tapado con otro plato, esperándote.", "vo": "Una casa es un plato tapado con otro plato, esperándote.", "destacado": "esperándote"},
       {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}

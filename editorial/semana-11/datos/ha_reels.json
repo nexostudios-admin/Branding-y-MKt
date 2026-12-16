@@ -207,7 +207,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "En esta parada aprendí que el último pasa a las 0:40.",
         "vo": "En esta parada aprendí que el último pasa a las 0:40.",
         "foto": "book_parada_colectivo"
@@ -875,7 +875,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_reja",
+    "foto": "fabricio_ventana",
     "eje": "Quedarse con la forma de mirar que alguien dejó",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -889,14 +889,14 @@
         "motion": "foto",
         "texto_pantalla": "Contra esta reja me dijiste que te ibas.",
         "vo": "Contra esta reja me dijiste que te ibas.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Me agarré la cabeza para no agarrarte a vos.",
         "vo": "Me agarré la cabeza para no agarrarte a vos.",
-        "foto": "book_reja"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",

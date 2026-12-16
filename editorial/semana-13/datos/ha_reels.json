@@ -72,7 +72,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "Haber querido no es una deuda pendiente",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -83,16 +83,16 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "En el andén cada uno sube al tren que le toca.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "vo": "En el andén cada uno sube al tren que le toca."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Te vi del otro lado, esperando el que va para el otro lado.",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "vo": "Te vi del otro lado, esperando el que va para el otro lado."
       },
       {
@@ -594,7 +594,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Cambiar de gustos sin pedir disculpas",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -607,14 +607,14 @@
         "tiempo": "0–5 s",
         "motion": "foto",
         "texto_pantalla": "Antes me aburría quedarme quieto. Decía que la calma era para los viejos.",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "vo": "Antes me aburría quedarme quieto. Decía que la calma era para los viejos."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Hoy me siento bajo esta palmera y no pido que pase nada.",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "vo": "Hoy me siento bajo esta palmera y no pido que pase nada."
       },
       {
@@ -735,7 +735,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Antes me daba vértigo la altura.",
         "foto": "book_muro_torre",
         "vo": "Antes me daba vértigo la altura."
@@ -789,7 +789,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "Tengo derecho a cambiar de dirección",
     "estado": "aprobado",
     "fuente": "Biblioteca Huelga Afectiva, poema 03",
@@ -809,14 +809,14 @@
         "tiempo": "4–10 s",
         "motion": "foto",
         "texto_pantalla": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "vo": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise."
       },
       {
         "tiempo": "10–16 s",
         "motion": "foto",
         "texto_pantalla": "También tengo derecho a cambiar de dirección,",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "vo": "También tengo derecho a cambiar de dirección,"
       },
       {

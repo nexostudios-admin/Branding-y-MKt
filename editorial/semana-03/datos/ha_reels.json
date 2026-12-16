@@ -381,7 +381,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Devolver lo que no es mío",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -393,14 +393,14 @@
       {
         "tiempo": "0–5 s",
         "motion": "foto",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver.",
         "vo": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver."
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Tu buzo. Tu llave. Tu libro.",
         "vo": "Tu buzo. Tu llave. Tu libro."
       },
@@ -913,7 +913,7 @@
     "storyboard": [
       {
         "tiempo": "0–7 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "foto": "book_muro_torre",
         "texto_pantalla": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.",
         "vo": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos."
@@ -1130,7 +1130,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_ventana",
     "eje": "No me llevo el tamaño en que me achiqué",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1142,14 +1142,14 @@
       {
         "tiempo": "0–5 s",
         "motion": "foto",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "En el andén me corría siempre, aunque nadie viniera.",
         "vo": "En el andén me corría siempre, aunque nadie viniera."
       },
       {
         "tiempo": "5–11 s",
         "motion": "foto",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_ventana",
         "texto_pantalla": "Hoy me quedé parado en el medio",
         "destacado": "en el medio",
         "vo": "Hoy me quedé parado en el medio"

@@ -12,9 +12,10 @@ import sys
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 FOTOS = {'book_anden_subte', 'book_avenida', 'book_avenida_2', 'book_camara', 'book_cuclillas', 'book_estacion_anteojos',
          'book_muro_torre', 'book_parada_colectivo', 'book_pared_calle', 'book_pared_calle_2', 'book_reja', 'book_silla_blanca',
-         'fabricio_atardecer', 'fabricio_palmera', 'ha_espera_bn'}
-MOTION = {'fab': {'golpe', 'tachado', 'maquina', 'foto', 'lista', 'contador', 'subrayado', 'firma'},
-          'ha': {'palabra', 'pincel', 'carta', 'notas', 'ticket', 'afiche', 'foto', 'borrado', 'firma'}}
+         'fabricio_atardecer', 'fabricio_palmera', 'ha_espera_bn',
+         'fabricio_corbata', 'fabricio_espejo', 'fabricio_ventana'}
+MOTION = {'fab': {'golpe', 'tachado', 'maquina', 'foto', 'clip', 'lista', 'contador', 'subrayado', 'firma'},
+          'ha': {'palabra', 'pincel', 'carta', 'notas', 'ticket', 'afiche', 'foto', 'clip', 'borrado', 'firma'}}
 PROHIBIDAS = ['zona de confort', 'mejor versión de vos', 'mejor version de vos', 'vibra alta', 'manifestar', 'todo pasa por algo',
               'el universo', 'sé tu propio jefe', 'potenciar', 'sinergia', 'desbloque', 'empoder', 'en un mundo donde',
               'cigarr', 'alcohol', 'cerveza', 'vino ', 'fernet']

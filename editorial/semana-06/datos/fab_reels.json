@@ -71,7 +71,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-02",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_espejo",
     "eje": "El límite como material de obra",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -91,7 +91,7 @@
         "motion": "foto",
         "texto_pantalla": "El recorrido no lo elegís. La frecuencia, tampoco.",
         "vo": null,
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "9–14 s",
@@ -512,7 +512,7 @@
       },
       {
         "tiempo": "4–9 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Nadie se siente chico.",
         "vo": null,
         "foto": "fabricio_palmera"
@@ -982,7 +982,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_corbata",
     "eje": "El «se supone» del ambiente",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -993,10 +993,10 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Detrás mío hay una torre de vidrio.",
         "vo": "Detrás mío hay una torre de vidrio.",
-        "foto": "book_muro_torre"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",
@@ -1358,7 +1358,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Esta silla no me hace creativo.",
         "vo": "Esta silla no me hace creativo.",
         "foto": "book_silla_blanca"
@@ -1428,7 +1428,7 @@
       },
       {
         "tiempo": "4–10 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "El sol se va. La obra queda para mañana.",
         "vo": null,
         "foto": "fabricio_atardecer"

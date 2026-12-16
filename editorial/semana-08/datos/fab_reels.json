@@ -145,7 +145,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "book_reja",
+    "foto": "fabricio_corbata",
     "eje": "Lo que sentís dice qué te importa; la agenda, no",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -157,7 +157,7 @@
       {
         "tiempo": "0–5 s",
         "motion": "foto",
-        "foto": "book_reja",
+        "foto": "fabricio_corbata",
         "texto_pantalla": "Dije que sí. El cuerpo ya había dicho que no.",
         "vo": "Me pasó más de una vez: dije que sí a algo y el cuerpo ya había dicho que no."
       },
@@ -820,7 +820,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_espejo",
     "eje": "Tomarte en serio lo que te entusiasma",
     "estado": "aprobado",
     "fuente": "Biblioteca FABBenok, frase 02",
@@ -831,8 +831,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
-        "foto": "book_muro_torre",
+        "motion": "clip", "clip": "fabricio_golf",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "Esa idea que contás en voz baja.",
         "vo": null
       },
@@ -852,7 +852,7 @@
       {
         "tiempo": "17–22 s",
         "motion": "foto",
-        "foto": "book_muro_torre",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "Eso ya alcanza para darle una hora.",
         "vo": "Eso ya alcanza para darle una hora."
       },
@@ -966,7 +966,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_pared_calle",
         "texto_pantalla": "¿Qué harías hoy si nadie te pidiera nada?",
         "vo": "¿Qué harías hoy si nadie te pidiera nada?"
@@ -1101,7 +1101,7 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "foto": "book_avenida",
         "texto_pantalla": "La fe no te saca de la avenida.",
         "vo": null
@@ -1212,7 +1212,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-06",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_espejo",
     "eje": "Carnaval: la máscara de «todo bien»",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1224,7 +1224,7 @@
       {
         "tiempo": "0–5 s",
         "motion": "foto",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "Lunes de carnaval. Andén medio vacío.",
         "vo": "Lunes de carnaval. El subte medio vacío."
       },
@@ -1243,7 +1243,7 @@
       {
         "tiempo": "15–21 s",
         "motion": "foto",
-        "foto": "book_anden_subte",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "Hoy me lo permito un rato, aunque no tenga disfraz.",
         "vo": "Hoy me lo voy a permitir un rato, aunque no tenga disfraz."
       },

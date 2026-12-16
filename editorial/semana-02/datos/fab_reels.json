@@ -179,7 +179,7 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Acá hace calor. La postal insiste con nieve.",
         "vo": null,
         "foto": "book_avenida"
@@ -488,7 +488,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "El minuto antes de entrar.",
         "vo": "Siempre hay un minuto antes de entrar a la casa donde se festeja. Me quedo afuera, apoyado en la pared, y respiro.",
         "foto": "book_pared_calle"
@@ -551,7 +551,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-02",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_espejo",
     "eje": "Nochebuena: la mesa real, no la de la foto",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -571,7 +571,7 @@
         "motion": "foto",
         "texto_pantalla": "Todas las casas del barrio suenan igual.",
         "vo": null,
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "9–14 s",
@@ -870,7 +870,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Te contaron la Navidad en fotocopia.",
         "vo": null,
         "foto": "book_avenida_2"
@@ -951,7 +951,7 @@
       },
       {
         "tiempo": "4–10 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Hay ideas que parecen imposibles",
         "vo": null,
         "foto": "book_muro_torre"
@@ -1260,7 +1260,7 @@
       },
       {
         "tiempo": "8–13 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Todos llegamos a algún lado sumando pasos que nadie cuenta.",
         "vo": null,
         "foto": "book_estacion_anteojos"
@@ -1327,7 +1327,7 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "No el año entero. Algo chico.",
         "vo": null,
         "foto": "book_silla_blanca"
@@ -1485,7 +1485,7 @@
       },
       {
         "tiempo": "4–9 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Hoy todos se cuidan de que no les tomen el pelo.",
         "vo": null,
         "foto": "book_pared_calle"
@@ -1541,7 +1541,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-10",
-    "foto": "book_pared_calle_2",
+    "foto": "fabricio_corbata",
     "eje": "Creer sin ser ingenuo (Día de los Inocentes)",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1555,7 +1555,7 @@
         "motion": "foto",
         "texto_pantalla": "Fotocopia de 2026: algunas partes salieron borrosas.",
         "vo": null,
-        "foto": "book_pared_calle_2"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–9 s",

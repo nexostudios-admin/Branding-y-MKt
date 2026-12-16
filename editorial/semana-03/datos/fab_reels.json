@@ -846,7 +846,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "book_muro_torre",
+    "foto": "fabricio_corbata",
     "eje": "El año cambia solo; el entorno lo cambiás vos",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -858,7 +858,7 @@
       {
         "tiempo": "0–4 s",
         "motion": "foto",
-        "foto": "book_muro_torre",
+        "foto": "fabricio_corbata",
         "texto_pantalla": "Pensé que el muro era el límite.",
         "vo": "Durante mucho tiempo pensé que el muro era el límite."
       },
@@ -932,7 +932,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "foto": "book_pared_calle_2",
         "texto_pantalla": "Empiezo el año con más preguntas que respuestas.",
         "vo": "Empiezo el año con más preguntas que respuestas. Y ya no me asusta."
@@ -1086,7 +1086,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "foto": "book_reja",
         "texto_pantalla": "Hay días en que todo parece cerrado.",
         "vo": null
@@ -1303,7 +1303,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-10",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_espejo",
     "eje": "Agradecer sin maquillar el año",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1315,7 +1315,7 @@
       {
         "tiempo": "0–4 s",
         "motion": "foto",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_espejo",
         "texto_pantalla": "A veces necesito verme chico.",
         "vo": "A veces necesito verme chico para agradecer bien."
       },

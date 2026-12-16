@@ -18,6 +18,9 @@ const C = {
   book_silla_blanca:      { src:'book/book_silla_blanca.jpg',      w:1365, h:1706, fx:.48, fy:.10, desc:'Sentado en una silla blanca de diseño, piernas cruzadas, fondo amarillo y urbano.' },
   fabricio_atardecer:     { src:'fabricio_atardecer.jpg',          w:1537, h:1023, fx:.48, fy:.17, evitarX:.74, desc:'Sentado al atardecer con anteojos negros, luz cálida detrás (horizontal; a la derecha hay un cartel comercial que no debe verse).' },
   fabricio_palmera:       { src:'fabricio_palmera.jpg',            w:941,  h:1672, fx:.40, fy:.46, desc:'Sentado bajo una palmera enorme, cielo nublado, figura chica en el paisaje.' },
+  fabricio_corbata:       { src:'fabricio_corbata.jpg',            w:1350, h:1800, fx:.53, fy:.22, desc:'Selfie en la vereda con saco negro, corbata roja y anteojos negros; pared blanca a la izquierda.' },
+  fabricio_espejo:        { src:'fabricio_espejo.jpg',             w:1350, h:1800, fx:.41, fy:.31, desc:'Foto en el espejo de cuerpo entero, campera mostaza y anteojos negros, celular en la mano.' },
+  fabricio_ventana:       { src:'fabricio_ventana.jpg',            w:1060, h:1800, fx:.25, fy:.47, desc:'Sentado en una silla junto a una ventana con plantas, mano en el mentón, mesa de madera adelante (editada con Meta AI; marca de agua recortada).' },
   ha_espera_bn:           { src:'ha_espera_bn.jpg',                w:820,  h:1020, fx:.65, fy:.55, desc:'Piernas y botas al borde del cordón, en blanco y negro (sin rostro): la espera.' },
 };
 window.CATALOGO = C;

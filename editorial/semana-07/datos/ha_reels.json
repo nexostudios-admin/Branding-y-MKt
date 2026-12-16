@@ -135,7 +135,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Amistades que llegaron a destiempo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -149,7 +149,7 @@
         "motion": "foto",
         "texto_pantalla": "Nos sentábamos acá a esperar que pasara la tormenta.",
         "vo": "Nos sentábamos acá a esperar que pasara la tormenta.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "4–9 s",
@@ -162,7 +162,7 @@
         "motion": "foto",
         "texto_pantalla": "Estaba ocupado en que no te fueras.",
         "vo": "Estaba ocupado en que no te fueras.",
-        "foto": "fabricio_palmera",
+        "foto": "fabricio_ventana",
         "destacado": "en que no te fueras"
       },
       {
@@ -812,7 +812,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "No ser el de la foto vieja",
     "estado": "aprobado",
     "fuente": "Biblioteca Huelga Afectiva, poema 03",
@@ -823,17 +823,17 @@
     "storyboard": [
       {
         "tiempo": "0–3 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "No te debo una versión de mí",
         "vo": "",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "3–8 s",
         "motion": "foto",
         "texto_pantalla": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.",
         "vo": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.",
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_ventana",
         "destacado": "que te quise"
       },
       {

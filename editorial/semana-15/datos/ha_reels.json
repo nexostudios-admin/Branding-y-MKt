@@ -7,7 +7,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_ventana",
     "eje": "Lo que me enseñaron sin decírmelo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -21,14 +21,14 @@
         "motion": "foto",
         "texto_pantalla": "Alguien plantó esta palmera sin saber quién se iba a sentar abajo.",
         "vo": "Alguien plantó esta palmera sin saber quién se iba a sentar abajo.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Nunca la vio así de alta.",
         "vo": "Nunca la vio así de alta.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
@@ -616,7 +616,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "HA-03",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_ventana",
     "eje": "Viernes Santo: el día quieto que nos enseñó a esperar",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -627,17 +627,17 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_b",
         "texto_pantalla": "Viernes feriado. El colectivo pasa cada cuarenta minutos.",
         "vo": "Viernes feriado. El colectivo pasa cada cuarenta minutos.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "5–10 s",
         "motion": "foto",
         "texto_pantalla": "Mi vieja esperaba sin mirar la hora: contaba los árboles.",
         "vo": "Mi vieja esperaba sin mirar la hora: contaba los árboles.",
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_ventana"
       },
       {
         "tiempo": "10–15 s",
@@ -951,7 +951,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Los sábados esperaba en el cordón a que llegara mi viejo del trabajo.",
         "vo": "Los sábados esperaba en el cordón a que llegara mi viejo del trabajo.",
         "foto": "ha_espera_bn"

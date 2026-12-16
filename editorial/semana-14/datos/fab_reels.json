@@ -226,7 +226,7 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_golf",
         "texto_pantalla": "Cada pedido, cada duda, cada firma.",
         "vo": null,
         "foto": "book_silla_blanca"
@@ -279,7 +279,7 @@
     "formato": "reel",
     "numero": 2,
     "plano": "FB-06",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_espejo",
     "eje": "Delegar: soltar el control sin soltar el trabajo",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -293,7 +293,7 @@
         "motion": "foto",
         "texto_pantalla": "En el andén nadie maneja nada.",
         "vo": "En el andén nadie maneja nada.",
-        "foto": "book_anden_subte"
+        "foto": "fabricio_espejo"
       },
       {
         "tiempo": "4–10 s",
@@ -564,7 +564,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Antes de arrancar lo nuevo, vacié el bolso.",
         "vo": null,
         "foto": "book_cuclillas"
@@ -1157,7 +1157,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-06",
-    "foto": "fabricio_palmera",
+    "foto": "fabricio_corbata",
     "eje": "Domingo de Ramos: no vivir del aplauso",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -1171,7 +1171,7 @@
         "motion": "foto",
         "texto_pantalla": "Debajo de algo tan grande, nadie te mira.",
         "vo": "Debajo de algo tan grande, nadie te mira.",
-        "foto": "fabricio_palmera"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "5–10 s",

@@ -344,7 +344,7 @@
     "formato": "reel",
     "numero": 3,
     "plano": "FB-02",
-    "foto": "book_parada_colectivo",
+    "foto": "fabricio_corbata",
     "eje": "Miércoles de Ceniza: lo que queda cuando se quema lo que sobra",
     "estado": "borrador",
     "fuente": "Nuevo",
@@ -358,7 +358,7 @@
         "motion": "foto",
         "texto_pantalla": "Te preguntan por teléfono: «¿Y de qué trabajás ahora?»",
         "vo": null,
-        "foto": "book_parada_colectivo"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–8 s",
@@ -390,7 +390,7 @@
         "motion": "foto",
         "texto_pantalla": "Eso también es a qué te dedicás.",
         "vo": null,
-        "foto": "book_parada_colectivo",
+        "foto": "fabricio_corbata",
         "destacado": "a qué te dedicás"
       },
       {
@@ -649,7 +649,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Viernes, 18:40. Apoyado en la columna.",
         "vo": null,
         "foto": "book_pared_calle_2"
@@ -845,7 +845,7 @@
     "formato": "reel",
     "numero": 1,
     "plano": "FB-10",
-    "foto": "book_anden_subte",
+    "foto": "fabricio_corbata",
     "eje": "Seguir con preguntas abiertas",
     "estado": "aprobado",
     "fuente": "Biblioteca FABBenok, frase 04",
@@ -859,7 +859,7 @@
         "motion": "foto",
         "texto_pantalla": "Sábado. Andén casi vacío.",
         "vo": null,
-        "foto": "book_anden_subte"
+        "foto": "fabricio_corbata"
       },
       {
         "tiempo": "4–8 s",
@@ -872,7 +872,7 @@
         "motion": "foto",
         "texto_pantalla": "La fe no elimina las preguntas. Te da motivos para seguir caminando mientras buscás respuestas.",
         "vo": null,
-        "foto": "book_anden_subte",
+        "foto": "fabricio_corbata",
         "destacado": "seguir caminando"
       },
       {
@@ -985,7 +985,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "¿Estoy seguro de lo que hago? No siempre.",
         "vo": "Me preguntan si estoy seguro de lo que hago. La verdad, no siempre.",
         "foto": "book_avenida_2"
@@ -1122,7 +1122,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Mesa para dos: vos y tu proyecto.",
         "vo": null,
         "foto": "book_silla_blanca"
@@ -1193,7 +1193,7 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_b",
         "texto_pantalla": "Me enamoré de muchas ideas.",
         "vo": "Me enamoré de muchas ideas. Duraron lo que dura un entusiasmo.",
         "foto": "book_estacion_anteojos"
@@ -1260,7 +1260,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_traje_a",
         "texto_pantalla": "Lunes, 8:00. Desde el muro se ve toda la semana.",
         "vo": null,
         "foto": "book_muro_torre"
@@ -1391,7 +1391,7 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "foto",
+        "motion": "clip", "clip": "fabricio_auto_a",
         "texto_pantalla": "Lunes. Parada. Teléfono en la mano.",
         "vo": null,
         "foto": "book_parada_colectivo"
