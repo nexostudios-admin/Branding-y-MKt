@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "FABBENOK_2027-03-23_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Antes de soltar lo viejo, fijate si no lo dejaste a medias",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La lista de cosas para dejar",
+    "concepto": "Una lista mecanografiada de cosas para abandonar que, al llegar al último ítem, cambia de verbo: no hay que dejarlo, hay que cerrarlo.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lista de cosas que voy a dejar este año:",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Para dejar:",
+        "vo": null,
+        "lineas": [
+          "El curso a medias",
+          "El cuaderno de ideas",
+          "El proyecto del sábado"
+        ]
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Voy a dejar el proyecto del sábado.",
+        "vo": null,
+        "tachado": "dejar",
+        "correccion": "terminar"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hay cosas que no se sueltan: se cierran.",
+        "vo": null,
+        "destacado": "se cierran"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir y piano cinematográfico con pulso, en mayor, 86 bpm, que se detiene en seco en la palabra corregida.",
+    "portada": {
+      "texto": "LO VOY A DEJAR"
+    },
+    "caption": "Dejar algo a medias y cerrarlo no son lo mismo, aunque los dos te liberen la agenda.\nUno te deja una deuda; el otro, una lección.\n¿Qué cosa de tu lista merece un cierre y no un abandono?",
+    "hashtags": [
+      "#fabbenok",
+      "#proceso",
+      "#terminar",
+      "#soltar",
+      "#reels",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-23_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_cuclillas",
+    "eje": "Antes de soltar lo viejo, fijate si no lo dejaste a medias",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que había dejado tirado",
+    "concepto": "Fabricio en cuclillas en la calle, en clave de película: se agacha a juntar lo que había dejado a medias y descubre que no eran cosas nuevas sino las mismas, con polvo.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 1 · MARTES 8:05",
+        "vo": null,
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Me agaché a juntar lo que había dejado tirado.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "foto",
+        "texto_pantalla": "No eran cosas nuevas. Eran las mismas, con polvo.",
+        "vo": null,
+        "foto": "book_cuclillas",
+        "destacado": "con polvo"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "PRIMERO TERMINAR. DESPUÉS SOLTAR.",
+        "vo": null,
+        "destacado": "TERMINAR"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso grave de contrabajo y cuerdas en menor, 72 bpm, con un golpe de bombo en el cartel final y silencio antes del loop.",
+    "portada": {
+      "texto": "PRIMERO TERMINAR"
+    },
+    "caption": "A veces lo que buscás afuera está tirado en tu propia vereda.\nAntes de salir a empezar otra cosa, mirá lo que quedó en el piso.\n¿Qué vas a levantar antes de soltar?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#proyectos",
+      "#terminar",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-23_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "Antes de soltar lo viejo, fijate si no lo dejaste a medias",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La idea más fácil",
+    "concepto": "Fabricio en la estación, primera persona: cada vez que algo se pone difícil aparece una idea nueva que promete ser más fácil, y esta vez decide quedarse con la difícil.",
+    "duracion_s": 24,
+    "voz_en_off": "Cada vez que algo se pone difícil, aparece una idea nueva que promete ser más fácil. La conozco. Es la misma de siempre con otra ropa. Esta vez me quedo un rato más con la difícil. A ver qué tenía para enseñarme.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Cada vez que algo se pone difícil, aparece una idea nueva.",
+        "vo": "Cada vez que algo se pone difícil, aparece una idea nueva que promete ser más fácil.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La conozco. Es la misma de siempre con otra ropa.",
+        "vo": "La conozco. Es la misma de siempre con otra ropa.",
+        "destacado": "con otra ropa"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Esta vez me quedo un rato más con la difícil.",
+        "vo": "Esta vez me quedo un rato más con la difícil."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "foto",
+        "texto_pantalla": "A ver qué tenía para enseñarme.",
+        "vo": "A ver qué tenía para enseñarme.",
+        "foto": "book_estacion_anteojos",
+        "destacado": "para enseñarme"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con delay y bajo sereno, en mayor, 80 bpm; se apaga suave y retoma el primer acorde.",
+    "portada": {
+      "texto": "LA IDEA MÁS FÁCIL"
+    },
+    "caption": "Las ideas nuevas tienen un talento: aparecen justo cuando la vieja pide esfuerzo.\nNo todas son una salida; algunas son una excusa bien vestida.\n¿Qué idea nueva te está tentando para no terminar la anterior?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#constancia",
+      "#personal",
+      "#reels",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-24_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_muro_torre",
+    "eje": "Un hábito viejo no se borra: se reemplaza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El primer gesto de la mañana",
+    "concepto": "Fotocopia en alto contraste de Fabricio sentado en el muro; una nota a máquina sobre el hábito de mirar el celular al despertar se corrige a mano por un reemplazo concreto.",
+    "duracion_s": 27,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hábito viejo, anotado a máquina.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo primero que hago al despertar: mirar el celular.",
+        "vo": null,
+        "destacado": "mirar el celular"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Mañana no lo miro.",
+        "vo": null,
+        "tachado": "no lo miro",
+        "correccion": "lo dejo lejos y abro la ventana"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "maquina",
+        "texto_pantalla": "La prohibición pierde. La costumbre nueva gana.",
+        "vo": null,
+        "destacado": "La costumbre nueva gana."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "foto",
+        "texto_pantalla": "Mismo muro. Otra mañana.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir sobre un bajo eléctrico pausado y un pad de sintetizador, en mayor, 76 bpm; la campanita del carro marca el loop.",
+    "portada": {
+      "texto": "MAÑANA NO LO MIRO"
+    },
+    "caption": "Prometerte «mañana no lo hago» casi nunca alcanza.\nDecidir qué vas a hacer en su lugar, sí.\n¿Cuál es tu primer gesto de la mañana y por qué lo cambiarías?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#habitos",
+      "#mañanas",
+      "#reels",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-24_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_parada_colectivo",
+    "eje": "Un hábito viejo no se borra: se reemplaza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La parada",
+    "concepto": "Fabricio en la parada de colectivo cuenta en primera persona que no pudo dejar de sacar el teléfono al esperar, hasta que le dio a ese rato otro uso.",
+    "duracion_s": 25,
+    "voz_en_off": "En la parada siempre hago lo mismo: saco el teléfono sin pensar. Probé dejar de hacerlo y no pude. Entonces probé otra cosa: mirar la calle y anotar una idea. No siempre sale. Pero el hueco ya tiene dueño.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "En la parada siempre hago lo mismo.",
+        "vo": "En la parada siempre hago lo mismo: saco el teléfono sin pensar.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Probé dejar de hacerlo. No pude.",
+        "vo": "Probé dejar de hacerlo y no pude."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Entonces probé otra cosa:",
+        "vo": "Entonces probé otra cosa: mirar la calle y anotar una idea.",
+        "lineas": [
+          "Mirar la calle",
+          "Anotar una idea",
+          "Esperar sin apuro"
+        ]
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "foto",
+        "texto_pantalla": "No siempre sale. Pero el hueco ya tiene dueño.",
+        "vo": "No siempre sale. Pero el hueco ya tiene dueño.",
+        "foto": "book_parada_colectivo",
+        "destacado": "ya tiene dueño"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano eléctrico cálido y percusión con escobillas, en mayor, 90 bpm, con el ruido lejano de un colectivo que frena antes de la firma.",
+    "portada": {
+      "texto": "EN LA PARADA"
+    },
+    "caption": "Hay ratos muertos que ocupamos en automático.\nNo hace falta prohibirlos: alcanza con decidir para qué los querés.\n¿Qué hacés vos mientras esperás el colectivo?",
+    "hashtags": [
+      "#fabbenok",
+      "#habitos",
+      "#colectivo",
+      "#personal",
+      "#reels",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-24_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "eje": "Un hábito viejo no se borra: se reemplaza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La silla de lo viejo",
+    "concepto": "Fabricio contra la columna, en clave de película: un hábito viejo no se va porque lo echás, se va cuando otro ocupa su silla; un contador marca que se cambia de a una costumbre.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 2 · MIÉRCOLES 18:30",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Un hábito viejo no se va porque lo echás.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Se va cuando otro ocupa su silla.",
+        "vo": null,
+        "destacado": "ocupa su silla"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "contador",
+        "texto_pantalla": "costumbre por vez. No diez.",
+        "vo": null,
+        "numero": 1
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Elegí cuál.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "cuál"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas en pizzicato y piano con pulso, en menor que resuelve a mayor, 84 bpm; el último acorde queda abierto para el loop.",
+    "portada": {
+      "texto": "SE VA CUANDO OTRO LLEGA"
+    },
+    "caption": "Querer cambiar todo junto es la forma más rápida de no cambiar nada.\nUna costumbre por vez, con su reemplazo y su horario.\n¿Cuál elegís para empezar?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#habitos",
+      "#cambio",
+      "#reels",
+      "#marzo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-25_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "Jueves Santo: el trabajo de agacharse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me cuesta servir bien",
+    "concepto": "Fabricio en la silla blanca reconoce en primera persona la distancia entre cuánto le gusta que lo sirvan bien y cuánto le cuesta servir bien.",
+    "duracion_s": 25,
+    "voz_en_off": "Me gusta que me atiendan bien. Me cuesta más atender bien a otro. Esa diferencia dice algo de mí. Hoy quiero achicarla: hacer por alguien lo que me gustaría que hagan por mí, sin anotarlo en ningún lado.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me gusta que me atiendan bien.",
+        "vo": "Me gusta que me atiendan bien.",
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Me cuesta más atender bien a otro.",
+        "vo": "Me cuesta más atender bien a otro.",
+        "destacado": "Me cuesta más"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Esa diferencia dice algo de mí.",
+        "vo": "Esa diferencia dice algo de mí."
+      },
+      {
+        "tiempo": "15–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy quiero achicarla. Sin anotarlo en ningún lado.",
+        "vo": "Hoy quiero achicarla: hacer por alguien lo que me gustaría que hagan por mí, sin anotarlo en ningún lado.",
+        "foto": "book_silla_blanca",
+        "destacado": "achicarla"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano solo, cercano y con pedal, en mayor, 70 bpm; una cuerda grave entra en la última frase y se queda para el loop.",
+    "portada": {
+      "texto": "ME CUESTA SERVIR BIEN"
+    },
+    "caption": "Exigir buena atención es fácil; darla con la misma vara, no tanto.\nJueves Santo es buen día para medir esa distancia sin culpa y con ganas de achicarla.\n¿En qué lugar te gustaría atender mejor a los demás?",
+    "hashtags": [
+      "#fabbenok",
+      "#personal",
+      "#servir",
+      "#juevessanto",
+      "#semanasanta",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-25_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "Jueves Santo: el trabajo de agacharse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Los que no salen en la foto",
+    "concepto": "Fabricio al atardecer, en clave de película: una lista de quienes no aparecen en la foto de la cena y una invitación a agradecerles con las manos.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 4 · JUEVES 19:40",
+        "vo": null,
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hay gente que no aparece en la foto de la cena.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Son los que:",
+        "vo": null,
+        "lineas": [
+          "Pusieron la mesa",
+          "Lavaron los platos",
+          "Llevaron a alguien a su casa"
+        ]
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hoy agradeceles con las manos, no con un posteo.",
+        "vo": null,
+        "destacado": "con las manos"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas cálidas y guitarra acústica con arpegio lento, en mayor, 74 bpm, con un final que se apaga como la luz del atardecer.",
+    "portada": {
+      "texto": "LOS QUE NO SALEN"
+    },
+    "caption": "Detrás de cada cena hay alguien que llegó antes y se fue después.\nUn gracias dicho mientras secás los platos vale más que una foto.\nMandáselo a alguien que siempre queda fuera de la foto.",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#gratitud",
+      "#servir",
+      "#juevessanto",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-25_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Jueves Santo: el trabajo de agacharse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Se llama servir",
+    "concepto": "Tipografía de impacto sobre negro: tres negaciones que describen algo sin nombrarlo, hasta que aparece la palabra servir.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO HACE RUIDO.",
+        "vo": null,
+        "destacado": "RUIDO"
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO JUNTA APLAUSOS.",
+        "vo": null,
+        "destacado": "APLAUSOS"
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO TIENE ESCENARIO.",
+        "vo": null,
+        "destacado": "ESCENARIO"
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "golpe",
+        "texto_pantalla": "SE LLAMA SERVIR.",
+        "vo": null,
+        "destacado": "SERVIR"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y SOSTIENE TODO LO DEMÁS.",
+        "vo": null,
+        "destacado": "SOSTIENE"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y cuerdas en staccato, en menor, 92 bpm, un golpe por palabra; el silencio de la firma devuelve al primer golpe.",
+    "portada": {
+      "texto": "SE LLAMA SERVIR"
+    },
+    "caption": "Lo que más sostiene una casa, un equipo o una comunidad casi nunca se ve.\nHoy es un buen día para nombrarlo.\n¿A quién reconocerías hoy por lo que hace sin ruido?",
+    "hashtags": [
+      "#fabbenok",
+      "#impacto",
+      "#servir",
+      "#juevessanto",
+      "#semanasanta",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-26_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Viernes Santo: cuando parece que todo terminó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La idea sigue acá",
+    "concepto": "Collage animado: un recorte de Fabricio en la avenida sobre papel, rodeado de las frases que otros dijeron de su idea; al final queda solo él y la idea, pegada con cinta.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "El día en que todos se fueron de la idea.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que dijeron:",
+        "vo": null,
+        "lineas": [
+          "«No va a funcionar»",
+          "«Eso ya se hizo»",
+          "«Esperá a que sea buen momento»"
+        ]
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "SE FUERON.",
+        "vo": null,
+        "destacado": "SE FUERON"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA IDEA SIGUE ACÁ.",
+        "vo": null,
+        "destacado": "SIGUE ACÁ"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Y yo también.",
+        "vo": null,
+        "foto": "book_avenida",
+        "destacado": "yo también"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano cinematográfico con pulso y cuerdas graves, en menor, 78 bpm, con el sonido de la cinta que se despega en cada cambio; vuelve al primer acorde.",
+    "portada": {
+      "texto": "LA IDEA SIGUE ACÁ"
+    },
+    "caption": "Hay un momento en que los que acompañaban se bajan y la idea queda sola en tus manos.\nNo es el final de la idea. Es la prueba de si era tuya.\n¿Qué idea seguís sosteniendo aunque te hayas quedado solo?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#ideas",
+      "#creatividad",
+      "#viernessanto",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-26_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Viernes Santo: cuando parece que todo terminó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Andén vacío",
+    "concepto": "Fabricio en el andén de subte en clave de película, un feriado a la tarde: hay días que parecen el último de algo y no conviene apurarlos ni maquillarlos.",
+    "duracion_s": 28,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 5 · VIERNES 15:00",
+        "vo": null,
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Feriado. El andén casi vacío.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay días que parecen el último de algo.",
+        "vo": null,
+        "foto": "book_anden_subte",
+        "destacado": "el último de algo"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "maquina",
+        "texto_pantalla": "No los apures. No los maquilles.",
+        "vo": null
+      },
+      {
+        "tiempo": "20–25 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hay cosas que solo se entienden quedándose.",
+        "vo": null,
+        "destacado": "quedándose"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cello solo con reverberación de estación y un pulso de piano muy grave, en menor, 64 bpm; el eco del último acorde enlaza con el inicio.",
+    "portada": {
+      "texto": "NO LO APURES"
+    },
+    "caption": "Viernes Santo pide algo difícil: no saltar enseguida a la parte en que todo se arregla.\nQuedarse en lo que duele, sin dramatizarlo y sin taparlo.\n¿Qué estás tratando de apurar que necesita su tiempo?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#viernessanto",
+      "#semanasanta",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-26_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Viernes Santo: cuando parece que todo terminó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me quedo en el viernes",
+    "concepto": "Fabricio de frente en la avenida, gesto sereno: en primera persona dice que siempre quiere saltar al final feliz y que hoy elige quedarse en el viernes.",
+    "duracion_s": 25,
+    "voz_en_off": "No me gustan los finales. Siempre quiero saltar a la parte en que todo se arregla. Hoy no. Hoy me quedo en el viernes, sin apurar el domingo. Lo que tenga que aprender está acá.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "No me gustan los finales.",
+        "vo": "No me gustan los finales.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "Siempre quiero saltar a la parte en que todo se arregla.",
+        "vo": "Siempre quiero saltar a la parte en que todo se arregla."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hoy no. Hoy me quedo en el viernes.",
+        "vo": "Hoy no. Hoy me quedo en el viernes, sin apurar el domingo.",
+        "destacado": "me quedo en el viernes"
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Sin apurar el domingo.",
+        "vo": "Lo que tenga que aprender está acá.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano y cuerdas muy suaves, en menor, 68 bpm, casi sin percusión; un acorde suspendido queda sin resolver para el loop.",
+    "portada": {
+      "texto": "ME QUEDO EN EL VIERNES"
+    },
+    "caption": "Saltear el dolor para llegar rápido al alivio es tentador.\nPero hay aprendizajes que solo están del lado del viernes.\n¿Qué estás tratando de saltear?",
+    "hashtags": [
+      "#fabbenok",
+      "#personal",
+      "#viernessanto",
+      "#semanasanta",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-27_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_camara",
+    "eje": "Sábado Santo: el día del medio, cuando todavía no pasa nada",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 04",
+    "titulo": "Sigo caminando",
+    "concepto": "Fotocopia en alto contraste de Fabricio caminando con la cámara: un sábado lleno de preguntas, y la frase sobre la fe que no elimina las preguntas se escribe a máquina mientras él sigue avanzando.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Sábado. Más preguntas que respuestas.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "¿Y si no sale? ¿Y si me equivoqué? ¿Y ahora qué?",
+        "vo": null,
+        "destacado": "¿Y ahora qué?"
+      },
+      {
+        "tiempo": "9–18 s",
+        "motion": "maquina",
+        "texto_pantalla": "La fe no elimina las preguntas. Te da motivos para seguir caminando mientras buscás respuestas.",
+        "vo": null,
+        "destacado": "seguir caminando"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Las preguntas vienen conmigo.",
+        "vo": null,
+        "foto": "book_camara",
+        "destacado": "vienen conmigo"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir sobre piano cinematográfico con pulso, en mayor, 82 bpm; pasos lentos en la vereda acompañan la última escena.",
+    "portada": {
+      "texto": "MÁS PREGUNTAS QUE RESPUESTAS"
+    },
+    "caption": "El sábado es el día de las preguntas sin contestar.\nCreer no te exime de hacerlas: te da con qué seguir mientras tanto.\n¿Qué pregunta te acompaña esta Semana Santa?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#fe",
+      "#sabadosanto",
+      "#semanasanta",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-27_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Sábado Santo: el día del medio, cuando todavía no pasa nada",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Plan para el sábado",
+    "concepto": "Texto mecanografiado de una lista de tareas para el sábado: la meta de tener todo resuelto se corrige a mano por algo más posible.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Plan para el sábado:",
+        "vo": null
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Tener todo resuelto antes del domingo.",
+        "vo": null,
+        "tachado": "Tener todo resuelto",
+        "correccion": "Estar presente"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que sí entra:",
+        "vo": null,
+        "lineas": [
+          "Dormir bien",
+          "Cocinar algo lento",
+          "Llamar a alguien"
+        ]
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No todo se resuelve en un día. Algunas cosas se esperan.",
+        "vo": null,
+        "destacado": "se esperan"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Marimba suave y guitarra con cuerdas de nailon, en mayor, 84 bpm, que se frena de golpe en la corrección y retoma tranquila.",
+    "portada": {
+      "texto": "PLAN PARA EL SÁBADO"
+    },
+    "caption": "Querer cerrar todo antes de que empiece lo nuevo es una forma de ansiedad con buena letra.\nHay días en que alcanza con estar.\n¿Qué entra en tu sábado si sacás la urgencia?",
+    "hashtags": [
+      "#fabbenok",
+      "#proceso",
+      "#sabadosanto",
+      "#esperar",
+      "#descanso",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-27_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_cuclillas",
+    "eje": "Sábado Santo: el día del medio, cuando todavía no pasa nada",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ato los cordones",
+    "concepto": "Fabricio en cuclillas en la calle cuenta en primera persona que antes llenaba la agenda para no sentir la incertidumbre y ahora se ata los cordones y espera listo.",
+    "duracion_s": 26,
+    "voz_en_off": "Hay días en que no sé qué viene. Antes me desesperaba y llenaba la agenda para no sentirlo. Ahora me ato los cordones y espero. No es resignación. Es estar listo para cuando llegue.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay días en que no sé qué viene.",
+        "vo": "Hay días en que no sé qué viene.",
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "Antes llenaba la agenda para no sentirlo.",
+        "vo": "Antes me desesperaba y llenaba la agenda para no sentirlo."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Ahora ato los cordones y espero.",
+        "vo": "Ahora me ato los cordones y espero.",
+        "foto": "book_cuclillas",
+        "destacado": "y espero"
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No es resignación. Es estar listo para cuando llegue.",
+        "vo": "No es resignación. Es estar listo para cuando llegue.",
+        "destacado": "estar listo"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico redondo y pad cálido, en menor que resuelve a mayor, 76 bpm; un golpe suave de caja marca el último cambio.",
+    "portada": {
+      "texto": "ATO LOS CORDONES"
+    },
+    "caption": "Esperar con los brazos cruzados y esperar preparado se parecen solo de lejos.\nUno se rinde. El otro se alista.\n¿Cómo esperás vos lo que todavía no llega?",
+    "hashtags": [
+      "#fabbenok",
+      "#personal",
+      "#esperar",
+      "#sabadosanto",
+      "#reels",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-28_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "Pascua: volver a empezar con las marcas puestas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Amanece",
+    "concepto": "Fabricio sentado en el muro un domingo temprano, en clave de película: lo que se rompió el viernes no volvió igual, volvió distinto, y lo nuevo no hace ruido, amanece.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 7 · DOMINGO 7:30",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Domingo temprano. La ciudad todavía duerme.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que se rompió el viernes no volvió igual.",
+        "vo": null,
+        "foto": "book_muro_torre",
+        "destacado": "no volvió igual"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "VOLVIÓ DISTINTO.",
+        "vo": null,
+        "destacado": "DISTINTO"
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo nuevo no siempre hace ruido. A veces solo amanece.",
+        "vo": null,
+        "destacado": "amanece"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano cinematográfico con pulso y cuerdas que crecen, en mayor, 86 bpm; un acorde luminoso en la última frase y silencio breve antes del loop.",
+    "portada": {
+      "texto": "VOLVIÓ DISTINTO"
+    },
+    "caption": "La Pascua no llega con estruendo: llega temprano, cuando casi nadie mira.\nLo nuevo de verdad suele empezar así, en voz baja.\n¿Qué está amaneciendo en vos esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#pascua",
+      "#fe",
+      "#volveraempezar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-28_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Pascua: volver a empezar con las marcas puestas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Viernes, sábado, domingo",
+    "concepto": "Tipografía de impacto sobre negro: tres días en tres palabras, y el domingo es el que da vuelta la historia; el final vuelve al viernes para el loop.",
+    "duracion_s": 17,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "VIERNES: SE TERMINÓ.",
+        "vo": null,
+        "destacado": "SE TERMINÓ"
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "SÁBADO: SILENCIO.",
+        "vo": null,
+        "destacado": "SILENCIO"
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "DOMINGO: OTRA VEZ.",
+        "vo": null,
+        "destacado": "OTRA VEZ"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO DESDE CERO. DESDE VOS.",
+        "vo": null,
+        "destacado": "DESDE VOS"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo profundo y coro sin palabras, en mayor, 90 bpm, un golpe por día; el último golpe se sostiene y corta seco para volver al principio.",
+    "portada": {
+      "texto": "DOMINGO: OTRA VEZ"
+    },
+    "caption": "Tres días bastan para contar una historia que se repite en muchas vidas.\nAlgo se termina, hay un silencio largo y, un día, otra vez.\nFelices Pascuas. ¿En qué día de los tres estás hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#impacto",
+      "#pascua",
+      "#fe",
+      "#semanasanta",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-28_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "Pascua: volver a empezar con las marcas puestas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mismo andén, otro tren",
+    "concepto": "Collage animado: un recorte de Fabricio en la estación sobre papel y dos listas pegadas con cinta, lo que se lleva y lo que deja en el andén.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Pascua. Vuelvo a la estación de siempre.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que me llevo:",
+        "vo": null,
+        "lineas": [
+          "Lo que aprendí",
+          "Las marcas",
+          "Ganas nuevas"
+        ]
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que dejo en el andén:",
+        "vo": null,
+        "lineas": [
+          "La culpa vieja",
+          "El «ya fue»"
+        ]
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "MISMO ANDÉN. OTRO TREN.",
+        "vo": null,
+        "destacado": "OTRO TREN"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ukelele y palmas suaves, lo-fi cálido en mayor, 88 bpm, con el sonido de la cinta que se despega en cada cambio y una campana de estación antes de la firma.",
+    "portada": {
+      "texto": "MISMO ANDÉN, OTRO TREN"
+    },
+    "caption": "Volver a empezar no siempre implica cambiar de lugar.\nA veces es la misma estación, con otra valija.\n¿Qué te llevás y qué dejás en el andén esta Pascua?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#pascua",
+      "#volveraempezar",
+      "#reels",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-29_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "eje": "Después de Pascua: cuidar lo que recién empieza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La página nueva",
+    "concepto": "Fabricio contra la columna un lunes temprano, en clave de película: el fin de semana fue para dar vuelta la página y el lunes es para escribir en ella; un «cuando tenga tiempo» se corrige por una hora concreta.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 8 · LUNES 8:20",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "El fin de semana fue para dar vuelta la página.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "El lunes es para escribir en la página nueva.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "escribir"
+      },
+      {
+        "tiempo": "14–21 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo retomo cuando tenga tiempo.",
+        "vo": null,
+        "tachado": "cuando tenga tiempo",
+        "correccion": "hoy a la noche, media hora"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano con pulso y bajo eléctrico, en mayor, 88 bpm, con un tic de reloj que se suma en la corrección; corte seco antes de la firma.",
+    "portada": {
+      "texto": "LA PÁGINA NUEVA"
+    },
+    "caption": "Dar vuelta la página es lindo. Escribir en ella es otra cosa.\n«Cuando tenga tiempo» es la manera más amable de decir «nunca».\n¿A qué hora vas a escribir en tu página nueva hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#lunes",
+      "#volveraempezar",
+      "#rutina",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-29_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_pared_calle_2",
+    "eje": "Después de Pascua: cuidar lo que recién empieza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Para que no se caiga",
+    "concepto": "Fotocopia en alto contraste de Fabricio pensativo junto a la columna; una nota a máquina avisa que lo nuevo se cae a mitad de semana y una lista dice cómo sostenerlo.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Nota para mí, lunes.",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo que empezó el domingo se cae el miércoles si no lo cuido.",
+        "vo": null,
+        "destacado": "el miércoles"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Para que no se caiga:",
+        "vo": null,
+        "lineas": [
+          "Horario fijo",
+          "Poca gente sabe",
+          "Nada de exigencias"
+        ]
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "foto",
+        "texto_pantalla": "Despacio también cuenta.",
+        "vo": null,
+        "foto": "book_pared_calle_2",
+        "destacado": "también cuenta"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir, contrabajo y escobillas, en mayor, 80 bpm; la campanita del carro cierra la última línea y abre el loop.",
+    "portada": {
+      "texto": "PARA QUE NO SE CAIGA"
+    },
+    "caption": "Los comienzos tienen una crisis previsible: la mitad de la primera semana.\nSaberlo de antemano ayuda a no tomarla como un fracaso.\n¿Qué te ayuda a vos a sostener algo nuevo?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#lunes",
+      "#habitos",
+      "#reels",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-29_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "Después de Pascua: cuidar lo que recién empieza",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La segunda semana",
+    "concepto": "Fabricio contra la reja, mirada intensa: en primera persona cuenta que lo difícil no es entusiasmarse con lo nuevo sino la segunda semana, cuando ya no es novedad y todavía no es costumbre.",
+    "duracion_s": 27,
+    "voz_en_off": "Me entusiasmo fácil con lo nuevo. Lo que me cuesta es la segunda semana, cuando ya no es novedad y todavía no es costumbre. Ahí aprendí a no pedirle resultados. Solo le pido que siga.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me entusiasmo fácil con lo nuevo.",
+        "vo": "Me entusiasmo fácil con lo nuevo.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que me cuesta es la segunda semana.",
+        "vo": "Lo que me cuesta es la segunda semana.",
+        "destacado": "la segunda semana"
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ya no es novedad. Todavía no es costumbre.",
+        "vo": "Cuando ya no es novedad y todavía no es costumbre."
+      },
+      {
+        "tiempo": "17–24 s",
+        "motion": "foto",
+        "texto_pantalla": "Ahí aprendí a no pedirle resultados. Solo que siga.",
+        "vo": "Ahí aprendí a no pedirle resultados. Solo le pido que siga.",
+        "foto": "book_reja",
+        "destacado": "Solo que siga."
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica con pulso y piano, en mayor, 84 bpm, que se anima apenas en la última frase y vuelve al primer acorde.",
+    "portada": {
+      "texto": "LA SEGUNDA SEMANA"
+    },
+    "caption": "Hay un tramo sin nombre entre el entusiasmo y la costumbre.\nAhí se pierden muchas cosas buenas, no por malas sino por exigidas.\n¿Qué le estás pidiendo a lo nuevo que todavía no te puede dar?",
+    "hashtags": [
+      "#fabbenok",
+      "#personal",
+      "#lunes",
+      "#constancia",
+      "#reels",
+      "#volveraempezar"
+    ]
+  }
+]
