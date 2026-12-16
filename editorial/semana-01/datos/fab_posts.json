@@ -157,19 +157,19 @@
     "numero": 3,
     "plano": "FB-02",
     "eje": "Las ideas que sobreviven",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Las ideas que sobreviven",
-    "texto": "Las ideas que sobreviven no son las más brillantes. Son las que alguien siguió cuidando cuando nadie miraba.",
-    "destacado": "cuando nadie miraba",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "Las ideas no se terminan cuando alguien deja de creer en ellas",
+    "texto": "Las ideas no se terminan cuando alguien deja de creer en ellas.",
+    "destacado": "no se terminan",
     "arte": {
-      "composicion": "Foto a sangre; frase en el tercio inferior sobre una zona oscura de la imagen; firma pequeña abajo",
+      "composicion": "Foto a sangre; frase en el tercio inferior sobre una zona oscura; firma pequeña abajo.",
       "fondo": "Fotografía",
       "tipografia": "Barlow Condensed 600 en blanco sobre la foto, 72–84 px; firma en Inter",
       "paleta": "Fotografía con gradación fría (azules y negros), texto blanco, acento amarillo",
       "foto": "Mesa de trabajo de noche: un cuaderno gastado abierto con anotaciones y tachones, una lámpara cálida a un costado y el resto en penumbra azul que entra por la ventana. Sin personas. Foto propia del estudio de Fabricio o producida para la pieza."
     },
-    "caption": "Toda idea tiene una etapa en la que no le importa a nadie.\nAhí se define si sigue: en las noches sin aplausos, en las versiones que nadie ve.\nCuidá eso que estás armando aunque todavía no tenga público.",
+    "caption": "Una idea no necesita aplausos para seguir viva.\nNecesita a alguien que la siga trabajando cuando los demás ya se fueron.\n¿Qué idea tuya sigue esperando que vuelvas?",
     "hashtags": [
       "#fabbenok",
       "#ideas",
@@ -177,7 +177,8 @@
       "#constancia",
       "#creatividad",
       "#volveracreer"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "FABBENOK_2026-12-17_POST_01",
@@ -248,18 +249,18 @@
     "numero": 3,
     "plano": "FB-01",
     "eje": "Fe con los pies en el suelo",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Se turnan",
-    "texto": "Rezar y trabajar no compiten. Se turnan.",
-    "destacado": "Se turnan.",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "La fe también consiste en moverse sin ver todavía el resultado",
+    "texto": "La fe también consiste en moverse sin ver todavía el resultado.",
+    "destacado": "moverse",
     "arte": {
-      "composicion": "Dos líneas enormes: \"Rezar y trabajar no compiten.\" arriba en blanco, \"Se turnan.\" abajo en amarillo, separadas por aire",
+      "composicion": "Titular enorme en Anton blanco; «moverse» en amarillo; barra amarilla arriba.",
       "fondo": "Negro liso",
       "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
       "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
     },
-    "caption": "La fe no reemplaza el esfuerzo y el esfuerzo no reemplaza la fe.\nUna te sostiene cuando no ves resultados; el otro te pone en movimiento.\n¿Con cuál de las dos estás en deuda?",
+    "caption": "Creer no es quedarse quieto esperando una señal.\nA veces la señal aparece recién cuando ya diste el paso.",
     "hashtags": [
       "#fabbenok",
       "#fe",
@@ -267,7 +268,8 @@
       "#constancia",
       "#proposito",
       "#mentalidad"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "FABBENOK_2026-12-18_POST_01",
@@ -338,25 +340,26 @@
     "numero": 3,
     "plano": "FB-05",
     "eje": "Insistir sin repetirse (talento y constancia)",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Volver con algo aprendido",
-    "texto": "Insistir no es repetir. Es volver con algo aprendido.",
-    "destacado": "algo aprendido",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "La disciplina es seguir construyendo cuando nadie está mirando",
+    "texto": "La disciplina es seguir construyendo cuando nadie está mirando.",
+    "destacado": "cuando nadie está mirando",
     "arte": {
-      "composicion": "Frase en dos líneas separadas: \"Insistir no es repetir.\" y, más abajo con aire, \"Es volver con algo aprendido.\"; una flecha curva azul mínima une las dos líneas",
+      "composicion": "Frase centrada con mucho aire; punto amarillo arriba; «cuando nadie está mirando» en negrita.",
       "fondo": "Blanco roto liso",
       "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
       "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
     },
-    "caption": "Golpear la misma pared de la misma forma no es constancia: es costumbre.\nLa insistencia que sirve vuelve distinta cada vez.\n¿Qué cambiaste desde el último intento?",
+    "caption": "Lo que se ve es el resultado.\nLo que no se ve son los días repetidos, las correcciones y las ganas de largar todo.\nAhí se construye.",
     "hashtags": [
       "#fabbenok",
       "#constancia",
       "#aprendizaje",
       "#mentalidad",
       "#volveracreer"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "FABBENOK_2026-12-19_POST_01",
@@ -516,18 +519,18 @@
     "numero": 3,
     "plano": "FB-01",
     "eje": "Un lugar propio",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Nadie te pidió",
-    "texto": "No necesitás permiso para empezar algo que nadie te pidió.",
-    "destacado": "permiso",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "No confundas seguir a todos con encontrar tu camino",
+    "texto": "No confundas seguir a todos con encontrar tu camino.",
+    "destacado": "tu camino",
     "arte": {
-      "composicion": "Titular enorme en cuatro líneas; \"permiso\" tachado con una pincelada amarilla",
+      "composicion": "Titular enorme en cuatro líneas; «tu camino» en amarillo.",
       "fondo": "Negro liso",
       "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
       "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
     },
-    "caption": "Casi todo lo que vale la pena empezó sin que nadie lo encargara.\nUn libro, una banda, un negocio, un programa.\nSi lo estás esperando, esta es la señal que no va a llegar.",
+    "caption": "Ir con la mayoría da tranquilidad.\nPero hay caminos que solo aparecen cuando alguien se anima a salirse de la fila.\n¿Cuál es el tuyo?",
     "hashtags": [
       "#fabbenok",
       "#emprendimiento",
@@ -535,7 +538,8 @@
       "#accion",
       "#mentalidad",
       "#volveracreer"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "FABBENOK_2026-12-21_POST_01",
@@ -606,24 +610,25 @@
     "numero": 3,
     "plano": "FB-05",
     "eje": "Volver a empezar (el día más largo del año)",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "El día más largo",
-    "texto": "Hoy es el día más largo del año. Usalo para empezar, no para explicar por qué no.",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "No necesitás tener todo resuelto para empezar",
+    "texto": "No necesitás tener todo resuelto para empezar.",
     "destacado": "para empezar",
     "arte": {
-      "composicion": "Frase centrada; arriba, un pequeño sol de línea azul con un único rayo amarillo; mucho espacio libre",
+      "composicion": "Frase centrada; punto amarillo arriba; mucho espacio libre.",
       "fondo": "Blanco roto liso",
       "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
       "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
     },
-    "caption": "Solsticio de verano en el sur: más luz que nunca.\nNo hace falta un año nuevo para arrancar algo.\nAlcanza con un día y una decisión.",
+    "caption": "El día más largo del año no viene con instrucciones.\nEmpezá con lo que tenés. Lo demás se resuelve caminando.",
     "hashtags": [
       "#fabbenok",
       "#solsticio",
       "#nuevoscomienzos",
       "#accion",
       "#volveracreer"
-    ]
+    ],
+    "caption_estado": "borrador"
   }
 ]

@@ -83,7 +83,7 @@ body{background:#777;font-family:Inter,sans-serif}
 .fb06{background:var(--fb-azul-noche)}
 .fb06 .retrato{position:absolute;inset:0 0 38% 0;background:
   radial-gradient(50% 60% at 50% 45%,rgba(30,59,255,.55),transparent 70%),linear-gradient(180deg,#132063,#081238)}
-.fb06 .retrato.foto{filter:grayscale(1) contrast(1.1)}
+.fb06foto{filter:grayscale(1) contrast(1.12) brightness(.92)}
 .fb06 .retrato::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--fb-azul-noche) 100%)}
 .fb06 .marco{justify-content:flex-end}
 .fb06 .t{font:500 54px/1.2 Inter;letter-spacing:-.01em}
@@ -165,6 +165,8 @@ body{background:#777;font-family:Inter,sans-serif}
 .ha .cierre .nombre{font:italic 400 104px/1 "EB Garamond";text-transform:none}
 .cierre .trazo{width:260px;height:14px;background:var(--fb-amarillo)}
 .ha .cierre .trazo{background:var(--ha-amarillo);transform:rotate(-1.5deg);border-radius:8px 3px 9px 2px}
+.cierre .lema{font:600 26px/1 "Barlow Condensed";letter-spacing:.3em;text-transform:uppercase;margin-top:30px;color:var(--fb-amarillo)}
+.ha .cierre .lema{color:inherit;opacity:.55}
 .cierre .user{font:600 30px/1.4 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .reel .rotulo-reel{font:600 24px/1 "Barlow Condensed";letter-spacing:.34em;text-transform:uppercase;margin-bottom:40px}
 .reel .play{width:84px;height:84px;border-radius:50%;border:3px solid currentColor;display:flex;align-items:center;justify-content:center;margin-top:52px}
@@ -174,6 +176,7 @@ body{background:#777;font-family:Inter,sans-serif}
 <body>
 <div id="stage"></div>
 <script src="ilustraciones.js"></script>
+<script src="fotos.js"></script>
 <script>
 const FIRMA_FB = 'Fabricio Benjamín Ortega';
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -202,7 +205,8 @@ function ilu(item, slide){
 function fotoDe(item, slide){
   const lib = window.FOTOS || {};
   const key = slide ? `${item.id}#${slide.n}` : item.id;
-  return lib[key] || lib[item.id] || null;
+  const f = lib[key] || (item.formato==='carrusel' ? null : lib[item.id]) || null;
+  return f && typeof f === 'string' ? { src:f, pos:'50% 50%' } : f;
 }
 
 /* ---------- cuerpo según plano ---------- */
@@ -232,10 +236,11 @@ function cuerpo(item, o){
 }
 function fondo(item, o){
   const p = item.plano, f = fotoDe(item, o.slide);
-  if (p==='FB-02') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.85)),url('${f}')"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`
+  if (p==='FB-02') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.85)),url('${f.src}')" ></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`
                             : `<div class="atm"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`;
-  if (p==='FB-06') return `<div class="retrato ${f?'foto':''}" ${f?`style="background:url('${f}') center/cover"`:''}></div>`;
-  if (p==='HA-03') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.85)),url('${f}')"></div>` : `<div class="atm"></div>`;
+  if (p==='FB-06') return f ? `<div class="capa foto fb06foto" style="background-image:url('${f.src}');background-position:${f.pos}"></div><div class="capa" style="background:linear-gradient(180deg,rgba(8,18,56,.15) 25%,rgba(8,18,56,.55) 55%,var(--fb-azul-noche) 92%)"></div>`
+                             : `<div class="retrato"></div>`;
+  if (p==='HA-03') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.85)),url('${f.src}')"></div>` : `<div class="atm"></div>`;
   return '';
 }
 function clases(item, o){
@@ -255,7 +260,7 @@ function cierre(item, o){
   const fb = item.plano.startsWith('FB');
   const firmaTxt = /benjam[ií]n ortega|@fabbenok|@huelga/i;
   const cta = [o.titular, o.texto].filter(t => t && !firmaTxt.test(t)).map(t => esc(t)).join('<br>');
-  return `<div class="cierre">${cta?`<div class="cta">${cta}</div>`:''}<div class="nombre">${fb?'Fabricio Benjamín Ortega':'Benjamín Ortega'}</div><div class="trazo"></div><div class="user">${fb?'@fabbenok':'@huelga.afectiva · @fabbenok'}</div></div>`;
+  return `<div class="cierre">${cta?`<div class="cta">${cta}</div>`:''}<div class="nombre">${fb?'Fabricio Benjamín Ortega':'Benjamín Ortega'}</div><div class="trazo"></div><div class="user">${fb?'@fabbenok':'@huelga.afectiva · @fabbenok'}</div><div class="lema">${fb?'Ideas que mueven.':'Palabras que dejan huella.'}</div></div>`;
 }
 function pieza(item, o){
   const fb = item.plano.startsWith('FB');

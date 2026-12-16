@@ -1,6 +1,6 @@
 # Huelga Afectiva · SEMANA 01 · biblioteca para aprobar
 
-63 piezas · 8 con texto aprobado de la biblioteca · 55 en borrador.
+63 piezas · 13 con texto aprobado de la biblioteca · 50 en borrador.
 
 Marcá en cada pieza: ✅ va como está · ✏️ cambio (escribilo) · ❌ sale. Las imágenes se regeneran con `node plantillas/exportar.js` cuando el texto cambia.
 
@@ -41,7 +41,7 @@ Intervención amarilla: «dejar al otro ser libre»
 
 ### 10:00 · Post 2 · HA-01 · Un lugar donde quedarse
 
-`HUELGA_AFECTIVA_2026-12-15_POST_02` · ✅ aprobado · Fuente: Plan editorial, ejemplo de jornada 01
+`HUELGA_AFECTIVA_2026-12-15_POST_02` · ✅ aprobado · Fuente: Plan editorial, ejemplo de jornada 01 · Formato 03 · Pensamientos incómodos
 
 > No todo amor necesita un lugar donde quedarse.
 
@@ -62,7 +62,7 @@ Intervención amarilla: «un lugar donde quedarse»
 
 ### 10:00 · Post 3 · HA-04 · Lo más libre
 
-`HUELGA_AFECTIVA_2026-12-15_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-15_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > Te quise sin pedirte que te quedaras. Fue lo más libre que hice.
 
@@ -82,7 +82,7 @@ Intervención amarilla: «lo más libre»
 
 ### 16:00 · Carrusel 1 · HA-04 · 5 cosas que aprendés cuando dejás de perseguir reciprocidad
 
-`HUELGA_AFECTIVA_2026-12-15_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Título aprobado (Biblioteca, primera jornada); desarrollo nuevo
+`HUELGA_AFECTIVA_2026-12-15_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Título aprobado (Biblioteca, primera jornada); desarrollo nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **5 cosas que aprendés cuando dejás de perseguir reciprocidad**
    <br><sub>Visual: Fondo negro. Titular en sans condensada blanca, en bloque, ocupando dos tercios. «dejás de perseguir» tachado a mano con pincel amarillo. Número 5 pequeño arriba a la izquierda.</sub>
@@ -113,7 +113,7 @@ Intervención amarilla: «lo más libre»
 
 ### 16:00 · Carrusel 2 · HA-06 · Carta a quien amé sin pedirle que se quede
 
-`HUELGA_AFECTIVA_2026-12-15_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-15_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta a quien amé sin pedirle que se quede**
    <br><sub>Visual: Página blanca vertical con textura de papel carta. Título en condensada negra arriba, como encabezado. Fecha «15 de diciembre» manuscrita pequeña. Subrayado amarillo bajo «sin pedirle que se quede».</sub>
@@ -171,7 +171,7 @@ Intervención amarilla: «lo más libre»
 
 ### 22:00 · Reel 1 · HA-03 · Conversaciones que no cambian nada
 
-`HUELGA_AFECTIVA_2026-12-15_REEL_01` · ✅ aprobado · Fuente: Frase aprobada del plan editorial (ejemplo de ejecución, reel lun 15). Guion visual y storyboard: borrador.
+`HUELGA_AFECTIVA_2026-12-15_REEL_01` · ✅ aprobado · Fuente: Frase aprobada del plan editorial (ejemplo de ejecución, reel lun 15). Guion visual y storyboard: borrador. · Formato 01 · Una idea, una imagen
 
 **Concepto:** Una conversación en un banco de plaza, vista desde lejos y sin audio. No sabemos qué se dicen: sabemos que uno de los dos entiende algo. La frase aprobada cae al final como una conclusión, no como un golpe. · **Duración:** 22 s
 
@@ -206,7 +206,7 @@ Intervención amarilla: «lo más libre»
 
 ### 22:00 · Reel 2 · HA-06 · Carta que no voy a mandar
 
-`HUELGA_AFECTIVA_2026-12-15_REEL_02` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmento literal del poema aprobado 01 «Amar sin pertenecer». Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-15_REEL_02` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmento literal del poema aprobado 01 «Amar sin pertenecer». Guion: borrador. · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Una carta manuscrita sobre una mesa de cocina. La voz en off lee el poema aprobado «Amar sin pertenecer» mientras una mano la escribe, la dobla y la guarda en un libro en lugar de un sobre. · **Duración:** 33 s
 
@@ -279,7 +279,7 @@ Intervención amarilla: «lo más libre»
 
 ### 10:00 · Post 1 · HA-01 · Aprendió a vivir conmigo
 
-`HUELGA_AFECTIVA_2026-12-16_POST_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_POST_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > Lo que no te dije no desapareció. Aprendió a vivir conmigo.
 
@@ -300,7 +300,7 @@ Intervención amarilla: «Aprendió a vivir conmigo»
 
 ### 10:00 · Post 2 · HA-04 · Silencios que cuidan
 
-`HUELGA_AFECTIVA_2026-12-16_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > Hay silencios que fueron la única forma que encontramos de cuidarnos.
 
@@ -348,7 +348,7 @@ Intervención amarilla: «era verdad»
 
 ### 16:00 · Carrusel 1 · HA-06 · Carta con todo lo que me guardé
 
-`HUELGA_AFECTIVA_2026-12-16_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta con todo lo que me guardé**
    <br><sub>Visual: Página blanca de carta. Título en condensada negra. «me guardé» tachado y reescrito encima con pincel amarillo.</sub>
@@ -379,7 +379,7 @@ Intervención amarilla: «era verdad»
 
 ### 16:00 · Carrusel 2 · HA-01 · Frases que nunca dije en voz alta
 
-`HUELGA_AFECTIVA_2026-12-16_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Frases que nunca dije en voz alta**
    <br><sub>Visual: Afiche negro. Titular en condensada blanca enorme, en cuatro líneas. «nunca» con trazo amarillo encima, como censura al revés.</sub>
@@ -436,7 +436,7 @@ Intervención amarilla: «era verdad»
 
 ### 22:00 · Reel 1 · HA-06 · Borradores
 
-`HUELGA_AFECTIVA_2026-12-16_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 **Concepto:** La pantalla de un teléfono: un mensaje que se escribe y se borra tres veces. Nunca vemos el nombre del destinatario. La voz dice lo que el mensaje no se animó a decir. · **Duración:** 24 s
 
@@ -468,7 +468,7 @@ Intervención amarilla: «era verdad»
 
 ### 22:00 · Reel 2 · HA-03 · Andén
 
-`HUELGA_AFECTIVA_2026-12-16_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Un andén de tren de noche. Alguien espera de espaldas; el tren llega, abre las puertas, la persona no sube. La voz habla de las palabras que también se quedan en el andén. · **Duración:** 27 s
 
@@ -501,7 +501,7 @@ Intervención amarilla: «era verdad»
 
 ### 22:00 · Reel 3 · HA-02 · La página que quedó en blanco
 
-`HUELGA_AFECTIVA_2026-12-16_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-16_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Página blanca vertical en movimiento: el poema se escribe solo, verso por verso, en serif negra; una palabra queda tachada en amarillo y no se reemplaza. · **Duración:** 20 s
 
@@ -567,7 +567,7 @@ Intervención amarilla: «Lo nuestro existió.»
 
 ### 10:00 · Post 2 · HA-01 · Llegamos distintos
 
-`HUELGA_AFECTIVA_2026-12-17_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-17_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > No llegamos tarde. Llegamos distintos.
 
@@ -586,13 +586,13 @@ Intervención amarilla: «distintos»
 
 <img src="../PROYECTO/HUELGA_AFECTIVA/DICIEMBRE/SEMANA_01/POSTS/HUELGA_AFECTIVA_2026-12-17_POST_02.jpg" width="220">
 
-### 10:00 · Post 3 · HA-04 · Real
+### 10:00 · Post 3 · HA-04 · Hay personas que llegan en el momento equivocado de una historia
 
-`HUELGA_AFECTIVA_2026-12-17_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-17_POST_03` · ✅ aprobado · Fuente: Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Que no haya sido el momento no quiere decir que no haya sido real.
+> Hay personas que llegan en el momento equivocado de una historia.
 
-Intervención amarilla: «real»
+Intervención amarilla: «momento equivocado»
 
 - **Composicion:** Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.
 - **Fondo:** Blanco papel con textura sutil
@@ -600,8 +600,8 @@ Intervención amarilla: «real»
 - **Paleta:** Blanco, negro, amarillo
 
 **Caption:**
-> Lo que no tuvo tiempo
-> también tuvo verdad.
+> No siempre falta amor.
+> A veces falta tiempo, o sobra lo que cada uno todavía estaba cargando.
 
 #huelgaafectiva #poesia #fragmentos #elmomentoequivocado #vinculos
 
@@ -636,7 +636,7 @@ Intervención amarilla: «real»
 
 ### 16:00 · Carrusel 2 · HA-04 · Señales de que no era el momento (y no era tu culpa)
 
-`HUELGA_AFECTIVA_2026-12-17_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-17_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **No era el momento. Y no era tu culpa.**
    <br><sub>Visual: Fondo negro, titular en condensada blanca, «no era tu culpa» en amarillo pintado.</sub>
@@ -665,7 +665,7 @@ Intervención amarilla: «real»
 
 ### 16:00 · Carrusel 3 · HA-06 · Carta al que llegó tarde (que era yo)
 
-`HUELGA_AFECTIVA_2026-12-17_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-17_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta al que llegó tarde** · Que era yo.
    <br><sub>Visual: Página blanca de carta, título en condensada negra, «Que era yo.» manuscrito en amarillo debajo.</sub>
@@ -694,7 +694,7 @@ Intervención amarilla: «real»
 
 ### 22:00 · Reel 1 · HA-03 · Dos relojes
 
-`HUELGA_AFECTIVA_2026-12-17_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmento literal del poema aprobado 02 «El momento equivocado». Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-17_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmento literal del poema aprobado 02 «El momento equivocado». Guion: borrador. · Formato 01 · Una idea, una imagen
 
 **Concepto:** Dos personas en la misma ciudad a horas distintas: una sale a la calle cuando la otra ya volvió. Montaje paralelo de dos departamentos, dos ventanas, la misma esquina. Sobre el final, la voz lee un fragmento del poema aprobado «El momento equivocado». · **Duración:** 30 s
 
@@ -761,7 +761,7 @@ Intervención amarilla: «real»
 
 ### 22:00 · Reel 3 · HA-06 · Carta para otro tiempo
 
-`HUELGA_AFECTIVA_2026-12-17_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-17_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Una carta fechada «para cuando sea el momento», escrita a mano. La voz la lee como quien no espera respuesta. Se guarda en una caja con otras cosas: una entrada de cine, una llave, una foto boca abajo. · **Duración:** 32 s
 
@@ -847,13 +847,13 @@ Intervención amarilla: «una manera de mirar»
 
 <img src="../PROYECTO/HUELGA_AFECTIVA/DICIEMBRE/SEMANA_01/POSTS/HUELGA_AFECTIVA_2026-12-18_POST_02.jpg" width="220">
 
-### 10:00 · Post 3 · HA-01 · Del todo
+### 10:00 · Post 3 · HA-01 · A veces extrañar es aceptar que algo fue hermoso
 
-`HUELGA_AFECTIVA_2026-12-18_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-18_POST_03` · ✅ aprobado · Fuente: Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Nadie que te enseñó a querer se va del todo.
+> A veces extrañar es aceptar que algo fue hermoso.
 
-Intervención amarilla: «del todo»
+Intervención amarilla: «algo fue hermoso»
 
 - **Composicion:** Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.
 - **Fondo:** Negro pleno con grano sutil
@@ -861,8 +861,8 @@ Intervención amarilla: «del todo»
 - **Paleta:** Negro, blanco, amarillo
 
 **Caption:**
-> Lo que aprendimos de alguien
-> se queda con nosotros.
+> Extrañar no siempre es querer volver.
+> A veces es reconocer lo que valió la pena.
 
 #huelgaafectiva #poesia #frases #loquepermanece #literatura
 
@@ -899,7 +899,7 @@ Intervención amarilla: «del todo»
 
 ### 16:00 · Carrusel 2 · HA-06 · Carta a alguien que me enseñó a esperar
 
-`HUELGA_AFECTIVA_2026-12-18_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-18_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta a alguien que me enseñó a esperar**
    <br><sub>Visual: Página blanca de carta, título en condensada. Pincelada amarilla corta bajo «a esperar».</sub>
@@ -928,7 +928,7 @@ Intervención amarilla: «del todo»
 
 ### 16:00 · Carrusel 3 · HA-01 · Lo que queda cuando alguien se va
 
-`HUELGA_AFECTIVA_2026-12-18_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-18_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Lo que queda cuando alguien se va**
    <br><sub>Visual: Afiche negro, titular en condensada blanca enorme, «queda» pintado en amarillo.</sub>
@@ -957,7 +957,7 @@ Intervención amarilla: «del todo»
 
 ### 22:00 · Reel 1 · HA-06 · Lo que permanece
 
-`HUELGA_AFECTIVA_2026-12-18_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 04 «Lo que permanece», completo y literal. Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-18_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 04 «Lo que permanece», completo y literal. Guion: borrador. · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Lectura del poema aprobado «Lo que permanece» completo, sobre imágenes de las huellas que deja alguien: una canción, la lluvia en un vidrio, una calle. Cada verso tiene su imagen literal. · **Duración:** 30 s
 
@@ -991,7 +991,7 @@ Intervención amarilla: «del todo»
 
 ### 22:00 · Reel 2 · HA-03 · Las manos que nos enseñaron
 
-`HUELGA_AFECTIVA_2026-12-18_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-18_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Las personas que nos marcaron no siempre fueron parejas: una abuela, un profesor, un amigo. Detalles de manos haciendo algo que nos enseñaron: atar un cordón, cebar agua para el mate, afinar una guitarra. La voz agradece sin nombrar a nadie. · **Duración:** 26 s
 
@@ -1023,7 +1023,7 @@ Intervención amarilla: «del todo»
 
 ### 22:00 · Reel 3 · HA-04 · Una frase, una calle
 
-`HUELGA_AFECTIVA_2026-12-18_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-18_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Fragmento: una sola frase escrita, sin más, mientras la cámara recorre una cuadra de barrio en un solo plano. Pieza corta para guardar. · **Duración:** 12 s
 
@@ -1084,7 +1084,7 @@ Intervención amarilla: «descansar en el lugar donde me quieren»
 
 ### 10:00 · Post 2 · HA-04 · Que me lo abran
 
-`HUELGA_AFECTIVA_2026-12-19_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > No quiero ganarme un lugar. Quiero que me lo abran.
 
@@ -1103,13 +1103,13 @@ Intervención amarilla: «que me lo abran»
 
 <img src="../PROYECTO/HUELGA_AFECTIVA/DICIEMBRE/SEMANA_01/POSTS/HUELGA_AFECTIVA_2026-12-19_POST_02.jpg" width="220">
 
-### 10:00 · Post 3 · HA-01 · Que se note
+### 10:00 · Post 3 · HA-01 · Entregar lo que sentís no obliga a nadie a devolverlo
 
-`HUELGA_AFECTIVA_2026-12-19_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_POST_03` · ✅ aprobado · Fuente: Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Quiero un amor que se note sin que yo tenga que buscarlo.
+> Entregar lo que sentís no obliga a nadie a devolverlo.
 
-Intervención amarilla: «se note»
+Intervención amarilla: «no obliga a nadie»
 
 - **Composicion:** Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.
 - **Fondo:** Negro pleno con grano sutil
@@ -1117,8 +1117,8 @@ Intervención amarilla: «se note»
 - **Paleta:** Negro, blanco, amarillo
 
 **Caption:**
-> Lo recíproco no se adivina.
-> Se ve.
+> Dar no es prestar.
+> Y lo que se da esperando cobrarlo deja de ser un regalo.
 
 #huelgaafectiva #poesia #frases #reciprocidad #literatura
 
@@ -1126,7 +1126,7 @@ Intervención amarilla: «se note»
 
 ### 16:00 · Carrusel 1 · HA-01 · Lo que no debería costarte tanto
 
-`HUELGA_AFECTIVA_2026-12-19_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Cosas que no deberían costarte tanto**
    <br><sub>Visual: Afiche negro, titular en condensada blanca, «costarte tanto» subrayado con pincel amarillo.</sub>
@@ -1182,7 +1182,7 @@ Intervención amarilla: «se note»
 
 ### 16:00 · Carrusel 3 · HA-04 · Preguntas para saber si estás en un vínculo recíproco
 
-`HUELGA_AFECTIVA_2026-12-19_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **4 preguntas para saber si te están queriendo de vuelta**
    <br><sub>Visual: Fondo negro, titular en condensada blanca, «de vuelta» en amarillo.</sub>
@@ -1211,7 +1211,7 @@ Intervención amarilla: «se note»
 
 ### 22:00 · Reel 1 · HA-03 · Descansar donde me quieren
 
-`HUELGA_AFECTIVA_2026-12-19_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmentos literales del poema aprobado 05 «La reciprocidad». Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-19_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: fragmentos literales del poema aprobado 05 «La reciprocidad». Guion: borrador. · Formato 01 · Una idea, una imagen
 
 **Concepto:** Una persona llega cansada a una casa, de espaldas; deja la mochila, se saca las zapatillas, se recuesta. La voz lee el cierre del poema aprobado «La reciprocidad»: el amor como lugar de descanso, no de persecución. · **Duración:** 25 s
 
@@ -1245,7 +1245,7 @@ Intervención amarilla: «se note»
 
 ### 22:00 · Reel 2 · HA-06 · Mensajes de un solo lado
 
-`HUELGA_AFECTIVA_2026-12-19_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Una carta en forma de inventario: alguien enumera, sin reproche, todas las veces que fue el primero en escribir. La carta termina con una decisión tranquila: dejar de llevar la cuenta y, también, dejar de correr. · **Duración:** 29 s
 
@@ -1277,7 +1277,7 @@ Intervención amarilla: «se note»
 
 ### 22:00 · Reel 3 · HA-01 · Afiche: lo mutuo
 
-`HUELGA_AFECTIVA_2026-12-19_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-19_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Afiche negro animado: el lenguaje de los afiches cuadrados de Huelga llevado a 9:16. Una frase en sans condensada blanca se arma palabra por palabra sobre fondo negro y una intervención amarilla pintada a mano la cierra. · **Duración:** 11 s
 
@@ -1336,13 +1336,13 @@ Intervención amarilla: «que nos abandonemos»
 
 <img src="../PROYECTO/HUELGA_AFECTIVA/DICIEMBRE/SEMANA_01/POSTS/HUELGA_AFECTIVA_2026-12-20_POST_01.jpg" width="220">
 
-### 10:00 · Post 2 · HA-01 · Una forma de respeto
+### 10:00 · Post 2 · HA-01 · Aprender a soltar también es una forma de amar
 
-`HUELGA_AFECTIVA_2026-12-20_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-20_POST_02` · ✅ aprobado · Fuente: Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Despedirse también puede ser una forma de respeto.
+> Aprender a soltar también es una forma de amar.
 
-Intervención amarilla: «respeto»
+Intervención amarilla: «una forma de amar»
 
 - **Composicion:** Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.
 - **Fondo:** Negro pleno con grano sutil
@@ -1350,7 +1350,8 @@ Intervención amarilla: «respeto»
 - **Paleta:** Negro, blanco, amarillo
 
 **Caption:**
-> Irse bien también es cuidar lo que fue.
+> Soltar no es dejar de querer.
+> Es querer sin apretar.
 
 #huelgaafectiva #poesia #frases #despedidas #literatura
 
@@ -1382,7 +1383,7 @@ Intervención amarilla: «Cerré despacio»
 
 ### 16:00 · Carrusel 1 · HA-06 · Carta para despedirme de quien fui con vos
 
-`HUELGA_AFECTIVA_2026-12-20_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-20_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta para despedirme de quien fui con vos**
    <br><sub>Visual: Página blanca de carta, título condensado, «de quien fui» con pincel amarillo.</sub>
@@ -1467,7 +1468,7 @@ Intervención amarilla: «Cerré despacio»
 
 ### 22:00 · Reel 1 · HA-06 · No te debo una versión de mí
 
-`HUELGA_AFECTIVA_2026-12-20_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 03 «No te debo una versión de mí», completo y literal. Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-20_REEL_01` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 03 «No te debo una versión de mí», completo y literal. Guion: borrador. · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Un espejo de pasillo con fotos viejas pegadas en el marco. Una mano las despega una por una y las guarda, sin romperlas. La voz lee completo el poema aprobado «No te debo una versión de mí». · **Duración:** 33 s
 
@@ -1501,7 +1502,7 @@ Intervención amarilla: «Cerré despacio»
 
 ### 22:00 · Reel 2 · HA-03 · El último colectivo
 
-`HUELGA_AFECTIVA_2026-12-20_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-20_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Una despedida en una parada de colectivo de noche, contada solo con dos pares de zapatillas en la vereda. Una sube, la otra se queda. Sin dramatismo: un hasta acá dicho con cariño. · **Duración:** 24 s
 
@@ -1599,7 +1600,7 @@ Intervención amarilla: «yo mismo.»
 
 ### 10:00 · Post 2 · HA-04 · El día más largo
 
-`HUELGA_AFECTIVA_2026-12-21_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 > Hoy es el día más largo del año. Alcanza para empezar a quererme.
 
@@ -1618,13 +1619,13 @@ Intervención amarilla: «empezar a quererme»
 
 <img src="../PROYECTO/HUELGA_AFECTIVA/DICIEMBRE/SEMANA_01/POSTS/HUELGA_AFECTIVA_2026-12-21_POST_02.jpg" width="220">
 
-### 10:00 · Post 3 · HA-01 · Dejar de vivir adentro
+### 10:00 · Post 3 · HA-01 · No todo lo que termina deja de existir en nosotros
 
-`HUELGA_AFECTIVA_2026-12-21_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_POST_03` · ✅ aprobado · Fuente: Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Cerrar un ciclo no es olvidar. Es dejar de vivir adentro.
+> No todo lo que termina deja de existir en nosotros.
 
-Intervención amarilla: «dejar de vivir adentro»
+Intervención amarilla: «deja de existir»
 
 - **Composicion:** Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.
 - **Fondo:** Negro pleno con grano sutil
@@ -1632,8 +1633,8 @@ Intervención amarilla: «dejar de vivir adentro»
 - **Paleta:** Negro, blanco, amarillo
 
 **Caption:**
-> Lo que fue sigue siendo parte.
-> Solo que ya no es casa.
+> Cerrar un ciclo no borra lo que fue.
+> Lo acomoda en otro lugar.
 
 #huelgaafectiva #poesia #frases #cerrarciclos #literatura
 
@@ -1668,7 +1669,7 @@ Intervención amarilla: «dejar de vivir adentro»
 
 ### 16:00 · Carrusel 2 · HA-06 · Carta a mí, el 21 de diciembre
 
-`HUELGA_AFECTIVA_2026-12-21_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 06 · Cartas que nunca envié
 
 1. *portada* — **Carta a mí** · 21 de diciembre de 2026
    <br><sub>Visual: Página blanca de carta, título condensado, fecha manuscrita en amarillo.</sub>
@@ -1697,7 +1698,7 @@ Intervención amarilla: «dejar de vivir adentro»
 
 ### 16:00 · Carrusel 3 · HA-04 · Cómo se cierra un ciclo (sin portazo)
 
-`HUELGA_AFECTIVA_2026-12-21_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Cerrar un ciclo no es dar un portazo.**
    <br><sub>Visual: Fondo negro, titular en condensada blanca, «no es dar un portazo» con pincel amarillo.</sub>
@@ -1726,7 +1727,7 @@ Intervención amarilla: «dejar de vivir adentro»
 
 ### 22:00 · Reel 1 · HA-03 · El día más largo
 
-`HUELGA_AFECTIVA_2026-12-21_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** 21 de diciembre: el día más largo del año en el hemisferio sur. Un timelapse de luz que recorre una habitación desde la mañana hasta la noche, y una persona que, de espaldas, se queda con ella todo el día. Volver a uno también lleva tiempo. · **Duración:** 28 s
 
@@ -1759,7 +1760,7 @@ Intervención amarilla: «dejar de vivir adentro»
 
 ### 22:00 · Reel 2 · HA-06 · Volver a mí
 
-`HUELGA_AFECTIVA_2026-12-21_REEL_02` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 06 «Volver a mí», completo y literal. Guion: borrador.
+`HUELGA_AFECTIVA_2026-12-21_REEL_02` · 📝 borrador, a aprobar · Fuente: Voz en off: poema aprobado 06 «Volver a mí», completo y literal. Guion: borrador. · Formato 06 · Cartas que nunca envié
 
 **Concepto:** Lectura completa del poema aprobado «Volver a mí». Una persona vuelve a su casa después de mucho tiempo, de espaldas: abre las ventanas, saca las sábanas que cubrían los muebles. Volverse a elegir es volver a habitar el propio lugar. · **Duración:** 34 s
 
@@ -1793,7 +1794,7 @@ Intervención amarilla: «dejar de vivir adentro»
 
 ### 22:00 · Reel 3 · HA-02 · Lista para cerrar el año
 
-`HUELGA_AFECTIVA_2026-12-21_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`HUELGA_AFECTIVA_2026-12-21_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Página blanca animada: una lista manuscrita de cosas que se cierran este año, escrita como poema. Cada ítem se tacha con amarillo; el último no se tacha, se subraya. · **Duración:** 22 s
 

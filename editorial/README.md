@@ -21,21 +21,29 @@ node plantillas/documento.js semana-01           # los dos documentos de aprobac
 python3 plantillas/hoja_contacto.py semana-01    # hojas de contacto
 ```
 
-Fotos reales: poner la ruta en `window.FOTOS = { "<id>": "ruta.jpg" }` (o `"<id>#<n>"` para una diapositiva) y volver a exportar; FB-02, FB-06 y HA-03 las usan de fondo (HA-03 en blanco y negro).
+Fotos reales: van en `assets/fotos/` y se asignan en `plantillas/fotos.js` (`"<id>"` para posts y reels, `"<id>#<n>"` para una diapositiva), con el encuadre en `pos`. FB-02, FB-06 y HA-03 las usan de fondo; FB-06 y HA-03 las pasan a blanco y negro. Las fotos no se retocan: el rostro queda como está.
 
 ## Estado de la semana 01
 
 - **126 piezas escritas** · 375 imágenes · 291 diapositivas.
-- **Aprobadas (21):** las 12 frases de FABBenok, los 6 poemas y «No todo amor necesita un lugar donde quedarse», y las dos frases de reel del lunes 15. Van palabra por palabra.
-- **Borrador (105):** todo lo demás lo escribió Claude siguiendo la grilla. El plan dice que no se publica texto inventado: **nada en borrador sale sin aprobación de la dirección creativa.**
+- **Aprobadas (31):** las 12 frases de FABBenok, los 6 poemas y «No todo amor necesita un lugar donde quedarse», las dos frases de reel del lunes 15 y 10 frases de las colecciones de la referencia («Pensar diferente» y «Lo que sentimos»). Van palabra por palabra; los captions de esas 10 están en borrador.
+- **Borrador (95):** todo lo demás lo escribió Claude siguiendo la grilla. El plan dice que no se publica texto inventado: **nada en borrador sale sin aprobación de la dirección creativa.**
 
 ## Pendientes y decisiones
 
 1. **Fechas:** la semana arranca el lun 15/12 y hoy es 16/12. Lo del 15 ya no se publica a tiempo: correr la semana un día o publicar el 15 y 16 juntos.
-2. **Fotos de Fabricio:** FB-06 (carruseles 17/12 nº 3 y 20/12 nº 1; reels 15/12 nº 2, 17/12 nº 1, 18/12 nº 3, 20/12 nº 3, 21/12 nº 1) va con su cara real. Hoy salen con un fondo azul que marca el lugar de la foto.
+2. **Fotos de Fabricio:** con las dos fotos recibidas (atardecer y palmera) ya están las portadas de los 2 carruseles y los 5 reels FB-06. Se repiten (4 y 3 veces): hacen falta más fotos para que no se note, y los reels igual hay que filmarlos.
 3. **Textos en primera persona:** esos FB-06 cuentan vivencias de Fabricio (sets, guiones viejos, por qué escribe en dos cuentas) que Claude no conoce: confirmarlas o reescribirlas.
 4. **Fotografía cinematográfica:** FB-02 y HA-03 tienen la foto descrita en cada pieza; mientras no esté, sale una atmósfera de color y grano.
 5. **Ilustración:** los 6 posts FB-03/HA-05 tienen dibujo de línea propio; en carruseles y portadas de esos planos hay un motivo geométrico provisorio para un ilustrador.
 6. **Formato de Huelga:** el plan pide «afiches cuadrados negros» y a la vez posts 1080×1350. Se exportó todo a 1080×1350; si el afiche tiene que ser cuadrado, es un cambio de una línea.
 7. **Repeticiones a revisar:** la imagen del abrigo aparece tres veces en Huelga (post 16/12, carrusel y reel del 20/12).
 8. **Volumen:** 9 piezas diarias por cuenta es mucho; conviene medir retención por franja desde la semana 01 y recortar lo que no rinda.
+
+## Referencia (conversación de estrategia)
+
+- Lemas: **FABBenok · Ideas que mueven.** · **Huelga Afectiva · Palabras que dejan huella.** Van en la diapositiva de cierre de cada carrusel. Concepto rector: *Ideas que despiertan. Palabras que transforman. Imágenes que permanecen.*
+- Seis formatos recurrentes (01 Una idea, una imagen · 02 Dibujos que hablan · 03 Pensamientos incómodos · 04 Conversaciones con uno mismo · 05 La sociedad en un dibujo · 06 Cartas que nunca envié): cada pieza del documento de aprobación dice a cuál pertenece.
+- Frases de las colecciones que quedan para la semana 02: «NO TODO LO QUE PENSÁS ES LO QUE CREÉS.» y «Tu entorno también puede convertirse en tu límite.» (de Huelga, «Amar sin pertenecer» ya es el título del poema 01).
+- Frases en borrador que salieron de la grilla al entrar las aprobadas (reservadas por si se quieren usar): «Rezar y trabajar no compiten. Se turnan.» · «Insistir no es repetir. Es volver con algo aprendido.» · «No necesitás permiso para empezar algo que nadie te pidió.» · «No llegamos tarde…» sigue en la grilla · «Nadie que te enseñó a querer se va del todo.» · «Despedirse también puede ser una forma de respeto.»
+- El estilo de referencia (Ulises Bahena: metáforas con animales, personajes y dibujo animado) pide ilustración de verdad. Las ilustraciones de línea de acá alcanzan para posts; para «Dibujos que hablan» animados hace falta un ilustrador o animador, o las imágenes de referencia para definir el trazo.

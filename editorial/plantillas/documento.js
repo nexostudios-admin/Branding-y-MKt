@@ -19,10 +19,21 @@ const img = i => {
   return `../PROYECTO/${marca}/DICIEMBRE/SEMANA_${semana.replace(/\D/g, '').padStart(2, '0')}/${carpeta}/${n}.jpg`;
 };
 
+// Formatos recurrentes de la referencia (Formato 01–06)
+function formatoEditorial(i) {
+  const p = i.plano, r = i.formato === 'reel';
+  if (r && (p === 'FB-02' || p === 'HA-03')) return '01 · Una idea, una imagen';
+  if (p === 'FB-03') return '02 · Dibujos que hablan';
+  if (p === 'FB-04') return '05 · La sociedad en un dibujo';
+  if (p === 'FB-06' || (r && p === 'HA-02')) return '04 · Conversaciones con uno mismo';
+  if (p === 'HA-06') return '06 · Cartas que nunca envié';
+  if (['FB-01', 'FB-05', 'HA-01', 'HA-04'].includes(p)) return '03 · Pensamientos incómodos';
+  return null;
+}
 function pieza(i) {
   const o = [];
   o.push(`### ${i.hora} · ${FORMATO[i.formato]} ${i.numero} · ${i.plano} · ${i.titulo}`);
-  o.push(`\`${i.id}\` · ${sello(i)} · Fuente: ${i.fuente || 'Nuevo'}`);
+  o.push(`\`${i.id}\` · ${sello(i)} · Fuente: ${i.fuente || 'Nuevo'}${formatoEditorial(i) ? ` · Formato ${formatoEditorial(i)}` : ''}${i.caption_estado === 'borrador' ? ' · caption en borrador' : ''}`);
   if (i.formato === 'post') {
     if (i.titulo_poema) o.push(`**${i.titulo_poema}**`);
     o.push(cita(i.texto));

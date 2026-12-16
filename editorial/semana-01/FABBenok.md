@@ -1,6 +1,6 @@
 # FABBenok · SEMANA 01 · biblioteca para aprobar
 
-63 piezas · 13 con texto aprobado de la biblioteca · 50 en borrador.
+63 piezas · 18 con texto aprobado de la biblioteca · 45 en borrador.
 
 Marcá en cada pieza: ✅ va como está · ✏️ cambio (escribilo) · ❌ sale. Las imágenes se regeneran con `node plantillas/exportar.js` cuando el texto cambia.
 
@@ -10,7 +10,7 @@ Marcá en cada pieza: ✅ va como está · ✏️ cambio (escribilo) · ❌ sale
 
 ### 09:00 · Post 1 · FB-01 · Ocupado no es construir
 
-`FABBENOK_2026-12-15_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 01
+`FABBENOK_2026-12-15_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 01 · Formato 03 · Pensamientos incómodos
 
 > No confundas estar ocupado con estar construyendo algo que realmente te importa.
 
@@ -32,7 +32,7 @@ Intervención amarilla: «construyendo»
 
 ### 09:00 · Post 2 · FB-05 · No todo pensamiento
 
-`FABBENOK_2026-12-15_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 08
+`FABBENOK_2026-12-15_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 08 · Formato 03 · Pensamientos incómodos
 
 > No todo pensamiento merece convertirse en una decisión.
 
@@ -54,7 +54,7 @@ Intervención amarilla: «decisión»
 
 ### 09:00 · Post 3 · FB-03 · Correr sin moverse
 
-`FABBENOK_2026-12-15_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-15_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 > Se puede correr todo el día sin moverse de lugar.
 
@@ -77,7 +77,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 14:00 · Carrusel 1 · FB-03 · 7 formas de sabotear una idea antes de darle una oportunidad
 
-`FABBENOK_2026-12-15_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Título aprobado por la dirección (ejemplo de ejecución, sección 6); desarrollo nuevo
+`FABBENOK_2026-12-15_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Título aprobado por la dirección (ejemplo de ejecución, sección 6); desarrollo nuevo · Formato 02 · Dibujos que hablan
 
 1. *portada* — **7 formas de sabotear una idea** · antes de darle una oportunidad.
    <br><sub>Visual: Portada sobre azul profundo. Una lamparita dibujada a mano, línea blanca, adentro de una vitrina con candado. Titular en sans condensada blanca; 'sabotear' intervenido en amarillo.</sub>
@@ -107,7 +107,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 14:00 · Carrusel 2 · FB-04 · Diccionario del muy ocupado
 
-`FABBENOK_2026-12-15_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-15_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 1. *portada* — **Diccionario del muy ocupado** · Términos para sobrevivir a diciembre sin hacer lo que de verdad importa.
    <br><sub>Visual: Parodia de tapa de diccionario: fondo amarillo, lomo negro, titular en sans condensada negra, sello 'Edición fin de año' en azul.</sub>
@@ -135,7 +135,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 14:00 · Carrusel 3 · FB-01 · Cinco preguntas antes de cerrar la compu
 
-`FABBENOK_2026-12-15_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-15_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Hoy estuviste ocupado. ¿Pero en qué?** · Cinco preguntas para hacerte antes de cerrar la compu.
    <br><sub>Visual: Negro total. Titular gigante en sans condensada blanca ocupando dos tercios. '¿Pero en qué?' en amarillo.</sub>
@@ -165,7 +165,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 21:00 · Reel 1 · FB-02 · La fe también es trabajar
 
-`FABBENOK_2026-12-15_REEL_01` · ✅ aprobado · Fuente: Frase aprobada en el plan editorial (ejemplo de ejecución, reel lun 15)
+`FABBENOK_2026-12-15_REEL_01` · ✅ aprobado · Fuente: Frase aprobada en el plan editorial (ejemplo de ejecución, reel lun 15) · Formato 01 · Una idea, una imagen
 
 **Concepto:** Antes de que amanezca, alguien abre un taller vacío y trabaja en algo que todavía no tiene forma. Recién en el último plano se ve una parte de lo que está levantando. La frase aprobada es la única palabra del reel. · **Duración:** 18 s
 
@@ -198,7 +198,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 21:00 · Reel 2 · FB-06 · La agenda llena
 
-`FABBENOK_2026-12-15_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-15_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Fabricio a cámara, con su teléfono en la mano, revisa su semana llena de pendientes y se hace una pregunta incómoda. Cierra con un compromiso concreto que invita a la audiencia a imitar. · **Duración:** 30 s
 
@@ -231,7 +231,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 21:00 · Reel 3 · FB-05 · Una hora
 
-`FABBENOK_2026-12-15_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-15_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Minimalismo: un reloj de pared y un solo ladrillo sobre una mesa blanca. Tres frases en pantalla, sin voz. · **Duración:** 12 s
 
@@ -262,7 +262,7 @@ Intervención amarilla: «sin moverse de lugar»
 
 ### 09:00 · Post 1 · FB-05 · Tomarlas en serio
 
-`FABBENOK_2026-12-16_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 02
+`FABBENOK_2026-12-16_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 02 · Formato 03 · Pensamientos incómodos
 
 > Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio.
 
@@ -284,7 +284,7 @@ Intervención amarilla: «tomarlas en serio»
 
 ### 09:00 · Post 2 · FB-01 · Qué se supone
 
-`FABBENOK_2026-12-16_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 10
+`FABBENOK_2026-12-16_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 10 · Formato 03 · Pensamientos incómodos
 
 > La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.
 
@@ -303,24 +303,24 @@ Intervención amarilla: «qué se supone»
 
 <img src="../PROYECTO/FABBenok/DICIEMBRE/SEMANA_01/POSTS/FABBENOK_2026-12-16_POST_02.jpg" width="220">
 
-### 09:00 · Post 3 · FB-02 · Las ideas que sobreviven
+### 09:00 · Post 3 · FB-02 · Las ideas no se terminan cuando alguien deja de creer en ellas
 
-`FABBENOK_2026-12-16_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_POST_03` · ✅ aprobado · Fuente: Biblioteca FABBenok, Colección 01 · Pensar diferente · caption en borrador
 
-> Las ideas que sobreviven no son las más brillantes. Son las que alguien siguió cuidando cuando nadie miraba.
+> Las ideas no se terminan cuando alguien deja de creer en ellas.
 
-Intervención amarilla: «cuando nadie miraba»
+Intervención amarilla: «no se terminan»
 
-- **Composicion:** Foto a sangre; frase en el tercio inferior sobre una zona oscura de la imagen; firma pequeña abajo
+- **Composicion:** Foto a sangre; frase en el tercio inferior sobre una zona oscura; firma pequeña abajo.
 - **Fondo:** Fotografía
 - **Tipografia:** Barlow Condensed 600 en blanco sobre la foto, 72–84 px; firma en Inter
 - **Paleta:** Fotografía con gradación fría (azules y negros), texto blanco, acento amarillo
 - **Foto:** Mesa de trabajo de noche: un cuaderno gastado abierto con anotaciones y tachones, una lámpara cálida a un costado y el resto en penumbra azul que entra por la ventana. Sin personas. Foto propia del estudio de Fabricio o producida para la pieza.
 
 **Caption:**
-> Toda idea tiene una etapa en la que no le importa a nadie.
-> Ahí se define si sigue: en las noches sin aplausos, en las versiones que nadie ve.
-> Cuidá eso que estás armando aunque todavía no tenga público.
+> Una idea no necesita aplausos para seguir viva.
+> Necesita a alguien que la siga trabajando cuando los demás ya se fueron.
+> ¿Qué idea tuya sigue esperando que vuelvas?
 
 #fabbenok #ideas #proceso #constancia #creatividad #volveracreer
 
@@ -328,7 +328,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 14:00 · Carrusel 1 · FB-01 · Lo que tienen en común las ideas que sobreviven
 
-`FABBENOK_2026-12-16_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **No sobrevive la idea más brillante** · Sobrevive la que alguien sigue cuidando cuando ya no es novedad.
    <br><sub>Visual: Negro. Titular blanco en tres líneas, 'Sobrevive' del texto intervenido en amarillo con pincelada.</sub>
@@ -356,7 +356,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 14:00 · Carrusel 2 · FB-05 · Una idea en cinco tiempos
 
-`FABBENOK_2026-12-16_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Una idea en cinco tiempos** · Lo que nadie ve entre el chispazo y el resultado.
    <br><sub>Visual: Blanco. Titular chico negro arriba a la izquierda. Una línea fina horizontal atraviesa la diapositiva: es la línea de tiempo que sigue en todas.</sub>
@@ -384,7 +384,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 14:00 · Carrusel 3 · FB-03 · Fuegos artificiales o semilla
 
-`FABBENOK_2026-12-16_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 1. *portada* — **Fuegos artificiales o semilla** · Dos maneras de tener una idea.
    <br><sub>Visual: Fondo azul noche. Mitad superior: fuegos artificiales dibujados en línea blanca y amarilla. Mitad inferior: una semilla chiquita en la tierra.</sub>
@@ -412,7 +412,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 21:00 · Reel 1 · FB-03 · La idea arrugada
 
-`FABBENOK_2026-12-16_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 **Concepto:** Stop motion con papel: una hoja arrugada en la papelera se va desarrugando sola y sobre ella aparece, dibujada a mano, una lamparita que se enciende en amarillo. · **Duración:** 22 s
 
@@ -445,7 +445,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 21:00 · Reel 2 · FB-02 · Lo que quedó del año
 
-`FABBENOK_2026-12-16_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Caminata nocturna por una calle comercial de GBA ya cerrada. Una persona revisa un cuaderno viejo bajo una vidriera iluminada y descubre que, de todas las ideas del año, quedaron pocas, pero firmes. · **Duración:** 24 s
 
@@ -478,7 +478,7 @@ Intervención amarilla: «cuando nadie miraba»
 
 ### 21:00 · Reel 3 · FB-04 · Autopsia de una idea
 
-`FABBENOK_2026-12-16_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-16_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 **Concepto:** Sátira: una reunión de equipo donde una idea, representada por un post-it amarillo, muere frase a frase. Formato de informe forense con texto en pantalla. · **Duración:** 28 s
 
@@ -539,7 +539,7 @@ Intervención amarilla: «seguir caminando»
 
 ### 09:00 · Post 2 · FB-05 · Humildad
 
-`FABBENOK_2026-12-17_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 11
+`FABBENOK_2026-12-17_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 11 · Formato 03 · Pensamientos incómodos
 
 > No confundas humildad con esconder aquello que Dios puso en vos.
 
@@ -559,23 +559,22 @@ Intervención amarilla: «Dios puso en vos»
 
 <img src="../PROYECTO/FABBenok/DICIEMBRE/SEMANA_01/POSTS/FABBENOK_2026-12-17_POST_02.jpg" width="220">
 
-### 09:00 · Post 3 · FB-01 · Se turnan
+### 09:00 · Post 3 · FB-01 · La fe también consiste en moverse sin ver todavía el resultado
 
-`FABBENOK_2026-12-17_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_POST_03` · ✅ aprobado · Fuente: Biblioteca FABBenok, Colección 01 · Pensar diferente · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Rezar y trabajar no compiten. Se turnan.
+> La fe también consiste en moverse sin ver todavía el resultado.
 
-Intervención amarilla: «Se turnan.»
+Intervención amarilla: «moverse»
 
-- **Composicion:** Dos líneas enormes: "Rezar y trabajar no compiten." arriba en blanco, "Se turnan." abajo en amarillo, separadas por aire
+- **Composicion:** Titular enorme en Anton blanco; «moverse» en amarillo; barra amarilla arriba.
 - **Fondo:** Negro liso
 - **Tipografia:** Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600
 - **Paleta:** Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado
 
 **Caption:**
-> La fe no reemplaza el esfuerzo y el esfuerzo no reemplaza la fe.
-> Una te sostiene cuando no ves resultados; el otro te pone en movimiento.
-> ¿Con cuál de las dos estás en deuda?
+> Creer no es quedarse quieto esperando una señal.
+> A veces la señal aparece recién cuando ya diste el paso.
 
 #fabbenok #fe #trabajo #constancia #proposito #mentalidad
 
@@ -611,7 +610,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 14:00 · Carrusel 2 · FB-03 · El puente que aparece mientras caminás
 
-`FABBENOK_2026-12-17_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 1. *portada* — **Nadie te muestra el puente entero** · Una metáfora para los que arrancan algo sin garantías.
    <br><sub>Visual: Ilustración en línea blanca sobre azul: un abismo de lado a lado, un personaje chiquito en el borde izquierdo, niebla dibujada en el centro.</sub>
@@ -639,7 +638,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 14:00 · Carrusel 3 · FB-06 · Lo que un set me enseñó sobre la fe
 
-`FABBENOK_2026-12-17_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 1. *portada* — **Lo que un set me enseñó sobre la fe** · Notas de un productor a fin de año.
    <br><sub>Visual: Retrato real de Fabricio en un set (foto a producir, no generada): plano medio, luces de rodaje desenfocadas atrás. Titular abajo en blanco.</sub>
@@ -667,7 +666,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 21:00 · Reel 1 · FB-06 · Una fe que te despierta temprano
 
-`FABBENOK_2026-12-17_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Fabricio a cámara, sentado en su espacio, habla de cómo entiende la fe: no como espera pasiva sino como algo que se vive trabajando. · **Duración:** 28 s
 
@@ -700,7 +699,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 21:00 · Reel 2 · FB-02 · Las manos
 
-`FABBENOK_2026-12-17_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Retrato de oficios reales de GBA al amanecer: una panadería, un taller mecánico, una verdulería que abre. La fe se ve en lo que la gente sigue haciendo cada día. · **Duración:** 26 s
 
@@ -733,7 +732,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 21:00 · Reel 3 · FB-01 · Creer no es esperar
 
-`FABBENOK_2026-12-17_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-17_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Tipografía cinética de impacto, negro y amarillo, sin voz. Golpes de texto al ritmo de un beat. · **Duración:** 14 s
 
@@ -766,7 +765,7 @@ Intervención amarilla: «Se turnan.»
 
 ### 09:00 · Post 1 · FB-01 · Talento y constancia
 
-`FABBENOK_2026-12-18_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 06
+`FABBENOK_2026-12-18_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 06 · Formato 03 · Pensamientos incómodos
 
 > El talento abre puertas. La constancia decide cuánto tiempo permanecés adentro.
 
@@ -787,7 +786,7 @@ Intervención amarilla: «La constancia»
 
 ### 09:00 · Post 2 · FB-03 · Las que ya tenés
 
-`FABBENOK_2026-12-18_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 03
+`FABBENOK_2026-12-18_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 03 · Formato 02 · Dibujos que hablan
 
 > No siempre necesitás más oportunidades. A veces necesitás dejar de abandonar las que ya tenés.
 
@@ -807,23 +806,23 @@ Intervención amarilla: «las que ya tenés»
 
 <img src="../PROYECTO/FABBenok/DICIEMBRE/SEMANA_01/POSTS/FABBENOK_2026-12-18_POST_02.jpg" width="220">
 
-### 09:00 · Post 3 · FB-05 · Volver con algo aprendido
+### 09:00 · Post 3 · FB-05 · La disciplina es seguir construyendo cuando nadie está mirando
 
-`FABBENOK_2026-12-18_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_POST_03` · ✅ aprobado · Fuente: Biblioteca FABBenok, Colección 01 · Pensar diferente · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Insistir no es repetir. Es volver con algo aprendido.
+> La disciplina es seguir construyendo cuando nadie está mirando.
 
-Intervención amarilla: «algo aprendido»
+Intervención amarilla: «cuando nadie está mirando»
 
-- **Composicion:** Frase en dos líneas separadas: "Insistir no es repetir." y, más abajo con aire, "Es volver con algo aprendido."; una flecha curva azul mínima une las dos líneas
+- **Composicion:** Frase centrada con mucho aire; punto amarillo arriba; «cuando nadie está mirando» en negrita.
 - **Fondo:** Blanco roto liso
 - **Tipografia:** Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña
 - **Paleta:** Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1
 
 **Caption:**
-> Golpear la misma pared de la misma forma no es constancia: es costumbre.
-> La insistencia que sirve vuelve distinta cada vez.
-> ¿Qué cambiaste desde el último intento?
+> Lo que se ve es el resultado.
+> Lo que no se ve son los días repetidos, las correcciones y las ganas de largar todo.
+> Ahí se construye.
 
 #fabbenok #constancia #aprendizaje #mentalidad #volveracreer
 
@@ -831,7 +830,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 14:00 · Carrusel 1 · FB-05 · Insistir no es repetir
 
-`FABBENOK_2026-12-18_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Insistir no es repetir** · La diferencia, en cuatro pares.
    <br><sub>Visual: Blanco. Titular negro centrado. Dos puntos, uno gris y uno amarillo, separados abajo: el código que sigue en todo el carrusel.</sub>
@@ -859,7 +858,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 14:00 · Carrusel 2 · FB-01 · Nadie sube el intento número 12
 
-`FABBENOK_2026-12-18_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Nadie sube a redes el intento número 12** · Pero casi todo lo que admirás empezó ahí.
    <br><sub>Visual: Negro, '12' gigante en amarillo de fondo, titular blanco encima.</sub>
@@ -887,7 +886,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 14:00 · Carrusel 3 · FB-04 · Los cinco tipos de constancia
 
-`FABBENOK_2026-12-18_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 1. *portada* — **Los 5 tipos de constancia** · Identificá la tuya sin ofenderte.
    <br><sub>Visual: Parodia de ficha de catálogo: fondo amarillo, cinco casilleros con íconos dibujados, titular negro.</sub>
@@ -915,7 +914,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 21:00 · Reel 1 · FB-02 · Otra herramienta
 
-`FABBENOK_2026-12-18_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Alguien intenta abrir un portón trabado: primero empuja, después cambia de estrategia (aceite, otra llave, levantarlo). La constancia que funciona cambia el método. · **Duración:** 22 s
 
@@ -948,7 +947,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 21:00 · Reel 2 · FB-03 · Lo que crece para adentro
 
-`FABBENOK_2026-12-18_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 **Concepto:** Una maceta en la que no pasa nada arriba; una animación en corte transversal muestra que abajo las raíces crecen todos los días. · **Duración:** 20 s
 
@@ -978,7 +977,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 21:00 · Reel 3 · FB-06 · Corregir una cosa cada vez
 
-`FABBENOK_2026-12-18_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-18_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Fabricio a cámara, con una pila de borradores o guiones viejos suyos, muestra cómo fue mejorando. La idea: repetir da costumbre, corregir da oficio. · **Duración:** 30 s
 
@@ -1015,7 +1014,7 @@ Intervención amarilla: «algo aprendido»
 
 ### 09:00 · Post 1 · FB-04 · Balance de fin de año
 
-`FABBENOK_2026-12-19_POST_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_POST_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 > Balance de fin de año: 3 proyectos empezados, 0 terminados y 47 audios que dicen "después lo vemos".
 
@@ -1037,7 +1036,7 @@ Intervención amarilla: «47 audios que dicen "después lo vemos"»
 
 ### 09:00 · Post 2 · FB-01 · Nunca te conocieron
 
-`FABBENOK_2026-12-19_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 07
+`FABBENOK_2026-12-19_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 07 · Formato 03 · Pensamientos incómodos
 
 > Hay personas que necesitan verte cambiar para entender que nunca te conocieron del todo.
 
@@ -1059,7 +1058,7 @@ Intervención amarilla: «nunca te conocieron»
 
 ### 09:00 · Post 3 · FB-04 · Vernos antes de fin de año
 
-`FABBENOK_2026-12-19_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 > En diciembre todos queremos "vernos antes de fin de año". En marzo seguimos coordinando.
 
@@ -1081,7 +1080,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 14:00 · Carrusel 1 · FB-04 · El balance de fin de año, versión honesta
 
-`FABBENOK_2026-12-19_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 1. *portada* — **El balance de fin de año** · Versión honesta, sin filtros de LinkedIn.
    <br><sub>Visual: Parodia de informe corporativo: fondo blanco, logo falso 'Balance 2026 S.A.', gráfico de torta dibujado a mano.</sub>
@@ -1109,7 +1108,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 14:00 · Carrusel 2 · FB-03 · La mochila de diciembre
 
-`FABBENOK_2026-12-19_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 1. *portada* — **Lo que cargás en la mochila de diciembre** · Antes de arrancar otro año, revisala.
    <br><sub>Visual: Ilustración en color sobre azul: una mochila enorme, desbordada, sobre la espalda de un personaje chiquito.</sub>
@@ -1137,7 +1136,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 14:00 · Carrusel 3 · FB-05 · Un balance en cinco preguntas
 
-`FABBENOK_2026-12-19_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Un balance en cinco preguntas** · Sin números. Sin comparaciones.
    <br><sub>Visual: Blanco, titular negro chico en el centro, mucho margen. Un renglón fino abajo, como de cuaderno.</sub>
@@ -1165,7 +1164,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 21:00 · Reel 1 · FB-04 · Expectativa vs. realidad 2026
 
-`FABBENOK_2026-12-19_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 05 · La sociedad en un dibujo
 
 **Concepto:** Pantalla dividida: a la izquierda, lo que prometimos en enero; a la derecha, lo que pasó en diciembre. Humor de reconocimiento, sin burla a nadie más que a nosotros mismos. · **Duración:** 25 s
 
@@ -1195,7 +1194,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 21:00 · Reel 2 · FB-01 · No hiciste todo
 
-`FABBENOK_2026-12-19_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Tipografía cinética de impacto que desarma la culpa del balance de fin de año. · **Duración:** 13 s
 
@@ -1222,7 +1221,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 21:00 · Reel 3 · FB-02 · El colectivo de vuelta
 
-`FABBENOK_2026-12-19_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-19_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Viaje en colectivo al atardecer de un viernes de diciembre. Mientras la ciudad corre, una persona hace la otra cuenta del año: no la de la plata. · **Duración:** 30 s
 
@@ -1259,7 +1258,7 @@ Intervención amarilla: «En marzo seguimos coordinando.»
 
 ### 09:00 · Post 1 · FB-05 · Uno propio
 
-`FABBENOK_2026-12-20_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 05
+`FABBENOK_2026-12-20_POST_01` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 05 · Formato 03 · Pensamientos incómodos
 
 > No naciste para encajar en todos los lugares. También podés construir uno propio.
 
@@ -1281,7 +1280,7 @@ Intervención amarilla: «uno propio»
 
 ### 09:00 · Post 2 · FB-03 · Armá la mesa
 
-`FABBENOK_2026-12-20_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_POST_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 > Si no hay lugar en la mesa para tu idea, armá la mesa.
 
@@ -1302,23 +1301,23 @@ Intervención amarilla: «armá la mesa»
 
 <img src="../PROYECTO/FABBenok/DICIEMBRE/SEMANA_01/POSTS/FABBENOK_2026-12-20_POST_02.jpg" width="220">
 
-### 09:00 · Post 3 · FB-01 · Nadie te pidió
+### 09:00 · Post 3 · FB-01 · No confundas seguir a todos con encontrar tu camino
 
-`FABBENOK_2026-12-20_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_POST_03` · ✅ aprobado · Fuente: Biblioteca FABBenok, Colección 01 · Pensar diferente · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> No necesitás permiso para empezar algo que nadie te pidió.
+> No confundas seguir a todos con encontrar tu camino.
 
-Intervención amarilla: «permiso»
+Intervención amarilla: «tu camino»
 
-- **Composicion:** Titular enorme en cuatro líneas; "permiso" tachado con una pincelada amarilla
+- **Composicion:** Titular enorme en cuatro líneas; «tu camino» en amarillo.
 - **Fondo:** Negro liso
 - **Tipografia:** Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600
 - **Paleta:** Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado
 
 **Caption:**
-> Casi todo lo que vale la pena empezó sin que nadie lo encargara.
-> Un libro, una banda, un negocio, un programa.
-> Si lo estás esperando, esta es la señal que no va a llegar.
+> Ir con la mayoría da tranquilidad.
+> Pero hay caminos que solo aparecen cuando alguien se anima a salirse de la fila.
+> ¿Cuál es el tuyo?
 
 #fabbenok #emprendimiento #creatividad #accion #mentalidad #volveracreer
 
@@ -1326,7 +1325,7 @@ Intervención amarilla: «permiso»
 
 ### 14:00 · Carrusel 1 · FB-06 · Por qué escribo desde dos lugares
 
-`FABBENOK_2026-12-20_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 1. *portada* — **Por qué escribo desde dos lugares** · @fabbenok y @huelga.afectiva, explicados por mí.
    <br><sub>Visual: Retrato real de Fabricio (foto a producir) escribiendo en un cuaderno, luz de ventana. Titular arriba en blanco.</sub>
@@ -1354,7 +1353,7 @@ Intervención amarilla: «permiso»
 
 ### 14:00 · Carrusel 2 · FB-01 · Señales de que te toca construir algo propio
 
-`FABBENOK_2026-12-20_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_CARRUSEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Señales de que te toca construir algo propio** · Leelas con calma. Alguna te va a sonar.
    <br><sub>Visual: Negro, titular blanco en cuatro líneas, 'algo propio' en amarillo con pincelada.</sub>
@@ -1410,7 +1409,7 @@ Intervención amarilla: «permiso»
 
 ### 21:00 · Reel 1 · FB-05 · Una silla
 
-`FABBENOK_2026-12-20_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 **Concepto:** Minimalismo: una habitación vacía, una silla que alguien trae, después otra. Solo texto en pantalla. · **Duración:** 15 s
 
@@ -1437,7 +1436,7 @@ Intervención amarilla: «permiso»
 
 ### 21:00 · Reel 2 · FB-02 · La mesa que armé
 
-`FABBENOK_2026-12-20_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** En una terraza, alguien arma con cuatro tablas, una lámpara y una extensión su propio lugar de trabajo. Al final se sienta a crear mientras cae la noche. · **Duración:** 26 s
 
@@ -1470,7 +1469,7 @@ Intervención amarilla: «permiso»
 
 ### 21:00 · Reel 3 · FB-06 · ¿Dónde está tu lugar?
 
-`FABBENOK_2026-12-20_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-20_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Fabricio a cámara le hace una pregunta directa a la audiencia y propone un ejercicio concreto: defender una hora a la semana como si fuera un lugar. · **Duración:** 25 s
 
@@ -1530,7 +1529,7 @@ Intervención amarilla: «volver a empezar»
 
 ### 09:00 · Post 2 · FB-01 · El futuro
 
-`FABBENOK_2026-12-21_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 09
+`FABBENOK_2026-12-21_POST_02` · ✅ aprobado · Fuente: Biblioteca FABBenok, frase 09 · Formato 03 · Pensamientos incómodos
 
 > El futuro no se adivina: se trabaja, se imagina y se construye.
 
@@ -1550,23 +1549,22 @@ Intervención amarilla: «se construye»
 
 <img src="../PROYECTO/FABBenok/DICIEMBRE/SEMANA_01/POSTS/FABBENOK_2026-12-21_POST_02.jpg" width="220">
 
-### 09:00 · Post 3 · FB-05 · El día más largo
+### 09:00 · Post 3 · FB-05 · No necesitás tener todo resuelto para empezar
 
-`FABBENOK_2026-12-21_POST_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_POST_03` · ✅ aprobado · Fuente: Biblioteca FABBenok, Colección 01 · Pensar diferente · Formato 03 · Pensamientos incómodos · caption en borrador
 
-> Hoy es el día más largo del año. Usalo para empezar, no para explicar por qué no.
+> No necesitás tener todo resuelto para empezar.
 
 Intervención amarilla: «para empezar»
 
-- **Composicion:** Frase centrada; arriba, un pequeño sol de línea azul con un único rayo amarillo; mucho espacio libre
+- **Composicion:** Frase centrada; punto amarillo arriba; mucho espacio libre.
 - **Fondo:** Blanco roto liso
 - **Tipografia:** Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña
 - **Paleta:** Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1
 
 **Caption:**
-> Solsticio de verano en el sur: más luz que nunca.
-> No hace falta un año nuevo para arrancar algo.
-> Alcanza con un día y una decisión.
+> El día más largo del año no viene con instrucciones.
+> Empezá con lo que tenés. Lo demás se resuelve caminando.
 
 #fabbenok #solsticio #nuevoscomienzos #accion #volveracreer
 
@@ -1574,7 +1572,7 @@ Intervención amarilla: «para empezar»
 
 ### 14:00 · Carrusel 1 · FB-01 · Volver a empezar no es empezar de cero
 
-`FABBENOK_2026-12-21_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_CARRUSEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 03 · Pensamientos incómodos
 
 1. *portada* — **Volver a empezar no es empezar de cero** · Lo que te llevás aunque tengas que arrancar de nuevo.
    <br><sub>Visual: Negro, '0' gigante en contorno tachado con pincelada amarilla, titular encima.</sub>
@@ -1630,7 +1628,7 @@ Intervención amarilla: «para empezar»
 
 ### 14:00 · Carrusel 3 · FB-03 · La goma está en el lápiz
 
-`FABBENOK_2026-12-21_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_CARRUSEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 1. *portada* — **La goma está en el lápiz** · No es casualidad.
    <br><sub>Visual: Ilustración a color sobre azul: un lápiz amarillo enorme en diagonal con la goma rosada arriba, trazo conceptual.</sub>
@@ -1658,7 +1656,7 @@ Intervención amarilla: «para empezar»
 
 ### 21:00 · Reel 1 · FB-06 · El día con más luz
 
-`FABBENOK_2026-12-21_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_REEL_01` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 04 · Conversaciones con uno mismo
 
 **Concepto:** Fabricio en una terraza al amanecer del solsticio de verano (21 de diciembre, el día más largo del año en el hemisferio sur). Reflexión sobre empezar de nuevo con claridad. · **Duración:** 25 s
 
@@ -1689,7 +1687,7 @@ Intervención amarilla: «para empezar»
 
 ### 21:00 · Reel 2 · FB-02 · La hoja con tu letra
 
-`FABBENOK_2026-12-21_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_REEL_02` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 01 · Una idea, una imagen
 
 **Concepto:** Al atardecer del día más largo, alguien borra un pizarrón lleno de planes del año. No queda en blanco: quedan rastros, y sobre ellos escribe mejor. · **Duración:** 22 s
 
@@ -1722,7 +1720,7 @@ Intervención amarilla: «para empezar»
 
 ### 21:00 · Reel 3 · FB-03 · La marca que queda
 
-`FABBENOK_2026-12-21_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo
+`FABBENOK_2026-12-21_REEL_03` · 📝 borrador, a aprobar · Fuente: Nuevo · Formato 02 · Dibujos que hablan
 
 **Concepto:** Ilustración animada: una línea dibuja un camino, se borra, pero deja una marca tenue; sobre esa marca se dibuja un camino mejor que llega más lejos. Sin voz. · **Duración:** 16 s
 

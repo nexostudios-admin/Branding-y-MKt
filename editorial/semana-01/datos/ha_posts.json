@@ -244,25 +244,26 @@
     "numero": 3,
     "plano": "HA-04",
     "eje": "El momento equivocado",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Real",
-    "texto": "Que no haya sido el momento no quiere decir que no haya sido real.",
-    "destacado": "real",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Hay personas que llegan en el momento equivocado de una historia",
+    "texto": "Hay personas que llegan en el momento equivocado de una historia.",
+    "destacado": "momento equivocado",
     "arte": {
       "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
       "fondo": "Blanco papel con textura sutil",
       "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
       "paleta": "Blanco, negro, amarillo"
     },
-    "caption": "Lo que no tuvo tiempo\ntambién tuvo verdad.",
+    "caption": "No siempre falta amor.\nA veces falta tiempo, o sobra lo que cada uno todavía estaba cargando.",
     "hashtags": [
       "#huelgaafectiva",
       "#poesia",
       "#fragmentos",
       "#elmomentoequivocado",
       "#vinculos"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-18_POST_01",
@@ -333,25 +334,26 @@
     "numero": 3,
     "plano": "HA-01",
     "eje": "Lo que permanece",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Del todo",
-    "texto": "Nadie que te enseñó a querer se va del todo.",
-    "destacado": "del todo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "A veces extrañar es aceptar que algo fue hermoso",
+    "texto": "A veces extrañar es aceptar que algo fue hermoso.",
+    "destacado": "algo fue hermoso",
     "arte": {
       "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
       "fondo": "Negro pleno con grano sutil",
       "tipografia": "Sans condensada en mayúsculas · firma en serif",
       "paleta": "Negro, blanco, amarillo"
     },
-    "caption": "Lo que aprendimos de alguien\nse queda con nosotros.",
+    "caption": "Extrañar no siempre es querer volver.\nA veces es reconocer lo que valió la pena.",
     "hashtags": [
       "#huelgaafectiva",
       "#poesia",
       "#frases",
       "#loquepermanece",
       "#literatura"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-19_POST_01",
@@ -421,25 +423,26 @@
     "numero": 3,
     "plano": "HA-01",
     "eje": "La reciprocidad",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Que se note",
-    "texto": "Quiero un amor que se note sin que yo tenga que buscarlo.",
-    "destacado": "se note",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Entregar lo que sentís no obliga a nadie a devolverlo",
+    "texto": "Entregar lo que sentís no obliga a nadie a devolverlo.",
+    "destacado": "no obliga a nadie",
     "arte": {
       "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
       "fondo": "Negro pleno con grano sutil",
       "tipografia": "Sans condensada en mayúsculas · firma en serif",
       "paleta": "Negro, blanco, amarillo"
     },
-    "caption": "Lo recíproco no se adivina.\nSe ve.",
+    "caption": "Dar no es prestar.\nY lo que se da esperando cobrarlo deja de ser un regalo.",
     "hashtags": [
       "#huelgaafectiva",
       "#poesia",
       "#frases",
       "#reciprocidad",
       "#literatura"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-20_POST_01",
@@ -480,25 +483,26 @@
     "numero": 2,
     "plano": "HA-01",
     "eje": "No te debo una versión de mí",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Una forma de respeto",
-    "texto": "Despedirse también puede ser una forma de respeto.",
-    "destacado": "respeto",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Aprender a soltar también es una forma de amar",
+    "texto": "Aprender a soltar también es una forma de amar.",
+    "destacado": "una forma de amar",
     "arte": {
       "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
       "fondo": "Negro pleno con grano sutil",
       "tipografia": "Sans condensada en mayúsculas · firma en serif",
       "paleta": "Negro, blanco, amarillo"
     },
-    "caption": "Irse bien también es cuidar lo que fue.",
+    "caption": "Soltar no es dejar de querer.\nEs querer sin apretar.",
     "hashtags": [
       "#huelgaafectiva",
       "#poesia",
       "#frases",
       "#despedidas",
       "#literatura"
-    ]
+    ],
+    "caption_estado": "borrador"
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-20_POST_03",
@@ -599,24 +603,25 @@
     "numero": 3,
     "plano": "HA-01",
     "eje": "Volver a mí",
-    "estado": "borrador",
-    "fuente": "Nuevo",
-    "titulo": "Dejar de vivir adentro",
-    "texto": "Cerrar un ciclo no es olvidar. Es dejar de vivir adentro.",
-    "destacado": "dejar de vivir adentro",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "No todo lo que termina deja de existir en nosotros",
+    "texto": "No todo lo que termina deja de existir en nosotros.",
+    "destacado": "deja de existir",
     "arte": {
       "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
       "fondo": "Negro pleno con grano sutil",
       "tipografia": "Sans condensada en mayúsculas · firma en serif",
       "paleta": "Negro, blanco, amarillo"
     },
-    "caption": "Lo que fue sigue siendo parte.\nSolo que ya no es casa.",
+    "caption": "Cerrar un ciclo no borra lo que fue.\nLo acomoda en otro lugar.",
     "hashtags": [
       "#huelgaafectiva",
       "#poesia",
       "#frases",
       "#cerrarciclos",
       "#literatura"
-    ]
+    ],
+    "caption_estado": "borrador"
   }
 ]
