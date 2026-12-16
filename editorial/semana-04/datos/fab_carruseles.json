@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "FABBENOK_2027-01-05_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi plan de enero, corregido",
+    "caption": "Todos los eneros escribimos planes para alguien que no existe.\nEste es el mío, corregido con lápiz hasta que entró en mi semana.\n¿Qué renglón de tu plan necesita una tachadura?",
+    "hashtags": ["#fabbenok", "#procesovisible", "#planes", "#enero", "#empezarchico", "#construir"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Plan de enero: lanzar el proyecto completo",
+        "texto": "Versión original, corregida a mano.",
+        "tachado": "el proyecto completo",
+        "correccion": "la primera parte"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Me levanto a las 5 todos los días",
+        "texto": "La primera versión era para un superhéroe. La segunda, para mí.",
+        "tachado": "a las 5 todos los días",
+        "correccion": "veinte minutos antes, tres veces por semana",
+        "destacado": "La segunda, para mí."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Escribir un libro",
+        "texto": "Un libro asusta. Una página entra en la tarde de un martes.",
+        "tachado": "un libro",
+        "correccion": "una página"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Ordenar todo el escritorio",
+        "texto": "Cuando todo es la tarea, nada empieza. Un cajón tiene principio y final.",
+        "tachado": "todo el escritorio",
+        "correccion": "un cajón",
+        "destacado": "principio y final"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Que me salga bien",
+        "texto": "Hecho se puede corregir. Bien es una promesa que no se cumple nunca.",
+        "tachado": "bien",
+        "correccion": "hecho",
+        "destacado": "Hecho se puede corregir."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "El plan no se achicó. Se volvió posible.",
+        "texto": "Guardalo y tachá tu propio plan antes del viernes. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Se volvió posible."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-05_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_estacion_anteojos",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que entra en un andén",
+    "caption": "Decimos que no tenemos tiempo y pasamos media vida esperando: el tren, el colectivo, el turno.\nAhí también se puede levantar algo propio.\n¿Qué vas a hacer mañana en tu próxima espera?",
+    "hashtags": ["#fabbenok", "#tiempo", "#empezarchico", "#construir", "#cine", "#rutina"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que entra en un andén",
+        "texto": "Una escena sobre los ratos que tirás.",
+        "destacado": "los ratos que tirás"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "«No tengo tiempo», decís",
+        "texto": "Y todos los días esperás el tren, el colectivo, el turno. Ese tiempo también es tuyo.",
+        "destacado": "también es tuyo"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Un andén alcanza para",
+        "texto": "Anotar una idea. Leer dos páginas. Mandar el mensaje que venís pateando."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "No es apurarte",
+        "texto": "Es dejar de esperar el bloque perfecto de tres horas libres que no va a aparecer.",
+        "destacado": "no va a aparecer"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo propio también se arma en ratos",
+        "texto": "Casi nada importante tuvo una tarde entera a disposición. Tuvo huecos, y alguien que los usó.",
+        "destacado": "Tuvo huecos"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "La próxima espera ya es tuya.",
+        "texto": "Guardalo para leerlo en el próximo andén. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "ya es tuya"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-05_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Talles para empezar",
+    "caption": "Esperamos el talle grande para empezar: más plata, más tiempo, más permiso.\nPero hay talles chicos que te quedan hoy.\nMandáselo a quien lleva un año esperando el talle perfecto.",
+    "hashtags": ["#fabbenok", "#empezarchico", "#construir", "#proyectos", "#emprendimiento", "#enero"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Empezar viene en varios talles.",
+        "texto": "Elegí el que te queda hoy.",
+        "destacado": "talles"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El talle grande nunca llega.",
+        "texto": "Siempre falta algo: plata, tiempo, permiso. Por eso nadie se lo prueba.",
+        "destacado": "nunca"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Talle S: una lista.",
+        "texto": "Escribir lo que querés hacer ya es sacarlo de la cabeza y ponerlo en la mesa.",
+        "destacado": "lista"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Talle XS: una pregunta.",
+        "texto": "A alguien que ya lo hizo: «¿cómo arrancaste?». Nadie se niega a contar eso.",
+        "destacado": "pregunta"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Talle XXS: un nombre.",
+        "texto": "Bautizar lo que querés hacer lo vuelve un poco más real cada vez que lo decís.",
+        "destacado": "nombre"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "El talle correcto es el que usás hoy.",
+        "texto": "Guardalo y elegí el tuyo antes de que termine el día. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "hoy"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Regalos que un bebé no podía usar",
+    "caption": "Oro, incienso y mirra para alguien que todavía no caminaba.\nLos Reyes trataron lo chico como lo que iba a ser.\n¿Qué le regalarías hoy a eso que estás empezando?",
+    "hashtags": ["#fabbenok", "#diadereyes", "#fe", "#empezarchico", "#construir", "#revista"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "volanta": "Construir · Nº 4",
+        "titular": "Regalos que un bebé no podía usar",
+        "texto": "Lo que la escena de Reyes dice sobre empezar chico.",
+        "destacado": "no podía usar"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Oro, incienso, mirra",
+        "texto": "Ni un juguete. Regalos de adulto para alguien que todavía no caminaba.",
+        "destacado": "todavía no caminaba"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Trataron lo chico como lo que iba a ser",
+        "texto": "No le llevaron cosas a su tamaño. Le llevaron cosas a su destino.",
+        "destacado": "a su destino"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Nosotros hacemos al revés",
+        "texto": "A lo que recién empieza le damos las sobras: el cansancio del día, el domingo a la noche.",
+        "destacado": "le damos las sobras"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "¿Y si lo tratás como lo que va a ser?",
+        "texto": "Una hora fija. Un lugar en la mesa. Un nombre dicho en voz alta."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo chico también merece regalos grandes.",
+        "texto": "Guardalo y hacele hoy un regalo a lo que estás empezando. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "regalos grandes"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una estrella no es un mapa",
+    "caption": "Los Reyes no tenían el recorrido completo. Tenían una luz que marcaba hacia dónde.\nAlcanzó para llegar.\nMandáselo a quien sigue esperando el mapa para salir.",
+    "hashtags": ["#fabbenok", "#diadereyes", "#fe", "#ilustracion", "#decisiones", "#empezar"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una estrella no es un mapa.",
+        "texto": "Y aun así alcanzó.",
+        "destacado": "no es un mapa"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No mostraba el recorrido entero",
+        "texto": "Mostraba hacia dónde. El resto lo resolvían de noche en noche.",
+        "destacado": "de noche en noche"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Nosotros pedimos el mapa completo",
+        "texto": "Con rutas, tiempos y garantía de llegada. Antes de dar un paso."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Casi nada viene con mapa",
+        "texto": "Ni un oficio, ni una familia, ni un proyecto. Vienen con una dirección y una noche por delante.",
+        "destacado": "una noche por delante"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Alcanza con saber hacia dónde",
+        "texto": "Y con caminar lo que se ve esta noche.",
+        "destacado": "lo que se ve esta noche"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Seguí la estrella. El mapa se dibuja atrás tuyo.",
+        "texto": "Guardalo para la próxima vez que quieras verlo todo antes de salir. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "El mapa se dibuja atrás tuyo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a los Reyes, corregida",
+    "caption": "De chicos pedíamos cosas. De grandes pedimos vidas enteras.\nEsta es una carta de adulto, corregida hasta que los pedidos entraron en una semana.\n¿Qué renglón le corregirías a tu carta?",
+    "hashtags": ["#fabbenok", "#diadereyes", "#procesovisible", "#habitos", "#fe", "#humor"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Queridos Reyes: este año quiero un negocio propio",
+        "texto": "Carta de un adulto, corregida a mano.",
+        "tachado": "un negocio propio",
+        "correccion": "mi primer cliente"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Quiero ser escritor",
+        "texto": "El título llega solo. La costumbre hay que pedirla.",
+        "tachado": "ser escritor",
+        "correccion": "escribir los martes",
+        "destacado": "La costumbre hay que pedirla."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Quiero estar en forma",
+        "texto": "Una cuadra más que ayer también es empezar.",
+        "tachado": "estar en forma",
+        "correccion": "bajarme una parada antes"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Quiero que me vaya bien",
+        "texto": "Que te vaya bien no depende solo de vos. Mostrarlo, sí.",
+        "tachado": "que me vaya bien",
+        "correccion": "animarme a mostrarlo",
+        "destacado": "Mostrarlo, sí."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Quiero tener más fe",
+        "texto": "La fe también se practica en chiquito, a la mañana, antes del ruido.",
+        "tachado": "tener más fe",
+        "correccion": "orar antes de agarrar el celular",
+        "destacado": "en chiquito"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Los Reyes traen regalos. Los hábitos los traés vos.",
+        "texto": "Guardalo y escribí tu propia carta corregida. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Los hábitos los traés vos."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Anatomía de una primera versión",
+    "caption": "La primera versión no es una versión mala de la buena.\nEs la que te muestra qué sobra, qué falta y qué sirve.\nGuardalo para la próxima vez que no te animes al primer borrador.",
+    "hashtags": ["#fabbenok", "#borrador", "#procesocreativo", "#escritura", "#creatividad"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Toda primera versión tiene tres partes",
+        "texto": "Y ninguna es talento.",
+        "destacado": "ninguna es talento"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Una parte que sobra",
+        "texto": "La vas a sacar después. Si no la hacías, no sabías que sobraba.",
+        "destacado": "no sabías que sobraba"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Una parte que falta",
+        "texto": "Recién la ves cuando lo demás está sobre la mesa.",
+        "destacado": "sobre la mesa"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Una parte que sirve",
+        "texto": "Chiquita, a veces una sola línea. Es la que justifica todo lo demás.",
+        "destacado": "una sola línea"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Sin la primera, no aparece ninguna de las tres",
+        "texto": "Por eso hacerla mal le gana a pensarla bien.",
+        "destacado": "hacerla mal"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hacé la parte que sobra para encontrar la que sirve.",
+        "texto": "Guardalo para tu próximo borrador. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "la que sirve"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-04",
+    "sello": "Sociedad",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Subtítulos para la versión uno escondida",
+    "caption": "Todos tenemos una frase lista para no mostrar lo que hicimos.\nAcá van cuatro, con subtítulos.\n¿Cuál es la tuya? Prometo no subtitularla.",
+    "hashtags": ["#fabbenok", "#humor", "#sociedad", "#emprendedores", "#borrador", "#procrastinacion"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Frases para no mostrar nada nunca",
+        "texto": "Con subtítulos, para que se entienda lo que decimos.",
+        "destacado": "nunca"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "«Lo estoy puliendo»",
+        "texto": "Subtítulo: hace ocho meses que no lo abro.",
+        "destacado": "ocho meses"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "«Cuando tenga el equipo»",
+        "texto": "Subtítulo: cuando alguien lo haga por mí.",
+        "destacado": "lo haga por mí"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "«Falta el logo»",
+        "texto": "Subtítulo: falta todo, pero el logo es más divertido.",
+        "destacado": "el logo es más divertido"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "«Lo lanzo en marzo»",
+        "texto": "Subtítulo: no aclaré de qué año.",
+        "destacado": "de qué año"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Todos dijimos alguna",
+        "texto": "La versión uno no es el problema. Esconderla, sí.",
+        "destacado": "Esconderla, sí."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Mostrala sin subtítulos.",
+        "texto": "Mandáselo a quien lleva meses «puliendo». Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "sin subtítulos"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-07",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Elogio del borrador",
+    "caption": "Lo terminado impresiona. El borrador enseña.\nUna defensa breve de la hoja con tachaduras.\n¿Te animás a mostrar un borrador tuyo en historias?",
+    "hashtags": ["#fabbenok", "#borrador", "#procesovisible", "#escritura", "#revista", "#creatividad"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "volanta": "Construir · Nº 5",
+        "titular": "Elogio del borrador",
+        "texto": "Por qué lo feo merece un lugar en la mesa.",
+        "destacado": "Elogio"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El borrador no es una versión peor",
+        "texto": "Es la única versión que todavía puede convertirse en cualquier cosa.",
+        "destacado": "cualquier cosa"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Se escribe con lápiz por algo",
+        "texto": "Nadie talla en piedra lo que todavía está pensando."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Tiene marcas de una persona",
+        "texto": "Tachaduras, flechas, preguntas al margen. La prueba de que alguien estuvo ahí.",
+        "destacado": "alguien estuvo ahí"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo terminado impresiona",
+        "texto": "El borrador enseña. Y casi nadie lo muestra.",
+        "destacado": "El borrador enseña."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hoy, un borrador. Mañana, otro mejor.",
+        "texto": "Guardalo y subí un borrador tuyo a historias. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "otro mejor"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "fabricio_palmera",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cuando empecé no sabía casi nada",
+    "caption": "Si al empezar supiéramos todo lo que falta, muchos no arrancaríamos.\nNo saber también protege los comienzos.\nGuardalo para el día que te sientas poco preparado.",
+    "hashtags": ["#fabbenok", "#empezar", "#aprender", "#incertidumbre", "#emprendimiento", "#viernes"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Cuando empecé no sabía casi nada",
+        "texto": "Y menos mal.",
+        "destacado": "Y menos mal."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Si hubiera sabido todo lo que faltaba",
+        "texto": "Probablemente no arrancaba. No saber también protege los comienzos.",
+        "destacado": "también protege"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "No sabía cuánto iba a tardar",
+        "texto": "Por eso no me desanimé el primer mes."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "No sabía qué iba a salir mal",
+        "texto": "Por eso probé cosas que alguien más prudente ni intentaba.",
+        "destacado": "ni intentaba"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo que sí sabía",
+        "texto": "Que quería hacerlo. Y que tenía una tarde libre.",
+        "destacado": "una tarde libre"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "No hace falta saber. Hace falta querer y una tarde.",
+        "texto": "Mandáselo a quien siente que todavía no sabe lo suficiente. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "querer y una tarde"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El subte no espera a que estés seguro",
+    "caption": "Nadie sube al subte con toda la información: si va lleno, si hay asiento, si llega a horario.\nSubís, y el resto lo resolvés adentro.\n¿Qué estás mirando desde el andén hace demasiado?",
+    "hashtags": ["#fabbenok", "#empezar", "#decisiones", "#subte", "#cine", "#viernes"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El subte no espera a que estés seguro",
+        "texto": "Una escena de andén sobre arrancar.",
+        "destacado": "no espera"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Suena la chicharra",
+        "texto": "Tenés dos segundos para decidir. Nadie decide eso con toda la información.",
+        "destacado": "dos segundos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Y subís igual",
+        "texto": "Sin saber si vas a ir sentado, si está lleno, si llega a horario."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Lo resolvés adentro",
+        "texto": "Te acomodás, encontrás un caño, y en la segunda estación se libera un asiento.",
+        "destacado": "en la segunda estación"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Con lo que querés empezar pasa lo mismo",
+        "texto": "El lugar aparece después de subir. Nunca antes.",
+        "destacado": "después de subir"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Subí. El asiento lo buscás adentro.",
+        "texto": "Mandáselo a quien sigue mirando el andén. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "lo buscás adentro"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-07",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cómo empezar con la mitad",
+    "caption": "Casi nadie empieza con todo lo que necesita.\nUn manual corto para arrancar con la mitad de la plata, del tiempo, de las ganas o de la certeza.\nGuardalo y empezá esta semana con lo que tenés.",
+    "hashtags": ["#fabbenok", "#empezar", "#emprendimiento", "#recursos", "#revista", "#construir"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "volanta": "Construir · Nº 6",
+        "titular": "Cómo empezar con la mitad",
+        "texto": "De la plata, del tiempo, de las ganas. Un manual corto.",
+        "destacado": "la mitad"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Primero: la mitad no es cero",
+        "texto": "Parece obvio. Pero la tratamos como si lo fuera.",
+        "destacado": "no es cero"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Con la mitad de la plata",
+        "texto": "Hacé la versión que se puede pagar hoy, no la que vas a poder pagar algún día."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Con la mitad del tiempo",
+        "texto": "Elegí una sola cosa. La mitad del tiempo no alcanza para dos.",
+        "destacado": "una sola cosa"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Con la mitad de las ganas",
+        "texto": "Arrancá igual. Las ganas suelen llegar a mitad de la tarea, no antes.",
+        "destacado": "a mitad de la tarea"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Con la mitad de la certeza",
+        "texto": "Es la misma que tuvo todo el que empezó algo.",
+        "destacado": "todo el que empezó algo"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "La otra mitad se consigue andando.",
+        "texto": "Guardalo y empezá con lo que tenés esta semana. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "andando"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi rutina, corregida",
+    "caption": "Las rutinas heroicas se rompen el día tres.\nLas que sobreviven tienen otra pinta: más chicas, menos épicas, más seguidas.\n¿Qué parte de tu rutina corregirías con lápiz?",
+    "hashtags": ["#fabbenok", "#constancia", "#habitos", "#procesovisible", "#rutina", "#disciplina"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Voy a hacerlo todos los días, sin excepción",
+        "texto": "La meta que se rompe el día tres, corregida a mano.",
+        "tachado": "todos los días, sin excepción",
+        "correccion": "la mayoría de los días"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Si fallo un día, empiezo de cero",
+        "texto": "Cortar la racha no es perderla. Abandonarla, sí.",
+        "tachado": "empiezo de cero",
+        "correccion": "sigo mañana",
+        "destacado": "Abandonarla, sí."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Necesito motivación para arrancar",
+        "texto": "La motivación cambia de humor. El horario, no.",
+        "tachado": "motivación",
+        "correccion": "un horario",
+        "destacado": "El horario, no."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Una hora por día",
+        "texto": "Lo que entra en cualquier día sobrevive a los días malos.",
+        "tachado": "Una hora",
+        "correccion": "Quince minutos",
+        "destacado": "sobrevive a los días malos"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Voy a notar el cambio en una semana",
+        "texto": "La constancia no se ve de frente. Se ve por el espejo retrovisor.",
+        "tachado": "en una semana",
+        "correccion": "cuando mire para atrás"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Menos heroico. Más seguido.",
+        "texto": "Guardalo y corregí tu propia rutina con lápiz. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Más seguido."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La aritmética de lo chico",
+    "caption": "Lo chico parece no sumar nada porque lo medimos de a un día.\nHacé la cuenta del año y cambia todo.\n¿Qué cosa chica vas a repetir todo enero?",
+    "hashtags": ["#fabbenok", "#constancia", "#habitos", "#empezarchico", "#metas"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una página no es un libro",
+        "texto": "Pero hacé la cuenta.",
+        "destacado": "hacé la cuenta"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Una página por día",
+        "texto": "Son más de trescientas en un año. Eso ya es un libro, y sobra.",
+        "destacado": "y sobra"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Diez minutos por día",
+        "texto": "Son más de sesenta horas al año. Un curso entero, sin inscripción.",
+        "destacado": "sesenta horas"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Un mensaje por semana",
+        "texto": "Son cincuenta y dos conversaciones que el año pasado no tuviste."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo chico no suma rápido",
+        "texto": "Suma seguro. Lo rápido, en cambio, suele restar cuando se cansa.",
+        "destacado": "Suma seguro."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Elegí tu cuenta chica.",
+        "texto": "Guardalo y volvé a mirarlo en diciembre. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "cuenta chica"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La constancia es aburrida",
+    "caption": "Nadie hace un video del día cuarenta y dos.\nY sin embargo, ahí es donde se decide casi todo.\nMandáselo a quien abandona cuando se aburre.",
+    "hashtags": ["#fabbenok", "#constancia", "#disciplina", "#habitos", "#trabajo", "#sabado"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La constancia es aburrida.",
+        "texto": "Ahí está el secreto.",
+        "destacado": "aburrida"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Repetir.",
+        "texto": "Lo mismo, sin aplausos, cuando ya dejó de ser novedad.",
+        "destacado": "Repetir."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Volver.",
+        "texto": "El día que fallás, lo único que importa es el siguiente.",
+        "destacado": "Volver."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Ajustar.",
+        "texto": "Repetir no es copiar. Cada vuelta sale un poco distinta.",
+        "destacado": "Ajustar."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Esperar.",
+        "texto": "Lo que plantás en enero no se cosecha en enero.",
+        "destacado": "Esperar."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Aburrida por fuera. Firme por dentro.",
+        "texto": "Guardalo para el día cuarenta y dos. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Firme"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-04",
+    "sello": "Enero",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ciclo de vida de una meta de enero",
+    "caption": "Un documental breve sobre una especie que nace cada 31 de diciembre.\nSi te reconociste en alguna etapa, estás en buena compañía.\nMandáselo a quien ya compró el cuaderno nuevo.",
+    "hashtags": ["#fabbenok", "#humor", "#sociedad", "#metas", "#enero", "#habitos"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Ciclo de vida de una meta de enero",
+        "texto": "Documental en cinco etapas.",
+        "destacado": "meta de enero"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Etapa 1: el anuncio",
+        "texto": "Se comunica en la sobremesa del 31, con tono solemne y la boca llena de pan dulce.",
+        "destacado": "tono solemne"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Etapa 2: las compras",
+        "texto": "Cuaderno nuevo, agenda nueva, zapatillas nuevas. La meta todavía no hizo nada, pero ya gastó.",
+        "destacado": "ya gastó"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Etapa 3: el primer lunes",
+        "texto": "Épico. Se cuenta en todos los grupos de la familia, con foto.",
+        "destacado": "con foto"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Etapa 4: la desaparición",
+        "texto": "Nadie sabe bien cuándo. Se la vio por última vez el 19 de enero.",
+        "destacado": "el 19 de enero"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Etapa 5: la otra especie",
+        "texto": "Metas tan chicas que no merecen anuncio. Sobreviven porque nadie las convierte en espectáculo.",
+        "destacado": "nadie las convierte en espectáculo"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Menos anuncio. Más lunes.",
+        "texto": "Guardalo y contame en qué etapa está la tuya. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Más lunes."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mil piezas asustan",
+    "caption": "Nadie arma un rompecabezas de mil piezas pensando en las mil.\nSe empieza por los bordes, por lo que se reconoce rápido.\n¿Cuál es la pieza fácil de tu meta esta semana?",
+    "hashtags": ["#fabbenok", "#metas", "#ilustracion", "#empezarchico", "#domingo", "#paciencia"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Mil piezas asustan.",
+        "texto": "Una sola, no.",
+        "destacado": "Una sola, no."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Nadie lo arma mirando la caja",
+        "texto": "La caja muestra el final. No dice por dónde empezar.",
+        "destacado": "No dice por dónde empezar."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Se empieza por los bordes",
+        "texto": "Lo que tiene un lado recto. Lo que podés reconocer hoy.",
+        "destacado": "Lo que podés reconocer hoy."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Después, por colores",
+        "texto": "Juntás lo parecido. El problema grande se parte en problemas chicos."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Las piezas raras van al final",
+        "texto": "No se resuelven pensándolas. Se resuelven cuando lo demás ya está en su lugar.",
+        "destacado": "cuando lo demás ya está en su lugar"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Encontrá tu borde.",
+        "texto": "Guardalo y elegí la pieza fácil de esta semana. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "tu borde"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Domingo, corregido",
+    "caption": "La meta más chica del domingo es parar sin culpa.\nAcá van cinco ideas sobre el descanso, corregidas a mano.\nGuardalo para el domingo en que te sientas culpable por no hacer nada.",
+    "hashtags": ["#fabbenok", "#domingo", "#descanso", "#fe", "#procesovisible", "#construir"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El domingo es tiempo perdido",
+        "texto": "Hasta las obras paran. Y no se caen por eso.",
+        "tachado": "perdido",
+        "correccion": "de obra parada",
+        "destacado": "no se caen por eso"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Descansar es aflojar",
+        "texto": "El cemento necesita estar quieto para endurecer. Algunas ideas también.",
+        "tachado": "aflojar",
+        "correccion": "dejar fraguar",
+        "destacado": "Algunas ideas también."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Si paro, pierdo el ritmo",
+        "texto": "El ritmo no es no parar nunca. Es saber volver.",
+        "tachado": "pierdo el ritmo",
+        "correccion": "lo retomo el lunes"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Hoy no hice nada",
+        "texto": "Que no sea urgente no quiere decir que no importe. Comer con los tuyos también construye.",
+        "tachado": "nada",
+        "correccion": "nada urgente",
+        "destacado": "también construye"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Dios descansó porque estaba cansado",
+        "texto": "El séptimo día no fue una pausa vacía. Fue mirar la obra y ver que estaba bien.",
+        "tachado": "porque estaba cansado",
+        "correccion": "y miró lo que había hecho",
+        "destacado": "ver que estaba bien"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Parar también es parte de la obra.",
+        "texto": "Mandáselo a quien no sabe descansar. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "parte de la obra"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lunes, 7:40. No pasa nada épico.",
+    "caption": "Los lunes de película tienen música y cámara lenta.\nLos de verdad tienen pava, colectivo y una lista con tres cosas.\nGuardalo para el próximo lunes que te pese.",
+    "hashtags": ["#fabbenok", "#lunes", "#productividad", "#rutina", "#cine", "#empezarchico"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lunes, 7:40. No pasa nada épico.",
+        "texto": "Y está perfecto.",
+        "destacado": "No pasa nada épico."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No hay música de película",
+        "texto": "Hay pava, ruido de colectivo y una lista con tres cosas.",
+        "destacado": "tres cosas"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Primera: la más chica",
+        "texto": "Para que el día arranque con un tilde y no con una deuda.",
+        "destacado": "con un tilde"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Segunda: la importante",
+        "texto": "Con el envión de la primera, antes de que lleguen los mensajes."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Tercera: la que puede esperar",
+        "texto": "Si no llega, queda anotada para mañana. Sin culpa.",
+        "destacado": "Sin culpa."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Las semanas grandes están hechas de lunes chicos.",
+        "texto": "Mandáselo a quien hoy se levantó pidiendo épica. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "lunes chicos"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La primera pedalada",
+    "caption": "Al lunes no le pesa el trabajo. Le pesa el arranque después de dos días quietos.\nPor eso conviene achicar la primera pedalada.\nMandáselo a quien hoy no puede arrancar.",
+    "hashtags": ["#fabbenok", "#lunes", "#ilustracion", "#empezarchico", "#habitos", "#trabajo"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Arrancar cuesta más que seguir.",
+        "texto": "Lo sabe cualquiera que empujó un auto.",
+        "destacado": "cuesta más"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "La primera pedalada es la más pesada",
+        "texto": "La bici está quieta, la cuesta es la misma, pero las piernas protestan.",
+        "destacado": "las piernas protestan"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "La segunda ya pesa menos",
+        "texto": "No porque seas más fuerte. Porque ya estás en movimiento.",
+        "destacado": "ya estás en movimiento"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Por eso cuesta tanto el lunes",
+        "texto": "No es la tarea. Es arrancar después de dos días con la bici apoyada en la pared."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "El truco es achicar la primera pedalada",
+        "texto": "Un cambio liviano. Una tarea corta. Lo justo para que la rueda gire.",
+        "destacado": "que la rueda gire"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Después, el envión hace su parte.",
+        "texto": "Guardalo para el próximo arranque difícil. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "el envión"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que me digo los lunes a la mañana",
+    "caption": "Hay lunes que cuestan más de lo que uno admite en voz alta.\nEstas son las frases que me repito para arrancar igual.\n¿Cuál es la que te decís vos?",
+    "hashtags": ["#fabbenok", "#lunes", "#fe", "#saludmental", "#trabajo", "#empezarchico"],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que me digo los lunes a la mañana",
+        "texto": "Cuando cuesta más de lo que quiero admitir.",
+        "destacado": "más de lo que quiero admitir"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No tengo que tener ganas",
+        "texto": "Tengo que tener la primera tarea a mano.",
+        "destacado": "a mano"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "No tengo que resolver la semana",
+        "texto": "Tengo que resolver la próxima hora."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "No tengo que ser otro",
+        "texto": "Tengo que ser el mismo del viernes, que me dejó una nota para hoy.",
+        "destacado": "me dejó una nota para hoy"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Y si cuesta igual",
+        "texto": "Pido fuerzas para hoy, no para todo el año. El pan se pide de a un día.",
+        "destacado": "de a un día"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hoy. Solamente hoy.",
+        "texto": "Guardalo para el lunes que más te cueste. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Solamente hoy."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "FABBENOK_2026-12-22_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_avenida",
+    "eje": "Celebrar lo construido, no lo agendado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "En el medio de la avenida",
+    "concepto": "Diciembre pasa a mil alrededor de una figura quieta en el medio de la avenida; la pausa es la que permite ver qué quedó en pie.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "DICIEMBRE PASA A MIL",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Todos corren a cerrar el año como si fuera una persiana.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Pará un segundo. Fijate qué quedó en pie.",
+        "vo": null,
+        "destacado": "qué quedó en pie"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "Eso es lo que se festeja.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambient urbano con pulso grave; bocinas y frenadas lejanas mezcladas por debajo.",
+    "portada": {
+      "texto": "PARÁ EN EL MEDIO"
+    },
+    "caption": "Todos corren a cerrar el año como si fuera una persiana.\nFrenar no es perder el tiempo: es la única forma de ver qué construiste.\n¿Qué vas a mirar antes de que se termine diciembre?",
+    "hashtags": [
+      "#fabbenok",
+      "#diciembre",
+      "#pausa",
+      "#proposito",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-22_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Celebrar lo construido, no lo agendado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La lista de festejos, corregida",
+    "concepto": "Una lista de lo que se festeja escrita a máquina y corregida a mano en vivo: cada tachón cambia el trofeo por el proceso.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Este año quiero festejar…",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Todo lo que mostré.",
+        "vo": null,
+        "tachado": "Todo lo que mostré",
+        "correccion": "Lo que sostuve"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Los resultados.",
+        "vo": null,
+        "tachado": "Los resultados",
+        "correccion": "Los intentos que siguieron"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo que salió perfecto.",
+        "vo": null,
+        "tachado": "perfecto",
+        "correccion": "a pesar de todo"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA LISTA BUENA TIENE TACHONES.",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome; un bajo mínimo entra en el segundo 18.",
+    "portada": {
+      "texto": "QUÉ FESTEJO, CORREGIDO"
+    },
+    "caption": "Escribí lo que pensaba festejar y la birome hizo lo suyo.\nCasi todo lo que valía estaba debajo de un tachón.\nMandáselo a quien siente que este año no tiene nada para celebrar.",
+    "hashtags": [
+      "#fabbenok",
+      "#procesocreativo",
+      "#navidadsinpostal",
+      "#constancia",
+      "#reels",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-22_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Celebrar lo construido, no lo agendado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Navidad sin postal",
+    "concepto": "Collage: el recorte de Fabricio pegado con cinta sobre una postal navideña con nieve, que se despega para dejar ver el inventario real de una Navidad de calor.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NAVIDAD SIN POSTAL",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Acá hace calor. La postal insiste con nieve.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Inventario real:",
+        "vo": null,
+        "lineas": [
+          "Nieve: no",
+          "Chimenea: no",
+          "Ventilador: sí",
+          "Gente que quiero: sí"
+        ]
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que vale celebrar no entra en una postal.",
+        "vo": null,
+        "destacado": "no entra en una postal"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cumbia lenta instrumental reducida a percusión y teclado, clima de patio en verano.",
+    "portada": {
+      "texto": "NAVIDAD SIN POSTAL"
+    },
+    "caption": "La postal tiene nieve, chimenea y trineo.\nLa nuestra tiene ventilador, sillas de plástico y gente que quiero.\nGanamos.\n¿Qué hay en tu inventario real de esta Navidad?",
+    "hashtags": [
+      "#fabbenok",
+      "#navidadsinpostal",
+      "#navidad",
+      "#humor",
+      "#collage",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-23_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "La corrida del 23: lo urgente y lo que importa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que llevo hoy",
+    "concepto": "En la estación todos cargan bolsas; la voz de Fabricio hace el inventario de lo que lleva y no se ve, y elige regalar presencia.",
+    "duracion_s": 25,
+    "voz_en_off": "En la estación todos cargamos algo: bolsas, paquetes, apuro. Y me pregunté qué llevo yo que no se ve. Ganas de llegar, cansancio, una deuda de abrazo con alguien. Este año quiero regalar menos cosas y más presencia. Llegar temprano. Quedarme un rato más.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "En la estación todos cargamos algo.",
+        "vo": "En la estación todos cargamos algo: bolsas, paquetes, apuro.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que llevo hoy:",
+        "vo": "Y me pregunté qué llevo yo que no se ve. Ganas de llegar, cansancio, una deuda de abrazo con alguien.",
+        "lineas": [
+          "Ganas de llegar",
+          "Cansancio",
+          "Una deuda de abrazo"
+        ]
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Este año quiero regalar menos cosas y más presencia.",
+        "vo": "Este año quiero regalar menos cosas y más presencia.",
+        "destacado": "más presencia"
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "maquina",
+        "texto_pantalla": "Llegar temprano. Quedarme un rato más.",
+        "vo": "Llegar temprano. Quedarme un rato más."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano grave con ambiente de estación por debajo; pulso suave desde el segundo 10.",
+    "portada": {
+      "texto": "LO QUE NO SE VE"
+    },
+    "caption": "Todos cargamos algo el 23. Algunas cosas pesan más que las bolsas.\nEste año quiero llegar temprano y quedarme un rato más.\n¿Qué deuda de abrazo tenés pendiente?",
+    "hashtags": [
+      "#fabbenok",
+      "#navidad",
+      "#presencia",
+      "#vinculos",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-23_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_muro_torre",
+    "eje": "La corrida del 23: lo urgente y lo que importa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Diciembre en fotocopia",
+    "concepto": "La misma foto fotocopiada tres veces, cada vez más gastada, como tres diciembres iguales; el texto propone cambiar una sola cosa para que la copia no se repita.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Diciembre 2024.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–7 s",
+        "motion": "foto",
+        "texto_pantalla": "Diciembre 2025.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "7–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Diciembre 2026.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Si todos los diciembres te salen iguales, no es el calendario.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Cambiá una cosa. Una sola alcanza.",
+        "vo": null,
+        "destacado": "Una sola alcanza."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ruido de fotocopiadora rítmico como base, un sintetizador grave que entra en la frase final.",
+    "portada": {
+      "texto": "¿OTRO DICIEMBRE IGUAL?"
+    },
+    "caption": "Si todos tus diciembres salen iguales, no es culpa del calendario.\nLa copia se repite hasta que alguien toca el original.\n¿Qué cosa vas a cambiar en este para que no sea una fotocopia del anterior?",
+    "hashtags": [
+      "#fabbenok",
+      "#diciembre",
+      "#habitos",
+      "#cambio",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-23_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "La corrida del 23: lo urgente y lo que importa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Primero llamala",
+    "concepto": "Tipografía cinética de impacto que da vuelta el orden del 23: primero la persona, después el paquete; termina en loop con la primera palabra.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "URGENTE: EL REGALO.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "IMPORTANTE: LA PERSONA.",
+        "vo": null
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "contador",
+        "texto_pantalla": "día para dar vuelta el orden.",
+        "vo": null,
+        "numero": 1
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "PRIMERO LLAMALA.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "DESPUÉS ENVOLVÉ.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión seca, golpe por palabra, sin melodía.",
+    "portada": {
+      "texto": "PRIMERO LLAMALA"
+    },
+    "caption": "Lo urgente hoy es el regalo. Lo importante es la persona.\nQueda un día para invertir el orden.\nMandáselo a quien todavía no llamó a esa persona.",
+    "hashtags": [
+      "#fabbenok",
+      "#navidad",
+      "#prioridades",
+      "#tipografia",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-24_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_pared_calle",
+    "eje": "Nochebuena: la mesa real, no la de la foto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Antes de entrar",
+    "concepto": "El minuto apoyado en la pared antes de entrar a la casa donde se festeja: respirar para entrar entero, sin nada que demostrar.",
+    "duracion_s": 24,
+    "voz_en_off": "Siempre hay un minuto antes de entrar a la casa donde se festeja. Me quedo afuera, apoyado en la pared, y respiro. No para escaparme. Para entrar entero. Esta noche no tengo que demostrar nada. Solo estar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "El minuto antes de entrar.",
+        "vo": "Siempre hay un minuto antes de entrar a la casa donde se festeja. Me quedo afuera, apoyado en la pared, y respiro.",
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "No para escaparme. Para entrar entero.",
+        "vo": "No para escaparme. Para entrar entero."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "tachado",
+        "texto_pantalla": "Esta noche tengo que demostrar algo.",
+        "vo": "Esta noche no tengo que demostrar nada.",
+        "tachado": "tengo que demostrar algo",
+        "correccion": "solo tengo que estar"
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "ENTRÁ ENTERO.",
+        "vo": "Solo estar."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra criolla muy suave con sonido ambiente de barrio: perros lejos, voces detrás de una puerta.",
+    "portada": {
+      "texto": "ENTRÁ ENTERO"
+    },
+    "caption": "Hay un minuto, antes de tocar el timbre, que es solo tuyo.\nUsalo para dejar afuera el apuro del año.\n¿Con qué querés entrar esta noche?",
+    "hashtags": [
+      "#fabbenok",
+      "#nochebuena",
+      "#presencia",
+      "#calma",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-24_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Nochebuena: la mesa real, no la de la foto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "23:58",
+    "concepto": "Calle de barrio dos minutos antes de las doce: todas las casas suenan igual y en cada una hay una silla que pesa más; celebrar es abrazar con lo que falta.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "23:58",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Todas las casas del barrio suenan igual.",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "En cada una hay una silla que pesa más que las otras.",
+        "vo": null,
+        "destacado": "pesa más"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Celebrar no es olvidar. Es abrazar con lo que falta.",
+        "vo": null,
+        "destacado": "abrazar con lo que falta"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "FELIZ NOCHEBUENA.",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas lentas, cálidas, con murmullo de fiesta detrás de las paredes y un primer cohete lejano al final.",
+    "portada": {
+      "texto": "23:58 EN EL BARRIO"
+    },
+    "caption": "En cada casa del barrio hay risas, platos y una silla que pesa más que las otras.\nCelebrar no es hacer de cuenta que no falta nadie.\nMandáselo a quien esta noche extraña a alguien.",
+    "hashtags": [
+      "#fabbenok",
+      "#nochebuena",
+      "#duelo",
+      "#navidad",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-24_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Nochebuena: la mesa real, no la de la foto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No hay mesa perfecta",
+    "concepto": "Golpes de texto que desarman la mesa ideal y apilan la mesa real, hasta concluir que alcanza.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO HAY MESA PERFECTA.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "lista",
+        "texto_pantalla": "Hay mesa real:",
+        "vo": null,
+        "lineas": [
+          "Sillas de la vecina",
+          "Un mantel con mancha",
+          "Alguien que llega tarde",
+          "Un abrazo que debías"
+        ]
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y ALCANZA.",
+        "vo": null
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que se celebra no está en la foto: está en quién se queda.",
+        "vo": null,
+        "destacado": "quién se queda"
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de cocina (cubiertos, vasos, una olla) en ritmo, sin melodía.",
+    "portada": {
+      "texto": "NO HAY MESA PERFECTA"
+    },
+    "caption": "Mantel con mancha, alguien que llega tarde, las sillas de la vecina.\nNo es una mesa fallada: es una mesa con gente.\n¿Qué tiene tu mesa real que no tendría la de la foto?",
+    "hashtags": [
+      "#fabbenok",
+      "#nochebuena",
+      "#navidadsinpostal",
+      "#familia",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-25_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "fabricio_palmera",
+    "eje": "Navidad: lo grande llegó en chico",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Chiquito en el paisaje",
+    "concepto": "Una figura chica bajo una palmera enorme y un cielo nublado: lo grande llegó en chico, y sentirse chico es estar en buena compañía.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO GRANDE",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "llegó en chico, debajo de un cielo enorme.",
+        "vo": null,
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Sin corona. Sin escenario. En un pesebre prestado.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Si hoy te sentís chico, estás en buena compañía.",
+        "vo": null,
+        "destacado": "buena compañía"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Coro sin palabras muy lejano sobre un pad cálido; respiración lenta, sin percusión.",
+    "portada": {
+      "texto": "LO GRANDE LLEGÓ EN CHICO"
+    },
+    "caption": "No llegó con corona ni con escenario. Llegó en un pesebre prestado.\nSi hoy te sentís chico frente a todo, estás en buena compañía.\n¿Qué parte tuya se siente chica esta Navidad?",
+    "hashtags": [
+      "#fabbenok",
+      "#navidad",
+      "#fe",
+      "#humildad",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-25_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_anden_subte",
+    "eje": "Navidad: lo grande llegó en chico",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A ellos les avisaron primero",
+    "concepto": "Desde un andén, Fabricio piensa en quienes pasan la Navidad trabajando y recuerda que la primera noticia de Navidad fue para gente que trabajaba de noche.",
+    "duracion_s": 27,
+    "voz_en_off": "En algún lugar, alguien pasa esta Navidad trabajando. El que maneja, la que cuida, el que limpia. Hoy pienso en ellos. La primera Navidad también tuvo gente trabajando de noche: unos pastores cuidando sus animales. Y a ellos les avisaron primero.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Alguien pasa esta Navidad trabajando.",
+        "vo": "En algún lugar, alguien pasa esta Navidad trabajando.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "lista",
+        "texto_pantalla": "Hoy pienso en ellos:",
+        "vo": "El que maneja, la que cuida, el que limpia. Hoy pienso en ellos.",
+        "lineas": [
+          "El que maneja",
+          "La que cuida",
+          "El que limpia"
+        ]
+      },
+      {
+        "tiempo": "11–18 s",
+        "motion": "maquina",
+        "texto_pantalla": "La primera Navidad también tuvo gente trabajando de noche.",
+        "vo": "La primera Navidad también tuvo gente trabajando de noche: unos pastores cuidando sus animales."
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Y a ellos les avisaron primero.",
+        "vo": "Y a ellos les avisaron primero.",
+        "destacado": "les avisaron primero"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano solo, notas espaciadas, con el eco de un andén vacío.",
+    "portada": {
+      "texto": "LES AVISARON PRIMERO"
+    },
+    "caption": "Hoy alguien maneja, cuida o limpia para que otros festejen.\nLa primera noticia de Navidad no fue para los importantes: fue para unos pastores en el turno noche.\nMandáselo a alguien que hoy está trabajando.",
+    "hashtags": [
+      "#fabbenok",
+      "#navidad",
+      "#fe",
+      "#trabajo",
+      "#gratitud",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-25_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_avenida_2",
+    "eje": "Navidad: lo grande llegó en chico",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Fe de segunda mano",
+    "concepto": "Una Navidad heredada en fotocopia, copia de copia, que se corrige a mano: la fe que vale es la que uno encuentra, no la que recibe borrosa.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Te contaron la Navidad en fotocopia.",
+        "vo": null,
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Copia de copia: nieve, trineos, una historia borrosa.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Una fe de segunda mano.",
+        "vo": null,
+        "tachado": "de segunda mano",
+        "correccion": "propia, aunque tenga tachones"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Este año no la heredes: encontrala.",
+        "vo": null,
+        "destacado": "encontrala"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Fotocopiadora y tecleo como ritmo; una nota sostenida de órgano suave en la frase final.",
+    "portada": {
+      "texto": "NO LA HEREDES"
+    },
+    "caption": "A muchos nos contaron la Navidad en fotocopia: nieve, trineos, una historia borrosa.\nCreer de verdad pide ir al original.\n¿Qué parte de tu fe todavía es de segunda mano?",
+    "hashtags": [
+      "#fabbenok",
+      "#navidad",
+      "#fe",
+      "#pensardiferente",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-26_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "El 26: lo que sobró también alimenta",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 02",
+    "titulo": "Ser ese alguien",
+    "concepto": "Collage: el recorte de Fabricio sentado en el muro, mirando lejos, pegado sobre papel; la frase aprobada aparece en dos tiempos y el 26 se vuelve el día para tomar en serio la idea de la sobremesa.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA IDEA DE LA SOBREMESA",
+        "vo": null
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay ideas que parecen imposibles",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "hasta que alguien decide tomarlas en serio.",
+        "vo": null,
+        "destacado": "tomarlas en serio"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hoy es 26. Buen día para ser ese alguien.",
+        "vo": null
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano con pulso medio y un bajo que crece hacia la frase final; tono de arranque, no de cierre.",
+    "portada": {
+      "texto": "SÉ ESE ALGUIEN"
+    },
+    "caption": "Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio.\nLa de anoche, la que dijiste medio en chiste, también.\nHoy es 26: buen día para ser ese alguien. ¿Cuál es la tuya?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#creatividad",
+      "#emprendimiento",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-26_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "El 26: lo que sobró también alimenta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Propósitos, versión borrador",
+    "concepto": "La lista de propósitos para 2027 se escribe a máquina y se corrige en vivo: cada tachón la vuelve más chica y más posible.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Propósitos para 2027:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Cambiar todo.",
+        "vo": null,
+        "tachado": "todo",
+        "correccion": "una cosa"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Empezar el 1 de enero.",
+        "vo": null,
+        "tachado": "el 1 de enero",
+        "correccion": "hoy, despacio"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "tachado",
+        "texto_pantalla": "Que me salga bien.",
+        "vo": null,
+        "tachado": "bien",
+        "correccion": "torcido, pero que salga"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "MENOS PROPÓSITOS. MÁS BORRADORES.",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo y raspado de birome como base; un acorde de guitarra eléctrica limpia en el golpe final.",
+    "portada": {
+      "texto": "PROPÓSITOS CORREGIDOS"
+    },
+    "caption": "Todavía faltan días para el 1 de enero y ya escribí la lista.\nLa corregí antes de que me corrigiera ella a mí.\nMandáselo a quien ya tiene doce propósitos anotados.",
+    "hashtags": [
+      "#fabbenok",
+      "#propositos",
+      "#procesocreativo",
+      "#habitos",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-26_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_avenida",
+    "eje": "El 26: lo que sobró también alimenta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La avenida del 26",
+    "concepto": "La ciudad vacía del día después: en el silencio de la avenida, una idea se escucha mejor que nunca.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "26 de diciembre. La avenida está vacía.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "foto",
+        "texto_pantalla": "La ciudad dormida y vos en el medio, con una idea en el bolsillo.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Un día sin ruido es el mejor lugar para escucharla.",
+        "vo": null,
+        "destacado": "sin ruido"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO LA DEJES PARA ENERO.",
+        "vo": null
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambient mínimo, viento y una calle casi sin autos; una nota de piano por frase.",
+    "portada": {
+      "texto": "LA CIUDAD DORMIDA"
+    },
+    "caption": "El 26 la ciudad duerme y las avenidas se vuelven anchas.\nUn día sin ruido es el mejor lugar para escuchar lo que querés hacer.\n¿Qué idea vas a sacar del bolsillo antes de que vuelva el tránsito?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#ciudad",
+      "#calma",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-27_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_cuclillas",
+    "eje": "Festejar los pasos chicos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Acomodar y seguir",
+    "concepto": "En cuclillas en la calle, acomodando el bolso: los días en que lo único que se hizo fue no quedarse también sostienen el año.",
+    "duracion_s": 25,
+    "voz_en_off": "Me agacho, acomodo el bolso y sigo. Este año también hubo días así. Días en que lo único que hice fue no quedarme. Ajustar algo, respirar y seguir. No salen en ningún resumen. Pero sin esos días, no estaría acá.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me agacho, acomodo el bolso y sigo.",
+        "vo": "Me agacho, acomodo el bolso y sigo. Este año también hubo días así.",
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ajustar algo. Respirar. Seguir.",
+        "vo": "Días en que lo único que hice fue no quedarme. Ajustar algo, respirar y seguir."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No salen en ningún resumen del año.",
+        "vo": "No salen en ningún resumen.",
+        "destacado": "ningún resumen"
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "SIN ESOS DÍAS, NO ESTARÍA ACÁ.",
+        "vo": "Pero sin esos días, no estaría acá."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia, arpegio lento, con ambiente de calle de domingo.",
+    "portada": {
+      "texto": "LOS DÍAS SIN RESUMEN"
+    },
+    "caption": "Hay días que solo consisten en no quedarse.\nNo aparecen en ningún resumen del año, pero sostienen todos los demás.\n¿Cuál fue uno de esos días para vos?",
+    "hashtags": [
+      "#fabbenok",
+      "#constancia",
+      "#resiliencia",
+      "#domingo",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-27_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_estacion_anteojos",
+    "eje": "Festejar los pasos chicos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pasos que nadie cuenta",
+    "concepto": "Un contador de pasos sube mientras la gente cruza la estación: todos llegamos a algún lado sumando pasos que nadie anota.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "contador",
+        "texto_pantalla": "paso no se nota.",
+        "vo": null,
+        "numero": 1
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "contador",
+        "texto_pantalla": "pasos son un día cualquiera.",
+        "vo": null,
+        "numero": 10000
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "foto",
+        "texto_pantalla": "Todos llegamos a algún lado sumando pasos que nadie cuenta.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "El domingo es buen día para agradecer los tuyos.",
+        "vo": null,
+        "destacado": "agradecer"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso de pasos sincronizado con el contador, sintetizador cálido debajo.",
+    "portada": {
+      "texto": "PASOS QUE NADIE CUENTA"
+    },
+    "caption": "Un paso no se nota. Diez mil son un día cualquiera.\nY sin embargo así se llega a todos lados.\nEl domingo es buen día para agradecer los tuyos. ¿Cuál querés agradecer?",
+    "hashtags": [
+      "#fabbenok",
+      "#constancia",
+      "#pasoapaso",
+      "#gratitud",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-27_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_silla_blanca",
+    "eje": "Festejar los pasos chicos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Y si hoy festejás?",
+    "concepto": "Collage con el recorte de Fabricio en la silla blanca: una invitación a elegir un logro chico de la semana y festejarlo de verdad, sentado.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿Y SI HOY FESTEJÁS?",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "No el año entero. Algo chico.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Candidatos:",
+        "vo": null,
+        "lineas": [
+          "Un mail que mandaste con miedo",
+          "Una semana sin abandonar",
+          "Una disculpa que costó"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "Elegí uno. Sentate. Festejalo de verdad.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Funk instrumental liviano, bajo redondo y palmas, clima de domingo a la tarde.",
+    "portada": {
+      "texto": "¿Y SI HOY FESTEJÁS?"
+    },
+    "caption": "No el año entero. Algo chico.\nUn mail que mandaste con miedo, una semana sin abandonar, una disculpa que costó.\nElegí uno y contame cómo lo vas a festejar.",
+    "hashtags": [
+      "#fabbenok",
+      "#logros",
+      "#constancia",
+      "#collage",
+      "#domingo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-28_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Creer sin ser ingenuo (Día de los Inocentes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Inocente, corregido",
+    "concepto": "Frases que el año dejó sobre la confianza, escritas a máquina y corregidas a mano en vivo, hasta llegar a la única inocentada que vale evitar.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "28 de diciembre.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Fui un inocente por creer.",
+        "vo": null,
+        "tachado": "un inocente",
+        "correccion": "valiente"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me engañaron, entonces no confío más.",
+        "vo": null,
+        "tachado": "no confío más",
+        "correccion": "confío mejor"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Creer de nuevo no es olvidar. Es elegir con lo aprendido.",
+        "vo": null,
+        "destacado": "con lo aprendido"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA ÚNICA INOCENTADA ES RENDIRSE.",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo y birome como ritmo; un bajo grave entra en el golpe final y vuelve al inicio para el loop.",
+    "portada": {
+      "texto": "INOCENTE, CORREGIDO"
+    },
+    "caption": "El 28 es el día de reírse de los que creen.\nYo prefiero corregir lo que el año me hizo pensar sobre confiar.\nMandáselo a quien hoy se siente un inocente por haber creído.",
+    "hashtags": [
+      "#fabbenok",
+      "#inocentes",
+      "#volveracreer",
+      "#confianza",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-28_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "eje": "Creer sin ser ingenuo (Día de los Inocentes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La broma más pesada",
+    "concepto": "Contra una columna, en una calle del 28: todos se cuidan de las bromas ajenas y nadie de las que se dice solo.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "«¡QUE LA INOCENCIA TE VALGA!»",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy todos se cuidan de que no les tomen el pelo.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ojalá nos cuidáramos igual de lo que nos decimos solos.",
+        "vo": null
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "«No vas a poder» también es una broma pesada.",
+        "vo": null,
+        "destacado": "una broma pesada"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano con un toque de humor (staccato liviano) que se vuelve grave en la frase final.",
+    "portada": {
+      "texto": "LA BROMA MÁS PESADA"
+    },
+    "caption": "Hoy todos se cuidan de que no les tomen el pelo.\nOjalá nos cuidáramos igual de lo que nos decimos solos.\n¿Qué frase tuya merece que la trates como una broma y no le creas más?",
+    "hashtags": [
+      "#fabbenok",
+      "#inocentes",
+      "#mentalidad",
+      "#autoestima",
+      "#volveracreer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-28_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_pared_calle_2",
+    "eje": "Creer sin ser ingenuo (Día de los Inocentes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El original",
+    "concepto": "La fotocopia borrosa del año: lo que salió mal no se tira, porque es el original de lo que se va a construir después.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Fotocopia de 2026: algunas partes salieron borrosas.",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo que salió mal. Lo que no entendí. Lo que perdí.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO LA TIRES.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Es el original de lo que vas a construir en 2027.",
+        "vo": null,
+        "destacado": "el original"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Fotocopiadora rítmica y un acorde de piano que se resuelve al final.",
+    "portada": {
+      "texto": "NO LA TIRES"
+    },
+    "caption": "Algunas partes de 2026 salieron borrosas: lo que salió mal, lo que no entendí, lo que perdí.\nNo es papel para tirar. Es el original de lo que viene.\nMandáselo a quien quiere borrar su año entero.",
+    "hashtags": [
+      "#fabbenok",
+      "#volveracreer",
+      "#aprendizaje",
+      "#findeaño",
+      "#resiliencia",
+      "#reels"
+    ]
+  }
+]

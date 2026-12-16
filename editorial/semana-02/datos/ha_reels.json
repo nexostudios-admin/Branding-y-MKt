@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sillas: 14",
+    "concepto": "Una nota del celular con la lista para el 24: cada vez que se escribe «14», el número se borra; la mano no aprende a escribir 13.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lista para el 24. Escrita en el colectivo.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "notas",
+        "texto_pantalla": "Sillas: 14",
+        "vo": "",
+        "borrado": "14"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "notas",
+        "texto_pantalla": "Platos hondos: 14",
+        "vo": "",
+        "borrado": "14"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "pincel",
+        "texto_pantalla": "No me sale escribir 13. El dedo se va solo al 4.",
+        "vo": "",
+        "destacado": "El dedo se va solo"
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de una sola mano, notas sueltas, sin percusión; clima de cocina de madrugada.",
+    "portada": {
+      "texto": "Sillas: 14. Sillas: 13."
+    },
+    "caption": "Hay números que la mano escribe sola.\nAunque la cuenta haya cambiado hace un año.\nMandáselo a quien todavía cuenta uno de más.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#sillasvacias",
+      "#nochebuena"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Las mesas se estiran",
+    "concepto": "Bloques negros con condensada blanca que se estiran como una mesa larga; el último bloque no llega a la punta.",
+    "duracion_s": 18,
+    "voz_en_off": "En diciembre las mesas se estiran. Se agrega una tabla, dos caballetes, un mantel encima de otro. Lo que no se estira es el brazo. No llega a la punta donde estabas vos.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "EN DICIEMBRE LAS MESAS SE ESTIRAN.",
+        "vo": "En diciembre las mesas se estiran."
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "SE AGREGA UNA TABLA, DOS CABALLETES, UN MANTEL ENCIMA DE OTRO.",
+        "vo": "Se agrega una tabla, dos caballetes, un mantel encima de otro."
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "LO QUE NO SE ESTIRA ES EL BRAZO.",
+        "vo": "Lo que no se estira es el brazo."
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "pincel",
+        "texto_pantalla": "NO LLEGA A LA PUNTA DONDE ESTABAS VOS.",
+        "vo": "No llega a la punta donde estabas vos.",
+        "destacado": "DONDE ESTABAS VOS"
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso grave de contrabajo y un piano seco; silencio de un segundo antes del pincel.",
+    "portada": {
+      "texto": "Las mesas se estiran"
+    },
+    "caption": "En diciembre las mesas crecen con tablas prestadas.\nLo que no crece es el brazo.\n¿A quién no alcanzás este año desde tu silla?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reels",
+      "#mesalarga",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Esperar en el cordón",
+    "concepto": "Las piernas en el cordón, en blanco y negro: una espera de vereda mientras adentro ya cortaron el pan dulce.",
+    "duracion_s": 22,
+    "voz_en_off": "Salí a esperar al cordón con la excusa del calor. Adentro ya habían cortado el pan dulce. Dijiste «si puedo, paso», y yo puse tu silla igual. No te esperaba a vos. Esperaba poder entrar sin explicar la silla.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Salí a esperar al cordón con la excusa del calor.",
+        "vo": "Salí a esperar al cordón con la excusa del calor.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Adentro ya habían cortado el pan dulce.",
+        "vo": "Adentro ya habían cortado el pan dulce."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Dijiste «si puedo, paso». Y yo puse tu silla igual.",
+        "vo": "Dijiste «si puedo, paso», y yo puse tu silla igual.",
+        "destacado": "tu silla igual",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "No te esperaba a vos. Esperaba poder entrar sin explicar la silla.",
+        "vo": "No te esperaba a vos. Esperaba poder entrar sin explicar la silla.",
+        "destacado": "sin explicar la silla"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla en arpegio lento, mucho aire; grillos de fondo muy bajos.",
+    "portada": {
+      "texto": "Puse tu silla igual"
+    },
+    "caption": "Hay quien sale a esperar al cordón con la excusa del calor.\nAdentro, una silla espera a su manera.\n¿A quién esperaste en la vereda este diciembre?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#espera",
+      "#sillasvacias",
+      "#nochebuena"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La sombra que dejó",
+    "concepto": "Una figura chica bajo una palmera enorme, lejos de la cocina que hierve: la sombra como lo último que alguien dejó.",
+    "duracion_s": 21,
+    "voz_en_off": "La cocina hervía. Salí a sentarme bajo la palmera del fondo. Desde acá la casa parece una sola ventana prendida. Tan chico al lado del árbol, me acuerdo de quién lo plantó. Hay sombras que son lo último que alguien te dejó a mano.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "La cocina hervía. Salí a sentarme bajo la palmera del fondo.",
+        "vo": "La cocina hervía. Salí a sentarme bajo la palmera del fondo.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Desde acá la casa parece una sola ventana prendida.",
+        "vo": "Desde acá la casa parece una sola ventana prendida."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Tan chico al lado del árbol, me acuerdo de quién lo plantó.",
+        "vo": "Tan chico al lado del árbol, me acuerdo de quién lo plantó.",
+        "destacado": "quién lo plantó",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay sombras que son lo último que alguien te dejó a mano.",
+        "vo": "Hay sombras que son lo último que alguien te dejó a mano.",
+        "destacado": "te dejó a mano"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuerdas suaves y viento lejano; un acorde que se sostiene sin resolver.",
+    "portada": {
+      "texto": "Bajo la palmera del fondo"
+    },
+    "caption": "Hay árboles que plantó alguien que ya no viene a la mesa.\nY siguen dando sombra justo donde hace falta.\n¿Qué te dejó alguien a mano sin saberlo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#memoria",
+      "#cocinar",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ensalada de frutas (poema borrado)",
+    "concepto": "Una receta de ensalada de frutas se tapa con negro, línea por línea, hasta dejar a la vista un poema sobre quien juntaba a todos.",
+    "duracion_s": 23,
+    "voz_en_off": "Cortar a último momento para que no se ponga negra. Ella decía que la fruta tenía que conocerse. Como nosotros cuando falta la que junta. Hay gente que era el almíbar.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "cortar a último momento para que no se ponga negra",
+        "vo": "Cortar a último momento para que no se ponga negra.",
+        "fuente_borrado": "Ensalada de frutas para quince. Pelar los duraznos el mismo día, sacarles el carozo con la punta del cuchillo, cortar la banana a último momento para que no se ponga negra. Guardar en la heladera, tapada con un repasador húmedo."
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "borrado",
+        "texto_pantalla": "Ella decía que la fruta tenía que conocerse.",
+        "vo": "Ella decía que la fruta tenía que conocerse.",
+        "fuente_borrado": "Ella la hacía en la fuente de vidrio grande y la dejaba toda la noche. Decía que la fruta tenía que conocerse antes de servirla; si no, cada una tenía gusto a sí misma."
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "borrado",
+        "texto_pantalla": "como nosotros cuando falta la que junta",
+        "vo": "Como nosotros cuando falta la que junta.",
+        "fuente_borrado": "Este año la hice yo, en la misma fuente. La dejé toda la noche. A la mañana la fruta seguía separada, cada una en su gusto, como nosotros en la mesa larga cuando falta la que junta."
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay gente que era el almíbar.",
+        "vo": "Hay gente que era el almíbar.",
+        "destacado": "el almíbar"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano y celesta, tempo lento; el sonido de un cuchillo sobre la tabla como único ritmo.",
+    "portada": {
+      "texto": "La fruta tenía que conocerse"
+    },
+    "caption": "Las recetas de las fiestas también se pueden leer tapadas.\nDebajo de cada paso hay una persona.\n¿Quién era el almíbar en tu familia?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#cocinar",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La fuente que vuelve",
+    "concepto": "Página blanca: el poema aparece palabra por palabra; el último verso cambia el sentido de todo lo anterior.",
+    "duracion_s": 21,
+    "voz_en_off": "Todos los años alguien se lleva una fuente que no es suya. Vuelve en marzo, lavada, con otra comida adentro. Así se devuelve en esta familia. Este marzo volvió vacía. La trajo el hijo.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Todos los años alguien se lleva una fuente que no es suya.",
+        "vo": "Todos los años alguien se lleva una fuente que no es suya."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Vuelve en marzo, lavada, con otra comida adentro.",
+        "vo": "Vuelve en marzo, lavada, con otra comida adentro."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Así se devuelve en esta familia.",
+        "vo": "Así se devuelve en esta familia."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Este marzo volvió vacía. La trajo el hijo.",
+        "vo": "Este marzo volvió vacía. La trajo el hijo.",
+        "destacado": "La trajo el hijo."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo, pocas notas con pedal largo; silencio total en el último verso.",
+    "portada": {
+      "texto": "La fuente que vuelve"
+    },
+    "caption": "En las familias las fuentes viajan de casa en casa con comida adentro.\nNunca vuelven vacías. Hasta que vuelven.\nMandáselo a quien tiene una fuente tuya.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#duelo",
+      "#familia",
+      "#cocinar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta de Nochebuena",
+    "concepto": "Renglones de carta que aparecen sobre papel: una Nochebuena en la vereda contada a quien no está.",
+    "duracion_s": 27,
+    "voz_en_off": "San Martín, 24 de diciembre. Vos: este año la mesa no entró en el comedor y la sacamos a la vereda. Puse tu silla del lado de la persiana, donde da menos el sol. A las doce todos salieron a mirar los cohetes. Yo me quedé un minuto adentro. Te corté pan dulce, de las porciones finitas, como te gustaban.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 24 de diciembre. Vos:",
+        "vo": "San Martín, 24 de diciembre. Vos:"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "Este año la mesa no entró en el comedor. La sacamos a la vereda.",
+        "vo": "este año la mesa no entró en el comedor y la sacamos a la vereda."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "carta",
+        "texto_pantalla": "Puse tu silla del lado de la persiana, donde da menos el sol.",
+        "vo": "Puse tu silla del lado de la persiana, donde da menos el sol."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "carta",
+        "texto_pantalla": "A las doce todos salieron a mirar los cohetes. Yo me quedé un minuto adentro.",
+        "vo": "A las doce todos salieron a mirar los cohetes. Yo me quedé un minuto adentro."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te corté pan dulce. De las porciones finitas, como te gustaban.",
+        "vo": "Te corté pan dulce, de las porciones finitas, como te gustaban.",
+        "destacado": "como te gustaban"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cello y piano muy bajos; cohetes lejanos apagados en la mezcla, como desde adentro de una casa.",
+    "portada": {
+      "texto": "Carta de Nochebuena"
+    },
+    "caption": "Una carta escrita la noche del 24, con la mesa en la vereda.\nPara alguien que tiene su silla del lado de la persiana.\nMandásela a quien le cortarías la porción finita.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#nochebuena",
+      "#poesia",
+      "#reels",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "11:59",
+    "concepto": "Afiches negros que marcan el último minuto del 24; el giro final revela que el duelo es compartido, sin palabras.",
+    "duracion_s": 17,
+    "voz_en_off": "Once y cincuenta y nueve. Todos levantan algo: un vaso, un chico, el teléfono. Yo levanto la vista. Y del otro lado de la mesa, mi hermano hace lo mismo.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "11:59",
+        "vo": "Once y cincuenta y nueve."
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "TODOS LEVANTAN ALGO: UN VASO, UN CHICO, EL TELÉFONO.",
+        "vo": "Todos levantan algo: un vaso, un chico, el teléfono."
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "afiche",
+        "texto_pantalla": "YO LEVANTO LA VISTA.",
+        "vo": "Yo levanto la vista."
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y del otro lado de la mesa, mi hermano hace lo mismo.",
+        "vo": "Y del otro lado de la mesa, mi hermano hace lo mismo.",
+        "destacado": "hace lo mismo"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Tic de reloj grave y un pad que crece; corte a silencio en el pincel.",
+    "portada": {
+      "texto": "11:59"
+    },
+    "caption": "A las doce todos levantan algo.\nY hay gestos que se hacen sin mirarse, a la vez, desde las dos puntas de la mesa.\n¿Con quién compartís ese gesto?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#nochebuena",
+      "#poesia",
+      "#reels",
+      "#duelo"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Colgar a tiempo",
+    "concepto": "Contra una reja de madera, alguien llama a quien ya no es suyo; elige no dejar mensaje.",
+    "duracion_s": 22,
+    "voz_en_off": "Salí al portón para llamarte. Adentro no se escuchaba nada. Sonó cuatro veces y atendió tu contestador, la voz de siempre. No dejé mensaje. Dejé que sonaran los cohetes, por si los escuchabas. Feliz Navidad también se dice colgando a tiempo.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Salí al portón para llamarte. Adentro no se escuchaba nada.",
+        "vo": "Salí al portón para llamarte. Adentro no se escuchaba nada.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Sonó cuatro veces. Tu contestador, la voz de siempre.",
+        "vo": "Sonó cuatro veces y atendió tu contestador, la voz de siempre."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "No dejé mensaje. Dejé que sonaran los cohetes, por si los escuchabas.",
+        "vo": "No dejé mensaje. Dejé que sonaran los cohetes, por si los escuchabas.",
+        "destacado": "por si los escuchabas",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Feliz Navidad también se dice colgando a tiempo.",
+        "vo": "Feliz Navidad también se dice colgando a tiempo.",
+        "destacado": "colgando a tiempo"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano con sordina y cohetes lejanos procesados como lluvia; sin percusión.",
+    "portada": {
+      "texto": "Salí al portón para llamarte"
+    },
+    "caption": "A veces el saludo más grande de la noche es no insistir.\nDejar sonar los cohetes y cortar.\n¿A quién no llamaste para no pedirle nada?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#amarsinpertenecer",
+      "#nochebuena",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La ciudad del 25",
+    "concepto": "Sentado en un muro, frente a una torre de vidrio, alguien mira la ciudad vacía del 25 como una mesa que todos están levantando a la vez.",
+    "duracion_s": 20,
+    "voz_en_off": "El 25 a la tarde la ciudad parece una mesa después de la fiesta. Calles sin colectivos, persianas bajas, una bolsa de papel volando. Me senté en el muro a mirar los edificios, ventana por ventana. En todas, alguien juntaba migas con la mano.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "El 25 a la tarde la ciudad parece una mesa después de la fiesta.",
+        "vo": "El 25 a la tarde la ciudad parece una mesa después de la fiesta.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "palabra",
+        "texto_pantalla": "Calles sin colectivos. Persianas bajas. Una bolsa de papel volando.",
+        "vo": "Calles sin colectivos, persianas bajas, una bolsa de papel volando."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "foto",
+        "texto_pantalla": "Me senté en el muro a mirar los edificios, ventana por ventana.",
+        "vo": "Me senté en el muro a mirar los edificios, ventana por ventana.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "En todas, alguien juntaba migas con la mano.",
+        "vo": "En todas, alguien juntaba migas con la mano.",
+        "destacado": "juntaba migas con la mano"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Ambiente urbano de feriado, casi sin tránsito, con un piano eléctrico suave y lejano.",
+    "portada": {
+      "texto": "La ciudad del 25"
+    },
+    "caption": "El 25 a la tarde la ciudad entera parece una mesa después de la fiesta.\nPersianas bajas, nadie en la calle, migas en todas las ventanas.\n¿Dónde pasaste la tarde del 25?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#navidad",
+      "#ciudad",
+      "#mesalarga"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a quien pasó la Navidad en otra mesa",
+    "concepto": "Renglones de carta escritos el 25 a alguien que eligió otra mesa: sin reproche, con una alegría que no pide nada.",
+    "duracion_s": 27,
+    "voz_en_off": "San Martín, 25 de diciembre. Vos: este año pasaste la Navidad en otra mesa, con otra familia que también es tuya. Lo supe por una foto: mantel verde, ventilador de techo, chicos descalzos. No te escribo para que vuelvas el año que viene. Te escribo para contarte que corrimos las sillas y entramos igual.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 25 de diciembre. Vos:",
+        "vo": "San Martín, 25 de diciembre. Vos:"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "Este año pasaste la Navidad en otra mesa, con otra familia que también es tuya.",
+        "vo": "este año pasaste la Navidad en otra mesa, con otra familia que también es tuya."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "carta",
+        "texto_pantalla": "Lo supe por una foto: mantel verde, ventilador de techo, chicos descalzos.",
+        "vo": "Lo supe por una foto: mantel verde, ventilador de techo, chicos descalzos."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "carta",
+        "texto_pantalla": "No te escribo para que vuelvas el año que viene.",
+        "vo": "No te escribo para que vuelvas el año que viene."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te escribo para contarte que corrimos las sillas y entramos igual.",
+        "vo": "Te escribo para contarte que corrimos las sillas y entramos igual.",
+        "destacado": "entramos igual"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra acústica con cuerdas de nylon, tempo de siesta; un solo acorde mayor al final.",
+    "portada": {
+      "texto": "Corrimos las sillas"
+    },
+    "caption": "Hay personas que este año se sentaron en otra mesa, con otra familia que también es suya.\nQuererlas también es alegrarse del calor que hacía donde estaban.\nMandásela a quien pasó la Navidad lejos de tu mesa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#amarsinpertenecer",
+      "#navidad",
+      "#poesia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La foto de la mesa entera",
+    "concepto": "Nota del celular escrita la noche del 25: dos tareas se borran y la tercera decide no recortar la silla vacía de la foto.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nota escrita el 25 a la noche, todavía con calor.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "notas",
+        "texto_pantalla": "Mandar fotos al grupo de la familia. Mandar a la tía Ana. Mandarte a vos.",
+        "vo": "",
+        "borrado": "Mandarte a vos."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "notas",
+        "texto_pantalla": "Guardar la foto de la mesa entera. Recortar la parte de la silla vacía.",
+        "vo": "",
+        "borrado": "Recortar la parte de la silla vacía."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Al final no recorté nada. La silla también salió en la foto.",
+        "vo": "",
+        "destacado": "también salió en la foto"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pad tibio y un teclado que imita el tecleo del teléfono, muy bajo; sin voz.",
+    "portada": {
+      "texto": "No recorté nada"
+    },
+    "caption": "Todos los años alguien saca la foto de la mesa entera.\nY todos los años hay que decidir qué hacer con el hueco.\nMandáselo a quien saca la foto en tu familia.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#navidad",
+      "#poesia",
+      "#reels",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 04",
+    "titulo": "Lo que permanece",
+    "concepto": "Páginas de prosa doméstica que se tapan con negro, verso por verso, hasta dejar a la vista el poema «Lo que permanece».",
+    "duracion_s": 31,
+    "voz_en_off": "Hay historias que terminan sin que desaparezca todo lo que dejaron.\n\nUna canción, una manera de mirar la lluvia, una calle que todavía recuerda lo que nosotros ya no hablamos.\n\nNo todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo que permanece",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "borrado",
+        "texto_pantalla": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
+        "vo": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
+        "fuente_borrado": "Hay historias que terminan un martes cualquiera, sin portazo, sin que nadie llore en la vereda, y aun así no desaparezca todo lo que dejaron sobre la mesa: un repasador, dos llaves, una costumbre."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "borrado",
+        "texto_pantalla": "Una canción, una manera de mirar la lluvia,",
+        "vo": "Una canción, una manera de mirar la lluvia,",
+        "fuente_borrado": "Una canción tarareada en la cocina mientras se secaban los platos, una manera de mirar la lluvia desde la puerta con los brazos cruzados, como esperando que parara para salir."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "palabra",
+        "texto_pantalla": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "vo": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "destacado": "lo que nosotros ya no hablamos"
+      },
+      {
+        "tiempo": "21–28 s",
+        "motion": "pincel",
+        "texto_pantalla": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+        "vo": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+        "destacado": "haber sido hermoso"
+      },
+      {
+        "tiempo": "28–31 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de sala y cuerdas muy suaves, tono menor que se abre a mayor en el último verso.",
+    "portada": {
+      "texto": "Lo que permanece"
+    },
+    "titulo_poema": "Lo que permanece",
+    "caption": "Fragmento completo de «Lo que permanece».\nTapamos una página de casa y quedó el poema.\nMandáselo a quien todavía pasa por esa calle.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#memoria",
+      "#loquepermanece"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "En el freezer",
+    "concepto": "Página blanca: un poema que aparece palabra por palabra sobre una bolsa en el freezer con la letra de alguien.",
+    "duracion_s": 23,
+    "voz_en_off": "En el freezer hay una bolsa con su letra: «milanesas, 12/11». Nadie la abre. Nadie la tira. Es lo último que cocinó. La vamos a tener ahí hasta que alguien se anime a tener hambre.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "En el freezer hay una bolsa con su letra: «milanesas, 12/11».",
+        "vo": "En el freezer hay una bolsa con su letra: «milanesas, 12/11»."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie la abre. Nadie la tira.",
+        "vo": "Nadie la abre. Nadie la tira."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Es lo último que cocinó.",
+        "vo": "Es lo último que cocinó."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "La vamos a tener ahí hasta que alguien se anime a tener hambre.",
+        "vo": "La vamos a tener ahí hasta que alguien se anime a tener hambre.",
+        "destacado": "se anime a tener hambre"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Zumbido grave y constante, como de heladera, con un piano que entra en el último verso.",
+    "portada": {
+      "texto": "Una bolsa con su letra"
+    },
+    "caption": "Hay comida que no se come ni se tira.\nSe queda congelada esperando que alguien se anime.\n¿Qué guardás que todavía no te animás a abrir?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#duelo",
+      "#memoria",
+      "#cocinar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El subte del 26",
+    "concepto": "Un andén casi vacío el 26: cada pasajero lleva algo de una mesa que no es la suya, y el vagón entero huele a otras casas.",
+    "duracion_s": 20,
+    "voz_en_off": "26 de diciembre. Andén casi vacío, olor a frenos y a verano. Cada uno vuelve con una bolsa de la casa de alguien. Fuentes tapadas con papel de aluminio, un pan dulce empezado, una planta en maceta. El subte entero huele a la casa de otros.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "26 de diciembre. Andén casi vacío, olor a frenos y a verano.",
+        "vo": "26 de diciembre. Andén casi vacío, olor a frenos y a verano.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "palabra",
+        "texto_pantalla": "Cada uno vuelve con una bolsa de la casa de alguien.",
+        "vo": "Cada uno vuelve con una bolsa de la casa de alguien."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "foto",
+        "texto_pantalla": "Fuentes tapadas con aluminio, un pan dulce empezado, una planta en maceta.",
+        "vo": "Fuentes tapadas con papel de aluminio, un pan dulce empezado, una planta en maceta.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "El subte entero huele a la casa de otros.",
+        "vo": "El subte entero huele a la casa de otros.",
+        "destacado": "la casa de otros"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Rumor de andén y un piano eléctrico con eco; el tren entra en el último segundo y empalma con el principio.",
+    "portada": {
+      "texto": "Andén del 26"
+    },
+    "caption": "El 26 todos vuelven con una bolsa de la casa de alguien.\nEl subte entero huele a sobremesa ajena.\n¿Qué te llevaste de la casa de otros?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#subte",
+      "#navidad",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El mensaje del domingo (poema borrado)",
+    "concepto": "Un mensaje del grupo de la familia se tapa con negro hasta dejar un poema sobre una silla que pasa de mano en mano.",
+    "duracion_s": 24,
+    "voz_en_off": "Hay que devolver todo. No lo quiero perder. Falta la silla que nadie sabe de quién es. La usa el que llega último. Este año llegó último alguien nuevo. Se sentó sin preguntar. Hay sillas que no se devuelven: se van pasando.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "borrado",
+        "texto_pantalla": "Hay que devolver todo. No lo quiero perder.",
+        "vo": "Hay que devolver todo. No lo quiero perder.",
+        "fuente_borrado": "Chicos, el domingo hay que devolver todo: las sillas de Nora, la conservadora de los Gómez, la tabla del club. Yo me encargo de la fuente de vidrio. Si alguien se llevó el cucharón grande, que avise, que es el de la abuela y no lo quiero perder."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "borrado",
+        "texto_pantalla": "Falta la silla que nadie sabe de quién es. La usa el que llega último.",
+        "vo": "Falta la silla que nadie sabe de quién es. La usa el que llega último.",
+        "fuente_borrado": "Ya devolvimos casi todo. Falta la silla plegable verde, que nadie sabe de quién es; apareció hace años en una Navidad y se fue quedando. La usa siempre el que llega último."
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Este año llegó último alguien nuevo. Se sentó sin preguntar.",
+        "vo": "Este año llegó último alguien nuevo. Se sentó sin preguntar."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay sillas que no se devuelven: se van pasando.",
+        "vo": "Hay sillas que no se devuelven: se van pasando.",
+        "destacado": "se van pasando"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Marimba suave y pad cálido, tempo de domingo; cierra en el mismo acorde con el que empieza.",
+    "portada": {
+      "texto": "La silla que nadie sabe"
+    },
+    "caption": "El mensaje que todos los años manda alguien para devolver lo prestado.\nTapado, dice otra cosa.\nMandáselo a quien tiene la silla que nadie sabe de quién es.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#mesalarga",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a Nora",
+    "concepto": "Renglones de carta que acompañan cuatro sillas devueltas: este año fueron menos y aun así faltaron sillas.",
+    "duracion_s": 27,
+    "voz_en_off": "San Martín, 27 de diciembre. Nora: te devuelvo las cuatro sillas. La de la pata floja la até con alambre. Gracias por prestarlas sin preguntar para cuántos eran. Éramos menos que el año pasado, y aun así nos faltaron sillas. Será que los que faltan ocupan más lugar.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 27 de diciembre. Nora:",
+        "vo": "San Martín, 27 de diciembre. Nora:"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "Te devuelvo las cuatro sillas. La de la pata floja la até con alambre.",
+        "vo": "te devuelvo las cuatro sillas. La de la pata floja la até con alambre."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "carta",
+        "texto_pantalla": "Gracias por prestarlas sin preguntar para cuántos eran.",
+        "vo": "Gracias por prestarlas sin preguntar para cuántos eran."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "carta",
+        "texto_pantalla": "Éramos menos que el año pasado. Y aun así nos faltaron sillas.",
+        "vo": "Éramos menos que el año pasado, y aun así nos faltaron sillas."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Será que los que faltan ocupan más lugar.",
+        "vo": "Será que los que faltan ocupan más lugar.",
+        "destacado": "ocupan más lugar"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Acordeón muy suave en registro medio y guitarra; vals lento de barrio, sin letra.",
+    "portada": {
+      "texto": "Te devuelvo las sillas"
+    },
+    "caption": "Las vecinas que prestan sillas sin preguntar para cuántos.\nUna carta para devolverlas con algo más.\nMandáselo a tu Nora.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#reels",
+      "#barrio",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Para el año que viene",
+    "concepto": "Una nota del celular para el próximo diciembre: se escriben ajustes que se borran, y lo único que queda es seguir poniendo la mesa larga.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nota para el año que viene, escrita mientras lavo la fuente.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "notas",
+        "texto_pantalla": "Comprar menos hielo. Pedir una silla menos.",
+        "vo": "",
+        "borrado": "Pedir una silla menos."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "notas",
+        "texto_pantalla": "Hacer menos ensalada rusa. Nadie la comía como ella.",
+        "vo": "",
+        "borrado": "Nadie la comía como ella."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que no borro: poner la mesa larga igual.",
+        "vo": "",
+        "destacado": "la mesa larga igual"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano con agua de canilla de fondo, muy bajo; el último acorde queda abierto para el loop.",
+    "portada": {
+      "texto": "Para el año que viene"
+    },
+    "caption": "La nota para el año que viene se escribe lavando la fuente.\nSe tachan cosas, y hay una que no.\n¿Qué no vas a borrar de tu lista del año que viene?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#mesalarga",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "28 de diciembre",
+    "concepto": "Afiches negros que guardan, uno por uno, los objetos de la mesa larga; al final, quien vuelve a su lugar es uno mismo.",
+    "duracion_s": 18,
+    "voz_en_off": "Veintiocho de diciembre. Los caballetes al garaje. Las sillas a sus casas. El mantel al cajón de abajo. Y yo, de vuelta a mí, con las manos oliendo a fiesta.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "28 DE DICIEMBRE.",
+        "vo": "Veintiocho de diciembre."
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "LOS CABALLETES AL GARAJE. LAS SILLAS A SUS CASAS.",
+        "vo": "Los caballetes al garaje. Las sillas a sus casas."
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "EL MANTEL AL CAJÓN DE ABAJO.",
+        "vo": "El mantel al cajón de abajo."
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y yo, de vuelta a mí, con las manos oliendo a fiesta.",
+        "vo": "Y yo, de vuelta a mí, con las manos oliendo a fiesta.",
+        "destacado": "de vuelta a mí"
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso de piano grave, cuatro golpes como cajones que se cierran; el último se queda sonando.",
+    "portada": {
+      "texto": "Cada cosa a su lugar"
+    },
+    "caption": "El 28 todo vuelve a su lugar: caballetes, sillas, mantel.\nY uno también, con las manos oliendo a fiesta.\n¿Qué te costó más guardar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reels",
+      "#volverauno",
+      "#mesachica"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tiene mi silla puesta",
+    "concepto": "Las piernas en el cordón otra vez, ahora esperando el colectivo de vuelta: la casa propia también espera.",
+    "duracion_s": 22,
+    "voz_en_off": "Una semana en la casa de mis viejos. Hoy vuelvo a la mía. Mi vieja me dio sobras para tres días y un repasador que no es mío. En el cordón, esperando el colectivo, pienso en la heladera vacía de casa. La casa también espera. Tiene mi silla puesta.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Una semana en la casa de mis viejos. Hoy vuelvo a la mía.",
+        "vo": "Una semana en la casa de mis viejos. Hoy vuelvo a la mía.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Mi vieja me dio sobras para tres días y un repasador que no es mío.",
+        "vo": "Mi vieja me dio sobras para tres días y un repasador que no es mío."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "En el cordón, esperando el colectivo, pienso en la heladera vacía de casa.",
+        "vo": "En el cordón, esperando el colectivo, pienso en la heladera vacía de casa.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "La casa también espera. Tiene mi silla puesta.",
+        "vo": "La casa también espera. Tiene mi silla puesta.",
+        "destacado": "Tiene mi silla puesta."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla en arpegio, un poco más luminosa que la del 22; ruido de calle muy bajo.",
+    "portada": {
+      "texto": "Hoy vuelvo a la mía"
+    },
+    "caption": "Después de una semana en la casa de los tuyos, volver a la propia también es una llegada.\nAlguien te espera ahí, aunque seas vos.\n¿Cuándo volvés a tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#volverauno",
+      "#espera",
+      "#mesachica"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El último pedazo",
+    "concepto": "Página blanca: el poema aparece palabra por palabra mientras un último pedazo se parte en mitades cada vez más chicas.",
+    "duracion_s": 21,
+    "voz_en_off": "Queda un pedazo de pan dulce en la heladera. Lo cortamos en dos. Después en cuatro. Después en ocho. Para que nadie tenga que comerse el último. Así terminan las fiestas en esta casa: en migas, sin que nadie las termine.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Queda un pedazo de pan dulce en la heladera.",
+        "vo": "Queda un pedazo de pan dulce en la heladera."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo cortamos en dos. Después en cuatro. Después en ocho.",
+        "vo": "Lo cortamos en dos. Después en cuatro. Después en ocho."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Para que nadie tenga que comerse el último.",
+        "vo": "Para que nadie tenga que comerse el último."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Así terminan las fiestas en esta casa: en migas, sin que nadie las termine.",
+        "vo": "Así terminan las fiestas en esta casa: en migas, sin que nadie las termine.",
+        "destacado": "en migas"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Celesta y piano en tempo de cuna; el motivo se repite más corto cada vez, como el pedazo.",
+    "portada": {
+      "texto": "El último pedazo"
+    },
+    "caption": "En algunas casas nadie quiere ser el que termina el pan dulce.\nSe corta en mitades hasta que es miga.\nMandáselo a quien siempre deja el último pedazo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#mesachica",
+      "#familia",
+      "#navidad"
+    ]
+  }
+]

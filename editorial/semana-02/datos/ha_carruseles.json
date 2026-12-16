@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-10",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Silla de más (definición)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "silla de más",
+        "texto": "Asiento que se agrega a la mesa por costumbre, aunque nadie lo haya pedido.",
+        "termino": "silla de más",
+        "categoria": "loc. sust. f.",
+        "acepciones": [
+          "Asiento que se agrega a la mesa por costumbre, aunque nadie lo haya pedido.",
+          "Lugar de quien ya no está y que nadie se anima a sacar.",
+          "fig. Forma doméstica de decir un nombre sin pronunciarlo."
+        ],
+        "ejemplo": "«Dejá la silla de más; si sobra, que sobre», dijo mi tía, y nadie preguntó para quién."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece un error de cuenta.",
+        "texto": "No lo es. Se cuenta con los dedos de la otra mano.",
+        "destacado": "con los dedos de la otra mano"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1.",
+        "texto": "Asiento que se agrega a la mesa por costumbre, aunque nadie lo haya pedido."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2.",
+        "texto": "Lugar de quien ya no está y que nadie se anima a sacar.",
+        "destacado": "nadie se anima a sacar"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3.",
+        "texto": "fig. Forma doméstica de decir un nombre sin pronunciarlo.",
+        "destacado": "decir un nombre sin pronunciarlo"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Uso",
+        "texto": "«Dejá la silla de más; si sobra, que sobre», dijo mi tía, y nadie preguntó para quién.",
+        "destacado": "nadie preguntó para quién"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Nadie la pidió. Nadie la saca.",
+        "texto": "Guardalo para cuando armes la mesa. O mandáselo a quien cuenta las sillas en tu casa."
+      }
+    ],
+    "caption": "En casa nadie se equivoca contando.\nLa silla de más se cuenta a propósito.\nMandáselo a quien todavía pone ese plato.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#mesalarga",
+      "#sillasvacias",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lista de invitados (poema borrado)",
+    "titulo_poema": "Lista de invitados",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lista de invitados",
+        "texto": "Tapamos todo lo demás."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece una lista de compras.",
+        "texto": "Leé solo lo que quedó sin tapar."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Somos catorce\nsi viene el tío.\nA papá\nno hace falta avisarle nada.",
+        "destacado": "no hace falta avisarle nada",
+        "fuente_borrado": "Para el 24 somos catorce si viene la prima con los chicos, quince si el tío no trabaja de noche. Hay que pedir sillas a la de al lado, comprar hielo temprano y avisarle a Marta que la mesa va en el patio, porque adentro no se puede respirar. A papá no hace falta avisarle nada."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "la mesa tiene un escalón\njusto en el medio,\ndonde se sentaba él",
+        "destacado": "donde se sentaba él",
+        "fuente_borrado": "La mesa larga se arma con dos tablones y los caballetes del garaje. Siempre falta un mantel, así que se enciman dos: el bordado y el de hule. Arriba nadie nota la unión. Abajo, las rodillas sí: la tabla tiene un escalón justo en el medio, donde se sentaba él para que nadie más se golpeara."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Alguien va a tener que sentarse ahí.\nLo vamos a hacer todos,\npor turnos,\ncomo quien cuida algo.",
+        "destacado": "como quien cuida algo",
+        "fuente_borrado": "Este año el escalón va a quedar libre. Alguien va a tener que sentarse ahí y golpearse las rodillas toda la noche, y nadie va a querer, y al final lo vamos a hacer todos un rato, por turnos, como quien cuida algo."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo que se tapa también se lee.",
+        "texto": "Guardalo. Mandáselo a quien se sienta en el escalón."
+      }
+    ],
+    "caption": "Es una lista de las que se escriben todos los diciembres.\nTapamos lo que se dice en voz alta y quedó lo otro.\n¿Quién se sienta en el escalón de tu mesa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#mesalarga",
+      "#nochebuena",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-22_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Contar las sillas antes de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mesa en el patio (poema)",
+    "titulo_poema": "Mesa en el patio",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Mesa en el patio",
+        "texto": "Un poema para leer antes de poner los platos.",
+        "destacado": "Mesa en el patio"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No es la mesa la que es larga.\nEs la distancia\nentre la primera silla\ny la última.",
+        "destacado": "Es la distancia"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En una punta se habla de fútbol\ny del calor.\nEn la otra, los chicos\nesconden arvejas abajo del pan."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En el medio, un hueco\ndel ancho exacto de una persona.\nLos platos se pasan por encima\ncomo se cruza un charco.",
+        "destacado": "del ancho exacto de una persona"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Nadie lo nombra.\nTodos levantan un poco la fuente\nal pasar por ahí.",
+        "destacado": "al pasar por ahí"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay distancias que se miden en personas.",
+        "texto": "Mandáselo a quien se sienta frente a ese lugar."
+      }
+    ],
+    "caption": "Las mesas largas no se miden en metros.\nSe miden en lo que hay que levantar para pasar una fuente.\n¿Frente a qué lugar te sentás vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemas",
+      "#mesalarga",
+      "#poesiaargentina",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Víspera (poema)",
+    "titulo_poema": "Víspera",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Víspera",
+        "texto": "Lo que se cocina el 23.",
+        "destacado": "Víspera"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "El 23 la casa huele\na lo que mañana va a estar frío.",
+        "destacado": "va a estar frío"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Matambre atado con hilo,\nensalada rusa en la fuente honda,\nla heladera llena\nhasta la puerta."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Cocinamos de más\npor si viene alguien.\nCocinamos de más\nporque falta alguien.",
+        "destacado": "porque falta alguien"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Después, en enero,\nseguimos comiendo de esa olla\nlo que nadie se sentó a comer."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo que sobra también es de alguien.",
+        "texto": "Mandáselo a quien cocina de más en tu casa."
+      }
+    ],
+    "caption": "El 23 la casa huele a lo que mañana se va a servir frío.\nY siempre se cocina de más.\n¿Para quién cocinás de más en las fiestas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemas",
+      "#cocinar",
+      "#navidad",
+      "#mesalarga"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El hilo del matambre",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El hilo del matambre",
+        "texto": "Una metáfora de cocina.",
+        "visual": "Dibujo en una sola línea negra: un matambre enrollado y atado; el hilo, en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es para que quede lindo.",
+        "texto": "Es para que no se abra en el horno.",
+        "destacado": "no se abra",
+        "visual": "El mismo rollo, en el horno, dibujado con tres líneas de calor."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Mi abuela ataba nudos que nadie sabía desatar. Ni la carne, ni nosotros.",
+        "destacado": "Ni la carne, ni nosotros.",
+        "visual": "Dos manos viejas en línea fina haciendo un nudo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Este año el hilo lo até yo. Me quedaron flojos los últimos dos nudos.",
+        "destacado": "flojos los últimos dos nudos",
+        "visual": "Dos manos más jóvenes; los extremos del hilo sueltos, en amarillo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Al cortarlo se abrió un poco. Lo comimos igual, sosteniendo cada rodaja con los dedos.",
+        "destacado": "sosteniendo cada rodaja",
+        "visual": "Una tabla con rodajas, una de ellas abierta como una espiral."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Una familia también se ata a mano.",
+        "texto": "Guardalo para la próxima vez que te toque atar algo.",
+        "visual": "El ovillo de hilo solo, con la punta amarilla suelta."
+      }
+    ],
+    "caption": "Atar un matambre es un trabajo de manos que se aprende mirando.\nY un día te toca atarlo sin nadie al lado.\n¿Qué aprendiste a hacer mirando unas manos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#metaforas",
+      "#ilustracion",
+      "#poesia",
+      "#cocinar",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-23_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Cocinar para los que faltan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lista 23/12",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lista 23/12",
+        "texto": "Nota sin título, creada a las 7:12.",
+        "titulo_nota": "Lista 23/12"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "hielo x3\nservilletas de papel\nturrón blando\npan dulce sin frutas para Tito"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "pan dulce sin frutas para Tito\n(Tito este año no viene)",
+        "tachado": "pan dulce sin frutas para Tito"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo dejo anotado igual.\nEn la góndola me doy cuenta tarde:\nya lo tengo en la mano.",
+        "destacado": "ya lo tengo en la mano"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo voy a cortar el 24 a la medianoche.\nAlguien va a preguntar «¿quién compró este?».\nY voy a decir: «yo».",
+        "destacado": "«yo»"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "La mano anota lo que la cabeza ya sabe.",
+        "texto": "Mandáselo a quien todavía compra lo que comía otro."
+      }
+    ],
+    "caption": "Hay listas que se escriben con memoria muscular.\nLa mano anota lo que la cabeza ya sabe que no hace falta.\nMandáselo a quien todavía compra lo que comía otro.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#navidad",
+      "#memoria",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 01",
+    "titulo": "Amar sin pertenecer (carta de Nochebuena)",
+    "titulo_poema": "Amar sin pertenecer",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Amar sin pertenecer",
+        "texto": "San Martín, 24 de diciembre"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No todo lo que amamos tiene que quedarse."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Y está bien."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "A veces amar también consiste en dejar al otro ser libre sin convertir nuestra tristeza en una deuda.",
+        "destacado": "dejar al otro ser libre"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Benjamín Ortega",
+        "texto": "Guardala para después de las doce. O mandásela a quien esta noche cenó en otra mesa."
+      }
+    ],
+    "caption": "Para leer después de las doce, cuando la mesa se vacía un minuto.\nHay amores que esta noche se sentaron en otra mesa.\nMandásela a quien se sentó lejos este año.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#nochebuena",
+      "#cartas",
+      "#poesiaargentina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que se dicen en una mesa larga el 24",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Cosas que se dicen en una mesa larga el 24",
+        "texto": "Anotadas en una servilleta."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parecen frases sueltas.",
+        "texto": "Todas hablan de la misma persona.",
+        "destacado": "la misma persona"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Pasame la fuente, que de este lado no llega nada desde marzo.»",
+        "destacado": "desde marzo"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«¿Quién va a tirar los cohetes este año?» Nadie levanta la mano. Todos miran al mismo primo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Este pan dulce está seco.» Siempre estuvo seco. Antes alguien se reía.",
+        "destacado": "Antes alguien se reía."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Saquemos una foto de todos.» Y en la foto queda un hueco que nadie pidió.",
+        "destacado": "un hueco que nadie pidió"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Las mesas largas hablan en clave.",
+        "texto": "Mandáselo a quien entiende la tuya."
+      }
+    ],
+    "caption": "En las mesas largas nadie nombra a quien falta.\nLo nombran todas las otras frases.\n¿Cuál de estas se dijo en tu mesa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#nochebuena",
+      "#poesia",
+      "#mesalarga",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-24_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Nochebuena: servir también el plato vacío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A las doce",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "A LAS DOCE NADIE SE QUEDA SENTADO.",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "SALVO UNA SILLA.",
+        "texto": "",
+        "destacado": "UNA SILLA"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "LA MESA SE VACÍA EN DOS SEGUNDOS: BESOS, COHETES, PERROS ASUSTADOS, EL TELÉFONO.",
+        "texto": ""
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "DURANTE UN MINUTO LA FIESTA ES AFUERA.",
+        "texto": ""
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "ADENTRO, LA SILLA SIGUE MIRANDO LOS PLATOS.",
+        "texto": "",
+        "destacado": "SIGUE MIRANDO"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "ALGUIEN TIENE QUE CUIDAR LA MESA.",
+        "texto": "Mandáselo a quien vuelve primero a sentarse."
+      }
+    ],
+    "caption": "A las doce la mesa se vacía en dos segundos.\nY alguien siempre vuelve primero a sentarse.\nMandáselo a quien cuida la mesa mientras todos miran el cielo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#nochebuena",
+      "#poesia",
+      "#sillasvacias",
+      "#mesalarga"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a quien levantó la mesa",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Carta a quien levantó la mesa",
+        "texto": "San Martín, 25 de diciembre"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "A quien levantó la mesa sin que nadie la viera: te vi. Mientras todos dormían la siesta, juntaste los platos de a cinco y los llevaste sin hacer ruido.",
+        "destacado": "te vi"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Separaste los huesos para el perro, el pan para las palomas, lo que sobró para mañana. Ordenaste la Nochebuena como quien dobla ropa.",
+        "destacado": "como quien dobla ropa"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Nadie te dio las gracias porque nadie se enteró. Anoche la mesa era de todos. Hoy a la tarde era tuya.",
+        "destacado": "Hoy a la tarde era tuya."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Te escribo para que esta vez quede algo tuyo arriba del mantel. Aunque sea esta hoja. Aunque se manche."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Gracias por lavar la fuente grande.",
+        "texto": "Mandáselo a quien levanta la mesa en tu casa."
+      }
+    ],
+    "caption": "Mientras todos duermen la siesta del 25, alguien junta los platos de a cinco.\nNunca sale en la foto.\nMandáselo a quien levanta la mesa en tu casa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#navidad",
+      "#mesalarga",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mensajes del 25 que no contesté",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Mensajes del 25 que no contesté todavía",
+        "texto": "Copiados tal cual."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No son de gente lejos.",
+        "texto": "Son de gente que anoche estuvo en la misma mesa.",
+        "destacado": "en la misma mesa"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Llegué bien. Me olvidé el repasador en tu casa, no lo tires.»"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Gracias por la silla. Te la devuelvo el domingo, si no llueve.»"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«¿Viste que papá no habló en toda la noche? Estaba contento igual, creo.»",
+        "destacado": "Estaba contento igual, creo."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«¿Quedó pan dulce? Me agarró hambre de ayer.»",
+        "destacado": "hambre de ayer"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "La sobremesa sigue por escrito.",
+        "texto": "Mandáselo a quien todavía no le contestaste."
+      }
+    ],
+    "caption": "Los mensajes del 25 parecen saludos.\nCasi siempre son la sobremesa que sigue por escrito.\n¿Qué mensaje del 25 todavía no contestaste?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#navidad",
+      "#poesia",
+      "#sobremesa",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-25_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Navidad: lo que queda sobre el mantel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La tabla del medio",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La tabla del medio",
+        "texto": "Una metáfora de mueble.",
+        "destacado": "La tabla del medio",
+        "visual": "Dibujo de línea: una mesa extensible abierta; la tabla del centro, pintada en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es la mesa la que crece.",
+        "texto": "Es la tabla escondida la que aparece.",
+        "destacado": "la que aparece",
+        "visual": "La mesa cerrada, con la tabla asomando por debajo como una lengua."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Un año entero guardada abajo, juntando polvo y tornillos sueltos.",
+        "visual": "Vista desde abajo de la mesa: la tabla atada con un cordón, dos tornillos dibujados en el piso."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En diciembre la sacamos, la limpiamos con el codo, la encajamos a la fuerza. Nunca queda pareja.",
+        "destacado": "Nunca queda pareja.",
+        "visual": "Tres pares de manos empujando la tabla; una pequeña grieta en el encastre."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hay personas así en las familias: aparecen solo en las fiestas, y sin ellas no entramos todos.",
+        "destacado": "sin ellas no entramos todos",
+        "visual": "La mesa larga con muchas sillas; la del centro, en amarillo."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "El 26 vuelve abajo. Pero sabemos dónde está.",
+        "texto": "Mandáselo a tu tabla del medio.",
+        "visual": "La tabla otra vez guardada, con un corazón chico dibujado en lápiz en la madera."
+      }
+    ],
+    "caption": "Las mesas extensibles esconden una tabla todo el año.\nEn diciembre aparece y sin ella no entramos.\nMandáselo a tu tabla del medio.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#metaforas",
+      "#ilustracion",
+      "#poesia",
+      "#mesalarga",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a una casa",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Carta a una casa",
+        "texto": "San Martín, 26 de diciembre"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "A la casa donde comimos treinta Navidades: este año la mesa fue en otro lado. Te vendimos en marzo. Ahora sos de una pareja joven que pintó la reja de verde.",
+        "destacado": "Te vendimos en marzo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Pasé por la vereda el 24 a la noche. Tenías las ventanas abiertas, otra música, otras voces en el patio donde estaba la parra."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No me dolió. Me sorprendió: seguías haciendo lo mismo de siempre, juntar gente alrededor de una mesa larga.",
+        "destacado": "seguías haciendo lo mismo de siempre"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Ellos no saben que el escalón del patio se esquiva de costado, ni que la canilla gotea si no la apretás dos veces. Ya lo van a aprender. Así se empieza a querer un lugar.",
+        "destacado": "Así se empieza a querer un lugar."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Las casas tampoco son nuestras. Las prestan.",
+        "texto": "Mandáselo a quien todavía pasa por la vereda de una casa que ya no es suya."
+      }
+    ],
+    "caption": "Hay casas que se venden y siguen haciendo lo mismo de siempre.\nJuntar gente alrededor de una mesa, con otros nombres.\nMandáselo a quien todavía pasa por la vereda de una casa que ya no es suya.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#memoria",
+      "#casa",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El bolsillo del saco de las fiestas",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que había en el bolsillo del saco de las fiestas",
+        "texto": "Nota creada el 26/12, 11:02.",
+        "titulo_nota": "saco"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Es el saco que uso una vez por año.\nLo que tiene adentro es del año pasado,\nde la última mesa con todos.",
+        "destacado": "de la última mesa con todos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Un papelito de turrón.\nUn boleto de colectivo.\nUna servilleta doblada en cuatro."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En la servilleta, en birome azul:\n«el 25 vengan a comer las sobras».\nCon su letra.",
+        "destacado": "Con su letra."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No fuimos.\nTeníamos sueño, hacía calor, había tiempo.\nNo había.",
+        "destacado": "No había.",
+        "tachado": "había tiempo"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay bolsillos que guardan invitaciones vencidas.",
+        "texto": "Mandáselo a quien te invitó a comer las sobras."
+      }
+    ],
+    "caption": "El saco de las fiestas se usa una vez por año.\nLo que tiene en los bolsillos es del año pasado.\n¿Qué encontraste en un bolsillo que ya no esperabas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#memoria",
+      "#duelo",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-26_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-26",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Lo que la casa guarda de los que se fueron",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "En esta casa nadie tira nada",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "EN ESTA CASA NADIE TIRA NADA.",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "NO ES DESORDEN. ES MEMORIA SIN ESTANTE.",
+        "texto": "",
+        "destacado": "MEMORIA SIN ESTANTE"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "EL FRASCO DE BOTONES. LA RADIO QUE NO ANDA. LAS SILLAS QUE NO HACEN JUEGO.",
+        "texto": ""
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "CADA UNA LLEGÓ CON ALGUIEN.",
+        "texto": "",
+        "destacado": "CON ALGUIEN"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "ALGUNOS SE FUERON. LAS SILLAS SE QUEDARON A ESPERAR LA PRÓXIMA MESA.",
+        "texto": "",
+        "destacado": "A ESPERAR LA PRÓXIMA MESA"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "NO TIRES LA SILLA QUE COJEA.",
+        "texto": "Guardalo. O mandáselo a quien guarda todo."
+      }
+    ],
+    "caption": "Hay casas que parecen desordenadas y son archivos.\nCada silla que no hace juego llegó con alguien.\nMandáselo a quien guarda todo en tu familia.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#memoria",
+      "#casa",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Domingo de devolver (poema)",
+    "titulo_poema": "Domingo de devolver",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Domingo de devolver",
+        "texto": "Un poema en cuatro vueltas a la vereda.",
+        "destacado": "Domingo de devolver"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Devolver también es una fiesta,\nmás chica,\nde a uno,\nen la puerta de cada casa.",
+        "destacado": "también es una fiesta"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "La vecina me recibe en ojotas,\nme pregunta por todos.\nLe nombro a cada uno\ncomo quien pasa lista."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Al final de la lista\nse me queda un nombre en la boca,\ncomo la última silla\nque no sé a quién devolver.",
+        "destacado": "que no sé a quién devolver"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo cargo hasta casa.\nLo dejo en el patio,\nplegado contra la pared,\npor si el año que viene.",
+        "destacado": "por si el año que viene"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Algunas cosas no se devuelven. Se pliegan.",
+        "texto": "Mandáselo a quien te ayudó a cargar las sillas."
+      }
+    ],
+    "caption": "El domingo después de las fiestas es una fiesta más chica.\nSe hace de a uno, en la puerta de cada casa.\n¿Qué te quedó sin devolver este año?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemas",
+      "#mesalarga",
+      "#barrio",
+      "#sillasvacias"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Instrucciones para guardar el mantel (poema borrado)",
+    "titulo_poema": "Instrucciones para guardar el mantel",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Instrucciones para guardar el mantel",
+        "texto": "Tapamos todo lo que sobraba."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece un consejo de limpieza.",
+        "texto": "Leé solo lo que quedó sin tapar."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Sacudirlo\npara que caigan las migas.\nSi una mancha no sale,\nno insistir:\nplanchar alrededor.",
+        "destacado": "planchar alrededor",
+        "fuente_borrado": "Sacudirlo en el patio para que caigan las migas y las semillas de sandía. Lavarlo a mano, con jabón blanco, frotando fuerte donde cayó la grasa. Si una mancha no sale, no insistir: dejarla secar al sol y planchar alrededor."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Doblarlo como lo doblaba ella.\nGuardarlo abajo del invierno.\nSacarlo en diciembre aunque falte gente.",
+        "destacado": "aunque falte gente",
+        "fuente_borrado": "Doblarlo en cuatro, como lo doblaba ella, con la parte bordada para adentro. Guardarlo en el último cajón, abajo de las sábanas, abajo del invierno, con una hoja de laurel para que no tome olor a encierro. Sacarlo en diciembre aunque falte gente."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Todos los años la misma mancha. Todos los años plancho alrededor, despacio, para no borrarle el borde.",
+        "destacado": "para no borrarle el borde"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay manchas que son de la familia.",
+        "texto": "Mandáselo a quien guarda el mantel en tu casa."
+      }
+    ],
+    "caption": "Parecen instrucciones de limpieza.\nTapamos todo lo demás y quedó cómo se guarda a alguien.\nMandáselo a quien guarda el mantel en tu casa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#mesalarga",
+      "#memoria",
+      "#navidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-27_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-27",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-10",
+    "eje": "Devolver lo prestado: desarmar la mesa larga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Caballete (definición)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "caballete",
+        "texto": "",
+        "termino": "caballete",
+        "categoria": "s. m.",
+        "acepciones": [
+          "Soporte de madera de cuatro patas sobre el que se apoya un tablón para armar una mesa larga.",
+          "Mueble que pasa el año en el garaje, entre telarañas, esperando que la familia vuelva a ser demasiada para el comedor.",
+          "fig. Lo que sostiene sin que nadie lo mire; se lo nota solamente cuando falta."
+        ],
+        "ejemplo": "Este año sobró un caballete: la mesa ya no necesitaba tanto largo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Nadie lo mira en la foto.",
+        "texto": "En la foto de la mesa larga salen todos. Menos lo que la sostiene.",
+        "destacado": "Menos lo que la sostiene."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1.",
+        "texto": "Soporte de madera de cuatro patas sobre el que se apoya un tablón para armar una mesa larga."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2.",
+        "texto": "Mueble que pasa el año en el garaje, entre telarañas, esperando que la familia vuelva a ser demasiada para el comedor.",
+        "destacado": "demasiada para el comedor"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3.",
+        "texto": "fig. Lo que sostiene sin que nadie lo mire; se lo nota solamente cuando falta.",
+        "destacado": "cuando falta"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Uso",
+        "texto": "Este año sobró un caballete: la mesa ya no necesitaba tanto largo.",
+        "destacado": "sobró un caballete"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Guardá los dos.",
+        "texto": "Mandáselo a quien sostiene la mesa en tu familia sin salir en la foto."
+      }
+    ],
+    "caption": "En la foto de la mesa larga salen todos.\nMenos lo que la sostiene.\nMandáselo a quien sostiene la mesa en tu familia sin salir en la foto.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#mesalarga",
+      "#familia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta que me escribo cuando se van todos",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Carta que me escribo cuando se van todos",
+        "texto": "San Martín, 28 de diciembre"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "A mí, cuando se van todos: la casa no está vacía. Está como antes de que llegaran. No es lo mismo.",
+        "destacado": "No es lo mismo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Volvé a poner la mesa contra la pared. Dejá un banquito de la cocina en el patio, por si alguien pasa a buscar una fuente."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Comé sentado. Aunque sea un sánguche de las sobras. La mesa chica también es una mesa.",
+        "destacado": "La mesa chica también es una mesa."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Y si suena el teléfono y es alguien preguntando si quedó algo, decile que pase. Que hay una silla de las nuestras, de las que no se devuelven.",
+        "destacado": "de las que no se devuelven"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "No es soledad. Es el orden de después.",
+        "texto": "Guardala para el lunes que viene. O mandásela a quien hoy cerró la puerta del último."
+      }
+    ],
+    "caption": "Cuando se va el último auto, la casa queda distinta.\nNo vacía: como antes de que llegaran.\nGuardala para el lunes que viene.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#volverauno",
+      "#mesachica",
+      "#casa"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Plato de uno (poema)",
+    "titulo_poema": "Plato de uno",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Plato de uno",
+        "texto": "Poema para el primer almuerzo después de las fiestas.",
+        "destacado": "Plato de uno"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Durante una semana fuimos catorce.\nHoy el mantel cubre\nnada más una punta de la mesa.",
+        "destacado": "nada más una punta"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Pongo un plato.\nCuchillo a la derecha,\ncomo me enseñaron\npara cuando viniera gente."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hoy la gente soy yo.\nMe abro la puerta,\nme sirvo primero,\nme dejo el pedazo con más dulce.",
+        "destacado": "me dejo el pedazo con más dulce"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Nadie me pide que me quede.\nMe quedo igual.",
+        "destacado": "Me quedo igual."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Ser visita en la propia mesa.",
+        "texto": "Mandáselo a quien hoy almuerza solo."
+      }
+    ],
+    "caption": "El primer almuerzo después de las fiestas tiene algo de mudanza.\nVolvés a un tamaño que ya conocías.\nMandáselo a quien hoy almuerza solo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemas",
+      "#mesachica",
+      "#volverauno",
+      "#poesiaargentina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-28_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-28",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Volver a la mesa chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que no entra en la mesa",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "DESPUÉS DE LAS FIESTAS LA MESA VUELVE A SU TAMAÑO.",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "NOSOTROS NO.",
+        "texto": "",
+        "destacado": "NOSOTROS NO."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "VOLVEMOS CON LOS NOMBRES DE TODOS EN LA BOCA.",
+        "texto": ""
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "CON UN CORTE EN EL DEDO DE ABRIR LATAS DE DURAZNO.",
+        "texto": ""
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "CON LA SILLA VACÍA ADENTRO, BIEN PLEGADA, OCUPANDO POCO.",
+        "texto": "",
+        "destacado": "BIEN PLEGADA"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "LO QUE NO ENTRA EN LA MESA SE LLEVA PUESTO.",
+        "texto": "Mandáselo a quien se lleva la mesa larga adentro."
+      }
+    ],
+    "caption": "Después de las fiestas la mesa vuelve a su tamaño.\nNosotros volvemos con un poco más adentro.\nMandáselo a quien se lleva la mesa larga puesta.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#mesachica",
+      "#volverauno",
+      "#memoria"
+    ]
+  }
+]

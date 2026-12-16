@@ -1,0 +1,443 @@
+[
+  {
+    "id": "FABBENOK_2027-01-05_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 05",
+    "titulo": "Un lugar propio",
+    "texto": "No naciste para encajar en todos los lugares. También podés construir uno propio.",
+    "destacado": "construir uno propio",
+    "volanta": "Construir · Nº 1",
+    "bajada": "Un lugar propio no se encuentra hecho. Se levanta de a una pared, con lo que tenés a mano esta semana.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada arriba, la frase como titular a cuatro columnas, bajada en serif chica y un plano de obra a lápiz en el margen."
+    },
+    "caption": "Pasamos años empujando puertas que no tenían nuestra forma.\nEnero es buen mes para dejar de pedir lugar y empezar a levantarlo.\n¿Qué lugar te gustaría tener en pie para marzo?",
+    "hashtags": ["#fabbenok", "#construir", "#empezar", "#lugarpropio", "#emprendimiento", "#ideasquemueven"]
+  },
+  {
+    "id": "FABBENOK_2027-01-05_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_cuclillas",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A la altura del piso",
+    "texto": "Casi todo lo que empecé, lo empecé así: agachado, mirando de cerca, a la altura del piso. Desde arriba no se ven los cimientos.",
+    "destacado": "a la altura del piso",
+    "arte": {
+      "composicion": "Foto en cuclillas a sangre; texto en primera persona en el tercio inferior, «a la altura del piso» resaltado en amarillo justo encima del asfalto."
+    },
+    "caption": "Desde lejos, los comienzos parecen poca cosa.\nDe cerca se ve que ahí está todo: la base, la primera fila, la primera hoja.\n¿Qué tenés que mirar más de cerca esta semana?",
+    "hashtags": ["#fabbenok", "#empezarchico", "#construir", "#proceso", "#creatividad", "#enero"]
+  },
+  {
+    "id": "FABBENOK_2027-01-05_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Construir lo propio, de a un ladrillo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Por la terraza no",
+    "texto": "Nadie arranca una casa por la terraza.",
+    "destacado": "por la terraza",
+    "arte": {
+      "composicion": "Recorte de Fabricio apoyado en la columna, pegado con cinta sobre papel de plano; titular en condensada que sube como un edificio y se corta antes del techo."
+    },
+    "caption": "Queremos la vista antes de cavar el pozo.\nPero toda casa que te gusta empezó con un agujero feo en el piso.\n¿En qué parte de la obra estás vos?",
+    "hashtags": ["#fabbenok", "#construir", "#empezarchico", "#paciencia", "#proyectos", "#collage"]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cabía en un pesebre",
+    "texto": "Siguieron una estrella durante semanas. Lo que encontraron cabía en un pesebre.",
+    "destacado": "cabía en un pesebre",
+    "arte": {
+      "composicion": "Blanco con mucho aire; la frase arriba en dos líneas y, abajo, una estrella mínima en azul a un costado."
+    },
+    "caption": "Hoy es Día de Reyes.\nLa escena de siempre tiene un detalle que se nos pasa: lo más grande que fueron a buscar era chiquito.\n¿Qué cosa chica de tu vida estás subestimando?",
+    "hashtags": ["#fabbenok", "#diadereyes", "#fe", "#empezarchico", "#reflexion", "#enero"]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-04",
+    "sello": "Reyes",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pasto y agua",
+    "texto": "Adultos que dejan pasto en la zapatilla: ninguno. Adultos que esperan que el año les traiga algo sin dejar nada preparado: todos.",
+    "destacado": "sin dejar nada preparado",
+    "arte": {
+      "composicion": "Planilla de observación con dos renglones y sello «Reyes» en diagonal; una zapatilla dibujada con un manojo de pasto en el borde inferior."
+    },
+    "caption": "De chicos sabíamos algo que de grandes olvidamos: para que llegue algo, hay que preparar el lugar.\nPasto, agua, la zapatilla en la ventana.\n¿Qué dejaste preparado vos para este año?",
+    "hashtags": ["#fabbenok", "#diadereyes", "#humor", "#sociedad", "#enero", "#empezarchico"]
+  },
+  {
+    "id": "FABBENOK_2027-01-06_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-07",
+    "eje": "Lo grande llega chiquito (Día de Reyes)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El regalo que no se abre el mismo día",
+    "texto": "El regalo que no se abre el mismo día.",
+    "destacado": "no se abre",
+    "volanta": "Construir · Nº 2",
+    "bajada": "Hay regalos que vienen en caja y regalos que vienen en semilla. Los segundos piden lo que menos nos gusta dar: tiempo.",
+    "arte": {
+      "composicion": "Página de revista con titular a toda página; abajo, foto de un paquete con el moño atado a una maceta con tierra recién removida."
+    },
+    "caption": "Hoy muchos chicos abren paquetes.\nLos grandes también recibimos cosas, pero casi nunca terminadas: una oportunidad, una idea, un talento a medio pulir.\n¿Qué recibiste que todavía no terminaste de abrir?",
+    "hashtags": ["#fabbenok", "#diadereyes", "#talento", "#paciencia", "#construir", "#revista"]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Por eso hubo una segunda",
+    "texto": "La primera versión de todo fue fea. Por eso hubo una segunda.",
+    "destacado": "Por eso hubo una segunda.",
+    "arte": {
+      "composicion": "Blanco roto, frase centrada en dos líneas; la segunda línea un poco más abajo, como si hubiera llegado después."
+    },
+    "caption": "Nadie recuerda los primeros borradores, y sin embargo todo lo que admirás tuvo uno.\nLa vergüenza del intento uno es el precio de la entrada.\n¿Qué primera versión tenés guardada por miedo a que sea fea?",
+    "hashtags": ["#fabbenok", "#borrador", "#procesocreativo", "#empezarchico", "#creatividad"]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me salió por primera vez",
+    "texto": "Esto me salió mal.",
+    "tachado": "mal",
+    "correccion": "por primera vez",
+    "arte": {
+      "composicion": "Frase mecanografiada en hoja blanca; «mal» tachado con una raya gruesa y «por primera vez» escrito a mano encima en amarillo."
+    },
+    "caption": "Cambiar una palabra no cambia el resultado.\nCambia lo que hacés con él: un «mal» te frena, un «por primera vez» te deja la puerta abierta para la segunda.\n¿Qué te salió por primera vez este mes?",
+    "hashtags": ["#fabbenok", "#procesovisible", "#borrador", "#aprender", "#empezarchico", "#mentalidad"]
+  },
+  {
+    "id": "FABBENOK_2027-01-07_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "La primera versión puede ser fea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hacelo feo",
+    "texto": "Hacelo feo. Hacelo hoy. Lindo lo hacés en la tercera.",
+    "destacado": "feo",
+    "arte": {
+      "composicion": "Fondo negro, tres renglones en condensada enorme; solo «feo» en amarillo."
+    },
+    "caption": "Esperar a que salga lindo de entrada es la forma más elegante de no hacerlo.\nLo lindo llega con las vueltas, y las vueltas necesitan una primera.\nMandáselo a quien tiene algo perfecto que nunca mostró.",
+    "hashtags": ["#fabbenok", "#hacelo", "#borrador", "#creatividad", "#empezarchico", "#constancia"]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie toca el timbre",
+    "texto": "Nadie va a tocarte el timbre para avisarte que ya estás listo.",
+    "destacado": "listo",
+    "arte": {
+      "composicion": "Negro total, frase en condensada blanca a dos tercios del lienzo; «listo» en amarillo."
+    },
+    "caption": "Esperamos una señal oficial: el momento, el permiso, la certeza.\nNo hay timbre. Hay una puerta, y vos estás del lado de adentro.\n¿Qué estás esperando que alguien te habilite?",
+    "hashtags": ["#fabbenok", "#empezar", "#decisiones", "#miedo", "#emprendimiento", "#ideasquemueven"]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "No necesitás tener todo resuelto",
+    "texto": "No necesitás tener todo resuelto para empezar.",
+    "destacado": "todo resuelto",
+    "arte": {
+      "composicion": "Blanco con mucho aire, frase en caja baja en el tercio superior; abajo, un signo de pregunta chico en azul que queda sin responder."
+    },
+    "caption": "Resolver todo antes de arrancar suena prudente.\nPero el plan hecho de antemano casi siempre se desarma en el primer contacto con la realidad.\nMandáselo a quien tiene un plan perfecto guardado en un cajón.",
+    "hashtags": ["#fabbenok", "#pensardiferente", "#empezar", "#decisiones", "#emprendedores"]
+  },
+  {
+    "id": "FABBENOK_2027-01-08_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "rotulo": "ESCENA 8 · VIERNES 20:10",
+    "eje": "Empezar sin tenerlo todo resuelto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Preguntas que se contestan haciendo",
+    "texto": "Hay preguntas que no se contestan pensando. Se contestan un viernes a la tarde, después de haberlo intentado.",
+    "destacado": "después de haberlo intentado",
+    "arte": {
+      "composicion": "Foto del atardecer con franjas de cine (encuadre sin el cartel de la derecha); rótulo arriba a la izquierda y frase en la franja inferior."
+    },
+    "caption": "Pensar ayuda hasta cierto punto.\nDespués, las respuestas que faltan están del otro lado del primer intento.\n¿Qué pregunta te contestaría una semana de prueba?",
+    "hashtags": ["#fabbenok", "#empezar", "#hacer", "#aprender", "#viernes", "#cine"]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_avenida",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Un martes cualquiera",
+    "texto": "No me impresiona lo que alguien hace una vez. Me impresiona lo que hace un martes cualquiera, sin ganas, cuando nadie lo mira.",
+    "destacado": "un martes cualquiera",
+    "arte": {
+      "composicion": "Foto de frente en la avenida, mirada a cámara; texto en primera persona en bloque angosto a la izquierda, «un martes cualquiera» en amarillo."
+    },
+    "caption": "Un día inspirado lo tiene cualquiera.\nLo que construye es el día común, el que no da para foto.\n¿Qué hacés vos los martes cualquiera?",
+    "hashtags": ["#fabbenok", "#constancia", "#habitos", "#trabajo", "#empezarchico", "#disciplina"]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que se hace todos los días pesa menos",
+    "texto": "Lo que hacés todos los días termina pesando menos que lo que hacés cada tanto.",
+    "destacado": "todos los días",
+    "volanta": "Construir · Nº 3",
+    "bajada": "La repetición no cansa al músculo: lo prepara. Lo chico, hecho seguido, deja de costar y empieza a sostener.",
+    "arte": {
+      "composicion": "Página de revista: titular en dos líneas, bajada en serif y una columna de doce marcas de calendario iguales en el margen derecho."
+    },
+    "caption": "Lo que hacés cada tanto siempre arranca desde cero.\nLo que hacés todos los días ya arranca con envión.\n¿Qué cosa chica podrías pasar de «cada tanto» a «todos los días»?",
+    "hashtags": ["#fabbenok", "#constancia", "#habitos", "#revista", "#construir", "#enero"]
+  },
+  {
+    "id": "FABBENOK_2027-01-09_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-09",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Lo chico, repetido: constancia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Escalones chiquitos",
+    "texto": "Un escalón gigante no lo sube nadie. Cien escalones chiquitos, cualquiera.",
+    "destacado": "Cien escalones chiquitos",
+    "arte": {
+      "composicion": "Ilustración al centro, frase arriba en dos líneas, firma abajo.",
+      "ilustracion": "A la izquierda, un solo escalón del tamaño de una pared y una figura de línea que no llega ni a la mitad; a la derecha, una escalera de escalones mínimos que trepa hasta la misma altura, con la figura ya arriba y un toque amarillo en el último escalón."
+    },
+    "caption": "La altura es la misma. Cambia el tamaño del paso.\nY el paso chico tiene una ventaja: se puede dar también los días flojos.\n¿Qué escalón chiquito subís hoy?",
+    "hashtags": ["#fabbenok", "#constancia", "#ilustracion", "#metas", "#empezarchico", "#paciencia"]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hasta que te dé risa",
+    "texto": "Achicá la meta hasta que te dé risa. Ahí empezá.",
+    "destacado": "te dé risa",
+    "arte": {
+      "composicion": "Recorte de Fabricio en la avenida sobre papel kraft; un titular grande recortado con tijera en pedazos cada vez más chicos hasta quedar en una palabra."
+    },
+    "caption": "Si la meta te da miedo, es probable que la postergues.\nSi te da risa de tan chica, la hacés hoy.\n¿Cuál es la versión ridícula de lo que querés lograr este año?",
+    "hashtags": ["#fabbenok", "#metas", "#empezarchico", "#habitos", "#humor", "#collage"]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_muro_torre",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La torre y el ladrillo",
+    "texto": "Las metas de enero se escriben mirando la torre. Se cumplen mirando el ladrillo.",
+    "destacado": "el ladrillo",
+    "arte": {
+      "composicion": "Foto del muro y la torre en alto contraste tipo fotocopia; texto mecanografiado sobre una tira de papel pegada en la piedra del muro."
+    },
+    "caption": "Está bien mirar alto para saber hacia dónde.\nPero el trabajo de todos los días está a la altura de las manos.\n¿Cuál es el ladrillo de mañana?",
+    "hashtags": ["#fabbenok", "#metas", "#construir", "#enero", "#fotocopia", "#constancia"]
+  },
+  {
+    "id": "FABBENOK_2027-01-10_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-10",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Achicar la meta hasta que entre en un día",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cambiar mi lunes",
+    "texto": "Este año voy a cambiar mi vida.",
+    "tachado": "mi vida",
+    "correccion": "mi lunes",
+    "arte": {
+      "composicion": "Hoja mecanografiada; «mi vida» tachado con dos rayas y «mi lunes» escrito a mano en amarillo, un poco torcido."
+    },
+    "caption": "Cambiar la vida es demasiado grande para empezar un domingo.\nCambiar el lunes, en cambio, entra en una agenda.\n¿Qué parte de tu lunes vas a cambiar mañana?",
+    "hashtags": ["#fabbenok", "#procesovisible", "#metas", "#domingo", "#empezarchico", "#habitos"]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Abrir el archivo",
+    "texto": "Hoy no hace falta épica. Hace falta abrir el archivo.",
+    "destacado": "abrir el archivo",
+    "arte": {
+      "composicion": "Recorte de Fabricio en la estación pegado con cinta sobre una hoja cuadriculada; la palabra «épica» tachada con marcador y el resto del titular limpio."
+    },
+    "caption": "Los lunes se cargan de expectativas: semana nueva, rutina nueva, todo nuevo.\nAlcanza con algo más modesto y más difícil: abrir lo que dejaste cerrado.\n¿Qué archivo vas a abrir hoy?",
+    "hashtags": ["#fabbenok", "#lunes", "#empezarchico", "#trabajo", "#productividad", "#collage"]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde donde quedé",
+    "texto": "Esta semana arranco de cero.",
+    "tachado": "de cero",
+    "correccion": "desde donde quedé",
+    "arte": {
+      "composicion": "Frase mecanografiada; «de cero» tachado y «desde donde quedé» escrito a mano en amarillo con una flecha que vuelve hacia atrás."
+    },
+    "caption": "Arrancar de cero suena valiente, pero tira a la basura todo lo que ya hiciste.\nLo chico que juntaste la semana pasada también cuenta.\n¿Dónde quedaste vos?",
+    "hashtags": ["#fabbenok", "#lunes", "#procesovisible", "#constancia", "#empezarchico"]
+  },
+  {
+    "id": "FABBENOK_2027-01-11_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-11",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "rotulo": "ESCENA 11 · LUNES 7:40",
+    "eje": "El lunes no necesita épica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El primer día de una obra",
+    "texto": "Nadie filma el primer día de una obra. Hay alguien con un plano doblado, apoyado en la pared, esperando que abra la ferretería.",
+    "destacado": "esperando que abra la ferretería",
+    "arte": {
+      "composicion": "Foto apoyado en la columna con franjas de cine; rótulo arriba, frase en la franja inferior en blanco con el remate en amarillo."
+    },
+    "caption": "Los comienzos reales no tienen música ni cámara lenta.\nTienen una lista, una espera y un local que todavía no levantó la persiana.\n¿Qué estás esperando que abra para arrancar?",
+    "hashtags": ["#fabbenok", "#lunes", "#construir", "#cine", "#empezarchico", "#trabajo"]
+  }
+]
