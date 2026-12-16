@@ -66,7 +66,16 @@
       "#soltar",
       "#reels",
       "#transformarse"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-23_REEL_01_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 86,
+      "tonalidad": "Re mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-23_REEL_02",
@@ -132,7 +141,16 @@
       "#terminar",
       "#marzo",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-23_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 72,
+      "tonalidad": "Sol menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-23_REEL_03",
@@ -198,7 +216,16 @@
       "#personal",
       "#reels",
       "#ideasquemueven"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-23_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 80,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-24_REEL_01",
@@ -219,7 +246,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_traje_b",
+        "motion": "clip",
+        "clip": "fabricio_traje_b",
         "texto_pantalla": "Hábito viejo, anotado a máquina.",
         "vo": null,
         "foto": "book_muro_torre"
@@ -272,7 +300,16 @@
       "#mañanas",
       "#reels",
       "#transformarse"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-24_REEL_01_MUSICA.mp3",
+      "estilo": "Glockenspiel de cuna",
+      "bpm": 76,
+      "tonalidad": "Fa mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-24_REEL_02",
@@ -293,7 +330,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_golf",
+        "motion": "clip",
+        "clip": "fabricio_golf",
         "texto_pantalla": "En la parada siempre hago lo mismo.",
         "vo": "En la parada siempre hago lo mismo: saco el teléfono sin pensar.",
         "foto": "fabricio_espejo"
@@ -342,7 +380,16 @@
       "#personal",
       "#reels",
       "#ideasquemueven"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-24_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 90,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-24_REEL_03",
@@ -363,7 +410,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "ESCENA 2 · MIÉRCOLES 18:30",
         "vo": null,
         "foto": "book_pared_calle"
@@ -415,7 +463,16 @@
       "#cambio",
       "#reels",
       "#marzo"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-24_REEL_03_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 84,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-25_REEL_01",
@@ -436,7 +493,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_traje_b",
+        "motion": "clip",
+        "clip": "fabricio_traje_b",
         "texto_pantalla": "Me gusta que me atiendan bien.",
         "vo": "Me gusta que me atiendan bien.",
         "foto": "book_silla_blanca"
@@ -481,7 +539,16 @@
       "#juevessanto",
       "#semanasanta",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-25_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 70,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-25_REEL_02",
@@ -502,7 +569,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_traje_a",
+        "motion": "clip",
+        "clip": "fabricio_traje_a",
         "texto_pantalla": "ESCENA 4 · JUEVES 19:40",
         "vo": null,
         "foto": "fabricio_atardecer"
@@ -550,7 +618,16 @@
       "#servir",
       "#juevessanto",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-25_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 74,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-25_REEL_03",
@@ -622,7 +699,16 @@
       "#juevessanto",
       "#semanasanta",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-25_REEL_03_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 92,
+      "tonalidad": "Sol menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-26_REEL_01",
@@ -643,7 +729,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "El día en que todos se fueron de la idea.",
         "vo": null,
         "foto": "book_avenida"
@@ -700,7 +787,16 @@
       "#creatividad",
       "#viernessanto",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-26_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 78,
+      "tonalidad": "Re menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-26_REEL_02",
@@ -721,7 +817,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_traje_a",
+        "motion": "clip",
+        "clip": "fabricio_traje_a",
         "texto_pantalla": "ESCENA 5 · VIERNES 15:00",
         "vo": null,
         "foto": "book_anden_subte"
@@ -772,7 +869,16 @@
       "#semanasanta",
       "#fe",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-26_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 64,
+      "tonalidad": "Re menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-26_REEL_03",
@@ -793,7 +899,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_golf",
+        "motion": "clip",
+        "clip": "fabricio_golf",
         "texto_pantalla": "No me gustan los finales.",
         "vo": "No me gustan los finales.",
         "foto": "book_avenida_2"
@@ -837,7 +944,16 @@
       "#semanasanta",
       "#fe",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-26_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 68,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-27_REEL_01",
@@ -904,7 +1020,16 @@
       "#sabadosanto",
       "#semanasanta",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-27_REEL_01_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 82,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-27_REEL_02",
@@ -973,7 +1098,16 @@
       "#esperar",
       "#descanso",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-27_REEL_02_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 84,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-27_REEL_03",
@@ -1039,7 +1173,16 @@
       "#sabadosanto",
       "#reels",
       "#transformarse"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-27_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 76,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-28_REEL_01",
@@ -1112,7 +1255,16 @@
       "#fe",
       "#volveraempezar",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-28_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 86,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-28_REEL_02",
@@ -1177,7 +1329,16 @@
       "#fe",
       "#semanasanta",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-28_REEL_02_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 90,
+      "tonalidad": "Mi mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-28_REEL_03",
@@ -1198,7 +1359,8 @@
     "storyboard": [
       {
         "tiempo": "0–4 s",
-        "motion": "clip", "clip": "fabricio_traje_b",
+        "motion": "clip",
+        "clip": "fabricio_traje_b",
         "texto_pantalla": "Pascua. Vuelvo a la estación de siempre.",
         "vo": null,
         "foto": "book_estacion_anteojos"
@@ -1250,7 +1412,16 @@
       "#volveraempezar",
       "#reels",
       "#ideasquemueven"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-28_REEL_03_MUSICA.mp3",
+      "estilo": "Lo-fi",
+      "bpm": 88,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-29_REEL_01",
@@ -1317,7 +1488,16 @@
       "#volveraempezar",
       "#rutina",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-29_REEL_01_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 88,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-29_REEL_02",
@@ -1388,7 +1568,16 @@
       "#habitos",
       "#reels",
       "#transformarse"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-29_REEL_02_MUSICA.mp3",
+      "estilo": "Glockenspiel de cuna",
+      "bpm": 80,
+      "tonalidad": "La mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-03-29_REEL_03",
@@ -1409,7 +1598,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_traje_b",
+        "motion": "clip",
+        "clip": "fabricio_traje_b",
         "texto_pantalla": "Me entusiasmo fácil con lo nuevo.",
         "vo": "Me entusiasmo fácil con lo nuevo.",
         "foto": "book_reja"
@@ -1454,6 +1644,15 @@
       "#constancia",
       "#reels",
       "#volveraempezar"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-03-29_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 84,
+      "tonalidad": "La mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]

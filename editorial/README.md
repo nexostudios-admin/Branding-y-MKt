@@ -16,6 +16,7 @@ Web privada (usuario y clave): https://nexostudios-admin.github.io/Branding-y-MK
 | `plantillas/reel.html` · `exportar_reels.js` | El motor de reels: arma cada video cuadro a cuadro a partir del storyboard con tipografía cinética. |
 | `plantillas/sonido/` | Música original: `componer.py` (semana 01, recetas a mano) y `temporada.py` (semanas 02–16, receta según la indicación musical de cada reel). |
 | `assets/fotos/catalogo.js` | Las fotos reales con su punto focal (dónde está la cara) y qué evitar del fondo; `bn/` son las versiones en blanco y negro para video. |
+| `assets/video/` | Videos reales de Fabricio y `clips.js`, con los tramos que usan los reels. `plantillas/clips.js` arma los cuadros en blanco y negro. |
 | `web/` | La web: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). Para publicar, copiar `web/dist/` a la carpeta `fabbenok/` de la rama `gh-pages`. |
 | `direccion/` | Dirección creativa: tendencias, laboratorio A/B/C de piezas clave y sonido. |
 
@@ -50,7 +51,10 @@ USUARIO=… CLAVE=… node web/build.js   # web cifrada (solo cambia lo que camb
 2. **La biblioteca aprobada es chica:** 12 frases, 6 poemas y algunas frases de colecciones para 16 semanas, así que cada texto aprobado vuelve varias veces en la temporada. Sumar textos aprobados reduce la repetición.
 3. **Primera persona:** los FB-06 de FABBenok y varias cartas de Huelga hablan en primera persona con escenas generales (un andén, una abuela, un hermano). No son datos de la vida real, pero conviene que cada autor confirme que se siente cómodo diciéndolas.
 4. **Fe y fechas religiosas:** hay referencias bíblicas parafraseadas (como mucho una o dos por semana) y piezas para Miércoles de Ceniza, Domingo de Ramos y Semana Santa. En Huelga Afectiva se tratan desde lo familiar.
-5. **Fotos:** hay 15 fotos reales en el catálogo para 16 semanas, así que se repiten. Con más fotos del book alcanza con sumarlas a `assets/fotos/catalogo.js` y marcar el punto de la cara.
+5. **Fotos y videos:** hay 18 fotos reales y 3 videos (traje en la calle, golf, manejando). Los videos abren una escena en 104 reels (`assets/video/clips.js`). Con más material alcanza con sumarlo al catálogo, marcar el punto de la cara y correr `plan/material_nuevo.py`. Hay tres cosas para confirmar:
+   - **La foto del jardín con la taza quedó afuera.** Es té, pero se puede leer como alcohol.
+   - **La foto de la ventana está editada con Meta AI.** Hay que confirmar que la cara no haya cambiado.
+   - **El video del auto muestra a Fabricio manejando y filmando,** con la camiseta de Racing.
 6. **Reels:** los videos son versiones en motion graphics (tipografía cinética, fotos y música). Los storyboards siguen sirviendo para filmar versiones con cámara.
 7. **Voz en off:** donde el guion tiene voz, va como subtítulo; la música ya está mezclada más baja para dejarle lugar cuando se grabe.
 8. **Web:** las imágenes se ven en calidad completa y los videos a 720×1280, para que el sitio entre en el límite de 1 GB de GitHub Pages. Los originales a 1080×1920 se regeneran con `producir.sh`.
