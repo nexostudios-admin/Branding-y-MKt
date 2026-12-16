@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "FABBENOK_2027-02-23_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Frases de alguien que cree que escucha",
+    "caption": "Todos creemos que escuchamos bien. Las frases nos delatan.\nAcá van cuatro, con la corrección que me hubiera gustado oír.\n¿Cuál de estas decís sin darte cuenta?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#conversaciones",
+      "#procesovisible",
+      "#vinculos",
+      "#borrador"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Frases de alguien que cree que escucha",
+        "texto": "Cuatro, corregidas a mano.",
+        "destacado": "corregidas a mano"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Escuchar no es quedarse callado",
+        "texto": "Es dejar que lo que el otro dice te cambie algo.",
+        "destacado": "te cambie algo"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Sí, sí, te sigo.",
+        "texto": "Si estás mirando el celular, no lo seguís: lo acompañás de lejos.",
+        "destacado": "lo acompañás de lejos",
+        "tachado": "Sí, sí, te sigo.",
+        "correccion": "Esperá, dejo el celular."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "A mí me pasó lo mismo.",
+        "texto": "Puede ser. Pero hoy le está pasando al otro.",
+        "destacado": "hoy le está pasando al otro",
+        "tachado": "A mí me pasó lo mismo",
+        "correccion": "¿Y cómo lo estás viviendo?"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo que tenés que hacer es…",
+        "texto": "Nadie te pidió el plan todavía. Primero necesitaba contarlo.",
+        "destacado": "Primero necesitaba contarlo.",
+        "tachado": "Lo que tenés que hacer es",
+        "correccion": "¿Querés consejo o que te escuche?"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "No es para tanto.",
+        "texto": "El tamaño lo decide quien lo siente, no quien lo escucha.",
+        "destacado": "quien lo siente",
+        "tachado": "No es para tanto",
+        "correccion": "Contame cuánto es"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "A veces la mejor respuesta es otra pregunta.",
+        "texto": "Guardalo para la próxima charla difícil. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "otra pregunta"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-23_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La ficha vieja",
+    "caption": "Tenemos una ficha armada de cada persona que queremos.\nEl problema es que la gente cambia y la ficha no.\n¿A quién te debés una pregunta nueva?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#vinculos",
+      "#cambio",
+      "#procesovisible",
+      "#prejuicios"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La ficha que tenés de cada uno",
+        "texto": "Borrador con correcciones.",
+        "destacado": "con correcciones"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Conocer a alguien hace años no es conocerlo hoy",
+        "texto": "La gente cambia mientras nosotros repetimos la misma ficha.",
+        "destacado": "la misma ficha"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Ya sé cómo piensa.",
+        "texto": "Sabés cómo pensaba la última vez que preguntaste.",
+        "destacado": "la última vez que preguntaste",
+        "tachado": "Ya sé cómo piensa",
+        "correccion": "¿Cómo pensás ahora?"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Siempre fue así.",
+        "texto": "«Siempre» suele ser la última vez que prestaste atención.",
+        "destacado": "prestaste atención",
+        "tachado": "Siempre fue así",
+        "correccion": "Así era cuando lo miré"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "No le interesa lo que hago.",
+        "texto": "Quizás solo le contaste el título y nunca la historia.",
+        "destacado": "nunca la historia",
+        "tachado": "No le interesa",
+        "correccion": "No le conté"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Con esa persona no se puede hablar.",
+        "texto": "A veces no se puede. A veces se habla siempre del mismo tema.",
+        "destacado": "siempre del mismo tema",
+        "tachado": "no se puede hablar",
+        "correccion": "hablamos siempre de lo mismo"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Actualizá la ficha. Preguntá de nuevo.",
+        "texto": "Mandáselo a alguien a quien hace mucho no le preguntás cómo está. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Preguntá de nuevo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-23_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Apuntes de una reunión, corregidos después",
+    "caption": "En toda reunión hay dos conversaciones: la que se dice y la que se quiere decir.\nLa segunda es la que te ahorra tres rondas de cambios.\n¿Qué frase de esta semana necesitó traducción?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#trabajo",
+      "#creatividad",
+      "#procesovisible",
+      "#oficina"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Apuntes de una reunión, corregidos después",
+        "texto": "Lo que anoté y lo que en realidad me estaban diciendo.",
+        "destacado": "en realidad"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Anotar no es escuchar",
+        "texto": "Anotás palabras. Escuchar es anotar lo que hay debajo.",
+        "destacado": "lo que hay debajo"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Quieren algo más moderno.",
+        "texto": "«Moderno» casi nunca es un estilo. Es miedo a quedar viejos.",
+        "destacado": "miedo a quedar viejos",
+        "tachado": "más moderno",
+        "correccion": "que no quede atrás"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "No les gustó el color.",
+        "texto": "Cuando alguien no sabe qué le molesta, culpa a lo primero que ve.",
+        "destacado": "lo primero que ve",
+        "tachado": "el color",
+        "correccion": "algo que todavía no saben nombrar"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Lo necesitan para ayer.",
+        "texto": "La prisa a veces es nervio. Preguntá qué pasa si llega mañana.",
+        "destacado": "qué pasa si llega mañana",
+        "tachado": "para ayer",
+        "correccion": "para estar tranquilos"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Hacé lo que quieras.",
+        "texto": "Casi nunca es libertad total. Hay un límite que nadie dijo en voz alta.",
+        "destacado": "nadie dijo en voz alta",
+        "tachado": "lo que quieras",
+        "correccion": "algo que no nos asuste"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Escuchá la frase y también lo que tapa.",
+        "texto": "Guardalo para tu próxima reunión. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "lo que tapa"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Silencios que leí mal",
+    "caption": "El silencio del otro es una hoja en blanco, y la llenamos con nuestros miedos.\nCasi siempre la historia real es más simple.\n¿Qué silencio estás interpretando de más?",
+    "hashtags": [
+      "#fabbenok",
+      "#silencio",
+      "#vinculos",
+      "#procesovisible",
+      "#ansiedad",
+      "#escuchar"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Silencios que leí mal",
+        "texto": "Y cómo los corregí con birome.",
+        "destacado": "leí mal"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Un silencio no es un vacío",
+        "texto": "Es una respuesta que todavía no encontró palabras.",
+        "destacado": "todavía no encontró palabras"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "No contestó: está enojado.",
+        "texto": "O está cansado. O está pensando cómo decirlo sin lastimar.",
+        "destacado": "sin lastimar",
+        "tachado": "está enojado",
+        "correccion": "está pensando"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Se quedó callado: no le importa.",
+        "texto": "A veces el que más calla es el que más está sintiendo.",
+        "destacado": "el que más está sintiendo",
+        "tachado": "no le importa",
+        "correccion": "le importa demasiado"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "No dijo nada en la reunión: no tiene ideas.",
+        "texto": "Tal vez nadie le dejó un hueco para entrar.",
+        "destacado": "un hueco para entrar",
+        "tachado": "no tiene ideas",
+        "correccion": "nadie le preguntó"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Me clavó el visto: ya fue.",
+        "texto": "Un mensaje sin respuesta dice poco. El resto lo completás vos.",
+        "destacado": "lo completás vos",
+        "tachado": "ya fue",
+        "correccion": "no sé qué le pasa"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Antes de interpretar un silencio, preguntá.",
+        "texto": "Guardalo para el próximo visto sin respuesta. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "preguntá"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Diez minutos sin auriculares",
+    "caption": "Llenamos cada hueco con algo para escuchar: música, audios, videos.\nEn alguno de esos huecos estaba tu propia voz.\n¿Cuándo fue la última vez que caminaste sin nada en los oídos?",
+    "hashtags": [
+      "#fabbenok",
+      "#silencio",
+      "#escucharse",
+      "#cine",
+      "#ciudad",
+      "#atencion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Diez minutos sin auriculares",
+        "texto": "Una escena sobre lo que se escucha cuando no ponés nada.",
+        "destacado": "cuando no ponés nada",
+        "rotulo": "ESCENA 6 · MIÉRCOLES 13:20"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "En la ciudad no hay silencio",
+        "texto": "Hay lo que tapamos para no oír.",
+        "destacado": "lo que tapamos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Minuto 1",
+        "texto": "Incomodidad. La mano que busca el celular sola.",
+        "destacado": "busca el celular sola"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Minuto 4",
+        "texto": "Aparecen los ruidos: un colectivo, una persiana, alguien que se ríe lejos.",
+        "destacado": "alguien que se ríe lejos"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Minuto 8",
+        "texto": "Aparece lo otro: la idea que venías pisando con música toda la semana.",
+        "destacado": "la idea que venías pisando"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Minuto 10",
+        "texto": "No resolviste nada. Pero te escuchaste por primera vez en días.",
+        "destacado": "te escuchaste"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Probá diez minutos. Nada en los oídos.",
+        "texto": "Guardalo para mañana al mediodía. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Nada en los oídos."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Contá hasta tres",
+    "caption": "Contar hasta tres no es solo para el enojo.\nEs el tiempo justo para escuchar las tres capas de lo que alguien te dice.\n¿Cuál de las tres se te escapa más seguido?",
+    "hashtags": [
+      "#fabbenok",
+      "#minimalismo",
+      "#escuchar",
+      "#silencio",
+      "#conversaciones"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Antes de contestar,",
+        "texto": "deslizá despacio."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "contá hasta tres.",
+        "texto": "No para calmarte. Para escuchar lo que falta.",
+        "destacado": "lo que falta"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Uno:",
+        "texto": "lo que dijo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Dos:",
+        "texto": "cómo lo dijo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Tres:",
+        "texto": "lo que no dijo.",
+        "destacado": "lo que no dijo"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Recién ahí, hablá.",
+        "texto": "Guardalo para la próxima discusión. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "hablá"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Respuestas a una crítica, corregidas",
+    "caption": "Una devolución no se discute en el momento: se escucha, se anota y se piensa.\nDespués podés descartar la mitad, y eso también está bien.\n¿Cuál de estas respuestas te sale primero?",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#devoluciones",
+      "#procesovisible",
+      "#trabajo",
+      "#escuchar"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Respuestas a una crítica, corregidas",
+        "texto": "Primer impulso, segunda lectura.",
+        "destacado": "segunda lectura"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El primer impulso es defenderse",
+        "texto": "Es normal. Lo que no conviene es contestar desde ahí.",
+        "destacado": "desde ahí"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "No entendiste lo que quise hacer.",
+        "texto": "Puede ser. Y si no se entendió, eso ya es un dato.",
+        "destacado": "ya es un dato",
+        "tachado": "No entendiste",
+        "correccion": "No se entendió"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Eso es cuestión de gusto.",
+        "texto": "A veces sí. Otras es la forma elegante de no escuchar.",
+        "destacado": "la forma elegante de no escuchar",
+        "tachado": "Eso es cuestión de gusto",
+        "correccion": "¿Qué te hizo ruido?"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Ya lo sé.",
+        "texto": "Si ya lo sabías, la pregunta es por qué sigue ahí.",
+        "destacado": "por qué sigue ahí",
+        "tachado": "Ya lo sé",
+        "correccion": "Gracias, lo miro"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Vos tampoco lo hacés perfecto.",
+        "texto": "Cierto. Y no tiene nada que ver.",
+        "destacado": "no tiene nada que ver",
+        "tachado": "Vos tampoco lo hacés perfecto",
+        "correccion": "¿Me mostrás dónde?"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Primero escuchá. Después decidís si sirve.",
+        "texto": "Guardalo para tu próxima devolución. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Después decidís"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No toda crítica pesa lo mismo",
+    "caption": "Escuchar todas las críticas no te obliga a cargar con todas.\nUn filtro chico, de tres preguntas, te ahorra noches enteras.\n¿Qué crítica de esta semana no pasa el filtro?",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#revista",
+      "#devoluciones",
+      "#trabajo",
+      "#ideasquemueven"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "No toda crítica pesa lo mismo",
+        "texto": "Un filtro de tres preguntas para devoluciones que duelen.",
+        "destacado": "tres preguntas",
+        "volanta": "Escuchar · Nº 1"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Escuchar todo no es creer todo",
+        "texto": "Podés oír cada palabra y elegir cuáles te quedás.",
+        "destacado": "elegir cuáles te quedás"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1. ¿Quién lo dice?",
+        "texto": "Alguien que conoce tu trabajo pesa distinto que alguien que pasó de largo.",
+        "destacado": "pesa distinto"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2. ¿Qué parte es cierta?",
+        "texto": "Casi ninguna crítica es justa del todo. Casi ninguna es injusta del todo.",
+        "destacado": "Casi ninguna es injusta del todo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3. ¿Qué hago el lunes con esto?",
+        "texto": "Si no se traduce en un cambio concreto, anotala y seguí.",
+        "destacado": "un cambio concreto"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Lo que no pasa, soltalo",
+        "texto": "Lo que no pasó el filtro no merece repetirse en tu cabeza a las dos de la mañana.",
+        "destacado": "a las dos de la mañana"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Escuchar con filtro no es escuchar menos.",
+        "texto": "Guardalo y usalo la próxima vez que algo te duela. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "con filtro"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La crítica es una lija",
+    "caption": "Una buena crítica raspa, y para eso sirve.\nLo que no puede hacer es decidir qué forma tiene lo que estás haciendo.\nMandáselo a quien se toma cada crítica como un derrumbe.",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#ilustracion",
+      "#oficio",
+      "#metafora",
+      "#creatividad"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una crítica es una lija",
+        "texto": "Raspa. Y justamente para eso sirve.",
+        "destacado": "para eso sirve",
+        "visual": "Dibujo de línea: un taco de madera y una hoja de lija al lado."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Pero la lija no es el mueble",
+        "texto": "Saca lo que sobra. No decide qué forma tiene.",
+        "destacado": "No decide qué forma tiene",
+        "visual": "Una mano lija el borde de una silla a medio terminar."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Si lijás todo el tiempo, no queda nada",
+        "texto": "Hay quien toma cada crítica como una orden y termina sin silla.",
+        "destacado": "termina sin silla",
+        "visual": "Un montoncito de aserrín amarillo donde antes había una pata."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Si nunca lijás, te astillás",
+        "texto": "Y astillás a los que se sientan cerca.",
+        "destacado": "a los que se sientan cerca",
+        "visual": "Una astilla dibujada saliendo del respaldo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "El oficio es saber cuánto",
+        "texto": "Pasada suave, mirar, tocar con la mano, decidir.",
+        "destacado": "decidir",
+        "visual": "Una mano apoyada de plano sobre la madera, probando."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Dejá que te lijen. No que te desarmen.",
+        "texto": "Guardalo para la próxima devolución que raspe. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "No que te desarmen.",
+        "visual": "La silla terminada, con una sola marca amarilla en el respaldo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que me digo cuando nadie escucha",
+    "caption": "Esa voz de adentro casi nunca miente del todo. Pero exagera, y le creemos sin chequear.\nEmpecé a contestarle, en voz baja.\n¿Qué te dice la tuya los viernes?",
+    "hashtags": [
+      "#fabbenok",
+      "#dialogointerno",
+      "#escucharse",
+      "#primerapersona",
+      "#autoestima",
+      "#sentir"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que me digo cuando nadie escucha",
+        "texto": "Y lo que estoy aprendiendo a contestarme.",
+        "destacado": "contestarme"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "La voz de adentro no miente siempre",
+        "texto": "Pero exagera. Y yo le creía todo.",
+        "destacado": "exagera"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "«Llegás tarde a todo.»",
+        "texto": "Llego tarde a algunas cosas. A otras llegué justo.",
+        "destacado": "llegué justo"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "«Esto ya lo hizo alguien mejor.»",
+        "texto": "Puede ser. Pero no lo hizo con mis manos ni con mis preguntas.",
+        "destacado": "con mis preguntas"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "«No sos de los que terminan.»",
+        "texto": "Terminé menos de lo que quería. Más de lo que esa voz cuenta.",
+        "destacado": "Más de lo que esa voz cuenta."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Ahora le contesto",
+        "texto": "No para ganarle. Para que no hable sola.",
+        "destacado": "Para que no hable sola."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Qué te dice tu voz de adentro?",
+        "texto": "Contestale en una línea y guardalo para un viernes pesado. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "tu voz de adentro"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Siempre, nunca, todos",
+    "caption": "Tres palabras chicas alcanzan para convertir un error en un juicio.\nCambiarlas no es mentirte: es contar lo que pasó con su tamaño real.\nMandáselo a quien se habla más duro que a nadie.",
+    "hashtags": [
+      "#fabbenok",
+      "#dialogointerno",
+      "#procesovisible",
+      "#error",
+      "#lenguaje",
+      "#escucharse"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Las palabras que agrandan todo",
+        "texto": "Tres palabras chicas que convierten un error en un juicio.",
+        "destacado": "Tres palabras chicas"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es solo lo que te pasó",
+        "texto": "Es cómo te lo contás después.",
+        "destacado": "cómo te lo contás"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Siempre arruino todo.",
+        "texto": "¿Siempre? Contá las veces. Seguro son menos.",
+        "destacado": "Seguro son menos.",
+        "tachado": "Siempre arruino todo",
+        "correccion": "Esta vez me equivoqué en una parte"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Nunca voy a aprender.",
+        "texto": "«Nunca» es una palabra muy larga para un viernes.",
+        "destacado": "muy larga para un viernes",
+        "tachado": "Nunca voy a aprender",
+        "correccion": "Todavía no aprendí"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Todos se dieron cuenta.",
+        "texto": "La mayoría estaba ocupada con sus propios errores.",
+        "destacado": "sus propios errores",
+        "tachado": "Todos se dieron cuenta",
+        "correccion": "Alguno se habrá dado cuenta"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Cambiar la palabra no es mentirte",
+        "texto": "Es contar lo que pasó con el tamaño que tiene.",
+        "destacado": "el tamaño que tiene"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Bajale el volumen a «siempre» y a «nunca».",
+        "texto": "Guardalo para la próxima vez que te hables fuerte. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Bajale el volumen"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-04",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Reunión de las tres de la mañana",
+    "sello": "Cabeza",
+    "caption": "La cabeza convoca reuniones a las tres de la mañana y nadie trae soluciones.\nEscucharte también es saber cuándo levantar la sesión.\nMandáselo a tu compañero de insomnio.",
+    "hashtags": [
+      "#fabbenok",
+      "#humor",
+      "#sociedad",
+      "#insomnio",
+      "#dialogointerno",
+      "#cabeza"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Reunión de las tres de la mañana",
+        "texto": "Orden del día de una cabeza que no te deja dormir.",
+        "destacado": "no te deja dormir"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Nadie la convocó",
+        "texto": "Igual vinieron todos y nadie trajo una solución.",
+        "destacado": "nadie trajo una solución"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Punto 1",
+        "texto": "Revisión de una frase que dijiste en un cumpleaños hace años.",
+        "destacado": "hace años"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Punto 2",
+        "texto": "Ensayo de una discusión que nunca va a ocurrir. Ganás vos.",
+        "destacado": "Ganás vos."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Punto 3",
+        "texto": "Lectura en voz alta de los pendientes, sin papel ni lapicera.",
+        "destacado": "sin papel ni lapicera"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Varios",
+        "texto": "Repaso general de todo lo que podría salir mal mañana.",
+        "destacado": "todo lo que podría salir mal"
+      },
+      {
+        "n": 7,
+        "rol": "desarrollo",
+        "titular": "Moción para levantar la sesión",
+        "texto": "Anotá lo que importa en un papel y decile a la cabeza que lo ven a la mañana.",
+        "destacado": "lo ven a la mañana"
+      },
+      {
+        "n": 8,
+        "rol": "firma",
+        "titular": "Escucharte no es atenderte a las tres.",
+        "texto": "Guardalo para la próxima reunión sin convocar. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "a las tres"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ruido o voz",
+    "caption": "El ruido y tu voz a veces dicen cosas parecidas.\nLa diferencia está en el tono y en la insistencia.\n¿Qué es lo que vuelve, aunque lo ignores?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#impacto",
+      "#decisiones",
+      "#ruido",
+      "#sabado"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Ruido o voz.",
+        "texto": "Cómo distinguirlos un sábado.",
+        "destacado": "Ruido"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El ruido apura.",
+        "texto": "Tu voz espera.",
+        "destacado": "espera"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "El ruido compara.",
+        "texto": "Tu voz pregunta.",
+        "destacado": "pregunta"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "El ruido grita «ahora».",
+        "texto": "Tu voz dice «pensalo».",
+        "destacado": "pensalo"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "El ruido cambia cada día.",
+        "texto": "Tu voz vuelve con lo mismo.",
+        "destacado": "vuelve"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Escuchá lo que vuelve.",
+        "texto": "Guardalo para la próxima decisión. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "lo que vuelve"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La prueba de las cuarenta y ocho horas",
+    "caption": "Las ideas urgentes llegan con sirena y casi siempre son ruido.\nDejar que una idea espere dos días es la forma más simple de saber si es tuya.\n¿Qué idea de esta semana va a pasar la prueba?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#revista",
+      "#decisiones",
+      "#ideas",
+      "#metodo"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La prueba de las cuarenta y ocho horas",
+        "texto": "Un método casero para saber si una idea es tuya o es ruido.",
+        "destacado": "es tuya o es ruido",
+        "volanta": "Escuchar · Nº 2"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Las ideas urgentes casi nunca son las importantes",
+        "texto": "Llegan con sirena. Las importantes llegan caminando.",
+        "destacado": "llegan caminando"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Paso 1: anotala",
+        "texto": "Sin decidir nada. Solo dejala por escrito, con fecha y hora.",
+        "destacado": "Sin decidir nada."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Paso 2: esperá dos días",
+        "texto": "No la descartes ni la defiendas. Que se asiente.",
+        "destacado": "Que se asiente."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Paso 3: leela de nuevo",
+        "texto": "Si te da vergüenza, era ruido. Si te sigue moviendo, era tu voz.",
+        "destacado": "era tu voz"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "No sirve para todo",
+        "texto": "Hay cosas que no esperan. Pero son muchas menos de las que parecen.",
+        "destacado": "muchas menos"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Lo tuyo aguanta dos días.",
+        "texto": "Guardalo para la próxima idea urgente. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "aguanta dos días"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "fabricio_palmera",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Busqué silencio y el ruido me siguió",
+    "caption": "Irse lejos no apaga el ruido: lo deja en evidencia.\nLo que queda cuando se cansa de hablar suele ser una pregunta tuya.\n¿Cuál es la pregunta que venís tapando?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#primerapersona",
+      "#silencio",
+      "#preguntas",
+      "#sabado"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Busqué silencio y el ruido me siguió",
+        "texto": "Notas de un sábado lejos de la pantalla.",
+        "destacado": "me siguió"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El ruido no estaba afuera",
+        "texto": "Estaba en las frases que traje puestas.",
+        "destacado": "que traje puestas"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "La primera hora",
+        "texto": "Repasé conversaciones. Contesté mensajes que nadie me mandó.",
+        "destacado": "que nadie me mandó"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "La segunda hora",
+        "texto": "Me aburrí. Y en el aburrimiento apareció una pregunta vieja.",
+        "destacado": "una pregunta vieja"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "La tercera hora",
+        "texto": "Esa pregunta era mía. Hacía meses que la tapaba con cosas para hacer.",
+        "destacado": "Esa pregunta era mía."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "No vuelvo con respuestas",
+        "texto": "Vuelvo sabiendo qué pregunta es mía. Ya es bastante.",
+        "destacado": "Ya es bastante."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Alejarte no apaga el ruido. Lo deja en evidencia.",
+        "texto": "Guardalo para tu próximo sábado sin pantalla. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Lo deja en evidencia."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_camara",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo importante no siempre hace ruido",
+    "caption": "Es una escena del primer libro de los Reyes, capítulo 19, contada con otras palabras.\nUn profeta agotado espera a Dios en lo enorme y lo encuentra en algo apenas audible.\n¿Dónde estás buscando una respuesta a los gritos?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#cine",
+      "#silencio",
+      "#domingo",
+      "#escuchar"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo importante no siempre hace ruido",
+        "texto": "Una escena vieja, contada de nuevo.",
+        "destacado": "no siempre hace ruido",
+        "rotulo": "ESCENA 13 · DOMINGO 10:00"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Hay una historia de un profeta cansado",
+        "texto": "Esperaba a Dios en lo enorme. Y no estaba ahí.",
+        "destacado": "no estaba ahí"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Pasó un viento que partía piedras",
+        "texto": "Nada."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Pasó un temblor, y después fuego",
+        "texto": "Tampoco."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Después, algo apenas audible",
+        "texto": "Un susurro suave. Ahí sí.",
+        "destacado": "Ahí sí."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Seguimos buscando en el estruendo",
+        "texto": "Y la respuesta suele hablar bajito, cuando dejamos de exigir espectáculo.",
+        "destacado": "hablar bajito"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Bajá el volumen. Puede que te estén hablando.",
+        "texto": "Guardalo para el domingo que viene. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Puede que te estén hablando."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ideas sobre escuchar a Dios, corregidas",
+    "caption": "Tenemos ideas muy de película sobre cómo se escucha a Dios.\nEn la vida real suele ser más lento, más simple y más cotidiano.\n¿Cuál de estas ideas tenías vos?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#oracion",
+      "#procesovisible",
+      "#domingo",
+      "#escuchar"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Ideas sobre escuchar a Dios, corregidas",
+        "texto": "Lo que creía y lo que voy aprendiendo.",
+        "destacado": "lo que voy aprendiendo"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Escuchar no es esperar una voz de película",
+        "texto": "Casi siempre es más simple y más lento.",
+        "destacado": "más simple y más lento"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Dios habla en los momentos especiales.",
+        "texto": "También en un martes de trámites, si estás atento.",
+        "destacado": "si estás atento",
+        "tachado": "en los momentos especiales",
+        "correccion": "también en los días comunes"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Si no sentí nada, no me escuchó.",
+        "texto": "Sentir es lindo. No es el único termómetro.",
+        "destacado": "No es el único termómetro.",
+        "tachado": "no me escuchó",
+        "correccion": "igual estuve ahí"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Para orar tengo que callar la cabeza.",
+        "texto": "La cabeza no se calla por orden. Se la deja hablar y se vuelve.",
+        "destacado": "se vuelve",
+        "tachado": "callar la cabeza",
+        "correccion": "volver cada vez que me distraigo"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "La respuesta va a ser clara.",
+        "texto": "A veces llega en una charla con alguien, o en algo que se repite.",
+        "destacado": "algo que se repite",
+        "tachado": "va a ser clara",
+        "correccion": "se va aclarando de a poco"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Escuchar a Dios también se aprende.",
+        "texto": "Guardalo para la próxima vez que sientas que no pasa nada. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "también se aprende"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Domingo, sin decir nada",
+    "caption": "No todo domingo necesita un plan ni una reflexión.\nA veces alcanza con sentarse y escuchar lo que hay debajo del ruido de la semana.\n¿Qué se escucha en tu casa un domingo a la siesta?",
+    "hashtags": [
+      "#fabbenok",
+      "#minimalismo",
+      "#domingo",
+      "#silencio",
+      "#fe"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Domingo.",
+        "texto": "Nada que producir."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Nada que demostrar.",
+        "texto": "Tampoco nada que decir, si no sale.",
+        "destacado": "si no sale"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Sentarse.",
+        "texto": "Respirar sin contar."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Escuchar el ventilador,",
+        "texto": "los pájaros, la vereda."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Y debajo de todo,",
+        "texto": "eso que no tiene apuro.",
+        "destacado": "no tiene apuro"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "El silencio también es compañía.",
+        "texto": "Guardalo para el próximo domingo. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "compañía"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Entrevistate antes de llenar la agenda",
+    "caption": "La agenda de marzo se llena sola si no decidís vos qué entra.\nCuatro preguntas para contestar antes del primer pendiente.\n¿Cuál te cuesta más responder?",
+    "hashtags": [
+      "#fabbenok",
+      "#marzo",
+      "#revista",
+      "#escucharse",
+      "#agenda",
+      "#transformarse"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Entrevistate antes de llenar la agenda",
+        "texto": "Cuatro preguntas para el primer lunes de marzo.",
+        "destacado": "Entrevistate",
+        "volanta": "Transformarse · Nº 2"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "La agenda se llena sola",
+        "texto": "Si no decidís vos qué entra, entra lo que grita más fuerte.",
+        "destacado": "lo que grita más fuerte"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1. ¿Qué extrañé en el verano?",
+        "texto": "Lo que extrañaste cuando paraste dice mucho de lo que te importa.",
+        "destacado": "dice mucho"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2. ¿Qué no extrañé ni un poco?",
+        "texto": "Ahí hay algo que podés soltar sin culpa.",
+        "destacado": "soltar sin culpa"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3. ¿Qué dije que iba a hacer en enero?",
+        "texto": "Leelo de nuevo. Algunas promesas eran tuyas. Otras eran del calor.",
+        "destacado": "eran del calor"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "4. ¿Qué quiero que suene distinto en diciembre?",
+        "texto": "Una sola cosa. Que entre en una frase.",
+        "destacado": "Una sola cosa."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Escuchá las respuestas. Después abrí la agenda.",
+        "texto": "Guardalo y contestalas hoy, antes del primer pendiente. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Después abrí la agenda."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-04",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Manual del primer lunes de marzo",
+    "sello": "Marzo",
+    "caption": "Marzo tiene su propio idioma, y todos lo hablamos de memoria.\nEntre tanto «ahora sí», lo raro es frenar a escucharte.\nMandáselo a quien dijo «ahora sí» por cuarta vez.",
+    "hashtags": [
+      "#fabbenok",
+      "#humor",
+      "#sociedad",
+      "#marzo",
+      "#rutina",
+      "#trabajo"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Manual del primer lunes de marzo",
+        "texto": "Frases que se escuchan en todos lados.",
+        "destacado": "en todos lados"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "«Ahora sí arranca el año»",
+        "texto": "Lo dijimos también en enero. Y a mitad de febrero.",
+        "destacado": "Y a mitad de febrero."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "«Este año me organizo»",
+        "texto": "Traducción: hay una agenda nueva mirándote con esperanza.",
+        "destacado": "mirándote con esperanza"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "«Hay que ponerse las pilas»",
+        "texto": "Nadie sabe dónde están. Todos las buscan en el mismo cajón.",
+        "destacado": "el mismo cajón"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "«¿Cómo estuvieron las vacaciones?»",
+        "texto": "Pregunta de pasillo. Nadie espera la respuesta larga.",
+        "destacado": "Nadie espera la respuesta larga."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Entre tanto ruido de arranque",
+        "texto": "lo raro es frenar un minuto y preguntarte qué querés vos.",
+        "destacado": "qué querés vos"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Arrancá, pero escuchándote.",
+        "texto": "Guardalo para el martes, cuando ya sea rutina. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "escuchándote"
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Marzo pide oído",
+    "caption": "Marzo llega con prisa, y la prisa no escucha.\nAntes de cada decisión grande del mes, un segundo de oído.\n¿Qué vas a escuchar antes de correr?",
+    "hashtags": [
+      "#fabbenok",
+      "#marzo",
+      "#impacto",
+      "#escucharse",
+      "#transformarse",
+      "#rutina"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Marzo no pide velocidad.",
+        "texto": "Pide oído.",
+        "destacado": "oído"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Antes de correr,",
+        "texto": "escuchá para dónde.",
+        "destacado": "para dónde"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Antes de sumar,",
+        "texto": "escuchá qué sobra.",
+        "destacado": "sobra"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Antes de prometer,",
+        "texto": "escuchá si te da el cuerpo.",
+        "destacado": "el cuerpo"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Antes de opinar del año,",
+        "texto": "dejá que empiece.",
+        "destacado": "empiece"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Escuchar primero.",
+        "texto": "Guardalo para el lunes que viene. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "primero"
+      }
+    ]
+  }
+]

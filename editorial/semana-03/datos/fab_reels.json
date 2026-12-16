@@ -15,16 +15,68 @@
     "duracion_s": 18,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "golpe", "texto_pantalla": "TENÉS UNA LISTA.", "vo": null, "destacado": "LISTA"},
-      {"tiempo": "3–8 s", "motion": "lista", "texto_pantalla": "Lo que quedó por la mitad", "lineas": ["El libro en la página 80", "La web sin publicar", "El llamado que debés"], "vo": null},
-      {"tiempo": "8–13 s", "motion": "tachado", "texto_pantalla": "Esta es la lista de lo que perdiste.", "tachado": "perdiste", "correccion": "te queda", "vo": null},
-      {"tiempo": "13–16 s", "motion": "golpe", "texto_pantalla": "ELEGÍ UNA.", "vo": null, "destacado": "UNA"},
-      {"tiempo": "16–18 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TENÉS UNA LISTA.",
+        "vo": null,
+        "destacado": "LISTA"
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que quedó por la mitad",
+        "lineas": [
+          "El libro en la página 80",
+          "La web sin publicar",
+          "El llamado que debés"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Esta es la lista de lo que perdiste.",
+        "tachado": "perdiste",
+        "correccion": "te queda",
+        "vo": null
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "ELEGÍ UNA.",
+        "vo": null,
+        "destacado": "UNA"
+      },
+      {
+        "tiempo": "16–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Pulso electrónico seco, grave, con un clic de máquina de escribir en cada golpe; corta en seco antes de la firma para que el loop vuelva a «TENÉS UNA LISTA».",
-    "portada": {"texto": "LO QUE TE QUEDA"},
+    "portada": {
+      "texto": "LO QUE TE QUEDA"
+    },
     "caption": "Una palabra cambia toda la lista.\nLo que no terminaste no se perdió: está guardado, esperando turno.\n¿Cuál de tu lista elegís para enero?",
-    "hashtags": ["#fabbenok", "#reels", "#tipografia", "#findeaño", "#constancia", "#proyectos"]
+    "hashtags": [
+      "#fabbenok",
+      "#reels",
+      "#tipografia",
+      "#findeaño",
+      "#constancia",
+      "#proyectos"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-29_REEL_01_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 86,
+      "tonalidad": "Fa menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-29_REEL_02",
@@ -43,16 +95,62 @@
     "duracion_s": 24,
     "voz_en_off": "Este año empecé cosas que no terminé. Durante semanas las miré como pruebas en mi contra. Hasta que entendí algo: a medio hacer también quiere decir que me animé a empezar. No lo condeno. Lo retomo.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "Este año empecé cosas que no terminé.", "vo": "Este año empecé cosas que no terminé."},
-      {"tiempo": "4–10 s", "motion": "maquina", "texto_pantalla": "Las miraba como pruebas en mi contra.", "vo": "Durante semanas las miré como pruebas en mi contra."},
-      {"tiempo": "10–17 s", "motion": "subrayado", "texto_pantalla": "A medio hacer también quiere decir: me animé a empezar.", "destacado": "me animé a empezar", "vo": "Hasta que entendí algo: a medio hacer también quiere decir que me animé a empezar."},
-      {"tiempo": "17–21 s", "motion": "golpe", "texto_pantalla": "NO LO CONDENO. LO RETOMO.", "destacado": "LO RETOMO.", "vo": "No lo condeno. Lo retomo."},
-      {"tiempo": "21–24 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_reja",
+        "texto_pantalla": "Este año empecé cosas que no terminé.",
+        "vo": "Este año empecé cosas que no terminé."
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Las miraba como pruebas en mi contra.",
+        "vo": "Durante semanas las miré como pruebas en mi contra."
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "A medio hacer también quiere decir: me animé a empezar.",
+        "destacado": "me animé a empezar",
+        "vo": "Hasta que entendí algo: a medio hacer también quiere decir que me animé a empezar."
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO LO CONDENO. LO RETOMO.",
+        "destacado": "LO RETOMO.",
+        "vo": "No lo condeno. Lo retomo."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Piano grave y espaciado, clima íntimo de noche; entra un pulso suave en «me animé a empezar».",
-    "portada": {"texto": "ME ANIMÉ A EMPEZAR"},
+    "portada": {
+      "texto": "ME ANIMÉ A EMPEZAR"
+    },
     "caption": "Lo que dejé por la mitad pasó meses en el banquillo de los acusados.\nHoy lo miro distinto: es la prueba de que me animé.\n¿Qué empezaste este año que merece otra oportunidad?",
-    "hashtags": ["#fabbenok", "#primerapersona", "#findeaño", "#proyectos", "#constancia", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#findeaño",
+      "#proyectos",
+      "#constancia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-29_REEL_02_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 88,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-29_REEL_03",
@@ -71,16 +169,63 @@
     "duracion_s": 20,
     "voz_en_off": "Me senté a esperar el momento ideal para retomar lo que había dejado. Como quien saca número y espera que lo llamen. Nunca me llamó. El momento ideal no llega: se arma con el que hay.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_silla_blanca", "texto_pantalla": "Me senté a esperar el momento ideal.", "vo": "Me senté a esperar el momento ideal para retomar lo que había dejado."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Como quien saca número y espera que lo llamen.", "vo": "Como quien saca número y espera que lo llamen. Nunca me llamó."},
-      {"tiempo": "9–14 s", "motion": "tachado", "texto_pantalla": "El momento ideal va a llegar.", "tachado": "va a llegar", "correccion": "se arma con el que hay", "vo": "El momento ideal no llega: se arma con el que hay."},
-      {"tiempo": "14–17 s", "motion": "golpe", "texto_pantalla": "LEVANTATE DE LA SILLA.", "destacado": "LEVANTATE", "vo": null},
-      {"tiempo": "17–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_silla_blanca",
+        "texto_pantalla": "Me senté a esperar el momento ideal.",
+        "vo": "Me senté a esperar el momento ideal para retomar lo que había dejado."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Como quien saca número y espera que lo llamen.",
+        "vo": "Como quien saca número y espera que lo llamen. Nunca me llamó."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "El momento ideal va a llegar.",
+        "tachado": "va a llegar",
+        "correccion": "se arma con el que hay",
+        "vo": "El momento ideal no llega: se arma con el que hay."
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "LEVANTATE DE LA SILLA.",
+        "destacado": "LEVANTATE",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Ambient cálido con un tic-tac sutil de reloj que se detiene en la corrección; después, un acorde abierto.",
-    "portada": {"texto": "EL MOMENTO IDEAL NO LLAMA"},
+    "portada": {
+      "texto": "EL MOMENTO IDEAL NO LLAMA"
+    },
     "caption": "Hay pendientes que no abandonamos: los dejamos en sala de espera.\nEl turno no llega solo. Se arma con el tiempo que hay, aunque sea poco.\n¿Qué estás esperando que te llamen a retomar?",
-    "hashtags": ["#fabbenok", "#primerapersona", "#procrastinacion", "#findeaño", "#constancia", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#procrastinacion",
+      "#findeaño",
+      "#constancia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-29_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 85,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-30_REEL_01",
@@ -99,16 +244,66 @@
     "duracion_s": 22,
     "voz_en_off": "Estuve a punto de hacer el balance del año como si fuera un juicio. Acusado, pruebas, sentencia. Después me di cuenta de que yo también estuve ahí. Vi el cansancio, vi el miedo, vi las veces que me levanté igual. Un testigo no condena. Cuenta lo que pasó.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_avenida_2", "texto_pantalla": "Iba a hacer mi balance como un juicio.", "vo": "Estuve a punto de hacer el balance del año como si fuera un juicio."},
-      {"tiempo": "4–8 s", "motion": "lista", "texto_pantalla": "El formato de siempre", "lineas": ["Acusado", "Pruebas", "Sentencia"], "vo": "Acusado, pruebas, sentencia."},
-      {"tiempo": "8–13 s", "motion": "maquina", "texto_pantalla": "Pero yo también estuve ahí. Vi el cansancio. Vi el miedo. Vi que me levanté igual.", "vo": "Después me di cuenta de que yo también estuve ahí. Vi el cansancio, vi el miedo, vi las veces que me levanté igual."},
-      {"tiempo": "13–18 s", "motion": "subrayado", "texto_pantalla": "Un testigo no condena. Cuenta lo que pasó.", "destacado": "Cuenta lo que pasó.", "vo": "Un testigo no condena. Cuenta lo que pasó."},
-      {"tiempo": "18–22 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_avenida_2",
+        "texto_pantalla": "Iba a hacer mi balance como un juicio.",
+        "vo": "Estuve a punto de hacer el balance del año como si fuera un juicio."
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "lista",
+        "texto_pantalla": "El formato de siempre",
+        "lineas": [
+          "Acusado",
+          "Pruebas",
+          "Sentencia"
+        ],
+        "vo": "Acusado, pruebas, sentencia."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pero yo también estuve ahí. Vi el cansancio. Vi el miedo. Vi que me levanté igual.",
+        "vo": "Después me di cuenta de que yo también estuve ahí. Vi el cansancio, vi el miedo, vi las veces que me levanté igual."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Un testigo no condena. Cuenta lo que pasó.",
+        "destacado": "Cuenta lo que pasó.",
+        "vo": "Un testigo no condena. Cuenta lo que pasó."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Cuerdas graves en ostinato, tensión de sala de audiencias que se afloja en el subrayado; final abierto.",
-    "portada": {"texto": "NO SOY MI JUEZ"},
+    "portada": {
+      "texto": "NO SOY MI JUEZ"
+    },
     "caption": "Es muy fácil ser fiscal de uno mismo en diciembre.\nYo probé otra silla: la del testigo. Mira lo mismo, pero cuenta lo que pasó sin agregar sentencia.\n¿Qué viste de vos este año que nadie más vio?",
-    "hashtags": ["#fabbenok", "#primerapersona", "#balance", "#saludmental", "#findeaño", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#balance",
+      "#saludmental",
+      "#findeaño",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-30_REEL_01_MUSICA.mp3",
+      "estilo": "Suspenso irónico",
+      "bpm": 101,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-30_REEL_02",
@@ -126,16 +321,64 @@
     "duracion_s": 18,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "golpe", "texto_pantalla": "VEREDICTO DEL AÑO:", "destacado": "VEREDICTO", "vo": null},
-      {"tiempo": "3–7 s", "motion": "tachado", "texto_pantalla": "Culpable.", "tachado": "Culpable", "correccion": "Presente", "vo": null},
-      {"tiempo": "7–12 s", "motion": "golpe", "texto_pantalla": "ESTUVISTE. AGUANTASTE. APRENDISTE.", "destacado": "APRENDISTE.", "vo": null},
-      {"tiempo": "12–15 s", "motion": "subrayado", "texto_pantalla": "Caso cerrado. Sin condena.", "destacado": "Sin condena.", "vo": null},
-      {"tiempo": "15–18 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "VEREDICTO DEL AÑO:",
+        "destacado": "VEREDICTO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Culpable.",
+        "tachado": "Culpable",
+        "correccion": "Presente",
+        "vo": null
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESTUVISTE. AGUANTASTE. APRENDISTE.",
+        "destacado": "APRENDISTE.",
+        "vo": null
+      },
+      {
+        "tiempo": "12–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Caso cerrado. Sin condena.",
+        "destacado": "Sin condena.",
+        "vo": null
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Golpes secos de percusión, como un martillo de juez, en cada palabra; silencio total en la corrección y un acorde corto al cierre que empalma con el inicio.",
-    "portada": {"texto": "VEREDICTO DEL AÑO"},
+    "portada": {
+      "texto": "VEREDICTO DEL AÑO"
+    },
     "caption": "Si tu año tuviera que ir a juicio, la palabra justa no sería «culpable».\nSería «presente»: estuviste en cada día, incluso en los que no querías.\nMandáselo a quien ya se dictó sentencia.",
-    "hashtags": ["#fabbenok", "#reels", "#tipografia", "#balance", "#findeaño", "#saludmental"]
+    "hashtags": [
+      "#fabbenok",
+      "#reels",
+      "#tipografia",
+      "#balance",
+      "#findeaño",
+      "#saludmental"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-30_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 98,
+      "tonalidad": "Mi mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-30_REEL_03",
@@ -154,16 +397,66 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_camara", "texto_pantalla": "El que saca la foto no sale en la foto.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Este año estuviste detrás de muchas cosas que salieron bien.", "vo": null},
-      {"tiempo": "9–14 s", "motion": "lista", "texto_pantalla": "Fuera de cuadro", "lineas": ["La cena que organizaste", "El mensaje que mandaste a tiempo", "El trabajo que nadie firmó"], "vo": null},
-      {"tiempo": "14–18 s", "motion": "golpe", "texto_pantalla": "TAMBIÉN CUENTAN.", "destacado": "CUENTAN.", "vo": null},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_camara",
+        "texto_pantalla": "El que saca la foto no sale en la foto.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Este año estuviste detrás de muchas cosas que salieron bien.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Fuera de cuadro",
+        "lineas": [
+          "La cena que organizaste",
+          "El mensaje que mandaste a tiempo",
+          "El trabajo que nadie firmó"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "TAMBIÉN CUENTAN.",
+        "destacado": "CUENTAN.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Beat lo-fi con sonido de obturador como marca de tiempo; textura de papel y cinta.",
-    "portada": {"texto": "NO SALÍS EN LA FOTO"},
+    "portada": {
+      "texto": "NO SALÍS EN LA FOTO"
+    },
     "caption": "Cuando repasamos el año, miramos las fotos. Pero las mejores cosas que hiciste quizás pasaron del otro lado de la cámara.\nOrganizar, sostener, avisar a tiempo: eso no se ve, pero cuenta.\n¿Qué hiciste este año que no salió en ninguna foto?",
-    "hashtags": ["#fabbenok", "#collage", "#balance", "#findeaño", "#gratitud", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#balance",
+      "#findeaño",
+      "#gratitud",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-30_REEL_03_MUSICA.mp3",
+      "estilo": "Lo-fi",
+      "bpm": 79,
+      "tonalidad": "Fa mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-31_REEL_01",
@@ -182,16 +475,63 @@
     "duracion_s": 20,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_avenida", "texto_pantalla": "Últimas horas del año. Nadie está tomando lista.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "No tenés que cerrar todo hoy. No tenés que llegar con el balance hecho.", "vo": null},
-      {"tiempo": "9–14 s", "motion": "tachado", "texto_pantalla": "El año fue un fracaso.", "tachado": "un fracaso", "correccion": "un año", "vo": null},
-      {"tiempo": "14–17 s", "motion": "golpe", "texto_pantalla": "Y LLEGASTE.", "destacado": "LLEGASTE.", "vo": null},
-      {"tiempo": "17–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_avenida",
+        "texto_pantalla": "Últimas horas del año. Nadie está tomando lista.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "No tenés que cerrar todo hoy. No tenés que llegar con el balance hecho.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "El año fue un fracaso.",
+        "tachado": "un fracaso",
+        "correccion": "un año",
+        "vo": null
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y LLEGASTE.",
+        "destacado": "LLEGASTE.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Ambient con ruido de fotocopiadora y de calle lejana; un pulso que se suspende en «Y LLEGASTE».",
-    "portada": {"texto": "EL AÑO FUE UN AÑO"},
+    "portada": {
+      "texto": "EL AÑO FUE UN AÑO"
+    },
     "caption": "Esta noche no hay examen, ni nota, ni recuperatorio.\nEl año fue eso: un año. Con días buenos, días malos y muchos del medio.\nLlegaste. ¿Con quién vas a esperar las doce?",
-    "hashtags": ["#fabbenok", "#31dediciembre", "#findeaño", "#añonuevo", "#fotocopia", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#31dediciembre",
+      "#findeaño",
+      "#añonuevo",
+      "#fotocopia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-31_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 83,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-31_REEL_02",
@@ -210,16 +550,66 @@
     "duracion_s": 24,
     "voz_en_off": "Nadie juzga una película por una sola toma. Antes de editar, se mira el material completo: las tomas falladas, las buenas y las que salieron sin querer. Hoy no edites tu año. Miralo en bruto.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_camara", "texto_pantalla": "Antes de editar el año, miralo en bruto.", "vo": "Nadie juzga una película por una sola toma."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Nadie juzga una película por una sola toma.", "vo": "Antes de editar, se mira el material completo:"},
-      {"tiempo": "9–15 s", "motion": "lista", "texto_pantalla": "El material completo", "lineas": ["Tomas falladas", "Tomas buenas", "Tomas que salieron sin querer"], "vo": "las tomas falladas, las buenas y las que salieron sin querer."},
-      {"tiempo": "15–20 s", "motion": "subrayado", "texto_pantalla": "Hoy no edites. Mirá.", "destacado": "Mirá.", "vo": "Hoy no edites tu año. Miralo en bruto."},
-      {"tiempo": "20–24 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_camara",
+        "texto_pantalla": "Antes de editar el año, miralo en bruto.",
+        "vo": "Nadie juzga una película por una sola toma."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Nadie juzga una película por una sola toma.",
+        "vo": "Antes de editar, se mira el material completo:"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "El material completo",
+        "lineas": [
+          "Tomas falladas",
+          "Tomas buenas",
+          "Tomas que salieron sin querer"
+        ],
+        "vo": "las tomas falladas, las buenas y las que salieron sin querer."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hoy no edites. Mirá.",
+        "destacado": "Mirá.",
+        "vo": "Hoy no edites tu año. Miralo en bruto."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Cinematográfica mínima: piano con proyector de cine de fondo y claqueta en el corte de cada escena.",
-    "portada": {"texto": "NO EDITES TU AÑO HOY"},
+    "portada": {
+      "texto": "NO EDITES TU AÑO HOY"
+    },
     "caption": "El 31 nos agarra con la tijera en la mano, recortando lo que salió mal.\nEn cualquier rodaje se mira todo el material antes de cortar.\nHoy, solo mirá. ¿Qué toma de tu año salió sin querer y terminó siendo la mejor?",
-    "hashtags": ["#fabbenok", "#31dediciembre", "#cine", "#produccion", "#findeaño", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#31dediciembre",
+      "#cine",
+      "#produccion",
+      "#findeaño",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-31_REEL_02_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 82,
+      "tonalidad": "La mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2026-12-31_REEL_03",
@@ -237,16 +627,64 @@
     "duracion_s": 19,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "maquina", "texto_pantalla": "Querido año:", "vo": null},
-      {"tiempo": "3–8 s", "motion": "tachado", "texto_pantalla": "No te voy a extrañar.", "tachado": "No te voy a extrañar", "correccion": "Te voy a recordar entero", "vo": null},
-      {"tiempo": "8–13 s", "motion": "tachado", "texto_pantalla": "Gracias por nada.", "tachado": "por nada", "correccion": "por lo que costó", "vo": null},
-      {"tiempo": "13–16 s", "motion": "golpe", "texto_pantalla": "FIRMADO: YO. UN POCO MÁS JUSTO.", "destacado": "MÁS JUSTO.", "vo": null},
-      {"tiempo": "16–19 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Querido año:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "No te voy a extrañar.",
+        "tachado": "No te voy a extrañar",
+        "correccion": "Te voy a recordar entero",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Gracias por nada.",
+        "tachado": "por nada",
+        "correccion": "por lo que costó",
+        "vo": null
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "FIRMADO: YO. UN POCO MÁS JUSTO.",
+        "destacado": "MÁS JUSTO.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Solo sonido: teclas de máquina, el roce de la birome y un acorde de piano al final.",
-    "portada": {"texto": "QUERIDO AÑO:"},
+    "portada": {
+      "texto": "QUERIDO AÑO:"
+    },
     "caption": "La primera carta al año siempre sale enojada.\nLa segunda, con la birome en la mano, sale más justa.\nEscribile la tuya antes de las doce. ¿Qué línea corregirías?",
-    "hashtags": ["#fabbenok", "#procesovisible", "#31dediciembre", "#escritura", "#findeaño", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#31dediciembre",
+      "#escritura",
+      "#findeaño",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2026-12-31_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 70,
+      "tonalidad": "La mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-01_REEL_01",
@@ -265,16 +703,66 @@
     "duracion_s": 22,
     "voz_en_off": "Hoy no empiezo con una lista de metas. Empiezo agachándome a mirar dónde estoy parado. Qué me sostiene, qué me achica, qué puedo mover hoy. El año nuevo no cambia el piso. Eso lo hago yo.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_cuclillas", "texto_pantalla": "Hoy no empiezo con metas.", "vo": "Hoy no empiezo con una lista de metas."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Empiezo mirando dónde estoy parado.", "vo": "Empiezo agachándome a mirar dónde estoy parado."},
-      {"tiempo": "9–14 s", "motion": "lista", "texto_pantalla": "Inventario del piso", "lineas": ["Qué me sostiene", "Qué me achica", "Qué puedo mover hoy"], "vo": "Qué me sostiene, qué me achica, qué puedo mover hoy."},
-      {"tiempo": "14–19 s", "motion": "subrayado", "texto_pantalla": "El año nuevo no cambia el piso. Eso lo hago yo.", "destacado": "Eso lo hago yo.", "vo": "El año nuevo no cambia el piso. Eso lo hago yo."},
-      {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_cuclillas",
+        "texto_pantalla": "Hoy no empiezo con metas.",
+        "vo": "Hoy no empiezo con una lista de metas."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Empiezo mirando dónde estoy parado.",
+        "vo": "Empiezo agachándome a mirar dónde estoy parado."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Inventario del piso",
+        "lineas": [
+          "Qué me sostiene",
+          "Qué me achica",
+          "Qué puedo mover hoy"
+        ],
+        "vo": "Qué me sostiene, qué me achica, qué puedo mover hoy."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "El año nuevo no cambia el piso. Eso lo hago yo.",
+        "destacado": "Eso lo hago yo.",
+        "vo": "El año nuevo no cambia el piso. Eso lo hago yo."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Guitarra eléctrica limpia con delay, clima de calle a la tarde; un bombo suave desde la lista.",
-    "portada": {"texto": "PRIMERO, MIRAR EL PISO"},
+    "portada": {
+      "texto": "PRIMERO, MIRAR EL PISO"
+    },
     "caption": "Todo el mundo mira lejos el 1 de enero.\nYo prefiero agacharme y revisar dónde estoy parado: lo que sostiene, lo que achica, lo que puedo mover hoy.\n¿Qué hay en tu piso que el año nuevo no va a cambiar solo?",
-    "hashtags": ["#fabbenok", "#añonuevo", "#entorno", "#primerapersona", "#construir", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#añonuevo",
+      "#entorno",
+      "#primerapersona",
+      "#construir",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-01_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-01_REEL_02",
@@ -293,16 +781,62 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_estacion_anteojos", "texto_pantalla": "Mirá quién pasa cerca tuyo todos los días.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Las voces que escuchás a la mañana terminan opinando en tus decisiones.", "vo": null},
-      {"tiempo": "9–14 s", "motion": "subrayado", "texto_pantalla": "No elegiste el año. Podés elegir el ruido.", "destacado": "elegir el ruido", "vo": null},
-      {"tiempo": "14–18 s", "motion": "golpe", "texto_pantalla": "1 DE ENERO. EMPEZÁ POR AHÍ.", "destacado": "POR AHÍ.", "vo": null},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_estacion_anteojos",
+        "texto_pantalla": "Mirá quién pasa cerca tuyo todos los días.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Las voces que escuchás a la mañana terminan opinando en tus decisiones.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No elegiste el año. Podés elegir el ruido.",
+        "destacado": "elegir el ruido",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "1 DE ENERO. EMPEZÁ POR AHÍ.",
+        "destacado": "POR AHÍ.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Ambiente de estación filtrado que se va apagando hasta quedar en un solo tono limpio en el subrayado.",
-    "portada": {"texto": "ELEGÍ TU RUIDO"},
+    "portada": {
+      "texto": "ELEGÍ TU RUIDO"
+    },
     "caption": "Un año nuevo con las mismas voces de fondo suena bastante parecido al anterior.\nNo podés elegir todo lo que te rodea, pero sí a quién le das volumen.\n¿A qué voz le vas a bajar el volumen este año?",
-    "hashtags": ["#fabbenok", "#añonuevo", "#entorno", "#pensardiferente", "#cinematico", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#añonuevo",
+      "#entorno",
+      "#pensardiferente",
+      "#cinematico",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-01_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 88,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-01_REEL_03",
@@ -321,16 +855,63 @@
     "duracion_s": 22,
     "voz_en_off": "Durante mucho tiempo pensé que el muro era el límite. Hasta que me senté arriba. No todos los muros se derriban. Algunos sirven para ver más lejos.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "Pensé que el muro era el límite.", "vo": "Durante mucho tiempo pensé que el muro era el límite."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Hasta que me senté arriba.", "vo": "Hasta que me senté arriba."},
-      {"tiempo": "9–15 s", "motion": "tachado", "texto_pantalla": "El muro me frena.", "tachado": "me frena", "correccion": "me deja ver más lejos", "vo": "No todos los muros se derriban."},
-      {"tiempo": "15–19 s", "motion": "golpe", "texto_pantalla": "ALGUNOS MUROS SE USAN DE MIRADOR.", "destacado": "MIRADOR.", "vo": "Algunos sirven para ver más lejos."},
-      {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "Pensé que el muro era el límite.",
+        "vo": "Durante mucho tiempo pensé que el muro era el límite."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hasta que me senté arriba.",
+        "vo": "Hasta que me senté arriba."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "El muro me frena.",
+        "tachado": "me frena",
+        "correccion": "me deja ver más lejos",
+        "vo": "No todos los muros se derriban."
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "ALGUNOS MUROS SE USAN DE MIRADOR.",
+        "destacado": "MIRADOR.",
+        "vo": "Algunos sirven para ver más lejos."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Cuerdas que suben de a poco, viento suave de fondo; se abre el registro en la corrección.",
-    "portada": {"texto": "EL MURO COMO MIRADOR"},
+    "portada": {
+      "texto": "EL MURO COMO MIRADOR"
+    },
     "caption": "Hay límites que hay que tirar abajo y otros que conviene escalar.\nA veces lo que te encierra es lo mismo que, desde arriba, te muestra lo que hay del otro lado.\n¿Qué muro de tu entorno podrías usar de mirador este año?",
-    "hashtags": ["#fabbenok", "#añonuevo", "#entorno", "#primerapersona", "#mentalidad", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#añonuevo",
+      "#entorno",
+      "#primerapersona",
+      "#mentalidad",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-01_REEL_03_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 72,
+      "tonalidad": "Fa mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-02_REEL_01",
@@ -349,16 +930,63 @@
     "duracion_s": 24,
     "voz_en_off": "Empiezo el año con más preguntas que respuestas. Y ya no me asusta. La fe no elimina las preguntas. Te da motivos para seguir caminando mientras buscás respuestas.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Empiezo el año con más preguntas que respuestas.", "vo": "Empiezo el año con más preguntas que respuestas. Y ya no me asusta."},
-      {"tiempo": "4–9 s", "motion": "subrayado", "texto_pantalla": "La fe no elimina las preguntas.", "destacado": "las preguntas", "vo": "La fe no elimina las preguntas."},
-      {"tiempo": "9–15 s", "motion": "golpe", "texto_pantalla": "Te da motivos para seguir caminando", "destacado": "motivos", "vo": "Te da motivos para seguir caminando"},
-      {"tiempo": "15–20 s", "motion": "subrayado", "texto_pantalla": "mientras buscás respuestas.", "destacado": "buscás", "vo": "mientras buscás respuestas."},
-      {"tiempo": "20–24 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_pared_calle_2",
+        "texto_pantalla": "Empiezo el año con más preguntas que respuestas.",
+        "vo": "Empiezo el año con más preguntas que respuestas. Y ya no me asusta."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La fe no elimina las preguntas.",
+        "destacado": "las preguntas",
+        "vo": "La fe no elimina las preguntas."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "golpe",
+        "texto_pantalla": "Te da motivos para seguir caminando",
+        "destacado": "motivos",
+        "vo": "Te da motivos para seguir caminando"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "mientras buscás respuestas.",
+        "destacado": "buscás",
+        "vo": "mientras buscás respuestas."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Piano cálido con pulso de pasos suaves, clima de sábado a la tarde; crece levemente en «seguir caminando».",
-    "portada": {"texto": "MÁS PREGUNTAS QUE RESPUESTAS"},
+    "portada": {
+      "texto": "MÁS PREGUNTAS QUE RESPUESTAS"
+    },
     "caption": "Arranqué 2027 sin tener todo resuelto, y lo digo sin culpa.\nNo creo porque tenga las respuestas. Creo porque me dan ganas de seguir buscándolas.\n¿Con qué pregunta empezás vos el año?",
-    "hashtags": ["#fabbenok", "#fe", "#fecristiana", "#preguntas", "#añonuevo", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#fecristiana",
+      "#preguntas",
+      "#añonuevo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-02_REEL_01_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 87,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-02_REEL_02",
@@ -376,16 +1004,68 @@
     "duracion_s": 19,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "golpe", "texto_pantalla": "TENGO DUDAS.", "destacado": "DUDAS.", "vo": null},
-      {"tiempo": "3–8 s", "motion": "lista", "texto_pantalla": "Lo que me llevo a enero", "lineas": ["¿Va a salir?", "¿Alcanza?", "¿Estoy donde tengo que estar?"], "vo": null},
-      {"tiempo": "8–13 s", "motion": "tachado", "texto_pantalla": "Cuando tenga certezas, arranco.", "tachado": "Cuando tenga certezas", "correccion": "Con dudas y todo", "vo": null},
-      {"tiempo": "13–16 s", "motion": "golpe", "texto_pantalla": "ARRANCO.", "destacado": "ARRANCO.", "vo": null},
-      {"tiempo": "16–19 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TENGO DUDAS.",
+        "destacado": "DUDAS.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que me llevo a enero",
+        "lineas": [
+          "¿Va a salir?",
+          "¿Alcanza?",
+          "¿Estoy donde tengo que estar?"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Cuando tenga certezas, arranco.",
+        "tachado": "Cuando tenga certezas",
+        "correccion": "Con dudas y todo",
+        "vo": null
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "ARRANCO.",
+        "destacado": "ARRANCO.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Electrónica mínima, bombo marcado que se acelera hacia «ARRANCO» y corta seco para el loop.",
-    "portada": {"texto": "CON DUDAS Y TODO"},
+    "portada": {
+      "texto": "CON DUDAS Y TODO"
+    },
     "caption": "Si esperás certezas para empezar, el año se te va en la sala de espera.\nLas dudas pueden venir con vos. No manejan.\n¿Cuál es la duda que más te frena este enero?",
-    "hashtags": ["#fabbenok", "#fe", "#reels", "#tipografia", "#añonuevo", "#constancia"]
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#reels",
+      "#tipografia",
+      "#añonuevo",
+      "#constancia"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-02_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-02_REEL_03",
@@ -404,16 +1084,62 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "Hay días en que todo parece cerrado.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Pero una reja también tiene espacios.", "vo": null},
-      {"tiempo": "9–14 s", "motion": "subrayado", "texto_pantalla": "La fe no siempre abre la puerta. A veces te deja ver entre las tablas.", "destacado": "ver entre las tablas", "vo": null},
-      {"tiempo": "14–18 s", "motion": "golpe", "texto_pantalla": "Y CON ESO ALCANZA PARA HOY.", "destacado": "PARA HOY.", "vo": null},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_reja",
+        "texto_pantalla": "Hay días en que todo parece cerrado.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pero una reja también tiene espacios.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La fe no siempre abre la puerta. A veces te deja ver entre las tablas.",
+        "destacado": "ver entre las tablas",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y CON ESO ALCANZA PARA HOY.",
+        "destacado": "PARA HOY.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Pad cálido con una nota aguda repetida, como luz que se filtra; clima de sábado a la noche.",
-    "portada": {"texto": "ENTRE LAS TABLAS"},
+    "portada": {
+      "texto": "ENTRE LAS TABLAS"
+    },
     "caption": "No siempre se abre la puerta que pedimos.\nPero casi siempre queda una rendija para ver que del otro lado hay algo.\nMandáselo a quien empieza el año frente a una reja.",
-    "hashtags": ["#fabbenok", "#fe", "#fecristiana", "#esperanza", "#cinematico", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#fecristiana",
+      "#esperanza",
+      "#cinematico",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-02_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 87,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-03_REEL_01",
@@ -432,16 +1158,66 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "Si recorto mi año, no queda una foto linda.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "lista", "texto_pantalla": "Quedan recortes", "lineas": ["Un lunes difícil", "Una llamada a tiempo", "Una idea que sobrevivió"], "vo": null},
-      {"tiempo": "9–14 s", "motion": "maquina", "texto_pantalla": "Pegados con cinta, torcidos y sin orden.", "vo": null},
-      {"tiempo": "14–18 s", "motion": "subrayado", "texto_pantalla": "Y así también se agradece.", "destacado": "también se agradece", "vo": null},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "Si recorto mi año, no queda una foto linda.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Quedan recortes",
+        "lineas": [
+          "Un lunes difícil",
+          "Una llamada a tiempo",
+          "Una idea que sobrevivió"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pegados con cinta, torcidos y sin orden.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Y así también se agradece.",
+        "destacado": "también se agradece",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Folk suave con guitarra acústica y sonido de cinta que se despega en cada recorte.",
-    "portada": {"texto": "MI AÑO EN RECORTES"},
+    "portada": {
+      "texto": "MI AÑO EN RECORTES"
+    },
     "caption": "No hace falta una foto perfecta para dar las gracias.\nAlcanza con juntar los pedazos que quedaron, aunque estén torcidos.\n¿Cuál sería el primer recorte de tu collage del año?",
-    "hashtags": ["#fabbenok", "#collage", "#gratitud", "#domingo", "#añonuevo", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#gratitud",
+      "#domingo",
+      "#añonuevo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-03_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 92,
+      "tonalidad": "La mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-03_REEL_02",
@@ -459,16 +1235,65 @@
     "duracion_s": 20,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "maquina", "texto_pantalla": "Lista de agradecimientos:", "vo": null},
-      {"tiempo": "3–8 s", "motion": "tachado", "texto_pantalla": "Gracias por los días buenos.", "tachado": "los días buenos", "correccion": "la gente de los días malos", "vo": null},
-      {"tiempo": "8–13 s", "motion": "tachado", "texto_pantalla": "Gracias por los logros.", "tachado": "los logros", "correccion": "las ganas de volver a intentar", "vo": null},
-      {"tiempo": "13–17 s", "motion": "tachado", "texto_pantalla": "Gracias por todo.", "tachado": "todo", "correccion": "lo que me alcanzó", "vo": null},
-      {"tiempo": "17–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lista de agradecimientos:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Gracias por los días buenos.",
+        "tachado": "los días buenos",
+        "correccion": "la gente de los días malos",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Gracias por los logros.",
+        "tachado": "los logros",
+        "correccion": "las ganas de volver a intentar",
+        "vo": null
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "tachado",
+        "texto_pantalla": "Gracias por todo.",
+        "tachado": "todo",
+        "correccion": "lo que me alcanzó",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Piano solo, notas sueltas; el sonido del marcador sobre papel en cada corrección.",
-    "portada": {"texto": "GRACIAS, VERSIÓN HONESTA"},
+    "portada": {
+      "texto": "GRACIAS, VERSIÓN HONESTA"
+    },
     "caption": "La lista de gratitud que sale primero suele ser de tarjeta.\nLa que sale después de corregir es más chica y más tuya.\n¿Qué línea de tu lista cambiarías?",
-    "hashtags": ["#fabbenok", "#gratitud", "#procesovisible", "#escritura", "#domingo", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#gratitud",
+      "#procesovisible",
+      "#escritura",
+      "#domingo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-03_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 69,
+      "tonalidad": "Fa mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-03_REEL_03",
@@ -487,16 +1312,62 @@
     "duracion_s": 20,
     "voz_en_off": "A veces necesito verme chico para agradecer bien. Debajo de algo más grande, el año deja de ser solo mío: ni todo mérito ni toda culpa. Hubo cuidado que no vi. Hubo gracia que no pedí.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "fabricio_palmera", "texto_pantalla": "A veces necesito verme chico.", "vo": "A veces necesito verme chico para agradecer bien."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Debajo de algo más grande, el año deja de ser solo mío.", "vo": "Debajo de algo más grande, el año deja de ser solo mío: ni todo mérito ni toda culpa."},
-      {"tiempo": "9–14 s", "motion": "subrayado", "texto_pantalla": "Hubo cuidado que no vi. Hubo gracia que no pedí.", "destacado": "gracia que no pedí", "vo": "Hubo cuidado que no vi. Hubo gracia que no pedí."},
-      {"tiempo": "14–17 s", "motion": "golpe", "texto_pantalla": "GRACIAS.", "destacado": "GRACIAS.", "vo": null},
-      {"tiempo": "17–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "fabricio_palmera",
+        "texto_pantalla": "A veces necesito verme chico.",
+        "vo": "A veces necesito verme chico para agradecer bien."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Debajo de algo más grande, el año deja de ser solo mío.",
+        "vo": "Debajo de algo más grande, el año deja de ser solo mío: ni todo mérito ni toda culpa."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hubo cuidado que no vi. Hubo gracia que no pedí.",
+        "destacado": "gracia que no pedí",
+        "vo": "Hubo cuidado que no vi. Hubo gracia que no pedí."
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "GRACIAS.",
+        "destacado": "GRACIAS.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Órgano suave y cuerdas lejanas, clima de domingo nublado; silencio antes de «GRACIAS».",
-    "portada": {"texto": "GRACIA QUE NO PEDÍ"},
+    "portada": {
+      "texto": "GRACIA QUE NO PEDÍ"
+    },
     "caption": "Cuando me miro de lejos, chiquito bajo algo enorme, el balance cambia.\nNo todo dependió de mí. Ni lo bueno ni lo malo.\n¿Qué cuidado recibiste este año sin darte cuenta?",
-    "hashtags": ["#fabbenok", "#fe", "#gratitud", "#fecristiana", "#domingo", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#gratitud",
+      "#fecristiana",
+      "#domingo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-03_REEL_03_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 65,
+      "tonalidad": "La mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-04_REEL_01",
@@ -515,16 +1386,62 @@
     "duracion_s": 20,
     "voz_en_off": "El primer lunes tiene algo raro. El año ya empezó, pero todavía nadie te exige nada. Yo aprovecho ese hueco. No para hacer todo. Para hacer una cosa bien, antes de que empiece el ruido.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_avenida_2", "texto_pantalla": "El primer lunes tiene un hueco.", "vo": "El primer lunes tiene algo raro."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "El año ya empezó, pero todavía nadie te exige nada.", "vo": "El año ya empezó, pero todavía nadie te exige nada. Yo aprovecho ese hueco."},
-      {"tiempo": "9–14 s", "motion": "subrayado", "texto_pantalla": "No lo uses para hacer todo. Usalo para hacer una cosa bien.", "destacado": "una cosa bien", "vo": "No para hacer todo. Para hacer una cosa bien,"},
-      {"tiempo": "14–17 s", "motion": "golpe", "texto_pantalla": "ANTES DEL RUIDO.", "destacado": "RUIDO.", "vo": "antes de que empiece el ruido."},
-      {"tiempo": "17–20 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_avenida_2",
+        "texto_pantalla": "El primer lunes tiene un hueco.",
+        "vo": "El primer lunes tiene algo raro."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "El año ya empezó, pero todavía nadie te exige nada.",
+        "vo": "El año ya empezó, pero todavía nadie te exige nada. Yo aprovecho ese hueco."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No lo uses para hacer todo. Usalo para hacer una cosa bien.",
+        "destacado": "una cosa bien",
+        "vo": "No para hacer todo. Para hacer una cosa bien,"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "ANTES DEL RUIDO.",
+        "destacado": "RUIDO.",
+        "vo": "antes de que empiece el ruido."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Base urbana tranquila, bajo cálido y hi-hat suave; ritmo de mañana que recién arranca.",
-    "portada": {"texto": "ANTES DEL RUIDO"},
+    "portada": {
+      "texto": "ANTES DEL RUIDO"
+    },
     "caption": "Hoy todavía hay silencio: los mails no explotaron y nadie te reclama nada.\nEse hueco dura poco. Usalo para una sola cosa que te importe.\n¿Qué vas a hacer bien hoy, antes del ruido?",
-    "hashtags": ["#fabbenok", "#lunes", "#primerapersona", "#trabajo", "#construir", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#lunes",
+      "#primerapersona",
+      "#trabajo",
+      "#construir",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-04_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 87,
+      "tonalidad": "Re mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-04_REEL_02",
@@ -543,16 +1460,62 @@
     "duracion_s": 21,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_avenida", "texto_pantalla": "Lunes 4 de enero. La avenida vuelve a llenarse.", "vo": null},
-      {"tiempo": "4–9 s", "motion": "contador", "numero": "1", "texto_pantalla": "de 52 lunes. No hace falta ganarlos todos.", "vo": null},
-      {"tiempo": "9–14 s", "motion": "maquina", "texto_pantalla": "Hace falta presentarse. Hoy y el que viene.", "vo": null},
-      {"tiempo": "14–18 s", "motion": "golpe", "texto_pantalla": "PRESENTARSE TAMBIÉN ES CONSTRUIR.", "destacado": "CONSTRUIR.", "vo": null},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_avenida",
+        "texto_pantalla": "Lunes 4 de enero. La avenida vuelve a llenarse.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "contador",
+        "numero": "1",
+        "texto_pantalla": "de 52 lunes. No hace falta ganarlos todos.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hace falta presentarse. Hoy y el que viene.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "PRESENTARSE TAMBIÉN ES CONSTRUIR.",
+        "destacado": "CONSTRUIR.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Pulso constante de bombo y bajo, como pasos en la vereda; sin cambios bruscos, pensado para loop.",
-    "portada": {"texto": "1 DE 52"},
+    "portada": {
+      "texto": "1 DE 52"
+    },
     "caption": "No hay que ganar el primer lunes. Hay que estar.\nEl año se construye con presencia, no con un arranque espectacular.\nMandáselo a quien hoy volvió sin ganas, pero volvió.",
-    "hashtags": ["#fabbenok", "#lunes", "#constancia", "#construir", "#trabajo", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#lunes",
+      "#constancia",
+      "#construir",
+      "#trabajo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-04_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 85,
+      "tonalidad": "Mi mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-01-04_REEL_03",
@@ -571,15 +1534,65 @@
     "duracion_s": 21,
     "voz_en_off": "Antes de grabar cualquier cosa, encuadro. Decido qué entra y qué queda afuera. Este año hago lo mismo. Elijo poco para mi cuadro. Lo demás puede esperar fuera de foco.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "foto", "foto": "book_camara", "texto_pantalla": "Antes de grabar, encuadro.", "vo": "Antes de grabar cualquier cosa, encuadro."},
-      {"tiempo": "4–9 s", "motion": "maquina", "texto_pantalla": "Decido qué entra y qué queda afuera.", "vo": "Decido qué entra y qué queda afuera."},
-      {"tiempo": "9–14 s", "motion": "lista", "texto_pantalla": "Lo que entra en mi cuadro", "lineas": ["Una idea", "La gente que responde", "Una hora por día"], "vo": "Este año hago lo mismo. Elijo poco para mi cuadro."},
-      {"tiempo": "14–18 s", "motion": "subrayado", "texto_pantalla": "Lo demás puede esperar fuera de foco.", "destacado": "fuera de foco", "vo": "Lo demás puede esperar fuera de foco."},
-      {"tiempo": "18–21 s", "motion": "firma", "texto_pantalla": "", "vo": null}
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "foto": "book_camara",
+        "texto_pantalla": "Antes de grabar, encuadro.",
+        "vo": "Antes de grabar cualquier cosa, encuadro."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Decido qué entra y qué queda afuera.",
+        "vo": "Decido qué entra y qué queda afuera."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que entra en mi cuadro",
+        "lineas": [
+          "Una idea",
+          "La gente que responde",
+          "Una hora por día"
+        ],
+        "vo": "Este año hago lo mismo. Elijo poco para mi cuadro."
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo demás puede esperar fuera de foco.",
+        "destacado": "fuera de foco",
+        "vo": "Lo demás puede esperar fuera de foco."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
     ],
     "musica": "Synth cálido con un clic de enfoque de lente en cada cambio de escena; clima de mañana de trabajo.",
-    "portada": {"texto": "¿QUÉ ENTRA EN TU CUADRO?"},
+    "portada": {
+      "texto": "¿QUÉ ENTRA EN TU CUADRO?"
+    },
     "caption": "Un buen plano no es el que muestra todo. Es el que elige.\nEl primer lunes es buen momento para decidir qué entra en tu cuadro este año.\n¿Qué tres cosas ponés vos en foco?",
-    "hashtags": ["#fabbenok", "#lunes", "#produccion", "#primerapersona", "#construir", "#reels"]
+    "hashtags": [
+      "#fabbenok",
+      "#lunes",
+      "#produccion",
+      "#primerapersona",
+      "#construir",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-01-04_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 80,
+      "tonalidad": "Re mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]

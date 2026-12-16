@@ -1,0 +1,1481 @@
+[
+  {
+    "id": "FABBENOK_2027-02-23_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No es esperar tu turno",
+    "concepto": "Palabras en condensada sobre negro que desarman la idea de escuchar como sala de espera: si ya tenés la respuesta lista, la charla terminó para vos.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESCUCHAR",
+        "vo": null
+      },
+      {
+        "tiempo": "3–5 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ES",
+        "vo": null
+      },
+      {
+        "tiempo": "5–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESPERAR",
+        "vo": null
+      },
+      {
+        "tiempo": "7–10 s",
+        "motion": "golpe",
+        "texto_pantalla": "TU TURNO.",
+        "vo": null,
+        "destacado": "TU TURNO."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Si ya tenés la respuesta lista, la charla terminó para vos.",
+        "vo": null,
+        "destacado": "la charla terminó para vos"
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "DEJÁ QUE TERMINE.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo sintético, 96 bpm; un tiempo de silencio antes de la frase subrayada y corte limpio que vuelve al primer golpe para el loop.",
+    "portada": {
+      "texto": "No es esperar tu turno"
+    },
+    "caption": "Asentir mientras pensás qué vas a decir no es escuchar: es hacer fila.\nLa charla cambia cuando dejás que el otro llegue al final.\nMandáselo a quien siempre te deja terminar.",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#conversaciones",
+      "#tipografia",
+      "#vinculos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-23_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_camara",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Primero mirás, después encuadrás",
+    "concepto": "Fabricio camina por la vereda con la cámara en la mano y todavía no dispara: escuchar a alguien se parece a mirar antes de sacar la foto.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Martes. Vereda. La cámara todavía apagada.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Antes de sacar una foto, mirás un rato largo.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Con la gente es igual: primero escuchás, después encuadrás.",
+        "vo": null,
+        "foto": "book_camara",
+        "destacado": "primero escuchás"
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "El que dispara apurado saca la foto que ya tenía en la cabeza.",
+        "vo": null,
+        "destacado": "la foto que ya tenía en la cabeza"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con delay y rumor de calle suave, 80 bpm; clima de atardecer en la vereda.",
+    "portada": {
+      "texto": "Primero escuchás"
+    },
+    "caption": "Cuando escuchás apurado, encuadrás a la persona en la idea que ya tenías.\nMirar un rato más es dejar que aparezca lo que no esperabas.\n¿A quién estás fotografiando con una idea vieja?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#cine",
+      "#fotografia",
+      "#vinculos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-23_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_cuclillas",
+    "eje": "Escuchar para conocer, no para contestar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A la altura del otro",
+    "concepto": "Fabricio en cuclillas en la calle, mirando a cámara: escuchar también es una postura, la de bajar a la altura de quien habla.",
+    "duracion_s": 24,
+    "voz_en_off": "Escuchar también es una postura. Bajar a la altura del otro, aunque te quede incómodo un rato. Desde arriba se oye. Desde abajo se entiende.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Escuchar también es una postura.",
+        "vo": "Escuchar también es una postura.",
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Bajar a la altura del otro.",
+        "vo": "Bajar a la altura del otro,"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Aunque te quede incómodo un rato.",
+        "vo": "aunque te quede incómodo un rato.",
+        "destacado": "incómodo"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "DESDE ARRIBA SE OYE. DESDE ABAJO SE ENTIENDE.",
+        "vo": "Desde arriba se oye. Desde abajo se entiende.",
+        "destacado": "SE ENTIENDE"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano en mayor con pulso lento, 84 bpm, y un contrabajo que entra en la última frase; clima cercano, de vereda.",
+    "portada": {
+      "texto": "Desde abajo se entiende"
+    },
+    "caption": "Hay charlas que se tienen parado, con los brazos cruzados.\nY hay otras en las que te agachás, en serio, para ver lo que ve el otro.\n¿Con quién te toca bajar a su altura esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#empatia",
+      "#primerapersona",
+      "#vinculos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que decimos por no callar",
+    "concepto": "A máquina aparecen las frases de relleno que usamos para tapar un silencio, y cada una se tacha y se corrige por algo que sí acompaña.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Para no quedarnos callados, decimos:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Qué calor, ¿no?",
+        "vo": null,
+        "tachado": "Qué calor, ¿no?",
+        "correccion": "¿Cómo estás de verdad?"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Ya va a pasar.",
+        "vo": null,
+        "tachado": "Ya va a pasar.",
+        "correccion": "Contame más."
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Bueno, nada, eso.",
+        "vo": null,
+        "tachado": "Bueno, nada, eso.",
+        "correccion": "Me quedo acá."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No todo silencio hay que llenarlo. Algunos hay que acompañarlos.",
+        "vo": null,
+        "destacado": "acompañarlos"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome sobre un pad de órgano suave, 70 bpm; cada tachadura es un golpe seco y el final vuelve al tecleo para el loop.",
+    "portada": {
+      "texto": "Lo que decimos por no callar"
+    },
+    "caption": "El silencio incomoda, entonces lo tapamos con el clima o con un «ya va a pasar».\nA veces lo que el otro necesita es que te quedes, sin frase.\nMandáselo a quien sabe acompañar callado.",
+    "hashtags": [
+      "#fabbenok",
+      "#silencio",
+      "#acompañar",
+      "#procesovisible",
+      "#vinculos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_parada_colectivo",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dejá pasar un colectivo",
+    "concepto": "Fabricio habla por teléfono en la parada: del otro lado alguien cuenta algo difícil, y escuchar de verdad es dejar pasar un colectivo.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Miércoles, 19:10. Una llamada en la parada.",
+        "vo": null,
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Del otro lado, alguien te cuenta algo difícil.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Mientras tanto, vos:",
+        "vo": null,
+        "lineas": [
+          "Mirás si viene el colectivo",
+          "Leés un cartel",
+          "Pensás en la cena"
+        ]
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "foto",
+        "texto_pantalla": "Dejá pasar un colectivo. Esa llamada es más importante.",
+        "vo": null,
+        "foto": "book_parada_colectivo",
+        "destacado": "Esa llamada es más importante."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica suave sobre rumor de avenida a la tarde, 76 bpm; el ruido baja hasta casi desaparecer en la última frase.",
+    "portada": {
+      "texto": "Dejá pasar un colectivo"
+    },
+    "caption": "Del otro lado del teléfono se nota cuando estás haciendo otra cosa.\nHay llamadas que merecen toda la atención, aunque llegues diez minutos tarde.\n¿Quién te llamó esta semana y merecía más silencio de tu lado?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#cine",
+      "#colectivo",
+      "#atencion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-24_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_pared_calle",
+    "eje": "El silencio también contesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que solo se escucha callado",
+    "concepto": "Fotocopia de Fabricio apoyado en la columna; a máquina se apila la lista de cosas que solo se oyen cuando dejás de hablar.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Cosas que solo se escuchan cuando dejás de hablar:",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–12 s",
+        "motion": "lista",
+        "texto_pantalla": "La lista:",
+        "vo": null,
+        "lineas": [
+          "El tono de una respuesta corta",
+          "La pausa antes de un «sí»",
+          "Lo que alguien repite tres veces",
+          "Tu propia respiración"
+        ]
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ninguna entra si vos estás hablando.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "foto",
+        "texto_pantalla": "Callate un rato. No por educación: por curiosidad.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "por curiosidad"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Loop de máquina de escribir sobre un bajo cálido y lento, 74 bpm; clima de calle a la siesta, casi sin gente.",
+    "portada": {
+      "texto": "Lo que se escucha callado"
+    },
+    "caption": "Callarse no es perder el turno: es ganar información.\nLo más importante de una charla casi nunca está en la frase más larga.\n¿Cuál de estas cuatro se te escapa más?",
+    "hashtags": [
+      "#fabbenok",
+      "#escuchar",
+      "#silencio",
+      "#fotocopia",
+      "#curiosidad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Duele y tiene razón",
+    "concepto": "Condensada sobre negro que separa dos cosas que solemos pegar: que una crítica duela no la vuelve injusta.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TE DUELE.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO QUIERE DECIR",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "QUE ESTÉ MAL.",
+        "vo": null,
+        "destacado": "MAL"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Una crítica puede doler y tener razón al mismo tiempo.",
+        "vo": null,
+        "destacado": "al mismo tiempo"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESCUCHALA ENTERA.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo grave y cuerdas en staccato, 92 bpm; la cuerda se sostiene en la frase subrayada y corta seco para volver al primer golpe.",
+    "portada": {
+      "texto": "Duele y tiene razón"
+    },
+    "caption": "Solemos medir una crítica por cuánto duele.\nPero el dolor dice algo de vos, no de si la crítica es justa.\n¿Qué crítica descartaste solo porque te dolió?",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#tipografia",
+      "#escuchar",
+      "#autoconocimiento",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pegá con cinta lo que sirve",
+    "concepto": "Collage animado: sobre el recorte de Fabricio en la estación se pegan con cinta los comentarios de la semana; algunos quedan, otros se despegan.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TODOS OPINAN.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que te dijeron esta semana:",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "lista",
+        "texto_pantalla": "Recortes:",
+        "vo": null,
+        "lineas": [
+          "«Muy largo»",
+          "«No se entiende el final»",
+          "«Yo lo haría distinto»",
+          "«Me encantó»"
+        ]
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pegá con cinta lo que te ayuda. Lo demás, dejalo caer.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hasta el «me encantó» se escucha con filtro.",
+        "vo": null,
+        "destacado": "con filtro"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cortes secos de papel y cinta sobre un beat de collage, 90 bpm, con bajo redondo; clima de mesa de trabajo.",
+    "portada": {
+      "texto": "Pegá lo que sirve"
+    },
+    "caption": "El elogio también se escucha con atención: a veces es cariño, no devolución.\nLo útil es lo que te deja algo para cambiar.\n¿Qué comentario de esta semana vale la pena pegar en la pared?",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#collage",
+      "#devoluciones",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-25_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_pared_calle_2",
+    "eje": "Escuchar una crítica sin que te defina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Siete días para escuchar una crítica",
+    "concepto": "Fabricio contra la columna, pensativo: un contador marca los días que tarda una crítica en dejar de ser bronca y volverse aprendizaje.",
+    "duracion_s": 23,
+    "voz_en_off": "Hay críticas que tardan una semana en entrar. El primer día, bronca. El tercero, vergüenza. El séptimo me doy cuenta de que tenían un punto. Por eso ya no contesto el primer día.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Algunas críticas tardan una semana en entrar.",
+        "vo": "Hay críticas que tardan una semana en entrar.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "5–8 s",
+        "motion": "contador",
+        "texto_pantalla": "Día uno: bronca.",
+        "vo": "El primer día, bronca.",
+        "numero": 1
+      },
+      {
+        "tiempo": "8–11 s",
+        "motion": "contador",
+        "texto_pantalla": "Día tres: vergüenza.",
+        "vo": "El tercero, vergüenza.",
+        "numero": 3
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "contador",
+        "texto_pantalla": "Día siete: tenía un punto.",
+        "vo": "El séptimo me doy cuenta de que tenían un punto.",
+        "numero": 7
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Por eso ya no contesto el primer día.",
+        "vo": "Por eso ya no contesto el primer día.",
+        "destacado": "el primer día"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano solo en menor que pasa a mayor en el último contador, 78 bpm; clima de cuarto ordenado después de una discusión.",
+    "portada": {
+      "texto": "Siete días"
+    },
+    "caption": "El primer día uno escucha con la herida; el séptimo, con la cabeza.\nNo hace falta contestar rápido para contestar bien.\n¿En qué día estás con la última crítica que recibiste?",
+    "hashtags": [
+      "#fabbenok",
+      "#critica",
+      "#primerapersona",
+      "#paciencia",
+      "#escuchar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie esperó la respuesta",
+    "concepto": "Fabricio al atardecer de un viernes: todos le preguntaron cómo estaba y nadie, ni él, esperó la respuesta entera.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Viernes. Se apaga la semana.",
+        "vo": null,
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Todos te preguntaron cómo estabas.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "NADIE ESPERÓ LA RESPUESTA.",
+        "vo": null
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "foto",
+        "texto_pantalla": "Ni siquiera vos.",
+        "vo": null,
+        "foto": "fabricio_atardecer",
+        "destacado": "vos"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Preguntátelo ahora, y esperá la respuesta entera.",
+        "vo": null,
+        "destacado": "esperá la respuesta entera"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano en mayor con pulso lento, 72 bpm, y una guitarra con reverb que entra a la mitad; luz tibia de fin de semana.",
+    "portada": {
+      "texto": "Nadie esperó la respuesta"
+    },
+    "caption": "«¿Cómo estás?» se volvió un saludo, y el «bien» una contraseña.\nUna vez por semana vale hacerse la pregunta en serio, y quedarse a escuchar.\n¿Cómo estás, de verdad, este viernes?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#cine",
+      "#viernes",
+      "#sentir",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mismo error, otro tono",
+    "concepto": "Condensada sobre negro que pregunta por el tono de la voz interna cuando te equivocás y propone cambiarlo, no el error.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿CON QUÉ TONO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "TE HABLÁS",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "CUANDO TE EQUIVOCÁS?",
+        "vo": null,
+        "destacado": "TE EQUIVOCÁS"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Probá el mismo que usarías con alguien que querés.",
+        "vo": null,
+        "destacado": "alguien que querés"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "MISMO ERROR. OTRO TONO.",
+        "vo": null,
+        "destacado": "OTRO TONO."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Sintetizador grave con bombo a contratiempo, 88 bpm; se suaviza con un pad cálido en la frase subrayada y vuelve al golpe para el loop.",
+    "portada": {
+      "texto": "Otro tono"
+    },
+    "caption": "El error es el mismo. Lo que cambia es cómo te lo decís.\nY el tono decide si mañana lo volvés a intentar o te escondés.\nMandáselo a quien se reta más fuerte que nadie.",
+    "hashtags": [
+      "#fabbenok",
+      "#dialogointerno",
+      "#tipografia",
+      "#error",
+      "#autoestima",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-26_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Cómo te hablás cuando nadie escucha",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Notas para mí, corregidas",
+    "concepto": "Una hoja a máquina con las órdenes que nos damos por dentro; cada una se tacha y se corrige con una frase más justa.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Notas para mí, escritas un viernes:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Tenés que rendir más.",
+        "vo": null,
+        "tachado": "rendir más",
+        "correccion": "descansar sin culpa"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Apurate.",
+        "vo": null,
+        "tachado": "Apurate.",
+        "correccion": "Andá a tu ritmo."
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "No molestes a nadie con esto.",
+        "vo": null,
+        "tachado": "No molestes a nadie con esto.",
+        "correccion": "Pedí ayuda."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La voz con la que te hablás también se puede corregir.",
+        "vo": null,
+        "destacado": "se puede corregir"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir y birome sobre un piano en mayor, 82 bpm; clima de escritorio a la tarde, con la ventana abierta.",
+    "portada": {
+      "texto": "Notas para mí"
+    },
+    "caption": "Nos damos órdenes todo el día, con un tono que no aceptaríamos de nadie.\nNo hace falta callar esa voz: alcanza con corregirle algunas frases.\n¿Qué nota te escribirías hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#dialogointerno",
+      "#procesovisible",
+      "#descanso",
+      "#escucharse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 08",
+    "titulo": "Lo que vuelve y lo que pasa",
+    "concepto": "Collage animado: sobre el recorte de Fabricio en la columna se pegan las ideas drásticas de un sábado; la frase de la Biblioteca las ordena y solo queda lo que vuelve.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA CABEZA PROPONE.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Ideas de un sábado a la tarde:",
+        "vo": null,
+        "lineas": [
+          "Cambiar todo el lunes",
+          "Cortarme el pelo al cero",
+          "Decirle a todos lo que pienso"
+        ]
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "foto",
+        "texto_pantalla": "No todo pensamiento merece convertirse en una decisión.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "merece"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Escuchalo. Anotalo. Dejalo ir si no vuelve.",
+        "vo": null,
+        "destacado": "si no vuelve"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Papel, tijera y cinta sobre un bajo redondo, 90 bpm; todo se calla cuando aparece la frase central y el beat vuelve en la última.",
+    "portada": {
+      "texto": "NO TODO PENSAMIENTO"
+    },
+    "caption": "La cabeza propone todo el tiempo, y casi todo suena urgente.\nEscuchar un pensamiento no te obliga a obedecerlo.\n¿Qué idea de esta semana conviene dejar ir?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#decisiones",
+      "#collage",
+      "#ruido",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tu nombre en el andén",
+    "concepto": "Fabricio en el andén lleno de un sábado: entre anuncios y frenos, la atención igual distingue un nombre; se puede entrenar para buscar lo propio.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Sábado. Andén. Todos hablan a la vez.",
+        "vo": null,
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Anuncios, frenos, una charla ajena, un audio en altavoz.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y AUN ASÍ",
+        "vo": null
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "foto",
+        "texto_pantalla": "escuchás tu nombre si alguien lo dice.",
+        "vo": null,
+        "foto": "book_anden_subte",
+        "destacado": "tu nombre"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La atención elige. Enseñale qué buscar.",
+        "vo": null,
+        "destacado": "Enseñale qué buscar."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de subte y frenos filtrados, con un sintetizador suave en mayor, 84 bpm; todo se vacía cuando aparece el nombre.",
+    "portada": {
+      "texto": "Tu nombre en el ruido"
+    },
+    "caption": "En medio del ruido, tu cabeza sabe encontrar lo que le importa.\nEl desafío es enseñarle a buscar tu voz y no solo tu nombre.\n¿Qué querés que tu atención encuentre este fin de semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#cine",
+      "#subte",
+      "#atencion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-27_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Distinguir tu voz del ruido",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La voz tranquila",
+    "concepto": "Fabricio de frente en la avenida, gesto sereno: por mucho tiempo confundió su voz con la más fuerte, y era la más tranquila.",
+    "duracion_s": 22,
+    "voz_en_off": "Por mucho tiempo creí que mi voz era la más fuerte de adentro. No. La fuerte era el miedo. La mía era la tranquila, la que repetía lo mismo cada vez que la dejaba hablar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Creía que mi voz era la más fuerte.",
+        "vo": "Por mucho tiempo creí que mi voz era la más fuerte de adentro.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "No. La fuerte era el miedo.",
+        "vo": "No. La fuerte era el miedo."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La mía era la tranquila. La que repetía lo mismo cada vez.",
+        "vo": "La mía era la tranquila, la que repetía lo mismo cada vez que la dejaba hablar.",
+        "destacado": "repetía lo mismo"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESCUCHÁ LA TRANQUILA.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas suaves y un piano que repite una sola figura, 76 bpm; clima de avenida temprano, sin bocinas.",
+    "portada": {
+      "texto": "La voz tranquila"
+    },
+    "caption": "El miedo habla fuerte y cambia de tema todo el tiempo.\nLo tuyo habla bajo y dice lo mismo cada vez que lo escuchás.\n¿Qué te viene diciendo la voz tranquila hace rato?",
+    "hashtags": [
+      "#fabbenok",
+      "#escucharse",
+      "#miedo",
+      "#primerapersona",
+      "#sabado",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_cuclillas",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una pausa a mitad de cuadra",
+    "concepto": "Fabricio en cuclillas en la calle un domingo: una pausa que no es para pedir ni para agradecer de memoria, sino para escuchar.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Domingo. Una pausa a mitad de cuadra.",
+        "vo": null,
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "No para pedir. No para agradecer de memoria.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Para escuchar si hay algo que me quieran decir.",
+        "vo": null,
+        "destacado": "escuchar"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "A veces no se oye nada. Igual vuelvo.",
+        "vo": null,
+        "foto": "book_cuclillas",
+        "destacado": "Igual vuelvo."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Órgano suave de dos acordes y pájaros de fondo, 66 bpm; clima de domingo temprano, vereda vacía.",
+    "portada": {
+      "texto": "Igual vuelvo"
+    },
+    "caption": "Hay días en que orar es escuchar y no oír nada.\nNo es un fracaso: es parte de la conversación.\n¿Qué hacés con los días en que no se oye nada?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#oracion",
+      "#cine",
+      "#domingo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_estacion_anteojos",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Oración de estación",
+    "concepto": "Fotocopia de Fabricio en la estación con gente pasando: no hace falta silencio afuera para hacer silencio adentro.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Gente que va y viene. Nadie se queda.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Se puede orar con los ojos abiertos.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Una oración de estación:",
+        "vo": null,
+        "lineas": [
+          "Acá estoy",
+          "Mostrame lo que no veo",
+          "Hablame en lo chico"
+        ]
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No hace falta silencio afuera para hacer silencio adentro.",
+        "vo": null,
+        "destacado": "silencio adentro"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de estación filtrado con un piano en mayor de notas largas, 70 bpm; la gente se apaga cuando aparece la última frase.",
+    "portada": {
+      "texto": "Oración de estación"
+    },
+    "caption": "No siempre tenemos un lugar quieto para orar.\nA veces el lugar quieto hay que armarlo adentro, en medio de la gente.\nMandáselo a quien ora en el colectivo.",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#oracion",
+      "#fotocopia",
+      "#ciudad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-28_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "Orar también es quedarse callado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El audio largo",
+    "concepto": "Fabricio sentado en el muro mirando lejos: orar como quien manda un audio largo y corta, o quedarse a esperar la respuesta.",
+    "duracion_s": 23,
+    "voz_en_off": "Oraba como quien manda un audio largo y corta. Ahora intento esperar la respuesta. A veces llega como una calma. A veces como una idea que no era mía. A veces no llega nada, todavía. Esperar también es parte de la conversación.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Oraba como quien manda un audio largo y corta.",
+        "vo": "Oraba como quien manda un audio largo y corta.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ahora intento esperar la respuesta.",
+        "vo": "Ahora intento esperar la respuesta."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "A veces llega como:",
+        "vo": "A veces llega como una calma. A veces como una idea que no era mía. A veces no llega nada, todavía.",
+        "lineas": [
+          "Una calma sin explicación",
+          "Una idea que no era mía",
+          "Nada, todavía"
+        ]
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Esperar también es parte de la conversación.",
+        "vo": "Esperar también es parte de la conversación.",
+        "destacado": "parte de la conversación"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano luminoso y cuerdas que crecen de a poco, 74 bpm; clima de domingo a la tarde, con aire.",
+    "portada": {
+      "texto": "El audio largo"
+    },
+    "caption": "Hablarle a Dios sin esperar respuesta es como mandar audios y dejar el teléfono boca abajo.\nLa respuesta no siempre llega rápido, ni en palabras.\n¿Te quedás a escuchar después de orar?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#oracion",
+      "#primerapersona",
+      "#domingo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lista para marzo, corregida",
+    "concepto": "La lista de propósitos de marzo se escribe a máquina y se corrige en vivo: menos cantidad, más atención.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lista para marzo:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Retomar todo lo que dejé en enero.",
+        "vo": null,
+        "tachado": "todo lo que dejé en enero",
+        "correccion": "lo que todavía me importa"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Decir que sí a todo.",
+        "vo": null,
+        "tachado": "que sí a todo",
+        "correccion": "que sí a lo que puedo sostener"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Ir más rápido.",
+        "vo": null,
+        "tachado": "más rápido",
+        "correccion": "más atento"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Marzo empieza mejor escuchado que acelerado.",
+        "vo": null,
+        "destacado": "escuchado"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina y birome sobre un bajo con pulso firme y piano en mayor, 88 bpm; clima de primer día de oficina, ventanas abiertas.",
+    "portada": {
+      "texto": "Lista para marzo"
+    },
+    "caption": "La lista de marzo suele ser la de enero con más culpa.\nCorregirla con lo que sabés hoy es escucharte, no rendirte.\n¿Qué renglón de tu lista necesita birome?",
+    "hashtags": [
+      "#fabbenok",
+      "#marzo",
+      "#procesovisible",
+      "#propositos",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_pared_calle",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tu propósito de marzo",
+    "concepto": "Fotocopia de Fabricio contra la columna el primer lunes de marzo: en lugar de una meta, una pregunta sobre qué querés escuchar más este año.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Primer lunes de marzo. La calle vuelve a hacer ruido.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "¿Qué quiero escuchar más este año?",
+        "vo": null
+      },
+      {
+        "tiempo": "8–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Por ejemplo:",
+        "vo": null,
+        "lineas": [
+          "Mi cansancio, antes de que grite",
+          "A la gente que tengo cerca",
+          "Las ideas que me vuelven"
+        ]
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "foto",
+        "texto_pantalla": "Anotá la tuya. Ese es tu propósito de marzo.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "tu propósito de marzo"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de calle con colectivos y una guitarra eléctrica limpia en mayor, 86 bpm; clima de vuelta a la ciudad.",
+    "portada": {
+      "texto": "Qué querés escuchar más"
+    },
+    "caption": "Un propósito no tiene que ser una meta con número.\nPuede ser algo que decidís escuchar más seguido.\n¿Qué querés escuchar más este año?",
+    "hashtags": [
+      "#fabbenok",
+      "#marzo",
+      "#fotocopia",
+      "#escucharse",
+      "#propositos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-01_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_pared_calle_2",
+    "eje": "Marzo: escucharte antes de llenar la agenda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una lista de preguntas",
+    "concepto": "Fabricio apoyado en la columna, mirando al costado: este marzo no hizo una lista de metas sino una de preguntas, y las metas van a salir de ahí.",
+    "duracion_s": 22,
+    "voz_en_off": "Este marzo no hice una lista de metas. Hice una de preguntas. Qué me cansa. Qué me enciende. A quién quiero escuchar más. Las metas van a salir de ahí.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Este marzo no hice lista de metas.",
+        "vo": "Este marzo no hice una lista de metas.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "HICE UNA DE PREGUNTAS.",
+        "vo": "Hice una de preguntas.",
+        "destacado": "PREGUNTAS"
+      },
+      {
+        "tiempo": "7–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Las mías:",
+        "vo": "Qué me cansa. Qué me enciende. A quién quiero escuchar más.",
+        "lineas": [
+          "¿Qué me cansa?",
+          "¿Qué me enciende?",
+          "¿A quién quiero escuchar más?"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Las metas van a salir de ahí.",
+        "vo": "Las metas van a salir de ahí.",
+        "destacado": "de ahí"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano con pulso en mayor, 88 bpm, y una batería con escobillas que entra en la lista; clima de mañana de lunes con café.",
+    "portada": {
+      "texto": "Una lista de preguntas"
+    },
+    "caption": "Las metas que salen de una buena pregunta duran más que las que salen de la presión.\nPrimero escuchate; después anotá qué querés lograr.\n¿Qué pregunta pondrías en tu lista de marzo?",
+    "hashtags": [
+      "#fabbenok",
+      "#marzo",
+      "#preguntas",
+      "#primerapersona",
+      "#transformarse",
+      "#reels"
+    ]
+  }
+]

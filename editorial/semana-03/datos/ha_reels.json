@@ -15,16 +15,64 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "notas", "texto_pantalla": "Para el año que viene: contestarte rápido.", "borrado": "contestarte rápido.", "vo": ""},
-      {"tiempo": "5–10 s", "motion": "notas", "texto_pantalla": "Revisar si estás en línea antes de dormir.", "borrado": "Revisar si estás en línea antes de dormir.", "vo": ""},
-      {"tiempo": "10–15 s", "motion": "notas", "texto_pantalla": "Esperar que cambies.", "borrado": "Esperar que cambies.", "vo": ""},
-      {"tiempo": "15–20 s", "motion": "notas", "texto_pantalla": "Quedó una sola línea: «cortarme el pelo».", "borrado": "Quedó una sola línea:", "destacado": "«cortarme el pelo»", "vo": ""},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "Para el año que viene: contestarte rápido.",
+        "borrado": "contestarte rápido.",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "notas",
+        "texto_pantalla": "Revisar si estás en línea antes de dormir.",
+        "borrado": "Revisar si estás en línea antes de dormir.",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "notas",
+        "texto_pantalla": "Esperar que cambies.",
+        "borrado": "Esperar que cambies.",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "notas",
+        "texto_pantalla": "Quedó una sola línea: «cortarme el pelo».",
+        "borrado": "Quedó una sola línea:",
+        "destacado": "«cortarme el pelo»",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano solo grabado de cerca, con el ruido de las teclas; clima de madrugada, sin percusión.",
-    "portada": {"texto": "Lo que borré de la nota"},
+    "portada": {
+      "texto": "Lo que borré de la nota"
+    },
     "caption": "Empecé una lista para el año que viene.\nCasi todo era sobre vos.\nLo borré hasta que quedó algo mío.\n¿Qué queda en tu lista si borrás al otro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#notasdelcelular", "#soltar", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#soltar",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-29_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 99,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-29_REEL_02",
@@ -42,16 +90,61 @@
     "duracion_s": 22,
     "voz_en_off": "Dejo en la mesa de luz el reloj que adelantaba cinco minutos para vos. Este año quiero llegar a la hora que llego.",
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "palabra", "texto_pantalla": "Inventario de diciembre", "vo": ""},
-      {"tiempo": "3–10 s", "motion": "palabra", "texto_pantalla": "Dejo en la mesa de luz el reloj que adelantaba cinco minutos para vos.", "destacado": "cinco minutos", "vo": "Dejo en la mesa de luz el reloj que adelantaba cinco minutos para vos."},
-      {"tiempo": "10–15 s", "motion": "palabra", "texto_pantalla": "Este año quiero llegar", "vo": "Este año quiero llegar"},
-      {"tiempo": "15–19 s", "motion": "pincel", "texto_pantalla": "a la hora que llego.", "destacado": "la hora que llego", "vo": "a la hora que llego."},
-      {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Inventario de diciembre",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "Dejo en la mesa de luz el reloj que adelantaba cinco minutos para vos.",
+        "destacado": "cinco minutos",
+        "vo": "Dejo en la mesa de luz el reloj que adelantaba cinco minutos para vos."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Este año quiero llegar",
+        "vo": "Este año quiero llegar"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "a la hora que llego.",
+        "destacado": "la hora que llego",
+        "vo": "a la hora que llego."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Tic de reloj procesado como pulso y un pad cálido muy bajo; clima íntimo.",
-    "portada": {"texto": "El reloj adelantado"},
+    "portada": {
+      "texto": "El reloj adelantado"
+    },
     "caption": "Adelanté el reloj cinco minutos para no hacerte esperar.\nEste año lo dejo en la mesa de luz.\n¿Qué hora tenés vos cuando nadie te espera?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poesiaargentina", "#soltar", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#soltar",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-29_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 86,
+      "tonalidad": "Sol mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-29_REEL_03",
@@ -70,15 +163,56 @@
     "duracion_s": 18,
     "voz_en_off": "Me apoyé en la misma columna donde te esperaba. Esta vez no miré la esquina. Miré la calle entera.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Me apoyé en la misma columna donde te esperaba.", "vo": "Me apoyé en la misma columna donde te esperaba."},
-      {"tiempo": "5–10 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Esta vez no miré la esquina.", "vo": "Esta vez no miré la esquina."},
-      {"tiempo": "10–15 s", "motion": "afiche", "texto_pantalla": "Miré la calle entera.", "destacado": "la calle entera", "vo": "Miré la calle entera."},
-      {"tiempo": "15–18 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_pared_calle_2",
+        "texto_pantalla": "Me apoyé en la misma columna donde te esperaba.",
+        "vo": "Me apoyé en la misma columna donde te esperaba."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "foto": "book_pared_calle_2",
+        "texto_pantalla": "Esta vez no miré la esquina.",
+        "vo": "Esta vez no miré la esquina."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "Miré la calle entera.",
+        "destacado": "la calle entera",
+        "vo": "Miré la calle entera."
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Guitarra criolla con cuerdas de nailon, arpegio lento y mucho espacio; calle de fondo muy baja.",
-    "portada": {"texto": "La misma columna"},
+    "portada": {
+      "texto": "La misma columna"
+    },
     "caption": "Hay lugares donde esperamos tanto que ya no sabemos mirar otra cosa.\nUn día volvés y mirás para el otro lado.\n¿Qué esquina dejaste de mirar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#blancoynegro", "#soltar", "#sanmartin"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#soltar",
+      "#sanmartin"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-29_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Si♭ menor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-30_REEL_01",
@@ -96,17 +230,67 @@
     "duracion_s": 28,
     "voz_en_off": "Vos: te dejé tus cosas en la bolsa verde, al lado de la puerta. El imán de la heladera no lo puse. Lo compramos los dos y no sé partirlo. Ya aprendí a cerrar la heladera sin mirarlo.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "carta", "texto_pantalla": "San Martín, 30 de diciembre.\nVos:", "vo": "Vos:"},
-      {"tiempo": "4–10 s", "motion": "carta", "texto_pantalla": "Te dejé tus cosas en la bolsa verde, al lado de la puerta.", "vo": "te dejé tus cosas en la bolsa verde, al lado de la puerta."},
-      {"tiempo": "10–15 s", "motion": "carta", "texto_pantalla": "El imán de la heladera no lo puse.", "vo": "El imán de la heladera no lo puse."},
-      {"tiempo": "15–20 s", "motion": "carta", "texto_pantalla": "Lo compramos los dos y no sé partirlo.", "destacado": "no sé partirlo", "vo": "Lo compramos los dos y no sé partirlo."},
-      {"tiempo": "20–25 s", "motion": "pincel", "texto_pantalla": "Ya aprendí a cerrar la heladera sin mirarlo.", "destacado": "sin mirarlo", "vo": "Ya aprendí a cerrar la heladera sin mirarlo."},
-      {"tiempo": "25–28 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 30 de diciembre.\nVos:",
+        "vo": "Vos:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Te dejé tus cosas en la bolsa verde, al lado de la puerta.",
+        "vo": "te dejé tus cosas en la bolsa verde, al lado de la puerta."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "carta",
+        "texto_pantalla": "El imán de la heladera no lo puse.",
+        "vo": "El imán de la heladera no lo puse."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "carta",
+        "texto_pantalla": "Lo compramos los dos y no sé partirlo.",
+        "destacado": "no sé partirlo",
+        "vo": "Lo compramos los dos y no sé partirlo."
+      },
+      {
+        "tiempo": "20–25 s",
+        "motion": "pincel",
+        "texto_pantalla": "Ya aprendí a cerrar la heladera sin mirarlo.",
+        "destacado": "sin mirarlo",
+        "vo": "Ya aprendí a cerrar la heladera sin mirarlo."
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Cuarteto de cuerdas en pizzicato muy suave, clima doméstico y contenido.",
-    "portada": {"texto": "Lo que no sé partir"},
+    "portada": {
+      "texto": "Lo que no sé partir"
+    },
     "caption": "Hay cosas que entran en una bolsa.\nY hay un imán chiquito que no sabe de quién es.\n¿Qué objeto compartido no supiste partir?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#cartas", "#cartasquenoenvie", "#devolver", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#devolver",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-30_REEL_01_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 108,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-30_REEL_02",
@@ -124,17 +308,70 @@
     "duracion_s": 25,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "borrado", "texto_pantalla": "Entrego un buzo", "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.", "vo": ""},
-      {"tiempo": "4–9 s", "motion": "borrado", "texto_pantalla": "y un libro.", "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.", "vo": ""},
-      {"tiempo": "9–14 s", "motion": "borrado", "texto_pantalla": "No reclamo nada.", "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.", "vo": ""},
-      {"tiempo": "14–19 s", "motion": "borrado", "texto_pantalla": "Alguien subrayó: quedate.", "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.", "destacado": "quedate", "vo": ""},
-      {"tiempo": "19–22 s", "motion": "afiche", "texto_pantalla": "Lo devolví igual.", "vo": ""},
-      {"tiempo": "22–25 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "borrado",
+        "texto_pantalla": "Entrego un buzo",
+        "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "borrado",
+        "texto_pantalla": "y un libro.",
+        "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "borrado",
+        "texto_pantalla": "No reclamo nada.",
+        "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "borrado",
+        "texto_pantalla": "Alguien subrayó: quedate.",
+        "fuente_borrado": "Recibo de devolución. Yo, el abajo firmante, entrego un juego de llaves, un buzo azul talle M y un libro con anotaciones en lápiz. Declaro que no reclamo nada a cambio de lo entregado. Dejo constancia de que el buzo fue lavado y de que el libro tiene una hoja doblada en la página noventa, donde alguien subrayó una sola palabra: quedate.",
+        "destacado": "quedate",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "afiche",
+        "texto_pantalla": "Lo devolví igual.",
+        "vo": ""
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Máquina de escribir rítmica muy suave y un contrabajo que entra al final; clima seco.",
-    "portada": {"texto": "Recibo de devolución"},
+    "portada": {
+      "texto": "Recibo de devolución"
+    },
     "caption": "Un recibo, un buzo, un libro.\nY una palabra subrayada en la página noventa.\nMandáselo a quien devolvió algo que le pedía quedarse.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poemaborrado", "#devolver", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#devolver",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-30_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 72,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-30_REEL_03",
@@ -153,15 +390,56 @@
     "duracion_s": 18,
     "voz_en_off": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver. Tu buzo. Tu llave. Tu libro. La cuarta cosa era yo.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_palmera", "texto_pantalla": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver.", "vo": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver."},
-      {"tiempo": "5–10 s", "motion": "foto", "foto": "fabricio_palmera", "texto_pantalla": "Tu buzo. Tu llave. Tu libro.", "vo": "Tu buzo. Tu llave. Tu libro."},
-      {"tiempo": "10–15 s", "motion": "afiche", "texto_pantalla": "La cuarta cosa era yo.", "destacado": "era yo", "vo": "La cuarta cosa era yo."},
-      {"tiempo": "15–18 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "fabricio_palmera",
+        "texto_pantalla": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver.",
+        "vo": "Me senté bajo la palmera a hacer la lista de lo que tenía que devolver."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "foto": "fabricio_palmera",
+        "texto_pantalla": "Tu buzo. Tu llave. Tu libro.",
+        "vo": "Tu buzo. Tu llave. Tu libro."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "La cuarta cosa era yo.",
+        "destacado": "era yo",
+        "vo": "La cuarta cosa era yo."
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano en registro grave y viento suave grabado afuera; clima abierto, nublado.",
-    "portada": {"texto": "La cuarta cosa"},
+    "portada": {
+      "texto": "La cuarta cosa"
+    },
     "caption": "La lista de lo que había que devolver era corta.\nLo último me lo devolví a mí.\n¿Qué te tenés que devolver a vos este año?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#blancoynegro", "#devolver", "#volverauno"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#devolver",
+      "#volverauno"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-30_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 66,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-31_REEL_01",
@@ -179,17 +457,68 @@
     "duracion_s": 24,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "afiche", "texto_pantalla": "23:59", "vo": ""},
-      {"tiempo": "3–7 s", "motion": "afiche", "texto_pantalla": "Último minuto del año.", "vo": ""},
-      {"tiempo": "7–12 s", "motion": "afiche", "texto_pantalla": "No espero tu mensaje.", "destacado": "No espero", "vo": ""},
-      {"tiempo": "12–17 s", "motion": "afiche", "texto_pantalla": "Espero a mi abuela, que cuenta mal y grita «feliz año» un minuto antes.", "destacado": "un minuto antes", "vo": ""},
-      {"tiempo": "17–21 s", "motion": "pincel", "texto_pantalla": "Este año le voy a creer a ella.", "destacado": "le voy a creer", "vo": ""},
-      {"tiempo": "21–24 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "23:59",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "Último minuto del año.",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "afiche",
+        "texto_pantalla": "No espero tu mensaje.",
+        "destacado": "No espero",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "afiche",
+        "texto_pantalla": "Espero a mi abuela, que cuenta mal y grita «feliz año» un minuto antes.",
+        "destacado": "un minuto antes",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Este año le voy a creer a ella.",
+        "destacado": "le voy a creer",
+        "vo": ""
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Bombo legüero lejano y un pad grave; estallidos de pirotecnia muy bajos, como de otra cuadra.",
-    "portada": {"texto": "23:59"},
+    "portada": {
+      "texto": "23:59"
+    },
     "caption": "Cada 31 alguien se adelanta y grita «feliz año» antes de tiempo.\nEste año la voy a seguir.\n¿A quién vas a esperar vos a las doce?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#findeaño", "#31dediciembre", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#findeaño",
+      "#31dediciembre",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-31_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 87,
+      "tonalidad": "Si♭ menor",
+      "lufs": -20,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-31_REEL_02",
@@ -208,15 +537,56 @@
     "duracion_s": 19,
     "voz_en_off": "Me apoyé en la reja a las doce menos cinco. Del otro lado no venía nadie. Por primera vez, eso era una buena noticia.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "Me apoyé en la reja a las doce menos cinco.", "vo": "Me apoyé en la reja a las doce menos cinco."},
-      {"tiempo": "5–10 s", "motion": "foto", "foto": "book_reja", "texto_pantalla": "Del otro lado no venía nadie.", "vo": "Del otro lado no venía nadie."},
-      {"tiempo": "10–16 s", "motion": "pincel", "texto_pantalla": "Por primera vez, eso era una buena noticia.", "destacado": "una buena noticia", "vo": "Por primera vez, eso era una buena noticia."},
-      {"tiempo": "16–19 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_reja",
+        "texto_pantalla": "Me apoyé en la reja a las doce menos cinco.",
+        "vo": "Me apoyé en la reja a las doce menos cinco."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "foto": "book_reja",
+        "texto_pantalla": "Del otro lado no venía nadie.",
+        "vo": "Del otro lado no venía nadie."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "pincel",
+        "texto_pantalla": "Por primera vez, eso era una buena noticia.",
+        "destacado": "una buena noticia",
+        "vo": "Por primera vez, eso era una buena noticia."
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano con pedal largo y un zumbido de ciudad lejana; clima de espera tranquila.",
-    "portada": {"texto": "Las doce menos cinco"},
+    "portada": {
+      "texto": "Las doce menos cinco"
+    },
     "caption": "A las doce menos cinco todos miran hacia algún lado.\nYo miré hacia afuera y no venía nadie.\nEstuvo bien.\n¿Qué noticia te gustaría recibir esta noche?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#blancoynegro", "#findeaño", "#31dediciembre"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#findeaño",
+      "#31dediciembre"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-31_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 67,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-31_REEL_03",
@@ -234,16 +604,61 @@
     "duracion_s": 23,
     "voz_en_off": "Tiro la agenda de este año sin arrancar las hojas. Que se vaya entera, con tu cumpleaños anotado en rojo y el lunes que no llegaste. En la nueva anoto primero el mío.",
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "palabra", "texto_pantalla": "Agenda vieja", "vo": ""},
-      {"tiempo": "3–8 s", "motion": "palabra", "texto_pantalla": "Tiro la agenda de este año sin arrancar las hojas.", "vo": "Tiro la agenda de este año sin arrancar las hojas."},
-      {"tiempo": "8–15 s", "motion": "palabra", "texto_pantalla": "Que se vaya entera, con tu cumpleaños anotado en rojo y el lunes que no llegaste.", "destacado": "el lunes que no llegaste", "vo": "Que se vaya entera, con tu cumpleaños anotado en rojo y el lunes que no llegaste."},
-      {"tiempo": "15–20 s", "motion": "pincel", "texto_pantalla": "En la nueva anoto primero el mío.", "destacado": "primero el mío", "vo": "En la nueva anoto primero el mío."},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Agenda vieja",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "palabra",
+        "texto_pantalla": "Tiro la agenda de este año sin arrancar las hojas.",
+        "vo": "Tiro la agenda de este año sin arrancar las hojas."
+      },
+      {
+        "tiempo": "8–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Que se vaya entera, con tu cumpleaños anotado en rojo y el lunes que no llegaste.",
+        "destacado": "el lunes que no llegaste",
+        "vo": "Que se vaya entera, con tu cumpleaños anotado en rojo y el lunes que no llegaste."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "En la nueva anoto primero el mío.",
+        "destacado": "primero el mío",
+        "vo": "En la nueva anoto primero el mío."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Celesta y cuerdas bajas, tempo lento; un final que queda suspendido para el loop.",
-    "portada": {"texto": "Agenda vieja"},
+    "portada": {
+      "texto": "Agenda vieja"
+    },
     "caption": "Hay agendas que no se ordenan: se tiran enteras.\nEn la nueva, el primer nombre es el mío.\n¿Cuál es la primera fecha que anotás en la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poesiaargentina", "#findeaño", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#findeaño",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-31_REEL_03_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 67,
+      "tonalidad": "Si♭ menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-01_REEL_01",
@@ -261,17 +676,69 @@
     "duracion_s": 27,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "palabra", "texto_pantalla": "Propósitos 2027", "vo": ""},
-      {"tiempo": "4–9 s", "motion": "notas", "texto_pantalla": "1. Que me escribas primero.", "borrado": "Que me escribas primero.", "vo": ""},
-      {"tiempo": "9–14 s", "motion": "notas", "texto_pantalla": "2. Entender por qué te fuiste.", "borrado": "Entender por qué te fuiste.", "vo": ""},
-      {"tiempo": "14–19 s", "motion": "notas", "texto_pantalla": "3. Olvidarte.", "borrado": "Olvidarte.", "vo": ""},
-      {"tiempo": "19–24 s", "motion": "pincel", "texto_pantalla": "Primer propósito: que la lista no hable de vos.", "destacado": "no hable de vos", "vo": ""},
-      {"tiempo": "24–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Propósitos 2027",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "notas",
+        "texto_pantalla": "1. Que me escribas primero.",
+        "borrado": "Que me escribas primero.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "notas",
+        "texto_pantalla": "2. Entender por qué te fuiste.",
+        "borrado": "Entender por qué te fuiste.",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "notas",
+        "texto_pantalla": "3. Olvidarte.",
+        "borrado": "Olvidarte.",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Primer propósito: que la lista no hable de vos.",
+        "destacado": "no hable de vos",
+        "vo": ""
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Sintetizador suave con arpegio lento y un clic de teclado de celular como ritmo.",
-    "portada": {"texto": "Propósitos 2027"},
+    "portada": {
+      "texto": "Propósitos 2027"
+    },
     "caption": "Hasta «olvidarte» era un propósito sobre vos.\nLo borré también.\n¿Cuántos de tus propósitos tienen el nombre de otro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#notasdelcelular", "#añonuevo", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#añonuevo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-01_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 80,
+      "tonalidad": "La menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-01_REEL_02",
@@ -289,17 +756,67 @@
     "duracion_s": 29,
     "voz_en_off": "A quien se siente del otro lado de la mesa: todavía no sé tu nombre. Mejor: así no se parece a ninguno. Corrí la mesa hacia la ventana. Pinté la pared donde colgaba el calendario viejo. No vas a encontrar a nadie acá. Solo a mí, más ordenado. Te dejo la silla con sol.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "carta", "texto_pantalla": "San Martín, 1 de enero.\nA quien se siente del otro lado de la mesa:", "vo": "A quien se siente del otro lado de la mesa:"},
-      {"tiempo": "4–10 s", "motion": "carta", "texto_pantalla": "Todavía no sé tu nombre. Mejor: así no se parece a ninguno.", "destacado": "no se parece a ninguno", "vo": "todavía no sé tu nombre. Mejor: así no se parece a ninguno."},
-      {"tiempo": "10–16 s", "motion": "carta", "texto_pantalla": "Corrí la mesa hacia la ventana. Pinté la pared donde colgaba el calendario viejo.", "vo": "Corrí la mesa hacia la ventana. Pinté la pared donde colgaba el calendario viejo."},
-      {"tiempo": "16–22 s", "motion": "carta", "texto_pantalla": "No vas a encontrar a nadie acá. Solo a mí, más ordenado.", "vo": "No vas a encontrar a nadie acá. Solo a mí, más ordenado."},
-      {"tiempo": "22–26 s", "motion": "pincel", "texto_pantalla": "Te dejo la silla con sol.", "destacado": "la silla con sol", "vo": "Te dejo la silla con sol."},
-      {"tiempo": "26–29 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 1 de enero.\nA quien se siente del otro lado de la mesa:",
+        "vo": "A quien se siente del otro lado de la mesa:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Todavía no sé tu nombre. Mejor: así no se parece a ninguno.",
+        "destacado": "no se parece a ninguno",
+        "vo": "todavía no sé tu nombre. Mejor: así no se parece a ninguno."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "Corrí la mesa hacia la ventana. Pinté la pared donde colgaba el calendario viejo.",
+        "vo": "Corrí la mesa hacia la ventana. Pinté la pared donde colgaba el calendario viejo."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "carta",
+        "texto_pantalla": "No vas a encontrar a nadie acá. Solo a mí, más ordenado.",
+        "vo": "No vas a encontrar a nadie acá. Solo a mí, más ordenado."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te dejo la silla con sol.",
+        "destacado": "la silla con sol",
+        "vo": "Te dejo la silla con sol."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Guitarra acústica de cuerdas de acero, rasguido muy suave; clima de mañana con ventanas abiertas.",
-    "portada": {"texto": "Del otro lado de la mesa"},
+    "portada": {
+      "texto": "Del otro lado de la mesa"
+    },
     "caption": "Una carta para alguien sin nombre todavía.\nNo es una promesa: es una casa ordenada.\nMandáselo a quien este año corrió la mesa hacia la ventana.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#cartas", "#cartasquenoenvie", "#añonuevo", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#añonuevo",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-01_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 87,
+      "tonalidad": "Do menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-01_REEL_03",
@@ -317,16 +834,64 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "borrado", "texto_pantalla": "El colectivo pasa vacío", "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.", "vo": ""},
-      {"tiempo": "5–10 s", "motion": "borrado", "texto_pantalla": "Subo, me siento del lado de la ventana.", "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.", "vo": ""},
-      {"tiempo": "10–15 s", "motion": "borrado", "texto_pantalla": "No busco tu cara: miro las calles", "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.", "vo": ""},
-      {"tiempo": "15–20 s", "motion": "borrado", "texto_pantalla": "como si fueran mías.", "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.", "destacado": "mías", "vo": ""},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "borrado",
+        "texto_pantalla": "El colectivo pasa vacío",
+        "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "borrado",
+        "texto_pantalla": "Subo, me siento del lado de la ventana.",
+        "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "borrado",
+        "texto_pantalla": "No busco tu cara: miro las calles",
+        "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "borrado",
+        "texto_pantalla": "como si fueran mías.",
+        "fuente_borrado": "Primero de enero, mediodía. El colectivo pasa vacío y el chofer escucha la radio bajito. En la parada hay una señora con una bolsa de pan dulce y un chico dormido sobre el hombro de su padre. Subo, pago, me siento del lado de la ventana. Por primera vez no busco tu cara en las paradas: miro las calles como si fueran mías.",
+        "destacado": "mías",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Motor de colectivo convertido en drone grave y un piano que entra con dos notas; clima de feriado.",
-    "portada": {"texto": "El colectivo vacío"},
+    "portada": {
+      "texto": "El colectivo vacío"
+    },
     "caption": "El primero de enero los colectivos van vacíos.\nAlcanza para mirar la ciudad entera sin buscar a nadie.\n¿Qué calle volvés a sentir tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poemaborrado", "#añonuevo", "#sanmartin"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#añonuevo",
+      "#sanmartin"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-01_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 84,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-02_REEL_01",
@@ -346,16 +911,63 @@
     "duracion_s": 30,
     "voz_en_off": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.\n\nQuiero un amor que no necesite ser perseguido, que no confunda distancia con misterio ni silencio con profundidad.\n\nPorque yo también quiero descansar en el lugar donde me quieren.",
     "storyboard": [
-      {"tiempo": "0–7 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.", "vo": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos."},
-      {"tiempo": "7–13 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "Quiero un amor que no necesite ser perseguido,", "destacado": "perseguido", "vo": "Quiero un amor que no necesite ser perseguido,"},
-      {"tiempo": "13–19 s", "motion": "palabra", "texto_pantalla": "que no confunda distancia con misterio ni silencio con profundidad.", "vo": "que no confunda distancia con misterio ni silencio con profundidad."},
-      {"tiempo": "19–26 s", "motion": "pincel", "texto_pantalla": "Porque yo también quiero descansar en el lugar donde me quieren.", "destacado": "descansar", "vo": "Porque yo también quiero descansar en el lugar donde me quieren."},
-      {"tiempo": "26–30 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–7 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.",
+        "vo": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos."
+      },
+      {
+        "tiempo": "7–13 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "Quiero un amor que no necesite ser perseguido,",
+        "destacado": "perseguido",
+        "vo": "Quiero un amor que no necesite ser perseguido,"
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "palabra",
+        "texto_pantalla": "que no confunda distancia con misterio ni silencio con profundidad.",
+        "vo": "que no confunda distancia con misterio ni silencio con profundidad."
+      },
+      {
+        "tiempo": "19–26 s",
+        "motion": "pincel",
+        "texto_pantalla": "Porque yo también quiero descansar en el lugar donde me quieren.",
+        "destacado": "descansar",
+        "vo": "Porque yo también quiero descansar en el lugar donde me quieren."
+      },
+      {
+        "tiempo": "26–30 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano y violonchelo, tempo lento, sin percusión; un final abierto que vuelve al primer acorde para el loop.",
-    "portada": {"texto": "La reciprocidad"},
+    "portada": {
+      "texto": "La reciprocidad"
+    },
     "caption": "Este año no corro detrás de nadie.\nQuiero quedarme donde no haga falta correr.\nMandáselo a quien se cansó de perseguir.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poesiaargentina", "#reciprocidad", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reciprocidad",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-02_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 100,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-02_REEL_02",
@@ -373,17 +985,68 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "afiche", "texto_pantalla": "Este año dejo de correr.", "destacado": "dejo de correr", "vo": ""},
-      {"tiempo": "3–7 s", "motion": "afiche", "texto_pantalla": "Dejo de llegar primero para que me veas llegar.", "vo": ""},
-      {"tiempo": "7–11 s", "motion": "afiche", "texto_pantalla": "Dejo de reírme más fuerte cuando estás cerca.", "vo": ""},
-      {"tiempo": "11–15 s", "motion": "afiche", "texto_pantalla": "Dejo de dejar la puerta entornada.", "destacado": "entornada", "vo": ""},
-      {"tiempo": "15–20 s", "motion": "pincel", "texto_pantalla": "Ahora camino. Si alguien quiere, que me alcance.", "destacado": "que me alcance", "vo": ""},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Este año dejo de correr.",
+        "destacado": "dejo de correr",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "Dejo de llegar primero para que me veas llegar.",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "Dejo de reírme más fuerte cuando estás cerca.",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "Dejo de dejar la puerta entornada.",
+        "destacado": "entornada",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Ahora camino. Si alguien quiere, que me alcance.",
+        "destacado": "que me alcance",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Bajo eléctrico con pulso de caminata y un platillo rozado; clima firme, sin apuro.",
-    "portada": {"texto": "Este año dejo de correr"},
+    "portada": {
+      "texto": "Este año dejo de correr"
+    },
     "caption": "No fueron grandes gestos.\nFueron puertas entornadas y risas un poco más fuertes.\n¿Qué dejás de hacer para que te vean?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#frases", "#reciprocidad", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#frases",
+      "#reciprocidad",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-02_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 67,
+      "tonalidad": "Re menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-02_REEL_03",
@@ -401,16 +1064,63 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "notas", "texto_pantalla": "Hola, ¿cómo pasaste las fiestas?", "borrado": "¿cómo pasaste las fiestas?", "vo": ""},
-      {"tiempo": "5–10 s", "motion": "notas", "texto_pantalla": "Vi algo que te iba a gustar.", "borrado": "Vi algo que te iba a gustar.", "vo": ""},
-      {"tiempo": "10–15 s", "motion": "notas", "texto_pantalla": "¿Seguís con el mismo número?", "borrado": "¿Seguís con el mismo número?", "vo": ""},
-      {"tiempo": "15–20 s", "motion": "palabra", "texto_pantalla": "Guardé el teléfono en el cajón de los cubiertos. Salí a la vereda.", "destacado": "Salí a la vereda.", "vo": ""},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "Hola, ¿cómo pasaste las fiestas?",
+        "borrado": "¿cómo pasaste las fiestas?",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "notas",
+        "texto_pantalla": "Vi algo que te iba a gustar.",
+        "borrado": "Vi algo que te iba a gustar.",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "notas",
+        "texto_pantalla": "¿Seguís con el mismo número?",
+        "borrado": "¿Seguís con el mismo número?",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "palabra",
+        "texto_pantalla": "Guardé el teléfono en el cajón de los cubiertos. Salí a la vereda.",
+        "destacado": "Salí a la vereda.",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Teclas de piano sueltas y un ventilador de fondo; clima de siesta de enero.",
-    "portada": {"texto": "Mensajes que no mandé"},
+    "portada": {
+      "texto": "Mensajes que no mandé"
+    },
     "caption": "Todos los mensajes parecían inocentes.\nTodos eran una forma de ir a buscar.\nMandáselo a quien hoy tiene un «hola» escrito y sin mandar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#notasdelcelular", "#reciprocidad", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#reciprocidad",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-02_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 74,
+      "tonalidad": "Sol mayor",
+      "lufs": -20,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-03_REEL_01",
@@ -429,15 +1139,57 @@
     "duracion_s": 19,
     "voz_en_off": "En el andén me corría siempre, aunque nadie viniera. Hoy me quedé parado en el medio y el subte paró igual.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "En el andén me corría siempre, aunque nadie viniera.", "vo": "En el andén me corría siempre, aunque nadie viniera."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "Hoy me quedé parado en el medio", "destacado": "en el medio", "vo": "Hoy me quedé parado en el medio"},
-      {"tiempo": "11–16 s", "motion": "pincel", "texto_pantalla": "y el subte paró igual.", "destacado": "paró igual", "vo": "y el subte paró igual."},
-      {"tiempo": "16–19 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_anden_subte",
+        "texto_pantalla": "En el andén me corría siempre, aunque nadie viniera.",
+        "vo": "En el andén me corría siempre, aunque nadie viniera."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "book_anden_subte",
+        "texto_pantalla": "Hoy me quedé parado en el medio",
+        "destacado": "en el medio",
+        "vo": "Hoy me quedé parado en el medio"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "pincel",
+        "texto_pantalla": "y el subte paró igual.",
+        "destacado": "paró igual",
+        "vo": "y el subte paró igual."
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Drone de túnel muy bajo y un piano que entra con el frenado; clima urbano y quieto.",
-    "portada": {"texto": "Parado en el medio"},
+    "portada": {
+      "texto": "Parado en el medio"
+    },
     "caption": "Hay gente que se corre aunque nadie venga.\nYo era de esos.\n¿Dónde te quedás parado este año?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#blancoynegro", "#volverauno", "#subte"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#volverauno",
+      "#subte"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-03_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 88,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-03_REEL_02",
@@ -455,16 +1207,65 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "borrado", "texto_pantalla": "Salgo cortado, en el borde.", "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.", "vo": ""},
-      {"tiempo": "5–10 s", "motion": "borrado", "texto_pantalla": "Me pareció un error.", "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.", "vo": ""},
-      {"tiempo": "10–15 s", "motion": "borrado", "texto_pantalla": "Era yo el que se corría.", "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.", "destacado": "Era yo", "vo": ""},
-      {"tiempo": "15–20 s", "motion": "borrado", "texto_pantalla": "Este año quiero salir entero.", "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.", "destacado": "entero", "vo": ""},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "borrado",
+        "texto_pantalla": "Salgo cortado, en el borde.",
+        "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "borrado",
+        "texto_pantalla": "Me pareció un error.",
+        "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "borrado",
+        "texto_pantalla": "Era yo el que se corría.",
+        "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.",
+        "destacado": "Era yo",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "borrado",
+        "texto_pantalla": "Este año quiero salir entero.",
+        "fuente_borrado": "Hay una foto de aquel verano en la que salgo cortado, en el borde, con medio brazo afuera del cuadro. Siempre me pareció un error del que sacaba la foto. Hoy la miré de nuevo y entendí que era yo el que se corría, el que hablaba bajito en las mesas largas, el que pedía lo último. Este año quiero salir entero en las fotos.",
+        "destacado": "entero",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Obturador de cámara como pulso y un pad de cuerdas que crece; clima de álbum viejo.",
-    "portada": {"texto": "Salgo cortado en la foto"},
+    "portada": {
+      "texto": "Salgo cortado en la foto"
+    },
     "caption": "Siempre pensé que era culpa del que sacaba la foto.\nEra yo, corriéndome un poco.\n¿En qué foto salís cortado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poemaborrado", "#volverauno", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#volverauno",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-03_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 66,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-03_REEL_03",
@@ -482,17 +1283,67 @@
     "duracion_s": 29,
     "voz_en_off": "A mi voz, que este año habló bajito: perdón por mandarte siempre al fondo de la garganta, como a la ropa de invierno. Te bajé el volumen en cumpleaños, en reuniones, en la cocina de otro. Este año salís primero. Aunque tiembles. Aunque no te pidan. Hablá a tu tamaño.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "carta", "texto_pantalla": "San Martín, 3 de enero.\nA mi voz, que este año habló bajito:", "vo": "A mi voz, que este año habló bajito:"},
-      {"tiempo": "4–10 s", "motion": "carta", "texto_pantalla": "Perdón por mandarte siempre al fondo de la garganta, como a la ropa de invierno.", "destacado": "como a la ropa de invierno", "vo": "perdón por mandarte siempre al fondo de la garganta, como a la ropa de invierno."},
-      {"tiempo": "10–16 s", "motion": "carta", "texto_pantalla": "Te bajé el volumen en cumpleaños, en reuniones, en la cocina de otro.", "vo": "Te bajé el volumen en cumpleaños, en reuniones, en la cocina de otro."},
-      {"tiempo": "16–22 s", "motion": "carta", "texto_pantalla": "Este año salís primero. Aunque tiembles. Aunque no te pidan.", "vo": "Este año salís primero. Aunque tiembles. Aunque no te pidan."},
-      {"tiempo": "22–26 s", "motion": "pincel", "texto_pantalla": "Hablá a tu tamaño.", "destacado": "a tu tamaño", "vo": "Hablá a tu tamaño."},
-      {"tiempo": "26–29 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 3 de enero.\nA mi voz, que este año habló bajito:",
+        "vo": "A mi voz, que este año habló bajito:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Perdón por mandarte siempre al fondo de la garganta, como a la ropa de invierno.",
+        "destacado": "como a la ropa de invierno",
+        "vo": "perdón por mandarte siempre al fondo de la garganta, como a la ropa de invierno."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "Te bajé el volumen en cumpleaños, en reuniones, en la cocina de otro.",
+        "vo": "Te bajé el volumen en cumpleaños, en reuniones, en la cocina de otro."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "carta",
+        "texto_pantalla": "Este año salís primero. Aunque tiembles. Aunque no te pidan.",
+        "vo": "Este año salís primero. Aunque tiembles. Aunque no te pidan."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hablá a tu tamaño.",
+        "destacado": "a tu tamaño",
+        "vo": "Hablá a tu tamaño."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Voz humana tarareada muy de fondo y un piano que va subiendo de intensidad sin llegar a estallar.",
-    "portada": {"texto": "Carta a mi voz"},
+    "portada": {
+      "texto": "Carta a mi voz"
+    },
     "caption": "Hay voces que pasan años en el placard, al fondo, con la ropa de invierno.\nEsta carta es para sacarla.\nMandáselo a quien habla bajito en la cocina de otro.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#cartas", "#cartasquenoenvie", "#volverauno", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#volverauno",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-03_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 67,
+      "tonalidad": "Do mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-04_REEL_01",
@@ -511,16 +1362,62 @@
     "duracion_s": 22,
     "voz_en_off": "Lunes. El mismo cordón, las mismas botas. Antes esperaba que doblaras la esquina. Ahora espero el verde, y cruzo.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "ha_espera_bn", "texto_pantalla": "Lunes. El mismo cordón, las mismas botas.", "vo": "Lunes. El mismo cordón, las mismas botas."},
-      {"tiempo": "5–10 s", "motion": "foto", "foto": "ha_espera_bn", "texto_pantalla": "Antes esperaba que doblaras la esquina.", "vo": "Antes esperaba que doblaras la esquina."},
-      {"tiempo": "10–15 s", "motion": "palabra", "texto_pantalla": "Ahora espero el verde,", "vo": "Ahora espero el verde,"},
-      {"tiempo": "15–19 s", "motion": "pincel", "texto_pantalla": "y cruzo.", "destacado": "cruzo", "vo": "y cruzo."},
-      {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "ha_espera_bn",
+        "texto_pantalla": "Lunes. El mismo cordón, las mismas botas.",
+        "vo": "Lunes. El mismo cordón, las mismas botas."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "foto": "ha_espera_bn",
+        "texto_pantalla": "Antes esperaba que doblaras la esquina.",
+        "vo": "Antes esperaba que doblaras la esquina."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ahora espero el verde,",
+        "vo": "Ahora espero el verde,"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "y cruzo.",
+        "destacado": "cruzo",
+        "vo": "y cruzo."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Pulso de semáforo sonoro convertido en ritmo y una guitarra limpia; clima de mañana de lunes.",
-    "portada": {"texto": "Ahora espero el verde"},
+    "portada": {
+      "texto": "Ahora espero el verde"
+    },
     "caption": "La espera puede ser la misma y no ser la misma.\nUna es por alguien. La otra es para cruzar.\n¿Qué estás esperando este lunes?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#blancoynegro", "#primerlunes", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#blancoynegro",
+      "#primerlunes",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-04_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 86,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-04_REEL_02",
@@ -538,16 +1435,61 @@
     "duracion_s": 23,
     "voz_en_off": "Vuelvo al escritorio, al saludo del portero, a la planta que nadie riega en enero. La riego yo. Este año empiezo por lo que tengo cerca y está seco.",
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "palabra", "texto_pantalla": "La planta de la oficina", "vo": ""},
-      {"tiempo": "3–9 s", "motion": "palabra", "texto_pantalla": "Vuelvo al escritorio, al saludo del portero, a la planta que nadie riega en enero.", "vo": "Vuelvo al escritorio, al saludo del portero, a la planta que nadie riega en enero."},
-      {"tiempo": "9–14 s", "motion": "palabra", "texto_pantalla": "La riego yo.", "destacado": "yo", "vo": "La riego yo."},
-      {"tiempo": "14–20 s", "motion": "pincel", "texto_pantalla": "Este año empiezo por lo que tengo cerca y está seco.", "destacado": "lo que tengo cerca", "vo": "Este año empiezo por lo que tengo cerca y está seco."},
-      {"tiempo": "20–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "La planta de la oficina",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Vuelvo al escritorio, al saludo del portero, a la planta que nadie riega en enero.",
+        "vo": "Vuelvo al escritorio, al saludo del portero, a la planta que nadie riega en enero."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "La riego yo.",
+        "destacado": "yo",
+        "vo": "La riego yo."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Este año empiezo por lo que tengo cerca y está seco.",
+        "destacado": "lo que tengo cerca",
+        "vo": "Este año empiezo por lo que tengo cerca y está seco."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Marimba suave y un pad tibio; clima de oficina vacía a primera hora.",
-    "portada": {"texto": "La planta de la oficina"},
+    "portada": {
+      "texto": "La planta de la oficina"
+    },
     "caption": "Volver al trabajo después de las fiestas.\nLo primero que encontré fue una planta pidiendo agua.\n¿Qué tenés cerca que está esperando que vuelvas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poesiaargentina", "#primerlunes", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#primerlunes",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-04_REEL_02_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 110,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-04_REEL_03",
@@ -565,16 +1507,68 @@
     "duracion_s": 22,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–3 s", "motion": "afiche", "texto_pantalla": "Volver a la rutina.", "vo": ""},
-      {"tiempo": "3–7 s", "motion": "afiche", "texto_pantalla": "No a la de antes.", "destacado": "No", "vo": ""},
-      {"tiempo": "7–11 s", "motion": "afiche", "texto_pantalla": "Misma hora. Misma parada. Otro asiento.", "destacado": "Otro asiento.", "vo": ""},
-      {"tiempo": "11–15 s", "motion": "afiche", "texto_pantalla": "Del lado de la ventana que no da a tu calle.", "destacado": "no da a tu calle", "vo": ""},
-      {"tiempo": "15–19 s", "motion": "pincel", "texto_pantalla": "Parece poco. Es otra ciudad.", "destacado": "otra ciudad", "vo": ""},
-      {"tiempo": "19–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Volver a la rutina.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "No a la de antes.",
+        "destacado": "No",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "Misma hora. Misma parada. Otro asiento.",
+        "destacado": "Otro asiento.",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "Del lado de la ventana que no da a tu calle.",
+        "destacado": "no da a tu calle",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Parece poco. Es otra ciudad.",
+        "destacado": "otra ciudad",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Percusión seca de caja y un bajo que avanza como un colectivo; clima decidido, sin épica.",
-    "portada": {"texto": "Otro asiento"},
+    "portada": {
+      "texto": "Otro asiento"
+    },
     "caption": "No cambié de trabajo ni de barrio.\nCambié de asiento, y la ventana me mostró otra ciudad.\n¿Qué cambio chico te cambió el camino?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#frases", "#primerlunes", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#frases",
+      "#primerlunes",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-04_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 97,
+      "tonalidad": "Fa mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]

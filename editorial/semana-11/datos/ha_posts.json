@@ -1,0 +1,707 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-23_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Extrañar sin pedir que vuelva",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Anotado en el colectivo",
+    "titulo_nota": "anotado en el colectivo · 23/2",
+    "texto": "A veces extrañar es aceptar que algo fue hermoso.",
+    "destacado": "algo fue hermoso",
+    "arte": {
+      "composicion": "Captura de la app de notas en modo claro, una sola línea con mucho blanco abajo y la hora de edición arriba; resaltador amarillo sobre «algo fue hermoso», sin tachaduras ni correcciones."
+    },
+    "caption": "Me lo escribí volviendo, con la frente contra la ventanilla.\nNo es un mensaje para nadie: es una constancia.\n¿Qué extrañás vos sin pedir que vuelva?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#extrañar",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-23_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Extrañar sin pedir que vuelva",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Guardia en el andén",
+    "texto": "En el andén sigo parándome frente a la puerta de tu vagón. No te espero. Le hago guardia a algo que estuvo bien.",
+    "destacado": "Le hago guardia a algo que estuvo bien.",
+    "arte": {
+      "composicion": "Foto del andén en blanco y negro con grano, la gente de espaldas a la izquierda; el verso en serif blanca en el tercio inferior y una pincelada amarilla bajo «Le hago guardia a algo que estuvo bien.»."
+    },
+    "caption": "El cuerpo vuelve a pararse donde estuvo bien.\nNo es esperar: es hacerle guardia a algo que pasó.\n¿En qué lugar te seguís parando sin darte cuenta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#extrañar",
+      "#subte",
+      "#despedidas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-23_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-23",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-07",
+    "eje": "Extrañar sin pedir que vuelva",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de lo que extraño",
+    "ticket": {
+      "comercio": "MAXIKIOSCO DE LA ESTACIÓN · ABIERTO 24 H · SAN MARTÍN",
+      "lineas": [
+        [
+          "Mensaje escrito y no mandado (x3)",
+          "$ 0"
+        ],
+        [
+          "Dos cuadras de más para pasar por tu esquina",
+          "8 min"
+        ],
+        [
+          "Tu canción en la radio del colectivo, aguantada entera",
+          "3 min 40 s"
+        ],
+        [
+          "Media docena de facturas por costumbre (sobraron tres)",
+          "$ 4.200"
+        ],
+        [
+          "Ganas de que vuelvas",
+          "no se cobra"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "pagado: fue hermoso"
+      ],
+      "pie": "No se aceptan devoluciones de lo vivido."
+    },
+    "texto": "Extrañar es la cuota que se sigue pagando de algo que ya es tuyo.",
+    "destacado": "algo que ya es tuyo",
+    "arte": {
+      "composicion": "Ticket térmico largo y un poco enrulado sobre el mostrador de un kiosco; la línea «Ganas de que vuelvas» marcada con birome y el total con resaltador amarillo; el remate en serif debajo."
+    },
+    "caption": "Hice la cuenta de lo que me cuesta extrañarte.\nNo hay ninguna línea que diga «volvé».\nMandáselo a quien todavía pagás en cuotas sin reclamar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#extrañar",
+      "#barrio",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-24_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que quema también enseña dónde agarrar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Repasador",
+    "titulo_poema": "Repasador",
+    "texto": "La primera vez agarré la pava\ndel mango de metal.\nMe quedó la marca una semana.\n\nDesde entonces\nla agarro con el repasador,\nsin pensarlo.\n\nDe vos me quedó lo mismo:\nno el miedo al fuego,\nla forma de tocarlo.",
+    "destacado": "la forma de tocarlo",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con márgenes generosos; un repasador a cuadros dibujado a lápiz en la esquina inferior y pincelada amarilla bajo «la forma de tocarlo»."
+    },
+    "caption": "La primera quemadura enseña más que cualquier advertencia.\nNo a tenerle miedo al fuego: a saber por dónde agarrarlo.\n¿Qué aprendiste vos quemándote?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#loqueduele",
+      "#aprender",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-24_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Lo que quema también enseña dónde agarrar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La bicicleta (poema borrado)",
+    "fuente_borrado": "Mi viejo me soltó el asiento de la bicicleta en la vereda de la escuela sin avisarme, y yo seguí unos metros creyendo que todavía me sostenía. Me caí contra el cordón y me abrí la rodilla. Lloré más por la sorpresa que por la sangre. Esa tarde aprendí dos cosas que todavía uso: que a veces nadie te sostiene, y que igual se puede volver a subir.",
+    "texto": "me soltó\nsin avisarme\nseguí\ncreyendo que todavía me sostenía\nme abrí\naprendí\nque igual se puede volver a subir",
+    "destacado": "que igual se puede volver a subir",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y, en el margen, una curita dibujada a mano con trazo amarillo."
+    },
+    "caption": "Escribí la tarde en que aprendí a andar en bicicleta y tapé todo lo que sobraba.\nQuedó lo que todavía uso.\n¿Quién te soltó el asiento sin avisarte?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#loqueduele",
+      "#infancia",
+      "#aprender"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-24_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-24",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Lo que quema también enseña dónde agarrar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Aprendido a los golpes",
+    "titulo_nota": "aprendido a los golpes (literal)",
+    "texto": "la plancha no se prueba con la mano\nla puerta del placard de arriba se cierra antes de agacharse\nel agua del termotanque tarda pero quema\nno contestar a las tres de la mañana\n(contestar, pero a la mañana)",
+    "tachado": "no contestar a las tres de la mañana",
+    "destacado": "(contestar, pero a la mañana)",
+    "arte": {
+      "composicion": "Pantalla de la app de notas en modo claro; «no contestar a las tres de la mañana» tachado con un trazo a mano y la línea de abajo marcada con resaltador amarillo."
+    },
+    "caption": "Hay listas que empiezan en la cocina y terminan en el teléfono.\nLa última línea es la que más me costó.\n¿Qué agregarías vos a la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#loqueduele",
+      "#aprender",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-25_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que queda en pie después del final",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Medianera",
+    "titulo_poema": "Medianera",
+    "texto": "Demolieron la casa de la esquina.\nEn la medianera quedó\nel empapelado de una cocina:\nflores chicas, una mancha de humedad,\nel rectángulo limpio\ndonde colgaba un almanaque.\n\nNadie vive ahí.\nPero desde la vereda\nse sigue viendo\ndónde estaba la mesa.",
+    "destacado": "dónde estaba la mesa",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con aire; en el margen derecho, a lápiz, una pared con el contorno de un almanaque arrancado, y pincelada amarilla bajo «dónde estaba la mesa»."
+    },
+    "caption": "Cuando demuelen una casa, la pared del vecino cuenta lo que había adentro.\nLas historias también dejan su medianera.\n¿Qué quedó a la vista cuando algo tuyo se terminó?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#loquequeda",
+      "#barrio",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-25_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-10",
+    "eje": "Lo que queda en pie después del final",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Estela (definición)",
+    "termino": "estela",
+    "categoria": "s. f.",
+    "acepciones": [
+      "Rastro que deja en el agua algo que ya pasó, y que dura más que el paso.",
+      "Lo que una historia deja en la casa cuando termina: una forma de doblar las toallas, una palabra que no era tuya.",
+      "fig. Prueba de que hubo movimiento aunque ya no se vea quién remaba."
+    ],
+    "ejemplo": "Ya no estás, pero cuando algo sale bien sigo diciendo «ahí va» como lo decías vos: es tu estela.",
+    "texto": "Rastro que deja en el agua algo que ya pasó, y que dura más que el paso.",
+    "destacado": "dura más que el paso",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado, término en negrita; una línea ondulada dibujada a mano cruza el pie de la página y resaltador amarillo en «dura más que el paso»."
+    },
+    "caption": "Las historias se terminan y siguen moviendo el agua un rato.\nA veces ese rato es largo.\n¿Qué palabra de otra persona seguís diciendo vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definiciones",
+      "#poesia",
+      "#loquequeda",
+      "#memoria",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-25_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-25",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "Lo que queda en pie después del final",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dos cucharas",
+    "texto": "«Me mudé de barrio, cambié el número, aprendí otra forma de cortar el pan. Todavía saco dos cucharas cuando hago flan.»",
+    "destacado": "Todavía saco dos cucharas",
+    "arte": {
+      "composicion": "Fondo negro, fragmento en serif blanca entre comillas grandes, centrado con mucho aire; subrayado amarillo a mano bajo «Todavía saco dos cucharas»."
+    },
+    "caption": "Uno cambia casi todo cuando algo termina.\nY siempre queda un gesto que no se enteró.\nMandáselo a quien todavía pone un plato de más.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#poesia",
+      "#loquequeda",
+      "#memoria",
+      "#cocina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-26_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "No mudarse a la herida",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El yeso (poema borrado)",
+    "fuente_borrado": "El verano que me quebré el brazo, todos los chicos del barrio me firmaron el yeso con fibra y dibujitos. Cuando me lo sacaron no quise tirarlo: lo guardé en una bolsa arriba del ropero durante años, como si fuera un trofeo. Un día mi vieja lo encontró limpiando y me preguntó, sin enojo, si pensaba seguir viviendo con el brazo roto. Esa misma tarde lo saqué a la vereda.",
+    "texto": "me quebré\nno quise tirarlo\nlo guardé\ndurante años,\nun trofeo.\n¿pensaba seguir viviendo\ncon el brazo roto?",
+    "destacado": "con el brazo roto?",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y una firma infantil dibujada en amarillo, como hecha con fibra sobre un yeso."
+    },
+    "caption": "Escribí sobre un yeso que guardé años arriba del ropero y tapé lo que sobraba.\nQuedó una pregunta que me hizo mi vieja sin enojarse.\n¿Qué herida estás guardando como trofeo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#loqueduele",
+      "#heridas",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-26_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "No mudarse a la herida",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tobillo",
+    "titulo_poema": "Tobillo",
+    "texto": "Me pasé el verano\ncontándole a todos la caída:\nel escalón flojo,\nel ruido del tobillo,\nla guardia a las tres.\n\nLa contaba tan bien\nque la gente se quedaba.\n\nUn día nadie preguntó.\nY me di cuenta de que caminaba\nperfecto\ndesde hacía semanas.",
+    "destacado": "desde hacía semanas",
+    "arte": {
+      "composicion": "Página blanca, poema en serif; una venda elástica dibujada a línea que se desenrolla por el margen y pincelada amarilla bajo «desde hacía semanas»."
+    },
+    "caption": "Hay dolores que contamos tan bien que nos cuesta dejarlos.\nUn día nadie pregunta, y ahí te das cuenta.\n¿Qué historia tuya ya caminás sin rengear?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#loqueduele",
+      "#heridas",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-26_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "No mudarse a la herida",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La columna",
+    "texto": "Esta columna fue durante meses el lugar donde te lloraba. Hoy paso y es una columna. Las cosas vuelven a su tamaño.",
+    "destacado": "Las cosas vuelven a su tamaño.",
+    "arte": {
+      "composicion": "Foto de la columna de piedra en blanco y negro, mirada al costado, grano marcado; verso en serif blanca abajo y pincelada amarilla bajo «Las cosas vuelven a su tamaño.»."
+    },
+    "caption": "Hay lugares que durante un tiempo son el dolor.\nDespués vuelven a ser una esquina, una columna, una calle.\n¿Qué lugar te devolvió su tamaño?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#loqueduele",
+      "#sanmartin",
+      "#heridas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-27_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Quedarse con la forma de mirar que alguien dejó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me enseñó a mirar los techos",
+    "fecha_carta": "San Martín, 27 de febrero de 2027",
+    "texto": "A quien me enseñó a mirar los techos:\nantes de vos caminaba San Martín mirando la vereda, esquivando baldosas flojas. Vos te parabas en cualquier esquina a mostrarme una cúpula, un tanque de agua, un gato dormido en una cornisa. Te fuiste en octubre. Yo sigo levantando la cabeza. Me tropiezo más, es cierto. Pero veo cosas que antes no sabía que estaban arriba.",
+    "destacado": "Yo sigo levantando la cabeza.",
+    "arte": {
+      "composicion": "Hoja de carta con renglones tenues y la fecha manuscrita arriba a la derecha; en el margen, a lápiz, la silueta de una cúpula con un gato en la cornisa y subrayado amarillo bajo «Yo sigo levantando la cabeza.»."
+    },
+    "caption": "Hay personas que se van y te dejan la cabeza levantada.\nTe tropezás más, pero ves otras cosas.\nMandáselo a quien te enseñó a mirar para arriba.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#vinculos",
+      "#sanmartin",
+      "#amarsinpertenecer"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-27_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Quedarse con la forma de mirar que alguien dejó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que miro distinto",
+    "titulo_nota": "cosas que miro distinto (desde vos)",
+    "texto": "la ropa tendida en los balcones\nlos perros atados en la puerta del almacén\nlas manos de la gente en el colectivo\nla luz de las seis contra la pared de enfrente\nque ya no estés\nlo demás lo sigo mirando como me enseñaste",
+    "tachado": "que ya no estés",
+    "destacado": "lo demás lo sigo mirando como me enseñaste",
+    "arte": {
+      "composicion": "Pantalla de notas del celular en modo claro; «que ya no estés» tachado con una raya torcida y resaltador amarillo en la última línea."
+    },
+    "caption": "Alguien se va y te deja los ojos cambiados.\nLo único que no quiero mirar con ellos es su ausencia.\n¿Qué mirás vos con los ojos de otra persona?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#vinculos",
+      "#mirar",
+      "#amarsinpertenecer"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-27_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-10",
+    "eje": "Quedarse con la forma de mirar que alguien dejó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mirada prestada (definición)",
+    "termino": "mirada prestada",
+    "categoria": "loc. s. f.",
+    "acepciones": [
+      "Forma de ver que alguien te deja cuando se va y que no hace falta devolver.",
+      "Costumbre de frenar ante un gato dormido en una ventana o un árbol que florece fuera de fecha, sin acordarte de quién la aprendiste.",
+      "fig. Lo único que se queda cuando se llevan todo lo demás."
+    ],
+    "ejemplo": "Ya no nos hablamos, pero en la verdulería sigo eligiendo la fruta más fea, la más dulce: es su mirada prestada.",
+    "texto": "Forma de ver que alguien te deja cuando se va y que no hace falta devolver.",
+    "destacado": "no hace falta devolver",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado; un par de anteojos dibujados a línea apoyados sobre la página y resaltador amarillo en «no hace falta devolver»."
+    },
+    "caption": "Hay cosas que nadie te devuelve y nadie te reclama.\nLa forma de mirar es una de esas.\nMandáselo a quien te dejó su mirada prestada.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definiciones",
+      "#poesia",
+      "#vinculos",
+      "#mirar",
+      "#amarsinpertenecer"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-28_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-07",
+    "eje": "Fin de febrero: lo que el verano enseñó a los golpes",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de la temporada",
+    "ticket": {
+      "comercio": "PILETA MUNICIPAL · TEMPORADA 2026/27",
+      "lineas": [
+        [
+          "Revisación para entrar al agua",
+          "1 fila larga"
+        ],
+        [
+          "Raspón en la rodilla, borde de la pileta",
+          "$ 0"
+        ],
+        [
+          "Tirarme de cabeza por primera vez",
+          "miedo, pagado entero"
+        ],
+        [
+          "Hombros pelados, el domingo del sol fuerte",
+          "3 noches"
+        ],
+        [
+          "Aprender a flotar sin que nadie me sostenga",
+          "sin cargo"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "un verano que dolió lo justo"
+      ],
+      "pie": "Conserve este ticket: marzo pide comprobante."
+    },
+    "texto": "Cada cosa que aprendí este verano me costó un ardor chiquito.",
+    "destacado": "un ardor chiquito",
+    "arte": {
+      "composicion": "Ticket térmico sobre una toalla a rayas en el borde de una pileta, un poco mojado en una punta; el total marcado con resaltador amarillo y el remate en serif debajo."
+    },
+    "caption": "Último domingo de febrero: hora de hacer la cuenta del verano.\nNada salió gratis, y casi todo valió.\n¿Qué te cobró a vos este verano?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#verano",
+      "#loqueduele",
+      "#aprender"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-28_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Fin de febrero: lo que el verano enseñó a los golpes",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Devolver antes de marzo",
+    "titulo_nota": "devolver antes de marzo",
+    "texto": "la reposera de la vecina\nla llave de la casa de la costa\nel libro con arena entre las páginas\nel enojo de enero\n(ese no es de nadie: lo dejo en la vereda)\nla sombrilla rota (tirarla, en realidad)",
+    "tachado": "el enojo de enero",
+    "destacado": "lo dejo en la vereda",
+    "arte": {
+      "composicion": "Pantalla de notas del celular con brillo de sol; «el enojo de enero» tachado a mano y resaltador amarillo sobre «lo dejo en la vereda»."
+    },
+    "caption": "Las listas de fin de febrero mezclan reposeras con enojos.\nLas reposeras son lo fácil.\n¿Qué tenés vos para devolver antes de que arranque marzo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#verano",
+      "#soltar",
+      "#marzo"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-28_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Fin de febrero: lo que el verano enseñó a los golpes",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La marca de la musculosa",
+    "texto": "La marca de la musculosa\nse borra en dos semanas.\nLo que aprendí este verano\nno se va con el sol.",
+    "destacado": "no se va con el sol",
+    "arte": {
+      "composicion": "Dibujo de una sola línea negra: un hombro con el borde de una musculosa marcado, y debajo una línea de agua; la frontera del bronceado pintada en amarillo."
+    },
+    "caption": "La piel se acuerda del verano un par de semanas.\nLo otro dura más.\n¿Qué te dejó a vos este verano que no se borra con el agua?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#verano",
+      "#loqueduele",
+      "#aprender"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-01_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Marzo: la misma parada, otra persona",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Costura nueva",
+    "texto": "VUELVO A LA RUTINA CON UNA COSTURA NUEVA.",
+    "destacado": "UNA COSTURA NUEVA",
+    "arte": {
+      "composicion": "Afiche negro cuadrado, condensada blanca en dos bloques; una puntada a mano en amarillo cruza «UNA COSTURA NUEVA» como si cerrara la palabra."
+    },
+    "caption": "Marzo vuelve con la misma alarma y la misma parada.\nLo que cambió no se ve desde afuera.\nMandáselo a quien también vuelve hoy con algo cosido.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#marzo",
+      "#transformarse",
+      "#rutina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-01_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "Marzo: la misma parada, otra persona",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de la librería",
+    "ticket": {
+      "comercio": "LIBRERÍA ESCOLAR · VUELTA A CLASES · SAN MARTÍN",
+      "lineas": [
+        [
+          "Cuaderno nuevo, tapa dura",
+          "$ 6.500"
+        ],
+        [
+          "Goma de borrar (por costumbre)",
+          "$ 900"
+        ],
+        [
+          "Lápiz negro, punta recién sacada",
+          "$ 700"
+        ],
+        [
+          "Hojas en blanco para lo que todavía no sé",
+          "sin cargo"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "empezar de nuevo, con lo aprendido"
+      ],
+      "pie": "Cambios solo con ticket. Lo vivido no se cambia."
+    },
+    "texto": "La goma la compré por costumbre: lo de febrero no se borra, se pasa en limpio.",
+    "destacado": "se pasa en limpio",
+    "arte": {
+      "composicion": "Ticket de librería sobre la tapa de un cuaderno nuevo, con un lápiz recién afilado al lado; virutas de lápiz en la mesa y resaltador amarillo en el total."
+    },
+    "caption": "Primer lunes de marzo: la fila en la librería, el cuaderno nuevo.\nLa goma no es para borrar lo que pasó.\n¿Qué estás pasando vos en limpio este marzo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ticket",
+      "#poesia",
+      "#marzo",
+      "#transformarse",
+      "#barrio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-01_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Marzo: la misma parada, otra persona",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Primer lunes (poema borrado)",
+    "fuente_borrado": "El primer lunes de marzo el colectivo vuelve a llenarse y nadie consigue asiento. Yo voy parado, agarrado del caño, con la mochila adelante como todos. En la ventanilla pasa la misma avenida de siempre, el mismo puesto de diarios, la misma farmacia con la cruz verde. Pero me veo reflejado en el vidrio y por un momento no me reconozco: tengo la cara de alguien que aprendió algo en el verano.",
+    "texto": "vuelve a llenarse\nla misma avenida\nde siempre\npero me veo\ny no me reconozco:\nalguien que aprendió algo",
+    "destacado": "alguien que aprendió algo",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema y un reflejo de ventanilla dibujado a línea en amarillo detrás de «me veo»."
+    },
+    "caption": "Escribí el trayecto del primer lunes de marzo y tapé todo lo que se repite.\nQuedó lo que no se repite.\n¿Te reconociste vos en el vidrio del colectivo hoy?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#marzo",
+      "#transformarse",
+      "#colectivo"
+    ]
+  }
+]

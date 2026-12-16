@@ -1,0 +1,1426 @@
+[
+  {
+    "id": "FABBENOK_2027-03-02_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-02",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_reja",
+    "eje": "El año arranca cuando arranca la rutina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El año nuevo de verdad",
+    "concepto": "Fabricio contra la reja, en clave de película: el primero de enero tuvo festejo, pero el año empieza en silencio un martes de marzo con el despertador.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 1 · MARTES 7:10",
+        "vo": null,
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "El primero de enero hubo fuegos artificiales.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–12 s",
+        "motion": "maquina",
+        "texto_pantalla": "El dos de marzo, solo un despertador.",
+        "vo": null,
+        "destacado": "un despertador"
+      },
+      {
+        "tiempo": "12–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie festeja este día. Y es el que de verdad empieza el año.",
+        "vo": null,
+        "foto": "book_reja",
+        "destacado": "de verdad empieza"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso grave de sintetizador analógico en menor, 70 bpm, con un tic de reloj que se suma en la escena 3; corte seco antes de la firma para volver al loop.",
+    "portada": {
+      "texto": "EL AÑO EMPIEZA HOY"
+    },
+    "caption": "No hay cuenta regresiva ni abrazos a medianoche.\nHay un despertador, un colectivo y una lista de cosas que en enero parecían lejanas.\n¿Qué empieza hoy para vos, aunque nadie lo festeje?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#marzo",
+      "#rutina",
+      "#empezar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-02_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-02",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "El año arranca cuando arranca la rutina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me senté a pensar",
+    "concepto": "Fabricio en la silla blanca cuenta en primera persona que enero fue para sentarse a pensar y marzo es para levantarse a hacer; la silla queda vacía al final.",
+    "duracion_s": 25,
+    "voz_en_off": "En enero me senté a pensar qué quería para este año. Pensé bastante. Anoté cosas. Ahora toca la parte que no se hace sentado. No necesito el plan entero: necesito levantarme y hacer la primera cosa de la lista.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "En enero me senté a pensar qué quería.",
+        "vo": "En enero me senté a pensar qué quería para este año.",
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que hice sentado:",
+        "vo": "Pensé bastante. Anoté cosas.",
+        "lineas": [
+          "Pensar",
+          "Anotar",
+          "Imaginar"
+        ]
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Ahora toca la parte que no se hace sentado.",
+        "vo": "Ahora toca la parte que no se hace sentado.",
+        "destacado": "no se hace sentado"
+      },
+      {
+        "tiempo": "15–22 s",
+        "motion": "foto",
+        "texto_pantalla": "No necesito el plan entero. Necesito la primera cosa de la lista.",
+        "vo": "No necesito el plan entero: necesito levantarme y hacer la primera cosa de la lista.",
+        "foto": "book_silla_blanca",
+        "destacado": "la primera cosa"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano eléctrico cálido en mayor con escobillas en la batería, 88 bpm, que se anima apenas en la última frase.",
+    "portada": {
+      "texto": "ME SENTÉ A PENSAR"
+    },
+    "caption": "Pensar es parte del trabajo, pero no es todo el trabajo.\nHay un momento en que la silla ya dio lo que tenía para dar.\n¿Qué cosa de tu lista de enero hacés hoy, de pie?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#marzo",
+      "#accion",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-02_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-02",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "El año arranca cuando arranca la rutina",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Marzo cobra",
+    "concepto": "Tipografía de impacto sobre negro: tres meses en tres verbos, y marzo es el que pasa a cobrar lo que enero prometió.",
+    "duracion_s": 17,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "ENERO PROMETE.",
+        "vo": null,
+        "destacado": "PROMETE"
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "FEBRERO POSTERGA.",
+        "vo": null,
+        "destacado": "POSTERGA"
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "MARZO COBRA.",
+        "vo": null,
+        "destacado": "COBRA"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "PAGALE CON UNA COSA HECHA.",
+        "vo": null,
+        "destacado": "UNA COSA HECHA"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo distorsionado en menor, 96 bpm, un golpe por palabra; vuelve al primer golpe para el loop.",
+    "portada": {
+      "texto": "MARZO COBRA"
+    },
+    "caption": "Las promesas de enero no vencen: se acumulan.\nNo hace falta saldar todo junto. Con una cosa hecha esta semana ya estás al día con vos.\n¿Qué le vas a pagar a marzo?",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#marzo",
+      "#constancia",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-03_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-03",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_camara",
+    "eje": "Llevar a la rutina lo que el verano te dejó pensar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que traigo y lo que dejo",
+    "concepto": "Collage animado: un recorte de Fabricio con la cámara sobre papel, y dos listas pegadas con cinta, lo que trae del verano y lo que deja en diciembre.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Volví. Hice inventario.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que traigo del verano:",
+        "vo": null,
+        "lineas": [
+          "Una idea anotada",
+          "Ganas de ir más lento",
+          "Una pregunta abierta"
+        ]
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que dejo en diciembre:",
+        "vo": null,
+        "lineas": [
+          "El apuro de fin de año",
+          "Decir que sí a todo"
+        ]
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "MARZO CON MENOS PESO.",
+        "vo": null,
+        "destacado": "MENOS PESO"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ukelele y palmas suaves, lo-fi cálido en mayor, 84 bpm, con el sonido de la cinta que se despega en cada cambio de escena.",
+    "portada": {
+      "texto": "LO QUE TRAIGO, LO QUE DEJO"
+    },
+    "caption": "Volver de un descanso es buen momento para revisar qué cargás.\nHay cosas que vale la pena traer y otras que podés dejar en el año pasado.\n¿Qué traés vos y qué dejás?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#verano",
+      "#marzo",
+      "#ideas",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-03_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-03",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Llevar a la rutina lo que el verano te dejó pensar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Apretada en el bolsillo",
+    "concepto": "Fabricio en el andén en plano de cine: el subte vuelve a llenarse en marzo y la idea del verano viaja apretada, hay que cuidar que no se caiga.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 2 · MIÉRCOLES 8:20",
+        "vo": null,
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "El andén vuelve a llenarse. Marzo empuja.",
+        "vo": null,
+        "destacado": "Marzo empuja."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Entre tanta gente, la idea de enero va apretada en el bolsillo.",
+        "vo": null,
+        "destacado": "apretada en el bolsillo"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Que no se te caiga en el apuro.",
+        "vo": null,
+        "foto": "book_anden_subte",
+        "destacado": "Que no se te caiga"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de andén y frenos lejanos, con un piano grave de tres notas en menor que se repite; vuelve al rumor para el loop.",
+    "portada": {
+      "texto": "APRETADA EN EL BOLSILLO"
+    },
+    "caption": "En marzo todo se vuelve a llenar: el subte, la agenda, la cabeza.\nLo que pensaste en enero no desaparece, pero se aprieta y se puede caer.\n¿Cómo vas a cuidar tu idea en la semana más llena?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#subte",
+      "#ideas",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-03_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-03",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_avenida_2",
+    "eje": "Llevar a la rutina lo que el verano te dejó pensar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nota mental de marzo",
+    "concepto": "Fotocopia en alto contraste de Fabricio en la avenida; sobre la imagen se escribe una nota mental a máquina y se corrige la idea de volver a ser el de antes.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Nota mental de marzo.",
+        "vo": null,
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Volver al ritmo de antes.",
+        "vo": null,
+        "tachado": "al ritmo de antes",
+        "correccion": "a la rutina con lo que aprendí"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Descansar no fue retroceder. Fue juntar información.",
+        "vo": null,
+        "destacado": "juntar información"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Misma avenida. Otra cabeza.",
+        "vo": null,
+        "foto": "book_avenida_2",
+        "destacado": "Otra cabeza."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir y un bajo eléctrico sereno en mayor, 78 bpm, con un acorde de guitarra que se sostiene al final.",
+    "portada": {
+      "texto": "NOTA MENTAL DE MARZO"
+    },
+    "caption": "Volver no tiene por qué ser rebobinar.\nPodés retomar la misma rutina con lo que el descanso te mostró.\n¿Qué aprendiste en el verano que no querés perder?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#marzo",
+      "#rutina",
+      "#aprendizaje",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-04_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-04",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Estar ocupado no es estar cambiando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Demasiado ocupado para cambiar",
+    "concepto": "Texto mecanografiado de oficina un jueves: una lista de tareas del día y una frase que se corrige a mano, «muy ocupado» pasa a «demasiado cómodo con lo de siempre».",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Jueves. Tercera reunión del día.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que hice hoy:",
+        "vo": null,
+        "lineas": [
+          "Responder",
+          "Reenviar",
+          "Reprogramar",
+          "Responder otra vez"
+        ]
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "tachado",
+        "texto_pantalla": "Estoy muy ocupado para cambiar.",
+        "vo": null,
+        "tachado": "muy ocupado",
+        "correccion": "demasiado cómodo con lo de siempre"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "¿Cuál de esas cosas te movió un centímetro?",
+        "vo": null,
+        "destacado": "un centímetro"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclado de oficina, clics de mouse y un loop de marimba en mayor, 100 bpm, que se frena de golpe en la corrección.",
+    "portada": {
+      "texto": "MUY OCUPADO PARA CAMBIAR"
+    },
+    "caption": "A veces lo ocupado es un refugio: mientras haya tareas, no hay que decidir nada.\nNo es un reproche. Es una pregunta para hacerse un jueves.\n¿Cuál de tus tareas de hoy te movió un centímetro?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#oficina",
+      "#cambio",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-04_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-04",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_avenida",
+    "eje": "Estar ocupado no es estar cambiando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La pregunta de la noche",
+    "concepto": "Fabricio de frente en la avenida cuenta en primera persona la única pregunta que se hace antes de dormir para distinguir un día ocupado de un día que avanzó.",
+    "duracion_s": 27,
+    "voz_en_off": "Muchas veces terminé el día agotado sin poder decir qué cambió. Ahora me hago una sola pregunta antes de dormir: ¿qué hice hoy que mañana me deje un paso más adelante? Si la respuesta es nada, no me castigo. Mañana empiezo por ahí.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Terminé el día agotado. No sabía qué había cambiado.",
+        "vo": "Muchas veces terminé el día agotado sin poder decir qué cambió.",
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "6–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "¿Qué hice hoy que mañana me deje un paso más adelante?",
+        "vo": "Ahora me hago una sola pregunta antes de dormir: ¿qué hice hoy que mañana me deje un paso más adelante?",
+        "destacado": "un paso más adelante"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "tachado",
+        "texto_pantalla": "Si la respuesta es nada, me castigo.",
+        "vo": "Si la respuesta es nada, no me castigo.",
+        "tachado": "me castigo",
+        "correccion": "empiezo por ahí mañana"
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "foto",
+        "texto_pantalla": "Un día ocupado no es un día que avanzó.",
+        "vo": "Mañana empiezo por ahí.",
+        "foto": "book_avenida",
+        "destacado": "que avanzó"
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica en arpegio lento en mayor, 72 bpm, con un pad suave de fondo que deja aire para la voz.",
+    "portada": {
+      "texto": "LA PREGUNTA DE LA NOCHE"
+    },
+    "caption": "El cansancio no siempre mide el avance.\nUna sola pregunta a la noche puede ordenar la mañana siguiente.\n¿Qué hiciste hoy que te deje un paso más adelante?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#habitos",
+      "#trabajo",
+      "#reflexion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-04_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-04",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_camara",
+    "eje": "Estar ocupado no es estar cambiando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A dónde apunta tu paso",
+    "concepto": "Fabricio camina hacia cámara por la vereda en plano de cine, a contramano del apuro de las seis de la tarde: ir rápido no es ir a algún lado.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 3 · JUEVES 18:40",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "TODOS CAMINAN RÁPIDO.",
+        "vo": null,
+        "destacado": "RÁPIDO"
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ir rápido no es ir a algún lado.",
+        "vo": null,
+        "destacado": "a algún lado"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Fijate a dónde apunta tu paso.",
+        "vo": null,
+        "foto": "book_camara",
+        "destacado": "a dónde apunta"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pasos sobre vereda y un contrabajo pulsado en menor, 92 bpm, que baja de velocidad en la última escena.",
+    "portada": {
+      "texto": "A DÓNDE APUNTA TU PASO"
+    },
+    "caption": "A las seis de la tarde todos parecen saber a dónde van.\nLa prisa es contagiosa; la dirección, no tanto.\n¿A dónde apunta tu paso esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#ciudad",
+      "#rumbo",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-05_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-05",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "Cambiar en serio es lo que repetís cuando nadie mira",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que nadie ve de un cambio",
+    "concepto": "Collage animado: recorte de Fabricio en la estación sobre papel cuadriculado y una lista pegada con cinta de las partes invisibles de cambiar.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que se ve de un cambio: el resultado.",
+        "vo": null,
+        "foto": "book_estacion_anteojos",
+        "destacado": "el resultado"
+      },
+      {
+        "tiempo": "4–12 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que no se ve:",
+        "vo": null,
+        "lineas": [
+          "Despertarse antes",
+          "Decir que no a un plan",
+          "Repetir lo aburrido",
+          "Volver después de fallar"
+        ]
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESO ES EL CAMBIO.",
+        "vo": null,
+        "destacado": "EL CAMBIO"
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo otro es la foto.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Beat lo-fi cálido en mayor, 84 bpm, con un vinilo que cruje y un clic de tijera en cada ítem de la lista.",
+    "portada": {
+      "texto": "LO QUE NADIE VE"
+    },
+    "caption": "Celebramos el resultado y nos salteamos la parte que lo hizo posible.\nLa parte invisible es casi todo el cambio.\n¿Cuál de estas cosas estás haciendo sin que nadie lo vea?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#cambio",
+      "#constancia",
+      "#disciplina",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-05_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-05",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Cambiar en serio es lo que repetís cuando nadie mira",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Seguís",
+    "concepto": "Tipografía de impacto sobre negro con un estribillo seco: nadie mira, seguís; nadie aplaude, seguís; el loop mismo es la idea de repetir.",
+    "duracion_s": 16,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NADIE MIRA.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "SEGUÍS.",
+        "vo": null,
+        "destacado": "SEGUÍS."
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "NADIE APLAUDE.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "golpe",
+        "texto_pantalla": "SEGUÍS. ESO ES CAMBIAR.",
+        "vo": null,
+        "destacado": "ESO ES CAMBIAR."
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo y aplauso de palmas en menor, 104 bpm, que se detiene en «nadie aplaude» y vuelve en «seguís»; termina donde empieza para el loop.",
+    "portada": {
+      "texto": "NADIE MIRA. SEGUÍS."
+    },
+    "caption": "Hay días en que lo único que tenés para mostrar es que no aflojaste.\nEso no sale en ningún resumen del año, pero lo sostiene todo.\nMandáselo a alguien que sigue aunque nadie mire.",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#constancia",
+      "#disciplina",
+      "#viernes",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-05_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-05",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "Cambiar en serio es lo que repetís cuando nadie mira",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Piso por piso",
+    "concepto": "Fabricio sentado en el muro, la torre de vidrio detrás, en plano de cine: nadie vio crecer la torre en un día, y nadie se ve cambiar en una semana.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 5 · VIERNES 20:00",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Esa torre se hizo piso por piso.",
+        "vo": null,
+        "destacado": "piso por piso"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Nadie la vio crecer en un día.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Vos tampoco te vas a ver cambiar en una semana. Seguí igual.",
+        "vo": null,
+        "foto": "book_muro_torre",
+        "destacado": "Seguí igual."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves sostenidas en mayor y un piano lejano, 66 bpm, con viento de ciudad de fondo.",
+    "portada": {
+      "texto": "PISO POR PISO"
+    },
+    "caption": "Miramos los edificios terminados y nos olvidamos de los meses de obra.\nCon uno mismo pasa igual: el cambio está ocurriendo aunque el espejo no avise.\n¿Qué piso estás levantando ahora?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#constancia",
+      "#construir",
+      "#paciencia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-06_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-06",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_pared_calle",
+    "eje": "Cambiar el plan no es fracasar el plan",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 10",
+    "titulo": "Lo que se supone",
+    "concepto": "Fabricio apoyado en la columna cuenta en primera persona que el plan prolijo de enero no sobrevivió a marzo, y que ahí aparecieron las mejores ideas; la frase de la Biblioteca cierra en pantalla.",
+    "duracion_s": 28,
+    "voz_en_off": "En enero armé un plan prolijo. En marzo, la mitad no sirvió. Y justo ahí, cuando dejé de seguirlo al pie de la letra, aparecieron las mejores ideas. La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "En enero armé un plan prolijo.",
+        "vo": "En enero armé un plan prolijo.",
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "En marzo, el plan funcionó.",
+        "vo": "En marzo, la mitad no sirvió.",
+        "tachado": "funcionó",
+        "correccion": "sirvió a medias"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ahí aparecieron las mejores ideas.",
+        "vo": "Y justo ahí, cuando dejé de seguirlo al pie de la letra, aparecieron las mejores ideas.",
+        "destacado": "las mejores ideas"
+      },
+      {
+        "tiempo": "15–25 s",
+        "motion": "foto",
+        "texto_pantalla": "La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.",
+        "vo": "La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.",
+        "foto": "book_pared_calle",
+        "destacado": "qué se supone"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con trémolo y batería de escobillas en mayor, 80 bpm, clima de sábado sin apuro.",
+    "portada": {
+      "texto": "LO QUE SE SUPONE"
+    },
+    "caption": "Los planes sirven para empezar. Después, muchas veces, estorban.\nCuando algo se rompe, queda espacio para pensar distinto.\n¿Qué idea apareció justo cuando tu plan dejó de funcionar?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#creatividad",
+      "#planes",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-06_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-06",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Cambiar el plan no es fracasar el plan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cambió de forma",
+    "concepto": "Fabricio pensativo junto a la columna en plano de cine; la palabra «fracasó» se tacha y se corrige por «cambió de forma».",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 7 · SÁBADO 17:30",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Mi plan fracasó.",
+        "vo": null,
+        "tachado": "fracasó",
+        "correccion": "cambió de forma"
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Antes de decir que fallaste, preguntate qué aprendiste del intento.",
+        "vo": null,
+        "foto": "book_pared_calle_2",
+        "destacado": "qué aprendiste"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano solo en menor que resuelve en mayor en la corrección, 74 bpm, con ruido de calle muy bajo.",
+    "portada": {
+      "texto": "NO FRACASÓ: CAMBIÓ"
+    },
+    "caption": "Hay palabras que cierran puertas antes de tiempo, y «fracaso» es una de ellas.\nMuchas veces lo que pasó es que el plan se transformó.\n¿Qué plan tuyo cambió de forma en lugar de terminar?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#procesovisible",
+      "#planes",
+      "#cambio",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-06_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-06",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_reja",
+    "eje": "Cambiar el plan no es fracasar el plan",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Plan de enero, versión dos",
+    "concepto": "Fotocopia de Fabricio contra la reja; sobre ella, a máquina, se reescribe el plan del año con menos cosas y una que importa.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Plan de enero, versión dos.",
+        "vo": null,
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–11 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que saqué:",
+        "vo": null,
+        "lineas": [
+          "Lo que era para quedar bien",
+          "Lo que no entraba en mi semana",
+          "Lo que era de otro"
+        ]
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Le dejé la que importa. Ahora entra.",
+        "vo": null,
+        "destacado": "Ahora entra."
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Un plan más chico que sí se cumple.",
+        "vo": null,
+        "foto": "book_reja",
+        "destacado": "sí se cumple"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir y un sintetizador cálido en mayor, 86 bpm, con un golpe de caja en cada ítem tachado de la lista.",
+    "portada": {
+      "texto": "PLAN DE ENERO, VERSIÓN 2"
+    },
+    "caption": "A veces el plan no necesita más cosas: necesita menos.\nSacar lo que era para quedar bien deja lugar a lo que importa.\n¿Qué le sacarías a tu plan de enero?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#planes",
+      "#prioridades",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-07_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-07",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "fabricio_palmera",
+    "eje": "Lo nuevo empieza antes de que se note",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie vio crecer la palmera",
+    "concepto": "Fabricio, chico bajo una palmera enorme, cuenta en primera persona que nadie vio crecer ese árbol y que con lo que cambia adentro pasa lo mismo.",
+    "duracion_s": 26,
+    "voz_en_off": "Nadie vio crecer esta palmera. Un día ya estaba, enorme. Con lo que cambia adentro pasa lo mismo. Hoy no lo ves. Mañana tampoco. Pero sigue creciendo mientras vos seguís regando.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie vio crecer esta palmera.",
+        "vo": "Nadie vio crecer esta palmera. Un día ya estaba, enorme.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "Con lo que cambia adentro pasa lo mismo.",
+        "vo": "Con lo que cambia adentro pasa lo mismo.",
+        "destacado": "adentro"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "HOY NO LO VES. MAÑANA TAMPOCO.",
+        "vo": "Hoy no lo ves. Mañana tampoco."
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Pero sigue creciendo mientras seguís regando.",
+        "vo": "Pero sigue creciendo mientras vos seguís regando.",
+        "foto": "fabricio_palmera",
+        "destacado": "seguís regando"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Órgano suave y guitarra acústica en mayor, 68 bpm, con viento entre hojas de fondo; clima de domingo a la tarde.",
+    "portada": {
+      "texto": "NADIE VIO CRECER LA PALMERA"
+    },
+    "caption": "Lo que crece despacio suele ser lo que más dura.\nNo necesitás verlo para seguir cuidándolo.\n¿Qué estás regando aunque todavía no se vea?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#fe",
+      "#paciencia",
+      "#domingo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-07_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-07",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Lo nuevo empieza antes de que se note",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Más de lo que se ve",
+    "concepto": "Texto a máquina que hace un balance de domingo: «no cambié nada» se corrige a mano por «más de lo que se ve», y la lista muestra los cambios chicos.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Balance de domingo.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "No cambié nada.",
+        "vo": null,
+        "tachado": "nada",
+        "correccion": "más de lo que se ve"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que sí:",
+        "vo": null,
+        "lineas": [
+          "Terminé algo",
+          "Dije que no una vez",
+          "Pedí ayuda"
+        ]
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Eso cuenta. Anotalo.",
+        "vo": null,
+        "destacado": "Anotalo."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Beat lo-fi tranquilo en mayor, 76 bpm, con teclas de máquina de escribir como percusión y un acorde de piano al cierre.",
+    "portada": {
+      "texto": "MÁS DE LO QUE SE VE"
+    },
+    "caption": "Los balances del domingo suelen ser injustos con uno mismo.\nSi mirás de cerca, casi siempre hay algo que sí cambió.\n¿Qué anotarías en tu lista de «lo que sí»?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#domingo",
+      "#cambio",
+      "#balance",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-07_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-07",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Lo nuevo empieza antes de que se note",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que cambia de verdad",
+    "concepto": "Tipografía de impacto sobre negro, una línea por golpe: lo que cambia de verdad tarda en verse, y cuando llega, no se va.",
+    "duracion_s": 17,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE CAMBIA",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "DE VERDAD",
+        "vo": null,
+        "destacado": "DE VERDAD"
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "golpe",
+        "texto_pantalla": "TARDA EN VERSE.",
+        "vo": null,
+        "destacado": "TARDA"
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y DESPUÉS NO SE VA.",
+        "vo": null,
+        "destacado": "NO SE VA"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso de bombo suave y un coro sintético sin palabras en mayor, 82 bpm, que crece en la última línea y corta al loop.",
+    "portada": {
+      "texto": "LO QUE CAMBIA DE VERDAD"
+    },
+    "caption": "Lo rápido suele irse igual de rápido.\nLo que tarda en llegar tiene raíz.\nMandáselo a alguien que está cansado de esperar resultados.",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#cambio",
+      "#paciencia",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-08_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-08",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Marzo lo arma alguien: el trabajo que no se ve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Recortes de un lunes",
+    "concepto": "Collage animado: recorte de Fabricio apoyado en la columna y, pegados con cinta, los objetos de un lunes que alguien preparó antes de que empezara.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Lunes. Todo parece listo.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–11 s",
+        "motion": "lista",
+        "texto_pantalla": "Recortes de un lunes:",
+        "vo": null,
+        "lineas": [
+          "La vianda",
+          "La mochila",
+          "Los horarios",
+          "El turno pedido"
+        ]
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "golpe",
+        "texto_pantalla": "TODO ESO LO PENSÓ ALGUIEN.",
+        "vo": null,
+        "destacado": "ALGUIEN"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hoy, antes de arrancar, dale las gracias.",
+        "vo": null,
+        "destacado": "dale las gracias"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ukelele y glockenspiel en mayor, 90 bpm, con el sonido de la cinta al pegar cada recorte.",
+    "portada": {
+      "texto": "RECORTES DE UN LUNES"
+    },
+    "caption": "Un lunes que arranca bien tiene detrás una noche de domingo de alguien.\nNo cuesta nada decirlo en voz alta.\n¿A quién le vas a dar las gracias antes de empezar la semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#lunes",
+      "#gratitud",
+      "#cuidado",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-08_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-08",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_avenida_2",
+    "eje": "Marzo lo arma alguien: el trabajo que no se ve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No es automático",
+    "concepto": "Fabricio de frente en la avenida en plano de cine: la ciudad arranca el lunes como si fuera automática, pero cada persiana la levantó alguien.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 10 · LUNES 8:10",
+        "vo": null,
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "La ciudad arranca. Parece automático.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–12 s",
+        "motion": "tachado",
+        "texto_pantalla": "Todo funciona solo.",
+        "vo": null,
+        "tachado": "solo",
+        "correccion": "porque alguien madrugó"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Cada persiana, cada mostrador, cada aula: alguien la abrió.",
+        "vo": null,
+        "foto": "book_avenida_2",
+        "destacado": "alguien la abrió"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico y batería suave en mayor, 94 bpm, con ruido de persianas que suben al ritmo del bombo.",
+    "portada": {
+      "texto": "NO ES AUTOMÁTICO"
+    },
+    "caption": "Las ciudades parecen máquinas, pero son personas madrugando.\nLo que funciona solo casi nunca funciona solo.\n¿Qué das por automático que en realidad hace alguien?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#ciudad",
+      "#trabajo",
+      "#lunes",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-08_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-08",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida",
+    "eje": "Marzo lo arma alguien: el trabajo que no se ve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hasta que me tocó a mí",
+    "concepto": "Fabricio de frente en la avenida cuenta en primera persona cómo descubrió que lo que en casa «simplemente pasaba» tenía a alguien atrás.",
+    "duracion_s": 28,
+    "voz_en_off": "Durante mucho tiempo pensé que ciertas cosas simplemente pasaban. La ropa limpia, la heladera con algo, el turno pedido. Hasta que me tocó a mí. Ahí entendí que todo lo que funciona tiene a alguien atrás. Hoy quiero decir gracias. Y tomar mi parte.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Pensé que ciertas cosas simplemente pasaban.",
+        "vo": "Durante mucho tiempo pensé que ciertas cosas simplemente pasaban.",
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "lista",
+        "texto_pantalla": "Cosas que «pasaban»:",
+        "vo": "La ropa limpia, la heladera con algo, el turno pedido.",
+        "lineas": [
+          "La ropa limpia",
+          "La heladera con algo",
+          "El turno pedido"
+        ]
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hasta que me tocó a mí.",
+        "vo": "Hasta que me tocó a mí. Ahí entendí que todo lo que funciona tiene a alguien atrás.",
+        "destacado": "me tocó a mí"
+      },
+      {
+        "tiempo": "18–25 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy quiero decir gracias. Y tomar mi parte.",
+        "vo": "Hoy quiero decir gracias. Y tomar mi parte.",
+        "foto": "book_avenida",
+        "destacado": "tomar mi parte"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano acústico íntimo en mayor con un violonchelo que entra en la última frase, 70 bpm.",
+    "portada": {
+      "texto": "HASTA QUE ME TOCÓ A MÍ"
+    },
+    "caption": "Hay trabajos que uno recién entiende cuando le tocan.\nAgradecer está bien. Repartir está mejor.\n¿Qué parte vas a tomar esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#gratitud",
+      "#casa",
+      "#cuidado",
+      "#reels"
+    ]
+  }
+]
