@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca editorial privada</title>
+<meta name="claude:search" content="Biblioteca editorial privada con acceso por usuario y clave. Muestra día por día las piezas de dos cuentas de Instagram: posts, carruseles y reels con sus textos, captions, hashtags, guiones y estado de aprobación, más el laboratorio de dirección de arte y el plan. Estética de afiche negro con amarillo; parece un tablero de calendario editorial o un archivo de diseño.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f3ef,#0b0b0d);--ink:light-dark(#121214,#f4f3ef);--sub:light-dark(#5b5b60,#a5a5ab);--card:light-dark(#ffffff,#151518);--line:light-dark(#dcdad3,#2a2a30);--am:#FFD21F;--az:#1E3BFF;--neg:#0b0b0d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.005em}
+.cond{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.06em}
+
+/* ---------- acceso ---------- */
+#acceso{min-height:100vh;min-height:100dvh;background:var(--neg);color:#f4f3ef;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+#acceso .poster{padding:clamp(28px,6vw,80px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;border-right:1px solid #222}
+#acceso .poster h1{font:400 clamp(56px,10vw,150px)/.88 Anton,Impact,sans-serif;text-transform:uppercase}
+#acceso .poster h1 span{display:block}
+#acceso .poster h1 .x{color:var(--am)}
+#acceso .poster h1 .ha{background:var(--am);color:var(--neg);display:inline-block;padding:0 .08em;transform:rotate(-1.5deg)}
+#acceso .poster p{max-width:44ch;color:#b9b9be;margin:0}
+#acceso form{align-self:center;padding:clamp(28px,6vw,80px);display:grid;gap:18px;max-width:520px;width:100%}
+#acceso label{display:grid;gap:6px;font-weight:600;font-size:15px}
+#acceso input{height:52px;border-radius:0;border:2px solid #3a3a40;background:#111114;padding:0 14px;font-size:17px}
+#acceso input:focus{border-color:var(--am);outline:none}
+#acceso button{height:54px;border:0;background:var(--am);color:var(--neg);font:400 22px/1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+#acceso button[disabled]{opacity:.6;cursor:wait}
+#acceso .err{color:#ff8a8a;min-height:1.5em;margin:0;font-size:15px}
+#acceso .nota{font-size:13px;color:#8c8c92;margin:0}
+@media(max-width:820px){#acceso{grid-template-columns:1fr}#acceso .poster{border-right:0;border-bottom:1px solid #222}}
+
+/* ---------- app ---------- */
+#app[hidden],#acceso[hidden]{display:none}
+header{position:sticky;top:0;z-index:20;background:var(--neg);color:#f4f3ef;border-bottom:3px solid var(--am)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+header .logo{font:400 26px/1 Anton,Impact,sans-serif;letter-spacing:.02em;white-space:nowrap}
+header .logo i{font-style:normal;color:var(--am)}
+nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+nav a{color:#d8d8dc;text-decoration:none;padding:10px 14px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--am);color:var(--neg)}
+@media(max-width:700px){header .wrap{flex-wrap:nowrap;gap:8px}header .logo{display:none}nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:10px 10px}.barra{top:64px}}
+#salir{flex:none;background:none;border:1px solid #444;color:#ddd;min-height:44px;padding:0 14px}
+
+.hero{background:var(--neg);color:#f4f3ef;padding-block:clamp(24px,4vw,48px)}
+.hero.fab{background:var(--az)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h2{font:400 clamp(44px,7vw,92px)/.9 Anton,Impact,sans-serif;text-transform:uppercase}
+.hero p{margin:12px 0 0;max-width:60ch;color:rgba(255,255,255,.82)}
+.cifras{display:flex;gap:28px;flex-wrap:wrap;justify-content:flex-end}
+.cifras div{display:grid}
+.cifras b{font:400 52px/1 Anton,Impact,sans-serif}
+.cifras span{font-size:14px;color:rgba(255,255,255,.8)}
+.cifras .ok b{color:var(--am)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.cifras{justify-content:flex-start}}
+
+.barra{position:sticky;top:64px;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+.barra .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.dias{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 100%}
+.barra select{flex:0 1 auto}
+.dias button{flex:none;border:2px solid var(--line);background:var(--card);padding:6px 12px;min-height:44px;text-align:left;line-height:1.15}
+.dias button b{display:block;font:400 20px/1 Anton,Impact,sans-serif}
+.dias button small{font-size:13px;color:var(--sub)}
+.dias button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.dias button[aria-pressed=true] small{color:inherit;opacity:.8}
+.barra select,.barra input{height:44px;border:2px solid var(--line);background:var(--card);padding:0 10px;font-size:16px}
+.barra input{flex:1 1 180px}
+
+.eje{padding-block:22px 6px}
+.eje h3{font:400 clamp(30px,4vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.eje p{margin:6px 0 0;color:var(--sub)}
+.franja{padding-block:18px 8px;display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);margin-bottom:18px}
+.franja h4{margin:0;font:400 26px/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.franja span{color:var(--sub);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px;padding-bottom:28px}
+.card{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.media{background:#000;position:relative;aspect-ratio:4/5;overflow:hidden}
+.media.reel{aspect-ratio:9/16;max-height:620px}
+.media img,.media video{width:100%;height:100%;object-fit:contain;display:block}
+.media .cargando{position:absolute;inset:0;display:grid;place-items:center;color:#888;font-size:14px}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;scrollbar-width:none}
+.slides>div{flex:0 0 100%;scroll-snap-align:start;height:100%}
+.flechas{position:absolute;bottom:10px;right:10px;display:flex;gap:6px;align-items:center}
+.flechas button{width:44px;height:44px;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:20px}
+.flechas span{background:rgba(0,0,0,.65);color:#fff;font-size:13px;padding:4px 8px}
+.alt{display:flex;gap:6px;padding:8px 10px 0;flex-wrap:wrap}
+.alt button{border:1px solid var(--line);background:none;padding:4px 10px;min-height:36px;font-size:14px}
+.alt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cuerpo{padding:14px 16px 16px;display:grid;gap:10px;flex:1;align-content:start}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--sub)}
+.meta b{color:var(--ink);font-weight:600}
+.estado{font-size:13px;font-weight:600;padding:3px 8px;border-radius:2px}
+.estado.aprobado{background:var(--am);color:#111}
+.estado.borrador{border:1px dashed var(--sub);color:var(--sub)}
+.card h5{margin:0;font-size:17px;line-height:1.25}
+.texto{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.4;white-space:pre-line;margin:0}
+.fab-c .texto{font-family:Inter,system-ui,sans-serif;font-size:16px;font-weight:500}
+details{border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:600;font-size:15px;min-height:32px;display:flex;align-items:center}
+.cap{white-space:pre-line;font-size:15px;margin:8px 0}
+.tags{font-size:14px;color:var(--sub);word-break:break-word}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.acciones button{border:2px solid var(--ink);background:none;padding:0 12px;min-height:40px;font-size:14px;font-weight:600}
+.acciones button.prim{background:var(--ink);color:var(--bg)}
+.lista{margin:8px 0 0;padding-left:20px;font-size:15px}
+.lista li{margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.aviso{background:var(--am);color:#111;padding:12px 16px;font-size:15px}
+
+/* dirección y plan */
+.lab{display:grid;gap:30px;padding-block:24px}
+.lab .fila h3{font:400 28px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:10px}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tres figure{margin:0;border:3px solid transparent;background:#000;position:relative}
+.tres figure.sel{border-color:var(--am)}
+.tres figure img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+.tres figcaption{position:absolute;top:0;left:0;background:#000;color:#fff;font-size:14px;font-weight:600;padding:4px 8px}
+.tres figure.sel figcaption{background:var(--am);color:#111}
+@media(max-width:600px){.tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tres figcaption{font-size:12px}}
+.doc{max-width:860px;padding-block:24px 60px}
+.doc h1{font:400 clamp(34px,5vw,52px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:.4em 0 .4em}
+.doc h2{font:400 32px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:1.4em 0 .5em}
+.doc h3{font-size:20px;margin:1.2em 0 .4em}
+.doc a{color:inherit}
+.doc code{background:var(--card);padding:1px 4px}
+.doc pre{background:var(--card);padding:12px;overflow-x:auto}
+.doc table{display:block;overflow-x:auto}
+.doc blockquote{margin:0;border-left:4px solid var(--am);padding-left:14px}
+.subnav{display:flex;gap:6px;overflow-x:auto;padding-block:14px;border-bottom:1px solid var(--line)}
+.subnav a{flex:none;color:inherit;border:2px solid var(--line);padding:8px 12px;text-decoration:none;font-weight:600;font-size:15px}
+.subnav a[aria-current=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.hojas{display:grid;gap:18px;padding-bottom:40px}
+.hojas img{width:100%;display:block}
+footer{background:var(--neg);color:#9a9aa0;font-size:14px;padding-block:22px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;font-size:15px;z-index:50;display:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<section id="acceso">
+  <div class="poster">
+    <h1><span>Fabbenok</span><span class="x">×</span><span class="ha">Huelga Afectiva</span></h1>
+    <p>Biblioteca editorial privada: piezas, textos, guiones y dirección de arte de diciembre 2026 a marzo 2027.</p>
+  </div>
+  <form id="fAcceso" autocomplete="on">
+    <label for="usuario">Usuario<input id="usuario" name="username" autocomplete="username" required autocapitalize="none" spellcheck="false"></label>
+    <label for="clave">Clave<input id="clave" name="password" type="password" autocomplete="current-password" required></label>
+    <button id="entrar" type="submit">Entrar</button>
+    <p class="err" id="err" role="alert"></p>
+    <p class="nota">El contenido está cifrado: sin usuario y clave correctos no se puede leer ni ver ninguna imagen.</p>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <header><div class="wrap band">
+    <div class="logo">FAB<i>BEN</i>OK × HUELGA</div>
+    <nav id="nav">
+      <a href="#fabbenok">FABBenok</a>
+      <a href="#huelga">Huelga Afectiva</a>
+      <a href="#direccion">Dirección</a>
+      <a href="#plan">Plan</a>
+    </nav>
+    <button id="salir" type="button">Salir</button>
+  </div></header>
+  <main id="main"></main>
+  <footer><div class="wrap band" id="pie"></div></footer>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+{
+const SAL = '__SAL__', ITER = __ITER__, GRUPOS = __GRUPOS__;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+let KEY = null, DATA = null;
+const cache = {};            // grupo -> Promise<{nombre: blobURL}>
+const blobs = {};            // nombre -> Blob
+
+/* ---------- cripto ---------- */
+async function derivar(usuario, clave){
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(usuario.trim().toLowerCase() + '\n' + clave), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2', salt:b64(SAL), iterations:ITER, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, true, ['decrypt']);
+}
+async function descifrar(buf){
+  const t = new TextDecoder().decode(buf).trim(), bin = atob(t), u = new Uint8Array(bin.length);
+  for (let k = 0; k < bin.length; k++) u[k] = bin.charCodeAt(k);
+  return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM', iv:u.slice(0,12)}, KEY, u.slice(12)));
+}
+async function bajar(ruta, progreso){
+  const r = await fetch(ruta);
+  if (!r.ok) throw new Error('No se pudo cargar ' + ruta);
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !progreso) return r.arrayBuffer();
+  const lector = r.body.getReader(), partes = []; let n = 0;
+  for (;;){ const {done, value} = await lector.read(); if (done) break; partes.push(value); n += value.length; progreso(n, total); }
+  const out = new Uint8Array(n); let o = 0; for (const p of partes){ out.set(p, o); o += p.length; }
+  return out.buffer;
+}
+function grupo(g, progreso){
+  if (!cache[g]) cache[g] = (async () => {
+    const plano = await descifrar(await bajar('m/' + g + '.txt', progreso));
+    const dv = new DataView(plano.buffer), hl = dv.getUint32(0);
+    const idx = JSON.parse(new TextDecoder().decode(plano.subarray(4, 4 + hl))), base = 4 + hl, urls = {};
+    for (const [nombre, [o, l, tipo]] of Object.entries(idx)){
+      const b = new Blob([plano.subarray(base + o, base + o + l)], {type:tipo});
+      blobs[nombre] = b; urls[nombre] = URL.createObjectURL(b);
+    }
+    return urls;
+  })().catch(e => { delete cache[g]; throw e; });
+  return cache[g];
+}
+
+/* ---------- acceso ---------- */
+async function abrir(){
+  DATA = JSON.parse(new TextDecoder().decode(await descifrar(await bajar('datos.txt'))));
+}
+$('#fAcceso').addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = $('#entrar'); btn.disabled = true; btn.textContent = 'Verificando…'; $('#err').textContent = '';
+  try {
+    KEY = await derivar($('#usuario').value, $('#clave').value);
+    await abrir();
+    try { sessionStorage.setItem('bib-key', JSON.stringify(await crypto.subtle.exportKey('jwk', KEY))); } catch {}
+    iniciar();
+  } catch (err) {
+    KEY = null;
+    $('#err').textContent = err && err.name === 'OperationError' ? 'Usuario o clave incorrectos.' : 'No se pudo abrir la biblioteca. Probá de nuevo.';
+  } finally { btn.disabled = false; btn.textContent = 'Entrar'; }
+});
+$('#salir').addEventListener('click', () => { try { sessionStorage.removeItem('bib-key'); } catch {} location.hash = ''; location.reload(); });
+
+/* ---------- estado de la vista ---------- */
+const DIAS = ['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+const FORM = {post:'Posts', carrusel:'Carruseles', reel:'Reels'};
+const fecha = f => { const [y,m,d] = f.split('-').map(Number); return new Date(y, m-1, d); };
+const etiquetaDia = f => { const d = fecha(f); return {dia:DIAS[d.getDay()], num:d.getDate() + '/' + (d.getMonth()+1)}; };
+let st = {dia:{}, formato:'', estado:'', q:''};
+try { Object.assign(st, JSON.parse(localStorage.getItem('bib-vista') || '{}')); } catch {}
+const guardar = () => { try { localStorage.setItem('bib-vista', JSON.stringify(st)); } catch {} };
+const toast = t => { const el = $('#toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 1800); };
+let downloads = null;
+
+function iniciar(){
+  $('#acceso').hidden = true; $('#app').hidden = false;
+  const f = new Date(DATA.generado);
+  $('#pie').textContent = `Semana 01 · 15 al 21 de diciembre de 2026 · actualizado el ${f.toLocaleDateString('es-AR')} · contenido cifrado de punta a punta`;
+  window.claude?.use?.('downloads').then(d => { downloads = d; document.body.classList.toggle('con-descargas', !!d); ruta(); }).catch(() => {});
+  ruta();
+}
+window.addEventListener('hashchange', () => { if (DATA) ruta(); });
+function ruta(){
+  const h = location.hash.slice(1) || 'fabbenok';
+  document.querySelectorAll('#nav a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + h ? 'page' : 'false'));
+  if (h === 'huelga') vistaMarca('Huelga Afectiva');
+  else if (h === 'direccion') vistaDireccion();
+  else if (h === 'plan') vistaPlan();
+  else vistaMarca('FABBenok');
+  window.scrollTo(0, 0);
+}
+
+/* ---------- vista de marca ---------- */
+function vistaMarca(marca){
+  const fab = marca === 'FABBenok', its = DATA.items.filter(i => i.marca === marca);
+  const fechas = [...new Set(its.map(i => i.fecha))].sort();
+  const dia = fechas.includes(st.dia[marca]) ? st.dia[marca] : fechas[0];
+  const aprob = its.filter(i => i.estado === 'aprobado').length;
+  $('#main').innerHTML = `
+  <section class="hero band ${fab ? 'fab' : ''}"><div class="wrap">
+    <div><h2>${fab ? 'FABBenok' : 'Huelga Afectiva'}</h2>
+      <p>${fab ? 'Ideas que mueven. Fabricio Benjamín Ortega · @fabbenok.' : 'Palabras que dejan huella. Benjamín Ortega · @huelga.afectiva · @fabbenok.'} Diciembre: volver a creer.</p></div>
+    <div class="cifras"><div><b>${its.length}</b><span>piezas de la semana</span></div><div class="ok"><b>${aprob}</b><span>con texto aprobado</span></div><div><b>${its.length - aprob}</b><span>en borrador</span></div></div>
+  </div></section>
+  <div class="barra band"><div class="wrap">
+    <div class="dias" role="group" aria-label="Día">${fechas.map(f => { const e = etiquetaDia(f); return `<button type="button" data-f="${f}" aria-pressed="${f === dia}"><b>${e.dia} ${e.num.split('/')[0]}</b><small>${esc(its.find(i => i.fecha === f).eje)}</small></button>`; }).join('')}</div>
+    <select id="fFormato" aria-label="Formato"><option value="">Todos los formatos</option>${Object.entries(FORM).map(([k,v]) => `<option value="${k}" ${st.formato===k?'selected':''}>${v}</option>`).join('')}</select>
+    <select id="fEstado" aria-label="Estado"><option value="">Todos los estados</option><option value="aprobado" ${st.estado==='aprobado'?'selected':''}>Aprobados</option><option value="borrador" ${st.estado==='borrador'?'selected':''}>Borradores</option></select>
+    <input id="fQ" type="search" placeholder="Buscar en la semana" aria-label="Buscar" value="${esc(st.q)}">
+  </div></div>
+  <div class="band"><div class="wrap" id="lista"></div></div>`;
+  document.querySelectorAll('.dias button').forEach(b => b.addEventListener('click', () => { st.dia[marca] = b.dataset.f; st.q = ''; guardar(); vistaMarca(marca); }));
+  $('#fFormato').addEventListener('change', e => { st.formato = e.target.value; guardar(); lista(marca, dia); });
+  $('#fEstado').addEventListener('change', e => { st.estado = e.target.value; guardar(); lista(marca, dia); });
+  $('#fQ').addEventListener('input', e => { st.q = e.target.value; guardar(); lista(marca, dia); });
+  lista(marca, dia);
+}
+const HORAS = {post:'Pensamiento y fragmentos', carrusel:'Ideas y literatura', reel:'Emoción y experiencias'};
+function lista(marca, dia){
+  const fab = marca === 'FABBenok', q = st.q.trim().toLowerCase();
+  let its = DATA.items.filter(i => i.marca === marca && (q ? JSON.stringify(i).toLowerCase().includes(q) : i.fecha === dia));
+  if (st.formato) its = its.filter(i => i.formato === st.formato);
+  if (st.estado) its = its.filter(i => i.estado === st.estado);
+  const el = $('#lista');
+  if (!its.length){ el.innerHTML = `<div class="eje"><h3>Nada con ese filtro</h3><p>Probá con otro formato, estado o búsqueda.</p></div>`; return; }
+  const eje = q ? `<div class="eje"><h3>Resultados</h3><p>${its.length} piezas de la semana con «${esc(st.q)}».</p></div>`
+                : `<div class="eje"><h3>${esc(its[0].eje)}</h3><p>${(e => e.dia + ' ' + e.num)(etiquetaDia(dia))} · ${its.length} piezas</p></div>`;
+  const porF = ['post','carrusel','reel'].map(f => [f, its.filter(i => i.formato === f)]).filter(([,a]) => a.length);
+  el.innerHTML = eje + porF.map(([f, a]) => `<div class="franja"><h4>${FORM[f]}</h4><span>${esc(a[0].hora)} h · ${HORAS[f]}</span></div><div class="grid">${a.map(i => tarjeta(i, fab)).join('')}</div>`).join('');
+  const grupos = [...new Set(its.map(i => (fab ? 'fab-' : 'ha-') + i.fecha))];
+  grupos.forEach(g => cargarMedios(g, el));
+  enganchar(el, its);
+}
+const nombres = i => i.formato === 'post' ? [i.id + '.jpg'] : i.formato === 'carrusel' ? i.slides.map((s, k) => `${i.id}_${String(k+1).padStart(2,'0')}.jpg`) : [i.id + '_PORTADA.jpg'];
+function tarjeta(i, fab){
+  const ns = nombres(i), g = (fab ? 'fab-' : 'ha-') + i.fecha;
+  const media = i.formato === 'carrusel'
+    ? `<div class="media" data-g="${g}"><div class="slides" tabindex="0" aria-label="Diapositivas">${ns.map(n => `<div><img alt="" data-n="${esc(n)}"></div>`).join('')}</div><div class="flechas"><button type="button" data-mv="-1" aria-label="Anterior">‹</button><span>1 / ${ns.length}</span><button type="button" data-mv="1" aria-label="Siguiente">›</button></div><div class="cargando">Descifrando…</div></div>`
+    : `<div class="media ${i.formato === 'reel' ? 'reel' : ''}" data-g="${g}"><img alt="" data-n="${esc(ns[0])}"><video controls playsinline preload="metadata" hidden data-v="${esc(i.id)}"></video><div class="cargando">Descifrando…</div></div>`;
+  const alt = i.formato === 'reel' ? `<div class="alt" hidden data-alt="${esc(i.id)}"><button type="button" aria-pressed="true" data-ver="img">Portada</button><button type="button" aria-pressed="false" data-ver="video">Reel animado</button></div>` : '';
+  const texto = i.formato === 'post' ? i.texto : i.formato === 'carrusel' ? (i.slides[0].titular || '') + (i.slides[0].texto ? '\n' + i.slides[0].texto : '') : (i.portada?.texto || '');
+  let extra = '';
+  if (i.formato === 'carrusel') extra = `<details><summary>Diapositivas (${i.slides.length})</summary><ol class="lista">${i.slides.map(s => `<li><b>${esc(s.titular || '')}</b>${s.titular && s.texto ? ' — ' : ''}${esc(s.texto || '')}</li>`).join('')}</ol></details>`;
+  if (i.formato === 'reel') extra = `<details><summary>Guion · ${esc(i.duracion_s)} s</summary><p class="cap"><b>Concepto:</b> ${esc(i.concepto)}</p>${i.voz_en_off ? `<p class="cap"><b>Voz en off:</b>\n${esc(i.voz_en_off)}</p>` : ''}<div class="scroll"><table><thead><tr><th>Tiempo</th><th>Plano</th><th>Cámara</th><th>Texto en pantalla</th></tr></thead><tbody>${(i.storyboard || []).map(s => `<tr><td>${esc(s.tiempo)}</td><td>${esc(s.plano)}</td><td>${esc(s.camara)}</td><td>${esc(s.texto_pantalla)}</td></tr>`).join('')}</tbody></table></div><p class="cap"><b>Fotografía:</b> ${esc(i.direccion_fotografia)}\n<b>Edición:</b> ${esc(i.ritmo_edicion)}\n<b>Música:</b> ${esc(i.musica)}</p></details>`;
+  if (i.formato === 'post' && i.arte) extra = `<details><summary>Dirección de arte</summary><p class="cap">${['composicion','fondo','tipografia','paleta','ilustracion','foto'].filter(k => i.arte[k]).map(k => `<b>${k[0].toUpperCase() + k.slice(1)}:</b> ${esc(i.arte[k])}`).join('\n')}</p></details>`;
+  return `<article class="card ${fab ? 'fab-c' : 'ha-c'}" data-id="${esc(i.id)}">${media}${alt}<div class="cuerpo">
+    <div class="meta"><b>${esc(i.hora)} h</b><span>${FORM[i.formato].slice(0,-1).replace('Carrusele','Carrusel')} ${i.numero}</span><span>${esc(i.plano)}</span><span class="estado ${esc(i.estado)}">${i.estado === 'aprobado' ? 'Aprobado' : 'Borrador'}</span></div>
+    <h5>${esc(i.titulo)}</h5>
+    ${texto ? `<p class="texto">${esc(texto)}</p>` : ''}
+    <details><summary>Caption y hashtags</summary><p class="cap">${esc(i.caption)}</p><p class="tags">${esc((i.hashtags || []).join(' '))}</p></details>
+    ${extra}
+    <div class="acciones"><button type="button" class="prim" data-copiar="cap">Copiar caption</button><button type="button" data-copiar="txt">Copiar texto</button><button type="button" data-bajar="1" ${downloads ? '' : 'hidden'}>${i.formato === 'carrusel' ? 'Descargar carrusel (.zip)' : 'Descargar imagen'}</button><button type="button" data-bajarv="1" hidden>Descargar reel (.mp4)</button></div>
+    <p class="meta">${esc(i.fuente || 'Nuevo')}</p>
+  </div></article>`;
+}
+async function cargarMedios(g, el){
+  const cajas = [...el.querySelectorAll(`.media[data-g="${g}"]`)];
+  const msg = t => cajas.forEach(c => { const m = c.querySelector('.cargando'); if (m) m.textContent = t; });
+  try {
+    const urls = await grupo(g, (n, t) => msg(`Descargando ${(n/1048576).toFixed(1)}${t ? ' de ' + (t/1048576).toFixed(1) : ''} MB…`));
+    msg('Descifrando…');
+    cajas.forEach(c => {
+      c.querySelectorAll('img[data-n]').forEach(im => { if (urls[im.dataset.n]) im.src = urls[im.dataset.n]; });
+      const v = c.querySelector('video[data-v]');
+      if (v){
+        const mp4 = Object.keys(urls).find(n => n.startsWith(v.dataset.v + '_') && n.endsWith('.mp4'));
+        if (mp4){ v.src = urls[mp4]; v.dataset.n = mp4; const card = c.closest('.card'); card.querySelector('[data-alt]').hidden = false; const bv = card.querySelector('[data-bajarv]'); if (downloads) bv.hidden = false; }
+      }
+      c.querySelector('.cargando')?.remove();
+    });
+  } catch (e) { msg('No se pudo cargar. Recargá la página.'); }
+}
+function enganchar(el, its){
+  const por = Object.fromEntries(its.map(i => [i.id, i]));
+  el.querySelectorAll('.card').forEach(card => {
+    const i = por[card.dataset.id];
+    const sl = card.querySelector('.slides');
+    if (sl){
+      const span = card.querySelector('.flechas span');
+      const n = () => Math.round(sl.scrollLeft / sl.clientWidth);
+      sl.addEventListener('scroll', () => { span.textContent = `${n()+1} / ${sl.children.length}`; }, {passive:true});
+      card.querySelectorAll('[data-mv]').forEach(b => b.addEventListener('click', () => sl.children[Math.max(0, Math.min(sl.children.length-1, n() + +b.dataset.mv))]?.scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'})));
+      sl.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ e.preventDefault(); card.querySelector(`[data-mv="${e.key === 'ArrowRight' ? 1 : -1}"]`).click(); } });
+    }
+    card.querySelectorAll('[data-ver]').forEach(b => b.addEventListener('click', () => {
+      const vid = b.dataset.ver === 'video';
+      card.querySelector('.media img').hidden = vid; const v = card.querySelector('.media video'); v.hidden = !vid; if (!vid) v.pause();
+      card.querySelectorAll('[data-ver]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    }));
+    card.querySelectorAll('[data-copiar]').forEach(b => b.addEventListener('click', async () => {
+      const t = b.dataset.copiar === 'cap' ? i.caption + '\n\n' + (i.hashtags || []).join(' ') : (i.formato === 'post' ? i.texto : i.formato === 'carrusel' ? i.slides.map(s => [s.titular, s.texto].filter(Boolean).join('\n')).join('\n\n') : (i.voz_en_off || i.concepto));
+      try { await navigator.clipboard.writeText(t); toast('Copiado'); } catch { toast('No se pudo copiar'); }
+    }));
+    card.querySelector('[data-bajar]')?.addEventListener('click', async () => {
+      if (!downloads) return;
+      try {
+        if (i.formato === 'carrusel'){
+          const zip = new JSZip(); nombres(i).forEach(n => blobs[n] && zip.file(n, blobs[n]));
+          await downloads.save({filename: i.id + '.zip', data: await zip.generateAsync({type:'blob'})});
+        } else { const n = nombres(i)[0]; await downloads.save({filename: n, data: blobs[n]}); }
+      } catch (e) { if (e?.code !== 'declined') toast('No se pudo descargar'); }
+    });
+    card.querySelector('[data-bajarv]')?.addEventListener('click', async () => {
+      const n = card.querySelector('video').dataset.n;
+      try { await downloads.save({filename: n, data: blobs[n]}); } catch (e) { if (e?.code !== 'declined') toast('No se pudo descargar'); }
+    });
+  });
+}
+
+/* ---------- dirección ---------- */
+const md = t => { try { return DOMPurify.sanitize(marked.parse(t), {FORBID_TAGS:['style','form','input','button','textarea','select','img'], FORBID_ATTR:['style']}); } catch { return '<pre>' + esc(t) + '</pre>'; } };
+const PIEZAS = [['P1','FABBenok · «No confundas estar ocupado…»'],['P2','FABBenok · «Lo que un set me enseñó sobre la fe»'],['P3','FABBenok · «No confundas seguir a todos…»'],['P4','Huelga · «No todo amor necesita un lugar donde quedarse»'],['P5','Huelga · poema «Amar sin pertenecer»'],['P6','Huelga · «Entregar lo que sentís…»']];
+function vistaDireccion(){
+  const sel = Object.keys(DATA.elegidas);
+  $('#main').innerHTML = `<section class="hero band"><div class="wrap"><div><h2>Dirección de arte</h2><p>Seis piezas clave, tres caminos cada una: A editorial premium, B experimental disruptiva, C conceptual cinematográfica. En amarillo, la elegida: ya reemplaza a la versión de plantilla.</p></div><div class="cifras"><div class="ok"><b>6</b><span>elegidas</span></div><div><b>18</b><span>propuestas</span></div></div></div></section>
+  <div class="band"><div class="wrap"><div class="lab">${PIEZAS.map(([p, t]) => `<div class="fila"><h3>${esc(t)}</h3><div class="tres">${['A','B','C'].map(x => `<figure class="${sel.includes(p + '_' + x) ? 'sel' : ''}"><img alt="Propuesta ${x}" data-n="${p}_${x}.jpg"><figcaption>${x}${sel.includes(p + '_' + x) ? ' · elegida' : ''}</figcaption></figure>`).join('')}</div></div>`).join('')}</div>
+  <div class="doc">${md(DATA.docs.direccion)}</div>
+  <h2 class="anton" style="font-size:40px;text-transform:uppercase;margin:10px 0 16px">Hojas de contacto</h2>
+  <div class="hojas"><img alt="Semana de FABBenok" data-n="hoja_contacto_FABBenok.jpg"><img alt="Semana de Huelga Afectiva" data-n="hoja_contacto_HUELGA_AFECTIVA.jpg"></div>
+  <h2 class="anton" style="font-size:40px;text-transform:uppercase;margin:10px 0 16px">Reel animado de FABBenok · prototipo</h2>
+  <div style="max-width:380px;padding-bottom:40px"><video id="proto" controls playsinline style="width:100%;background:#000"></video></div>
+  </div></div>`;
+  grupo('direccion').then(u => document.querySelectorAll('#main img[data-n]').forEach(im => { if (u[im.dataset.n]) im.src = u[im.dataset.n]; })).catch(() => toast('No se pudieron cargar las imágenes'));
+  grupo('fab-2026-12-15').then(u => { const k = Object.keys(u).find(n => n.includes('MOTION_PROTOTIPO')); if (k) $('#proto').src = u[k]; }).catch(() => {});
+}
+
+/* ---------- plan ---------- */
+function vistaPlan(){
+  const docs = [['readme','Estado y pendientes'],['grilla','Grilla de la semana 01'],['tendencias','Tendencias 2025–2026']];
+  const actual = docs.some(d => d[0] === st.doc) ? st.doc : 'readme';
+  $('#main').innerHTML = `<section class="hero band"><div class="wrap"><div><h2>Plan editorial</h2><p>Diciembre 2026 – marzo 2027 · 9 piezas diarias por cuenta. Estado de la producción, grilla de la semana y relevamiento de tendencias.</p></div><div class="cifras"><div><b>1.926</b><span>piezas en el plan</span></div><div class="ok"><b>126</b><span>escritas (semana 01)</span></div></div></div></section>
+  <div class="band"><div class="wrap"><div class="subnav">${docs.map(([k, t]) => `<a href="#plan" data-doc="${k}" aria-current="${k === actual}">${t}</a>`).join('')}</div><div class="doc">${md(DATA.docs[actual])}</div></div></div>`;
+  document.querySelectorAll('[data-doc]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); st.doc = a.dataset.doc; guardar(); vistaPlan(); }));
+}
+
+/* ---------- arranque ---------- */
+(async () => {
+  try {
+    const jwk = sessionStorage.getItem('bib-key');
+    if (jwk){ KEY = await crypto.subtle.importKey('jwk', JSON.parse(jwk), {name:'AES-GCM'}, true, ['decrypt']); await abrir(); iniciar(); }
+  } catch { KEY = null; }
+})();
+}
+</script>
+</body>
+</html>
