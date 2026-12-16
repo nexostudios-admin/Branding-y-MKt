@@ -348,7 +348,7 @@ function cuerpo(item, o){
       const vol = `<div class="volanta"><span><b>${esc(d.volanta || item.eje)}</b></span><span>${o.ctr ? '' : fechaCorta(item.fecha)}</span></div>`;
       const baj = d.bajada && !o.esSlide ? `<div class="bajada">${esc(d.bajada)}</div>` : '';
       return `${(!o.esSlide||o.n===1)?vol:''}<div class="fit" style="justify-content:${o.esSlide?'center':'flex-start'}">${tit}${txt}${baj}${extra}</div><div class="folio">${o.n?String(o.n).padStart(2,'0'):item.numero}</div>`; }
-    case 'FB-08': { const d = o.datos||{};
+    case 'FB-08': { const d = item.estado === 'aprobado' ? {} : (o.datos||{});   // un texto aprobado no se tacha
       const proc = h => d.tachado ? h.replace(esc(d.tachado), `<span class="tach">${esc(d.tachado)}<span class="corr">${esc(d.correccion||'')}</span></span>`) : h;
       const tt = o.titular ? `<div class="slide-titular">${esc(o.titular)}</div>` : '';
       const cuerpoTxt = o.texto ? `<div class="${txtCls}">${proc(marcar(o.texto, o.dest))}</div>` : '';
@@ -365,7 +365,7 @@ function cuerpo(item, o){
       const tt = o.titular ? `<div class="slide-titular">${marcar(o.titular,o.dest)}</div>` : '';
       const rem = o.texto ? `<div class="${tk?'remate':(o.esSlide?'slide-texto':'remate')}">${marcar(o.texto, o.titular?null:o.dest)}</div>` : '';
       return `<div class="fit">${tkt?'':tt}${tkt}${rem}${extra}</div>`; }
-    case 'HA-08': { const d = o.datos||{};
+    case 'HA-08': { const d = item.estado === 'aprobado' ? {} : (o.datos||{});
       const proc = h => d.tachado ? h.replace(esc(d.tachado), `<span class="tach">${esc(d.tachado)}</span>`) : h;
       const tn = o.titular || d.titulo_nota || '';
       return `<div class="barra-nota"><span>‹ Notas</span><span>⋯</span></div><div class="fecha-nota">${fechaLarga(item.fecha)}, ${item.hora}</div><div class="fit">${tn?`<div class="titnota">${esc(tn)}</div>`:''}${o.texto?`<div class="${txtCls}">${proc(marcar(o.texto,o.dest))}<span class="cursor"></span></div>`:''}${extra}</div>`; }

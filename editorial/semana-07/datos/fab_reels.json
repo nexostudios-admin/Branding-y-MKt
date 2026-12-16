@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "FABBENOK_2027-01-26_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Humildad no es esconderse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No es para tanto",
+    "concepto": "Tipografía de impacto sobre negro: la frase con que minimizamos lo propio se da vuelta y muestra a quién le faltó.",
+    "duracion_s": 15,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "«No es para tanto», decís.",
+        "destacado": "No es para tanto",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y lo guardás otro año.",
+        "vo": null
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "Para alguien, era justo eso.",
+        "destacado": "justo eso",
+        "vo": null
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo sintético; tres golpes y un silencio antes de la firma que deja volver al inicio.",
+    "portada": {
+      "texto": "«NO ES PARA TANTO»",
+      "visual": "Fondo negro y la frase en condensada blanca, con «tanto» en amarillo."
+    },
+    "caption": "Le quitamos valor a lo nuestro para no tener que ponerlo a trabajar.\nEs más cómodo, y alguien se queda esperando.\nMandáselo a quien siempre dice «no es para tanto».",
+    "hashtags": [
+      "#fabbenok",
+      "#talento",
+      "#humildad",
+      "#tipografia",
+      "#reels",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-26_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Humildad no es esconderse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie en el andén sabe",
+    "concepto": "Fabricio quieto en el andén lleno: nadie sabe lo que sabe hacer, y no hace falta anunciarlo, pero sí no guardarlo.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Andén lleno. Nadie sabe lo que sabés hacer.",
+        "foto": "book_anden_subte",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Y está bien: no es una vidriera.",
+        "foto": "book_anden_subte",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Pero lo que sabés hacer no es para tenerlo de adorno.",
+        "destacado": "de adorno",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Hoy, que le sirva a alguien.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de andén y un pulso grave que acelera apenas en la frase subrayada; corta seco para el loop.",
+    "portada": {
+      "texto": "NADIE SABE LO QUE SABÉS",
+      "visual": "Fabricio en el andén, texto en condensada blanca sobre la gente de espaldas."
+    },
+    "caption": "No hace falta anunciarlo en el andén.\nAlcanza con no guardarlo cuando alguien lo necesita.\n¿A quién le podría servir hoy lo que sabés?",
+    "hashtags": [
+      "#fabbenok",
+      "#talento",
+      "#subte",
+      "#trabajo",
+      "#humildad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-26_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-26",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Humildad no es esconderse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Le dije humildad al miedo",
+    "concepto": "Fabricio, sereno en la avenida, confiesa en primera persona que llamaba humildad a algo que era miedo; la frase se corrige en pantalla.",
+    "duracion_s": 26,
+    "voz_en_off": "Durante años le dije humildad a algo que era miedo. Miedo a equivocarme delante de otros, miedo a parecer agrandado. Un día entendí que lo que sé hacer no lo inventé yo. Y que esconderlo no era modestia: era no agradecerlo.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Le dije humildad a algo que era miedo.",
+        "foto": "book_avenida_2",
+        "destacado": "miedo",
+        "vo": "Durante años le dije humildad a algo que era miedo. Miedo a equivocarme delante de otros, miedo a parecer agrandado."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "tachado",
+        "texto_pantalla": "Esconderme es ser humilde.",
+        "tachado": "ser humilde",
+        "correccion": "tener miedo",
+        "vo": null
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que sé hacer no lo inventé yo.",
+        "destacado": "no lo inventé yo",
+        "vo": "Un día entendí que lo que sé hacer no lo inventé yo."
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Esconderlo era no agradecerlo.",
+        "foto": "book_avenida_2",
+        "vo": "Y que esconderlo no era modestia: era no agradecerlo."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano lento y cuerdas bajas; deja aire para la voz y se apaga antes de la firma.",
+    "portada": {
+      "texto": "LE DIJE HUMILDAD AL MIEDO",
+      "visual": "Fabricio de frente en la avenida; «miedo» en amarillo."
+    },
+    "caption": "Lo que sabés hacer te lo dieron.\nGuardarlo para que no te critiquen es devolver el regalo sin abrir.\n¿Qué regalo tenés todavía envuelto?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#humildad",
+      "#gratitud",
+      "#primerapersona",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-27_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "El trabajo es para alguien",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Para quién?",
+    "concepto": "Tipografía de impacto: cambiar una palabra de la pregunta («para qué» por «para quién») le pone cara al trabajo.",
+    "duracion_s": 15,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "No preguntes «¿para qué?».",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Preguntá «¿para quién?».",
+        "destacado": "para quién",
+        "vo": null
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "La respuesta tiene cara.",
+        "destacado": "cara",
+        "vo": null
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión seca en tres golpes y un acorde grave que queda suspendido para el loop.",
+    "portada": {
+      "texto": "¿PARA QUIÉN?",
+      "visual": "Fondo negro, signos de pregunta enormes en amarillo."
+    },
+    "caption": "«¿Para qué hago esto?» a veces no tiene respuesta.\n«¿Para quién?» casi siempre sí.\nMandáselo a alguien que está trabajando sin saber para qué.",
+    "hashtags": [
+      "#fabbenok",
+      "#trabajo",
+      "#proposito",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-27_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "El trabajo es para alguien",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Catorce mails, catorce personas",
+    "concepto": "Una lista de tareas escrita a máquina se corrige en pantalla: cada trámite se vuelve una persona.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Tarea de hoy: responder 14 mails.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Responder 14 mails.",
+        "tachado": "14 mails",
+        "correccion": "a 14 personas",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Terminar el informe.",
+        "tachado": "el informe",
+        "correccion": "lo que alguien va a leer",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La tarea es la misma. Cambia para quién.",
+        "destacado": "para quién",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina de escribir sobre un pulso tranquilo; cada tachadura con un golpe de birome.",
+    "portada": {
+      "texto": "14 MAILS, 14 PERSONAS",
+      "visual": "Hoja mecanografiada con «14 mails» tachado y la corrección en amarillo."
+    },
+    "caption": "Una lista de tareas se puede leer como trámites o como personas.\nLa lista no cambia; cambia cómo la hacés.\n¿Cuántas personas hay en tu lista de hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#trabajo",
+      "#procesovisible",
+      "#productividad",
+      "#servir",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-27_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-27",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_camara",
+    "eje": "El trabajo es para alguien",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No en cuántos: en quién",
+    "concepto": "Fabricio camina con la cámara y cuenta que fotografía pensando en una sola persona; esa persona decide los detalles.",
+    "duracion_s": 24,
+    "voz_en_off": "Cuando saco una foto pienso en quién la va a mirar. No en cuántos. En quién. Esa persona cambia todo: dónde me paro, cuánto espero la luz, cuándo disparo. Con cualquier trabajo pasa lo mismo.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Cuando saco una foto pienso en quién la va a mirar.",
+        "foto": "book_camara",
+        "vo": "Cuando saco una foto pienso en quién la va a mirar."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "golpe",
+        "texto_pantalla": "No en cuántos. En quién.",
+        "destacado": "En quién.",
+        "vo": "No en cuántos. En quién."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Esa persona cambia todo:",
+        "lineas": [
+          "Dónde me paro",
+          "Cuánto espero la luz",
+          "Cuándo disparo"
+        ],
+        "vo": "Esa persona cambia todo: dónde me paro, cuánto espero la luz, cuándo disparo."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "foto",
+        "texto_pantalla": "Con cualquier trabajo pasa lo mismo.",
+        "foto": "book_camara",
+        "vo": "Con cualquier trabajo pasa lo mismo."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra limpia en arpegio y obturador de cámara como percusión; termina en el mismo arpegio del inicio.",
+    "portada": {
+      "texto": "NO EN CUÁNTOS: EN QUIÉN",
+      "visual": "Fabricio caminando hacia cámara, texto en condensada abajo."
+    },
+    "caption": "Mil personas es un número. Una es una conversación.\nTrabajar pensando en una cambia hasta los detalles.\n¿Quién es tu una persona?",
+    "hashtags": [
+      "#fabbenok",
+      "#trabajo",
+      "#fotografia",
+      "#creatividad",
+      "#primerapersona",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-28_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "El propósito se encuentra haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Esperando una señal",
+    "concepto": "Collage: el recorte de Fabricio apoyado en la columna espera una señal mientras la calle sigue; la señal llega recién cuando se mueve.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Esperando una señal de cuál es mi propósito.",
+        "foto": "book_pared_calle",
+        "vo": null
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "golpe",
+        "texto_pantalla": "Mientras tanto, la calle sigue.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La señal casi nunca llega antes de moverte.",
+        "destacado": "antes de moverte",
+        "vo": null
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Llega mientras hacés.",
+        "foto": "book_pared_calle",
+        "destacado": "mientras hacés",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Sonido de calle y un bajo que repite dos notas, como un reloj; vuelve al principio sin corte.",
+    "portada": {
+      "texto": "ESPERANDO UNA SEÑAL",
+      "visual": "Recorte de Fabricio contra la columna sobre papel, cinta en las esquinas."
+    },
+    "caption": "Apoyado contra la pared se espera cómodo.\nEl problema es que la señal no suele pasar por ahí.\n¿Cuánto hace que estás esperando una señal?",
+    "hashtags": [
+      "#fabbenok",
+      "#proposito",
+      "#collage",
+      "#trabajo",
+      "#accion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-28_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_cuclillas",
+    "eje": "El propósito se encuentra haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Propósito a la altura del piso",
+    "concepto": "Foto en alto contraste tipo fotocopia: Fabricio en cuclillas con el bolso; el propósito no se ve desde arriba, se arma con lo que hay a mano.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Propósito, versión de piso.",
+        "foto": "book_cuclillas",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "No arranca en la cima. Arranca con lo que tenés al lado.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que hay a mano:",
+        "lineas": [
+          "Un bolso",
+          "Una vereda",
+          "Un día",
+          "Una idea a medias"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Con eso se descubre el resto.",
+        "foto": "book_cuclillas",
+        "destacado": "se descubre",
+        "vo": null
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Beat de fotocopiadora: un zumbido grave y clics secos que marcan cada ítem de la lista.",
+    "portada": {
+      "texto": "PROPÓSITO, VERSIÓN DE PISO",
+      "visual": "Fabricio en cuclillas en alto contraste, texto mecanografiado en una tira de papel."
+    },
+    "caption": "El propósito se imagina en lo alto, como algo que se ve desde lejos.\nSe encuentra a la altura del piso, con lo que hay a mano.\n¿Qué tenés al lado ahora mismo que podrías usar?",
+    "hashtags": [
+      "#fabbenok",
+      "#proposito",
+      "#fotocopia",
+      "#trabajo",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-28_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-28",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "El propósito se encuentra haciendo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mirados juntos",
+    "concepto": "Fabricio en la estación cuenta que esperaba un propósito de golpe y encontró días comunes que, juntos, tenían dirección.",
+    "duracion_s": 25,
+    "voz_en_off": "Pensé que el propósito se descubría de golpe. Que un día lo iba a ver, con cartel y todo. Lo que encontré fue otra cosa: un montón de días comunes, uno atrás del otro. Mirados juntos, tenían una dirección.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Pensé que el propósito se descubría de golpe.",
+        "foto": "book_estacion_anteojos",
+        "vo": "Pensé que el propósito se descubría de golpe."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Un día lo voy a ver con cartel.",
+        "tachado": "con cartel",
+        "correccion": "mirando para atrás",
+        "vo": "Que un día lo iba a ver, con cartel y todo."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Días comunes. Uno atrás del otro.",
+        "vo": "Lo que encontré fue otra cosa: un montón de días comunes, uno atrás del otro."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Mirados juntos, tenían una dirección.",
+        "destacado": "una dirección",
+        "vo": "Mirados juntos, tenían una dirección."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano en notas repetidas, como pasos, que suma un bajo cálido en la última frase.",
+    "portada": {
+      "texto": "MIRADOS JUNTOS",
+      "visual": "Fabricio en la estación con anteojos negros, gente pasando detrás."
+    },
+    "caption": "Ningún día en particular me dijo para qué estaba.\nLo dijeron todos juntos, de a poco.\n¿Qué dirección tienen tus últimos meses?",
+    "hashtags": [
+      "#fabbenok",
+      "#proposito",
+      "#primerapersona",
+      "#constancia",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-29_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "eje": "Seguir a todos no es tener rumbo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La calle va para un lado",
+    "concepto": "Fabricio apoyado en la columna mientras la calle corre: frenar un segundo contra la pared ya es una decisión.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "La calle va para un lado.",
+        "foto": "book_pared_calle",
+        "vo": null
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Casi todos también.",
+        "foto": "book_pared_calle",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Quedarse quieto un segundo no es perderse. Es elegir.",
+        "destacado": "Es elegir.",
+        "vo": null
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "Mirá antes de seguir.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ruido de tránsito que se apaga de golpe en la frase subrayada; un pulso grave retoma para el loop.",
+    "portada": {
+      "texto": "LA CALLE VA PARA UN LADO",
+      "visual": "Fabricio contra la columna con franjas de cine, calle desenfocada detrás."
+    },
+    "caption": "La corriente tiene una fuerza rara: te lleva sin que decidas.\nFrenar un segundo contra la pared ya es una decisión.\n¿Cuándo fue la última vez que frenaste antes de seguir a todos?",
+    "hashtags": [
+      "#fabbenok",
+      "#decisiones",
+      "#rumbo",
+      "#cinematico",
+      "#pensardiferente",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-29_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Seguir a todos no es tener rumbo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mirar al costado",
+    "concepto": "Plano cinematográfico de Fabricio mirando al costado: lo que todos miran ya tiene gente; al costado hay trabajo esperando.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Todos miran para el mismo lado.",
+        "foto": "book_pared_calle_2",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Yo miro al costado.",
+        "foto": "book_pared_calle_2",
+        "destacado": "al costado",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ahí suele estar lo que nadie está haciendo.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y alguien tiene que hacerlo.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Sintetizador suave con una nota que se desvía del acorde en «al costado»; cierra en la tónica para el loop.",
+    "portada": {
+      "texto": "YO MIRO AL COSTADO",
+      "visual": "Fabricio de perfil contra la columna, franjas de cine."
+    },
+    "caption": "Lo que todos miran ya tiene demasiada gente.\nAl costado hay trabajo esperando a alguien.\n¿Qué ves al costado que nadie está mirando?",
+    "hashtags": [
+      "#fabbenok",
+      "#pensardiferente",
+      "#trabajo",
+      "#oportunidad",
+      "#cinematico",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-29_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-29",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_reja",
+    "eje": "Seguir a todos no es tener rumbo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Equivocarte en lo tuyo",
+    "concepto": "Fabricio contra la reja, mano en la cabeza: la duda de salirse de la fila se responde con una cuenta simple.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "La duda de siempre:",
+        "foto": "book_reja",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "¿Y si me equivoco por no hacer lo que hacen todos?",
+        "foto": "book_reja",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "contador",
+        "texto_pantalla": "Vida. Con tu nombre, no con el de todos.",
+        "numero": 1,
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Equivocarte en lo tuyo enseña más que acertar en lo ajeno.",
+        "destacado": "en lo ajeno",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas tensas y bajas que se resuelven en la frase final; silencio corto antes de la firma.",
+    "portada": {
+      "texto": "EQUIVOCARTE EN LO TUYO",
+      "visual": "Fabricio contra la reja de madera, mirada intensa, franjas de cine."
+    },
+    "caption": "Seguir a la mayoría no te salva de equivocarte; solo te da con quién compartir el error.\nEquivocarte en tu dirección, al menos, te enseña algo tuyo.\nMandáselo a quien está dudando si salirse de la fila.",
+    "hashtags": [
+      "#fabbenok",
+      "#decisiones",
+      "#rumbo",
+      "#error",
+      "#pensardiferente",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-30_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "fabricio_palmera",
+    "eje": "Un error no es tu nombre",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 12",
+    "titulo": "Sin convertir el pasado en una condena",
+    "concepto": "Fabricio chico bajo la palmera: la frase de la biblioteca se lee en dos tiempos y el pasado queda como maestro, no como juez.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "A veces el mayor acto de valentía",
+        "foto": "fabricio_palmera",
+        "destacado": "valentía",
+        "vo": null
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "subrayado",
+        "texto_pantalla": "es volver a empezar sin convertir el pasado en una condena.",
+        "destacado": "sin convertir el pasado en una condena",
+        "vo": null
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "El pasado enseña. No sentencia.",
+        "destacado": "No sentencia.",
+        "vo": null
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "foto",
+        "texto_pantalla": "Sentate. Respirá. Volvé.",
+        "foto": "fabricio_palmera",
+        "vo": null
+      },
+      {
+        "tiempo": "20–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano grave y viento suave; un acorde que se abre en la frase subrayada y vuelve al primero para el loop.",
+    "portada": {
+      "texto": "SIN CONDENA",
+      "visual": "Fabricio chiquito bajo la palmera, cielo nublado, franjas de cine."
+    },
+    "caption": "Volver a empezar no es borrar lo que pasó.\nEs dejar de pagar todos los días por algo que ya entendiste.\n¿Qué estás pagando todavía?",
+    "hashtags": [
+      "#fabbenok",
+      "#volveraempezar",
+      "#valentia",
+      "#error",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-30_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Un error no es tu nombre",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Errores que te definen: cero",
+    "concepto": "Tipografía de impacto y un contador que llega a cero: los errores son parte del oficio, no tu nombre.",
+    "duracion_s": 16,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "Tus errores no son tu nombre.",
+        "destacado": "tu nombre",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Son parte del oficio.",
+        "destacado": "oficio",
+        "vo": null
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "contador",
+        "texto_pantalla": "Errores que te definen. Los demás te enseñaron algo.",
+        "numero": 0,
+        "vo": null
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Golpes secos de bombo y un tic de contador que frena en seco en el cero.",
+    "portada": {
+      "texto": "ERRORES QUE TE DEFINEN: 0",
+      "visual": "Un cero enorme en amarillo sobre negro."
+    },
+    "caption": "Contar los errores sirve si es para aprender.\nSi es para definirte, mejor perder la cuenta.\nMandáselo a alguien que lleva la cuenta de más.",
+    "hashtags": [
+      "#fabbenok",
+      "#error",
+      "#fracaso",
+      "#oficio",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-30_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Un error no es tu nombre",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Anotado, no tatuado",
+    "concepto": "Collage de Fabricio en la avenida: el error de la primera vez se anota en una tira de papel y se vuelve a cruzar.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Misma avenida. Segundo intento.",
+        "foto": "book_avenida",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "La primera vez salió mal. Lo anoté. No me lo tatué.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "Ayer es dato. No destino.",
+        "destacado": "No destino.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Cruzo de nuevo.",
+        "foto": "book_avenida",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico con groove lento y bocinas lejanas; el último compás empalma con el primero.",
+    "portada": {
+      "texto": "ANOTADO, NO TATUADO",
+      "visual": "Recorte de Fabricio en la avenida sobre papel, cinta y una tira mecanografiada."
+    },
+    "caption": "Anotar un error sirve para no repetirlo.\nTatuárselo sirve solo para no olvidarlo nunca, y no hace falta tanto.\n¿Qué error estás tratando como un tatuaje?",
+    "hashtags": [
+      "#fabbenok",
+      "#error",
+      "#volveraempezar",
+      "#collage",
+      "#aprendizaje",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-31_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_anden_subte",
+    "eje": "Descansar también es confiar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No soy el que sostiene todo",
+    "concepto": "Fabricio en el andén confiesa que creía que todo se caía si paraba; la frase se corrige y el descanso aparece como confianza.",
+    "duracion_s": 26,
+    "voz_en_off": "Durante un tiempo sentí que si paraba un día, se venía todo abajo. Después entendí algo simple: no soy yo el que sostiene todo. Parar el domingo no es abandonar lo que construyo. Es acordarme de quién lo sostiene.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Si paro un día, se viene todo abajo.",
+        "foto": "book_anden_subte",
+        "vo": "Durante un tiempo sentí que si paraba un día, se venía todo abajo."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Si paro, se cae todo.",
+        "tachado": "se cae todo",
+        "correccion": "sigue todo en pie",
+        "vo": null
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No soy yo el que sostiene todo.",
+        "destacado": "el que sostiene todo",
+        "vo": "Después entendí algo simple: no soy yo el que sostiene todo."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Parar es acordarme de quién lo sostiene.",
+        "foto": "book_anden_subte",
+        "destacado": "quién lo sostiene",
+        "vo": "Parar el domingo no es abandonar lo que construyo. Es acordarme de quién lo sostiene."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Órgano suave y lejano sobre rumor de andén que se va apagando; queda solo una nota larga para el loop.",
+    "portada": {
+      "texto": "NO SOSTENGO TODO",
+      "visual": "Fabricio de pie en el andén con anteojos negros, gente de espaldas."
+    },
+    "caption": "El domingo es buen día para revisar una creencia rara: que todo depende de que sigas.\nNo depende. Y eso, lejos de achicarte, te deja respirar.\n¿Qué estás sosteniendo que no te toca sostener solo?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#descanso",
+      "#domingo",
+      "#primerapersona",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-31_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Descansar también es confiar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que quedó también descansa",
+    "concepto": "Una lista de pendientes escrita a máquina un domingo se corrige en pantalla hasta quedar vacía.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Domingo. Pendientes del viernes:",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que no llegué a hacer:",
+        "lineas": [
+          "Mails",
+          "Informe",
+          "Ordenar la semana"
+        ],
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Hoy hago todo lo que quedó.",
+        "tachado": "todo lo que quedó",
+        "correccion": "nada de eso",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que quedó también descansa.",
+        "destacado": "también descansa",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina que se espacian cada vez más hasta el silencio; un acorde cálido en la última frase.",
+    "portada": {
+      "texto": "LO QUE QUEDÓ TAMBIÉN DESCANSA",
+      "visual": "Hoja mecanografiada con la lista tachada y «nada de eso» a mano en amarillo."
+    },
+    "caption": "Los pendientes no se ofenden si los dejás un día.\nVos sí te gastás si no los dejás nunca.\nMandáselo a quien está abriendo la compu un domingo.",
+    "hashtags": [
+      "#fabbenok",
+      "#domingo",
+      "#descanso",
+      "#procesovisible",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-31_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_avenida_2",
+    "eje": "Descansar también es confiar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Domingo en la avenida",
+    "concepto": "Fabricio de pie en el medio de la avenida de domingo: hasta la ciudad sabe parar un día.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Domingo. La avenida sin apuro.",
+        "foto": "book_avenida_2",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Hasta la ciudad sabe parar un día.",
+        "foto": "book_avenida_2",
+        "destacado": "parar",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "Vos también podés.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambiente de calle vacía con pájaros y una guitarra lenta; casi nada de percusión.",
+    "portada": {
+      "texto": "LA AVENIDA SIN APURO",
+      "visual": "Fabricio sereno en el medio de la avenida, franjas de cine."
+    },
+    "caption": "La misma avenida que el lunes no te deja cruzar, el domingo te deja pararte en el medio.\nLa ciudad descansa sin pedir permiso.\n¿Y vos, a quién le estás pidiendo permiso para parar?",
+    "hashtags": [
+      "#fabbenok",
+      "#domingo",
+      "#descanso",
+      "#ciudad",
+      "#cinematico",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-01_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_cuclillas",
+    "eje": "Trabajar sin apagar lo que sentís",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo nombro",
+    "concepto": "Fabricio en cuclillas en la vereda, lunes: hace inventario de lo que siente, lo nombra en vez de apagarlo y sigue.",
+    "duracion_s": 26,
+    "voz_en_off": "Hay lunes en que siento todo junto: ganas, miedo, cansancio. Antes intentaba apagarlo para poder trabajar. Ahora lo miro un segundo, le pongo nombre y sigo. No se va. Pero deja de manejar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Lunes. Siento todo junto.",
+        "foto": "book_cuclillas",
+        "vo": "Hay lunes en que siento todo junto:"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Inventario de la mañana:",
+        "lineas": [
+          "Ganas",
+          "Miedo",
+          "Cansancio"
+        ],
+        "vo": "ganas, miedo, cansancio."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo apago para poder trabajar.",
+        "tachado": "Lo apago",
+        "correccion": "Lo nombro",
+        "vo": "Antes intentaba apagarlo para poder trabajar. Ahora lo miro un segundo, le pongo nombre y sigo."
+      },
+      {
+        "tiempo": "15–22 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No se va. Pero deja de manejar.",
+        "destacado": "deja de manejar",
+        "vo": "No se va. Pero deja de manejar."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso suave de piano eléctrico y un bajo que entra en la corrección; cierre en silencio breve.",
+    "portada": {
+      "texto": "LO NOMBRO",
+      "visual": "Fabricio en cuclillas mirando a cámara, «nombro» en amarillo."
+    },
+    "caption": "Ponerle nombre a lo que sentís no lo hace desaparecer.\nLo vuelve algo con lo que se puede trabajar.\n¿Cómo se llama lo que sentís esta mañana?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#emociones",
+      "#lunes",
+      "#primerapersona",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-01_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_estacion_anteojos",
+    "eje": "Trabajar sin apagar lo que sentís",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cara de lunes",
+    "concepto": "Fotocopia en alto contraste de Fabricio con anteojos negros en la estación: por fuera, cara de trabajo; por dentro, un lunes entero.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Anteojos negros. Cara de nada.",
+        "foto": "book_estacion_anteojos",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Por fuera, profesional. Por dentro, un lunes entero.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No hace falta mostrarlo todo. Tampoco fingir que no está.",
+        "destacado": "fingir que no está",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Sentir no te saca del trabajo.",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Zumbido de fotocopiadora y un beat lento con clics; la última frase cae sobre un golpe seco.",
+    "portada": {
+      "texto": "CARA DE LUNES",
+      "visual": "Fabricio con anteojos negros en alto contraste, texto mecanografiado en tira de papel."
+    },
+    "caption": "Hay días en que la cara de trabajo es una máscara cómoda.\nNo hace falta sacarla en público, pero sí saber qué hay debajo.\n¿Qué hay debajo de tu cara de lunes?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#lunes",
+      "#fotocopia",
+      "#emociones",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-01_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-01",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "Trabajar sin apagar lo que sentís",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dejate sentir lo que hiciste",
+    "concepto": "Fabricio arriba del muro mira la torre: se cierra un mes de construir y se abre uno de sentir lo construido.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Arriba del muro, mirando lo que hay.",
+        "foto": "book_muro_torre",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Enero entero construyendo.",
+        "foto": "book_muro_torre",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Antes de seguir, dejate sentir lo que hiciste.",
+        "destacado": "dejate sentir",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Febrero: sentir.",
+        "destacado": "sentir",
+        "vo": null
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas cálidas que crecen despacio sobre un pulso grave; el acorde final vuelve al inicial para el loop.",
+    "portada": {
+      "texto": "FEBRERO: SENTIR",
+      "visual": "Fabricio sentado en el muro, torre de vidrio detrás, franjas de cine."
+    },
+    "caption": "Cerramos un mes de construir y empezamos uno de sentir.\nNo son cosas separadas: lo que construís también se siente, y está bien que te emocione.\n¿Qué te emociona de lo que hiciste en enero?",
+    "hashtags": [
+      "#fabbenok",
+      "#febrero",
+      "#sentir",
+      "#construir",
+      "#cinematico",
+      "#reels"
+    ]
+  }
+]

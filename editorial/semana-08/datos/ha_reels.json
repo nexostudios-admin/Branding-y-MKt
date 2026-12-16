@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-02_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-02",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Las manos saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Te debo un abrazo",
+    "concepto": "Carta que se escribe renglón a renglón sobre un abrazo que quedó a medias en una terminal y que los brazos todavía cargan.",
+    "duracion_s": 27,
+    "voz_en_off": "Vos: te debo un abrazo desde la terminal. Me quedó en los brazos, con la forma exacta de tu espalda. Lo cargo cuando abrazo a otros y no les queda. No lo quiero devolver: lo quiero terminar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "Vos: te debo un abrazo desde la terminal.",
+        "vo": "Vos: te debo un abrazo desde la terminal."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "carta",
+        "texto_pantalla": "Me quedó en los brazos, con la forma exacta de tu espalda.",
+        "vo": "Me quedó en los brazos, con la forma exacta de tu espalda."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "carta",
+        "texto_pantalla": "Lo cargo cuando abrazo a otros y no les queda.",
+        "vo": "Lo cargo cuando abrazo a otros y no les queda."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "No lo quiero devolver: lo quiero terminar.",
+        "vo": "No lo quiero devolver: lo quiero terminar.",
+        "destacado": "lo quiero terminar"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla de nylon en arpegio lento, con un bandoneón lejano que sostiene una sola nota; final abierto para el loop.",
+    "portada": {
+      "texto": "Te debo un abrazo"
+    },
+    "caption": "Hay abrazos que se cortan por el anuncio de un micro.\nLos brazos se quedan con la forma, esperando el final.\nMandáselo a quien le debés un abrazo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#reels",
+      "#abrazo",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-02_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-02",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Las manos saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hojas de palmera",
+    "concepto": "Foto en blanco y negro bajo la palmera, con movimiento lento: los dedos repiten un juego de la infancia aunque la cabeza ya perdió la risa de quien lo enseñó.",
+    "duracion_s": 23,
+    "voz_en_off": "Me siento bajo la palmera donde me enseñaste a trenzar hojas. Ya no me acuerdo de cómo era tu risa. Mis dedos trenzan solos, sin preguntarme.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Me siento bajo la palmera donde me enseñaste a trenzar hojas.",
+        "vo": "Me siento bajo la palmera donde me enseñaste a trenzar hojas.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "Ya no me acuerdo de cómo era tu risa.",
+        "vo": "Ya no me acuerdo de cómo era tu risa.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Mis dedos trenzan solos, sin preguntarme.",
+        "vo": "Mis dedos trenzan solos, sin preguntarme.",
+        "destacado": "sin preguntarme"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Viento suave entre hojas como textura y un piano de pocas notas, muy espaciadas; clima de siesta nublada.",
+    "portada": {
+      "texto": "Mis dedos trenzan solos"
+    },
+    "caption": "La memoria de la cabeza se gasta.\nLa de los dedos dura más de lo que uno cree.\n¿Qué juego de chico todavía te sale sin pensar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#poesia",
+      "#manos",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-02_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-02",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Las manos saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El anillo",
+    "concepto": "Nota del celular donde alguien se escribe una orden para dejar un gesto y borra la parte que duele; el pulgar sigue haciéndolo igual.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Dejar de girar el anillo cuando me pongo nervioso. Ya no hay anillo.",
+        "vo": "",
+        "borrado": "Ya no hay anillo."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "El pulgar sigue dando vueltas sobre la marca más clara del dedo.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "La piel tarda más que yo en sacárselo.",
+        "vo": "",
+        "destacado": "tarda más que yo"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Teclado de celular como pulso, con un pad tibio y grave debajo; vuelve al primer tecleo para el loop.",
+    "portada": {
+      "texto": "Ya no hay anillo"
+    },
+    "caption": "Hay gestos que se hacen con algo que ya no está.\nEl dedo da vueltas igual, como quien busca una llave.\nMandáselo a quien todavía gira un anillo invisible.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#reels",
+      "#poesia",
+      "#manos",
+      "#costumbres"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-03_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-03",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "El olor que vuelve sin avisar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Madera mojada",
+    "concepto": "Foto en blanco y negro contra la reja de madera; un olor después de la lluvia corre el calendario para atrás sin pedir permiso.",
+    "duracion_s": 23,
+    "voz_en_off": "La reja del club huele a madera mojada después de la lluvia. Me apoyo y vuelvo a tener catorce años y tu mano en mi nuca. La nariz no sabe qué año es.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "La reja del club huele a madera mojada después de la lluvia.",
+        "vo": "La reja del club huele a madera mojada después de la lluvia.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyo y vuelvo a tener catorce años y tu mano en mi nuca.",
+        "vo": "Me apoyo y vuelvo a tener catorce años y tu mano en mi nuca.",
+        "foto": "book_reja",
+        "destacado": "catorce años"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "La nariz no sabe qué año es.",
+        "vo": "La nariz no sabe qué año es.",
+        "destacado": "qué año es"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Lluvia fina sobre chapa como textura y un contrabajo lento; clima de tarde de tormenta en febrero.",
+    "portada": {
+      "texto": "Madera mojada, catorce años"
+    },
+    "caption": "Después de la lluvia el barrio entero huele a algo que ya pasó.\nY uno vuelve a tener la edad de ese olor.\n¿Qué olor te devuelve a los catorce?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#poesia",
+      "#olores",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-03_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-03",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "El olor que vuelve sin avisar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tostadas",
+    "titulo_poema": "Tostadas",
+    "concepto": "Página blanca donde el poema aparece palabra por palabra mientras un olor ajeno, que sube por el pulmón del edificio, convierte un miércoles en domingo.",
+    "duracion_s": 26,
+    "voz_en_off": "Alguien quema pan en el edificio. Y por un segundo es domingo, es tu cocina, es tarde para todo menos para vos. Abro la ventana. No sé si para que se vaya el olor o para que entre.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Alguien quema pan en el edificio.",
+        "vo": "Alguien quema pan en el edificio."
+      },
+      {
+        "tiempo": "5–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "Y por un segundo es domingo, es tu cocina, es tarde para todo menos para vos.",
+        "vo": "Y por un segundo es domingo, es tu cocina, es tarde para todo menos para vos.",
+        "destacado": "es tu cocina"
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Abro la ventana.",
+        "vo": "Abro la ventana."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "No sé si para que se vaya el olor o para que entre.",
+        "vo": "No sé si para que se vaya el olor o para que entre.",
+        "destacado": "o para que entre"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano grave con notas sueltas y el zumbido de una heladera como fondo; sin percusión, clima de mediodía en departamento.",
+    "portada": {
+      "texto": "Alguien quema pan"
+    },
+    "caption": "Los olores del edificio no tienen dueño.\nPero algunos llegan con nombre y apellido.\n¿Qué olor te hace abrir la ventana?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#olores",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-03_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-03",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "El olor que vuelve sin avisar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lavanda",
+    "concepto": "Afiches negros que enumeran todo lo que se cambió para borrar un olor, hasta descubrir que el olor no estaba en la cama.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Tiré el suavizante.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "afiche",
+        "texto_pantalla": "Cambié las sábanas, la almohada, el colchón.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "afiche",
+        "texto_pantalla": "Sigo despertándome con tu olor.",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "No estaba en la cama. Estaba en mí.",
+        "vo": "",
+        "destacado": "Estaba en mí."
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso electrónico grave y seco, con silencios largos entre golpes; pensado para ver sin sonido y volver a empezar.",
+    "portada": {
+      "texto": "Tiré el suavizante"
+    },
+    "caption": "Uno cambia todo lo que se puede lavar.\nLo demás se queda en la piel.\nMandáselo a quien cambió las sábanas y no alcanzó.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#reels",
+      "#poesia",
+      "#olores",
+      "#ausencia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-04_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-04",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Abrir la mano sin olvidar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La forma de tu mano",
+    "concepto": "Dos párrafos de prosa se tapan de negro hasta que queda un verso: la mano guarda una forma y no se cierra, pero no por esperar.",
+    "duracion_s": 23,
+    "voz_en_off": "Mi mano guarda la forma de la tuya y no la cierra. Abierta, por si acaso. No por si volvés.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "mi mano guarda la forma",
+        "vo": "Mi mano guarda la forma",
+        "fuente_borrado": "En el tren de vuelta noté que mi mano guarda todavía la forma de una manija, de un bolso, de cualquier cosa que haya llevado mucho tiempo."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "de la tuya y no la cierra",
+        "vo": "de la tuya y no la cierra.",
+        "fuente_borrado": "Me miré la palma y me acordé de la tuya, de cómo la llevaba sin apretar, y no la cierra el frío ni el apuro: queda así, entreabierta."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Abierta, por si acaso. No por si volvés.",
+        "vo": "Abierta, por si acaso. No por si volvés.",
+        "destacado": "No por si volvés."
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuerdas graves sostenidas y un traqueteo de tren muy bajo como ritmo; clima de vuelta a casa de noche.",
+    "portada": {
+      "texto": "Mi mano guarda tu forma"
+    },
+    "caption": "Soltar no es cerrar el puño.\nTampoco es dejar la mano estirada esperando.\n¿Cómo quedó tu mano después de soltar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#reels",
+      "#poesia",
+      "#soltar",
+      "#amarsinposeer"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-04_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-04",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Abrir la mano sin olvidar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No te agarré",
+    "concepto": "Afiches negros que cuentan una distancia de diez centímetros y la decisión de no cerrarla.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Podría haberte agarrado del brazo.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "afiche",
+        "texto_pantalla": "Tenía la mano a diez centímetros.",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "No lo hice.",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay amores que se demuestran en lo que no se aprieta.",
+        "vo": "",
+        "destacado": "lo que no se aprieta"
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo legüero muy bajo, un golpe cada dos segundos, y silencio entre golpes; final que vuelve al primer golpe.",
+    "portada": {
+      "texto": "Diez centímetros"
+    },
+    "caption": "Diez centímetros es poco para una mano.\nEs muchísimo para alguien que decide no cerrarlos.\nMandáselo a quien no agarraste del brazo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#reels",
+      "#poesia",
+      "#amarsinposeer",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-04_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-04",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Abrir la mano sin olvidar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La línea del andén",
+    "concepto": "Foto en blanco y negro del andén con movimiento lento; los pies se quedan detrás de la línea donde alguien fue despedido sin retenerlo.",
+    "duracion_s": 28,
+    "voz_en_off": "En este andén te dije que te fueras tranquila. El tren se llevó tu cara. La línea del andén se quedó con mis pies. Todavía me paro detrás, sin pisarla.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "En este andén te dije que te fueras tranquila.",
+        "vo": "En este andén te dije que te fueras tranquila.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "El tren se llevó tu cara. La línea del andén se quedó con mis pies.",
+        "vo": "El tren se llevó tu cara. La línea del andén se quedó con mis pies.",
+        "foto": "book_anden_subte",
+        "destacado": "se quedó con mis pies"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Todavía me paro detrás, sin pisarla.",
+        "vo": "Todavía me paro detrás, sin pisarla."
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Por respeto a lo que dejé ir.",
+        "vo": "",
+        "destacado": "lo que dejé ir"
+      },
+      {
+        "tiempo": "24–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Rumor de subte llegando, frenado y puertas, transformado en un pad grave; piano de dos notas encima.",
+    "portada": {
+      "texto": "Te dije que te fueras"
+    },
+    "caption": "Hay despedidas que se hacen sin retener a nadie.\nEl cuerpo igual se queda parado en el mismo lugar, por respeto.\n¿Dónde te quedaste parado vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#poesia",
+      "#subte",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-05_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-05",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Los pies se saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Camino a casa",
+    "concepto": "En la nota del celular alguien escribe cómo volver a casa y borra la esquina que ya no corresponde; los pies, que no leen notas, doblan igual.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Para volver: tres cuadras derecho, doblar en tu esquina, seguir.",
+        "vo": "",
+        "borrado": "doblar en tu esquina,"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "Borré la esquina de la nota. Los pies no tienen notas.",
+        "vo": "",
+        "destacado": "Los pies no tienen notas."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Igual doblaron. Igual frené.",
+        "vo": "",
+        "destacado": "Igual frené."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pasos sobre vereda como ritmo, grabados de cerca, con un pad cálido; el último paso empalma con el primero.",
+    "portada": {
+      "texto": "Borré tu esquina"
+    },
+    "caption": "Se puede borrar una dirección del celular.\nLa de los pies se borra caminando, y tarda.\nMandáselo a quien todavía dobla en la esquina de antes.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#reels",
+      "#poesia",
+      "#caminar",
+      "#costumbres"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-05_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-05",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Los pies se saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Charcos",
+    "titulo_poema": "Charcos",
+    "concepto": "Página blanca: el poema aparece palabra por palabra como pasos que saltan charcos, hasta que en un salto aparecen dos.",
+    "duracion_s": 23,
+    "voz_en_off": "Después de la tormenta salto los charcos como me enseñaste: mirando el reflejo, no el agua. Salto, y por un segundo caemos los dos del otro lado.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Después de la tormenta salto los charcos",
+        "vo": "Después de la tormenta salto los charcos"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "palabra",
+        "texto_pantalla": "como me enseñaste: mirando el reflejo, no el agua.",
+        "vo": "como me enseñaste: mirando el reflejo, no el agua.",
+        "destacado": "mirando el reflejo"
+      },
+      {
+        "tiempo": "11–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Salto, y por un segundo caemos los dos del otro lado.",
+        "vo": "Salto, y por un segundo caemos los dos del otro lado.",
+        "destacado": "caemos los dos"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Gotas cayendo de un techo como percusión suave, con un piano claro; clima de tarde que se despeja.",
+    "portada": {
+      "texto": "Salto los charcos"
+    },
+    "caption": "Hay cosas que aprendiste de alguien y hacés sin acordarte de quién.\nHasta que un charco te lo recuerda.\n¿Qué gesto te enseñó alguien que ya no está?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#lluvia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-05_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-05",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Los pies se saben el camino",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La baldosa floja",
+    "concepto": "Dos párrafos de prosa se tapan de negro: una baldosa floja que avisaba la llegada sigue avisando aunque ya nadie abra.",
+    "duracion_s": 23,
+    "voz_en_off": "Piso la baldosa floja para escuchar que llegué. Nadie abre ya. La baldosa sigue avisando.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "piso la baldosa floja",
+        "vo": "Piso la baldosa floja",
+        "fuente_borrado": "En la vereda de casa hay una baldosa floja que escupe agua cuando llueve; yo piso la baldosa floja a propósito, desde chico, para escuchar el ruido."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "para escuchar que llegué",
+        "vo": "para escuchar que llegué.",
+        "fuente_borrado": "Mi vieja decía que lo hacía para molestar. Era otra cosa: era para escuchar desde adentro que llegué, que alguien abría la puerta antes del timbre."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Nadie abre ya. La baldosa sigue avisando.",
+        "vo": "Nadie abre ya. La baldosa sigue avisando.",
+        "destacado": "sigue avisando"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Un clac de baldosa suelta como único golpe rítmico, con un drone tibio debajo; clima de noche de barrio.",
+    "portada": {
+      "texto": "Piso la baldosa floja"
+    },
+    "caption": "Toda vereda tiene una baldosa que suena.\nY alguien que la pisaba a propósito para avisar que llegaba.\n¿Cuál era la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#reels",
+      "#poesia",
+      "#barrio",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-06_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-06",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Lo que queda en la piel",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 04",
+    "titulo": "Lo que permanece",
+    "titulo_poema": "Lo que permanece",
+    "concepto": "Carta que se escribe renglón a renglón con el poema completo, como lo que queda escrito en la piel después de un verano: no se ve siempre, pero está.",
+    "duracion_s": 28,
+    "voz_en_off": "Hay historias que terminan sin que desaparezca todo lo que dejaron.\n\nUna canción, una manera de mirar la lluvia, una calle que todavía recuerda lo que nosotros ya no hablamos.\n\nNo todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
+        "vo": "Hay historias que terminan sin que desaparezca todo lo que dejaron."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Una canción, una manera de mirar la lluvia,",
+        "vo": "Una canción, una manera de mirar la lluvia,"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "vo": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "destacado": "una calle que todavía recuerda"
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+        "vo": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+        "destacado": "haber sido hermoso"
+      },
+      {
+        "tiempo": "23–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra de nylon y lluvia muy suave de fondo, en tonalidad menor; una nota sostenida al final para el loop.",
+    "portada": {
+      "texto": "Lo que permanece"
+    },
+    "caption": "El verano se va y deja la marca en la piel.\nAlgunas historias hacen lo mismo, y no por eso fueron un error.\nMandáselo a quien todavía te queda marcado.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#loquepermanece",
+      "#cartas",
+      "#reels",
+      "#poesia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-06_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-06",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_parada_colectivo",
+    "eje": "Lo que queda en la piel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Bronceado de parada",
+    "concepto": "Foto en blanco y negro en la parada de colectivo, con movimiento lento: enero entero de espera quedó escrito en un solo brazo.",
+    "duracion_s": 23,
+    "voz_en_off": "Te esperé en esta parada todo enero, a la hora de más sol. Me quedó el brazo izquierdo más quemado que el derecho. Ya no te espero. Pero la piel tarda un invierno en desteñirse.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Te esperé en esta parada todo enero, a la hora de más sol.",
+        "vo": "Te esperé en esta parada todo enero, a la hora de más sol.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "Me quedó el brazo izquierdo más quemado que el derecho.",
+        "vo": "Me quedó el brazo izquierdo más quemado que el derecho.",
+        "foto": "book_parada_colectivo",
+        "destacado": "más quemado que el derecho"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ya no te espero. Pero la piel tarda un invierno en desteñirse.",
+        "vo": "Ya no te espero. Pero la piel tarda un invierno en desteñirse.",
+        "destacado": "un invierno"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Chicharras de siesta y un colectivo que pasa de largo, filtrados en un pad caluroso; guitarra eléctrica limpia, muy lenta.",
+    "portada": {
+      "texto": "Te esperé todo enero"
+    },
+    "caption": "La espera también broncea.\nDe un solo lado, el que daba a la calle.\n¿Qué espera te dejó marca a vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#poesia",
+      "#verano",
+      "#espera"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-06_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-06",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Lo que queda en la piel",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Raspón",
+    "concepto": "Afiches negros que cuentan una caída en la vereda de alguien: el raspón se cura en una semana; la mano que levantó, nunca.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Me caí en tu vereda.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "afiche",
+        "texto_pantalla": "Me levantaste sin decir nada.",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–12 s",
+        "motion": "afiche",
+        "texto_pantalla": "El raspón se fue en una semana.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Tu mano en mi codo, nunca.",
+        "vo": "",
+        "destacado": "nunca"
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Golpes secos de caja, muy espaciados, con un silencio largo antes del cierre; pensado para ver sin sonido.",
+    "portada": {
+      "texto": "Me caí en tu vereda"
+    },
+    "caption": "Las heridas tienen fecha de alta.\nLas manos que te levantaron, no.\nMandáselo a quien te levantó sin decir nada.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#reels",
+      "#poesia",
+      "#piel",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-07_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-07",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "El lado de la cama que el cuerpo elige",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Medianoche",
+    "titulo_poema": "Medianoche",
+    "concepto": "Página blanca: el poema aparece palabra por palabra como un cuerpo que se da vuelta dormido hacia un lado vacío de la cama.",
+    "duracion_s": 24,
+    "voz_en_off": "A la medianoche me doy vuelta hacia tu lado. No es nostalgia: es la cadera, que aprendió la curva. Me quedo mirando la pared hasta que el cuerpo entiende.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "A la medianoche me doy vuelta hacia tu lado.",
+        "vo": "A la medianoche me doy vuelta hacia tu lado."
+      },
+      {
+        "tiempo": "5–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "No es nostalgia: es la cadera, que aprendió la curva.",
+        "vo": "No es nostalgia: es la cadera, que aprendió la curva.",
+        "destacado": "aprendió la curva"
+      },
+      {
+        "tiempo": "12–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Me quedo mirando la pared hasta que el cuerpo entiende.",
+        "vo": "Me quedo mirando la pared hasta que el cuerpo entiende.",
+        "destacado": "el cuerpo entiende"
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Ventilador de techo como textura y un piano muy bajo, casi susurrado; clima de domingo a la noche.",
+    "portada": {
+      "texto": "Me doy vuelta hacia tu lado"
+    },
+    "caption": "La cabeza se acuesta sola desde hace meses.\nLa cadera todavía no se enteró.\n¿Hacia qué lado te das vuelta dormido?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#domingo",
+      "#costumbres"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-07_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-07",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "El lado de la cama que el cuerpo elige",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sábanas de una plaza",
+    "concepto": "En la nota del celular alguien anota comprar sábanas para una cama más chica y borra la medida: el cuerpo todavía pide el espacio de dos.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Comprar sábanas de una plaza.",
+        "vo": "",
+        "borrado": "de una plaza"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "No me animo a achicar la cama todavía.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "El cuerpo pide espacio para alguien que no viene.",
+        "vo": "",
+        "destacado": "alguien que no viene"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Teclas de celular y un pad grave que respira; al final, el primer tecleo vuelve para cerrar el loop.",
+    "portada": {
+      "texto": "Comprar sábanas de una plaza"
+    },
+    "caption": "Hay compras que uno anota y no hace.\nNo por plata: por medida.\nMandáselo a quien todavía duerme en una cama grande.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#reels",
+      "#poesia",
+      "#domingo",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-07_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-07",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "El lado de la cama que el cuerpo elige",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sábanas tibias",
+    "concepto": "Dos párrafos de prosa se tapan de negro hasta dejar un verso: las telas se enfrían, el cuerpo no.",
+    "duracion_s": 23,
+    "voz_en_off": "Las sábanas guardan el calor un rato y después se rinden. El cuerpo no. El cuerpo sigue tibio de vos.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "las sábanas guardan el calor",
+        "vo": "Las sábanas guardan el calor",
+        "fuente_borrado": "El domingo cambié las sábanas tarde, casi de noche, porque las de abajo todavía guardan el calor de la siesta y me daba pena sacarlas."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "un rato y después se rinden",
+        "vo": "un rato y después se rinden.",
+        "fuente_borrado": "Las estiré en el patio, sobre la soga, y pensé que el algodón resiste un rato y después se rinden todas las telas, como se rinde todo."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "El cuerpo no. El cuerpo sigue tibio de vos.",
+        "vo": "El cuerpo no. El cuerpo sigue tibio de vos.",
+        "destacado": "sigue tibio de vos"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cello grave sostenido y un roce de tela como textura; clima de domingo que se apaga.",
+    "portada": {
+      "texto": "Las sábanas se rinden"
+    },
+    "caption": "Las sábanas se cambian los domingos.\nLo que guarda el cuerpo no tiene día de lavado.\n¿Qué sigue tibio en vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#reels",
+      "#poesia",
+      "#domingo",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-08_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-08",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "Carnaval: el cuerpo se acuerda de la alegría",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El talón",
+    "concepto": "Foto en blanco y negro contra la columna mientras pasa la murga: el pie golpea la pared antes de que la cabeza decida bailar.",
+    "duracion_s": 23,
+    "voz_en_off": "Me apoyo en la columna mientras pasa la murga. No pensaba bailar. El pie golpea la pared al ritmo del bombo. La alegría estaba guardada en el talón.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyo en la columna mientras pasa la murga.",
+        "vo": "Me apoyo en la columna mientras pasa la murga.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "No pensaba bailar. El pie golpea la pared al ritmo del bombo.",
+        "vo": "No pensaba bailar. El pie golpea la pared al ritmo del bombo.",
+        "foto": "book_pared_calle_2",
+        "destacado": "al ritmo del bombo"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "La alegría estaba guardada en el talón.",
+        "vo": "La alegría estaba guardada en el talón.",
+        "destacado": "en el talón"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo y platillo de murga, lejanos, como si llegaran desde otra cuadra; crecen un poco hacia el final y cortan en seco para el loop.",
+    "portada": {
+      "texto": "No pensaba bailar"
+    },
+    "caption": "Uno va al corso a mirar.\nEl talón tiene otros planes.\nMandáselo a quien dice que no baila.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#carnaval",
+      "#murga",
+      "#alegria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-08_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-08",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Carnaval: el cuerpo se acuerda de la alegría",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta al cuerpo",
+    "concepto": "Carta escrita renglón a renglón al propio cuerpo, pidiéndole perdón por un año quieto y dejándolo salir con el bombo de la esquina.",
+    "duracion_s": 28,
+    "voz_en_off": "Cuerpo: perdón por tenerte un año entero quieto, en el borde de la cama y en el borde de las fiestas. Anoche te escuché golpear el piso con el bombo de la esquina. Te dejo salir. Avisame cuando quieras volver.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "carta",
+        "texto_pantalla": "Cuerpo: perdón por tenerte un año entero quieto,",
+        "vo": "Cuerpo: perdón por tenerte un año entero quieto,"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "carta",
+        "texto_pantalla": "en el borde de la cama y en el borde de las fiestas.",
+        "vo": "en el borde de la cama y en el borde de las fiestas."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "carta",
+        "texto_pantalla": "Anoche te escuché golpear el piso con el bombo de la esquina.",
+        "vo": "Anoche te escuché golpear el piso con el bombo de la esquina."
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te dejo salir. Avisame cuando quieras volver.",
+        "vo": "Te dejo salir. Avisame cuando quieras volver.",
+        "destacado": "Te dejo salir."
+      },
+      {
+        "tiempo": "24–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo de murga muy bajo marcando el pulso, con una guitarra criolla encima; la última nota queda abierta.",
+    "portada": {
+      "texto": "Cuerpo: perdón"
+    },
+    "caption": "A veces la carta más difícil no es para otro.\nEs para el cuerpo que tuvimos quieto un año.\n¿Qué le dirías vos al tuyo este carnaval?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#reels",
+      "#carnaval",
+      "#volverauno"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-08_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-08",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Carnaval: el cuerpo se acuerda de la alegría",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lejos del corso",
+    "concepto": "Foto en blanco y negro bajo la palmera, lejos de la fiesta: el corso suena a cuadras y el pecho le contesta igual.",
+    "duracion_s": 23,
+    "voz_en_off": "Desde la plaza se escucha el corso, lejos. Me quedo bajo la palmera. El pecho igual le contesta. No hace falta estar en la fiesta para que el cuerpo la recuerde.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde la plaza se escucha el corso, lejos.",
+        "vo": "Desde la plaza se escucha el corso, lejos.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "foto",
+        "texto_pantalla": "Me quedo bajo la palmera. El pecho igual le contesta.",
+        "vo": "Me quedo bajo la palmera. El pecho igual le contesta.",
+        "foto": "fabricio_palmera",
+        "destacado": "le contesta"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "No hace falta estar en la fiesta para que el cuerpo la recuerde.",
+        "vo": "No hace falta estar en la fiesta para que el cuerpo la recuerde.",
+        "destacado": "el cuerpo la recuerde"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Murga filtrada y lejana, con mucho aire y reverberación, sobre un pad cálido; clima de noche de verano después de la lluvia.",
+    "portada": {
+      "texto": "El corso suena lejos"
+    },
+    "caption": "No todos van al corso.\nAlgunos lo escuchan de lejos y bailan por dentro.\nMandáselo a quien este año eligió la plaza.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#reels",
+      "#carnaval",
+      "#poesia",
+      "#alegria"
+    ]
+  }
+]

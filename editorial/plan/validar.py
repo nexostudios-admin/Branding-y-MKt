@@ -99,7 +99,7 @@ def validar(semana, marca):
                     E('falta texto')
                 if it.get('destacado') and it['destacado'] not in t:
                     E('destacado no es literal de texto')
-                if p == 'FB-08':
+                if p == 'FB-08' and it.get('estado') != 'aprobado':   # un texto aprobado no se interviene
                     if not it.get('tachado') or it['tachado'] not in t or not it.get('correccion'):
                         E('FB-08 necesita tachado (literal de texto) y correccion')
                 if p == 'FB-07' and not (it.get('volanta') and it.get('bajada')):

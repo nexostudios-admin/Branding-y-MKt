@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Motor de reels</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--n:#0B0B0D;--b:#F6F5F1;--az:#1E3BFF;--azn:#081238;--am:#FFD21F;--hn:#0B0B0B;--hb:#F4F3EF;--ham:#F6D11A;--ht:#141414}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#222;width:1080px;height:1920px;overflow:hidden}
+#reel{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter}
+.fab{background:var(--n);color:#fff}
+.ha{background:var(--hb);color:var(--ht)}
+.esc{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.esc.on{visibility:visible}
+.caja{position:absolute;left:96px;right:110px;top:300px;bottom:470px;display:flex;flex-direction:column;justify-content:center}
+.grano{position:absolute;inset:0;pointer-events:none;z-index:50;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23g)'/%3E%3C/svg%3E")}
+.papel::before{content:"";position:absolute;inset:0;opacity:.6;mix-blend-mode:multiply;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .82 0 0 0 0 .82 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23p)'/%3E%3C/svg%3E")}
+/* cabecera fija */
+.cab{position:absolute;left:96px;right:110px;top:150px;display:flex;justify-content:space-between;align-items:baseline;z-index:40;font:700 26px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase}
+.fab .cab .marca{font:400 34px/1 Anton;letter-spacing:.02em}
+.fab .cab .marca i{font-style:normal;color:var(--am)}
+.fab .cab .eje{color:var(--am);max-width:560px;text-align:right}
+.ha .cab .eje{opacity:.6;max-width:560px;text-align:right}
+.barra{position:absolute;left:0;top:0;height:10px;background:var(--am);z-index:45}
+.ha .barra{background:var(--ham);height:8px}
+.oscuro .cab,.oscuro~.cab{color:#fff}
+/* subtítulo (voz en off) */
+.sub{position:absolute;left:96px;right:130px;top:1430px;z-index:41;text-align:left;font:600 40px/1.3 Inter}
+.sub span{background:rgba(0,0,0,.78);color:#fff;padding:.12em .35em;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:6px}
+.ha .sub{font:italic 400 44px/1.3 "EB Garamond"}
+.ha .sub span{background:rgba(20,20,20,.86);color:var(--hb)}
+/* piezas de escena */
+.w{display:inline-block;will-change:transform,opacity}
+.golpe{font:400 170px/.9 Anton;text-transform:uppercase;letter-spacing:-.005em}
+.golpe .d{color:var(--am)}
+.serif{font:400 86px/1.18 "EB Garamond"}
+.fab .serif{font-weight:500;color:#fff}
+.mono{font:500 64px/1.4 "IBM Plex Mono";letter-spacing:-.02em;white-space:pre-wrap}
+.cursor{display:inline-block;width:.5em;height:1em;background:var(--am);vertical-align:-.12em;margin-left:2px}
+.marca-am{position:relative;z-index:0;white-space:nowrap}
+.marca-am b{position:absolute;z-index:-1;left:-.08em;bottom:.06em;height:.42em;background:var(--am);transform-origin:0 50%}
+.ha .marca-am b{background:var(--ham);border-radius:12px 4px 14px 3px;height:.5em;bottom:.02em}
+.tach{position:relative;display:inline-block}
+.tach>i{position:absolute;left:-.06em;top:50%;height:.13em;background:var(--am);transform-origin:0 50%;border-radius:3px}
+.tach .corr{position:absolute;left:50%;bottom:.62em;font:700 1.05em/1 Caveat;color:var(--am);white-space:nowrap;transform:translateX(-50%) rotate(-5deg);text-transform:none}
+.item{display:flex;gap:34px;align-items:baseline;font:600 64px/1.15 Inter;margin:20px 0}
+.item b{font:400 64px/1 Anton;color:var(--am);min-width:96px}
+.ha .item b{color:var(--ht);font-family:"EB Garamond";font-style:italic}
+.num{font:400 460px/.85 Anton;color:var(--am);letter-spacing:-.02em}
+.foto{position:absolute;inset:0;background-repeat:no-repeat;transform-origin:50% 35%}
+.fab .foto{filter:grayscale(1) contrast(1.12) brightness(.9)}
+.ha .foto{filter:grayscale(1) contrast(1.05) brightness(.82)}
+.velo{position:absolute;inset:0}
+/* HA */
+.ha .serif{color:var(--ht)}
+.renglon{border-bottom:2px solid rgba(20,20,20,.14);font:italic 400 70px/1.55 "EB Garamond";padding:0 6px}
+.nota-ui{position:absolute;inset:0;background:#0d0d0d;color:#f2f2f2}
+.nota-ui .top{position:absolute;left:70px;right:110px;top:240px;display:flex;justify-content:space-between;font:500 40px/1 Inter;color:var(--ham)}
+.nota-ui .fecha{position:absolute;left:0;right:0;top:330px;text-align:center;font:400 28px/1 Inter;color:#8a8a8a}
+.nota-ui .txt{position:absolute;left:80px;right:120px;top:420px;font:400 64px/1.38 Inter;letter-spacing:-.01em;white-space:pre-wrap}
+.nota-ui .cursor{background:var(--ham);width:5px}
+.sel{background:rgba(246,209,26,.45)}
+.ticket{background:#fbfaf6;color:#141414;width:760px;align-self:center;padding:60px 56px 54px;font:500 38px/1.55 "IBM Plex Mono";box-shadow:0 40px 80px rgba(0,0,0,.45);
+  -webkit-mask:linear-gradient(#000 0 0) 0 16px/100% calc(100% - 32px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 90deg,#0000 91deg) bottom/26px 17px repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 90deg,#0000 91deg) top/26px 17px repeat-x}
+.ticket h6{font:700 40px/1.2 "IBM Plex Mono";text-align:center;text-transform:uppercase;letter-spacing:.06em;margin-bottom:30px}
+.ticket .ln{display:flex;gap:14px}
+.ticket .ln span:first-child{flex:1;overflow:hidden;white-space:nowrap}
+.ticket .ln span:first-child::after{content:" ......................................................";opacity:.45}
+.ticket .tx{border-top:3px dashed #141414;margin-top:24px;padding-top:24px;font:italic 400 50px/1.25 "EB Garamond";text-align:center}
+.afiche{background:#0b0b0b;color:#fff;font:700 150px/.92 "Barlow Condensed";text-transform:uppercase;padding:60px 56px;letter-spacing:-.005em}
+.afiche .d{color:var(--ham)}
+.pagina{font:400 58px/1.6 "EB Garamond";text-align:justify}
+.pagina .x{position:relative}
+.pagina .x i{position:absolute;left:-.04em;right:-.04em;top:.18em;bottom:.12em;background:#111;border-radius:3px;transform-origin:0 50%}
+.pagina .v.d{background:var(--ham)}
+/* firma */
+.firma-fab{position:absolute;inset:0;background:var(--n);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:#fff}
+.firma-fab .logo{font:400 190px/1 Anton;letter-spacing:.01em}
+.firma-fab .logo i{font-style:normal;color:var(--am)}
+.firma-fab .quien{font:600 40px/1.4 Inter;text-align:center}
+.firma-fab .quien span{opacity:.65;font-weight:500}
+.firma-fab .lema{font:700 34px/1 "Barlow Condensed";letter-spacing:.3em;text-transform:uppercase;color:var(--am)}
+.firma-ha{position:absolute;inset:0;background:var(--hb);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:0 120px;gap:24px;color:var(--ht)}
+.firma-ha .autor{font:italic 400 120px/1 "EB Garamond"}
+.firma-ha .user{font:500 36px/1.5 Inter;opacity:.7}
+.firma-ha .lema{font:700 30px/1 "Barlow Condensed";letter-spacing:.3em;text-transform:uppercase;margin-top:40px;position:relative;z-index:0}
+.firma-ha .lema b{position:absolute;z-index:-1;left:-.2em;bottom:-.1em;height:.7em;background:var(--ham);transform-origin:0 50%}
+</style>
+</head>
+<body>
+<div id="reel"></div>
+<script src="../assets/fotos/catalogo.js"></script>
+<script src="fotos.js"></script>
+<script src="encuadre.js"></script>
+<script>
+/* ============================================================================
+   Motor de reels: arma las escenas de un reel a partir de su storyboard y las
+   dibuja en el instante t (segundos) con irA(t). Todo se calcula en JS, así cada
+   cuadro es exacto y se puede saber cuándo la imagen no cambia (cuadro quieto).
+   ========================================================================== */
+const W = 1080, H = 1920;
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cl = (x,a=0,b=1) => Math.min(b, Math.max(a, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);              // ease-out
+const eio = x => { x = cl(x); return x < .5 ? 4*x*x*x : 1 - Math.pow(-2*x + 2, 3)/2; };
+const back = x => { x = cl(x); const c1 = 1.5, c3 = c1 + 1; return 1 + c3*Math.pow(x-1,3) + c1*Math.pow(x-1,2); };
+const q = x => Math.round(x * 1000) / 1000;
+const norm = w => String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-zñ0-9]/g,'');
+const PAL = /[\p{L}\p{N}]+/gu;
+const FIRMA_RE = /\n?\s*(Fabricio Benjam[ií]n Ortega\s*·\s*@fabbenok|Benjam[ií]n Ortega\s*\/?\s*·?\s*@huelga\.afectiva.*)$/i;
+
+function tiempos(sb, dur){
+  const out = sb.map(s => { const m = String(s.tiempo||'').match(/(\d+(?:[.,]\d+)?)\s*[–\-—a]\s*(\d+(?:[.,]\d+)?)/);
+    return m ? [parseFloat(m[1].replace(',','.')), parseFloat(m[2].replace(',','.'))] : null; });
+  let t = 0; const n = sb.length;
+  return out.map((r,i) => { const a = r ? r[0] : t, b = r ? r[1] : (i === n-1 ? dur : t + dur/n); t = b; return [a, b]; });
+}
+function fotoCat(k){ const c = window.CATALOGO && window.CATALOGO[k]; return c ? Object.assign({ clave:k }, c, { src:'../assets/fotos/' + c.src }) : null; }
+
+/* marca palabras destacadas dentro de un texto ya separado en palabras */
+function palabras(texto, dest){
+  const toks = String(texto).split(/(\s+)/).filter(x => x !== '').map(tok => ({ tok, esp:/^\s+$/.test(tok), d:false }));
+  const dd = (String(dest||'').match(PAL)||[]).map(norm).filter(Boolean);
+  if (!dd.length) return toks;
+  const ws = toks.filter(t => !t.esp);
+  // marca solo la frase destacada completa y contigua (no cada palabra suelta que coincida)
+  for (let i = 0; i + dd.length <= ws.length; i++) {
+    if (dd.every((w, k) => norm(ws[i+k].tok) === w)) { for (let k = 0; k < dd.length; k++) ws[i+k].d = true; break; }
+  }
+  return toks;
+}
+/* ajusta el tamaño de fuente del nodo hasta que entre en la caja */
+function encajar(nodo, caja, max, min){
+  let fs = max; nodo.style.fontSize = fs + 'px';
+  for (let k = 0; k < 60 && (nodo.scrollHeight > caja.clientHeight + 2 || nodo.scrollWidth > caja.clientWidth + 2) && fs > min; k++){ fs *= .95; nodo.style.fontSize = fs + 'px'; }
+  return fs;
+}
+
+/* ---------------- adaptación de los reels de la semana 01 ----------------
+   Sus storyboards son guiones de rodaje (sin `motion`): las escenas con texto pasan a tipografía
+   cinética y las de solo imagen a foto (si el reel tiene foto asignada) o a la portada. */
+function adaptar(item){
+  const fab = item.marca === 'FABBenok';
+  let sb = (item.storyboard || []).map(s => Object.assign({}, s));
+  if (sb.some(s => s.motion)) return sb;
+  const legado = (window.FOTOS || {})[item.id];
+  const foto = item.foto || (legado && legado.foto) || null;
+  const ciclo = fab ? ['golpe','subrayado','maquina','golpe'] : ['palabra','pincel','carta','palabra'];
+  let k = 0, portada = false;
+  const tt = tiempos(sb, item.duracion_s || 20);
+  const salida = [];
+  sb.forEach((s, i) => {
+    let tx = String(s.texto_pantalla || '').replace(FIRMA_RE, '').trim();
+    const firma = FIRMA_RE.test(String(s.texto_pantalla||'')) || i === sb.length - 1;
+    const e = { tiempo:s.tiempo, texto_pantalla:tx, vo:s.vo, destacado: item.destacado };
+    if (!tx) {
+      if (foto) { e.motion = 'foto'; e.foto = foto; }
+      else if (!portada && item.portada && item.portada.texto) { e.motion = fab ? 'golpe' : 'afiche'; e.texto_pantalla = item.portada.texto; portada = true; }
+      else { e.motion = 'vacia'; }
+    } else e.motion = (foto && k === 0 && fab) ? 'foto' : ciclo[k++ % ciclo.length], e.foto = foto;
+    if (i === sb.length - 1 && firma) {          // la última escena cierra con la firma
+      const [a, b] = tt[i], corte = Math.max(a + (tx ? 1.6 : 0), b - 2.6);
+      if (tx || e.motion === 'foto') { salida.push(Object.assign(e, { tiempo:`${a}–${corte} s` })); salida.push({ tiempo:`${corte}–${b} s`, motion:'firma', texto_pantalla:'' }); }
+      else salida.push({ tiempo:s.tiempo, motion:'firma', texto_pantalla:'' });
+    } else salida.push(e);
+  });
+  // una escena sin texto ni imagen no se muestra: su tiempo pasa a la escena siguiente (o a la anterior si es la última)
+  const tf = tiempos(salida, item.duracion_s || 20), limpio = [];
+  let desde = null;
+  salida.forEach((e, i) => {
+    const [a, b] = tf[i];
+    if (e.motion === 'vacia') { if (desde === null) desde = a; if (i === salida.length - 1 && limpio.length) { const u = limpio[limpio.length-1]; u.tiempo = u.tiempo.replace(/[–-]\s*[\d.]+/, `–${b}`); } return; }
+    limpio.push(Object.assign(e, { tiempo:`${desde ?? a}–${b} s` })); desde = null;
+  });
+  return limpio;
+}
+
+/* ---------------- escenas ----------------
+   Cada constructor recibe (nodo, escena, item) y devuelve pintar(lt, d) que dibuja el tiempo local lt
+   de una escena de duración d y devuelve una firma de estado (para detectar cuadros quietos). */
+const ESC = {};
+const TXT = (e) => String(e.texto_pantalla || '');
+
+function apareceTexto(nodo, txt, dest, cls, modo){
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); t.className = cls; caja.appendChild(t);
+  const ps = palabras(txt, dest);
+  t.innerHTML = ps.map(p => p.esp ? p.tok : `<span class="w${p.d && modo!=='marca' ? ' d' : ''}">${p.d && modo==='marca' ? `<span class="marca-am"><b></b>${esc(p.tok)}</span>` : esc(p.tok)}</span>`).join('');
+  return { caja, t, ws:[...t.querySelectorAll('.w')] };
+}
+
+ESC.golpe = (nodo, e, item) => {
+  const { caja, t, ws } = apareceTexto(nodo, TXT(e).toUpperCase(), e.destacado || item.destacado, 'golpe');
+  encajar(t, caja, 230, 90);
+  return (lt, d) => { const ent = Math.min(.42, (d*.55) / Math.max(1, ws.length)); let s = '';
+    ws.forEach((w, i) => { const p = eo((lt - .15 - i*ent) / .22), sc = 1.5 - .5*back((lt - .15 - i*ent) / .3);
+      w.style.opacity = p; w.style.transform = `scale(${q(sc)})`; s += q(p) + ',' + q(sc); });
+    return s; };
+};
+ESC.afiche = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const a = document.createElement('div'); a.className = 'afiche'; caja.appendChild(a);
+  const ps = palabras(TXT(e), e.destacado || item.destacado);
+  a.innerHTML = ps.map(p => p.esp ? p.tok : `<span class="${p.d?'d':''}">${esc(p.tok)}</span>`).join('');
+  encajar(a, caja, 170, 70);
+  return lt => { const p = eio(lt / .35); a.style.clipPath = `inset(0 ${q((1-p)*100)}% 0 0)`; const p2 = eo((lt - .3)/.4); a.style.transform = `translateY(${q((1-p2)*30)}px)`; return q(p)+','+q(p2); };
+};
+ESC.subrayado = (nodo, e, item) => {
+  const { caja, t, ws } = apareceTexto(nodo, TXT(e), e.destacado || item.destacado, 'serif', 'marca');
+  encajar(t, caja, item.marca === 'FABBenok' ? 104 : 124, 50);
+  const bs = [...t.querySelectorAll('.marca-am b')];
+  return (lt, d) => { let s = ''; const lin = eo(lt / .6);
+    t.style.opacity = lin; t.style.transform = `translateY(${q((1-lin)*40)}px)`;
+    bs.forEach((b, i) => { const p = eio((lt - .7 - i*.25) / .55); b.style.width = `calc(${q(p*100)}% + .16em)`; s += q(p); });
+    return q(lin) + s; };
+};
+ESC.pincel = ESC.subrayado;
+ESC.palabra = (nodo, e, item) => {
+  const { caja, t, ws } = apareceTexto(nodo, TXT(e), e.destacado || item.destacado, 'serif', 'marca');
+  encajar(t, caja, 124, 48);
+  const bs = [...t.querySelectorAll('.marca-am b')];
+  return (lt, d) => { const ent = Math.min(.5, (d*.6) / Math.max(1, ws.length)); let s = '';
+    ws.forEach((w, i) => { const p = eo((lt - .2 - i*ent) / .5); w.style.opacity = p; w.style.filter = p < 1 ? `blur(${q((1-p)*8)}px)` : ''; s += q(p); });
+    const fin = .2 + ws.length*ent; bs.forEach(b => { const p = eio((lt - fin) / .6); b.style.width = `calc(${q(p*100)}% + .16em)`; s += q(p); });
+    return s; };
+};
+ESC.maquina = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); t.className = 'mono'; caja.appendChild(t);
+  const txt = TXT(e); t.textContent = txt; encajar(t, caja, 76, 40);
+  const dd = String(e.destacado || item.destacado || '');
+  return (lt, d) => { const vel = Math.max(18, txt.length / Math.max(.8, d*.6)); const n = Math.min(txt.length, Math.floor(Math.max(0, lt - .2) * vel));
+    const blink = n >= txt.length ? (Math.floor(lt*2) % 2) : 0;
+    let h = esc(txt.slice(0, n));
+    if (n >= txt.length && dd && txt.includes(dd)) h = h.replace(esc(dd), `<span class="marca-am"><b style="width:calc(${q(eio((lt - .2 - txt.length/vel)/.5)*100)}% + .16em)"></b>${esc(dd)}</span>`);
+    t.innerHTML = h + `<span class="cursor" style="opacity:${blink ? 0 : 1}"></span>`;
+    return n + ',' + blink + ',' + q(eio((lt - .2 - txt.length/vel)/.5)); };
+};
+ESC.tachado = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); t.className = 'golpe'; caja.appendChild(t);
+  const txt = TXT(e).toUpperCase(), ta = item.estado === 'aprobado' ? '' : String(e.tachado||'').toUpperCase();   // un texto aprobado no se tacha
+  const i0 = ta ? txt.indexOf(ta) : -1;
+  t.style.lineHeight = '1.12';
+  t.innerHTML = i0 < 0 ? esc(txt) : esc(txt.slice(0,i0)) + `<span class="tach">${esc(ta)}<i></i><span class="corr">${esc(e.correccion||'')}</span></span>` + esc(txt.slice(i0+ta.length));
+  encajar(t, caja, 190, 80);
+  const raya = t.querySelector('.tach>i'), corr = t.querySelector('.corr');
+  return lt => { const a = eo(lt/.35), r = eio((lt - .9)/.4), c = eo((lt - 1.4)/.35);
+    t.style.opacity = a; if (raya) raya.style.width = `calc(${q(r*100)}% + .12em)`;
+    if (corr) { corr.style.opacity = c; corr.style.transform = `translateX(-50%) rotate(-5deg) scale(${q(.6 + .4*c)})`; }
+    return q(a)+','+q(r)+','+q(c); };
+};
+ESC.lista = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); caja.appendChild(t);
+  const lineas = (e.lineas && e.lineas.length ? e.lineas : TXT(e).split(/\n|;\s*/)).map(x => Array.isArray(x) ? x[0] : x);
+  const tit = e.lineas && TXT(e) ? `<div class="golpe" style="font-size:110px;margin-bottom:40px">${esc(TXT(e).toUpperCase())}</div>` : '';
+  t.innerHTML = tit + lineas.map((l,i) => `<div class="item"><b>${String(i+1).padStart(2,'0')}</b><span>${esc(l)}</span></div>`).join('');
+  encajar(t, caja, 64, 30);
+  const its = [...t.querySelectorAll('.item')], ti = t.querySelector('.golpe');
+  return (lt, d) => { const ent = Math.min(.8, (d*.65) / Math.max(1, its.length)); let s = '';
+    if (ti) { const p = eo(lt/.3); ti.style.opacity = p; s += q(p); }
+    its.forEach((it, i) => { const p = eo((lt - (ti ? .4 : .1) - i*ent)/.35); it.style.opacity = p; it.style.transform = `translateX(${q((1-p)*-80)}px)`; s += q(p); });
+    return s; };
+};
+ESC.contador = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const n = document.createElement('div'); n.className = 'num'; caja.appendChild(n);
+  const t = document.createElement('div'); t.style.cssText = 'font:600 64px/1.2 Inter;margin-top:30px'; t.textContent = TXT(e); caja.appendChild(t);
+  const meta = parseInt(String(e.numero ?? '').replace(/\D/g,'')) || 0, suf = String(e.numero ?? '').replace(/^[\d.\s]+/,'');
+  return (lt, d) => { const p = eio(lt / Math.min(1.6, d*.5)); const v = Math.round(meta * p); n.textContent = v.toLocaleString('es-AR') + suf;
+    const a = eo((lt - Math.min(1.6, d*.5))/.4); t.style.opacity = a; t.style.transform = `translateY(${q((1-a)*30)}px)`; return v + ',' + q(a); };
+};
+ESC.foto = (nodo, e, item) => {
+  const f = fotoCat(e.foto || item.foto) || fotoCat('book_avenida');
+  const fab = item.marca === 'FABBenok';
+  const capa = document.createElement('div'); capa.className = 'foto'; nodo.appendChild(capa);
+  const enc = window.encuadre(Object.assign({}, f, { zoom:1.06 }), W, H, .5, .3, 0); capa.style.cssText += ';' + enc.css;
+  const velo = document.createElement('div'); velo.className = 'velo';
+  velo.style.background = fab ? 'linear-gradient(180deg,rgba(8,18,56,.45),rgba(0,0,0,.05) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.88) 85%)' : 'linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.86) 85%)';
+  nodo.appendChild(velo); nodo.classList.add('oscuro');
+  let pintarTxt = () => '';
+  if (TXT(e)) {
+    const caja = document.createElement('div'); caja.className = 'caja'; caja.style.top = '1000px'; caja.style.bottom = '520px'; caja.style.justifyContent = 'flex-end'; nodo.appendChild(caja);
+    const t = document.createElement('div'); caja.appendChild(t);
+    t.style.cssText = fab ? 'font:400 110px/.95 Anton;text-transform:uppercase;color:#fff' : 'font:italic 400 80px/1.2 "EB Garamond";color:#F4F3EF';
+    const ps = palabras(fab ? TXT(e).toUpperCase() : TXT(e), e.destacado || item.destacado);
+    t.innerHTML = ps.map(p => p.esp ? p.tok : `<span class="w" ${p.d ? `style="color:${fab ? 'var(--am)' : 'var(--ham)'}"` : ''}>${esc(p.tok)}</span>`).join('');
+    encajar(t, caja, fab ? 120 : 84, 40);
+    const ws = [...t.querySelectorAll('.w')];
+    pintarTxt = (lt, d) => { let s = ''; const ent = Math.min(.18, d*.4/ws.length); ws.forEach((w,i) => { const p = eo((lt - .5 - i*ent)/.35); w.style.opacity = p; w.style.transform = `translateY(${q((1-p)*24)}px)`; s += q(p); }); return s; };
+  }
+  const sigue = !!e.continua;
+  return (lt, d) => { const z = 1.08 - .08 * (lt / Math.max(d, .1)); const a = sigue ? 1 : eo(lt/.4); capa.style.transform = `scale(${z.toFixed(4)})`; capa.style.opacity = a; return z.toFixed(4) + pintarTxt(lt, d); };
+};
+ESC.carta = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); caja.appendChild(t);
+  const txt = TXT(e); let lineas = txt.split('\n');
+  if (lineas.length === 1) { const ws = txt.split(' '); lineas = []; let l = ''; ws.forEach(w => { if ((l + ' ' + w).trim().length > 22) { lineas.push(l.trim()); l = w; } else l += ' ' + w; }); if (l.trim()) lineas.push(l.trim()); }
+  t.innerHTML = lineas.map(l => `<div class="renglon"><span>${esc(l)}</span></div>`).join('');
+  encajar(t, caja, 70, 36);
+  const rs = [...t.querySelectorAll('.renglon span')];
+  return (lt, d) => { const ent = Math.min(1, d*.65/rs.length); let s = ''; rs.forEach((r,i) => { const p = eio((lt - .2 - i*ent)/(ent*.9)); r.style.clipPath = `inset(0 ${q((1-p)*100)}% 0 0)`; s += q(p); }); return s; };
+};
+ESC.notas = (nodo, e, item) => {
+  const ui = document.createElement('div'); ui.className = 'nota-ui';
+  ui.innerHTML = `<div class="top"><span>‹ Notas</span><span>Listo</span></div><div class="fecha"></div><div class="txt"></div>`;
+  nodo.appendChild(ui); nodo.classList.add('oscuro');
+  const [y,m,dd] = item.fecha.split('-').map(Number);
+  ui.querySelector('.fecha').textContent = new Date(y, m-1, dd).toLocaleDateString('es-AR', { day:'numeric', month:'long', year:'numeric' }) + ', ' + (item.hora || '');
+  const tx = ui.querySelector('.txt'), txt = TXT(e), bo = item.estado === 'aprobado' ? '' : String(e.borrado || ''), ib = bo ? txt.indexOf(bo) : -1;
+  return (lt, d) => {
+    const tEsc = Math.max(.8, d*.5), vel = txt.length / tEsc;
+    let n = Math.min(txt.length, Math.floor(Math.max(0, lt - .2) * vel)), mostrado = txt.slice(0, n), sel = '';
+    const t1 = .2 + tEsc + .35;
+    if (ib >= 0 && lt > t1) {
+      if (lt < t1 + .45) { sel = bo; }
+      else { mostrado = txt.slice(0, ib) + txt.slice(ib + bo.length); }
+    }
+    const blink = Math.floor(lt*2) % 2;
+    tx.innerHTML = sel ? esc(txt.slice(0, ib)) + `<span class="sel">${esc(bo)}</span>` + esc(txt.slice(ib + bo.length)) : esc(mostrado) + `<span class="cursor" style="opacity:${blink ? .15 : 1}"></span>`;
+    return n + ',' + (sel ? 's' : '') + mostrado.length + ',' + blink;
+  };
+};
+ESC.ticket = (nodo, e, item) => {
+  nodo.style.background = 'var(--hn)'; nodo.classList.add('oscuro');
+  const caja = document.createElement('div'); caja.className = 'caja'; caja.style.overflow = 'hidden'; nodo.appendChild(caja);
+  const tk = document.createElement('div'); tk.className = 'ticket'; caja.appendChild(tk);
+  const lineas = (e.lineas || []).map(l => Array.isArray(l) ? l : [l, '']);
+  tk.innerHTML = `<h6>Huelga Afectiva</h6>` + lineas.map(l => `<div class="ln"><span>${esc(l[0])}</span><span>${esc(l[1])}</span></div>`).join('') + (TXT(e) ? `<div class="tx">${esc(TXT(e))}</div>` : '');
+  encajar(tk, caja, 38, 22);
+  return (lt, d) => { const p = eio(lt / Math.min(2.2, d*.6)); tk.style.clipPath = `inset(0 0 ${q((1-p)*100)}% 0)`; tk.style.transform = `translateY(${q((1-p)*-120)}px) rotate(-1deg)`; return q(p); };
+};
+ESC.borrado = (nodo, e, item) => {
+  const caja = document.createElement('div'); caja.className = 'caja'; nodo.appendChild(caja);
+  const t = document.createElement('div'); t.className = 'pagina'; caja.appendChild(t);
+  const fuente = String(e.fuente_borrado || TXT(e)), poema = (TXT(e).match(PAL)||[]).map(norm);
+  const dd = (String(e.destacado || item.destacado || '').match(PAL)||[]).map(norm);
+  let k = 0;
+  t.innerHTML = fuente.split(/(\s+)/).map(tok => { if (/^\s+$/.test(tok)) return tok; const w = (tok.match(PAL)||[''])[0];
+    if (k < poema.length && norm(w) === poema[k]) { k++; return `<span class="v${dd.includes(norm(w)) ? ' d' : ''}">${esc(tok)}</span>`; }
+    return `<span class="x">${esc(tok)}<i></i></span>`; }).join('');
+  encajar(t, caja, 60, 30);
+  const xs = [...t.querySelectorAll('.x i')];
+  return (lt, d) => { const ent = Math.min(.12, d*.55/Math.max(1,xs.length)); let s = ''; xs.forEach((x,i) => { const p = eio((lt - .6 - i*ent)/.25); x.style.transform = `scaleX(${q(p)})`; s += q(p); }); return s; };
+};
+ESC.firma = (nodo, e, item) => {
+  if (item.marca === 'FABBenok') {
+    nodo.innerHTML = `<div class="firma-fab"><div class="logo">FAB<i>BEN</i>OK</div><div class="quien">Fabricio Benjamín Ortega<br><span>@fabbenok</span></div><div class="lema">Ideas que mueven.</div></div>`;
+    const lo = nodo.querySelector('.logo'), qu = nodo.querySelector('.quien'), le = nodo.querySelector('.lema');
+    return lt => { const a = back(lt/.45), b = eo((lt-.35)/.4), c = eo((lt-.7)/.4);
+      lo.style.transform = `scale(${q(.7 + .3*a)})`; lo.style.opacity = eo(lt/.25); qu.style.opacity = b; qu.style.transform = `translateY(${q((1-b)*30)}px)`; le.style.opacity = c; return [a,b,c].map(q).join(); };
+  }
+  nodo.innerHTML = `<div class="firma-ha papel"><div class="autor">Benjamín Ortega</div><div class="user">@huelga.afectiva · @fabbenok</div><div class="lema"><b></b>Palabras que dejan huella.</div></div>`;
+  const au = nodo.querySelector('.autor'), us = nodo.querySelector('.user'), le = nodo.querySelector('.lema'), lb = le.querySelector('b');
+  return lt => { const a = eio(lt/.9), b = eo((lt-.5)/.5), c = eio((lt-.9)/.6);
+    au.style.clipPath = `inset(0 ${q((1-a)*100)}% 0 0)`; us.style.opacity = b; lb.style.width = `calc(${q(c*100)}% + .4em)`; return [a,b,c].map(q).join(); };
+};
+
+/* ---------------- armado y reproducción ---------------- */
+let ESCENAS = [], DUR = 0, SUB = null, BARRA = null, ITEM = null;
+window.cargar = function(item){
+  ITEM = item; const fab = item.marca === 'FABBenok';
+  const R = document.getElementById('reel'); R.className = fab ? 'fab' : 'ha papel'; R.innerHTML = '';
+  const sb = adaptar(item); DUR = Number(item.duracion_s) || 20;
+  const tt = tiempos(sb, DUR); DUR = Math.max(DUR, tt[tt.length-1][1]);
+  sb.forEach((e, i) => { if (i && e.motion === 'foto' && sb[i-1].motion === 'foto' && (e.foto || item.foto) === (sb[i-1].foto || item.foto)) e.continua = true; });
+  ESCENAS = sb.map((e, i) => {
+    const nodo = document.createElement('div'); nodo.className = 'esc'; R.appendChild(nodo);
+    const tipo = ESC[e.motion] ? e.motion : (fab ? 'golpe' : 'palabra');
+    const pintar = (TXT(e) || ['firma','foto','ticket','borrado','lista','contador'].includes(tipo)) ? ESC[tipo](nodo, e, item) : (() => '');
+    const vo = String(e.vo || '').trim(), mismo = norm(vo) && norm(TXT(e)).includes(norm(vo).slice(0, 40));
+    return { nodo, pintar, continua: !!e.continua, a:tt[i][0], b:tt[i][1], vo: (vo && !mismo && tipo !== 'firma') ? vo : '', tipo };
+  });
+  const cab = document.createElement('div'); cab.className = 'cab';
+  cab.innerHTML = fab ? `<span class="marca">FAB<i>BEN</i>OK</span><span class="eje">${esc(item.eje||'')}</span>` : `<span class="marca">Huelga Afectiva</span><span class="eje">${esc(item.eje||'')}</span>`;
+  R.appendChild(cab);
+  SUB = document.createElement('div'); SUB.className = 'sub'; R.appendChild(SUB);
+  if (fab) { const g = document.createElement('div'); g.className = 'grano'; R.appendChild(g); }
+  return { duracion: DUR, escenas: ESCENAS.map(s => [s.tipo, s.a, s.b]) };
+};
+window.irA = function(t){
+  let firma = '';
+  const cab = document.querySelector('.cab');
+  ESCENAS.forEach((s, i) => {
+    const on = t >= s.a && (t < s.b || (i === ESCENAS.length - 1));
+    s.nodo.classList.toggle('on', on);
+    if (on) {
+      firma += i + ':' + s.pintar(t - s.a, s.b - s.a);
+      const fin = eo((s.b - t) / .18);                 // salida corta de cada escena
+      const sigueFoto = ESCENAS[i+1] && ESCENAS[i+1].continua;
+      s.nodo.style.opacity = (i === ESCENAS.length - 1 || sigueFoto) ? 1 : fin; firma += ',' + q(fin);
+      const sub = s.vo ? eo((t - s.a - .3)/.3) : 0;
+      SUB.innerHTML = s.vo ? `<span>${esc(s.vo)}</span>` : ''; SUB.style.opacity = sub; firma += ',' + q(sub);
+      const oscura = s.nodo.classList.contains('oscuro') || s.tipo === 'firma';
+      cab.style.visibility = s.tipo === 'firma' ? 'hidden' : 'visible';
+      cab.style.color = (oscura && ITEM.marca !== 'FABBenok' && s.tipo !== 'firma') ? '#F4F3EF' : '';
+    }
+  });
+  return firma;
+};
+</script>
+</body>
+</html>

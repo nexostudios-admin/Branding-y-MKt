@@ -1,0 +1,1448 @@
+[
+  {
+    "id": "FABBENOK_2027-02-09_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Carnaval: lo que hacés, sin disfraz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Disfraces de todo el año",
+    "concepto": "Tipografía de impacto sobre negro: el carnaval dura dos días, pero hay un disfraz que usamos todo el año, el de estar «de paso» en lo que hacemos.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "El carnaval dura dos días.",
+        "vo": null,
+        "destacado": "dos días"
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Hay un disfraz que usamos todo el año.",
+        "vo": null,
+        "destacado": "todo el año"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "«Estoy de paso en esto.»",
+        "vo": null,
+        "destacado": "de paso"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "golpe",
+        "texto_pantalla": "Sacátelo y fijate qué te gusta de lo que ya hacés.",
+        "vo": null,
+        "destacado": "Sacátelo"
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Redoblante de murga lejano que se apaga de golpe; queda un bombo seco que marca cada frase y vuelve al principio para el loop.",
+    "portada": {
+      "texto": "DISFRACES DE TODO EL AÑO"
+    },
+    "caption": "Decir «estoy de paso» protege: si no te comprometés, no te duele.\nPero mientras tanto pasan los años, y lo de paso se vuelve tu vida.\n¿Qué te gusta de lo que hacés hoy, si te sacás el disfraz?",
+    "hashtags": [
+      "#fabbenok",
+      "#carnaval",
+      "#vocacion",
+      "#tipografia",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-09_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_avenida",
+    "eje": "Carnaval: lo que hacés, sin disfraz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La avenida vacía del feriado",
+    "concepto": "Fotocopia de Fabricio en una avenida de feriado: todos se fueron, pero lo que dejaste a medias se quedó esperando, y el silencio es la oportunidad.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Feriado de Carnaval. Avenida vacía.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Todos se fueron. Lo que dejaste a medias se quedó.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo retomo cuando vuelva la gente.",
+        "vo": null,
+        "tachado": "cuando vuelva la gente",
+        "correccion": "ahora, que hay silencio"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Las ideas que siguen vivas son las que alguien no abandonó.",
+        "vo": null,
+        "foto": "book_avenida",
+        "destacado": "no abandonó"
+      },
+      {
+        "tiempo": "19–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Calle de feriado casi muda, un silbato de murga muy lejos; teclas de máquina de escribir secas, sin melodía.",
+    "portada": {
+      "texto": "LA AVENIDA VACÍA"
+    },
+    "caption": "Los feriados vacían la ciudad y dejan ruido adentro: lo pendiente.\nNo hace falta retomarlo todo. Alcanza con volver a abrir una cosa.\n¿Qué dejaste a medias que te sigue esperando?",
+    "hashtags": [
+      "#fabbenok",
+      "#carnaval",
+      "#feriado",
+      "#fotocopia",
+      "#constancia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-09_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_camara",
+    "eje": "Carnaval: lo que hacés, sin disfraz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que hago sin que me lo pidan",
+    "concepto": "Fabricio camina con la cámara y cuenta en primera persona que lo que ama hacer se esconde en lo que hace sin que nadie se lo pida; la palabra «distracciones» se corrige en pantalla.",
+    "duracion_s": 26,
+    "voz_en_off": "Hay cosas que hago aunque nadie me las pida. Las hago en un feriado, de noche, en el colectivo. Durante años pensé que eran distracciones. Ahora sospecho que son la pista. Lo que amás hacer suele esconderse en lo que hacés sin que te lo pidan.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay cosas que hago aunque nadie me las pida.",
+        "vo": "Hay cosas que hago aunque nadie me las pida.",
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Cuándo las hago:",
+        "vo": "Las hago en un feriado, de noche, en el colectivo.",
+        "lineas": [
+          "En un feriado",
+          "De noche",
+          "En el colectivo"
+        ]
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "tachado",
+        "texto_pantalla": "Pensé que eran distracciones.",
+        "vo": "Durante años pensé que eran distracciones. Ahora sospecho que son la pista.",
+        "tachado": "distracciones",
+        "correccion": "la pista"
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que amás hacer se esconde en lo que hacés sin que te lo pidan.",
+        "vo": "Lo que amás hacer suele esconderse en lo que hacés sin que te lo pidan.",
+        "foto": "book_camara",
+        "destacado": "sin que te lo pidan"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra limpia en arpegio lento con ruido suave de vereda; deja aire para la voz.",
+    "portada": {
+      "texto": "LO QUE NADIE ME PIDE"
+    },
+    "caption": "A veces buscamos lo que amamos lejos y lo tenemos en el bolsillo.\nEstá en eso que hacés gratis, a deshora, sin que nadie te lo encargue.\n¿Qué hacés aunque nadie te lo pida?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#vocacion",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-10_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Miércoles de Ceniza: lo que queda cuando se quema lo que sobra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Polvo con tareas",
+    "concepto": "Texto a máquina que se corrige a mano: la ambición de hacer algo eterno se cambia por hacer bien algo frágil, en clave de Miércoles de Ceniza.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Quiero hacer algo que dure.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Quiero hacer algo que dure.",
+        "vo": null,
+        "tachado": "que dure",
+        "correccion": "con cuidado, aunque no dure"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Si nadie lo recuerda, no sirvió.",
+        "vo": null,
+        "tachado": "no sirvió",
+        "correccion": "igual lo hice bien"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Somos polvo con tareas. Hacelas bien.",
+        "vo": null,
+        "destacado": "Hacelas bien."
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina y un órgano grave muy bajo; cada tachadura entra con el roce de un marcador.",
+    "portada": {
+      "texto": "POLVO CON TAREAS"
+    },
+    "caption": "El Miércoles de Ceniza no te pide que hagas algo eterno.\nTe recuerda que sos frágil y que igual tenés algo para hacer bien hoy.\n¿Qué tarea de hoy merece tu cuidado aunque nadie la recuerde?",
+    "hashtags": [
+      "#fabbenok",
+      "#miercolesdeceniza",
+      "#fe",
+      "#procesocreativo",
+      "#oficio",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-10_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "Miércoles de Ceniza: lo que queda cuando se quema lo que sobra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No tengo que hacer algo eterno",
+    "concepto": "Fabricio, sentado en el muro frente a la torre de vidrio, piensa en voz alta que todo lo construido es pasajero y que eso, lejos de deprimir, libera.",
+    "duracion_s": 26,
+    "voz_en_off": "Miro las torres y pienso que todo ese vidrio algún día se va a reformar o se va a caer. Lo que hago también es pasajero. Y en lugar de bajonearme, me libera. No tengo que hacer algo eterno. Tengo que hacer algo bien hoy.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Todo ese vidrio algún día se va a caer.",
+        "vo": "Miro las torres y pienso que todo ese vidrio algún día se va a reformar o se va a caer.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "golpe",
+        "texto_pantalla": "Lo que hago también es pasajero.",
+        "vo": "Lo que hago también es pasajero.",
+        "destacado": "pasajero"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "tachado",
+        "texto_pantalla": "Y eso me bajonea.",
+        "vo": "Y en lugar de bajonearme, me libera.",
+        "tachado": "me bajonea",
+        "correccion": "me libera"
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "foto",
+        "texto_pantalla": "No tengo que hacer algo eterno. Tengo que hacer algo bien hoy.",
+        "vo": "No tengo que hacer algo eterno. Tengo que hacer algo bien hoy.",
+        "foto": "book_muro_torre",
+        "destacado": "algo bien hoy"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pad cálido y piano de pocas notas, con viento de altura; tempo lento.",
+    "portada": {
+      "texto": "NO TENGO QUE HACER ALGO ETERNO"
+    },
+    "caption": "La ceniza recuerda que nada de lo que hacemos es para siempre.\nA mí eso me saca un peso: no tengo que ganarle al tiempo, tengo que cuidar el día.\n¿Qué harías distinto hoy si no tuvieras que hacer algo eterno?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#miercolesdeceniza",
+      "#fe",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-10_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_parada_colectivo",
+    "eje": "Miércoles de Ceniza: lo que queda cuando se quema lo que sobra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Y de qué trabajás ahora?",
+    "concepto": "Escena de cine en la parada: alguien pregunta por teléfono a qué te dedicás, respondés con el cargo, y el texto revela lo que el cargo no dice y queda cuando el título se quema.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Te preguntan por teléfono: «¿Y de qué trabajás ahora?»",
+        "vo": null,
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "golpe",
+        "texto_pantalla": "Respondés el cargo.",
+        "vo": null,
+        "destacado": "el cargo"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que no entra en el cargo:",
+        "vo": null,
+        "lineas": [
+          "El problema que resolviste",
+          "La persona que atendiste bien",
+          "El detalle que nadie pidió"
+        ]
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Los cargos cambian. Eso queda.",
+        "vo": null,
+        "destacado": "Eso queda."
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Eso también es a qué te dedicás.",
+        "vo": null,
+        "foto": "book_parada_colectivo",
+        "destacado": "a qué te dedicás"
+      },
+      {
+        "tiempo": "22–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambiente de parada con motores lejanos y un bajo suave; un acorde sostenido entra con la lista.",
+    "portada": {
+      "texto": "¿Y DE QUÉ TRABAJÁS AHORA?"
+    },
+    "caption": "El cargo entra en una tarjeta. Lo que amás de tu trabajo, no.\nPor suerte, eso es lo que queda cuando se cambia el título.\n¿Qué parte de lo que hacés no figura en ningún cargo?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#trabajo",
+      "#vocacion",
+      "#oficio",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-11_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_pared_calle",
+    "eje": "Querer el oficio en los detalles",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Le falta una vuelta",
+    "concepto": "Fotocopia de Fabricio apoyado en la columna durante una pausa: repasa lo hecho, nota que le falta una vuelta que nadie iba a ver, y eso es el oficio.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Jueves. Pausa de cinco minutos.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "En la pausa repasás lo que hiciste a la mañana.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Estaba bien así.",
+        "vo": null,
+        "tachado": "bien así",
+        "correccion": "casi; le falta una vuelta"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "maquina",
+        "texto_pantalla": "Nadie lo iba a notar. Vos sí.",
+        "vo": null,
+        "destacado": "Vos sí."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "foto",
+        "texto_pantalla": "Eso que notás vos es tu oficio.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "tu oficio"
+      },
+      {
+        "tiempo": "20–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de calle al mediodía y teclas de máquina; un piano de dos notas entra con la corrección.",
+    "portada": {
+      "texto": "LE FALTA UNA VUELTA"
+    },
+    "caption": "Hay una diferencia mínima entre terminado y bien terminado.\nCasi nadie la ve, salvo quien quiere lo que hace.\n¿Qué le vas a dar una vuelta más hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#oficio",
+      "#detalles",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-11_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Querer el oficio en los detalles",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pasión no. Paciencia.",
+    "concepto": "Golpes de tipografía sobre negro: la pasión que todos piden se cambia por la paciencia, que es la que realmente termina las cosas.",
+    "duracion_s": 15,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "Te dijeron que hacía falta pasión.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "Hace falta paciencia.",
+        "vo": null,
+        "destacado": "paciencia"
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "La pasión arranca.",
+        "vo": null,
+        "destacado": "arranca"
+      },
+      {
+        "tiempo": "9–12 s",
+        "motion": "golpe",
+        "texto_pantalla": "La paciencia termina.",
+        "vo": null,
+        "destacado": "termina"
+      },
+      {
+        "tiempo": "12–15 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuatro golpes de bombo grave, uno por frase, con un sintetizador que sostiene la última nota hasta la firma.",
+    "portada": {
+      "texto": "PASIÓN NO. PACIENCIA."
+    },
+    "caption": "La pasión tiene buena prensa y poca resistencia.\nLo que se termina bien casi siempre lo terminó alguien paciente.\nMandáselo a quien está en la mitad de algo largo.",
+    "hashtags": [
+      "#fabbenok",
+      "#oficio",
+      "#paciencia",
+      "#tipografia",
+      "#constancia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-11_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "Querer el oficio en los detalles",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Alguien limpió cada ventana",
+    "concepto": "Collage con Fabricio en el muro y la torre detrás: la postal muestra la torre, pero alguien limpió cada ventana; lo bien hecho es casi siempre invisible de lejos.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "La torre tiene cientos de ventanas.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "golpe",
+        "texto_pantalla": "Alguien limpió cada una.",
+        "vo": null,
+        "destacado": "cada una"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que no sale en la postal:",
+        "vo": null,
+        "lineas": [
+          "El andamio",
+          "La soga",
+          "La última ventana"
+        ]
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo bien hecho casi siempre es invisible para el que mira de lejos.",
+        "vo": null,
+        "destacado": "invisible"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Mirá de cerca lo tuyo.",
+        "vo": null,
+        "foto": "book_muro_torre",
+        "destacado": "de cerca"
+      },
+      {
+        "tiempo": "22–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Viento de altura y un chirrido de soga; percusión de papel y cinta en cada corte del collage.",
+    "portada": {
+      "texto": "ALGUIEN LIMPIÓ CADA VENTANA"
+    },
+    "caption": "Lo que admiramos de lejos está hecho de mil gestos de cerca.\nTu trabajo también, aunque nadie se acerque a mirarlo.\n¿Cuál es tu «última ventana» de esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#oficio",
+      "#detalles",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-12_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Un mal día no es una mala vocación",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La voz del cansancio",
+    "concepto": "Escena de cine con Fabricio pensativo en la columna un viernes a la tarde: la cabeza dice «esto no es para vos» y el texto la identifica como la voz del cansancio.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Viernes, 18:40. Apoyado en la columna.",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "foto",
+        "texto_pantalla": "La cabeza dice: «esto no es para vos».",
+        "vo": null,
+        "foto": "book_pared_calle_2",
+        "destacado": "«esto no es para vos»"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Es la voz del cansancio. Habla fuerte y se equivoca seguido.",
+        "vo": null,
+        "destacado": "se equivoca seguido"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "Hoy no le hagas caso.",
+        "vo": null,
+        "destacado": "no le hagas caso"
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tráfico de viernes que se aleja y un cello grave sostenido; corte seco antes del golpe final.",
+    "portada": {
+      "texto": "LA VOZ DEL CANSANCIO"
+    },
+    "caption": "El viernes a la tarde todo suena definitivo.\nCasi nada lo es: es cansancio con voz grave.\n¿Qué te dijo esa voz esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#cansancio",
+      "#vocacion",
+      "#viernes",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-12_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "Un mal día no es una mala vocación",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo anoto y lo releo el lunes",
+    "concepto": "Fabricio contra la reja, mano en la cabeza, cuenta un método simple para los días en que siente que se equivocó de todo: anotarlo y releerlo el lunes.",
+    "duracion_s": 26,
+    "voz_en_off": "Hay días en que me agarro la cabeza y pienso que me equivoqué de todo. Aprendí que esos días no son buenos jueces. Ahora lo anoto y lo releo el lunes. Casi siempre, el lunes, la vocación sigue ahí. El cansancio, no.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay días en que me agarro la cabeza.",
+        "vo": "Hay días en que me agarro la cabeza",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me equivoqué de todo.",
+        "vo": "y pienso que me equivoqué de todo.",
+        "tachado": "de todo",
+        "correccion": "de día para pensarlo"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Esos días no son buenos jueces.",
+        "vo": "Aprendí que esos días no son buenos jueces.",
+        "destacado": "no son buenos jueces"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo anoto. Lo releo el lunes.",
+        "vo": "Ahora lo anoto y lo releo el lunes."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "foto",
+        "texto_pantalla": "El lunes, la vocación sigue. El cansancio, no.",
+        "vo": "Casi siempre, el lunes, la vocación sigue ahí. El cansancio, no.",
+        "foto": "book_reja",
+        "destacado": "la vocación sigue"
+      },
+      {
+        "tiempo": "24–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano lento con un pulso de bajo cálido; baja de intensidad en la última frase para dejar sola la voz.",
+    "portada": {
+      "texto": "LO RELEO EL LUNES"
+    },
+    "caption": "No tomo decisiones sobre lo que amo un viernes a la noche.\nLas escribo, las dejo dormir y las leo con otra cabeza.\n¿Qué vas a anotar hoy para releer el lunes?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#vocacion",
+      "#cansancio",
+      "#viernes",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-12_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Un mal día no es una mala vocación",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No es un veredicto",
+    "concepto": "Texto a máquina que se corrige dos veces: la conclusión apurada de un mal día se transforma en algo que todavía no dominás, y rendirse se cambia por dormir.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hoy salió mal.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Entonces no es lo mío.",
+        "vo": null,
+        "tachado": "no es lo mío",
+        "correccion": "todavía no lo domino"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me tendría que rendir.",
+        "vo": null,
+        "tachado": "rendir",
+        "correccion": "ir a dormir"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "golpe",
+        "texto_pantalla": "Un mal día no es un veredicto.",
+        "vo": null,
+        "destacado": "veredicto"
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina con un bajo que late lento; un golpe seco de martillo de juez en la frase final.",
+    "portada": {
+      "texto": "NO ES UN VEREDICTO"
+    },
+    "caption": "Un día malo dice mucho del día y poco de vos.\nAntes de dictar sentencia sobre lo que hacés, dormí.\nMandáselo a alguien que hoy está siendo muy duro consigo mismo.",
+    "hashtags": [
+      "#fabbenok",
+      "#procesocreativo",
+      "#vocacion",
+      "#viernes",
+      "#borrador",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-13_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_anden_subte",
+    "eje": "Seguir con preguntas abiertas",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 04",
+    "titulo": "Las preguntas suben conmigo",
+    "concepto": "Fotocopia de Fabricio en el andén un sábado: tiene más preguntas que en enero, y la frase de la Biblioteca aparece mecanografiada como compañía, no como respuesta.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Sábado. Andén casi vacío.",
+        "vo": null,
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Tengo más preguntas que en enero.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–15 s",
+        "motion": "foto",
+        "texto_pantalla": "La fe no elimina las preguntas. Te da motivos para seguir caminando mientras buscás respuestas.",
+        "vo": null,
+        "foto": "book_anden_subte",
+        "destacado": "seguir caminando"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "maquina",
+        "texto_pantalla": "Llega el subte. Las preguntas suben conmigo.",
+        "vo": null,
+        "destacado": "suben conmigo"
+      },
+      {
+        "tiempo": "20–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Rumor de subte en fin de semana y un órgano suave de dos acordes; vuelve al rumor inicial para el loop.",
+    "portada": {
+      "texto": "LAS PREGUNTAS SUBEN CONMIGO"
+    },
+    "caption": "Nadie me prometió una fe sin dudas.\nMe alcanza con una que me deje seguir andando mientras pregunto.\n¿Qué pregunta te acompaña en el andén esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#preguntas",
+      "#fotocopia",
+      "#subte",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-13_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Seguir con preguntas abiertas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Y si sí?",
+    "concepto": "Golpes de tipografía: la pregunta que frena («¿y si no es lo mío?») tiene una gemela que nadie se hace, y las dos se responden de la misma forma.",
+    "duracion_s": 15,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿Y si no es lo mío?",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿Y si sí?",
+        "vo": null,
+        "destacado": "¿Y si sí?"
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "Las dos se responden igual:",
+        "vo": null
+      },
+      {
+        "tiempo": "9–12 s",
+        "motion": "golpe",
+        "texto_pantalla": "haciendo.",
+        "vo": null,
+        "destacado": "haciendo."
+      },
+      {
+        "tiempo": "12–15 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Dos notas de sintetizador que se preguntan y se responden; un golpe grave en «haciendo» y silencio.",
+    "portada": {
+      "texto": "¿Y SI SÍ?"
+    },
+    "caption": "Siempre nos hacemos la pregunta que asusta y nunca su gemela.\nNinguna se contesta pensando: se contesta con las manos.\nMandáselo a alguien que está dudando si arrancar.",
+    "hashtags": [
+      "#fabbenok",
+      "#preguntas",
+      "#dudas",
+      "#tipografia",
+      "#empezar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-13_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Seguir con preguntas abiertas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La duda pregunta, el desgano se va",
+    "concepto": "Fabricio de frente en la avenida, sereno, distingue en primera persona la duda, que ayuda a preguntar mejor, del desgano, que hace abandonar.",
+    "duracion_s": 26,
+    "voz_en_off": "Me preguntan si estoy seguro de lo que hago. La verdad, no siempre. Pero aprendí a distinguir la duda del desgano. La duda me hace preguntar mejor. El desgano me hace abandonar. Con la primera puedo trabajar. Con la segunda, no.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "¿Estoy seguro de lo que hago? No siempre.",
+        "vo": "Me preguntan si estoy seguro de lo que hago. La verdad, no siempre.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Aprendí a distinguir la duda del desgano.",
+        "vo": "Pero aprendí a distinguir la duda del desgano.",
+        "destacado": "la duda del desgano"
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "lista",
+        "texto_pantalla": "No son lo mismo:",
+        "vo": "La duda me hace preguntar mejor. El desgano me hace abandonar.",
+        "lineas": [
+          "La duda pregunta",
+          "El desgano se va"
+        ]
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Con la duda puedo trabajar. Con el desgano, no.",
+        "vo": "Con la primera puedo trabajar. Con la segunda, no.",
+        "foto": "book_avenida_2",
+        "destacado": "puedo trabajar"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica en notas sueltas y un pad cálido; espacio amplio para la voz.",
+    "portada": {
+      "texto": "LA DUDA PREGUNTA"
+    },
+    "caption": "Tener dudas sobre lo que hacés no es mala señal.\nLa mala señal es cuando ya no te importa preguntar.\n¿Qué tenés hoy: duda o desgano?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#dudas",
+      "#vocacion",
+      "#preguntas",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-14_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_cuclillas",
+    "eje": "San Valentín: querer lo que hacés no es estar enamorado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Del trabajo, nadie",
+    "concepto": "Escena de cine de domingo 14: todos hablan de amor y nadie de lo que hacen, aunque querer el trabajo también se demuestre con los mismos verbos: aparecer, cuidar, volver.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Domingo 14. Todos hablan de amor.",
+        "vo": null,
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "4–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Del trabajo, nadie.",
+        "vo": null,
+        "destacado": "nadie"
+      },
+      {
+        "tiempo": "7–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Querer lo que hacés usa los mismos verbos: aparecer, cuidar, volver.",
+        "vo": null,
+        "destacado": "aparecer, cuidar, volver"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Feliz 14 a lo que sostenés todos los días.",
+        "vo": null,
+        "foto": "book_cuclillas",
+        "destacado": "lo que sostenés"
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bolero instrumental lento, de guitarra sola y sin letra; se corta en seco para la firma.",
+    "portada": {
+      "texto": "DEL TRABAJO, NADIE"
+    },
+    "caption": "El amor no se demuestra solo con flores; también con presencia.\nCon lo que hacés pasa lo mismo: aparecer, cuidar, volver.\n¿Cuál de esos tres verbos te cuesta más con tu trabajo?",
+    "hashtags": [
+      "#fabbenok",
+      "#sanvalentin",
+      "#cine",
+      "#vocacion",
+      "#trabajo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-14_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_silla_blanca",
+    "eje": "San Valentín: querer lo que hacés no es estar enamorado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mesa para dos",
+    "concepto": "Collage de cita romántica: la silla blanca espera a tu proyecto, que merece tu mejor hora y no las sobras del día.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Mesa para dos: vos y tu proyecto.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que se merece:",
+        "vo": null,
+        "lineas": [
+          "Tu mejor hora",
+          "Atención sin celular",
+          "Una pregunta nueva"
+        ]
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "No las sobras del día.",
+        "vo": null,
+        "destacado": "sobras"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Sentate. Te está esperando.",
+        "vo": null,
+        "foto": "book_silla_blanca",
+        "destacado": "Te está esperando."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano de restaurante tranquilo con cubiertos lejanos; crujido de papel y cinta en cada corte del collage.",
+    "portada": {
+      "texto": "MESA PARA DOS"
+    },
+    "caption": "Si tu proyecto fuera una cita, ¿llegarías tarde y mirando el celular?\nDale una hora buena esta semana, no la que te sobra.\nMandáselo a alguien que tiene un proyecto esperándolo.",
+    "hashtags": [
+      "#fabbenok",
+      "#sanvalentin",
+      "#collage",
+      "#proyectos",
+      "#enfoque",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-14_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "San Valentín: querer lo que hacés no es estar enamorado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El amor lo elegís vos",
+    "concepto": "Fabricio en la estación, sonrisa leve, distingue el enamoramiento de una idea del amor por lo que hace: uno te elige, el otro lo elegís vos todos los días.",
+    "duracion_s": 26,
+    "voz_en_off": "Me enamoré de muchas ideas. Duraron lo que dura un entusiasmo. Las que sigo teniendo son las que quise cuando ya no me emocionaban. Ahí entendí la diferencia: el enamoramiento te elige. El amor lo elegís vos, aunque nadie aplauda.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me enamoré de muchas ideas.",
+        "vo": "Me enamoré de muchas ideas. Duraron lo que dura un entusiasmo.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me quedé con las que me emocionaban.",
+        "vo": "Las que sigo teniendo son las que quise cuando ya no me emocionaban.",
+        "tachado": "me emocionaban",
+        "correccion": "quise sin emoción"
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "El enamoramiento te elige. El amor lo elegís vos.",
+        "vo": "Ahí entendí la diferencia: el enamoramiento te elige. El amor lo elegís vos,",
+        "destacado": "lo elegís vos"
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Aunque nadie aplauda.",
+        "vo": "aunque nadie aplauda.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambiente de estación que se apaga en un piano cálido de pocas notas; vuelve al rumor del inicio para el loop.",
+    "portada": {
+      "texto": "EL AMOR LO ELEGÍS VOS"
+    },
+    "caption": "Hoy se habla mucho de enamorarse.\nYo aprendí más de las ideas que seguí queriendo cuando ya no me deslumbraban.\n¿Qué proyecto tuyo sobrevivió al enamoramiento?",
+    "hashtags": [
+      "#fabbenok",
+      "#sanvalentin",
+      "#primerapersona",
+      "#vocacion",
+      "#proyectos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-15_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "Lunes: elegir de nuevo lo que hacés",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde el muro se ve la semana",
+    "concepto": "Escena de cine con Fabricio en el muro un lunes temprano: la semana entera se ve desde arriba y se puede mirar con miedo o elegirla.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Lunes, 8:00. Desde el muro se ve toda la semana.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "Podés mirarla con miedo.",
+        "vo": null
+      },
+      {
+        "tiempo": "7–10 s",
+        "motion": "golpe",
+        "texto_pantalla": "O elegirla.",
+        "vo": null,
+        "destacado": "elegirla"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Nadie te obliga a amarla. Alcanza con volver a elegirla.",
+        "vo": null,
+        "destacado": "volver a elegirla"
+      },
+      {
+        "tiempo": "16–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ciudad despertando, pájaros y motores; un pulso de bajo que arranca en «O elegirla».",
+    "portada": {
+      "texto": "LA SEMANA DESDE EL MURO"
+    },
+    "caption": "El lunes temprano la semana parece más grande de lo que es.\nNo hace falta amarla entera: alcanza con elegirla de nuevo.\n¿Qué vas a elegir primero esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#lunes",
+      "#decisiones",
+      "#vocacion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-15_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Lunes: elegir de nuevo lo que hacés",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tengo que, elijo",
+    "concepto": "Texto a máquina de un lunes que se corrige a mano: «tengo que» se vuelve «elijo» y «lo de siempre» se vuelve «lo que empecé»; cambiar la palabra cambia cómo se hace.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lunes. Tengo que trabajar.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Tengo que trabajar.",
+        "vo": null,
+        "tachado": "Tengo que",
+        "correccion": "Elijo"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Elijo trabajar en lo de siempre.",
+        "vo": null,
+        "tachado": "lo de siempre",
+        "correccion": "lo que empecé"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La palabra con la que lo nombrás cambia cómo lo hacés.",
+        "vo": null,
+        "destacado": "cambia cómo lo hacés"
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Despertador que se apaga y teclas de máquina; un pulso limpio entra con cada corrección.",
+    "portada": {
+      "texto": "TENGO QUE, ELIJO"
+    },
+    "caption": "«Tengo que» y «elijo» pueden describir el mismo lunes.\nPero no se trabajan igual.\n¿Cómo nombrás lo que hacés cuando nadie te escucha?",
+    "hashtags": [
+      "#fabbenok",
+      "#lunes",
+      "#procesocreativo",
+      "#lenguaje",
+      "#decisiones",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-15_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_parada_colectivo",
+    "eje": "Lunes: elegir de nuevo lo que hacés",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Seguís con eso?",
+    "concepto": "Fotocopia de Fabricio en la parada, hablando por teléfono un lunes: del otro lado preguntan si sigue con eso, y la respuesta se corrige de «todavía» a «otra vez, a propósito».",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Lunes. Parada. Teléfono en la mano.",
+        "vo": null,
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Del otro lado: «¿Seguís con eso?»",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Sí, todavía.",
+        "vo": null,
+        "tachado": "todavía",
+        "correccion": "otra vez, y a propósito"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "maquina",
+        "texto_pantalla": "Cortás. Llega el colectivo.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "foto",
+        "texto_pantalla": "Elegir de nuevo también es una respuesta.",
+        "vo": null,
+        "foto": "book_parada_colectivo",
+        "destacado": "Elegir de nuevo"
+      },
+      {
+        "tiempo": "20–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ruido de parada y motores, teclas de máquina marcando el ritmo; el colectivo frena y queda un acorde suave.",
+    "portada": {
+      "texto": "¿SEGUÍS CON ESO?"
+    },
+    "caption": "«Todavía» suena a disculpa, como si siguieras por inercia.\n«Otra vez, a propósito» dice lo mismo con la frente en alto.\nMandáselo a quien siempre le preguntan si sigue con lo suyo.",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#lunes",
+      "#decisiones",
+      "#constancia",
+      "#reels"
+    ]
+  }
+]

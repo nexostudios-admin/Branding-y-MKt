@@ -1,0 +1,1461 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Préstamo (poema en cuatro páginas)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Préstamo",
+        "texto": "Todo lo que se presta tiene fecha de vuelta. Casi todo.",
+        "destacado": "Casi todo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Te presté la escalera de aluminio\npara la lamparita del pasillo.\nDijiste «el sábado te la traigo».",
+        "destacado": "«el sábado te la traigo»"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Pasaron cuatro sábados.\nCambié las mías\nsubido a una silla,\nsin nadie abajo\nque me la sostuviera.",
+        "destacado": "sin nadie abajo"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Ya no te la pido.\nQue se quede en tu pasillo,\napoyada contra la pared,\npor si algún día\nnecesitás llegar más alto.",
+        "destacado": "llegar más alto"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo que presté lo cobré en otra moneda:\naprendí a subirme solo\na la silla de la cocina.",
+        "destacado": "aprendí a subirme solo"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay préstamos que se vuelven regalo el día que dejás de esperarlos.",
+        "texto": "Guardalo. O mandáselo a quien todavía tiene tu escalera."
+      }
+    ],
+    "titulo_poema": "Préstamo",
+    "caption": "Hay cosas que prestamos con fecha de vuelta\ny terminamos regalando sin darnos cuenta.\n¿Qué escalera tuya sigue en otra casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#soltar",
+      "#vinculos",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien todavía tiene mi termo",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "A quien todavía tiene mi termo",
+        "texto": "San Martín, 19 de enero.",
+        "destacado": "mi termo"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Vos: no te escribo para que me lo devuelvas. Te escribo porque esta mañana calenté el agua y no tenía dónde ponerla.",
+        "destacado": "no tenía dónde ponerla"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Compré otro en el bazar de la avenida. Es más grande, cierra mejor, no tiene la abolladura de la tarde que se nos cayó en la plaza.",
+        "destacado": "la abolladura"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Igual, cada vez que lo agarro, la mano busca el golpe del costado. Se acuerda de una abolladura que ya no está.",
+        "destacado": "la mano busca el golpe"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Quedátelo. Usalo. Si algún día lo ves en la alacena y te acordás de mí, cebate uno a mi nombre y seguí con tu tarde.",
+        "destacado": "seguí con tu tarde"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No es una deuda. Es lo único que me salió regalarte sin envolver.",
+        "destacado": "sin envolver"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Hay cosas que se dejan para no tener que volver.",
+        "texto": "Mandáselo a quien tiene algo tuyo en su alacena."
+      }
+    ],
+    "caption": "Hay objetos que se quedan en la casa del otro\ny siguen trabajando para él.\n¿Qué cosa tuya sigue en una alacena ajena?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#mate",
+      "#soltar",
+      "#despedidas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que presté y nunca pedí de vuelta",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que presté y nunca pedí de vuelta",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No era olvido.",
+        "texto": "Era la forma más callada que encontré de soltar.",
+        "destacado": "la forma más callada"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Un paraguas negro, una tarde de tormenta en la parada."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Mi campera, la noche que temblabas y no era de frío.",
+        "destacado": "no era de frío"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "La ventanilla del colectivo, todo el camino a la costa."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Mis domingos. Esos no se devuelven aunque quieras.",
+        "destacado": "no se devuelven"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Lo prestado se anota. Lo regalado, no.",
+        "texto": "Guardalo. Mandáselo a quien todavía tiene tu paraguas."
+      }
+    ],
+    "caption": "Hay préstamos que nunca reclamamos.\nNo por olvido: porque ya eran regalo.\n¿Qué prestaste sin pensar en pedirlo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#soltar",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Manual (poema borrado)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Manual de la máquina de coser",
+        "texto": "Tapamos todo lo demás."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece un manual de instrucciones.",
+        "texto": "Leé solo lo que quedó sin tapar.",
+        "destacado": "sin tapar"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "verifique que\nel hilo pase.\nsi se frunce,\nafloje la tensión.\nno tire:\ndeje que la lleve a su ritmo",
+        "destacado": "deje que la lleve a su ritmo",
+        "fuente_borrado": "Antes de empezar, verifique que la aguja esté bien ajustada y que el hilo pase por todas las guías. Si la tela se frunce, afloje la tensión del hilo superior girando la perilla hacia la izquierda. No tire de la tela con la mano: deje que la máquina la lleve a su ritmo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "coloque un retazo\npor encima de la rotura.\nva a quedar visible.\nno vuelve a ser la de antes,\npero queda más fuerte\ndonde se había abierto",
+        "destacado": "va a quedar visible",
+        "fuente_borrado": "Para remendar un desgarro, coloque un retazo por el revés y cosa en zigzag por encima de la rotura. La costura va a quedar visible. Es normal: la prenda no vuelve a ser la de antes, pero queda más fuerte justo en el lugar donde se había abierto."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "hay telas que ya no aguantan otra costura.\nno insista:\nguarde lo que pueda servir\ny deje ir el resto",
+        "destacado": "deje ir el resto",
+        "fuente_borrado": "Si después de varios intentos la tela sigue rompiéndose, revise si el problema es la máquina o el género. Hay telas que ya no aguantan otra costura. En ese caso, no insista: guarde lo que pueda servir como retazo y deje ir el resto."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Unas cosas se cosen. Otras se guardan como retazo.",
+        "texto": "Guardalo. Mandáselo a quien todavía remienda lo que ya no da más."
+      }
+    ],
+    "titulo_poema": "Manual",
+    "caption": "Los manuales también saben de vínculos, si les tapás lo técnico.\nLo que queda es casi un consejo de abuela.\n¿Qué guardaste como retazo de algo que ya no se podía coser?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#coser",
+      "#arreglar",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Zurcir",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Zurcir es escribir encima de un agujero.",
+        "texto": "",
+        "destacado": "encima de un agujero",
+        "visual": "Dibujo de línea negra: una media estirada sobre un huevo de madera, el agujero en el talón pintado en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No se tapa. Se teje por arriba, hilo por hilo, hasta que el agujero tiene forma de trama.",
+        "destacado": "tiene forma de trama",
+        "visual": "Dibujo de línea: una aguja cruzando hilos en cuadrícula, como un tejido mínimo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Se zurce con un huevo de madera adentro, para que la tela no se cierre sobre sí misma.",
+        "destacado": "no se cierre sobre sí misma",
+        "visual": "Dibujo de línea: el huevo de madera solo, con su mango, sobre el blanco."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Con las personas pasa parecido: para arreglar algo hay que sostenerlo abierto un rato.",
+        "destacado": "sostenerlo abierto",
+        "visual": "Dibujo de línea: dos manos sosteniendo una tela abierta, sin aguja."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "El zurcido se nota. Es más grueso, de otro color. Y es justo por ahí que la media ya no se rompe.",
+        "destacado": "ya no se rompe",
+        "visual": "Dibujo de línea: la media terminada, el zurcido en amarillo en el talón."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo zurcido se nota. Y aguanta.",
+        "texto": "Guardalo para cuando tengas algo abierto entre las manos."
+      }
+    ],
+    "caption": "Zurcir es una palabra que se está yendo.\nLo que nombra, no.\n¿Quién zurcía en tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#poesia",
+      "#coser",
+      "#arreglar",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A mis zapatillas de siempre",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "A mis zapatillas de siempre",
+        "texto": "San Martín, 20 de enero.",
+        "destacado": "de siempre"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Zapatillas viejas: el zapatero de la galería les dio vuelta la suela y me miró por encima de los anteojos."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Le sale más caro que unas nuevas», dijo. Tenía razón. Las dejé igual.",
+        "destacado": "Las dejé igual."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No es tacañería al revés. Es que ustedes ya saben dónde está cada baldosa floja de la cuadra.",
+        "destacado": "cada baldosa floja"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Unas nuevas me llevarían igual de lejos. Pero habría que enseñarles todo de nuevo, y este enero no tengo ganas de enseñar.",
+        "destacado": "no tengo ganas de enseñar"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Vuelvan el viernes con la suela pegada. Las espero en la puerta, al lado de la alfombra, como siempre."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Hay cosas que se arreglan porque ya saben el camino.",
+        "texto": "Mandáselo a quien no tira sus zapatillas de siempre."
+      }
+    ],
+    "caption": "Hay cosas que no se cambian por nuevas aunque convenga.\nNo por apego: por todo lo que ya aprendieron de uno.\n¿Qué arreglaste aunque te saliera más caro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#arreglar",
+      "#barrio",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-10",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 05",
+    "titulo": "La reciprocidad (definición y poema)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La reciprocidad",
+        "texto": "Correspondencia entre lo que uno da y lo que recibe, sin que nadie lleve la cuenta.",
+        "termino": "reciprocidad",
+        "categoria": "s. f.",
+        "acepciones": [
+          "Correspondencia entre lo que uno da y lo que recibe, sin que nadie lleve la cuenta.",
+          "Estado de una casa en la que los dos saben dónde está la caja de herramientas.",
+          "fig. Lugar donde por fin se puede bajar la guardia."
+        ],
+        "ejemplo": "«Esta vez llamo yo al plomero», dijo, y fue la frase más tierna de todo el verano."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece una palabra larga.",
+        "texto": "Lo que nombra es corto: que no te toque arreglar todo a vos.",
+        "destacado": "que no te toque arreglar todo a vos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.",
+        "destacado": "por costumbre"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Quiero un amor que no necesite ser perseguido, que no confunda distancia con misterio ni silencio con profundidad.",
+        "destacado": "no necesite ser perseguido"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Porque yo también quiero descansar en el lugar donde me quieren.",
+        "destacado": "descansar en el lugar donde me quieren"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo que es de dos se sostiene entre dos.",
+        "texto": "Guardalo. Mandáselo a quien te sostiene la escalera."
+      }
+    ],
+    "titulo_poema": "La reciprocidad",
+    "caption": "Hay palabras largas para cosas simples.\nReciprocidad es que el otro también se levante a ver qué le pasa a la persiana.\nMandáselo a quien sostiene la escalera cuando subís.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#poesiaargentina",
+      "#reciprocidad",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La cinta de la persiana",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una persiana pesada se sube con las dos manos.",
+        "texto": "",
+        "destacado": "con las dos manos",
+        "visual": "Dibujo de línea negra: una persiana a medio subir y dos manos en la cinta; la cinta en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Con una sola también se puede. Pero la cinta se gasta de un lado y un día se corta.",
+        "destacado": "un día se corta",
+        "visual": "Dibujo de línea: la cinta deshilachada de un solo costado."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Los vínculos también tienen cinta. Se nota de qué lado se tira siempre.",
+        "destacado": "de qué lado se tira siempre",
+        "visual": "Dibujo de línea: dos sillas frente a una ventana, una con marcas de uso y la otra intacta."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No es una cuenta. No anoto quién subió la persiana cada mañana.",
+        "visual": "Dibujo de línea: un cuaderno cerrado con el lápiz encima, sin usar."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Es más simple: quiero que la luz entre porque los dos tiramos.",
+        "destacado": "los dos tiramos",
+        "visual": "Dibujo de línea: la persiana arriba, un rectángulo de luz amarilla en el piso."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Lo que es de dos se tira entre dos.",
+        "texto": "Mandáselo a quien sube la persiana con vos."
+      }
+    ],
+    "caption": "Una persiana dice mucho de una casa.\nSobre todo de qué lado está gastada la cinta.\n¿De qué lado tirás vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#poesia",
+      "#reciprocidad",
+      "#persiana",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que ya no arreglo solo",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Cosas que ya no arreglo solo",
+        "texto": "",
+        "destacado": "solo"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es orgullo.",
+        "texto": "Es que las manos también se cansan.",
+        "destacado": "se cansan"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Una conversación que el otro dejó a medias."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Un plan que solo yo anotaba en el almanaque."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Un silencio que siempre rompía yo primero.",
+        "destacado": "rompía yo primero"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Mi lugar en tu vida. Ese, si querés, lo arreglás vos.",
+        "destacado": "lo arreglás vos"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Lo que es de dos no se sostiene con uno.",
+        "texto": "Guardalo. Mandáselo a quien siempre escribe primero."
+      }
+    ],
+    "caption": "Hay arreglos que no se hacen con más ganas.\nSe hacen con otro par de manos.\n¿Qué dejaste de arreglar solo este verano?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reciprocidad",
+      "#amorpropio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me dijo que no tenía arreglo",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "A quien me dijo que no tenía arreglo",
+        "texto": "San Martín, 22 de enero.",
+        "destacado": "no tenía arreglo"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Vos: te tuve bronca tres días. Hacía un año que yo buscaba la pieza y vos lo resolviste en una línea, sin anestesia.",
+        "destacado": "en una línea"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Yo había probado todo: pegamento, alambre, paciencia. Cada arreglo me duraba una semana menos que el anterior.",
+        "destacado": "una semana menos que el anterior"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Miraste mi historia un minuto, desde afuera, y dijiste lo que yo no me animaba a decir: «esa pieza ya no viene».",
+        "destacado": "«esa pieza ya no viene»"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Al cuarto día guardé las herramientas. Esa noche dormí de corrido.",
+        "destacado": "dormí de corrido"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Gracias por no arreglarme nada. Por decirme, a tiempo, que ya estaba.",
+        "destacado": "que ya estaba"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Hay amigos que te ahorran un año de pegamento.",
+        "texto": "Mandáselo a quien te dijo la verdad a tiempo."
+      }
+    ],
+    "caption": "Hay personas que te arreglan diciéndote que no hay arreglo.\nDuele tres días y después se agradece.\n¿Quién te dijo la verdad cuando la necesitabas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#amistad",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Garantía (poema borrado)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Certificado de garantía",
+        "texto": "Tapamos todo lo demás."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece letra chica.",
+        "texto": "Leé solo lo que quedó sin tapar.",
+        "destacado": "sin tapar"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "no cubre\ncaídas,\nmal uso\no el simple paso del tiempo",
+        "destacado": "el simple paso del tiempo",
+        "fuente_borrado": "La presente garantía cubre defectos de fabricación durante doce meses a partir de la fecha de compra. No cubre daños producidos por golpes, caídas, humedad, mal uso o el simple paso del tiempo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "no se aceptarán\nreparados por personas no autorizadas,\nni piezas reemplazadas\npor otras parecidas",
+        "destacado": "por otras parecidas",
+        "fuente_borrado": "Para hacer efectiva la garantía, el usuario deberá presentar este certificado junto con el producto completo. No se aceptarán reclamos de equipos abiertos o reparados por personas no autorizadas, ni piezas que hayan sido reemplazadas por otras parecidas."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "vencido el plazo,\nno está obligado.\ntodo tiene una vida útil,\naunque se lo cuide bien",
+        "destacado": "aunque se lo cuide bien",
+        "fuente_borrado": "Vencido el plazo, el fabricante no está obligado a proveer repuestos. Se recomienda conservar el equipo en un lugar seco y recordar que todo producto tiene una vida útil, aunque se lo cuide bien."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Ninguna garantía cubre el paso del tiempo.",
+        "texto": "Guardalo. Mandáselo a quien todavía busca otra pieza parecida."
+      }
+    ],
+    "titulo_poema": "Garantía",
+    "caption": "La letra chica también sabe de despedidas.\nHay que taparle lo técnico para leerla.\n¿Qué intentaste reemplazar por algo parecido?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#soltar",
+      "#despedidas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "sin repuesto",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "sin repuesto",
+        "texto": "Nota creada el 22/1 a las 14:05.",
+        "titulo_nota": "sin repuesto"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "la tapa de la pava\nla llave del candado de la bici que ya no tengo\nel botón del medio del control remoto"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "la voz de mi abuelo en el contestador\n(se grabó encima un mensaje del banco)",
+        "destacado": "se grabó encima"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "el olor de la casa de la costa\nla forma en que me decías «flaco»",
+        "tachado": "la forma en que me decías «flaco»"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo anoto para no salir a buscarlo.\nUna lista de lo que no se consigue\ntambién es una forma de dejar de buscar.",
+        "destacado": "dejar de buscar"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "No todo lo que falta se repone.",
+        "texto": "Mandáselo a quien tiene una lista parecida."
+      }
+    ],
+    "caption": "Hay cosas que no se consiguen en ningún lado.\nAnotarlas ayuda a dejar de recorrer negocios.\n¿Qué tendría tu lista de cosas sin repuesto?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#memoria",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-04",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que no voy a decir de vos",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Cosas que no voy a decir de vos cuando me pregunten",
+        "texto": "",
+        "destacado": "no voy a decir"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es por cuidarte.",
+        "texto": "Es por cuidar lo que fue cierto.",
+        "destacado": "lo que fue cierto"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Fue una pérdida de tiempo.» Fueron los mejores sábados de ese año.",
+        "destacado": "los mejores sábados"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Nunca me quiso.» Me quisiste. Que no alcanzara es otra cosa.",
+        "destacado": "Que no alcanzara es otra cosa."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«No sé qué le vi.» Sé exactamente qué te vi: cómo cortabas el pan, siempre para los dos.",
+        "destacado": "siempre para los dos"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Ya ni me acuerdo.» Me acuerdo. Y no me duele acordarme.",
+        "destacado": "no me duele acordarme"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Soltar no es desmentir.",
+        "texto": "Guardalo para la próxima vez que te pregunten. O mandáselo a quien lo necesita."
+      }
+    ],
+    "caption": "Cuando algo termina, todos preguntan.\nY es fácil contestar rompiendo.\n¿Qué no vas a decir de quien quisiste?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#poesia",
+      "#soltar",
+      "#despedidas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Inventario sin culpables (poema)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Inventario sin culpables",
+        "texto": "Un poema en tres páginas.",
+        "destacado": "sin culpables"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hubo una casa con dos cepillos.\nHubo una persiana que subíamos tarde\nlos sábados.\nHubo una forma de decir mi nombre.",
+        "destacado": "Hubo una forma de decir mi nombre."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No voy a romper nada de eso\npara que el final tenga sentido.\nEl final no necesita sentido.\nNecesita lugar.",
+        "destacado": "Necesita lugar."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Así que lo dejo así:\ncon los dos cepillos en la memoria\ny uno solo en el vaso del baño.",
+        "destacado": "uno solo en el vaso del baño"
+      },
+      {
+        "n": 5,
+        "rol": "firma",
+        "titular": "Lo que fue, fue. Y está bien guardado.",
+        "texto": "Guardalo. Mandáselo a quien está haciendo su propio inventario."
+      }
+    ],
+    "titulo_poema": "Inventario sin culpables",
+    "caption": "Hacer el inventario de lo que se terminó no obliga a buscar culpables.\nAlcanza con anotar lo que hubo.\n¿Qué hubo en tu inventario?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#soltar",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Al que fui con vos",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Al que fui con vos",
+        "texto": "San Martín, 23 de enero.",
+        "destacado": "Al que fui"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Al que fui con vos: no te voy a echar la culpa. Bastante te miraron raro cuando te reías tan fuerte en el colectivo.",
+        "destacado": "no te voy a echar la culpa"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Eras más lento para irte de las reuniones. Cocinabas para dos sin pensarlo. Dejabas la puerta sin llave.",
+        "destacado": "Dejabas la puerta sin llave."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Ahora me toca seguir sin vos, pero no quiero hacerlo hablando mal de vos.",
+        "destacado": "hablando mal de vos"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Algunas cosas tuyas me las llevo: la puerta sin llave, por ejemplo. Otras te las dejo, como el miedo a que se fuera.",
+        "destacado": "te las dejo"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Gracias por haber sido ese. Te suelto con cuidado, como se despide a alguien en la parada, esperando que suba.",
+        "destacado": "esperando que suba"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "No tiene que estar mal lo que se termina.",
+        "texto": "Mandáselo a quien todavía se pelea con quien fue."
+      }
+    ],
+    "caption": "Cuando algo se termina, también se termina quien éramos ahí.\nA ese también se lo puede despedir bien.\n¿Qué te llevás del que fuiste en tu última historia?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#volverami",
+      "#soltar",
+      "#amorpropio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-10",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Algún día (definición)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "algún día",
+        "texto": "Fecha en la que se van a arreglar todas las cosas del cajón de la cocina.",
+        "termino": "algún día",
+        "categoria": "loc. adv.",
+        "acepciones": [
+          "Fecha en la que se van a arreglar todas las cosas del cajón de la cocina.",
+          "Lugar donde se guarda lo que no se tiene el coraje de tirar.",
+          "fig. Día que nunca cae en el almanaque pero ocupa la semana entera."
+        ],
+        "ejemplo": "«Algún día lo llevo a arreglar», dijo, y guardó el velador en el placard por tercer verano."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Parece una fecha.",
+        "texto": "No está en ningún almanaque.",
+        "destacado": "ningún almanaque"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1.",
+        "texto": "Fecha en la que se van a arreglar todas las cosas del cajón de la cocina."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2.",
+        "texto": "Lugar donde se guarda lo que no se tiene el coraje de tirar.",
+        "destacado": "el coraje de tirar"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3.",
+        "texto": "fig. Día que nunca cae en el almanaque pero ocupa la semana entera.",
+        "destacado": "ocupa la semana entera"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Uso",
+        "texto": "«Algún día lo llevo a arreglar», dijo, y guardó el velador en el placard por tercer verano.",
+        "destacado": "por tercer verano"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Hoy es domingo. Puede ser algún día.",
+        "texto": "Guardalo. O mandáselo a quien tiene un cajón lleno de algún día."
+      }
+    ],
+    "caption": "«Algún día» es la fecha más usada de la casa.\nY la única que no viene en el almanaque.\nMandáselo a quien tiene un velador esperando.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#definicion",
+      "#poesia",
+      "#domingo",
+      "#arreglar",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El velador (poema)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El velador",
+        "texto": "Un poema en tres páginas.",
+        "destacado": "El velador"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "El velador de la mesa de luz\nandaba si lo apretabas de costado\ny lo dejabas quieto.\nAsí lo usé dos años.",
+        "destacado": "de costado"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Aprendí la inclinación exacta,\nla forma de respirar cerca\npara que no se apagara.\nCreí que eso era arreglarlo.",
+        "destacado": "Creí que eso era arreglarlo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hoy le cambié el cable.\nTardé veinte minutos.\nAnda derecho.\nNo sé qué hacer\ncon todo lo que aprendí a sostener.",
+        "destacado": "todo lo que aprendí a sostener"
+      },
+      {
+        "n": 5,
+        "rol": "firma",
+        "titular": "Acomodarse no es arreglar.",
+        "texto": "Guardalo. Mandáselo a quien sostiene algo de costado."
+      }
+    ],
+    "titulo_poema": "El velador",
+    "caption": "Hay cosas que aprendemos a usar rotas\ny el día que se arreglan no sabemos qué hacer con las manos.\n¿Qué estás sosteniendo de costado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#domingo",
+      "#arreglar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El frasco de los tornillos",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "En todas las casas hay un frasco de tornillos que no son de nada.",
+        "texto": "",
+        "destacado": "que no son de nada",
+        "visual": "Dibujo de línea negra: un frasco de vidrio lleno de tornillos, tuercas y un botón; la tapa en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Nadie los tira. Por si acaso. Por si un día aparece el mueble que les falta.",
+        "destacado": "Por si acaso.",
+        "visual": "Dibujo de línea: una silla incompleta, flotando, a la que le falta una pata."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Yo tengo un frasco así adentro: frases a medias, abrazos que no encajaron, un «la seguimos otro día».",
+        "destacado": "«la seguimos otro día»",
+        "visual": "Dibujo de línea: una figura de perfil con un frasco dibujado en el pecho."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hoy lo vacié sobre la mesa. Algunos servían. La mayoría eran de muebles que ya no tengo.",
+        "destacado": "muebles que ya no tengo",
+        "visual": "Dibujo de línea: tornillos desparramados sobre una mesa, tres separados del resto."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Me quedé con tres. Los demás se fueron a la basura, sin ceremonia.",
+        "destacado": "sin ceremonia",
+        "visual": "Dibujo de línea: el frasco casi vacío, con tres tornillos en el fondo."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "No todo lo que guardás tiene dónde encajar.",
+        "texto": "Guardalo. Mandáselo a quien tiene el frasco lleno."
+      }
+    ],
+    "caption": "El frasco de tornillos es el archivo de todo lo que alguna vez armamos.\nVaciarlo un domingo es una forma de ordenar más que la cocina.\n¿Qué tirarías hoy sin ceremonia?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#poesia",
+      "#domingo",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A mí, que siempre me anoto último",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "A mí, que siempre me anoto último",
+        "texto": "San Martín, 25 de enero.",
+        "destacado": "me anoto último"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "A mí: este verano le sostuve la escalera a todos. Hoy me toca subir a mí, y no sé dónde la dejé.",
+        "destacado": "no sé dónde la dejé"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Voy a empezar por lo chico: dormir con la ventana abierta, comer sentado, contestar cuando tenga ganas.",
+        "destacado": "comer sentado"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No me voy a dejar como nuevo. Me voy a dejar andando, que es otra cosa.",
+        "destacado": "Me voy a dejar andando"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Lo que no tenga arreglo lo voy a soltar sin hacerme un juicio. Ya bastante me juzgué en diciembre.",
+        "destacado": "sin hacerme un juicio"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Te espero a la noche, en casa. Dejá la luz del pasillo prendida.",
+        "destacado": "Dejá la luz del pasillo prendida."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Primero lo de adentro.",
+        "texto": "Mandáselo a quien siempre se anota último."
+      }
+    ],
+    "caption": "Hay cartas que se escriben a uno mismo un lunes.\nNo para prometer: para avisarse que se viene.\n¿Qué te escribirías hoy?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#amorpropio",
+      "#volverami"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "arreglar (en orden)",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "arreglar (en orden)",
+        "texto": "Nota creada el 25/1 a las 6:50.",
+        "titulo_nota": "arreglar (en orden)"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "1. la cadena de la bici\n2. lo de mi hermana\n3. el mail pendiente\n4. yo"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "4. yo\n1. yo (lo paso arriba)",
+        "destacado": "1. yo",
+        "tachado": "4. yo"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No por egoísmo.\nCon las manos temblando\nno se ajusta bien ningún tornillo.",
+        "destacado": "no se ajusta bien ningún tornillo"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Después la bici.\nDespués mi hermana.\nEl mail puede esperar.\nYo, esta vez, no.",
+        "destacado": "Yo, esta vez, no."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay listas que se ordenan de nuevo un lunes.",
+        "texto": "Guardalo. Mandáselo a quien siempre se pone último."
+      }
+    ],
+    "caption": "Hay listas que dicen mucho por el orden.\nCambiar un número de lugar también es arreglar algo.\n¿En qué puesto te anotaste vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#amorpropio",
+      "#lunes"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que suelto antes de arrancar",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que suelto antes de arrancar el lunes",
+        "texto": "",
+        "destacado": "suelto"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es una lista de propósitos.",
+        "texto": "Es una lista de pesos.",
+        "destacado": "pesos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "La necesidad de que todos estén bien conmigo."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "El mensaje que releo antes de dormir.",
+        "destacado": "releo antes de dormir"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "La versión de mí que arreglaba todo sin que se lo pidieran.",
+        "destacado": "sin que se lo pidieran"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Me quedo con las manos libres. Para lo mío.",
+        "destacado": "Para lo mío."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Las manos libres también construyen.",
+        "texto": "Guardalo para el lunes que viene."
+      }
+    ],
+    "caption": "Arrancar la semana con menos encima también es construir.\nNo todo se suma: algo se deja en la puerta.\n¿Qué soltás antes de arrancar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#lunes",
+      "#soltar",
+      "#amorpropio"
+    ]
+  }
+]

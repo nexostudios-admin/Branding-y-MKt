@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "FABBENOK_2027-01-19_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "El límite como material de obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me senté en el muro",
+    "concepto": "Un muro que no se puede saltar se convierte en mirador: la cámara sube con Fabricio hasta arriba y la ciudad aparece del otro lado.",
+    "duracion_s": 22,
+    "voz_en_off": "Hay muros que no voy a saltar este año. Probé otra cosa: me senté arriba. Y desde acá el límite se vuelve mirador. No todo lo que te frena te tapa la vista.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay muros que no voy a saltar este año.",
+        "vo": "Hay muros que no voy a saltar este año.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Probé otra cosa: me senté arriba.",
+        "vo": "Probé otra cosa: me senté arriba."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Desde acá el límite se vuelve mirador.",
+        "vo": "Y desde acá el límite se vuelve mirador.",
+        "destacado": "mirador"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO TODO LO QUE TE FRENA TE TAPA LA VISTA",
+        "vo": "No todo lo que te frena te tapa la vista."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambient cálido con guitarra limpia en arpegio lento; viento suave de ciudad por debajo.",
+    "portada": {
+      "texto": "EL MURO COMO MIRADOR"
+    },
+    "caption": "Hay paredes que no se tiran abajo en enero.\nA veces la jugada no es saltarlas sino sentarse arriba y mirar qué hay del otro lado.\n¿Qué muro tuyo podría ser un mirador?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#perspectiva",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-19_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_parada_colectivo",
+    "eje": "El límite como material de obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El colectivo no pasa",
+    "concepto": "Escena de parada: el colectivo no llega y el tiempo muerto se convierte en el único rato libre del día para pensar una idea.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL COLECTIVO NO PASA",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "El recorrido no lo elegís. La frecuencia, tampoco.",
+        "vo": null,
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Los veinte minutos de espera, sí.",
+        "vo": null,
+        "destacado": "sí"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que entra en una parada:",
+        "vo": null,
+        "lineas": [
+          "Una idea anotada",
+          "Un mensaje pendiente",
+          "Una pregunta bien hecha"
+        ]
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA ESPERA TAMBIÉN ES MATERIAL",
+        "vo": null,
+        "destacado": "MATERIAL"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso urbano grave, motor de colectivo y frenada lejana; un sintetizador cálido entra en el segundo 9.",
+    "portada": {
+      "texto": "EL COLECTIVO NO PASA"
+    },
+    "caption": "El recorrido, la frecuencia y el calor de la parada no dependen de vos.\nLo que hacés con esos minutos, sí.\nMandáselo a quien está en una parada ahora mismo.",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#cotidiano",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-19_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "El límite como material de obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que tengo a mano",
+    "concepto": "Collage que se arma en cámara: recorte de Fabricio contra la pared y, alrededor, aparecen pegados los objetos simples con los que se empieza.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO TENGO NADA",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Mentira. Tengo una pared donde apoyarme.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Y además:",
+        "vo": null,
+        "lineas": [
+          "Una birome",
+          "Una hora",
+          "Una pregunta",
+          "Ganas de probar"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Con eso se arranca. Lo demás se consigue en el camino.",
+        "vo": null,
+        "destacado": "se arranca"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión seca de papel, tijera y cinta; bajo simple que marca cada recorte.",
+    "portada": {
+      "texto": "NO TENGO NADA (MENTIRA)"
+    },
+    "caption": "La lista de lo que falta siempre es más larga que la de lo que hay.\nHacé la otra: la de lo que tenés a mano hoy.\n¿Qué hay en tu mesa que todavía no estás usando?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-20_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "A quién le mostrás tus ideas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mejores ojos",
+    "concepto": "Tipografía cinética pura: la frase se arma golpe a golpe y gira la idea de «más gente» a «mejor mirada» en el último bloque.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TU IDEA",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO NECESITA MÁS PÚBLICO",
+        "vo": null,
+        "destacado": "MÁS PÚBLICO"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "golpe",
+        "texto_pantalla": "NECESITA MEJORES OJOS",
+        "vo": null,
+        "destacado": "MEJORES OJOS"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Ojos que:",
+        "vo": null,
+        "lineas": [
+          "Ya hicieron algo",
+          "Te dicen la verdad",
+          "Quieren que te vaya bien"
+        ]
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "POCOS. BUENOS.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Electrónica mínima con golpes de bombo seco en cada palabra; silencio de un tiempo antes del remate.",
+    "portada": {
+      "texto": "MÁS PÚBLICO NO, MEJORES OJOS"
+    },
+    "caption": "Mostrarle una idea a mucha gente se siente bien un rato.\nMostrársela a pocos que saben mirar la cambia de verdad.\nMandáselo a los ojos que te ayudan a ver.",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#ideas",
+      "#entorno",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-20_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "A quién le mostrás tus ideas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Opiniones, corregidas",
+    "concepto": "Un diario de lo que pasó al contar una idea, escrito a máquina y corregido a mano en vivo: cada tachón separa escuchar de obedecer.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo que hice con mi idea:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "Le pedí opinión a todo el mundo.",
+        "vo": null,
+        "tachado": "a todo el mundo",
+        "correccion": "a quien ya hizo algo parecido"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me dijeron que no.",
+        "vo": null,
+        "tachado": "que no",
+        "correccion": "«todavía no, así»"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "tachado",
+        "texto_pantalla": "Cambié la idea.",
+        "vo": null,
+        "tachado": "la idea",
+        "correccion": "un detalle"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESCUCHAR NO ES OBEDECER",
+        "vo": null,
+        "destacado": "NO ES OBEDECER"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome sobre un piano grave de dos notas.",
+    "portada": {
+      "texto": "ESCUCHAR NO ES OBEDECER"
+    },
+    "caption": "Pedir opinión es sano. Darle a cada opinión el volante, no.\nLa birome hizo su trabajo: separó la crítica útil del ruido.\n¿Qué opinión te hizo cambiar algo chico y bueno?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#ideas",
+      "#entorno",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-20_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_reja",
+    "eje": "A quién le mostrás tus ideas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La reja",
+    "concepto": "Plano cinematográfico contra la reja de madera: una reja no es un muro, deja ver hacia los dos lados pero elige quién entra.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Una reja no es un muro.",
+        "vo": null,
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Deja ver para afuera y para adentro.",
+        "vo": null,
+        "destacado": "para afuera y para adentro"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pero no deja entrar a cualquiera.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "TUS IDEAS NECESITAN UNA REJA, NO UNA BÓVEDA",
+        "vo": null,
+        "destacado": "REJA"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves con pulso lento, clima de película de autor; crujido de madera al inicio.",
+    "portada": {
+      "texto": "REJA, NO BÓVEDA"
+    },
+    "caption": "Esconder una idea la asfixia. Mostrársela a todos la desarma.\nEn el medio está la reja: se ve, se comparte, pero entra quien vos elegís.\n¿A quién le abrís la puerta de lo que estás haciendo?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#ideas",
+      "#entorno",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-21_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "fabricio_atardecer",
+    "eje": "Lo que mirás todo el día también te forma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que tarda",
+    "concepto": "Un atardecer filmado entero frente a la velocidad del resto del día: mirar algo que tarda entrena otra paciencia.",
+    "duracion_s": 23,
+    "voz_en_off": "Hoy miré algo que tarda. Un atardecer no se puede adelantar. Lo que mirás rápido te acostumbra a lo rápido. Y lo que construyo también tarda.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hoy miré algo que tarda.",
+        "vo": "Hoy miré algo que tarda."
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Un atardecer no se puede adelantar.",
+        "vo": "Un atardecer no se puede adelantar.",
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que mirás rápido te acostumbra a lo rápido.",
+        "vo": "Lo que mirás rápido te acostumbra a lo rápido.",
+        "destacado": "te acostumbra"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE CONSTRUYO TAMBIÉN TARDA",
+        "vo": "Y lo que construyo también tarda.",
+        "destacado": "TARDA"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambient de guitarra con mucho reverb, ritmo lento sin percusión; pájaros de fondo al final.",
+    "portada": {
+      "texto": "HOY MIRÉ ALGO QUE TARDA"
+    },
+    "caption": "Lo que mirás todo el día te va educando la paciencia, para bien o para mal.\nHoy elegí algo que no se puede adelantar.\n¿Qué mirás vos que te enseñe a esperar?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#atencion",
+      "#paciencia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-21_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "fabricio_palmera",
+    "eje": "Lo que mirás todo el día también te forma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La palmera",
+    "concepto": "Una figura chica bajo una palmera enorme: al lado de algo gigante nadie se siente menos, la comparación que duele es la de la pantalla.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "AL LADO DE UNA PALMERA",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie se siente chico.",
+        "vo": null,
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Al lado de un perfil ajeno, sí.",
+        "vo": null,
+        "destacado": "un perfil ajeno"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "La palmera no compite. Crece a su ritmo y da sombra.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "COMPARATE CON LO QUE CRECE, NO CON LO QUE BRILLA",
+        "vo": null
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas suaves con clima de película contemplativa; viento entre hojas mezclado por debajo.",
+    "portada": {
+      "texto": "NADIE SE SIENTE CHICO ACÁ"
+    },
+    "caption": "Hay tamaños que te ponen en tu lugar y te dejan en paz.\nOtros te achican sin decir nada.\nMandáselo a quien hoy se comparó de más.",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#atencion",
+      "#comparacion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-21_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Lo que mirás todo el día también te forma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Invertí el número",
+    "concepto": "Dos contadores enfrentados: lo que miraste de otros y lo que hiciste propio; el reel termina pidiendo invertirlos.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "contador",
+        "texto_pantalla": "historias ajenas vistas hoy",
+        "vo": null,
+        "numero": 63
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "contador",
+        "texto_pantalla": "ideas propias anotadas hoy",
+        "vo": null,
+        "numero": 0
+      },
+      {
+        "tiempo": "10–13 s",
+        "motion": "golpe",
+        "texto_pantalla": "ALGO NO CIERRA",
+        "vo": null
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "INVERTÍ EL NÚMERO",
+        "vo": null,
+        "destacado": "INVERTÍ"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tic de reloj acelerado que frena de golpe en el segundo 10; bajo sintético grave hasta el final.",
+    "portada": {
+      "texto": "63 A 0"
+    },
+    "caption": "No hace falta dejar de mirar. Hace falta que lo propio también sume.\nMañana probá contar las dos cosas.\n¿Cuál fue tu número de hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#atencion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-22_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_silla_blanca",
+    "eje": "Creer cuando el entorno no aplaude",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Esperaba un «dale»",
+    "concepto": "Collage en movimiento: el recorte de Fabricio sentado en la silla blanca espera un permiso que no llega, hasta que la silla queda vacía.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Esperaba que alguien me dijera «dale».",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Nadie lo dijo.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–12 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ni la familia, ni los amigos, ni el algoritmo.",
+        "vo": null
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Me levanté igual.",
+        "vo": null,
+        "destacado": "igual"
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL PERMISO ERA MÍO",
+        "vo": null,
+        "destacado": "MÍO"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel recortado y cinta; un piano de tres notas entra cuando dice «me levanté».",
+    "portada": {
+      "texto": "ESPERABA UN «DALE»"
+    },
+    "caption": "Hay permisos que no llegan porque nadie sabe que los estás esperando.\nNo hace falta pelearse con nadie: alcanza con levantarse.\nMandáselo a quien sigue sentado esperando un «dale».",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#fe",
+      "#entorno",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-22_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_avenida",
+    "eje": "Creer cuando el entorno no aplaude",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "De a una cuadra",
+    "concepto": "Plano de cine en el medio de la avenida: nadie ve la otra punta, pero se camina igual, cuadra por cuadra.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO SE VE LA OTRA PUNTA",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie ve dónde termina la avenida.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Igual se camina. De a una cuadra.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La fe no te muestra el final. Te muestra la esquina.",
+        "vo": null,
+        "destacado": "la esquina"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "LLEGÁ A LA PRÓXIMA",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso grave con cuerdas que crecen de a poco; ruido de tránsito lejano que se apaga al final.",
+    "portada": {
+      "texto": "DE A UNA CUADRA"
+    },
+    "caption": "Pedimos ver el final antes de empezar, y casi nunca se ve.\nLo que sí se ve es la próxima esquina.\n¿Cuál es tu próxima cuadra?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#fe",
+      "#entorno",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-22_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_camara",
+    "eje": "Creer cuando el entorno no aplaude",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El rollo se revela después",
+    "concepto": "Estética de fotocopia: Fabricio camina con la cámara de fotos; el disparo no muestra nada hasta que el rollo se revela, como pasa con lo que construís.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Saco la foto.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "No la veo.",
+        "vo": null
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "maquina",
+        "texto_pantalla": "Con rollo, el resultado se revela después.",
+        "vo": null
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Con lo que construís pasa igual.",
+        "vo": null,
+        "destacado": "pasa igual"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "DISPARÁ IGUAL",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Clics de obturador y arrastre de rollo como percusión; bajo cálido de fondo.",
+    "portada": {
+      "texto": "SE REVELA DESPUÉS"
+    },
+    "caption": "Hay trabajos que se parecen a sacar fotos con rollo: disparás y esperás.\nNadie aplaude el disparo. El revelado llega después.\n¿Qué estás disparando hoy sin ver todavía cómo sale?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#fe",
+      "#entorno",
+      "#fotografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-23_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "El «se supone» del ambiente",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 10",
+    "titulo": "Qué se supone que debería hacer",
+    "concepto": "Una hoja a máquina con todo lo que «se supone» que hay que hacer, corregida en vivo, hasta que aparece entera la frase aprobada.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo que se supone que debería hacer:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo mismo que hacen todos.",
+        "vo": null,
+        "tachado": "Lo mismo que hacen todos",
+        "correccion": "Lo que nadie probó todavía"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Esperar a estar listo.",
+        "vo": null,
+        "tachado": "Esperar a estar listo",
+        "correccion": "Arrancar con lo que hay"
+      },
+      {
+        "tiempo": "11–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.",
+        "vo": null,
+        "destacado": "dejás de preguntarte"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "PREGUNTATE QUÉ QUERÉS HACER",
+        "vo": null,
+        "destacado": "QUERÉS"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome sobre un bajo cálido; silencio total durante la frase central.",
+    "portada": {
+      "texto": "QUÉ SE SUPONE QUE DEBERÍAS HACER"
+    },
+    "caption": "El ambiente tiene una lista de lo que se supone que tenés que hacer.\nLa birome sirve para algo más que firmarla.\n¿Qué dejarías de hacer si nadie esperara nada de vos?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#creatividad",
+      "#entorno",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-23_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "El «se supone» del ambiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una idea en la estación",
+    "concepto": "Estación con gente que pasa: se supone que hay un horario y un lugar para pensar, pero la idea llega en el andén, entre dos trenes.",
+    "duracion_s": 25,
+    "voz_en_off": "Mi mejor idea de la semana llegó acá. Entre dos trenes, con gente pasando. Las ideas no leen la agenda. Por eso llevo siempre dónde anotar.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "SE SUPONE QUE HAY UN HORARIO PARA PENSAR",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Mi mejor idea de la semana llegó acá.",
+        "vo": "Mi mejor idea de la semana llegó acá.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Entre dos trenes, con gente pasando.",
+        "vo": "Entre dos trenes, con gente pasando."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Las ideas no leen la agenda.",
+        "vo": "Las ideas no leen la agenda. Por eso llevo siempre dónde anotar.",
+        "destacado": "no leen la agenda"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "ANOTALA DONDE LLEGUE",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ambient urbano con anuncios de estación distorsionados a lo lejos; piano en loop.",
+    "portada": {
+      "texto": "LAS IDEAS NO LEEN LA AGENDA"
+    },
+    "caption": "Se supone que se piensa en el escritorio y se descansa en el viaje.\nLas ideas no se enteraron.\n¿Dónde te llegó la última idea buena?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#creatividad",
+      "#entorno",
+      "#ideas",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-23_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-23",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "El «se supone» del ambiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A la altura de un muro",
+    "concepto": "Detrás, una torre de vidrio que «se supone» que es la meta; adelante, Fabricio sentado en un muro bajo, construyendo a su altura.",
+    "duracion_s": 22,
+    "voz_en_off": "Detrás mío hay una torre de vidrio. Se supone que la meta es llegar allá arriba. Yo, por ahora, construyo a la altura de un muro. Y desde acá también se ve.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Detrás mío hay una torre de vidrio.",
+        "vo": "Detrás mío hay una torre de vidrio.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Se supone que la meta es llegar allá arriba.",
+        "vo": "Se supone que la meta es llegar allá arriba."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Yo construyo a la altura de un muro.",
+        "vo": "Yo, por ahora, construyo a la altura de un muro.",
+        "destacado": "a la altura de un muro"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "DESDE ACÁ TAMBIÉN SE VE",
+        "vo": "Y desde acá también se ve."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves y pulso suave, clima de cine independiente; ráfaga de viento al principio.",
+    "portada": {
+      "texto": "DESDE ACÁ TAMBIÉN SE VE"
+    },
+    "caption": "El ambiente te muestra una sola forma de crecer: para arriba y rápido.\nHay obras que crecen para el costado, o para adentro.\n¿Qué medida de éxito heredaste sin elegirla?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#creatividad",
+      "#entorno",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-24_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_parada_colectivo",
+    "eje": "Decir que no sin cerrar la puerta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Esta vez no",
+    "concepto": "Fabricio en la parada, con el teléfono en la oreja: escucha, responde «esta vez no» y el colectivo llega igual; el mundo no se termina.",
+    "duracion_s": 24,
+    "voz_en_off": "Me llamaron para pedirme algo. Escuché todo. Y por primera vez en mucho tiempo dije: esta vez no. El colectivo llegó igual. El vínculo, también.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Me llamaron para pedirme algo.",
+        "vo": "Me llamaron para pedirme algo.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "maquina",
+        "texto_pantalla": "Escuché todo.",
+        "vo": "Escuché todo."
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Y dije: «esta vez no».",
+        "vo": "Y por primera vez en mucho tiempo dije: esta vez no.",
+        "destacado": "«esta vez no»"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "maquina",
+        "texto_pantalla": "El colectivo llegó igual. El vínculo, también.",
+        "vo": "El colectivo llegó igual. El vínculo, también."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO SE TERMINÓ EL MUNDO",
+        "vo": null
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica limpia con pulso suave, ruido de calle de domingo de fondo.",
+    "portada": {
+      "texto": "DIJE «ESTA VEZ NO»"
+    },
+    "caption": "Tenemos miedo de que un «no» rompa algo.\nCasi siempre lo único que se rompe es la costumbre de decir que sí a todo.\n¿A quién le dirías «esta vez no» con cariño?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#vinculos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-24_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_pared_calle",
+    "eje": "Decir que no sin cerrar la puerta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La pared que sostiene",
+    "concepto": "Estética de fotocopia: Fabricio apoyado con un pie contra la pared; el límite como apoyo y no como encierro.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Una pared.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Podría ser un encierro.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Hoy es el lugar donde me apoyo.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Un límite también sostiene.",
+        "vo": null,
+        "destacado": "sostiene"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "APOYATE",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ruido de fotocopiadora rítmico como base, con un sintetizador cálido que entra en el segundo 9.",
+    "portada": {
+      "texto": "UN LÍMITE TAMBIÉN SOSTIENE"
+    },
+    "caption": "Pensamos en los límites como paredes que nos encierran.\nTambién pueden ser el lugar donde apoyarse un rato.\nMandáselo a quien hoy necesita una pared para descansar.",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#descanso",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-24_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-24",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Decir que no sin cerrar la puerta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi agenda del domingo, corregida",
+    "concepto": "Una agenda de domingo escrita a máquina y tachada ítem por ítem hasta que queda una sola palabra: descanso.",
+    "duracion_s": 27,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Agenda del domingo:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "lista",
+        "texto_pantalla": "Pendientes",
+        "vo": null,
+        "lineas": [
+          "Almuerzo largo",
+          "Favor del primo",
+          "Revisar mails",
+          "Adelantar el lunes"
+        ]
+      },
+      {
+        "tiempo": "8–12 s",
+        "motion": "tachado",
+        "texto_pantalla": "Revisar mails.",
+        "vo": null,
+        "tachado": "Revisar mails",
+        "correccion": "Mañana"
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "tachado",
+        "texto_pantalla": "Adelantar el lunes.",
+        "vo": null,
+        "tachado": "Adelantar el lunes",
+        "correccion": "Descansar"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hasta en la creación hubo un día para parar.",
+        "vo": null,
+        "destacado": "un día para parar"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL DESCANSO TAMBIÉN ES UN LÍMITE",
+        "vo": null
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir que se va espaciando hasta el silencio; piano suave al final.",
+    "portada": {
+      "texto": "AGENDA DEL DOMINGO, CORREGIDA"
+    },
+    "caption": "El domingo se llena solo si no le ponés borde.\nNo todo lo que entra en la agenda tiene que entrar hoy.\n¿Qué vas a tachar de tu domingo?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#limites",
+      "#entorno",
+      "#descanso",
+      "#fe",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-25_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-01-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "El lugar donde trabajás también trabaja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Elegí qué entra",
+    "concepto": "Collage animado: el recorte de Fabricio queda quieto mientras la estación se mueve alrededor; una lista decide qué pasa adentro y qué queda afuera.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LUNES",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Alrededor, todo se mueve.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Filtro de entrada:",
+        "vo": null,
+        "lineas": [
+          "Ruido: afuera",
+          "Apuro ajeno: afuera",
+          "Una idea: adentro"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No elegís el andén. Elegís qué dejás entrar.",
+        "vo": null,
+        "destacado": "qué dejás entrar"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "ELEGÍ QUÉ ENTRA",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel y cinta sobre ambiente de estación; pulso que se acelera y frena en seco antes del cierre.",
+    "portada": {
+      "texto": "ELEGÍ QUÉ ENTRA"
+    },
+    "caption": "El entorno del lunes no lo elegís: la estación, el apuro, el ruido.\nLo que sí elegís es qué de todo eso se te mete adentro.\n¿Qué vas a dejar afuera esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#trabajo",
+      "#collage",
+      "#atencion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-25_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-01-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "El lugar donde trabajás también trabaja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La silla",
+    "concepto": "Fabricio en la silla blanca: una silla no te vuelve creativo, pero le avisa a la cabeza que llegó la hora.",
+    "duracion_s": 21,
+    "voz_en_off": "Esta silla no me hace creativo. Pero cuando me siento acá, la cabeza entiende. Llegó la hora de hacer, no de mirar. El lugar también avisa.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Esta silla no me hace creativo.",
+        "vo": "Esta silla no me hace creativo.",
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Pero cuando me siento acá, la cabeza entiende.",
+        "vo": "Pero cuando me siento acá, la cabeza entiende."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Llegó la hora de hacer, no de mirar.",
+        "vo": "Llegó la hora de hacer, no de mirar.",
+        "destacado": "de hacer"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL LUGAR TAMBIÉN AVISA",
+        "vo": "El lugar también avisa."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Beat lo-fi tranquilo con bajo cálido, sin voces; un clic de lámpara marca el segundo 4.",
+    "portada": {
+      "texto": "EL LUGAR TAMBIÉN AVISA"
+    },
+    "caption": "No es magia ni decoración: es costumbre.\nSi siempre creás en el mismo lugar, el lugar empieza a trabajar con vos.\n¿Dónde se sienta tu cabeza cuando tiene que hacer?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#trabajo",
+      "#habitos",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-01-25_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-01-25",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "El lugar donde trabajás también trabaja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día tiene bordes",
+    "concepto": "Plano de cine al atardecer: cerrar la jornada también es parte del entorno; la obra queda para mañana y eso no es abandono.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL DÍA TIENE BORDES",
+        "vo": null
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "foto",
+        "texto_pantalla": "El sol se va. La obra queda para mañana.",
+        "vo": null,
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Dejar algo sin terminar hoy no es abandonarlo.",
+        "vo": null,
+        "destacado": "no es abandonarlo"
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "Es volver mañana con la cabeza entera.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas cálidas con clima de final de película; el volumen baja con la luz.",
+    "portada": {
+      "texto": "EL DÍA TIENE BORDES"
+    },
+    "caption": "El lugar donde trabajás también tiene horario, aunque sea tu casa.\nRespetar el borde del día es parte de construir algo que dure.\n¿A qué hora cerrás hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#construir",
+      "#entorno",
+      "#trabajo",
+      "#cine",
+      "#descanso",
+      "#reels"
+    ]
+  }
+]

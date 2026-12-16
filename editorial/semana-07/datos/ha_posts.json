@@ -1,0 +1,669 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-26_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-07",
+    "eje": "Amistades que llegaron a destiempo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Ticket del amigo a destiempo",
+    "texto": "Hay personas que llegan en el momento equivocado de una historia.",
+    "destacado": "en el momento equivocado",
+    "ticket": {
+      "comercio": "KIOSCO DE LA ESTACIÓN · SAN MARTÍN",
+      "lineas": [
+        [
+          "Amigo nuevo, llegado en un marzo difícil",
+          "1"
+        ],
+        [
+          "Mates en el andén, sin hablar",
+          "12"
+        ],
+        [
+          "Mudanza ayudada con una sola mano libre",
+          "1"
+        ],
+        [
+          "Cumpleaños al que no fui",
+          "1"
+        ],
+        [
+          "Mensaje que quedó en «escribiendo…»",
+          "s/c"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "a destiempo"
+      ],
+      "pie": "Conserve este ticket: hay cuentas que se saldan años después."
+    },
+    "arte": "Ticket térmico arrugado sobre el banco de un andén; la frase aprobada impresa al pie con un subrayado amarillo a mano.",
+    "caption": "Hay amigos que aparecen cuando no tenés lugar ni para vos.\nAños después entendés todo lo que traían en la mano.\n¿A quién conociste en el momento equivocado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#amistad",
+      "#destiempo",
+      "#ticket",
+      "#poesiaargentina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-26_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Amistades que llegaron a destiempo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "En otra casa",
+    "texto": "«El año que nos conocimos me mudé tres veces. Te pedí perdón por no estar. Me dijiste: “Estuviste, pero en otra casa”.»",
+    "destacado": "Estuviste, pero en otra casa",
+    "arte": "Fragmento entre comillas en serif, mucho aire; pincelada amarilla bajo la respuesta del amigo.",
+    "caption": "Hay años en que uno está presente con la dirección cambiada.\nAlgunos amigos lo entienden antes que uno.\nMandáselo a quien te esperó mientras te mudabas por dentro.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#fragmentos",
+      "#amistad",
+      "#destiempo",
+      "#mudanzas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-26_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-26",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Amistades que llegaron a destiempo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El paraguas",
+    "texto": "Llegaste con el paraguas abierto\na una casa\ndonde ya había parado de llover.\nLo cerraste en la puerta\ny te quedaste igual.",
+    "destacado": "y te quedaste igual",
+    "arte": "Una figura en una sola línea negra frente a una puerta, con un paraguas abierto bajo un cielo sin nubes; el paraguas pintado en amarillo.",
+    "caption": "Hay gente que llega con lo que hacía falta el mes pasado.\nY aun así se queda, por las dudas.\n¿Quién llegó a tu casa cuando ya había parado de llover?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ilustracion",
+      "#amistad",
+      "#destiempo",
+      "#metaforas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-27_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Mirar a mis viejos como personas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El bolsillo de la campera",
+    "fuente_borrado": "Un sábado acompañé a mi viejo al médico y lo esperé en la sala con su campera sobre las rodillas. En el bolsillo había un turno vencido, una lista de remedios y un papel doblado en cuatro con un número de teléfono y un nombre de mujer que no era el de mamá. Era el de su hermana, la que se fue a vivir lejos. Nunca me había dicho que la llamaba.",
+    "texto": "mi viejo\nen el bolsillo\nun papel doblado\ncon un nombre\nque nunca me había dicho.",
+    "arte": "Página de prosa tapada con bloques negros; quedan las palabras del poema y un trazo amarillo sobre «un papel doblado».",
+    "caption": "Acompañar a los padres al médico es esperar con su ropa en las rodillas.\nY a veces la ropa cuenta lo que ellos no.\n¿Qué descubriste de tu viejo sin que te lo dijera?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#padres",
+      "#familia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-27_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Mirar a mis viejos como personas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cosas que no sabía de mamá",
+    "titulo_nota": "cosas que no sabía de mamá",
+    "texto": "Que antes de mí estudiaba dibujo.\nQue baila sola cuando pasa el trapo.\nQue se compró una bici a los cuarenta y no la usó.\nLa usa. A las seis, cuando nadie la ve.\nLo supe porque le pregunté.\nNunca le había preguntado.",
+    "tachado": "Que se compró una bici a los cuarenta y no la usó.",
+    "arte": "Pantalla de notas del celular, fondo crema; la tercera línea tachada a mano en amarillo y corregida en la de abajo.",
+    "caption": "Los padres tienen una vida que no pasa delante nuestro.\nSolo hay que preguntar a la hora correcta.\nMandáselo a quien todavía no le preguntó nada a su vieja.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#madre",
+      "#familia",
+      "#volveramirar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-27_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-27",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Mirar a mis viejos como personas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La mano en la cabeza",
+    "texto": "Mi viejo se agarraba así la cabeza cuando no alcanzaba la plata. Yo creía que pensaba. Estaba aguantando.",
+    "destacado": "Estaba aguantando.",
+    "arte": "Foto en blanco y negro contra la reja de madera, mano en la cabeza; el verso en serif blanca abajo, la última frase con pincelada amarilla.",
+    "caption": "De chicos leemos los gestos de los grandes al revés.\nLo que parecía distracción era fuerza.\n¿Qué gesto de tus viejos entendiste tarde?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#padres",
+      "#blancoynegro",
+      "#familia",
+      "#volveramirar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-28_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Mirarme con los ojos de un amigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que le diría a un amigo",
+    "titulo_nota": "para Leo",
+    "texto": "Que no es tu culpa que no te contesten.\nQue comas algo caliente.\nQue salgas aunque sea a la esquina.\nQue te acuestes antes de las doce.\nSe lo iba a mandar a Leo.\nMe lo mandé a mí.",
+    "tachado": "Se lo iba a mandar a Leo.",
+    "arte": "Pantalla de notas del celular; el nombre del amigo tachado con trazo amarillo y la última línea sola.",
+    "caption": "Somos buenísimos para cuidar a los demás por mensaje.\nCon uno mismo, ni el visto.\n¿Qué consejo das siempre y nunca te mandás?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#amistad",
+      "#volverauno",
+      "#cuidado"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-28_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "Mirarme con los ojos de un amigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de un sábado conmigo",
+    "texto": "Me compré duraznos como si esperara visita, y la visita era yo.",
+    "destacado": "la visita era yo",
+    "ticket": {
+      "comercio": "ALMACÉN DE LA ESQUINA · SAN MARTÍN",
+      "lineas": [
+        [
+          "Duraznos para mí, no para cuando vengan",
+          "1 kg"
+        ],
+        [
+          "Tarde sin contestar mensajes",
+          "4 h"
+        ],
+        [
+          "Caminata hasta la plaza, sin auriculares",
+          "1"
+        ],
+        [
+          "Mate cebado para uno, con paciencia",
+          "1"
+        ],
+        [
+          "Excusas",
+          "0"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "pagado con tiempo propio"
+      ],
+      "pie": "Cliente frecuente: usted. Vuelva pronto."
+    },
+    "arte": "Ticket térmico junto a una bolsa de papel con duraznos; el remate escrito a mano en amarillo al pie.",
+    "caption": "Comprar fruta para uno tiene algo de invitación.\nPoner la mesa aunque no venga nadie, también.\nMandáselo a quien siempre compra para cuando vengan otros.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#volverauno",
+      "#cuidado",
+      "#sanmartin"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-28_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-28",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-10",
+    "eje": "Mirarme con los ojos de un amigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Compañía",
+    "termino": "compañía",
+    "categoria": "s. f.",
+    "acepciones": [
+      "Lo que se siente cuando alguien se queda en la cocina mientras lavás los platos, aunque no ayude.",
+      "Presencia que no necesita conversación para contar.",
+      "fig. Lo que uno aprende a hacerse a sí mismo un domingo a la tarde, con la radio prendida."
+    ],
+    "ejemplo": "Puse la radio para tener compañía y me descubrí contestándole.",
+    "texto": "Lo que se siente cuando alguien se queda en la cocina mientras lavás los platos, aunque no ayude.",
+    "destacado": "aunque no ayude",
+    "arte": "Entrada de diccionario sobre papel crema; resaltador amarillo en la primera acepción, el ejemplo en itálica.",
+    "caption": "No siempre hace falta que el otro ayude.\nA veces alcanza con que se quede en la cocina.\n¿Quién te hace compañía sin hacer nada?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#definicion",
+      "#amistad",
+      "#compania",
+      "#volverauno"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-29_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-10",
+    "eje": "Hermanos: la misma casa, otra memoria",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pieza compartida",
+    "termino": "pieza compartida",
+    "categoria": "loc. sust. f.",
+    "acepciones": [
+      "Habitación de dos camas donde dos hermanos aprendieron a dormir con la luz del otro prendida.",
+      "Territorio dividido por una cinta en el piso que nadie respetaba después de las once.",
+      "fig. Lugar al que se vuelve en sueños y que cada hermano recuerda con los muebles en otra posición."
+    ],
+    "ejemplo": "Mi hermana jura que la cama de la ventana era suya; yo también, y los dos dormimos ahí.",
+    "texto": "Habitación de dos camas donde dos hermanos aprendieron a dormir con la luz del otro prendida.",
+    "destacado": "con la luz del otro prendida",
+    "arte": "Entrada de diccionario en serif; resaltador amarillo en la primera acepción y una cinta dibujada a lápiz cruzando la página.",
+    "caption": "Dos hermanos pueden crecer en el mismo cuarto y en distintas casas.\nCada uno se acuerda de su cama.\nMandáselo a quien dormía en la otra cama.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#definicion",
+      "#hermanos",
+      "#familia",
+      "#infancia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-29_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Hermanos: la misma casa, otra memoria",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta a mi hermano mayor",
+    "lugar_fecha": "San Martín, 29 de enero",
+    "texto": "A mi hermano mayor, que se acuerda de otra casa:\nvos decís que en el patio había un limonero. Yo me acuerdo de baldosas rotas y una soga de colgar la ropa. Los dos tenemos razón: vos llegaste cuando el limonero todavía daba sombra; yo, cuando ya lo habían cortado. Te escribo para no discutir más. Crecimos en la misma casa, pero en distintos años de ella.",
+    "destacado": "en distintos años de ella",
+    "arte": "Carta en serif sobre papel liso, fecha arriba a la derecha; subrayado amarillo en la última frase.",
+    "caption": "Los hermanos no discuten por los hechos.\nDiscuten porque llegaron a la casa en distintos años.\n¿De qué patio se acuerda tu hermano que vos no viste?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cartas",
+      "#hermanos",
+      "#familia",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-29_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-29",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Hermanos: la misma casa, otra memoria",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Secar los platos",
+    "fuente_borrado": "Cuando nos peleábamos, mamá nos mandaba a secar los platos juntos. Uno lavaba, el otro secaba, y nadie hablaba. Con los años dejamos de pelear, pero el silencio de la pileta quedó: hoy, en su casa, mi hermana lava y yo seco, y es la única forma que encontramos de estar cerca sin tener que decir nada difícil.",
+    "texto": "uno lavaba\nel otro secaba\ny nadie hablaba.\nes la única forma\nde estar cerca.",
+    "arte": "Párrafo tapado con bloques negros; las últimas palabras quedan solas, con una pincelada amarilla sobre «de estar cerca».",
+    "caption": "Hay familias que se reconcilian sin hablar.\nCon un repasador y una pileta alcanza.\nMandáselo a quien lava cuando vos secás.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#hermanos",
+      "#familia",
+      "#cocina"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-30_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-30",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-07",
+    "eje": "No ser el de la foto vieja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket del almuerzo en lo de mi tía",
+    "texto": "Ahora como cebolla, pero me la sirvieron aparte, y me pareció una forma de quererme.",
+    "destacado": "una forma de quererme",
+    "ticket": {
+      "comercio": "ALMUERZO EN LO DE MI TÍA · SÁBADO",
+      "lineas": [
+        [
+          "«¿Seguís sin comer cebolla?»",
+          "1"
+        ],
+        [
+          "Pregunta por una novia de hace años",
+          "1"
+        ],
+        [
+          "«Vos eras tan tranquilo»",
+          "3"
+        ],
+        [
+          "Porción servida como a los quince",
+          "1"
+        ],
+        [
+          "Aclaraciones",
+          "0"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "servido a quien ya no soy"
+      ],
+      "pie": "Gracias por su cariño. Vuelva con otro apetito."
+    },
+    "arte": "Ticket térmico apoyado en un plato con la cebolla aparte en un platito; el remate escrito a mano en amarillo.",
+    "caption": "La familia a veces te sirve el plato de cuando tenías quince.\nY no siempre es un error: es memoria.\n¿Qué te siguen sirviendo como si no hubieras cambiado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#familia",
+      "#cambiar",
+      "#volveramirar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-30_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-30",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "No ser el de la foto vieja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La foto de la heladera",
+    "titulo_poema": "La foto de la heladera",
+    "texto": "En la heladera de mi vieja\nsigo teniendo once años,\nun diente menos\ny una camiseta que me quedaba grande.\n\nCada vez que voy\nme mira desde el imán\ncomo esperando que vuelva.\n\nNo vuelvo.\nLe saco una foto a la foto\ny me la llevo.",
+    "destacado": "Le saco una foto a la foto",
+    "arte": "Página blanca, poema en serif; la última estrofa con pincelada amarilla y un imán redondo dibujado en el margen.",
+    "caption": "En casa de los padres siempre hay una versión nuestra pegada con un imán.\nNo hace falta arrancarla. Alcanza con no volver a ella.\n¿Qué foto tuya sigue en la heladera de tu familia?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#familia",
+      "#cambiar",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-30_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-30",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "No ser el de la foto vieja",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La galletita",
+    "texto": "MI VIEJA ME SIGUE COMPRANDO LA GALLETITA QUE ODIO. ME LA COMO.",
+    "destacado": "ME LA COMO.",
+    "arte": "Afiche negro, condensada blanca en dos bloques; trazo amarillo sobre «ME LA COMO».",
+    "caption": "Hay madres que te siguen comprando lo que te gustaba a los diez.\nNo es que no te vean: es su forma de esperarte.\nMandáselo a quien te guarda algo que ya no te gusta.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#afiche",
+      "#madre",
+      "#familia",
+      "#cambiar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-31_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-31",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Los amigos de la cuadra, veinte años después",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La cuadra",
+    "titulo_poema": "La cuadra",
+    "texto": "Éramos seis en la vereda\ncon una pelota pinchada\ny permiso hasta que prendieran las luces.\n\nHoy la cuadra tiene rejas nuevas\ny un kiosco donde vivían los Ferreyra.\n\nPaso en bicicleta, despacio.\nTodavía freno\ncuando prenden las luces.",
+    "destacado": "Todavía freno",
+    "arte": "Página blanca, poema en serif; un farol de esquina dibujado en una línea, con la luz en amarillo.",
+    "caption": "Las cuadras de la infancia cambian de rejas y de dueños.\nLas reglas siguen vigentes en el cuerpo.\n¿Hasta qué hora te dejaban quedarte en la vereda?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#amistad",
+      "#barrio",
+      "#infancia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-31_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-31",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Los amigos de la cuadra, veinte años después",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Por algo lindo",
+    "texto": "«Nos vimos en el velorio de la madre del Flaco. Éramos los mismos seis. Uno dijo: “Tendríamos que vernos por algo lindo”. Nadie dijo cuándo.»",
+    "destacado": "Nadie dijo cuándo.",
+    "arte": "Fragmento entre comillas en serif con mucho aire; pincelada amarilla bajo la última frase.",
+    "caption": "Hay amigos que solo se reúnen cuando alguien falta.\nSiempre alguien propone otra cosa. Nadie pone fecha.\nMandáselo al grupo y que alguien diga cuándo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#fragmentos",
+      "#amistad",
+      "#barrio",
+      "#reencuentro"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-31_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-31",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Los amigos de la cuadra, veinte años después",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El cordón de la esquina",
+    "fuente_borrado": "Los domingos a la siesta, cuando los grandes dormían, nos juntábamos en el cordón de la esquina a cambiar figuritas y a mentir sobre las vacaciones. El que llegaba último tenía que tocar el timbre de la señora de enfrente y salir corriendo. Hoy esa esquina tiene un semáforo, y cuando paso me sigo sentando un segundo en el cordón, como si todavía faltara alguien.",
+    "texto": "nos juntábamos en el cordón.\nme sigo sentando\ncomo si todavía faltara alguien.",
+    "arte": "Página de prosa tapada con bloques negros; queda el poema y un trazo amarillo sobre «faltara alguien».",
+    "caption": "Las esquinas de la infancia tienen semáforo ahora.\nEl cordón sigue a la misma altura.\n¿En qué cordón te juntabas con los de la cuadra?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#amistad",
+      "#barrio",
+      "#infancia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-01_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-05",
+    "eje": "Decir «te quiero» en una casa que no lo decía",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El frasco",
+    "texto": "En casa el «te quiero»\nse decía con un frasco de mermelada de naranja\nque había que devolver\nlavado y con algo adentro.",
+    "destacado": "con algo adentro",
+    "arte": "Un frasco de vidrio en una sola línea negra, con la tapa a rosca pintada en amarillo y una etiqueta escrita a mano.",
+    "caption": "En algunas familias el cariño anda en frascos que van y vuelven.\nNunca vuelven vacíos.\n¿Qué se devolvía lleno en tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ilustracion",
+      "#familia",
+      "#tequiero",
+      "#metaforas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-01_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Decir «te quiero» en una casa que no lo decía",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Primera vez",
+    "titulo_poema": "Primera vez",
+    "texto": "Mi viejo me dijo «te quiero»\nun lunes, por teléfono,\nde golpe,\ncomo quien avisa que se cortó la luz.\n\nNos quedamos callados.\nSe oía su televisor\ny mi colectivo frenando.\n\nDespués me preguntó si llovía.\nLe dije que sí.\nNo llovía.",
+    "destacado": "No llovía.",
+    "arte": "Página blanca, poema en serif; las dos últimas líneas separadas, la final con pincelada amarilla.",
+    "caption": "Hay padres que dicen «te quiero» una sola vez y de golpe.\nDespués hablan del clima para no ahogarse.\nMandáselo a quien te lo dijo por teléfono y cambió de tema.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#padres",
+      "#tequiero",
+      "#familia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-01_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-01",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-10",
+    "eje": "Decir «te quiero» en una casa que no lo decía",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Te quiero",
+    "termino": "te quiero",
+    "categoria": "loc.",
+    "acepciones": [
+      "Frase corta que en algunas casas se dice al cortar el teléfono y en otras no se dice nunca.",
+      "Lo que se traduce como «abrigate», «avisá cuando llegues» o «te guardé un plato».",
+      "fig. Algo que se aprende de grande, como nadar: primero con miedo, después sin poder parar."
+    ],
+    "ejemplo": "Le dije «te quiero» a mi hermana en la puerta y, de los nervios, le di la mano.",
+    "texto": "Frase corta que en algunas casas se dice al cortar el teléfono y en otras no se dice nunca.",
+    "destacado": "en otras no se dice nunca",
+    "arte": "Entrada de diccionario sobre papel crema; resaltador amarillo en la primera acepción y el ejemplo en itálica.",
+    "caption": "En algunas casas se dice al cortar el teléfono.\nEn otras se traduce a «abrigate».\n¿Cómo se decía «te quiero» en tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#definicion",
+      "#tequiero",
+      "#familia",
+      "#sentir"
+    ]
+  }
+]

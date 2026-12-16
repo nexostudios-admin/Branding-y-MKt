@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "presté",
+    "concepto": "Una nota del celular donde alguien anota lo que prestó; cada vez que escribe a quién, el nombre se borra solo, hasta que la lista queda sin dueños.",
+    "duracion_s": 22,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nota creada a las 23:48. Título: «presté».",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "notas",
+        "texto_pantalla": "olla chica · la del quinto",
+        "vo": "",
+        "borrado": "la del quinto"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "notas",
+        "texto_pantalla": "escalera de aluminio · mi hermano",
+        "vo": "",
+        "borrado": "mi hermano"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Borro los nombres. Las cosas ya eligieron casa.",
+        "vo": "",
+        "destacado": "ya eligieron casa"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de pocas notas y el clic del teclado del celular como ritmo; clima de madrugada con ventilador.",
+    "portada": {
+      "texto": "Lista: presté"
+    },
+    "caption": "Hay listas que empiezan como un reclamo\ny terminan siendo un inventario de regalos.\nMandáselo a quien tiene tu olla chica.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La sombra del toldo",
+    "concepto": "Página blanca en la que un poema breve aparece palabra por palabra: la sombra como lo único que se da sin anotar.",
+    "duracion_s": 25,
+    "voz_en_off": "Te di la mitad de la sombra del toldo una tarde de enero. No te la anoté. No se anota la sombra. Se da, y uno se queda con el sol en la nuca y la sensación rara de no haber perdido nada.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Te di la mitad de la sombra del toldo una tarde de enero.",
+        "vo": "Te di la mitad de la sombra del toldo una tarde de enero."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "No te la anoté. No se anota la sombra.",
+        "vo": "No te la anoté. No se anota la sombra."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Se da, y uno se queda con el sol en la nuca",
+        "vo": "Se da, y uno se queda con el sol en la nuca"
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "y la sensación rara de no haber perdido nada.",
+        "vo": "y la sensación rara de no haber perdido nada.",
+        "destacado": "de no haber perdido nada"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla de dedos, lenta, con mucho silencio entre frases; siesta de enero.",
+    "portada": {
+      "texto": "No se anota la sombra"
+    },
+    "caption": "Hay cosas que se dan sin anotar.\nLa sombra, el asiento del lado de la ventana, la última galletita.\n¿Qué diste este verano sin llevar la cuenta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#verano"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-19_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Lo que se presta y lo que se regala",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La bolsa de supermercado",
+    "concepto": "Renglones de carta que aparecen sobre papel: alguien recibe sus cosas devueltas en una bolsa y descubre lo único que no volvió.",
+    "duracion_s": 29,
+    "voz_en_off": "San Martín, 19 de enero. Vos: me devolviste todo en una bolsa de supermercado, doblado. El buzo, los dos libros, el cargador. Lo vacié sobre la cama. Faltaba algo. Tardé en darme cuenta: el olor de tu casa. Eso no se devuelve. Quedátelo.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 19 de enero. Vos:",
+        "vo": "San Martín, 19 de enero. Vos:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Me devolviste todo en una bolsa de supermercado, doblado.",
+        "vo": "me devolviste todo en una bolsa de supermercado, doblado."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "El buzo, los dos libros, el cargador. Lo vacié sobre la cama.",
+        "vo": "El buzo, los dos libros, el cargador. Lo vacié sobre la cama."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Faltaba algo. Tardé en darme cuenta: el olor de tu casa.",
+        "vo": "Faltaba algo. Tardé en darme cuenta: el olor de tu casa.",
+        "destacado": "el olor de tu casa"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "carta",
+        "texto_pantalla": "Eso no se devuelve. Quedátelo.",
+        "vo": "Eso no se devuelve. Quedátelo."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cello solo, arco largo, sin percusión; clima de habitación con la persiana baja.",
+    "portada": {
+      "texto": "Me devolviste todo. Casi."
+    },
+    "caption": "Hay devoluciones prolijas que igual dejan algo afuera.\nNo se puede doblar lo que no tiene forma.\n¿Qué no entró en la bolsa cuando te devolvieron tus cosas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#reels",
+      "#despedidas",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La palmera no cose",
+    "concepto": "Una figura chica bajo una palmera enorme: el árbol no repara sus hojas rotas, las deja secarse y empuja una nueva desde el centro.",
+    "duracion_s": 24,
+    "voz_en_off": "La palmera no cose sus hojas rotas. Las deja colgar un verano entero, secas, contra el tronco. Y desde el medio, sin hacer ruido, empuja una nueva. Yo coso todo. Esta vez quiero aprender de ella.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "La palmera no cose sus hojas rotas.",
+        "vo": "La palmera no cose sus hojas rotas.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Las deja colgar un verano entero, secas, contra el tronco.",
+        "vo": "Las deja colgar un verano entero, secas, contra el tronco.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Y desde el medio, sin hacer ruido, empuja una nueva.",
+        "vo": "Y desde el medio, sin hacer ruido, empuja una nueva."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Yo coso todo. Esta vez quiero aprender de ella.",
+        "vo": "Yo coso todo. Esta vez quiero aprender de ella.",
+        "destacado": "aprender de ella"
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con delay, muy lejana, sobre un colchón de viento; clima de tarde nublada.",
+    "portada": {
+      "texto": "La palmera no cose"
+    },
+    "caption": "No todo se arregla con aguja.\nHay cosas que se dejan secar para que crezca otra desde el medio.\n¿Qué estás cosiendo que tal vez convenga soltar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#soltar",
+      "#arreglar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Libreta de la costurera",
+    "concepto": "La libreta de pedidos de una costurera de barrio se tapa con negro, renglón por renglón, hasta que quedan tres arreglos que no tienen hilo.",
+    "duracion_s": 25,
+    "voz_en_off": "No lo usa desde que era otra. Que no se note que era del padre. Eso no se puede: la tela tiene memoria. Lo de siempre, lo que no tiene hilo. Se achica el pantalón. No se achica el padre.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "no lo usa\ndesde que era otra",
+        "vo": "No lo usa desde que era otra.",
+        "fuente_borrado": "Señora del segundo: ruedo del vestido verde, dos centímetros. Dice que lo necesita para un casamiento en febrero y que no lo usa desde que era otra."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "que no se note que era del padre.\neso no se puede:\nla tela tiene memoria",
+        "vo": "Que no se note que era del padre. Eso no se puede: la tela tiene memoria.",
+        "fuente_borrado": "Muchacho de la otra cuadra: achicar el pantalón de traje. Que no se note que era del padre. Le digo que eso no se puede, que la tela tiene memoria."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "borrado",
+        "texto_pantalla": "lo de siempre,\nlo que no tiene hilo",
+        "vo": "Lo de siempre, lo que no tiene hilo.",
+        "fuente_borrado": "Para mí: coser el bolsillo del delantal, que ya se me escapan los alfileres. Dejar para después lo de siempre, lo que no tiene hilo."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Se achica el pantalón. No se achica el padre.",
+        "vo": "Se achica el pantalón. No se achica el padre.",
+        "destacado": "No se achica el padre."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Máquina de coser lejana como pulso, piano grave y sostenido; sin percusión.",
+    "portada": {
+      "texto": "La tela tiene memoria"
+    },
+    "caption": "Una costurera de barrio sabe más de duelos que muchos libros.\nCada pedido trae una historia doblada adentro.\n¿Qué prenda heredada nunca te animaste a achicar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#coser",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-20_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Coser a mano lo que todavía sirve",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Arreglos en el día",
+    "concepto": "Bloques negros con condensada blanca que imitan el cartel de una compostura de barrio, hasta que el cartel admite lo que no arregla.",
+    "duracion_s": 20,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "ARREGLOS EN EL DÍA.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "CIERRES. RUEDOS. BOTONES.",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "afiche",
+        "texto_pantalla": "LO DE ADENTRO NO. ESO TARDA LO QUE TARDA.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y no se retira: se va usando de a poco.",
+        "vo": "",
+        "destacado": "se va usando de a poco"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bajo pulsado y piano seco con el traqueteo de una máquina de coser como ritmo; tempo medio.",
+    "portada": {
+      "texto": "Arreglos en el día"
+    },
+    "caption": "Hay arreglos que se retiran a las seis de la tarde.\nY otros que se van usando mientras se arreglan.\n¿Cuál estás usando a medio coser?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reels",
+      "#arreglar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La tabla floja",
+    "concepto": "Contra una reja de madera, alguien cuenta los veranos que clavó la misma tabla; esta vez la deja floja para que se vea dónde falta una mano.",
+    "duracion_s": 24,
+    "voz_en_off": "Clavé la misma tabla de la reja tres veranos seguidos. Cada enero se aflojaba del mismo lado. Del otro lado nunca nadie trajo un martillo. Este verano la dejo floja. Que se note dónde falta una mano.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Clavé la misma tabla de la reja tres veranos seguidos.",
+        "vo": "Clavé la misma tabla de la reja tres veranos seguidos.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Cada enero se aflojaba del mismo lado.",
+        "vo": "Cada enero se aflojaba del mismo lado.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Del otro lado nunca nadie trajo un martillo.",
+        "vo": "Del otro lado nunca nadie trajo un martillo."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Este verano la dejo floja. Que se note dónde falta una mano.",
+        "vo": "Este verano la dejo floja. Que se note dónde falta una mano.",
+        "destacado": "dónde falta una mano"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano grave de notas largas y golpes de martillo lejanos que se detienen; sin percusión.",
+    "portada": {
+      "texto": "Tres veranos, la misma tabla"
+    },
+    "caption": "Hay arreglos que se repiten porque el otro lado nunca empuja.\nDejar de clavar también es decir algo.\n¿Qué tabla dejaste floja a propósito?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#reciprocidad",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Después",
+    "concepto": "Página blanca en la que un poema aparece palabra por palabra: una taza sin lavar como la única forma de preguntar.",
+    "duracion_s": 28,
+    "voz_en_off": "Yo lavé los platos de los dos todo el verano. Vos decías «dejá, después lo hago». Después era una palabra que se secaba sola en el escurridor. Hoy dejé tu taza sin lavar. No es venganza. Es que quiero ver si alguna vez vuelve limpia.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Yo lavé los platos de los dos todo el verano.",
+        "vo": "Yo lavé los platos de los dos todo el verano."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "Vos decías «dejá, después lo hago».",
+        "vo": "Vos decías «dejá, después lo hago»."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Después era una palabra que se secaba sola en el escurridor.",
+        "vo": "Después era una palabra que se secaba sola en el escurridor."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hoy dejé tu taza sin lavar. No es venganza.",
+        "vo": "Hoy dejé tu taza sin lavar. No es venganza."
+      },
+      {
+        "tiempo": "20–25 s",
+        "motion": "pincel",
+        "texto_pantalla": "Es que quiero ver si alguna vez vuelve limpia.",
+        "vo": "Es que quiero ver si alguna vez vuelve limpia.",
+        "destacado": "vuelve limpia"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo con el goteo de una canilla como metrónomo; clima de cocina a la noche.",
+    "portada": {
+      "texto": "Dejá, después lo hago"
+    },
+    "caption": "Hay palabras que se secan solas de tanto esperar.\n«Después» es una de ellas.\n¿Qué taza dejaste sin lavar para ver qué pasaba?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#reciprocidad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-21_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "No arreglar solo lo que es de dos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Debe ser armado por dos",
+    "concepto": "El instructivo de un mueble para armar se tapa con negro hasta que solo queda la advertencia que nadie lee.",
+    "duracion_s": 22,
+    "voz_en_off": "Debe ser armado por dos personas. Mientras una persona sostiene, la otra ajusta. No intente realizar este paso solo. Lo armé solo. Se nota en la puerta que no cierra.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "debe ser armado por dos personas",
+        "vo": "Debe ser armado por dos personas.",
+        "fuente_borrado": "Este mueble debe ser armado por dos personas. Antes de comenzar, verifique que estén todas las piezas y que nadie se haya quedado con los tornillos de más."
+      },
+      {
+        "tiempo": "6–13 s",
+        "motion": "borrado",
+        "texto_pantalla": "mientras una persona sostiene,\nla otra ajusta.\nno intente realizar este paso solo",
+        "vo": "Mientras una persona sostiene, la otra ajusta. No intente realizar este paso solo.",
+        "fuente_borrado": "Paso 4: mientras una persona sostiene el lateral en posición vertical, la otra ajusta los tornillos de abajo hacia arriba. No intente realizar este paso solo: la estructura puede caerse."
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo armé solo. Se nota en la puerta que no cierra.",
+        "vo": "Lo armé solo. Se nota en la puerta que no cierra.",
+        "destacado": "la puerta que no cierra"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Sintetizador suave y ruido de tornillos en una caja como textura; tempo lento.",
+    "portada": {
+      "texto": "Debe ser armado por dos"
+    },
+    "caption": "Los instructivos lo avisan en la primera página.\nNadie la lee hasta que la puerta no cierra.\nMandáselo a quien armó algo de dos con una sola llave Allen.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#reciprocidad",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El muro con huecos",
+    "concepto": "Sentado arriba de un muro de piedra viejo, con una torre de vidrio detrás: al muro le faltan piedras que ya no se cortan, y sigue en pie.",
+    "duracion_s": 24,
+    "voz_en_off": "Este muro es de cuando las piedras se cortaban a mano. Atrás levantaron una torre de vidrio en un año. Al muro le faltan piedras. Nadie las repone: ya no se cortan así. Sigue en pie con los huecos. Me siento arriba a aprender.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Este muro es de cuando las piedras se cortaban a mano.",
+        "vo": "Este muro es de cuando las piedras se cortaban a mano.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Atrás levantaron una torre de vidrio en un año.",
+        "vo": "Atrás levantaron una torre de vidrio en un año.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Al muro le faltan piedras. Nadie las repone: ya no se cortan así.",
+        "vo": "Al muro le faltan piedras. Nadie las repone: ya no se cortan así."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Sigue en pie con los huecos. Me siento arriba a aprender.",
+        "vo": "Sigue en pie con los huecos. Me siento arriba a aprender.",
+        "destacado": "con los huecos"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuerdas graves y lentas con ruido de ciudad muy por debajo; clima de tarde de enero.",
+    "portada": {
+      "texto": "Sigue en pie con los huecos"
+    },
+    "caption": "Hay cosas que no recuperan lo que perdieron y siguen en pie igual.\nLos huecos también son parte de la forma.\n¿Qué hueco tuyo aprendiste a sostener?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#soltar",
+      "#memoria"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Para el técnico",
+    "concepto": "Una nota del celular con preguntas para el técnico; se van borrando hasta revelar que la pregunta no era sobre el aparato.",
+    "duracion_s": 21,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Notas. Para el técnico del lunes.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "notas",
+        "texto_pantalla": "¿Tiene arreglo? ¿Cuánto sale? ¿Vale la pena?",
+        "vo": "",
+        "borrado": "¿Vale la pena?"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "notas",
+        "texto_pantalla": "Si no tiene arreglo, ¿lo puedo dejar acá?",
+        "vo": "",
+        "borrado": "¿lo puedo dejar acá?"
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "No fui. La pregunta no era sobre la heladera.",
+        "vo": "",
+        "destacado": "no era sobre la heladera"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de juguete y zumbido de heladera como fondo; clima de cocina a la siesta.",
+    "portada": {
+      "texto": "¿Vale la pena?"
+    },
+    "caption": "Hay preguntas que uno le haría a un técnico\nporque no se anima a hacérselas a otra persona.\n¿Qué le preguntarías si alguien pudiera decirte si tiene arreglo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-22_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Cuando ya no hay repuesto",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Señor relojero",
+    "concepto": "Renglones de carta a un relojero que se jubiló con un reloj ajeno adentro: alguien elige dejarlo parado donde lo arreglaban.",
+    "duracion_s": 30,
+    "voz_en_off": "San Martín, 22 de enero. Señor relojero: en noviembre le dejé el reloj de mi viejo. Me dijo «en dos semanas». Hoy la persiana está baja. Un cartel: «Cerrado por jubilación». El reloj sigue adentro, en algún cajón, parado en las cuatro y diez. Que se quede ahí. Ya no le pido que ande.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 22 de enero. Señor relojero:",
+        "vo": "San Martín, 22 de enero. Señor relojero:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "En noviembre le dejé el reloj de mi viejo. Me dijo «en dos semanas».",
+        "vo": "en noviembre le dejé el reloj de mi viejo. Me dijo «en dos semanas»."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "Hoy la persiana está baja. Un cartel: «Cerrado por jubilación».",
+        "vo": "Hoy la persiana está baja. Un cartel: «Cerrado por jubilación»."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "carta",
+        "texto_pantalla": "El reloj sigue adentro, en algún cajón, parado en las cuatro y diez.",
+        "vo": "El reloj sigue adentro, en algún cajón, parado en las cuatro y diez."
+      },
+      {
+        "tiempo": "22–27 s",
+        "motion": "pincel",
+        "texto_pantalla": "Que se quede ahí. Ya no le pido que ande.",
+        "vo": "Que se quede ahí. Ya no le pido que ande.",
+        "destacado": "Ya no le pido que ande"
+      },
+      {
+        "tiempo": "27–30 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Tic tac de reloj de pared que se detiene a mitad del reel; después, un acorde de piano largo.",
+    "portada": {
+      "texto": "Cerrado por jubilación"
+    },
+    "caption": "Hay cosas que se quedan en el lugar donde las cuidaban.\nIr a reclamarlas sería sacarlas de ahí.\n¿Qué dejaste parado a una hora que ya no cambiás?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#reels",
+      "#memoria",
+      "#barrio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 02",
+    "titulo": "El momento equivocado",
+    "concepto": "Bloques negros con condensada blanca: cada verso del poema entra solo y se queda en pantalla el tiempo justo para leerlo sin sonido; el único color es la pincelada sobre «existió».",
+    "duracion_s": 31,
+    "voz_en_off": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia.\n\nQuizás en otro tiempo hubiéramos escrito algo distinto.\n\nPero no quiero inventar futuros para justificar lo que sentimos.\n\nLo nuestro existió. Y aunque no haya encontrado un lugar donde quedarse, no necesita convertirse en mentira.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia.",
+        "vo": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia."
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "Quizás en otro tiempo hubiéramos escrito algo distinto.",
+        "vo": "Quizás en otro tiempo hubiéramos escrito algo distinto."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "afiche",
+        "texto_pantalla": "Pero no quiero inventar futuros para justificar lo que sentimos.",
+        "vo": "Pero no quiero inventar futuros para justificar lo que sentimos."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo nuestro existió.",
+        "vo": "Lo nuestro existió.",
+        "destacado": "existió"
+      },
+      {
+        "tiempo": "20–28 s",
+        "motion": "afiche",
+        "texto_pantalla": "Y aunque no haya encontrado un lugar donde quedarse, no necesita convertirse en mentira.",
+        "vo": "Y aunque no haya encontrado un lugar donde quedarse, no necesita convertirse en mentira."
+      },
+      {
+        "tiempo": "28–31 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo de sala, pocas notas, mucha reverberación; sin percusión, final que vuelve al primer acorde para el loop.",
+    "portada": {
+      "texto": "El momento equivocado"
+    },
+    "titulo_poema": "El momento equivocado",
+    "caption": "Soltar no obliga a inventar otro final.\nTampoco a decir que no pasó.\nMandáselo a quien vivió algo cierto en el momento equivocado.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#elmomentoequivocado",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El que pasó",
+    "concepto": "En el andén del subte, alguien ve cerrarse las puertas sin correr: no era el subte equivocado, era el que pasó.",
+    "duracion_s": 24,
+    "voz_en_off": "No corrí atrás del subte. Lo vi cerrar las puertas. Iba lleno de gente que no sabía nada de nosotros. No fue el subte equivocado. Fue el que pasó. Viene otro en cuatro minutos. No es el mismo, y está bien.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "No corrí atrás del subte. Lo vi cerrar las puertas.",
+        "vo": "No corrí atrás del subte. Lo vi cerrar las puertas.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Iba lleno de gente que no sabía nada de nosotros.",
+        "vo": "Iba lleno de gente que no sabía nada de nosotros.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "No fue el subte equivocado. Fue el que pasó.",
+        "vo": "No fue el subte equivocado. Fue el que pasó."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Viene otro en cuatro minutos. No es el mismo, y está bien.",
+        "vo": "Viene otro en cuatro minutos. No es el mismo, y está bien.",
+        "destacado": "No es el mismo"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Rumor del túnel como base y un piano que entra cuando cierran las puertas; clima de andén a la noche.",
+    "portada": {
+      "texto": "No corrí atrás del subte"
+    },
+    "caption": "Hay cosas que se dejan ir sin correr.\nNo porque no importen: porque ya pasaron.\n¿Qué dejaste ir sin correr atrás?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#subte",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-23_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-23",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Soltar sin desmentir lo que fue",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A la vecina del primero",
+    "concepto": "Renglones de carta a una vecina que pregunta en el ascensor: no se rompió nada, se terminó.",
+    "duracion_s": 29,
+    "voz_en_off": "San Martín, 23 de enero. A la vecina del primero: cada vez que nos cruzamos en el ascensor, usted me pregunta por ella. Le digo «bien, bien», y usted me mira como si hubiera algo roto. No se rompió nada. Se terminó. No es lo mismo. La próxima le cuento cómo nos reíamos. Eso también es verdad.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 23 de enero. A la vecina del primero:",
+        "vo": "San Martín, 23 de enero. A la vecina del primero:"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Cada vez que nos cruzamos en el ascensor, usted me pregunta por ella.",
+        "vo": "cada vez que nos cruzamos en el ascensor, usted me pregunta por ella."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "carta",
+        "texto_pantalla": "Le digo «bien, bien», y usted me mira como si hubiera algo roto.",
+        "vo": "Le digo «bien, bien», y usted me mira como si hubiera algo roto."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "No se rompió nada. Se terminó. No es lo mismo.",
+        "vo": "No se rompió nada. Se terminó. No es lo mismo.",
+        "destacado": "Se terminó."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "carta",
+        "texto_pantalla": "La próxima le cuento cómo nos reíamos. Eso también es verdad.",
+        "vo": "La próxima le cuento cómo nos reíamos. Eso también es verdad."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuarteto de cuerdas en pizzicato suave y el timbre del ascensor como acento; clima de edificio de barrio.",
+    "portada": {
+      "texto": "No se rompió nada"
+    },
+    "caption": "En el barrio todos preguntan cuando alguien deja de aparecer.\nNo siempre hay que contestar con una herida.\n¿Qué le dirías a quien te pregunta por alguien que ya no está?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#reels",
+      "#barrio",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Domingo de cajones",
+    "concepto": "Página blanca en la que un poema aparece palabra por palabra: el ritual de abrir el cajón de las cosas rotas, mirarlas y cerrarlo.",
+    "duracion_s": 25,
+    "voz_en_off": "Los domingos abro el cajón de las cosas rotas. Miro todo. Prometo todo. Lo cierro. Es mi forma de visitar lo que no me animo a soltar. Hoy saqué una sola cosa. Alcanzó para que cerrara mejor.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Los domingos abro el cajón de las cosas rotas.",
+        "vo": "Los domingos abro el cajón de las cosas rotas."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "Miro todo. Prometo todo. Lo cierro.",
+        "vo": "Miro todo. Prometo todo. Lo cierro."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Es mi forma de visitar lo que no me animo a soltar.",
+        "vo": "Es mi forma de visitar lo que no me animo a soltar."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hoy saqué una sola cosa. Alcanzó para que cerrara mejor.",
+        "vo": "Hoy saqué una sola cosa. Alcanzó para que cerrara mejor.",
+        "destacado": "cerrara mejor"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla y el sonido de un cajón de madera que se abre y se cierra; clima de domingo a la tarde.",
+    "portada": {
+      "texto": "El cajón de las cosas rotas"
+    },
+    "caption": "Hay cajones que se visitan como se visita a alguien.\nNo hace falta vaciarlos: alcanza con sacar una cosa.\n¿Qué sacarías hoy del tuyo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels",
+      "#domingo",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde el cordón",
+    "concepto": "Piernas en el borde del cordón, en blanco y negro: alguien espera que otro venga a arreglar lo de los dos, hasta que entiende que nadie arregla lo propio desde enfrente.",
+    "duracion_s": 24,
+    "voz_en_off": "Me senté en el cordón a esperar que alguien viniera a arreglarlo. Pasó el del gas. Pasó el cartero. Pasó la tarde. Nadie arregla lo de uno desde la vereda de enfrente. Me levanté. Las rodillas ya sabían el camino a casa.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
+        "vo": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Pasó el del gas. Pasó el cartero. Pasó la tarde.",
+        "vo": "Pasó el del gas. Pasó el cartero. Pasó la tarde.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie arregla lo de uno desde la vereda de enfrente.",
+        "vo": "Nadie arregla lo de uno desde la vereda de enfrente."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Me levanté. Las rodillas ya sabían el camino a casa.",
+        "vo": "Me levanté. Las rodillas ya sabían el camino a casa.",
+        "destacado": "el camino a casa"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Sonido de vereda de domingo, chicharras y un piano de pocas notas que entra al final.",
+    "portada": {
+      "texto": "Esperé en el cordón"
+    },
+    "caption": "Hay arreglos que esperamos que hagan otros.\nLa tarde pasa igual.\n¿Qué estás esperando que alguien venga a arreglar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#barrio",
+      "#domingo",
+      "#arreglar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-24_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-24",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "El cajón de lo que algún día voy a arreglar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pendientes de la casa",
+    "concepto": "La lista de pendientes pegada en la heladera se tapa con negro hasta que queda lo único que hay que soltar.",
+    "duracion_s": 22,
+    "voz_en_off": "Llamar a mamá para preguntarle cómo se arreglaba. La hoja se puso amarilla. Algunas cosas se arreglaron solas, otras ya no me molestan. Y una se rompió del todo. Esa la suelto hoy.",
+    "storyboard": [
+      {
+        "tiempo": "0–7 s",
+        "motion": "borrado",
+        "texto_pantalla": "llamar a mamá\npara preguntarle cómo se arreglaba",
+        "vo": "Llamar a mamá para preguntarle cómo se arreglaba.",
+        "fuente_borrado": "Pendientes de la casa: cambiar el cuerito de la canilla del baño, pintar la reja antes de que se oxide más, arreglar la puerta del placard que se sale del riel y llamar a mamá para preguntarle cómo se arreglaba."
+      },
+      {
+        "tiempo": "7–14 s",
+        "motion": "borrado",
+        "texto_pantalla": "la hoja se puso amarilla.\nalgunas cosas se arreglaron solas,\notras ya no me molestan",
+        "vo": "La hoja se puso amarilla. Algunas cosas se arreglaron solas, otras ya no me molestan.",
+        "fuente_borrado": "Todo eso lo anoté en marzo y lo pegué en la heladera con un imán de la pizzería. La hoja se puso amarilla de sol. Algunas cosas se arreglaron solas, otras ya no me molestan, y una se rompió del todo."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y una se rompió del todo. Esa la suelto hoy.",
+        "vo": "Y una se rompió del todo. Esa la suelto hoy.",
+        "destacado": "Esa la suelto hoy."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano y zumbido de heladera, tempo lento; un silencio de un segundo antes de la firma.",
+    "portada": {
+      "texto": "Lista pegada en la heladera"
+    },
+    "caption": "Las listas de la heladera envejecen al sol.\nCon el tiempo dicen otra cosa.\n¿Qué dice hoy la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#domingo",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Borrador, lunes 7:12",
+    "concepto": "Un mensaje se escribe en la nota del celular; se borra lo que sobra hasta que queda solo la parte que le toca a quien lo escribe.",
+    "duracion_s": 22,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Borrador. Lunes, 7:12.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "notas",
+        "texto_pantalla": "Perdón por lo del viernes. Fue culpa mía, todo.",
+        "vo": "",
+        "borrado": "todo."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "notas",
+        "texto_pantalla": "Perdón por mi parte. ¿Hablamos?",
+        "vo": "",
+        "borrado": "¿Hablamos?"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Arreglo lo mío. Lo tuyo te lo dejo.",
+        "vo": "",
+        "destacado": "Lo tuyo te lo dejo."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo, notas cortas como teclas del celular, y un acorde abierto al final; clima de mañana temprano.",
+    "portada": {
+      "texto": "Perdón por mi parte"
+    },
+    "caption": "Pedir perdón por todo también es una forma de no mirar.\nAlcanza con hacerse cargo de lo propio.\nMandáselo a quien siempre carga con la parte del otro.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#amorpropio",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hoy no arreglo nada",
+    "concepto": "Bloques negros con condensada blanca que enumeran todo lo que hoy no se arregla, hasta que aparece lo único que sí.",
+    "duracion_s": 20,
+    "voz_en_off": "Hoy no arreglo nada. Ni la persiana. Ni el mensaje. Ni a nadie. Hoy me siento en el borde de la cama y me escucho. Lo primero que se arregla es el que arregla.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "HOY NO ARREGLO NADA.",
+        "vo": "Hoy no arreglo nada."
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "NI LA PERSIANA. NI EL MENSAJE. NI A NADIE.",
+        "vo": "Ni la persiana. Ni el mensaje. Ni a nadie."
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "afiche",
+        "texto_pantalla": "HOY ME SIENTO EN EL BORDE DE LA CAMA Y ME ESCUCHO.",
+        "vo": "Hoy me siento en el borde de la cama y me escucho."
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo primero que se arregla es el que arregla.",
+        "vo": "Lo primero que se arregla es el que arregla.",
+        "destacado": "el que arregla"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bajo profundo y piano seco, pulso lento como respiración; final que retoma el primer compás para el loop.",
+    "portada": {
+      "texto": "Hoy no arreglo nada"
+    },
+    "caption": "Hay lunes que piden herramientas.\nY otros que piden sentarse en el borde de la cama.\n¿Qué lunes es el tuyo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reels",
+      "#lunes",
+      "#amorpropio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-01-25_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-01-25",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "Arreglar primero lo de adentro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Algo de columna",
+    "concepto": "Apoyado en una columna de piedra, mirando al costado: la columna sostiene sin que nadie le pida moverse, y alguien se pide lo mismo.",
+    "duracion_s": 24,
+    "voz_en_off": "Me apoyé en la columna a esperar que se me pasara. La columna aguanta el edificio entero y nadie le pide que se mueva. Yo me pido todo. Moverme, arreglar, seguir. Hoy me pido algo de columna: quedarme quieto y sostenerme.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyé en la columna a esperar que se me pasara.",
+        "vo": "Me apoyé en la columna a esperar que se me pasara.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "La columna aguanta el edificio entero y nadie le pide que se mueva.",
+        "vo": "La columna aguanta el edificio entero y nadie le pide que se mueva.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Yo me pido todo. Moverme, arreglar, seguir.",
+        "vo": "Yo me pido todo. Moverme, arreglar, seguir."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hoy me pido algo de columna: quedarme quieto y sostenerme.",
+        "vo": "Hoy me pido algo de columna: quedarme quieto y sostenerme.",
+        "destacado": "sostenerme"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuerdas lentas sobre ruido de calle de lunes, sin percusión; clima de mañana nublada.",
+    "portada": {
+      "texto": "Algo de columna"
+    },
+    "caption": "No todo arreglo es movimiento.\nA veces lo que hace falta es quedarse quieto y aguantar el propio peso.\n¿Qué te pedís hoy?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#lunes",
+      "#amorpropio",
+      "#volverami"
+    ]
+  }
+]

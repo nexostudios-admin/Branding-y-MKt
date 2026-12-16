@@ -1,1 +1,6 @@
 web/dist/
+
+# Renders de las semanas 02-16: se publican cifrados en la web (gh-pages), no van al historial
+PROYECTO/*/*/SEMANA_0[2-9]/
+PROYECTO/*/*/SEMANA_1[0-9]/
+web/.cache/

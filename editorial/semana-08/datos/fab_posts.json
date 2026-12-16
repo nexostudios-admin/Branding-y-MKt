@@ -1,0 +1,590 @@
+[
+  {
+    "id": "FABBENOK_2027-02-02_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-02",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Lo que sentís dice qué te importa; la agenda, no",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 01",
+    "titulo": "Ocupado no es construir",
+    "texto": "No confundas estar ocupado con estar construyendo algo que realmente te importa.",
+    "tachado": "ocupado",
+    "correccion": "cansado",
+    "arte": {
+      "composicion": "Frase mecanografiada en hoja blanca; «ocupado» tachado con una raya gruesa y «cansado» escrito a mano encima en amarillo, con un signo de pregunta chico al costado."
+    },
+    "caption": "Llegar a la noche agotado se siente como haber avanzado.\nA veces lo es. A veces solo fue un día largo.\n¿Qué de lo que hiciste hoy te importa de verdad?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#trabajo",
+      "#procesovisible",
+      "#prioridades",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-02_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-02",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Lo que sentís dice qué te importa; la agenda, no",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día te usó",
+    "texto": "Si al terminar el día no te acordás de nada que hayas sentido, el día te usó a vos.",
+    "destacado": "el día te usó a vos",
+    "arte": {
+      "composicion": "Blanco con mucho aire; la frase en dos renglones centrados y «el día te usó a vos» un renglón más abajo, como si llegara tarde."
+    },
+    "caption": "Hay días que pasan enteros sin que nos pase nada por dentro.\nNo es descanso: es piloto automático.\n¿Qué sentiste hoy que valga la pena recordar?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#rutina",
+      "#minimalismo",
+      "#reflexion",
+      "#febrero"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-02_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-02",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_parada_colectivo",
+    "eje": "Lo que sentís dice qué te importa; la agenda, no",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La llamada sin nada",
+    "texto": "Hay días que corto el teléfono y me doy cuenta de que no sentí nada en toda la llamada. Ese vacío también me está diciendo algo.",
+    "destacado": "también me está diciendo algo",
+    "arte": {
+      "composicion": "Foto en la parada con el teléfono en la oreja; texto en primera persona en el tercio inferior, el remate resaltado en amarillo sobre la vereda."
+    },
+    "caption": "Hacemos llamadas, reuniones y trámites de memoria.\nCuando algo no te mueve ni un poco, quizás no es para vos, o quizás lo estás haciendo en piloto automático.\n¿Qué tarea de tu semana hacés sin sentir nada?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#trabajo",
+      "#rutina",
+      "#primerapersona",
+      "#colectivo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-03_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-03",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_silla_blanca",
+    "eje": "Las emociones incómodas también traen datos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Antes de contestar",
+    "rotulo": "ESCENA 2 · MIÉRCOLES 10:15",
+    "texto": "Quieto, con ganas de contestar mal un mensaje. Antes de escribir, preguntate qué es lo que te molestó de verdad.",
+    "destacado": "qué es lo que te molestó de verdad",
+    "arte": {
+      "composicion": "Foto en la silla blanca con franjas de cine; rótulo arriba a la izquierda y la frase en la franja inferior, el remate en amarillo."
+    },
+    "caption": "El enojo llega rápido y quiere responder rápido.\nSi le das diez minutos, casi siempre te cuenta algo que no tiene que ver con el mensaje.\n¿Qué te enojó esta semana, en realidad?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#enojo",
+      "#inteligenciaemocional",
+      "#cine",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-03_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-03",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Las emociones incómodas también traen datos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Miedo, así que importa",
+    "texto": "Tengo miedo, así que no lo voy a hacer.",
+    "tachado": "así que no lo voy a hacer",
+    "correccion": "así que me importa",
+    "arte": {
+      "composicion": "Frase mecanografiada; «así que no lo voy a hacer» tachado con dos rayas y «así que me importa» escrito a mano en amarillo, apretado en el margen."
+    },
+    "caption": "El miedo no siempre es una señal para frenar.\nA veces aparece justo porque lo que tenés delante te importa mucho.\n¿Qué te da miedo porque te importa?",
+    "hashtags": [
+      "#fabbenok",
+      "#miedo",
+      "#sentir",
+      "#procesovisible",
+      "#decisiones",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-03_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-03",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Las emociones incómodas también traen datos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una piedra en el zapato",
+    "texto": "La culpa es una piedra en el zapato. Sirve para frenar. No para seguir caminando con ella.",
+    "destacado": "No para seguir caminando con ella.",
+    "arte": {
+      "composicion": "Ilustración al centro, frase arriba en tres líneas cortas, firma abajo.",
+      "ilustracion": "Un zapato de línea apoyado de costado y, a un paso, una piedrita amarilla recién sacada; detrás, un camino de línea que sigue."
+    },
+    "caption": "La culpa bien usada te frena y te hace reparar algo.\nMal usada, te acompaña años sin cambiar nada.\n¿Qué piedra tenés que sacarte del zapato?",
+    "hashtags": [
+      "#fabbenok",
+      "#culpa",
+      "#sentir",
+      "#ilustracion",
+      "#reflexion",
+      "#inteligenciaemocional"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-04_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-04",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-04",
+    "eje": "La corazonada también piensa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La culpa es de la lista",
+    "sello": "Decisiones",
+    "texto": "Hacemos la lista de pros y contras durante una semana. Después elegimos lo que sentimos en el primer segundo y le echamos la culpa a la lista.",
+    "destacado": "le echamos la culpa a la lista",
+    "arte": {
+      "composicion": "Planilla de dos columnas llena de renglones y, cruzando todo en diagonal, el sello «Decisiones»; una flecha a mano señala un solo renglón chiquito arriba de todo."
+    },
+    "caption": "La lista está bien. Ordena.\nPero muchas veces ya sabíamos, y la lista solo nos dio permiso.\n¿Qué decisión tomaste antes de hacer la lista?",
+    "hashtags": [
+      "#fabbenok",
+      "#humor",
+      "#sociedad",
+      "#decisiones",
+      "#intuicion",
+      "#sentir"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-04_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-04",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "La corazonada también piensa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hablan parecido",
+    "texto": "Aprendé a distinguir la corazonada del miedo. Hablan parecido.",
+    "destacado": "Hablan parecido.",
+    "arte": {
+      "composicion": "Recorte de Fabricio sentado en el muro, pegado con cinta sobre papel gris; titular en condensada con dos globos de diálogo vacíos, casi iguales, a los costados."
+    },
+    "caption": "Las dos te aprietan el pecho. Las dos te dicen «no».\nLa corazonada suele ser tranquila; el miedo, apurado.\n¿Cuál de las dos te está hablando hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#intuicion",
+      "#miedo",
+      "#collage",
+      "#decisiones",
+      "#sentir"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-04_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-04",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-07",
+    "eje": "La corazonada también piensa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Memoria apurada",
+    "volanta": "Sentir · Nº 3",
+    "texto": "La intuición es memoria apurada.",
+    "destacado": "memoria apurada",
+    "bajada": "Lo que llamás corazonada son cientos de experiencias que el cuerpo resume en un segundo. Vale escucharla, y después chequearla.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada arriba, titular enorme a cuatro columnas, bajada en serif chica y un reloj de arena dibujado a lápiz en el margen."
+    },
+    "caption": "Cuando algo te da mala espina, no es casualidad.\nEs tu historia hablando rápido.\n¿En qué tema confiás más en tu intuición?",
+    "hashtags": [
+      "#fabbenok",
+      "#intuicion",
+      "#sentir",
+      "#experiencia",
+      "#revista",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-05_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Una idea sigue viva mientras la sentís",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El entusiasmo no se pide prestado",
+    "volanta": "Sentir · Nº 4",
+    "texto": "El entusiasmo no se pide prestado.",
+    "destacado": "no se pide prestado",
+    "bajada": "Si una idea solo te emociona cuando otros la aplauden, todavía no es tuya. Las propias se sienten también en silencio.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada arriba, titular a cuatro columnas, bajada en serif chica y una lamparita dibujada a lápiz, apagada, en el margen."
+    },
+    "caption": "Hay ideas que nos encantan hasta que alguien pone mala cara.\nEsa prueba sirve: muestra cuáles eran tuyas de verdad.\n¿Qué idea seguís sintiendo aunque nadie te la festeje?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#entusiasmo",
+      "#sentir",
+      "#revista",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-05_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_avenida",
+    "eje": "Una idea sigue viva mientras la sentís",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "Las ideas no se terminan",
+    "texto": "Las ideas no se terminan cuando alguien deja de creer en ellas.",
+    "destacado": "no se terminan",
+    "arte": {
+      "composicion": "Foto de frente en el medio de la avenida, a sangre; la frase en el tercio inferior y «no se terminan» resaltado en amarillo."
+    },
+    "caption": "Alguien te dijo que no. Alguien dejó de responder. Alguien se bajó.\nLa idea sigue en el mismo lugar, esperando que alguien la empuje.\n¿Qué idea tuya está esperando que vuelvas?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#pensardiferente",
+      "#constancia",
+      "#sentir",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-05_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-05",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Una idea sigue viva mientras la sentís",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Si todavía te despierta",
+    "texto": "Si todavía te despierta a la noche, no está muerta.",
+    "destacado": "despierta",
+    "arte": {
+      "composicion": "Fondo negro, frase en condensada enorme en dos renglones; solo «despierta» en amarillo."
+    },
+    "caption": "Hay ideas que dejaste en un cajón y vuelven solas, en la ducha, en el colectivo.\nEso no es obsesión: es una señal.\nMandáselo a quien tiene una idea que no lo deja dormir.",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#proyectos",
+      "#sentir",
+      "#impacto",
+      "#creatividad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-06_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_silla_blanca",
+    "eje": "Tomarte en serio lo que te entusiasma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Un sábado sin paga",
+    "texto": "Lo que hacés un sábado sin que nadie te pague dice mucho.",
+    "destacado": "sin que nadie te pague",
+    "arte": {
+      "composicion": "Recorte de Fabricio en la silla blanca, pegado con cinta sobre papel amarillo; titular en condensada en tres renglones y un sello de «sábado» torcido en la esquina."
+    },
+    "caption": "El tiempo libre es una pista.\nLo que elegís hacer cuando nadie te obliga habla de lo que te mueve.\n¿Qué hacés vos los sábados cuando nadie mira?",
+    "hashtags": [
+      "#fabbenok",
+      "#sabado",
+      "#entusiasmo",
+      "#collage",
+      "#creatividad",
+      "#sentir"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-06_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Tomarte en serio lo que te entusiasma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Es un dato",
+    "texto": "Que algo te entusiasme no es infantil. Es un dato.",
+    "destacado": "Es un dato.",
+    "arte": {
+      "composicion": "Blanco con mucho aire; la frase en dos renglones arriba a la izquierda y «Es un dato.» sola, abajo a la derecha."
+    },
+    "caption": "Nos enseñaron a desconfiar del entusiasmo, como si fuera falta de seriedad.\nPero el entusiasmo señala dónde tenés energía.\n¿Qué te entusiasma que estás tratando como un capricho?",
+    "hashtags": [
+      "#fabbenok",
+      "#entusiasmo",
+      "#sentir",
+      "#minimalismo",
+      "#inteligenciaemocional",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-06_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-06",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Tomarte en serio lo que te entusiasma",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No es solo un hobby",
+    "texto": "Es solo un hobby.",
+    "tachado": "solo un hobby",
+    "correccion": "una pista",
+    "arte": {
+      "composicion": "Frase mecanografiada chiquita en el centro de la hoja; «solo un hobby» tachado y «una pista» escrito a mano en amarillo, con una flecha que apunta hacia afuera de la hoja."
+    },
+    "caption": "Hay cosas que hacemos por gusto y las achicamos con una palabra.\nA veces ahí está lo que mejor sabemos hacer.\n¿Qué «hobby» tuyo merece otro nombre?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#entusiasmo",
+      "#creatividad",
+      "#sabado",
+      "#sentir"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-07_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "La fe no es anestesia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Creer y estar triste",
+    "rotulo": "ESCENA 7 · DOMINGO 9:00",
+    "texto": "Hay domingos que llegás a la fe con el ánimo por el piso. No hace falta disimularlo: se puede creer y estar triste a la vez.",
+    "destacado": "creer y estar triste a la vez",
+    "arte": {
+      "composicion": "Foto pensativo contra la columna con franjas de cine; rótulo arriba a la izquierda, frase en la franja inferior y el remate en amarillo."
+    },
+    "caption": "La fe no te pide cara de feliz.\nTe pide que vayas con lo que tenés, aunque hoy sea poco.\n¿Cómo llegás vos a este domingo?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#domingo",
+      "#sentir",
+      "#cine",
+      "#esperanza"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-07_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_reja",
+    "eje": "La fe no es anestesia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Te acompaña",
+    "texto": "Creer no te saca lo que sentís. Te acompaña mientras lo sentís.",
+    "destacado": "Te acompaña",
+    "arte": {
+      "composicion": "Foto contra la reja en alto contraste tipo fotocopia; texto mecanografiado sobre una tira de papel pegada en la madera."
+    },
+    "caption": "Hay una idea de la fe como anestesia: creés y dejás de sentir.\nNo funciona así, y menos mal.\n¿Qué estás sintiendo que te gustaría no tener que esconder?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#sentir",
+      "#fotocopia",
+      "#domingo",
+      "#emociones"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-07_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-07",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "La fe no es anestesia",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Jesús lloró",
+    "texto": "Jesús lloró. Vos también podés.",
+    "destacado": "lloró",
+    "arte": {
+      "composicion": "Fondo negro, dos renglones en condensada enorme; solo «lloró» en amarillo."
+    },
+    "caption": "Frente a la tumba de un amigo, Jesús lloró. El Evangelio lo cuenta en una línea.\nSi Él no se lo guardó, vos tampoco tenés por qué.\nMandáselo a quien cree que llorar es falta de fe.",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#domingo",
+      "#sentir",
+      "#impacto",
+      "#llorar"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-08_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Carnaval: la máscara de «todo bien»",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El permiso de una vez por año",
+    "volanta": "Sentir · Nº 7",
+    "texto": "Carnaval: el permiso que nos damos una vez por año.",
+    "destacado": "una vez por año",
+    "bajada": "Mojarse, gritar, reírse fuerte. El resto del año también es tuyo para sentir; solo cambia quién te da permiso.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada arriba, titular a cuatro columnas, bajada en serif chica y unas gotas de agua dibujadas a lápiz salpicando el margen."
+    },
+    "caption": "Mojarse, gritar, reírse fuerte: en carnaval nadie lo cuestiona.\nEl resto del año también se puede, solo que nadie te lo anuncia.\n¿Qué te permitirías si el permiso durara todo el año?",
+    "hashtags": [
+      "#fabbenok",
+      "#carnaval",
+      "#sentir",
+      "#alegria",
+      "#revista",
+      "#feriado"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-08_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Carnaval: la máscara de «todo bien»",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Espera su carnaval",
+    "texto": "Una emoción reprimida no desaparece. Espera su carnaval.",
+    "destacado": "Espera su carnaval.",
+    "arte": {
+      "composicion": "Blanco con mucho aire; la frase en dos renglones y, abajo a la derecha, un papel picado mínimo en amarillo."
+    },
+    "caption": "Lo que no se dice durante el año encuentra su momento para salir.\nMejor que sea una charla tranquila que una explosión en mal momento.\n¿Qué tenés guardado esperando salir?",
+    "hashtags": [
+      "#fabbenok",
+      "#carnaval",
+      "#emociones",
+      "#minimalismo",
+      "#sentir",
+      "#inteligenciaemocional"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-08_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-08",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_camara",
+    "eje": "Carnaval: la máscara de «todo bien»",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Bailar mal en la calle",
+    "texto": "Bailar mal en la calle también cuenta como valentía.",
+    "destacado": "Bailar mal",
+    "arte": {
+      "composicion": "Recorte de Fabricio caminando con la cámara, pegado con cinta sobre papel de colores; titular en condensada y papel picado recortado alrededor."
+    },
+    "caption": "Animarse a hacer algo sin hacerlo perfecto delante de otros es un músculo.\nEl carnaval lo entrena mejor que cualquier curso.\n¿Qué harías si no te importara hacerlo mal?",
+    "hashtags": [
+      "#fabbenok",
+      "#carnaval",
+      "#collage",
+      "#alegria",
+      "#sentir",
+      "#feriado"
+    ]
+  }
+]
