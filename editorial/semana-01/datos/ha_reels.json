@@ -72,7 +72,16 @@
       "#cerrarciclos",
       "#reels",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-15_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 66,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-15_REEL_02",
@@ -155,7 +164,16 @@
       "#amarsinpertenecer",
       "#vozenoff",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-15_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 60,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-15_REEL_03",
@@ -229,7 +247,16 @@
       "#poesiavisual",
       "#amarsinpertenecer",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-15_REEL_03_MUSICA.mp3",
+      "estilo": "Glockenspiel de cuna",
+      "bpm": 72,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-16_REEL_01",
@@ -303,7 +330,16 @@
       "#poesia",
       "#vozenoff",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-16_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 84,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-16_REEL_02",
@@ -377,7 +413,16 @@
       "#poesia",
       "#cinematografia",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-16_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 76,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-16_REEL_03",
@@ -451,7 +496,16 @@
       "#loquenodijimos",
       "#paginablanca",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-16_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 64,
+      "tonalidad": "La menor",
+      "lufs": -21,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-17_REEL_01",
@@ -533,7 +587,16 @@
       "#poesia",
       "#cinematografia",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-17_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 92,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-17_REEL_02",
@@ -607,7 +670,16 @@
       "#elmomentoequivocado",
       "#poesiavisual",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-17_REEL_02_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 120,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-17_REEL_03",
@@ -681,7 +753,16 @@
       "#elmomentoequivocado",
       "#vozenoff",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-17_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 70,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-18_REEL_01",
@@ -755,7 +836,16 @@
       "#poesia",
       "#vozenoff",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-18_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 68,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-18_REEL_02",
@@ -829,7 +919,16 @@
       "#gratitud",
       "#poesia",
       "#cinematografia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-18_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 84,
+      "tonalidad": "Sol mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-18_REEL_03",
@@ -895,7 +994,15 @@
       "#loquepermanece",
       "#poesia",
       "#barrio"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-18_REEL_03_MUSICA.mp3",
+      "estilo": "Sonido ambiente (sin música)",
+      "bpm": 80,
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-19_REEL_01",
@@ -969,7 +1076,16 @@
       "#poesia",
       "#amorpropio",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-19_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 64,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-19_REEL_02",
@@ -1043,7 +1159,16 @@
       "#cartas",
       "#vozenoff",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-19_REEL_02_MUSICA.mp3",
+      "estilo": "Jazz lento",
+      "bpm": 64,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-19_REEL_03",
@@ -1109,7 +1234,16 @@
       "#afiche",
       "#frases",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-19_REEL_03_MUSICA.mp3",
+      "estilo": "Lo-fi",
+      "bpm": 72,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-20_REEL_01",
@@ -1183,7 +1317,16 @@
       "#poesia",
       "#despedidas",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-20_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 62,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-20_REEL_02",
@@ -1257,7 +1400,16 @@
       "#poesia",
       "#cinematografia",
       "#cerrarciclos"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-20_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 70,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-20_REEL_03",
@@ -1323,7 +1475,16 @@
       "#amorpropio",
       "#poesiavisual",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-20_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 70,
+      "tonalidad": "Fa mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-21_REEL_01",
@@ -1397,7 +1558,16 @@
       "#amorpropio",
       "#solsticio",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-21_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 82,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-21_REEL_02",
@@ -1471,7 +1641,16 @@
       "#amorpropio",
       "#cerrarciclos",
       "#poesiaenespañol"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-21_REEL_02_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 66,
+      "tonalidad": "Re mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2026-12-21_REEL_03",
@@ -1545,6 +1724,15 @@
       "#cerrarciclos",
       "#findeaño",
       "#poesia"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2026-12-21_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 76,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]

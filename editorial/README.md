@@ -11,6 +11,8 @@ Plan dic 2026 – mar 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles, 
 | `semana-01/hoja_contacto_*.jpg` | Vista de toda la semana de cada marca en una imagen. |
 | `semana-01/datos/*.json` | La fuente: un archivo por marca y formato (esquema en `semana-01/esquema.md`). Se edita acá y se regenera todo. |
 | `PROYECTO/<MARCA>/DICIEMBRE/SEMANA_01/` | Las imágenes finales en JPG: posts 1080×1350, carruseles 1080×1350 por diapositiva, portadas de reel 1080×1920 (texto dentro del área segura). Nombre: `MARCA_FECHA_FORMATO_NUMERO`. |
+| `PROYECTO/.../REELS/*_MUSICA.mp3` | **Música original de cada reel** (42 pistas + 2 de los reels animados, que ya la tienen mezclada en el MP4). Sin copyright de terceros: ver `direccion/sonido.md`. |
+| `web/` | Web privada con usuario y clave: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). |
 | `direccion/` | **Dirección creativa:** relevamiento de tendencias, laboratorio A/B/C de piezas clave (las elegidas reemplazan a las de plantilla) y prototipos de reels animados. |
 | `plantillas/` | Los 12 planos maestros (`render.html`), ilustraciones de línea, exportador y generadores. |
 
@@ -19,7 +21,8 @@ Plan dic 2026 – mar 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles, 
 ```bash
 node plantillas/exportar.js semana-01            # todas las imágenes (o un filtro: ... semana-01 2026-12-15)
 node plantillas/exportar_lab.js                  # laboratorio A/B/C (correr antes que exportar.js si cambió)
-node plantillas/exportar_motion.js               # reels animados MP4
+node plantillas/exportar_motion.js               # reels animados MP4 (después, correr componer.py motion para volver a mezclar la música)
+python plantillas/sonido/componer.py semana-01   # música original de los reels (requiere numpy y scipy)
 node plantillas/documento.js semana-01           # los dos documentos de aprobación
 python3 plantillas/hoja_contacto.py semana-01    # hojas de contacto
 ```

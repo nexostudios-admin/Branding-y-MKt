@@ -21,7 +21,7 @@ const paquete = archivos => {
   const idx = {}; let off = 0; const partes = [];
   for (const [nombre, ruta] of archivos) {
     const b = fs.readFileSync(ruta);
-    idx[nombre] = [off, b.length, ruta.endsWith('.mp4') ? 'video/mp4' : 'image/jpeg'];
+    idx[nombre] = [off, b.length, ruta.endsWith('.mp4') ? 'video/mp4' : ruta.endsWith('.mp3') ? 'audio/mpeg' : 'image/jpeg'];
     off += b.length; partes.push(b);
   }
   const h = Buffer.from(JSON.stringify(idx)), len = Buffer.alloc(4); len.writeUInt32BE(h.length);
@@ -44,7 +44,7 @@ const datos = {
   elegidas,
   docs: {
     readme: leer('README.md'), grilla: leer(`${semana}/grilla.md`),
-    direccion: leer('direccion/README.md'), tendencias: leer('direccion/tendencias.md'),
+    direccion: leer('direccion/README.md'), tendencias: leer('direccion/tendencias.md'), sonido: leer('direccion/sonido.md'),
   },
 };
 escribir('datos.txt', Buffer.from(JSON.stringify(datos)));

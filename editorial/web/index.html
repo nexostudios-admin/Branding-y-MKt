@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biblioteca editorial privada</title>
-<meta name="claude:search" content="Biblioteca editorial privada con acceso por usuario y clave. Muestra día por día las piezas de dos cuentas de Instagram: posts, carruseles y reels con sus textos, captions, hashtags, guiones y estado de aprobación, más el laboratorio de dirección de arte y el plan. Estética de afiche negro con amarillo; parece un tablero de calendario editorial o un archivo de diseño.">
+<meta name="claude:search" content="Biblioteca editorial privada con acceso por usuario y clave. Muestra día por día las piezas de dos cuentas de Instagram: posts, carruseles y reels con sus textos, captions, hashtags, guiones, música original y estado de aprobación, más el laboratorio de dirección de arte y el plan. Estética de afiche negro con amarillo; parece un tablero de calendario editorial o un archivo de diseño.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter:wght@400;500;600;800&display=swap">
 <style>
@@ -118,6 +118,10 @@ summary{cursor:pointer;font-weight:600;font-size:15px;min-height:32px;display:fl
 table{border-collapse:collapse;font-size:14px;width:100%}
 th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 th{font-weight:600}
+.sonido{display:grid;gap:6px;background:var(--ink);color:var(--bg);padding:10px 12px}
+.sonido p{margin:0;font-size:14px;line-height:1.35}
+.sonido b{color:var(--am)}
+.sonido audio{width:100%;height:40px}
 .aviso{background:var(--am);color:#111;padding:12px 16px;font-size:15px}
 
 /* dirección y plan */
@@ -332,10 +336,11 @@ function tarjeta(i, fab){
   return `<article class="card ${fab ? 'fab-c' : 'ha-c'}" data-id="${esc(i.id)}">${media}${alt}<div class="cuerpo">
     <div class="meta"><b>${esc(i.hora)} h</b><span>${FORM[i.formato].slice(0,-1).replace('Carrusele','Carrusel')} ${i.numero}</span><span>${esc(i.plano)}</span><span class="estado ${esc(i.estado)}">${i.estado === 'aprobado' ? 'Aprobado' : 'Borrador'}</span></div>
     <h5>${esc(i.titulo)}</h5>
+    ${i.formato === 'reel' && i.audio ? `<div class="sonido"><p><b>Música original</b> · ${esc(i.audio.estilo)}${i.audio.tonalidad ? ' · ' + esc(i.audio.tonalidad) : ''} · ${esc(i.audio.bpm)} bpm${i.audio.pensada_para_voz ? ' · mezclada para ir debajo de la voz' : ''}</p><audio controls preload="metadata" data-a="${esc(i.audio.archivo)}"></audio></div>` : ''}
     ${texto ? `<p class="texto">${esc(texto)}</p>` : ''}
     <details><summary>Caption y hashtags</summary><p class="cap">${esc(i.caption)}</p><p class="tags">${esc((i.hashtags || []).join(' '))}</p></details>
     ${extra}
-    <div class="acciones"><button type="button" class="prim" data-copiar="cap">Copiar caption</button><button type="button" data-copiar="txt">Copiar texto</button><button type="button" data-bajar="1" ${downloads ? '' : 'hidden'}>${i.formato === 'carrusel' ? 'Descargar carrusel (.zip)' : 'Descargar imagen'}</button><button type="button" data-bajarv="1" hidden>Descargar reel (.mp4)</button></div>
+    <div class="acciones"><button type="button" class="prim" data-copiar="cap">Copiar caption</button><button type="button" data-copiar="txt">Copiar texto</button><button type="button" data-bajar="1" ${downloads ? '' : 'hidden'}>${i.formato === 'carrusel' ? 'Descargar carrusel (.zip)' : 'Descargar imagen'}</button><button type="button" data-bajarv="1" hidden>Descargar reel (.mp4)</button>${i.formato === 'reel' && i.audio ? `<button type="button" data-bajara="1" ${downloads ? '' : 'hidden'}>Descargar música (.mp3)</button>` : ''}</div>
     <p class="meta">${esc(i.fuente || 'Nuevo')}</p>
   </div></article>`;
 }
@@ -347,6 +352,8 @@ async function cargarMedios(g, el){
     msg('Descifrando…');
     cajas.forEach(c => {
       c.querySelectorAll('img[data-n]').forEach(im => { if (urls[im.dataset.n]) im.src = urls[im.dataset.n]; });
+      const au = c.closest('.card').querySelector('audio[data-a]');
+      if (au && urls[au.dataset.a]) au.src = urls[au.dataset.a];
       const v = c.querySelector('video[data-v]');
       if (v){
         const mp4 = Object.keys(urls).find(n => n.startsWith(v.dataset.v + '_') && n.endsWith('.mp4'));
@@ -368,6 +375,7 @@ function enganchar(el, its){
       card.querySelectorAll('[data-mv]').forEach(b => b.addEventListener('click', () => sl.children[Math.max(0, Math.min(sl.children.length-1, n() + +b.dataset.mv))]?.scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'})));
       sl.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ e.preventDefault(); card.querySelector(`[data-mv="${e.key === 'ArrowRight' ? 1 : -1}"]`).click(); } });
     }
+    card.querySelectorAll('audio,video').forEach(m => m.addEventListener('play', () => document.querySelectorAll('audio,video').forEach(o => { if (o !== m) o.pause(); })));
     card.querySelectorAll('[data-ver]').forEach(b => b.addEventListener('click', () => {
       const vid = b.dataset.ver === 'video';
       card.querySelector('.media img').hidden = vid; const v = card.querySelector('.media video'); v.hidden = !vid; if (!vid) v.pause();
@@ -386,6 +394,10 @@ function enganchar(el, its){
         } else { const n = nombres(i)[0]; await downloads.save({filename: n, data: blobs[n]}); }
       } catch (e) { if (e?.code !== 'declined') toast('No se pudo descargar'); }
     });
+    card.querySelector('[data-bajara]')?.addEventListener('click', async () => {
+      const n = i.audio.archivo;
+      try { await downloads.save({filename: n, data: blobs[n]}); } catch (e) { if (e?.code !== 'declined') toast('No se pudo descargar'); }
+    });
     card.querySelector('[data-bajarv]')?.addEventListener('click', async () => {
       const n = card.querySelector('video').dataset.n;
       try { await downloads.save({filename: n, data: blobs[n]}); } catch (e) { if (e?.code !== 'declined') toast('No se pudo descargar'); }
@@ -403,7 +415,7 @@ function vistaDireccion(){
   <div class="doc">${md(DATA.docs.direccion)}</div>
   <h2 class="anton" style="font-size:40px;text-transform:uppercase;margin:10px 0 16px">Hojas de contacto</h2>
   <div class="hojas"><img alt="Semana de FABBenok" data-n="hoja_contacto_FABBenok.jpg"><img alt="Semana de Huelga Afectiva" data-n="hoja_contacto_HUELGA_AFECTIVA.jpg"></div>
-  <h2 class="anton" style="font-size:40px;text-transform:uppercase;margin:10px 0 16px">Reel animado de FABBenok · prototipo</h2>
+  <h2 class="anton" style="font-size:40px;text-transform:uppercase;margin:10px 0 16px">Reel animado de FABBenok · prototipo con música original</h2><p style="max-width:70ch;margin:-6px 0 16px">El sonido sigue la animación cuadro a cuadro: reloj apurado mientras aparece «OCUPADO», un golpe cuando la raya amarilla la tacha, una nota por cada letra de «CONSTRUYENDO» y un acorde abierto sobre la firma.</p>
   <div style="max-width:380px;padding-bottom:40px"><video id="proto" controls playsinline style="width:100%;background:#000"></video></div>
   </div></div>`;
   grupo('direccion').then(u => document.querySelectorAll('#main img[data-n]').forEach(im => { if (u[im.dataset.n]) im.src = u[im.dataset.n]; })).catch(() => toast('No se pudieron cargar las imágenes'));
@@ -412,7 +424,7 @@ function vistaDireccion(){
 
 /* ---------- plan ---------- */
 function vistaPlan(){
-  const docs = [['readme','Estado y pendientes'],['grilla','Grilla de la semana 01'],['tendencias','Tendencias 2025–2026']];
+  const docs = [['readme','Estado y pendientes'],['grilla','Grilla de la semana 01'],['sonido','Sonido de los reels'],['tendencias','Tendencias 2025–2026']];
   const actual = docs.some(d => d[0] === st.doc) ? st.doc : 'readme';
   $('#main').innerHTML = `<section class="hero band"><div class="wrap"><div><h2>Plan editorial</h2><p>Diciembre 2026 – marzo 2027 · 9 piezas diarias por cuenta. Estado de la producción, grilla de la semana y relevamiento de tendencias.</p></div><div class="cifras"><div><b>1.926</b><span>piezas en el plan</span></div><div class="ok"><b>126</b><span>escritas (semana 01)</span></div></div></div></section>
   <div class="band"><div class="wrap"><div class="subnav">${docs.map(([k, t]) => `<a href="#plan" data-doc="${k}" aria-current="${k === actual}">${t}</a>`).join('')}</div><div class="doc">${md(DATA.docs[actual])}</div></div></div>`;
