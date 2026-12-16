@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-16_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Lo que cae antes de que llegue el frío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Para abril",
+    "concepto": "Tres párrafos sobre una hoja que cae en el cantero de la vereda se tapan de negro hasta dejar un poema: lo que cae temprano prepara la tierra.",
+    "duracion_s": 25,
+    "voz_en_off": "Cayó temprano y la tierra la guardó para abril. Lo que cae también prepara.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "cayó temprano",
+        "vo": "Cayó temprano",
+        "fuente_borrado": "La primera hoja del fresno cayó temprano, un martes de calor, en el cantero donde el vecino deja la manguera enrollada."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "y la tierra la guardó",
+        "vo": "y la tierra la guardó",
+        "fuente_borrado": "Nadie la levantó, y la tierra la guardó entre los yuyos como se guarda un papel en el bolsillo de atrás."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "borrado",
+        "texto_pantalla": "para abril",
+        "vo": "para abril.",
+        "fuente_borrado": "Ahí se va a deshacer despacio, para abril, cuando el cantero necesite algo con qué empezar."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que cae también prepara.",
+        "vo": "Lo que cae también prepara.",
+        "destacado": "también prepara"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Kalimba con notas sueltas y un piano muy bajo en mayor, 66 bpm; clima de siesta que empieza a refrescar.",
+    "portada": {
+      "texto": "Cayó temprano"
+    },
+    "caption": "Una hoja temprana no se pierde.\nSe queda en el cantero, haciendo su trabajo.\n¿Qué cayó temprano en tu vida y todavía está preparando algo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#otoño",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-16_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Lo que cae antes de que llegue el frío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La palmera no suelta",
+    "concepto": "Foto en blanco y negro bajo la palmera enorme: ella no suelta nada en otoño, él sí, y lo primero que suelta es la cuenta de cuándo debería haber llegado alguien.",
+    "duracion_s": 24,
+    "voz_en_off": "Bajo una palmera el otoño no se nota. Ella no suelta nada: guarda todo arriba, verde, quieto. Yo este año aprendí a soltar como los plátanos de mi cuadra. Y lo primero que solté fue la cuenta de cuándo tendrías que haber llegado.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Bajo una palmera el otoño no se nota.",
+        "vo": "Bajo una palmera el otoño no se nota.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Ella no suelta nada: guarda todo arriba, verde, quieto.",
+        "vo": "Ella no suelta nada: guarda todo arriba, verde, quieto.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "foto",
+        "texto_pantalla": "Yo este año aprendí a soltar como los plátanos de mi cuadra.",
+        "vo": "Yo este año aprendí a soltar como los plátanos de mi cuadra.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo primero que solté fue la cuenta de cuándo tendrías que haber llegado.",
+        "vo": "Y lo primero que solté fue la cuenta de cuándo tendrías que haber llegado.",
+        "destacado": "cuándo tendrías que haber llegado"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla con arpegios lentos y un contrabajo con arco, 62 bpm, clima de cielo nublado y viento tibio.",
+    "portada": {
+      "texto": "La palmera no suelta"
+    },
+    "caption": "Hay árboles que no se enteran del otoño.\nYo este año preferí enterarme.\n¿Qué cuenta dejaste de hacer?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#otoño",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-16_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Lo que cae antes de que llegue el frío",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lista de marzo",
+    "concepto": "Una lista de cosas para el cambio de estación se escribe en la nota del celular; en cada renglón se borra lo que todavía era para dos.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Comprar: lamparita para el pasillo. Algo de manga larga. Tu champú.",
+        "vo": "",
+        "borrado": "Tu champú."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "notas",
+        "texto_pantalla": "Cerrar la ventana a la noche. Avisarte que bajó la temperatura.",
+        "vo": "",
+        "borrado": "Avisarte que bajó la temperatura."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "notas",
+        "texto_pantalla": "Barrer el patio. Guardar la primera hoja en el libro de la mesa de luz.",
+        "vo": "",
+        "borrado": "Barrer el patio."
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "No te quedaste al invierno. Eso también fue cuidarnos.",
+        "vo": "",
+        "destacado": "también fue cuidarnos"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano eléctrico con acordes largos en menor que se abren a mayor al final, 68 bpm, y el clic del teclado del celular como textura, muy bajo.",
+    "portada": {
+      "texto": "Lista de marzo"
+    },
+    "caption": "Una lista de compras también es un diario.\nSe nota en lo que se borra.\n¿Qué renglón borrarías de la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#otoño",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-17_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Barrer la vereda sin enojarse con el árbol",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Al árbol de la esquina",
+    "concepto": "Carta que se escribe renglón a renglón al árbol de la esquina: perdón por barrerlo con bronca, y ganas de aprender a soltar como él.",
+    "duracion_s": 26,
+    "voz_en_off": "Al árbol de la esquina: perdoname los años que te barrí con bronca. Pensaba que soltabas para ensuciarme la puerta. Ahora sé que soltás para pasar el invierno, y que en septiembre volvés a dar sombra. Ojalá yo aprenda a soltar así: sin pedirle perdón a nadie.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "Al árbol de la esquina: perdoname los años que te barrí con bronca.",
+        "vo": "Al árbol de la esquina: perdoname los años que te barrí con bronca."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "carta",
+        "texto_pantalla": "Pensaba que soltabas para ensuciarme la puerta.",
+        "vo": "Pensaba que soltabas para ensuciarme la puerta."
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "carta",
+        "texto_pantalla": "Ahora sé que soltás para pasar el invierno, y que en septiembre volvés a dar sombra.",
+        "vo": "Ahora sé que soltás para pasar el invierno, y que en septiembre volvés a dar sombra."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Ojalá yo aprenda a soltar así: sin pedirle perdón a nadie.",
+        "vo": "Ojalá yo aprenda a soltar así: sin pedirle perdón a nadie.",
+        "destacado": "sin pedirle perdón a nadie"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cuarteto de cuerdas en pizzicato y un clarinete grave que entra en el último renglón, 72 bpm, clima de mañana fresca.",
+    "portada": {
+      "texto": "Al árbol de la esquina"
+    },
+    "caption": "Le debía una carta al árbol de la esquina.\nPor los años que lo barrí con bronca.\n¿A quién le pedirías perdón por enojarte con su otoño?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#otoño",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-17_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Barrer la vereda sin enojarse con el árbol",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Se practica",
+    "concepto": "Foto en blanco y negro contra la reja de madera: del otro lado, un patio ajeno lleno de hojas que nadie barre, mirado como quien aprende un oficio.",
+    "duracion_s": 22,
+    "voz_en_off": "Del otro lado de la reja, el patio de alguien se llena de hojas. Nadie las barre. Nadie se enoja. Me quedé mirando un rato largo, como quien aprende un oficio. Dejar caer también se practica.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Del otro lado de la reja, el patio de alguien se llena de hojas.",
+        "vo": "Del otro lado de la reja, el patio de alguien se llena de hojas.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie las barre. Nadie se enoja.",
+        "vo": "Nadie las barre. Nadie se enoja.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Me quedé mirando un rato largo, como quien aprende un oficio.",
+        "vo": "Me quedé mirando un rato largo, como quien aprende un oficio.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Dejar caer también se practica.",
+        "vo": "Dejar caer también se practica.",
+        "destacado": "se practica"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano vertical con notas largas y un violonchelo que sostiene una sola nota, 60 bpm, muy bajo, con viento entre hojas secas.",
+    "portada": {
+      "texto": "Dejar caer se practica"
+    },
+    "caption": "Del otro lado de la reja, un patio lleno de hojas que nadie barre.\nTambién eso se aprende mirando.\n¿Qué estás aprendiendo a dejar caer?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#otoño",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-17_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Barrer la vereda sin enojarse con el árbol",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Barro. Cae otra.",
+    "concepto": "Afiches negros que repiten barrer y caer como un vaivén, hasta que alguien deja de contar y mira el árbol; el primer afiche empalma con el último para el loop.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Barro.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "Cae otra.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "afiche",
+        "texto_pantalla": "Barro.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "En algún momento dejé de contar.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y empecé a mirar el árbol.",
+        "vo": "",
+        "destacado": "mirar el árbol"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Escobillas sobre un tambor con pulso de escoba, 84 bpm, y un piano que repite dos notas; el último golpe empalma con el primero.",
+    "portada": {
+      "texto": "Barro. Cae otra."
+    },
+    "caption": "Barrer y que caiga otra, y otra.\nEn algún momento se deja de contar.\nMandáselo a quien sigue contando.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#otoño",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-18_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "El árbol no le cobra a la hoja que se va",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Saldo",
+    "concepto": "En la nota del celular alguien anota lo que le deben y lo que debe; borra cada reclamo hasta que el saldo queda limpio.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Me debe: tres libros. Una disculpa. El cargador.",
+        "vo": "",
+        "borrado": "Una disculpa."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "notas",
+        "texto_pantalla": "Le debo: la campera gris. Una explicación.",
+        "vo": "",
+        "borrado": "Una explicación."
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "notas",
+        "texto_pantalla": "Saldo: dos personas que se quisieron en serio.",
+        "vo": "",
+        "borrado": "Saldo:"
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Cierro la nota sin guardar.",
+        "vo": "",
+        "destacado": "sin guardar"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Glockenspiel y piano en mayor, 70 bpm, muy bajo, con un silencio largo antes del último acorde.",
+    "portada": {
+      "texto": "Saldo"
+    },
+    "caption": "Hicimos la cuenta los dos, cada uno por su lado.\nAl final, el saldo era otra cosa.\n¿Qué te queda a vos cuando borrás lo que se debe?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-18_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "El árbol no le cobra a la hoja que se va",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No te debe nada",
+    "concepto": "Tres párrafos sobre el árbol de la plaza se tapan de negro hasta dejar un poema: lo que se va no queda debiendo.",
+    "duracion_s": 24,
+    "voz_en_off": "El árbol no cobra lo que suelta. Se vuelve tierra. Lo que se va no te debe nada.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "el árbol no cobra",
+        "vo": "El árbol no cobra",
+        "fuente_borrado": "En la plaza del barrio el árbol no cobra la sombra que da en enero, ni pide nada a los que se sientan debajo a esperar el colectivo."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "lo que suelta",
+        "vo": "lo que suelta.",
+        "fuente_borrado": "Tampoco le pide cuentas a lo que suelta en marzo, esas hojas grandes que el viento arrastra hasta la calle."
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "borrado",
+        "texto_pantalla": "se vuelve tierra",
+        "vo": "Se vuelve tierra.",
+        "fuente_borrado": "Lo que se va se vuelve tierra en algún cantero ajeno y de ahí, con suerte, otra cosa."
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que se va no te debe nada.",
+        "vo": "Lo que se va no te debe nada.",
+        "destacado": "no te debe nada"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Contrabajo pulsado y escobillas suaves, 64 bpm, con un piano que entra en la última frase; clima de plaza al caer la tarde.",
+    "portada": {
+      "texto": "No te debe nada"
+    },
+    "caption": "El árbol no cobra la sombra de enero.\nTampoco le pide cuentas a lo que suelta en marzo.\nMandáselo a quien todavía está esperando un pago.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-18_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "El árbol no le cobra a la hoja que se va",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sin anotar",
+    "concepto": "Foto en blanco y negro sentado arriba del muro, mirando lejos: los árboles de la avenida sueltan sin mirar atrás, y él aprende a dar sin anotar.",
+    "duracion_s": 23,
+    "voz_en_off": "Desde el muro se ven los árboles de la avenida empezando a soltar. Ninguno mira para abajo a ver adónde fueron. Aprendo de ellos: dar sombra, y después dejar ir sin anotar. Lo que diste no se pide de vuelta.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde el muro se ven los árboles de la avenida empezando a soltar.",
+        "vo": "Desde el muro se ven los árboles de la avenida empezando a soltar.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Ninguno mira para abajo a ver adónde fueron.",
+        "vo": "Ninguno mira para abajo a ver adónde fueron.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "foto",
+        "texto_pantalla": "Aprendo de ellos: dar sombra, y después dejar ir sin anotar.",
+        "vo": "Aprendo de ellos: dar sombra, y después dejar ir sin anotar.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que diste no se pide de vuelta.",
+        "vo": "Lo que diste no se pide de vuelta.",
+        "destacado": "no se pide de vuelta"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cello solo con arco largo sobre un pad de órgano muy suave, 58 bpm, clima de tarde ventosa en altura.",
+    "portada": {
+      "texto": "Dejar ir sin anotar"
+    },
+    "caption": "Desde arriba del muro se ven los árboles de la avenida soltando.\nNinguno mira adónde fueron sus hojas.\n¿Qué diste sin anotar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#soltar",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-19_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Bajar el abrigo del placard",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La frazada",
+    "titulo_poema": "La frazada",
+    "concepto": "Página blanca donde el poema aparece palabra por palabra, al ritmo de alguien que desdobla una frazada en la primera noche fresca.",
+    "duracion_s": 22,
+    "voz_en_off": "Anoche tuve que buscar la frazada. Estaba arriba de todo, doblada como la dejamos en septiembre. La desdoblé solo. Ocupa toda la cama igual. El frío no sabe cuántos somos.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Anoche tuve que buscar la frazada.",
+        "vo": "Anoche tuve que buscar la frazada."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Estaba arriba de todo, doblada como la dejamos en septiembre.",
+        "vo": "Estaba arriba de todo, doblada como la dejamos en septiembre."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "La desdoblé solo. Ocupa toda la cama igual.",
+        "vo": "La desdoblé solo. Ocupa toda la cama igual."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "El frío no sabe cuántos somos.",
+        "vo": "El frío no sabe cuántos somos.",
+        "destacado": "cuántos somos"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de sala con pedal largo y un acordeón muy suave en notas sostenidas, 60 bpm, volumen de cuarto a oscuras.",
+    "portada": {
+      "texto": "La primera noche fresca"
+    },
+    "caption": "La primera noche fresca pide frazada.\nY la frazada se desdobla igual, aunque seas uno.\nMandáselo a quien anoche buscó la frazada.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesiaargentina",
+      "#poesia",
+      "#otoño",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-19_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Bajar el abrigo del placard",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hago lugar",
+    "concepto": "Carta que se escribe renglón a renglón a alguien que todavía no llegó: el placard que se ordena en otoño es lugar que se hace.",
+    "duracion_s": 24,
+    "voz_en_off": "Vos, que todavía no sé quién sos: este otoño estoy ordenando el placard. Hago lugar. No para llenarlo rápido. Para que, si un día llegás, tu campera tenga un gancho. Lo que cayó dejó lugar.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "Vos, que todavía no sé quién sos:",
+        "vo": "Vos, que todavía no sé quién sos:"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "este otoño estoy ordenando el placard. Hago lugar.",
+        "vo": "este otoño estoy ordenando el placard. Hago lugar."
+      },
+      {
+        "tiempo": "9–16 s",
+        "motion": "carta",
+        "texto_pantalla": "No para llenarlo rápido. Para que, si un día llegás, tu campera tenga un gancho.",
+        "vo": "No para llenarlo rápido. Para que, si un día llegás, tu campera tenga un gancho."
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que cayó dejó lugar.",
+        "vo": "Lo que cayó dejó lugar.",
+        "destacado": "dejó lugar"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla con arpegio en mayor y un glockenspiel que aparece en la última línea, 72 bpm, clima de tarde con ventana abierta.",
+    "portada": {
+      "texto": "Un gancho para tu campera"
+    },
+    "caption": "Ordenar el placard también es preparar algo.\nNo para llenarlo rápido.\n¿Para quién estás haciendo lugar sin saberlo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#otoño",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-19_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Bajar el abrigo del placard",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No fue solo el clima",
+    "concepto": "Afiches negros que siguen el cambio de ropa de la estación hasta el giro: lo que cambió no fue solo el clima.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Manga corta.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "Manga larga.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "afiche",
+        "texto_pantalla": "Frazada.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "Lo que cambió no fue solo el clima.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "También cambié yo.",
+        "vo": "",
+        "destacado": "cambié yo"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo grave y un sintetizador con pulso seco, 84 bpm, con silencios entre golpes; el último empalma con el primero para el loop.",
+    "portada": {
+      "texto": "No fue solo el clima"
+    },
+    "caption": "Manga corta, manga larga, frazada.\nLa ropa cambia porque cambia el tiempo.\nMandáselo a quien también cambió este marzo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#otoño",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-20_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Equinoccio: el día y la noche, empatados",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 04",
+    "titulo": "Lo que permanece",
+    "concepto": "En el andén, el primer día del otoño: la foto en blanco y negro sostiene el poema completo, dicho verso por verso, como algo que se queda mientras la gente pasa.",
+    "duracion_s": 32,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo que permanece",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
+        "vo": "Hay historias que terminan sin que desaparezca todo lo que dejaron.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "foto",
+        "texto_pantalla": "Una canción, una manera de mirar la lluvia,",
+        "vo": "Una canción, una manera de mirar la lluvia,",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "foto",
+        "texto_pantalla": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "vo": "una calle que todavía recuerda lo que nosotros ya no hablamos.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "22–29 s",
+        "motion": "palabra",
+        "texto_pantalla": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+        "vo": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso."
+      },
+      {
+        "tiempo": "29–32 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de sala y cuerdas muy suaves en menor que se abren a mayor en el último verso, 64 bpm, con el rumor lejano de un andén.",
+    "portada": {
+      "texto": "Lo que permanece"
+    },
+    "titulo_poema": "Lo que permanece",
+    "voz_en_off": "Hay historias que terminan sin que desaparezca todo lo que dejaron.\n\nUna canción, una manera de mirar la lluvia, una calle que todavía recuerda lo que nosotros ya no hablamos.\n\nNo todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+    "caption": "El primer día de otoño, en el andén, pensé en lo que se queda cuando algo termina.\nUna calle, una manera de mirar la lluvia.\nMandáselo a quien todavía camina por esa calle.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#equinoccio",
+      "#otoño",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-20_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-08",
+    "eje": "Equinoccio: el día y la noche, empatados",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Yo planto igual",
+    "concepto": "La nota del celular del primer día de otoño: cada renglón borra algo que ya no hace falta, y queda una decisión de plantar.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Equinoccio. Doce horas de luz. Doce de pensar en vos.",
+        "vo": "",
+        "borrado": "Doce de pensar en vos."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "notas",
+        "texto_pantalla": "Mañana gana la noche. Avisarte que traigas campera.",
+        "vo": "",
+        "borrado": "Avisarte que traigas campera."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "notas",
+        "texto_pantalla": "Plantar los bulbos en la maceta del balcón. Esperar a septiembre.",
+        "vo": "",
+        "borrado": "Esperar a septiembre."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Que gane la noche. Yo planto igual.",
+        "vo": "",
+        "destacado": "Yo planto igual."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Marimba suave y un pad de cuerdas en mayor, 70 bpm, muy bajo, clima de balcón al atardecer.",
+    "portada": {
+      "texto": "Yo planto igual"
+    },
+    "caption": "El equinoccio también es una lista de pendientes.\nAlgunos se borran solos.\n¿Qué vas a plantar aunque gane la noche?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#equinoccio",
+      "#otoño",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-20_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Equinoccio: el día y la noche, empatados",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Doce horas",
+    "concepto": "Afiches negros que cuentan las horas del equinoccio y terminan en un alivio: hoy no hace falta elegir.",
+    "duracion_s": 19,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Doce horas de luz.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "Doce horas de noche.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "Lo que se va y lo que viene, a la misma altura.",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hoy no tengo que elegir.",
+        "vo": "",
+        "destacado": "no tengo que elegir"
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso de bombo grave y un piano que alterna dos notas, una aguda y una grave, 80 bpm; el final empalma con el inicio para el loop.",
+    "portada": {
+      "texto": "Doce y doce"
+    },
+    "caption": "Hoy la luz y la noche miden lo mismo.\nNo hay que elegir.\nMandáselo a quien hoy no sabe para qué lado ir.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#equinoccio",
+      "#otoño",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-21_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Domingo de Ramos: la rama que se guarda detrás del cuadro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo verde, a la pared",
+    "concepto": "Cuatro párrafos sobre traer un ramito nuevo y devolver el viejo a la tierra se tapan de negro hasta que queda un poema de recambio.",
+    "duracion_s": 28,
+    "voz_en_off": "Una rama verde en la mano. Y la vieja volvió a la tierra. Lo seco se va a la tierra. Lo verde, a la pared.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "borrado",
+        "texto_pantalla": "una rama verde",
+        "vo": "Una rama verde",
+        "fuente_borrado": "A la salida de la misa una señora ofrece una rama verde de olivo a quien pase, y no le importa si después la guardás o la olvidás en el colectivo."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "borrado",
+        "texto_pantalla": "en la mano",
+        "vo": "en la mano.",
+        "fuente_borrado": "Volví a casa con la rama en la mano, cuidando que no se doblara, como si llevara algo recién nacido."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "borrado",
+        "texto_pantalla": "y la vieja",
+        "vo": "Y la vieja",
+        "fuente_borrado": "Arriba de la cama estaba la de antes, y la vieja ya era casi polvo, del color del papel de diario."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "borrado",
+        "texto_pantalla": "volvió a la tierra",
+        "vo": "volvió a la tierra.",
+        "fuente_borrado": "La saqué y volvió a la tierra de la maceta grande, sin ceremonia, mientras afuera ladraba un perro."
+      },
+      {
+        "tiempo": "20–25 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo seco se va a la tierra. Lo verde, a la pared.",
+        "vo": "Lo seco se va a la tierra. Lo verde, a la pared.",
+        "destacado": "Lo verde, a la pared."
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Órgano de tubos muy lejano con notas largas y una guitarra criolla en mayor, 62 bpm, clima de domingo al mediodía.",
+    "portada": {
+      "texto": "Rama nueva, rama vieja"
+    },
+    "caption": "Una rama entra a la casa y otra vuelve a la tierra.\nEl mismo domingo, en el mismo gesto.\n¿Qué cambiaste vos de lugar hoy?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#domingoderamos",
+      "#memoria",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-21_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "Domingo de Ramos: la rama que se guarda detrás del cuadro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Aunque no sea para uno",
+    "concepto": "Foto en blanco y negro de las botas al borde del cordón: un domingo de otoño, entre hojas de plátano, alguien levanta un ramito que no es suyo.",
+    "duracion_s": 23,
+    "voz_en_off": "Domingo a la tarde. Las botas al borde del cordón. En la vereda, hojas de plátano y un ramito que a alguien se le cayó. Lo levanto. No sé de quién es. Lo llevo igual. Hay cosas que se cuidan aunque no sean para uno.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Domingo a la tarde. Las botas al borde del cordón.",
+        "vo": "Domingo a la tarde. Las botas al borde del cordón.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "En la vereda, hojas de plátano y un ramito que a alguien se le cayó.",
+        "vo": "En la vereda, hojas de plátano y un ramito que a alguien se le cayó.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo levanto. No sé de quién es. Lo llevo igual.",
+        "vo": "Lo levanto. No sé de quién es. Lo llevo igual.",
+        "foto": "ha_espera_bn"
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay cosas que se cuidan aunque no sean para uno.",
+        "vo": "Hay cosas que se cuidan aunque no sean para uno.",
+        "destacado": "aunque no sean para uno"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Contrabajo con arco y un piano en registro grave, 58 bpm, muy bajo, con el sonido de hojas secas bajo los pasos.",
+    "portada": {
+      "texto": "Un ramito en la vereda"
+    },
+    "caption": "En la vereda había un ramito que alguien perdió.\nLo levanté sin saber de quién era.\n¿Qué cuidaste vos que no era tuyo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#domingoderamos",
+      "#memoria",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-21_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Domingo de Ramos: la rama que se guarda detrás del cuadro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A la rama del año pasado",
+    "concepto": "Carta que se escribe renglón a renglón a la rama seca del año pasado, en el momento de devolverla a la tierra.",
+    "duracion_s": 28,
+    "voz_en_off": "A la rama del año pasado: te pusimos verde detrás del cuadro y te dejamos secar sin mirarte. Hoy te bajé. Te desarmaste en mi mano como papel de seda. No te tiré. Te llevé al cantero, donde va todo lo que después da otra cosa. Gracias por durar un año entero sin pedir nada.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "carta",
+        "texto_pantalla": "A la rama del año pasado:",
+        "vo": "A la rama del año pasado:"
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "carta",
+        "texto_pantalla": "te pusimos verde detrás del cuadro y te dejamos secar sin mirarte.",
+        "vo": "te pusimos verde detrás del cuadro y te dejamos secar sin mirarte."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "carta",
+        "texto_pantalla": "Hoy te bajé. Te desarmaste en mi mano como papel de seda.",
+        "vo": "Hoy te bajé. Te desarmaste en mi mano como papel de seda."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "carta",
+        "texto_pantalla": "No te tiré. Te llevé al cantero, donde va todo lo que después da otra cosa.",
+        "vo": "No te tiré. Te llevé al cantero, donde va todo lo que después da otra cosa."
+      },
+      {
+        "tiempo": "20–25 s",
+        "motion": "pincel",
+        "texto_pantalla": "Gracias por durar un año entero sin pedir nada.",
+        "vo": "Gracias por durar un año entero sin pedir nada.",
+        "destacado": "sin pedir nada"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Arpa con arpegios lentos y un cello que sostiene la tónica, 60 bpm, clima de patio al atardecer.",
+    "portada": {
+      "texto": "A la rama del año pasado"
+    },
+    "caption": "Le escribí a la rama vieja antes de llevarla al cantero.\nDuró un año entero sin pedir nada.\nMandáselo a quien también guarda algo detrás de un cuadro.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#domingoderamos",
+      "#memoria",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-22_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que nace en el hueco que quedó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lunes de marzo",
+    "titulo_poema": "Lunes de marzo",
+    "concepto": "Página blanca donde el poema aparece palabra por palabra, con la lentitud de un desayuno de lunes en una cocina donde cambió la luz.",
+    "duracion_s": 25,
+    "voz_en_off": "Donde estaba tu silla en la cocina ahora entra el sol de la mañana. No lo planeé. Moví la mesa para barrer y quedó así. Desayuno con la cara al sol, como las plantas que se tuercen hacia la ventana. Tu silla no está. La luz se sentó ahí.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Donde estaba tu silla en la cocina ahora entra el sol de la mañana.",
+        "vo": "Donde estaba tu silla en la cocina ahora entra el sol de la mañana."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "No lo planeé. Moví la mesa para barrer y quedó así.",
+        "vo": "No lo planeé. Moví la mesa para barrer y quedó así."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Desayuno con la cara al sol, como las plantas que se tuercen hacia la ventana.",
+        "vo": "Desayuno con la cara al sol, como las plantas que se tuercen hacia la ventana."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Tu silla no está. La luz se sentó ahí.",
+        "vo": "Tu silla no está. La luz se sentó ahí.",
+        "destacado": "La luz se sentó ahí."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Glockenspiel y piano en mayor, 70 bpm, muy bajo, con pájaros lejanos de mañana fresca.",
+    "portada": {
+      "texto": "La luz se sentó ahí"
+    },
+    "caption": "Moví la mesa para barrer y el sol de la mañana cayó justo ahí.\nNo lo planeé.\n¿Qué entró en tu casa por un lugar que quedó libre?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesiaargentina",
+      "#poesia",
+      "#transformarse",
+      "#otoño",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-22_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "Lo que nace en el hueco que quedó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que había abajo",
+    "concepto": "Foto en blanco y negro apoyado en la columna de piedra, pensativo: le arrancaron un afiche de años y quedó a la vista lo que había abajo.",
+    "duracion_s": 23,
+    "voz_en_off": "Esta columna tenía un afiche viejo pegado desde hace años. Lo arrancaron el viernes. Abajo apareció la piedra, más clara. Me apoyo en lo que quedó al descubierto. Lo que se cae a veces deja ver lo que había abajo.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Esta columna tenía un afiche viejo pegado desde hace años.",
+        "vo": "Esta columna tenía un afiche viejo pegado desde hace años.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo arrancaron el viernes. Abajo apareció la piedra, más clara.",
+        "vo": "Lo arrancaron el viernes. Abajo apareció la piedra, más clara.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyo en lo que quedó al descubierto.",
+        "vo": "Me apoyo en lo que quedó al descubierto.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que se cae a veces deja ver lo que había abajo.",
+        "vo": "Lo que se cae a veces deja ver lo que había abajo.",
+        "destacado": "lo que había abajo"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con reverb corta y un bajo que respira, 66 bpm, clima de calle tranquila de lunes.",
+    "portada": {
+      "texto": "Lo que había abajo"
+    },
+    "caption": "Arrancaron el afiche viejo de la columna y apareció la piedra.\nA veces lo que se cae deja ver.\nMandáselo a quien se está despegando de algo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#poesia",
+      "#transformarse",
+      "#otoño",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-22_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-22",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Lo que nace en el hueco que quedó",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Algo asomó",
+    "concepto": "Afiches negros que cuentan en cuatro golpes lo que pasa en un hueco hasta que algo asoma; el final empalma con el principio para el loop.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "Se fue.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "Quedó un hueco.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "afiche",
+        "texto_pantalla": "El hueco tomó sol.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "Algo asomó.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "No sé qué es. Lo dejo crecer.",
+        "vo": "",
+        "destacado": "Lo dejo crecer."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso de piano en una sola nota y un bombo suave, 76 bpm, que se abre a un acorde mayor en el último afiche.",
+    "portada": {
+      "texto": "Algo asomó"
+    },
+    "caption": "Se fue, quedó un hueco, el hueco tomó sol.\nY algo asomó, sin pedir permiso.\nMandáselo a quien tiene algo asomando.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#transformarse",
+      "#otoño",
+      "#reels"
+    ]
+  }
+]
