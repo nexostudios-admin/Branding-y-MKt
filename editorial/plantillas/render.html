@@ -112,7 +112,7 @@ body{background:#777;font-family:Inter,sans-serif}
   radial-gradient(70% 50% at 30% 30%,rgba(255,255,255,.16),transparent 70%),
   radial-gradient(40% 30% at 78% 70%,rgba(246,209,26,.12),transparent 70%),
   linear-gradient(170deg,#262626,#0b0b0b 60%,#000)}
-.ha03 .foto{filter:grayscale(1) contrast(1.05) brightness(.75)}
+.ha03 .foto,.ha03 .foto-bn{filter:grayscale(1) contrast(1.05) brightness(.75)}
 .ha03 .t{font:italic 400 66px/1.22 "EB Garamond"}
 .ha03 .dest{color:var(--ha-negro);font-style:normal}
 .ha03 .marco{justify-content:flex-end}
@@ -136,6 +136,98 @@ body{background:#777;font-family:Inter,sans-serif}
 .ha06 .t p+p{margin-top:.7em}
 .ha06 .fit{padding-top:50px}
 .ha06 .linea{height:2px;background:currentColor;opacity:.15;margin:40px 0 0}
+
+/* ---------- fotos encuadradas ---------- */
+.fotocapa{position:absolute;inset:0;background-repeat:no-repeat}
+.velo-sup{position:absolute;left:0;right:0;top:0}
+/* FB-07 Revista */
+.fb07{background:var(--fb-blanco);color:var(--fb-negro)}
+.fb07 .volanta{display:flex;justify-content:space-between;border-top:10px solid var(--fb-negro);padding-top:18px;margin-bottom:60px;font:600 24px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase}
+.fb07 .volanta b{color:var(--fb-azul)}
+.fb07 .t,.fb07 .slide-titular{font:400 132px/.92 Anton;text-transform:uppercase;letter-spacing:-.005em}
+.fb07 .t .dest,.fb07 .slide-titular .dest{background:none;color:var(--fb-negro);box-shadow:inset 0 -.32em 0 var(--fb-amarillo);padding:0;margin:0}
+.fb07 .bajada,.fb07 .slide-texto{font:italic 400 46px/1.3 "EB Garamond";margin-top:46px;padding-top:30px;border-top:2px solid var(--fb-negro);max-width:860px}
+.fb07 .folio{position:absolute;right:0;bottom:120px;font:400 200px/1 Anton;color:transparent;-webkit-text-stroke:2px var(--fb-negro);opacity:.18}
+.fb07 .slide-titular{font-size:110px}
+/* FB-08 Proceso visible */
+.fb08{background:#f3f1ea;color:#161616}
+.fb08 .renglones{position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 79px,rgba(30,59,255,.10) 79px 81px);mask:linear-gradient(transparent 200px,#000 260px)}
+.fb08 .t,.fb08 .slide-texto{font:500 60px/1.6 "IBM Plex Mono";letter-spacing:-.02em}
+.fb08 .slide-titular{font:700 40px/1.1 "IBM Plex Mono";letter-spacing:.02em;text-transform:uppercase;margin-bottom:40px}
+.fb08 .tach{position:relative;white-space:nowrap}
+.fb08 .tach::after{content:"";position:absolute;left:-.1em;right:-.1em;top:48%;height:.16em;background:#161616;transform:rotate(-2deg);border-radius:4px}
+.fb08 .tach .corr{position:absolute;left:50%;bottom:.78em;transform:translateX(-50%) rotate(-4deg);font:700 1.15em/1 Caveat;color:var(--fb-azul);white-space:nowrap;z-index:2;background:linear-gradient(transparent 55%,rgba(255,210,31,.85) 55% 92%,transparent 92%);padding:0 .12em}
+.fb08 .dest{background:none;padding:0;margin:0;box-shadow:inset 0 -.38em 0 var(--fb-amarillo)}
+.fb08 .nota{position:absolute;right:-30px;top:70px;font:700 44px/1 Caveat;color:var(--fb-azul);transform:rotate(6deg)}
+/* FB-09 Collage */
+.fb09{background:#ece9e1;color:var(--fb-negro)}
+.fb09 .bloque{position:absolute;right:70px;top:250px;width:560px;height:820px;background:var(--fb-azul);transform:rotate(-3deg)}
+.fb09 .recorte{position:absolute;right:40px;bottom:0;height:88%;filter:grayscale(1) contrast(1.1) drop-shadow(0 0 0 #fff) drop-shadow(8px 0 0 #fff) drop-shadow(-8px 0 0 #fff) drop-shadow(0 -8px 0 #fff) drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.reel .recorte{height:72%}
+.fb09 .tira{background:#fff;padding:26px 34px 30px;transform:rotate(-1.6deg);box-shadow:0 10px 24px rgba(0,0,0,.18);position:relative;max-width:640px;align-self:flex-start}
+.fb09 .tira::before,.fb09 .tira::after{content:"";position:absolute;width:130px;height:44px;background:rgba(255,210,31,.78);top:-22px}
+.fb09 .tira::before{left:-30px;transform:rotate(-24deg)}.fb09 .tira::after{right:-26px;transform:rotate(18deg)}
+.fb09 .t,.fb09 .slide-titular{font:400 96px/.98 Anton;text-transform:uppercase}
+.fb09 .slide-texto{font:500 44px/1.3 Inter;margin-top:24px}
+.fb09 .dest{background:none;color:var(--fb-negro);box-shadow:inset 0 -.3em 0 var(--fb-amarillo);padding:0;margin:0}
+.fb09 .marco{z-index:2}
+/* FB-10 Fotocopia */
+.fb10{background:#efede6;color:#111}
+.fb10 .fotocapa{filter:grayscale(1) contrast(2.1) brightness(1.08)}
+.fb10 .trama{position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.22) 1.2px,transparent 1.6px) 0 0/7px 7px;mix-blend-mode:multiply}
+.fb10 .velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(239,237,230,0) 40%,rgba(239,237,230,.96) 74%)}
+.fb10 .t,.fb10 .slide-texto{font:500 50px/1.34 "IBM Plex Mono";letter-spacing:-.02em}
+.fb10 .t span.l,.fb10 .slide-texto span.l{background:#fff;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.06em .2em;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.fb10 .slide-titular{font:400 90px/1 Anton;text-transform:uppercase}
+.fb10 .sello{position:absolute;right:20px;top:120px;border:5px solid var(--fb-amarillo);color:var(--fb-amarillo);background:rgba(17,17,17,.82);font:700 30px/1 "IBM Plex Mono";letter-spacing:.14em;padding:14px 20px;transform:rotate(7deg);text-transform:uppercase}
+.fb10 .dest{background:none;padding:0 .1em;margin:0;color:#111;box-shadow:inset 0 -.5em 0 var(--fb-amarillo)}
+.fb10 .meta{background:#111;color:#efede6;padding:10px 14px;align-self:flex-start;gap:30px}
+/* HA-07 Ticket */
+.ha07{background:var(--ha-negro);color:var(--ha-blanco)}
+.ha07 .ticket{background:#fbfaf6;color:#141414;width:680px;align-self:center;padding:54px 50px 46px;font:500 30px/1.5 "IBM Plex Mono";transform:rotate(-1.2deg);box-shadow:0 30px 60px rgba(0,0,0,.5);position:relative;
+  -webkit-mask:linear-gradient(#000 0 0) 0 16px/100% calc(100% - 32px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 90deg,#0000 91deg) bottom/24px 17px repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 90deg,#0000 91deg) top/24px 17px repeat-x}
+.ha07 .ticket h6{font:700 32px/1.2 "IBM Plex Mono";text-align:center;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.ha07 .ticket .sub{text-align:center;font-size:22px;opacity:.65;margin-bottom:28px}
+.ha07 .ticket .ln{display:flex;gap:12px}
+.ha07 .ticket .ln span:first-child{flex:1;overflow:hidden;white-space:nowrap}
+.ha07 .ticket .ln span:first-child::after{content:" ....................................................";opacity:.45}
+.ha07 .ticket .tot{display:flex;justify-content:space-between;border-top:3px dashed #141414;margin-top:20px;padding-top:18px;font-weight:700;font-size:36px}
+.ha07 .ticket .tot b{background:var(--ha-amarillo);padding:0 .2em}
+.ha07 .ticket .pie{text-align:center;font-size:22px;margin-top:26px;opacity:.7}
+.ha07 .remate,.ha07 .slide-texto{font:italic 400 52px/1.28 "EB Garamond";text-align:center;margin-top:58px}
+.ha07 .slide-titular{text-align:center}
+/* HA-08 Notas del celular */
+.ha08{background:#0d0d0d;color:#f2f2f2}
+.ha08 .marco{inset:84px 70px 96px}
+.ha08 .barra-nota{display:flex;justify-content:space-between;align-items:center;font:500 34px/1 Inter;color:var(--ha-amarillo);margin:40px 0 50px}
+.ha08 .fecha-nota{font:400 24px/1 Inter;color:#8a8a8a;text-align:center;margin-bottom:34px}
+.ha08 .titnota,.ha08 .slide-titular{font:700 58px/1.12 Inter;letter-spacing:-.02em;text-transform:none;margin-bottom:26px}
+.ha08 .t,.ha08 .slide-texto{font:400 46px/1.42 Inter;letter-spacing:-.01em;white-space:pre-line}
+.ha08 .tach{text-decoration:line-through;text-decoration-thickness:4px;color:#8a8a8a}
+.ha08 .cursor{display:inline-block;width:5px;height:1.05em;background:var(--ha-amarillo);vertical-align:-.15em;margin-left:4px}
+.ha08 .dest{background:none;color:#0d0d0d;padding:0 .08em;margin:0;background-color:var(--ha-amarillo)}
+.ha08 .fit{justify-content:flex-start}
+/* HA-09 Poema borrado */
+.ha09{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha09 .marco{inset:96px 100px 90px}
+.ha09 .pagina{font:400 44px/1.62 "EB Garamond";text-align:justify;hyphens:auto}
+.ha09 .pagina .x{background:#111;color:transparent;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 .04em}
+.ha09 .pagina .v{font-weight:400;padding:0 .08em}
+.ha09 .pagina .v.d{background:var(--ha-amarillo)}
+.ha09 .num{font:700 24px/1 "Barlow Condensed";letter-spacing:.24em;text-transform:uppercase;margin:34px 0 36px;opacity:.7}
+.ha09 .slide-titular{font:700 30px/1.1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase}
+/* HA-10 Definición */
+.ha10{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha10 .marco{inset:96px 110px 90px}
+.ha10 .cabeza{display:flex;justify-content:space-between;border-bottom:2px solid currentColor;padding-bottom:14px;margin:36px 0 70px;font:italic 400 26px/1 "EB Garamond";opacity:.7}
+.ha10 .termino{font:700 112px/1 "EB Garamond";letter-spacing:-.01em}
+.ha10 .termino span{background:linear-gradient(transparent 58%,var(--ha-amarillo) 58% 90%,transparent 90%);padding:0 .06em}
+.ha10 .cat{font:italic 400 40px/1 "EB Garamond";margin:22px 0 40px;opacity:.7}
+.ha10 .acep{font:400 44px/1.38 "EB Garamond";margin-bottom:22px}
+.ha10 .acep b{font:700 30px/1 "Barlow Condensed";margin-right:16px;vertical-align:.12em}
+.ha10 .ejemplo{font:italic 400 38px/1.4 "EB Garamond";margin-top:28px;padding-left:28px;border-left:4px solid var(--ha-amarillo)}
+.ha10 .t,.ha10 .slide-texto{font:400 54px/1.36 "EB Garamond";white-space:pre-line}
+.ha10 .slide-titular{font:700 76px/1.05 "EB Garamond";text-transform:none}
 
 /* carrusel */
 .ctr{font:600 22px/1 "Barlow Condensed";letter-spacing:.18em}
@@ -176,7 +268,9 @@ body{background:#777;font-family:Inter,sans-serif}
 <body>
 <div id="stage"></div>
 <script src="ilustraciones.js"></script>
+<script src="../assets/fotos/catalogo.js"></script>
 <script src="fotos.js"></script>
+<script src="encuadre.js"></script>
 <script>
 const FIRMA_FB = 'Fabricio Benjamín Ortega';
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -192,6 +286,20 @@ const parrafos = h => h.split(/\n\s*\n/).map(p => `<p>${p}</p>`).join('');
 const fechaLarga = f => { const [y,m,d] = f.split('-').map(Number);
   return `${d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m-1]} de ${y}`; };
 
+const fechaCorta = f => { const [y,m,d] = f.split('-'); return `${d}.${m}.${y.slice(2)}`; };
+const norm = w => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+// poema borrado: deja visibles, en orden, las palabras del poema dentro de la prosa; el resto va tapado
+function borrar(fuente, poema, dest){
+  const quedan = (poema.match(/[\wáéíóúüñÁÉÍÓÚÜÑ]+/g)||[]).map(norm);
+  const dd = dest ? (dest.match(/[\wáéíóúüñÁÉÍÓÚÜÑ]+/g)||[]).map(norm) : [];
+  let k = 0;
+  return fuente.split(/(\s+)/).map(tok => {
+    if (/^\s+$/.test(tok)) return tok;
+    const w = (tok.match(/[\wáéíóúüñÁÉÍÓÚÜÑ]+/)||[''])[0];
+    if (k < quedan.length && norm(w) === quedan[k]) { k++; return `<span class="v${dd.includes(norm(w))?' d':''}">${esc(tok.replace(/[.,;:¿?¡!«»"]/g,''))}</span>`; }
+    return `<span class="x">${esc(tok)}</span>`;
+  }).join('');
+}
 function firmaFB(extra=''){ return `<div class="firma"><div><b>${FIRMA_FB}</b><br><span style="opacity:.7">@fabbenok</span></div>${extra}</div>`; }
 function firmaHA(extra=''){ return `<div class="firma"><div><span class="autor">Benjamín Ortega</span><br><span class="user">@huelga.afectiva · @fabbenok</span></div>${extra}</div>`; }
 function metaFB(izq, der){ return `<div class="meta"><span class="marca">FAB<i>BEN</i>OK</span><span>${der||''}</span></div>`; }
@@ -205,10 +313,16 @@ function ilu(item, slide){
 function fotoDe(item, slide){
   const lib = window.FOTOS || {};
   const key = slide ? `${item.id}#${slide.n}` : item.id;
-  const f = lib[key] || (item.formato==='carrusel' ? null : lib[item.id]) || null;
-  return f && typeof f === 'string' ? { src:f, pos:'50% 50%' } : f;
+  let f = lib[key] || (item.formato==='carrusel' ? null : lib[item.id]) || null;
+  if (!f) { // semanas nuevas: la foto viene en la pieza (posts y reels) o en la diapositiva 1 del carrusel
+    const k = slide ? (slide.foto || (slide.n===1 ? item.foto : null)) : item.foto;
+    if (k) f = { foto:k };
+  }
+  if (!f) return null;
+  if (typeof f === 'string') f = { src:f };
+  if (f.foto && window.CATALOGO && window.CATALOGO[f.foto]) return Object.assign({ clave:f.foto }, window.CATALOGO[f.foto], { src:'../assets/fotos/' + window.CATALOGO[f.foto].src });
+  return f;
 }
-
 /* ---------- cuerpo según plano ---------- */
 function cuerpo(item, o){
   // o: {titular, texto, dest, rol, ctr, n, total}
@@ -230,17 +344,64 @@ function cuerpo(item, o){
     case 'HA-03': return `<div class="fit" style="justify-content:flex-end;padding-bottom:30px">${tit}${txt}${extra}</div>`;
     case 'HA-04': return `<div class="fit">${o.esSlide&&o.rol!=='portada'?'':'<div class="comilla">“</div>'}${tit}${txt}${extra}</div>`;
     case 'HA-05': return `<div class="ilu">${ilu(item, o.slide)}</div><div class="fit" style="flex:1;text-align:center">${tit}${txt}${extra}</div>`;
+    case 'FB-07': { const d = o.datos||{};
+      const vol = `<div class="volanta"><span><b>${esc(d.volanta || item.eje)}</b></span><span>${o.ctr ? '' : fechaCorta(item.fecha)}</span></div>`;
+      const baj = d.bajada && !o.esSlide ? `<div class="bajada">${esc(d.bajada)}</div>` : '';
+      return `${(!o.esSlide||o.n===1)?vol:''}<div class="fit" style="justify-content:${o.esSlide?'center':'flex-start'}">${tit}${txt}${baj}${extra}</div><div class="folio">${o.n?String(o.n).padStart(2,'0'):item.numero}</div>`; }
+    case 'FB-08': { const d = o.datos||{};
+      const proc = h => d.tachado ? h.replace(esc(d.tachado), `<span class="tach">${esc(d.tachado)}<span class="corr">${esc(d.correccion||'')}</span></span>`) : h;
+      const tt = o.titular ? `<div class="slide-titular">${esc(o.titular)}</div>` : '';
+      const cuerpoTxt = o.texto ? `<div class="${txtCls}">${proc(marcar(o.texto, o.dest))}</div>` : '';
+      return `<div class="fit">${tt}${cuerpoTxt}${extra}</div>${d.tachado?'<div class="nota">ojo ✓</div>':''}`; }
+    case 'FB-09': { const tt = o.titular ? `<div class="slide-titular">${marcar(o.titular,o.dest)}</div>` : '';
+      const tx = o.texto ? (o.titular ? `<div class="slide-texto">${esc(o.texto)}</div>` : `<div class="t">${marcar(o.texto,o.dest)}</div>`) : '';
+      return `<div class="fit" style="justify-content:flex-end;padding-bottom:60px"><div class="tira">${tt}${tx}</div>${extra}</div>`; }
+    case 'FB-10': { const lineas = h => h.split(/(?<=[.,;:?!])\s+/).map(x => `<span class="l">${x}</span>`).join(' ');
+      const tt = o.titular ? `<div class="slide-titular">${marcar(o.titular,o.dest)}</div>` : '';
+      const tx = o.texto ? `<div class="${o.titular?'slide-texto':'t'}">${lineas(marcar(o.texto, o.titular?null:o.dest))}</div>` : '';
+      return `<div class="sello">Copia Nº ${String(item.numero*7+ (o.n||0)).padStart(2,'0')}</div><div class="fit" style="justify-content:flex-end;padding-bottom:20px">${tt}${tx}${extra}</div>`; }
+    case 'HA-07': { const d = o.datos||{}, tk = d.ticket;
+      const tkt = tk ? `<div class="ticket"><h6>${esc(tk.comercio||'Huelga Afectiva')}</h6><div class="sub">${fechaCorta(item.fecha)} · caja 1</div>${(tk.lineas||[]).map(l=>`<div class="ln"><span>${esc(l[0])}</span><span>${esc(l[1])}</span></div>`).join('')}${tk.total?`<div class="tot"><span>${esc(tk.total[0])}</span><b>${esc(tk.total[1])}</b></div>`:''}${tk.pie?`<div class="pie">${esc(tk.pie)}</div>`:''}</div>` : '';
+      const tt = o.titular ? `<div class="slide-titular">${marcar(o.titular,o.dest)}</div>` : '';
+      const rem = o.texto ? `<div class="${tk?'remate':(o.esSlide?'slide-texto':'remate')}">${marcar(o.texto, o.titular?null:o.dest)}</div>` : '';
+      return `<div class="fit">${tkt?'':tt}${tkt}${rem}${extra}</div>`; }
+    case 'HA-08': { const d = o.datos||{};
+      const proc = h => d.tachado ? h.replace(esc(d.tachado), `<span class="tach">${esc(d.tachado)}</span>`) : h;
+      const tn = o.titular || d.titulo_nota || '';
+      return `<div class="barra-nota"><span>‹ Notas</span><span>⋯</span></div><div class="fecha-nota">${fechaLarga(item.fecha)}, ${item.hora}</div><div class="fit">${tn?`<div class="titnota">${esc(tn)}</div>`:''}${o.texto?`<div class="${txtCls}">${proc(marcar(o.texto,o.dest))}<span class="cursor"></span></div>`:''}${extra}</div>`; }
+    case 'HA-09': { const d = o.datos||{};
+      if (!d.fuente_borrado) return `<div class="fit">${tit}${txt}${extra}</div>`;
+      const pag = borrar(d.fuente_borrado, o.texto || '', o.dest);
+      return `${o.titular?`<div class="num">${esc(o.titular)}</div>`:''}<div class="fit"><div class="pagina">${pag}</div>${extra}</div>`; }
+    case 'HA-10': { const d = o.datos||{};
+      if (!d.termino) return `<div class="fit">${tit}${txt}${extra}</div>`;
+      const ac = (d.acepciones||[]).map((a,k)=>`<div class="acep"><b>${k+1}.</b>${esc(a)}</div>`).join('');
+      return `<div class="cabeza"><span>${esc(d.termino.slice(0,4).toLowerCase())}—</span><span>Diccionario de Huelga Afectiva</span></div><div class="fit" style="justify-content:flex-start"><div class="termino"><span>${esc(d.termino)}</span></div><div class="cat">${esc(d.categoria||'')}</div>${ac}${d.ejemplo?`<div class="ejemplo">${esc(d.ejemplo)}</div>`:''}${extra}</div>`; }
     case 'HA-06': return `${(!o.esSlide||o.n===1||o.rol==='portada')?`<div class="fecha">San Martín, ${fechaLarga(item.fecha)}</div>`:''}<div class="fit" style="justify-content:flex-start">${tit}${txt}${extra}</div><div class="linea"></div>`;
   }
   return `<div class="fit">${tit}${txt}</div>`;
 }
+const DIM = item => item.formato==='reel' ? [1080,1920] : [1080,1350];
+// cara en (cx, cy) del lienzo; baja = cuánto puede bajar la foto (se funde con el fondo arriba)
+const DESTINO = { 'FB-02':[.5,.30,.20], 'FB-06':[.5,.27,.24], 'HA-03':[.5,.30,.22], 'FB-10':[.5,.30,.16] };
+function capaFoto(item, f, color, cls=''){
+  const [W,H] = DIM(item); let [cx,cy,baja] = DESTINO[item.plano] || [.5,.3,.2];
+  if (item.formato==='reel') { cy = .22; baja = .09; f = Object.assign({}, f, { zoom:(f.zoom||1)*1.12 }); }  // 9:16: cara arriba del titular, sin franja vacía
+  const e = window.encuadre(f, W, H, cx, cy, baja*H);
+  const velo = e.oy > 0 ? `<div class="velo-sup" style="height:${e.oy+160}px;background:linear-gradient(180deg,${color} ${Math.round(e.oy*0.6/(e.oy+160)*100)}%,transparent)"></div>` : '';
+  return `<div class="fotocapa ${cls}" style="${e.css}"></div>${velo}`;
+}
 function fondo(item, o){
   const p = item.plano, f = fotoDe(item, o.slide);
-  if (p==='FB-02') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.85)),url('${f.src}')" ></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`
+  if (p==='FB-02') return f ? `${capaFoto(item,f,'#05060c')}<div class="capa" style="background:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.85))"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`
                             : `<div class="atm"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`;
-  if (p==='FB-06') return f ? `<div class="capa foto fb06foto" style="background-image:url('${f.src}');background-position:${f.pos}"></div><div class="capa" style="background:linear-gradient(180deg,rgba(8,18,56,.15) 25%,rgba(8,18,56,.55) 55%,var(--fb-azul-noche) 92%)"></div>`
+  if (p==='FB-06') return f ? `${capaFoto(item,f,'#081238','fb06foto')}<div class="capa" style="background:linear-gradient(180deg,rgba(8,18,56,.15) 25%,rgba(8,18,56,.55) 55%,var(--fb-azul-noche) 92%)"></div>`
                              : `<div class="retrato"></div>`;
-  if (p==='HA-03') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.85)),url('${f.src}')"></div>` : `<div class="atm"></div>`;
+  if (p==='HA-03') return f ? `${capaFoto(item,f,'#070707','foto-bn')}<div class="capa" style="background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.85))"></div>` : `<div class="atm"></div>`;
+  if (p==='FB-08') return `<div class="renglones"></div>`;
+  if (p==='FB-09') { const k = f && f.clave ? f.clave : 'book_avenida';
+    return `<div class="bloque"></div><img class="recorte" src="../assets/fotos/recortes/${k}.png">`; }
+  if (p==='FB-10') return f ? `${capaFoto(item,f,'#efede6')}<div class="trama"></div><div class="velo"></div>` : `<div class="trama"></div>`;
   return '';
 }
 function clases(item, o){
@@ -248,7 +409,8 @@ function clases(item, o){
   const fb = item.plano.startsWith('FB');
   let c = `pieza ${fb?'fb':'ha'} ${p}`;
   if (['FB-02','HA-03','FB-06'].includes(item.plano)) c += ' grano';
-  if (['HA-02','HA-04','HA-05','HA-06'].includes(item.plano)) c += ' papel';
+  if (['HA-02','HA-04','HA-05','HA-06','HA-09','HA-10','FB-07','FB-08','FB-09','FB-10'].includes(item.plano)) c += ' papel';
+  if (item.plano==='FB-10') c += ' grano';
   if (o.variante) c += ' ' + o.variante;
   if (o.rol==='portada') c += ' portada';
   if (o.rol==='firma') c += ' firma-slide';
@@ -274,17 +436,20 @@ function pieza(item, o){
 
 /* ---------- vistas por formato ---------- */
 function vistasPost(item){
-  const o = { texto:item.texto, dest:item.destacado, archivo:item.id };
+  const o = { texto:item.texto, dest:item.destacado, archivo:item.id, datos:item };
+  if (item.plano==='HA-08') o.titular = item.titulo_nota;
+  if (item.plano==='HA-07') o.texto = item.texto;
   if (item.plano==='HA-02') { o.tituloPoema = item.titulo_poema; }
   if (item.plano==='FB-01' && item.numero===2) o.variante = 'claro';
   if (item.plano==='HA-04' && item.numero===2) o.variante = 'negro';
-  if (item.plano==='FB-02') o.rotulo = item.eje;
+  if (item.plano==='FB-02') o.rotulo = item.rotulo || item.eje;
+  if (item.plano==='FB-04' && item.sello) o.selloTxt = item.sello;
   return [o];
 }
 function vistasCarrusel(item){
   const S = item.slides || [], total = S.length;
   return S.map((s,i) => {
-    const o = { esSlide:true, slide:s, n:i+1, total, rol:s.rol, titular:s.titular, texto:s.texto, dest:s.destacado,
+    const o = { datos:Object.assign({}, i===0 ? item : {}, s), esSlide:true, slide:s, n:i+1, total, rol:s.rol, titular:s.titular, texto:s.texto, dest:s.destacado,
                 ctr:`${String(i+1).padStart(2,'0')} / ${String(total).padStart(2,'0')}`,
                 archivo:`${item.id}_${String(i+1).padStart(2,'0')}`, sinFirma: !(i===0 || i===total-1) };
     // alternancia para que no se repita la composición
@@ -298,7 +463,7 @@ function vistasCarrusel(item){
 }
 function vistasReel(item){
   const p = item.portada || {};
-  return [{ texto:null, titular:p.texto || item.titulo, dest:null, archivo:`${item.id}_PORTADA`, esSlide:true, rol:'portada',
+  return [{ datos:{}, texto:null, titular:p.texto || item.titulo, dest:null, archivo:`${item.id}_PORTADA`, esSlide:true, rol:'portada',
             extra:`<div class="play"></div>`, ctr:`Reel · ${item.duracion_s||''} s` }];
 }
 function vistas(item){
@@ -308,7 +473,7 @@ function vistas(item){
 /* achica la tipografía hasta que el contenido entra en su caja */
 function ajustar(el){
   const fit = el.querySelector('.fit'); if (!fit) return;
-  const nodos = [...fit.querySelectorAll('.t,.slide-titular,.slide-texto')];
+  const nodos = [...fit.querySelectorAll('.t,.slide-titular,.slide-texto,.bajada,.remate,.pagina,.acep,.termino,.ejemplo,.titnota,.ticket')];
   const marco = el.querySelector('.marco');
   const jc = fit.style.justifyContent; fit.style.justifyContent = 'flex-start';   // medir sin desborde hacia arriba
   const base = nodos.map(n => parseFloat(getComputedStyle(n).fontSize));

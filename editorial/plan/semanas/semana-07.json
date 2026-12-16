@@ -1,0 +1,1403 @@
+{
+ "semana": 7,
+ "dias": [
+  {
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "semana": 7,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  }
+ ],
+ "slots": [
+  {
+   "id": "FABBENOK_2027-01-26_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-07",
+   "aprobado": {
+    "texto": "No confundas humildad con esconder aquello que Dios puso en vos.",
+    "fuente": "Biblioteca FABBenok, frase 11",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "FABBENOK_2027-01-26_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-03"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-02",
+   "foto": "fabricio_palmera"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-02",
+   "foto": "book_anden_subte"
+  },
+  {
+   "id": "FABBENOK_2027-01-26_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_avenida_2"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-07",
+   "aprobado": {
+    "texto": "Hay personas que llegan en el momento equivocado de una historia.",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-05"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-26_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-03",
+   "foto": "fabricio_palmera"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-09",
+   "foto": "book_muro_torre"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_avenida"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-27_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_camara"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-03",
+   "foto": "book_reja"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-03",
+   "foto": "book_muro_torre"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-27_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-09"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-04"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-03"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-09",
+   "foto": "book_pared_calle"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-10",
+   "foto": "book_cuclillas"
+  },
+  {
+   "id": "FABBENOK_2027-01-28_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_estacion_anteojos"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-07"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-09",
+   "aprobado": {
+    "texto": "Me pasé demasiado tiempo intentando entender por qué alguien no podía elegirme.\n\nHasta que comprendí que también estaba dejando de elegirme yo.\n\nY no fue una derrota.\n\nFue el comienzo de una conversación pendiente con la persona que más había postergado:\n\nyo mismo.",
+    "titulo_poema": "Volver a mí",
+    "fuente": "Biblioteca Huelga Afectiva, poema 06",
+    "uso": "poema completo repartido en las diapositivas, sin cambiar ni una palabra; la portada puede llevar solo el título"
+   }
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-03",
+   "foto": "book_anden_subte"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-28_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-09"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-10",
+   "foto": "book_muro_torre",
+   "aprobado": {
+    "texto": "No confundas seguir a todos con encontrar tu camino.",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "FABBENOK_2027-01-29_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-06",
+   "foto": "book_parada_colectivo"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-04"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-02",
+   "foto": "book_pared_calle"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-02",
+   "foto": "book_pared_calle_2"
+  },
+  {
+   "id": "FABBENOK_2027-01-29_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "book_reja"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-05"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-29_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-02",
+   "foto": "book_silla_blanca"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-09",
+   "foto": "book_silla_blanca"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-03"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "fabricio_atardecer"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-02",
+   "foto": "fabricio_palmera",
+   "aprobado": {
+    "texto": "A veces el mayor acto de valentía es volver a empezar sin convertir el pasado en una condena.",
+    "fuente": "Biblioteca FABBenok, frase 12",
+    "uso": "frase central del reel (texto en pantalla), literal"
+   }
+  },
+  {
+   "id": "FABBENOK_2027-01-30_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-30_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-09",
+   "foto": "book_avenida"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-07"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-03",
+   "foto": "book_parada_colectivo",
+   "aprobado": {
+    "texto": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.\n\nTambién tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos.\n\nEl amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+    "titulo_poema": "No te debo una versión de mí",
+    "fuente": "Biblioteca Huelga Afectiva, poema 03",
+    "uso": "poema completo como voz_en_off y texto en pantalla por versos, literal"
+   }
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-30_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-06",
+   "foto": "book_anden_subte"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-01-31_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "book_avenida_2"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-01-31_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-03",
+   "foto": "ha_espera_bn"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-10",
+   "foto": "book_avenida"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-09",
+   "foto": "book_camara"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-03"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_camara"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-06",
+   "foto": "book_cuclillas"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-10",
+   "foto": "book_estacion_anteojos"
+  },
+  {
+   "id": "FABBENOK_2027-02-01_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "book_muro_torre"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-05"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-10"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-05"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-02-01_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-03",
+   "foto": "book_pared_calle_2"
+  }
+ ]
+}

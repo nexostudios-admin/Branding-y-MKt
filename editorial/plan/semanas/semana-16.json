@@ -1,0 +1,419 @@
+{
+ "semana": 16,
+ "dias": [
+  {
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "semana": 16,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Lo que construimos en estos meses",
+   "subtema_ha": "Volver a mí: cierre de temporada"
+  },
+  {
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "semana": 16,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Lo que construimos en estos meses",
+   "subtema_ha": "Volver a mí: cierre de temporada"
+  }
+ ],
+ "slots": [
+  {
+   "id": "FABBENOK_2027-03-30_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-08",
+   "aprobado": {
+    "texto": "No naciste para encajar en todos los lugares. También podés construir uno propio.",
+    "fuente": "Biblioteca FABBenok, frase 05",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "FABBENOK_2027-03-30_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-05"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-09",
+   "foto": "book_muro_torre"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-04"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "book_silla_blanca"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-09",
+   "foto": "book_pared_calle"
+  },
+  {
+   "id": "FABBENOK_2027-03-30_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "fabricio_atardecer"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-02",
+   "aprobado": {
+    "texto": "NO TODO AMOR NECESITA UN LUGAR DONDE QUEDARSE.",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-08"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-03",
+   "foto": "fabricio_palmera"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-09"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-05"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-03",
+   "foto": "book_reja"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-30_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-08"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_POST_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "FB-06",
+   "foto": "fabricio_palmera"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_POST_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "FB-04",
+   "aprobado": {
+    "texto": "NO TODO LO QUE PENSÁS ES LO QUE CREÉS.",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "uso": "texto de la pieza, literal"
+   }
+  },
+  {
+   "id": "FABBENOK_2027-03-31_POST_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "09:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "FB-02",
+   "foto": "book_anden_subte"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_CARRUSEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "FB-07"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_CARRUSEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "FB-03"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_CARRUSEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "14:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "FB-08"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_REEL_01",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "FB-01"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_REEL_02",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "FB-02",
+   "foto": "book_avenida_2"
+  },
+  {
+   "id": "FABBENOK_2027-03-31_REEL_03",
+   "marca": "FABBenok",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "21:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "FB-06",
+   "foto": "book_avenida"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_POST_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 1,
+   "plano": "HA-01"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_POST_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 2,
+   "plano": "HA-07"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_POST_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "10:00",
+   "formato": "post",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 1,
+   "plano": "HA-08",
+   "aprobado": {
+    "texto": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.\n\nTambién tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos.\n\nEl amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+    "titulo_poema": "No te debo una versión de mí",
+    "fuente": "Biblioteca Huelga Afectiva, poema 03",
+    "uso": "poema completo repartido en las diapositivas, sin cambiar ni una palabra; la portada puede llevar solo el título"
+   }
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 2,
+   "plano": "HA-04"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "16:00",
+   "formato": "carrusel",
+   "numero": 3,
+   "plano": "HA-02"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_REEL_01",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 1,
+   "plano": "HA-06"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_REEL_02",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 2,
+   "plano": "HA-03",
+   "foto": "book_muro_torre"
+  },
+  {
+   "id": "HUELGA_AFECTIVA_2027-03-31_REEL_03",
+   "marca": "Huelga Afectiva",
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "hora": "22:00",
+   "formato": "reel",
+   "numero": 3,
+   "plano": "HA-09"
+  }
+ ]
+}

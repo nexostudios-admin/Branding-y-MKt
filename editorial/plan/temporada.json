@@ -1,0 +1,1006 @@
+{
+ "inicio": "2026-12-22",
+ "fin": "2027-03-31",
+ "dias": [
+  {
+   "fecha": "2026-12-22",
+   "dia": "Mar",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-23",
+   "dia": "Mié",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-24",
+   "dia": "Jue",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": "Nochebuena",
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-25",
+   "dia": "Vie",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": "Navidad",
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-26",
+   "dia": "Sáb",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-27",
+   "dia": "Dom",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-28",
+   "dia": "Lun",
+   "semana": 2,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Lo que vale celebrar (Navidad sin postal)",
+   "subtema_ha": "Mesas largas y sillas vacías"
+  },
+  {
+   "fecha": "2026-12-29",
+   "dia": "Mar",
+   "semana": 3,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2026-12-30",
+   "dia": "Mié",
+   "semana": 3,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": null,
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2026-12-31",
+   "dia": "Jue",
+   "semana": 3,
+   "mes": "DICIEMBRE",
+   "tema_mes": "Volver a creer",
+   "especial": "Último día del año",
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2027-01-01",
+   "dia": "Vie",
+   "semana": 3,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": "Año nuevo",
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2027-01-02",
+   "dia": "Sáb",
+   "semana": 3,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2027-01-03",
+   "dia": "Dom",
+   "semana": 3,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2027-01-04",
+   "dia": "Lun",
+   "semana": 3,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Cerrar el año sin condenarlo",
+   "subtema_ha": "Lo que no me llevo al año que viene"
+  },
+  {
+   "fecha": "2027-01-05",
+   "dia": "Mar",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-06",
+   "dia": "Mié",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": "Día de Reyes",
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-07",
+   "dia": "Jue",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-08",
+   "dia": "Vie",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-09",
+   "dia": "Sáb",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-10",
+   "dia": "Dom",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-11",
+   "dia": "Lun",
+   "semana": 4,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Empezar chico",
+   "subtema_ha": "Construir sin prisa: cuidar lo que crece"
+  },
+  {
+   "fecha": "2027-01-12",
+   "dia": "Mar",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-13",
+   "dia": "Mié",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-14",
+   "dia": "Jue",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-15",
+   "dia": "Vie",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-16",
+   "dia": "Sáb",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-17",
+   "dia": "Dom",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-18",
+   "dia": "Lun",
+   "semana": 5,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "La disciplina que nadie ve",
+   "subtema_ha": "Los vínculos como una casa que se habita"
+  },
+  {
+   "fecha": "2027-01-19",
+   "dia": "Mar",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-20",
+   "dia": "Mié",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-21",
+   "dia": "Jue",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-22",
+   "dia": "Vie",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-23",
+   "dia": "Sáb",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-24",
+   "dia": "Dom",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-25",
+   "dia": "Lun",
+   "semana": 6,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "El entorno y sus límites",
+   "subtema_ha": "Lo que se arregla y lo que se suelta"
+  },
+  {
+   "fecha": "2027-01-26",
+   "dia": "Mar",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-27",
+   "dia": "Mié",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-28",
+   "dia": "Jue",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-29",
+   "dia": "Vie",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-30",
+   "dia": "Sáb",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-01-31",
+   "dia": "Dom",
+   "semana": 7,
+   "mes": "ENERO",
+   "tema_mes": "Construir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-02-01",
+   "dia": "Lun",
+   "semana": 7,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Trabajo, fe y propósito",
+   "subtema_ha": "Volver a mirar: amistad y familia"
+  },
+  {
+   "fecha": "2027-02-02",
+   "dia": "Mar",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-03",
+   "dia": "Mié",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-04",
+   "dia": "Jue",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-05",
+   "dia": "Vie",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-06",
+   "dia": "Sáb",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-07",
+   "dia": "Dom",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-08",
+   "dia": "Lun",
+   "semana": 8,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": "Carnaval",
+   "subtema_fab": "Sentir también es inteligencia",
+   "subtema_ha": "El cuerpo recuerda"
+  },
+  {
+   "fecha": "2027-02-09",
+   "dia": "Mar",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": "Carnaval",
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-10",
+   "dia": "Mié",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": "Miércoles de Ceniza (empieza la Cuaresma)",
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-11",
+   "dia": "Jue",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-12",
+   "dia": "Vie",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-13",
+   "dia": "Sáb",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-14",
+   "dia": "Dom",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": "San Valentín",
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-15",
+   "dia": "Lun",
+   "semana": 9,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Amar lo que hacés",
+   "subtema_ha": "Amor sin contrato"
+  },
+  {
+   "fecha": "2027-02-16",
+   "dia": "Mar",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-17",
+   "dia": "Mié",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-18",
+   "dia": "Jue",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-19",
+   "dia": "Vie",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-20",
+   "dia": "Sáb",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-21",
+   "dia": "Dom",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-22",
+   "dia": "Lun",
+   "semana": 10,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Vulnerabilidad sin espectáculo",
+   "subtema_ha": "Extrañar sin volver"
+  },
+  {
+   "fecha": "2027-02-23",
+   "dia": "Mar",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-02-24",
+   "dia": "Mié",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-02-25",
+   "dia": "Jue",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-02-26",
+   "dia": "Vie",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-02-27",
+   "dia": "Sáb",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-02-28",
+   "dia": "Dom",
+   "semana": 11,
+   "mes": "FEBRERO",
+   "tema_mes": "Sentir",
+   "especial": null,
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-03-01",
+   "dia": "Lun",
+   "semana": 11,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Vuelta a la rutina: «marzo es el verdadero enero»",
+   "subtema_fab": "Escuchar y escucharse",
+   "subtema_ha": "Lo que duele y lo que enseña"
+  },
+  {
+   "fecha": "2027-03-02",
+   "dia": "Mar",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-03",
+   "dia": "Mié",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-04",
+   "dia": "Jue",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-05",
+   "dia": "Vie",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-06",
+   "dia": "Sáb",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-07",
+   "dia": "Dom",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-08",
+   "dia": "Lun",
+   "semana": 12,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Día Internacional de la Mujer",
+   "subtema_fab": "Marzo es el verdadero enero",
+   "subtema_ha": "Cambiar de piel"
+  },
+  {
+   "fecha": "2027-03-09",
+   "dia": "Mar",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-10",
+   "dia": "Mié",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-11",
+   "dia": "Jue",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-12",
+   "dia": "Vie",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-13",
+   "dia": "Sáb",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-14",
+   "dia": "Dom",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-15",
+   "dia": "Lun",
+   "semana": 13,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Cambiar de opinión también es crecer",
+   "subtema_ha": "No te debo la versión de antes"
+  },
+  {
+   "fecha": "2027-03-16",
+   "dia": "Mar",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-17",
+   "dia": "Mié",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-18",
+   "dia": "Jue",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-19",
+   "dia": "Vie",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-20",
+   "dia": "Sáb",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Equinoccio: empieza el otoño",
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-21",
+   "dia": "Dom",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Domingo de Ramos",
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-22",
+   "dia": "Lun",
+   "semana": 14,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Soltar para avanzar",
+   "subtema_ha": "Otoño: lo que cae para que algo nazca"
+  },
+  {
+   "fecha": "2027-03-23",
+   "dia": "Mar",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-24",
+   "dia": "Mié",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-25",
+   "dia": "Jue",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Jueves Santo",
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-26",
+   "dia": "Vie",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Viernes Santo",
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-27",
+   "dia": "Sáb",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Sábado Santo",
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-28",
+   "dia": "Dom",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": "Pascua de Resurrección",
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-29",
+   "dia": "Lun",
+   "semana": 15,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Morir a lo viejo, volver a empezar (Semana Santa y Pascua)",
+   "subtema_ha": "La memoria de lo que nos formó"
+  },
+  {
+   "fecha": "2027-03-30",
+   "dia": "Mar",
+   "semana": 16,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Lo que construimos en estos meses",
+   "subtema_ha": "Volver a mí: cierre de temporada"
+  },
+  {
+   "fecha": "2027-03-31",
+   "dia": "Mié",
+   "semana": 16,
+   "mes": "MARZO",
+   "tema_mes": "Transformarse",
+   "especial": null,
+   "subtema_fab": "Lo que construimos en estos meses",
+   "subtema_ha": "Volver a mí: cierre de temporada"
+  }
+ ]
+}
