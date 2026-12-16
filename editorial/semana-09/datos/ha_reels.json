@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-09_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Carnaval: el amor que pasa y no se queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde la reja",
+    "concepto": "Un hombre contra una reja de madera mira pasar algo que no se ve, la comparsa o alguien; la voz convierte esa mirada en una forma de querer sin retener.",
+    "duracion_s": 23,
+    "voz_en_off": "La comparsa pasó por la esquina y yo me quedé contra la reja. No salí a seguirla. Hay cosas que se quieren mirando cómo se van. El redoblante se apagó en la avenida y la calle siguió temblando un rato.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "La comparsa pasó por la esquina y yo me quedé contra la reja.",
+        "foto": "book_reja",
+        "vo": "La comparsa pasó por la esquina y yo me quedé contra la reja."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "No salí a seguirla.",
+        "foto": "book_reja",
+        "vo": "No salí a seguirla."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay cosas que se quieren mirando cómo se van.",
+        "destacado": "mirando cómo se van",
+        "vo": "Hay cosas que se quieren mirando cómo se van."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "palabra",
+        "texto_pantalla": "El redoblante se apagó en la avenida y la calle siguió temblando un rato.",
+        "vo": "El redoblante se apagó en la avenida y la calle siguió temblando un rato."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Redoblante lejano grabado en la calle, cada vez más bajo, y un piano de dos notas; el loop vuelve a empezar con el primer golpe.",
+    "portada": {
+      "texto": "Mirar cómo se va"
+    },
+    "caption": "No todo lo que se quiere se persigue.\nAlgunas cosas se miran desde la reja hasta que doblan.\n¿Qué miraste irse este verano sin salir corriendo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#carnaval",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-09_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Carnaval: el amor que pasa y no se queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me tiró espuma",
+    "concepto": "Una carta breve a alguien que apareció una noche de carnaval y se fue, escrita sin pedirle nada.",
+    "duracion_s": 25,
+    "voz_en_off": "A quien me tiró espuma en la esquina de casa: no sé tu nombre y no lo quiero saber. Te reíste como si me conocieras de antes. Después la murga te llevó para la avenida. No te escribo para que vuelvas. Te escribo para agradecerte el martes.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 9 de febrero.\nA quien me tiró espuma en la esquina de casa:",
+        "vo": "A quien me tiró espuma en la esquina de casa:"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "carta",
+        "texto_pantalla": "no sé tu nombre y no lo quiero saber.",
+        "vo": "no sé tu nombre y no lo quiero saber."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "carta",
+        "texto_pantalla": "Te reíste como si me conocieras de antes.",
+        "vo": "Te reíste como si me conocieras de antes."
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "carta",
+        "texto_pantalla": "Después la murga te llevó para la avenida.",
+        "vo": "Después la murga te llevó para la avenida."
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "No te escribo para que vuelvas. Te escribo para agradecerte el martes.",
+        "destacado": "agradecerte el martes",
+        "vo": "No te escribo para que vuelvas. Te escribo para agradecerte el martes."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bandoneón suave y lejano sobre un colchón de cuerdas, clima de noche templada; el final se apaga en la misma nota del comienzo.",
+    "portada": {
+      "texto": "Gracias por el martes"
+    },
+    "caption": "Hay gente que te cruza una sola vez\ny te deja la noche mejor de lo que estaba.\nMandáselo a quien te hizo reír sin decirte su nombre.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartasquenoenvie",
+      "#poesia",
+      "#carnaval",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-09_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Carnaval: el amor que pasa y no se queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sin llave",
+    "concepto": "Dos párrafos sobre el final del carnaval se tapan con negro hasta que queda un poema mínimo sobre querer algo que no se queda.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "los disfraces vuelven a la bolsa\ny nadie llora",
+        "fuente_borrado": "A la noche del martes los disfraces vuelven a la bolsa de nailon del ropero y nadie llora por eso, porque el año que viene alguien los va a sacar de nuevo con olor a naftalina.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "lo que se guarda\nsin llave\nvuelve",
+        "fuente_borrado": "Mi abuela decía que lo que se guarda sin llave no se pierde, que vuelve cuando hace falta, igual que la murga, igual que la gente que quisimos un rato sin prometernos nada.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay amores que se guardan sin llave hasta el próximo febrero.",
+        "destacado": "sin llave",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "palabra",
+        "texto_pantalla": "El martes termina. La bolsa queda en el ropero, abierta.",
+        "vo": ""
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Ambiente de calle con una murga lejana filtrada y un piano grave; el último acorde queda abierto para empalmar con el inicio.",
+    "portada": {
+      "texto": "Sin llave"
+    },
+    "caption": "Escribí cómo se guardan los disfraces el martes a la noche y tapé casi todo.\nQuedó una forma de guardar sin cerrar.\n¿Qué guardás vos sin llave?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#carnaval",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-10_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Miércoles de Ceniza: lo que queda después de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Quedó ceniza",
+    "concepto": "Afiches negros que caen como golpes secos: la fiesta terminó, queda la ceniza, y la ceniza es la prueba de que hubo fuego.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "TERMINÓ LA FIESTA",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "BARRIMOS LA VEREDA",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "afiche",
+        "texto_pantalla": "QUEDÓ CENIZA",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "LA CENIZA NO ES LO QUE PERDIMOS",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Es la prueba de que hubo fuego.",
+        "destacado": "hubo fuego",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Un bombo grave por cada afiche y silencio entre golpes; una nota de piano sola sobre el último texto, que empalma con el primer golpe.",
+    "portada": {
+      "texto": "Quedó ceniza"
+    },
+    "caption": "No todo lo que se apaga fue en vano.\nLa ceniza es lo único que no se puede fingir.\n¿Qué ardió en tu casa este verano?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#miercolesdeceniza",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-10_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Miércoles de Ceniza: lo que queda después de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde el muro",
+    "concepto": "Un hombre sentado arriba de un muro de piedra mira lejos el día después: la ciudad sigue igual, él no.",
+    "duracion_s": 27,
+    "voz_en_off": "El miércoles la ciudad amanece como si nada. Los colectivos pasan llenos, la torre de vidrio brilla igual. Nadie sabe que anoche bailé con alguien que no voy a volver a ver. Y está bien. Lo llevo conmigo como se lleva el sol en la nuca.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "El miércoles la ciudad amanece como si nada.",
+        "foto": "book_muro_torre",
+        "vo": "El miércoles la ciudad amanece como si nada."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Los colectivos pasan llenos, la torre de vidrio brilla igual.",
+        "foto": "book_muro_torre",
+        "vo": "Los colectivos pasan llenos, la torre de vidrio brilla igual."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie sabe que anoche bailé con alguien que no voy a volver a ver.",
+        "vo": "Nadie sabe que anoche bailé con alguien que no voy a volver a ver."
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "palabra",
+        "texto_pantalla": "Y está bien.",
+        "vo": "Y está bien."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo llevo conmigo como se lleva el sol en la nuca.",
+        "destacado": "el sol en la nuca",
+        "vo": "Lo llevo conmigo como se lleva el sol en la nuca."
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con mucho eco, tempo lento de mañana nublada; el último acorde se sostiene para el loop.",
+    "portada": {
+      "texto": "La ciudad amanece igual"
+    },
+    "caption": "Al otro día de la fiesta nadie te pregunta nada.\nLa ciudad sigue y vos tenés algo nuevo en la nuca.\n¿Qué te llevaste vos que nadie ve?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#miercolesdeceniza",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-10_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Miércoles de Ceniza: lo que queda después de la fiesta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Gracias por anoche",
+    "concepto": "En la nota del celular alguien escribe un mensaje para pedir que la noche de carnaval se repita, lo borra y deja solo el agradecimiento.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "le iba a escribir: ¿nos vemos el sábado? ¿esto sigue?",
+        "borrado": "¿nos vemos el sábado? ¿esto sigue?",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "mejor: gracias por anoche.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hay noches que se arruinan si les pedís que sean dos.",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Algunas cosas se agradecen, no se renuevan.",
+        "destacado": "no se renuevan",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo con teclas apagadas, clima de mañana con la persiana a medio subir; termina en la misma nota con que empieza.",
+    "portada": {
+      "texto": "Gracias por anoche"
+    },
+    "caption": "Escribí el mensaje con signos de pregunta.\nLo mandé sin ninguno.\nMandáselo a quien todavía no le agradeciste el martes.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#miercolesdeceniza",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-11_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que fue verdad aunque no haya durado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo breve",
+    "titulo_poema": "Lo breve",
+    "concepto": "Un poema sobre lo que duró poco aparece verso por verso sobre página blanca, con la voz de Benjamín, y termina en la marca que el sol deja en la piel.",
+    "duracion_s": 23,
+    "voz_en_off": "Duró lo que dura una quemadura de sol.\nUnas semanas ardía al ducharme,\ndespués se fue pelando.\n\nNadie diría que no estuve al sol.\nTodavía tengo la marca de la musculosa\ncuando me miro en marzo.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Duró lo que dura una quemadura de sol.",
+        "vo": "Duró lo que dura una quemadura de sol."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Unas semanas ardía al ducharme,\ndespués se fue pelando.",
+        "vo": "Unas semanas ardía al ducharme,\ndespués se fue pelando."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie diría que no estuve al sol.",
+        "vo": "Nadie diría que no estuve al sol."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Todavía tengo la marca de la musculosa\ncuando me miro en marzo.",
+        "destacado": "cuando me miro en marzo",
+        "vo": "Todavía tengo la marca de la musculosa\ncuando me miro en marzo."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano y chelo, tempo lento de siesta; un silencio corto antes de la firma para que el loop empiece limpio.",
+    "portada": {
+      "texto": "Lo que duró un verano"
+    },
+    "caption": "Lo breve también marca.\nPreguntale a tu espalda en marzo.\n¿Qué te dejó marca aunque haya durado poco?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#verano",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-11_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Lo que fue verdad aunque no haya durado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Doce minutos",
+    "concepto": "En un andén de subte, la voz recuerda a alguien con quien compartió la misma combinación durante un año: fue verdad, aunque cada uno bajara en su estación.",
+    "duracion_s": 26,
+    "voz_en_off": "Durante un año hicimos la misma combinación. Vos bajabas una estación antes. Nunca supe tu apellido. Pero si me preguntan qué fue verdad ese año, digo: esos doce minutos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Durante un año hicimos la misma combinación.",
+        "foto": "book_anden_subte",
+        "vo": "Durante un año hicimos la misma combinación."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Vos bajabas una estación antes.",
+        "foto": "book_anden_subte",
+        "vo": "Vos bajabas una estación antes."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nunca supe tu apellido.",
+        "vo": "Nunca supe tu apellido."
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "palabra",
+        "texto_pantalla": "Pero si me preguntan qué fue verdad ese año, digo:",
+        "vo": "Pero si me preguntan qué fue verdad ese año, digo:"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "esos doce minutos.",
+        "destacado": "doce minutos",
+        "vo": "esos doce minutos."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Pulso electrónico suave como el traqueteo de un vagón, con pads cálidos; el ritmo frena al final y vuelve a arrancar en el loop.",
+    "portada": {
+      "texto": "Doce minutos"
+    },
+    "caption": "No todo lo verdadero tiene apellido.\nAlgunas cosas duran doce minutos y entran todos los días.\n¿Con quién compartiste un trayecto sin saber su nombre?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#subte",
+      "#cinematico",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-11_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Lo que fue verdad aunque no haya durado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No fue un error",
+    "concepto": "Una nota del celular corrige la frase «lo nuestro fue un error» y la reemplaza por lo que de verdad fue: un febrero concreto.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "lo nuestro fue un error",
+        "borrado": "un error",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "lo nuestro fue en febrero.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ventana abierta, ventilador, mandarinas en la mesa.",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Los errores no huelen a mandarina.",
+        "destacado": "a mandarina",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra acústica punteada con dedos y el zumbido de un ventilador de fondo; el final cae en el primer acorde.",
+    "portada": {
+      "texto": "No fue un error"
+    },
+    "caption": "Escribí «error» y me salió mal la palabra.\nNo era un error: era febrero.\nMandáselo a quien todavía le dice error a algo hermoso.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#memoria",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-12_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "Querer sin letra chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sin garantía",
+    "concepto": "Un relato sobre los requisitos para alquilar se tapa con negro hasta que solo queda lo que una persona le pide a otra para quedarse.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "garantía\nno tengo\ntengo ganas",
+        "fuente_borrado": "Para alquilar en la calle de la estación pedían garantía propietaria, recibo de sueldo y dos meses por adelantado. Le dije a la mujer de la inmobiliaria que no tengo nada de eso, que tengo ganas de vivir cerca de la vía y un perro viejo que no ladra.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "me miró\ncomo se mira\na alguien que quiere quedarse\nsin papeles",
+        "fuente_borrado": "Me miró por encima de los anteojos, como se mira a alguien que quiere quedarse en un lugar sin papeles que lo respalden, y me dijo que volviera la semana siguiente.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Con vos fue al revés: no me pediste garantía.",
+        "destacado": "no me pediste garantía",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "palabra",
+        "texto_pantalla": "Me pediste que me quedara a cenar.",
+        "vo": ""
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Máquina de escribir de fondo muy baja y piano de pocas notas; el último acorde queda suspendido para el loop.",
+    "portada": {
+      "texto": "Sin garantía"
+    },
+    "caption": "Para alquilar un departamento me pidieron de todo.\nPara quedarme con vos, solo que me quedara a cenar.\nMandáselo a quien no te pidió garantía.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#vinculos",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-12_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Querer sin letra chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Te quiero sin asterisco",
+    "concepto": "Afiches negros que le van sacando las condiciones a un te quiero hasta dejarlo en letra grande.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "TE QUIERO",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "SIN ASTERISCO",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "SIN «PERO»",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "afiche",
+        "texto_pantalla": "SIN LIBRETA DONDE ANOTO LO QUE TE DI",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te quiero en letra grande, la que se lee sin anteojos.",
+        "destacado": "sin anteojos",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo seco y palmas lentas, un golpe por afiche; el pincel entra con una nota de piano que empalma con el inicio.",
+    "portada": {
+      "texto": "Te quiero sin asterisco"
+    },
+    "caption": "Hay te quiero que vienen con nota al pie.\nEste no.\nMandáselo a quien querés en letra grande.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#vinculos",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-12_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "Querer sin letra chica",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No anoté nada",
+    "concepto": "Una carta corta a alguien que se fue llevándose cosas de la casa, que le aclara que no hay cuenta pendiente.",
+    "duracion_s": 26,
+    "voz_en_off": "Vos: te llevaste el ventilador y la mitad de los platos. No te escribo para pedírtelos. Te escribo para que sepas que no anoté nada. No hay cuenta pendiente. Lo que te di, te lo di.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 12 de febrero.\nVos:",
+        "vo": "Vos:"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "carta",
+        "texto_pantalla": "te llevaste el ventilador y la mitad de los platos.",
+        "vo": "te llevaste el ventilador y la mitad de los platos."
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "carta",
+        "texto_pantalla": "No te escribo para pedírtelos.",
+        "vo": "No te escribo para pedírtelos."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "carta",
+        "texto_pantalla": "Te escribo para que sepas que no anoté nada. No hay cuenta pendiente.",
+        "vo": "Te escribo para que sepas que no anoté nada. No hay cuenta pendiente."
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que te di, te lo di.",
+        "destacado": "te lo di",
+        "vo": "Lo que te di, te lo di."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla punteada, grave y sin apuro, con el zumbido de un ventilador de fondo; el loop cierra en el mismo punteo.",
+    "portada": {
+      "texto": "No anoté nada"
+    },
+    "caption": "Se llevó el ventilador en pleno febrero.\nY aun así no hay cuenta que cobrar.\n¿Qué diste vos que no pensás pedir de vuelta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartasquenoenvie",
+      "#poesia",
+      "#vinculos",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-13_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Querer de ida y vuelta, sin deudas",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 05",
+    "titulo": "La reciprocidad",
+    "titulo_poema": "La reciprocidad",
+    "concepto": "El poema aparece verso por verso sobre página blanca con la voz de Benjamín, y la última línea se queda quieta, como quien por fin se sienta.",
+    "duracion_s": 27,
+    "voz_en_off": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.\n\nQuiero un amor que no necesite ser perseguido, que no confunda distancia con misterio ni silencio con profundidad.\n\nPorque yo también quiero descansar en el lugar donde me quieren.",
+    "storyboard": [
+      {
+        "tiempo": "0–7 s",
+        "motion": "palabra",
+        "texto_pantalla": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.",
+        "vo": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos."
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "Quiero un amor que no necesite ser perseguido,",
+        "vo": "Quiero un amor que no necesite ser perseguido,"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "que no confunda distancia con misterio ni silencio con profundidad.",
+        "destacado": "ni silencio con profundidad",
+        "vo": "que no confunda distancia con misterio ni silencio con profundidad."
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Porque yo también quiero descansar en el lugar donde me quieren.",
+        "destacado": "descansar en el lugar donde me quieren",
+        "vo": "Porque yo también quiero descansar en el lugar donde me quieren."
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano solo y cálido, tempo de respiración lenta; la última nota se sostiene sobre la firma y empalma con el comienzo.",
+    "portada": {
+      "texto": "La reciprocidad"
+    },
+    "caption": "Querer no debería ser correr detrás de nadie.\nTambién es sentarse, por fin, en un lugar donde te esperan.\nMandáselo a quien es tu lugar para descansar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#reciprocidad",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-13_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_parada_colectivo",
+    "eje": "Querer de ida y vuelta, sin deudas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Llegué",
+    "concepto": "En la parada de colectivo, hablando por teléfono: la voz cuenta el pacto chiquito de avisar al llegar, que nadie firmó y los dos cumplen.",
+    "duracion_s": 27,
+    "voz_en_off": "Nadie nos obligó a avisar cuando llegamos. Pero vos me mandás «llegué» desde la puerta de tu casa, y yo te lo mando desde la mía. Una palabra. Ida y vuelta. Es el único contrato que tenemos, y nunca lo rompimos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Nadie nos obligó a avisar cuando llegamos.",
+        "foto": "book_parada_colectivo",
+        "vo": "Nadie nos obligó a avisar cuando llegamos."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "texto_pantalla": "Pero vos me mandás «llegué» desde la puerta de tu casa,",
+        "foto": "book_parada_colectivo",
+        "vo": "Pero vos me mandás «llegué» desde la puerta de tu casa,"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "y yo te lo mando desde la mía.",
+        "vo": "y yo te lo mando desde la mía."
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Una palabra. Ida y vuelta.",
+        "vo": "Una palabra. Ida y vuelta."
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Es el único contrato que tenemos, y nunca lo rompimos.",
+        "destacado": "nunca lo rompimos",
+        "vo": "Es el único contrato que tenemos, y nunca lo rompimos."
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Ukelele muy lento y palmas suaves, con ruido lejano de motores; el último compás repite el primero para el loop.",
+    "portada": {
+      "texto": "Llegué"
+    },
+    "caption": "Hay pactos que nadie escribió y se cumplen todas las noches.\nUna palabra, de ida y de vuelta.\nMandáselo a quien te avisa cuando llega.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#reciprocidad",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-13_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "Querer de ida y vuelta, sin deudas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hoy espero yo",
+    "concepto": "Piernas y botas al borde del cordón: la espera contada no como abandono sino como turno; hoy espero yo, la semana pasada esperaste vos.",
+    "duracion_s": 26,
+    "voz_en_off": "Hoy espero yo en el cordón. La semana pasada esperaste vos, veinte minutos, con el calor. No llevamos la cuenta. Pero los dos sabemos que esperar al otro no es perder tiempo: es devolverlo.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy espero yo en el cordón.",
+        "foto": "ha_espera_bn",
+        "vo": "Hoy espero yo en el cordón."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "texto_pantalla": "La semana pasada esperaste vos, veinte minutos, con el calor.",
+        "foto": "ha_espera_bn",
+        "vo": "La semana pasada esperaste vos, veinte minutos, con el calor."
+      },
+      {
+        "tiempo": "11–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "No llevamos la cuenta.",
+        "vo": "No llevamos la cuenta."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "palabra",
+        "texto_pantalla": "Pero los dos sabemos que esperar al otro no es perder tiempo:",
+        "vo": "Pero los dos sabemos que esperar al otro no es perder tiempo:"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "es devolverlo.",
+        "destacado": "devolverlo",
+        "vo": "es devolverlo."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Contrabajo pulsado y escobillas sobre un tambor, clima de siesta lenta; el último golpe empalma con el primero.",
+    "portada": {
+      "texto": "Hoy espero yo"
+    },
+    "caption": "En lo que funciona, la espera se turna.\nNadie anota los minutos, pero todos se devuelven.\n¿Cuándo fue la última vez que esperaste vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#reciprocidad",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-14_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "San Valentín: elegirse hoy, sin firmar para siempre",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La sombra de hoy",
+    "concepto": "Una figura chica sentada bajo una palmera enorme: la voz dice que el 14 no hace falta prometer la palmera, alcanza con la sombra de hoy.",
+    "duracion_s": 23,
+    "voz_en_off": "No te prometo la palmera entera. Tarda cien años en crecer y yo no sé si voy a estar. Te prometo la sombra de hoy, de cuatro a seis, cuando el sol pega fuerte. Sentate. Hay lugar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "No te prometo la palmera entera.",
+        "foto": "fabricio_palmera",
+        "vo": "No te prometo la palmera entera."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Tarda cien años en crecer y yo no sé si voy a estar.",
+        "foto": "fabricio_palmera",
+        "vo": "Tarda cien años en crecer y yo no sé si voy a estar."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Te prometo la sombra de hoy, de cuatro a seis, cuando el sol pega fuerte.",
+        "vo": "Te prometo la sombra de hoy, de cuatro a seis, cuando el sol pega fuerte."
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Sentate. Hay lugar.",
+        "destacado": "Hay lugar.",
+        "vo": "Sentate. Hay lugar."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra acústica con arpegios lentos y viento suave entre hojas; el arpegio final se repite al empezar el loop.",
+    "portada": {
+      "texto": "La sombra de hoy"
+    },
+    "caption": "El 14 se promete mucho a largo plazo.\nYo prefiero ofrecer la sombra que hay ahora.\nMandáselo a quien te hace lugar a la sombra.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#sanvalentin",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-14_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "San Valentín: elegirse hoy, sin firmar para siempre",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Te prometo hoy",
+    "concepto": "Afiches negros que descartan las promesas grandes del 14 hasta quedarse con la única que se puede cumplir.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "NO TE PROMETO SIEMPRE",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "NI TODA LA VIDA",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "afiche",
+        "texto_pantalla": "NI QUE NUNCA",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "afiche",
+        "texto_pantalla": "TE PROMETO HOY",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y mañana te lo vuelvo a prometer, si me dejás.",
+        "destacado": "si me dejás",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Percusión mínima, un golpe de tambor grave por afiche y un silencio antes del pincel; el loop vuelve a golpear desde el primero.",
+    "portada": {
+      "texto": "Te prometo hoy"
+    },
+    "caption": "Siempre, toda la vida, nunca: palabras demasiado grandes para un domingo.\nHoy entra justo.\nMandáselo a quien elegís hoy.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#sanvalentin",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-14_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "San Valentín: elegirse hoy, sin firmar para siempre",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Contrato por un día",
+    "concepto": "Una carta escrita como si fuera un contrato, que renglón a renglón se va desarmando hasta quedar en una invitación a almorzar.",
+    "duracion_s": 26,
+    "voz_en_off": "Vos: este es el único contrato que te voy a ofrecer. Vigencia: hoy domingo. Cláusula única: que almorcemos juntos. Penalidad por incumplimiento: ninguna. Si mañana querés renovarlo, avisame en el desayuno.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 14 de febrero.\nVos: este es el único contrato que te voy a ofrecer.",
+        "vo": "Vos: este es el único contrato que te voy a ofrecer."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "carta",
+        "texto_pantalla": "Vigencia: hoy domingo.",
+        "vo": "Vigencia: hoy domingo."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "carta",
+        "texto_pantalla": "Cláusula única: que almorcemos juntos.",
+        "vo": "Cláusula única: que almorcemos juntos."
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "carta",
+        "texto_pantalla": "Penalidad por incumplimiento: ninguna.",
+        "vo": "Penalidad por incumplimiento: ninguna."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Si mañana querés renovarlo, avisame en el desayuno.",
+        "destacado": "avisame en el desayuno",
+        "vo": "Si mañana querés renovarlo, avisame en el desayuno."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano juguetón y pizzicato de cuerdas, tempo de domingo tranquilo; el último pizzicato empalma con el primero.",
+    "portada": {
+      "texto": "Vigencia: hoy domingo"
+    },
+    "caption": "Si vamos a firmar algo, que sea por un día.\nY que se renueve en el desayuno.\n¿Qué cláusula única le pondrías vos al tuyo?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartasquenoenvie",
+      "#poesia",
+      "#sanvalentin",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-15_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Volver a elegirse un lunes cualquiera",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El pan de ayer tostado",
+    "titulo_poema": "Lunes",
+    "concepto": "Un poema breve sobre el día después de San Valentín aparece verso por verso sobre página blanca y termina en una elección chiquita.",
+    "duracion_s": 27,
+    "voz_en_off": "Ayer había flores en todos los semáforos.\nHoy hay un señor juntando las que nadie compró.\n\nYo no te traje ninguna.\nTe traje el pan de ayer tostado.\n\nNo es poesía. Es lo que hay.\nY lo elijo.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ayer había flores en todos los semáforos.",
+        "vo": "Ayer había flores en todos los semáforos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hoy hay un señor juntando las que nadie compró.",
+        "vo": "Hoy hay un señor juntando las que nadie compró."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Yo no te traje ninguna.\nTe traje el pan de ayer tostado.",
+        "vo": "Yo no te traje ninguna.\nTe traje el pan de ayer tostado."
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "palabra",
+        "texto_pantalla": "No es poesía. Es lo que hay.",
+        "vo": "No es poesía. Es lo que hay."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y lo elijo.",
+        "destacado": "lo elijo",
+        "vo": "Y lo elijo."
+      },
+      {
+        "tiempo": "24–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano de pared un poco desafinado, tempo de mañana de semana; la última nota se corta seca y vuelve al inicio.",
+    "portada": {
+      "texto": "El pan de ayer tostado"
+    },
+    "caption": "El 15 de febrero las flores bajan de precio.\nLo nuestro sigue igual: pan tostado y ganas.\n¿Qué le llevaste vos a alguien esta mañana?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#lunes",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-15_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Volver a elegirse un lunes cualquiera",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie me obliga",
+    "concepto": "Contra la reja de madera, con la mano en la cabeza: la voz repasa el lunes como el día en que el amor sin contrato se pone a prueba.",
+    "duracion_s": 25,
+    "voz_en_off": "El lunes no hay música de fondo. Hay mails, el colectivo, una reja que hay que pintar. Y aun así, en medio de todo, pienso en vos sin que me obligue nadie. Eso es lo nuestro: nadie me obliga, y pienso igual.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "El lunes no hay música de fondo.",
+        "foto": "book_reja",
+        "vo": "El lunes no hay música de fondo."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay mails, el colectivo, una reja que hay que pintar.",
+        "foto": "book_reja",
+        "vo": "Hay mails, el colectivo, una reja que hay que pintar."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "Y aun así, en medio de todo, pienso en vos sin que me obligue nadie.",
+        "vo": "Y aun así, en medio de todo, pienso en vos sin que me obligue nadie."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Eso es lo nuestro: nadie me obliga, y pienso igual.",
+        "destacado": "y pienso igual",
+        "vo": "Eso es lo nuestro: nadie me obliga, y pienso igual."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bajo eléctrico redondo y batería con escobillas, tempo de caminata al trabajo; el último compás repite el primero.",
+    "portada": {
+      "texto": "Nadie me obliga"
+    },
+    "caption": "Pensar en alguien un domingo es fácil.\nUn lunes a las once, entre mails, es otra cosa.\nMandáselo a quien se te cruza en medio del lunes.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#lunes",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-02-15_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-02-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Volver a elegirse un lunes cualquiera",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No sos un compromiso",
+    "concepto": "Una página de agenda llena de obligaciones del lunes se tapa con negro hasta dejar solo lo que no figura en ningún casillero.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "lunes\nnada\nobligatorio\nvos",
+        "fuente_borrado": "Lunes quince: pagar la luz antes del mediodía, llevar el auto al taller, llamar por la tarjeta, comprar lamparitas. Nada de esto es opcional, todo es obligatorio. Al margen, con otra birome, escribí vos, y no supe en qué casillero ponerte.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "sos lo único\nque hago\nsin que nadie me lo exija",
+        "fuente_borrado": "No sos un trámite ni un compromiso con hora fija: sos lo único de la semana que hago sin que nadie me lo exija, aunque llegue cansado y con la birome sin tinta.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que se elige no se agenda.",
+        "destacado": "no se agenda",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "palabra",
+        "texto_pantalla": "Se hace igual, todos los lunes.",
+        "vo": ""
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Tic de reloj de pared y piano grave de pocas notas; el tic sigue sobre la firma y empalma con el comienzo.",
+    "portada": {
+      "texto": "No sos un compromiso"
+    },
+    "caption": "Escribí la agenda del lunes y tapé todas las obligaciones.\nQuedaste vos, que no figurás en ningún casillero.\n¿Qué hacés vos sin que nadie te lo exija?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#lunes",
+      "#amorsincontrato",
+      "#reels"
+    ]
+  }
+]
