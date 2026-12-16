@@ -60,7 +60,16 @@
       "#poesia",
       "#reels",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-19_REEL_01_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 64,
+      "tonalidad": "Mi menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-19_REEL_02",
@@ -122,7 +131,16 @@
       "#poesiaargentina",
       "#reels",
       "#verano"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-19_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 91,
+      "tonalidad": "Do menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-19_REEL_03",
@@ -191,7 +209,16 @@
       "#reels",
       "#despedidas",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-19_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 100,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-20_REEL_01",
@@ -212,7 +239,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "La palmera no cose sus hojas rotas.",
         "vo": "La palmera no cose sus hojas rotas.",
         "foto": "fabricio_ventana"
@@ -256,7 +284,16 @@
       "#reels",
       "#soltar",
       "#arreglar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-20_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 94,
+      "tonalidad": "Re mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-20_REEL_02",
@@ -322,7 +359,16 @@
       "#reels",
       "#coser",
       "#memoria"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-20_REEL_02_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 93,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-20_REEL_03",
@@ -383,7 +429,16 @@
       "#poesia",
       "#reels",
       "#arreglar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-20_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 68,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-21_REEL_01",
@@ -404,7 +459,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "Clavé la misma tabla de la reja tres veranos seguidos.",
         "vo": "Clavé la misma tabla de la reja tres veranos seguidos.",
         "foto": "book_reja"
@@ -448,7 +504,16 @@
       "#reels",
       "#reciprocidad",
       "#vinculos"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-21_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 98,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-21_REEL_02",
@@ -516,7 +581,16 @@
       "#poesiaargentina",
       "#reels",
       "#reciprocidad"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-21_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 66,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-21_REEL_03",
@@ -575,7 +649,16 @@
       "#reels",
       "#reciprocidad",
       "#vinculos"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-21_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 83,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-22_REEL_01",
@@ -640,7 +723,16 @@
       "#reels",
       "#soltar",
       "#memoria"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-22_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 68,
+      "tonalidad": "Si♭ menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-22_REEL_02",
@@ -703,7 +795,16 @@
       "#poesia",
       "#reels",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-22_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 66,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-22_REEL_03",
@@ -772,7 +873,16 @@
       "#reels",
       "#memoria",
       "#barrio"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-22_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 68,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-23_REEL_01",
@@ -842,7 +952,16 @@
       "#reels",
       "#elmomentoequivocado",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-23_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 99,
+      "tonalidad": "Do menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-23_REEL_02",
@@ -863,7 +982,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "No corrí atrás del subte. Lo vi cerrar las puertas.",
         "vo": "No corrí atrás del subte. Lo vi cerrar las puertas.",
         "foto": "fabricio_ventana"
@@ -907,7 +1027,16 @@
       "#reels",
       "#subte",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-23_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 70,
+      "tonalidad": "Sol mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-23_REEL_03",
@@ -976,7 +1105,16 @@
       "#reels",
       "#barrio",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-23_REEL_03_MUSICA.mp3",
+      "estilo": "Pizzicato y marimba",
+      "bpm": 113,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-24_REEL_01",
@@ -1039,7 +1177,16 @@
       "#reels",
       "#domingo",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-24_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 84,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-24_REEL_02",
@@ -1060,7 +1207,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "texto_pantalla": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
         "vo": "Me senté en el cordón a esperar que alguien viniera a arreglarlo.",
         "foto": "ha_espera_bn"
@@ -1105,7 +1253,16 @@
       "#barrio",
       "#domingo",
       "#arreglar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-24_REEL_02_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 66,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-24_REEL_03",
@@ -1164,7 +1321,16 @@
       "#reels",
       "#domingo",
       "#soltar"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-24_REEL_03_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 68,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-25_REEL_01",
@@ -1228,7 +1394,16 @@
       "#reels",
       "#amorpropio",
       "#vinculos"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-25_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 73,
+      "tonalidad": "Re menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-25_REEL_02",
@@ -1291,7 +1466,16 @@
       "#reels",
       "#lunes",
       "#amorpropio"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-25_REEL_02_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 83,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-25_REEL_03",
@@ -1357,6 +1541,15 @@
       "#lunes",
       "#amorpropio",
       "#volverami"
-    ]
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-25_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 97,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]

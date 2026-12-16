@@ -16,15 +16,55 @@
     "duracion_s": 22,
     "voz_en_off": "En la casa nueva mi mano sigue buscando la llave de luz donde estaba en la otra. El cuerpo es el último en mudarse.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "palabra", "texto_pantalla": "En la casa nueva mi mano sigue buscando", "vo": "En la casa nueva mi mano sigue buscando"},
-      {"tiempo": "5–10 s", "motion": "palabra", "texto_pantalla": "la llave de luz donde estaba en la otra.", "vo": "la llave de luz donde estaba en la otra.", "destacado": "donde estaba en la otra"},
-      {"tiempo": "10–17 s", "motion": "pincel", "texto_pantalla": "El cuerpo es el último en mudarse.", "vo": "El cuerpo es el último en mudarse.", "destacado": "el último en mudarse"},
-      {"tiempo": "17–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "En la casa nueva mi mano sigue buscando",
+        "vo": "En la casa nueva mi mano sigue buscando"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "la llave de luz donde estaba en la otra.",
+        "vo": "la llave de luz donde estaba en la otra.",
+        "destacado": "donde estaba en la otra"
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "El cuerpo es el último en mudarse.",
+        "vo": "El cuerpo es el último en mudarse.",
+        "destacado": "el último en mudarse"
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano grave con notas espaciadas y un ventilador de techo como textura de fondo; clima de noche calurosa, sin percusión.",
-    "portada": {"texto": "El cuerpo se muda último"},
+    "portada": {
+      "texto": "El cuerpo se muda último"
+    },
     "caption": "Las cajas llegan en un día.\nLa mano tarda meses en aprender dónde está la luz.\n¿Qué gesto de la casa anterior todavía hacés sin pensar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#mudanza", "#reels", "#poesiaargentina"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#mudanza",
+      "#reels",
+      "#poesiaargentina"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-12_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 99,
+      "tonalidad": "Do menor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-12_REEL_02",
@@ -42,16 +82,60 @@
     "duracion_s": 22,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "afiche", "texto_pantalla": "Lavé todo.", "vo": ""},
-      {"tiempo": "4–8 s", "motion": "afiche", "texto_pantalla": "Las sábanas, la cortina, tu taza.", "vo": ""},
-      {"tiempo": "8–13 s", "motion": "afiche", "texto_pantalla": "El cerco de café no salió.", "vo": ""},
-      {"tiempo": "13–18 s", "motion": "pincel", "texto_pantalla": "Hay manchas que son la prueba de que alguien se sentó acá.", "vo": "", "destacado": "alguien se sentó acá"},
-      {"tiempo": "18–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Lavé todo.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "afiche",
+        "texto_pantalla": "Las sábanas, la cortina, tu taza.",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "El cerco de café no salió.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay manchas que son la prueba de que alguien se sentó acá.",
+        "vo": "",
+        "destacado": "alguien se sentó acá"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Pulso electrónico mínimo, grave y seco, con silencio entre golpes; pensado para ver sin sonido y volver a empezar.",
-    "portada": {"texto": "Lavé todo"},
+    "portada": {
+      "texto": "Lavé todo"
+    },
     "caption": "Hay cosas que se lavan para olvidar.\nY hay una mancha que se queda para decir que no fue un sueño.\n¿Qué mancha no quisiste sacar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#afiche", "#memoria", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#memoria",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-12_REEL_02_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 63,
+      "tonalidad": "Re menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-12_REEL_03",
@@ -69,16 +153,60 @@
     "duracion_s": 26,
     "voz_en_off": "Vos: la ventana del baño sigue trabada como la dejaste. Para abrirla hay que levantarla un poco y empujar. Nadie más sabe ese truco. Quererse también es saber cómo se abre lo que el otro no puede abrir.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "carta", "texto_pantalla": "Vos: la ventana del baño sigue trabada como la dejaste.", "vo": "Vos: la ventana del baño sigue trabada como la dejaste."},
-      {"tiempo": "5–11 s", "motion": "carta", "texto_pantalla": "Para abrirla hay que levantarla un poco y empujar.", "vo": "Para abrirla hay que levantarla un poco y empujar."},
-      {"tiempo": "11–16 s", "motion": "carta", "texto_pantalla": "Nadie más sabe ese truco.", "vo": "Nadie más sabe ese truco."},
-      {"tiempo": "16–22 s", "motion": "pincel", "texto_pantalla": "Quererse también es saber cómo se abre lo que el otro no puede abrir.", "vo": "Quererse también es saber cómo se abre lo que el otro no puede abrir.", "destacado": "lo que el otro no puede abrir"},
-      {"tiempo": "22–26 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "Vos: la ventana del baño sigue trabada como la dejaste.",
+        "vo": "Vos: la ventana del baño sigue trabada como la dejaste."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "carta",
+        "texto_pantalla": "Para abrirla hay que levantarla un poco y empujar.",
+        "vo": "Para abrirla hay que levantarla un poco y empujar."
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "carta",
+        "texto_pantalla": "Nadie más sabe ese truco.",
+        "vo": "Nadie más sabe ese truco."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Quererse también es saber cómo se abre lo que el otro no puede abrir.",
+        "vo": "Quererse también es saber cómo se abre lo que el otro no puede abrir.",
+        "destacado": "lo que el otro no puede abrir"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Guitarra criolla de nylon, arpegio lento en tonalidad menor, con una nota sostenida al final que permite el loop.",
-    "portada": {"texto": "Nadie más sabe el truco"},
+    "portada": {
+      "texto": "Nadie más sabe el truco"
+    },
     "caption": "Toda casa tiene una puerta, una ventana o una canilla con truco.\nY una sola persona más que lo sabe.\nMandáselo a quien sabe abrir lo tuyo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#cartas", "#cartasquenoenvie", "#reels", "#vinculos"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#cartasquenoenvie",
+      "#reels",
+      "#vinculos"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-12_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 91,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-13_REEL_01",
@@ -97,16 +225,63 @@
     "duracion_s": 27,
     "voz_en_off": "Antes de tener tu llave, tu casa era la plaza de enfrente. Esperaba abajo de la palmera hasta ver tu luz. Un día bajaste con una copia en la mano. Ahora tengo llave, y a veces igual me siento acá, a mirarte desde afuera.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_palmera", "texto_pantalla": "Antes de tener tu llave, tu casa era la plaza de enfrente.", "vo": "Antes de tener tu llave, tu casa era la plaza de enfrente."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "fabricio_palmera", "texto_pantalla": "Esperaba abajo de la palmera hasta ver tu luz.", "vo": "Esperaba abajo de la palmera hasta ver tu luz.", "destacado": "tu luz"},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Un día bajaste con una copia en la mano.", "vo": "Un día bajaste con una copia en la mano."},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Ahora tengo llave, y a veces igual me siento acá, a mirarte desde afuera.", "vo": "Ahora tengo llave, y a veces igual me siento acá, a mirarte desde afuera.", "destacado": "a mirarte desde afuera"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "fabricio_palmera",
+        "texto_pantalla": "Antes de tener tu llave, tu casa era la plaza de enfrente.",
+        "vo": "Antes de tener tu llave, tu casa era la plaza de enfrente."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "fabricio_palmera",
+        "texto_pantalla": "Esperaba abajo de la palmera hasta ver tu luz.",
+        "vo": "Esperaba abajo de la palmera hasta ver tu luz.",
+        "destacado": "tu luz"
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Un día bajaste con una copia en la mano.",
+        "vo": "Un día bajaste con una copia en la mano."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Ahora tengo llave, y a veces igual me siento acá, a mirarte desde afuera.",
+        "vo": "Ahora tengo llave, y a veces igual me siento acá, a mirarte desde afuera.",
+        "destacado": "a mirarte desde afuera"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Ambiente de plaza en verano (chicharras lejanas) con un piano eléctrico suave y cálido; tempo lento.",
-    "portada": {"texto": "Antes de tener tu llave"},
+    "portada": {
+      "texto": "Antes de tener tu llave"
+    },
     "caption": "Tener la llave no borra el lugar desde donde esperabas.\nA veces conviene volver ahí, a mirar la ventana como al principio.\n¿Dónde esperabas vos antes de tener llave?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#fotografiabyn", "#reels", "#vinculos"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#fotografiabyn",
+      "#reels",
+      "#vinculos"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-13_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 81,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-13_REEL_02",
@@ -124,15 +299,55 @@
     "duracion_s": 22,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "notas", "texto_pantalla": "Darle la llave y explicarle que no es para siempre.", "vo": "", "borrado": "y explicarle que no es para siempre"},
-      {"tiempo": "6–11 s", "motion": "palabra", "texto_pantalla": "Lo borré. Las llaves no vienen con instrucciones.", "vo": ""},
-      {"tiempo": "11–17 s", "motion": "pincel", "texto_pantalla": "Darle la llave. Nada más. Que descubra cómo se traba la de abajo.", "vo": "", "destacado": "Nada más."},
-      {"tiempo": "17–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "notas",
+        "texto_pantalla": "Darle la llave y explicarle que no es para siempre.",
+        "vo": "",
+        "borrado": "y explicarle que no es para siempre"
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo borré. Las llaves no vienen con instrucciones.",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Darle la llave. Nada más. Que descubra cómo se traba la de abajo.",
+        "vo": "",
+        "destacado": "Nada más."
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Teclado de celular como ritmo, con un pad tibio debajo; final que vuelve al primer tecleo para el loop.",
-    "portada": {"texto": "Lo borré"},
+    "portada": {
+      "texto": "Lo borré"
+    },
     "caption": "Las llaves no vienen con letra chica.\nSi la escribiste, borrala antes de darla.\nMandáselo a quien le diste una sin explicar nada.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#notasdelcelular", "#confianza", "#reels", "#vinculos"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#confianza",
+      "#reels",
+      "#vinculos"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-13_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 81,
+      "tonalidad": "Do menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-13_REEL_03",
@@ -150,16 +365,62 @@
     "duracion_s": 28,
     "voz_en_off": "Te di una llave y me quedé sin miedo de que entres. Ahora la puerta se abre sin timbre y no me asusto. Sé quién es.",
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "borrado", "texto_pantalla": "te di una llave", "vo": "Te di una llave", "fuente_borrado": "Cuando te mudaste cerca, te di una dirección, un número de piso y una llave de las viejas, de esas largas, que había que girar dos veces."},
-      {"tiempo": "6–12 s", "motion": "borrado", "texto_pantalla": "y me quedé sin miedo de que entres", "vo": "y me quedé sin miedo de que entres.", "fuente_borrado": "Esa noche el cerrajero se fue y me quedé sin sueño en la cocina, pensando que ya no tenía miedo de que entres sin avisar."},
-      {"tiempo": "12–18 s", "motion": "palabra", "texto_pantalla": "Tu llave en otro llavero: el ruido más tranquilo de la casa.", "vo": ""},
-      {"tiempo": "18–24 s", "motion": "pincel", "texto_pantalla": "La puerta se abre sin timbre y no me asusto. Sé quién es.", "vo": "Ahora la puerta se abre sin timbre y no me asusto. Sé quién es.", "destacado": "Sé quién es."},
-      {"tiempo": "24–28 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "te di una llave",
+        "vo": "Te di una llave",
+        "fuente_borrado": "Cuando te mudaste cerca, te di una dirección, un número de piso y una llave de las viejas, de esas largas, que había que girar dos veces."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "y me quedé sin miedo de que entres",
+        "vo": "y me quedé sin miedo de que entres.",
+        "fuente_borrado": "Esa noche el cerrajero se fue y me quedé sin sueño en la cocina, pensando que ya no tenía miedo de que entres sin avisar."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Tu llave en otro llavero: el ruido más tranquilo de la casa.",
+        "vo": ""
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "La puerta se abre sin timbre y no me asusto. Sé quién es.",
+        "vo": "Ahora la puerta se abre sin timbre y no me asusto. Sé quién es.",
+        "destacado": "Sé quién es."
+      },
+      {
+        "tiempo": "24–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Contrabajo pulsado lento y escobillas suaves; clima nocturno, íntimo, sin melodía protagonista.",
-    "portada": {"texto": "Te di una llave"},
+    "portada": {
+      "texto": "Te di una llave"
+    },
     "caption": "Dar una llave es aceptar un ruido nuevo en la puerta.\nEl día que no te sobresalta, ya es casa.\n¿Qué puerta dejó de asustarte?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poemaborrado", "#confianza", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#confianza",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-13_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 84,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-14_REEL_01",
@@ -178,16 +439,63 @@
     "duracion_s": 27,
     "voz_en_off": "La reja de casa chirría desde siempre. Nunca la aceité: era la manera de saber que llegabas. Ahora chirría con el viento, y yo me doy vuelta igual.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "La reja de casa chirría desde siempre.", "vo": "La reja de casa chirría desde siempre."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Nunca la aceité: era la manera de saber que llegabas.", "vo": "Nunca la aceité: era la manera de saber que llegabas.", "destacado": "saber que llegabas"},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Ahora chirría con el viento,", "vo": "Ahora chirría con el viento,"},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "y yo me doy vuelta igual.", "vo": "y yo me doy vuelta igual.", "destacado": "me doy vuelta igual"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "fabricio_ventana",
+        "texto_pantalla": "La reja de casa chirría desde siempre.",
+        "vo": "La reja de casa chirría desde siempre."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "fabricio_ventana",
+        "texto_pantalla": "Nunca la aceité: era la manera de saber que llegabas.",
+        "vo": "Nunca la aceité: era la manera de saber que llegabas.",
+        "destacado": "saber que llegabas"
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ahora chirría con el viento,",
+        "vo": "Ahora chirría con el viento,"
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "y yo me doy vuelta igual.",
+        "vo": "y yo me doy vuelta igual.",
+        "destacado": "me doy vuelta igual"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Chirrido real de una reja como primer sonido; después, cello largo y grave con mucho espacio.",
-    "portada": {"texto": "Nunca la aceité"},
+    "portada": {
+      "texto": "Nunca la aceité"
+    },
     "caption": "Hay ruidos que nadie arregla porque traen a alguien.\nDespués siguen sonando solos.\n¿Qué ruido de tu casa te hace dar vuelta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#fotografiabyn", "#ausencia", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#ausencia",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-14_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 68,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-14_REEL_02",
@@ -205,16 +513,61 @@
     "duracion_s": 27,
     "voz_en_off": "Antes de entregar las llaves, grabé la cocina con el celular. Lo escucho de noche para dormirme. No para volver. Para que la casa termine de despedirse.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "palabra", "texto_pantalla": "Antes de entregar las llaves, grabé la cocina con el celular.", "vo": "Antes de entregar las llaves, grabé la cocina con el celular."},
-      {"tiempo": "5–12 s", "motion": "notas", "texto_pantalla": "Audio 0:41 — heladera, ventilador, la canilla, tu voz pidiendo que apague.", "vo": "", "borrado": "tu voz pidiendo que apague"},
-      {"tiempo": "12–18 s", "motion": "palabra", "texto_pantalla": "Lo escucho de noche para dormirme.", "vo": "Lo escucho de noche para dormirme."},
-      {"tiempo": "18–23 s", "motion": "pincel", "texto_pantalla": "No para volver. Para que la casa termine de despedirse.", "vo": "No para volver. Para que la casa termine de despedirse.", "destacado": "termine de despedirse"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Antes de entregar las llaves, grabé la cocina con el celular.",
+        "vo": "Antes de entregar las llaves, grabé la cocina con el celular."
+      },
+      {
+        "tiempo": "5–12 s",
+        "motion": "notas",
+        "texto_pantalla": "Audio 0:41 — heladera, ventilador, la canilla, tu voz pidiendo que apague.",
+        "vo": "",
+        "borrado": "tu voz pidiendo que apague"
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo escucho de noche para dormirme.",
+        "vo": "Lo escucho de noche para dormirme."
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "No para volver. Para que la casa termine de despedirse.",
+        "vo": "No para volver. Para que la casa termine de despedirse.",
+        "destacado": "termine de despedirse"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Grabación de campo de una cocina (heladera, ventilador) como base; un sintetizador tibio entra al final y se corta en seco.",
-    "portada": {"texto": "Audio 0:41"},
+    "portada": {
+      "texto": "Audio 0:41"
+    },
     "caption": "Hay audios que no son de nadie y son de todos los que vivieron ahí.\nUna heladera, un ventilador, una voz que ya no está.\n¿Grabarías el ruido de tu casa antes de irte?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#notasdelcelular", "#mudanza", "#reels", "#memoria"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#mudanza",
+      "#reels",
+      "#memoria"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-14_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 82,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-14_REEL_03",
@@ -232,15 +585,56 @@
     "duracion_s": 26,
     "voz_en_off": "La casa guarda tu voz como la pared guarda el calor de la tarde y lo suelta de noche.",
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "borrado", "texto_pantalla": "la casa guarda tu voz", "vo": "La casa guarda tu voz", "fuente_borrado": "El pintor dijo que la casa estaba sana, que solo guarda un poco de humedad en el baño. Yo pensé en tu voz, en cómo sonaba desde la cocina."},
-      {"tiempo": "6–14 s", "motion": "borrado", "texto_pantalla": "como la pared guarda el calor de la tarde y lo suelta de noche", "vo": "como la pared guarda el calor de la tarde y lo suelta de noche.", "fuente_borrado": "En el barrio dicen que el ladrillo es como la gente: la pared guarda el calor de la tarde entera y lo suelta despacio de noche, cuando ya nadie lo pide."},
-      {"tiempo": "14–21 s", "motion": "pincel", "texto_pantalla": "Por eso a las doce todavía te escucho, tibio.", "vo": "", "destacado": "tibio"},
-      {"tiempo": "21–26 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "la casa guarda tu voz",
+        "vo": "La casa guarda tu voz",
+        "fuente_borrado": "El pintor dijo que la casa estaba sana, que solo guarda un poco de humedad en el baño. Yo pensé en tu voz, en cómo sonaba desde la cocina."
+      },
+      {
+        "tiempo": "6–14 s",
+        "motion": "borrado",
+        "texto_pantalla": "como la pared guarda el calor de la tarde y lo suelta de noche",
+        "vo": "como la pared guarda el calor de la tarde y lo suelta de noche.",
+        "fuente_borrado": "En el barrio dicen que el ladrillo es como la gente: la pared guarda el calor de la tarde entera y lo suelta despacio de noche, cuando ya nadie lo pide."
+      },
+      {
+        "tiempo": "14–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Por eso a las doce todavía te escucho, tibio.",
+        "vo": "",
+        "destacado": "tibio"
+      },
+      {
+        "tiempo": "21–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Drone cálido y grave con un crujido de vinilo leve; ritmo de respiración, sin melodía.",
-    "portada": {"texto": "La casa guarda tu voz"},
+    "portada": {
+      "texto": "La casa guarda tu voz"
+    },
     "caption": "En enero las paredes siguen calientes a medianoche.\nCon las voces pasa algo parecido.\nMandáselo a quien todavía te suena tibio.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poemaborrado", "#verano", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#verano",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-14_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 84,
+      "tonalidad": "Fa menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-15_REEL_01",
@@ -258,16 +652,60 @@
     "duracion_s": 22,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "afiche", "texto_pantalla": "Una grieta no avisa.", "vo": ""},
-      {"tiempo": "4–8 s", "motion": "afiche", "texto_pantalla": "Avisa la puerta que ya no cierra.", "vo": ""},
-      {"tiempo": "8–13 s", "motion": "afiche", "texto_pantalla": "Avisa la silla que nadie corre para el otro.", "vo": ""},
-      {"tiempo": "13–18 s", "motion": "pincel", "texto_pantalla": "Para cuando la ves, la casa ya te venía hablando.", "vo": "", "destacado": "la casa ya te venía hablando"},
-      {"tiempo": "18–22 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Una grieta no avisa.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "afiche",
+        "texto_pantalla": "Avisa la puerta que ya no cierra.",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "Avisa la silla que nadie corre para el otro.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "Para cuando la ves, la casa ya te venía hablando.",
+        "vo": "",
+        "destacado": "la casa ya te venía hablando"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Golpes secos de bombo lejano espaciados, como pasos en un departamento de arriba; silencio entre afiches.",
-    "portada": {"texto": "Una grieta no avisa"},
+    "portada": {
+      "texto": "Una grieta no avisa"
+    },
     "caption": "Las grietas tardan en verse.\nLos síntomas no: una puerta, una silla, una pregunta que ya nadie hace.\n¿Qué te está diciendo tu casa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#afiche", "#vinculos", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#vinculos",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-15_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 67,
+      "tonalidad": "La menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-15_REEL_02",
@@ -286,16 +724,60 @@
     "duracion_s": 26,
     "voz_en_off": "No llamamos a nadie. Nos arrodillamos los dos abajo de la pileta, con un balde y una linterna. Esa noche no arreglamos nada. Pero fue la primera vez en meses que estábamos mirando lo mismo.",
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "palabra", "texto_pantalla": "No llamamos a nadie.\nNos arrodillamos los dos", "vo": "No llamamos a nadie. Nos arrodillamos los dos"},
-      {"tiempo": "6–12 s", "motion": "palabra", "texto_pantalla": "abajo de la pileta,\ncon un balde y una linterna.", "vo": "abajo de la pileta, con un balde y una linterna."},
-      {"tiempo": "12–18 s", "motion": "palabra", "texto_pantalla": "Esa noche no arreglamos nada.", "vo": "Esa noche no arreglamos nada."},
-      {"tiempo": "18–22 s", "motion": "pincel", "texto_pantalla": "Pero fue la primera vez en meses que estábamos mirando lo mismo.", "vo": "Pero fue la primera vez en meses que estábamos mirando lo mismo.", "destacado": "mirando lo mismo"},
-      {"tiempo": "22–26 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "palabra",
+        "texto_pantalla": "No llamamos a nadie.\nNos arrodillamos los dos",
+        "vo": "No llamamos a nadie. Nos arrodillamos los dos"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "abajo de la pileta,\ncon un balde y una linterna.",
+        "vo": "abajo de la pileta, con un balde y una linterna."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Esa noche no arreglamos nada.",
+        "vo": "Esa noche no arreglamos nada."
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Pero fue la primera vez en meses que estábamos mirando lo mismo.",
+        "vo": "Pero fue la primera vez en meses que estábamos mirando lo mismo.",
+        "destacado": "mirando lo mismo"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Gota de agua real marcando el tempo, con piano suave que entra en la segunda estrofa.",
-    "portada": {"texto": "No arreglamos nada"},
+    "portada": {
+      "texto": "No arreglamos nada"
+    },
     "caption": "No siempre se arregla la pérdida.\nA veces lo que se arregla es la dirección de la mirada.\nMandáselo a quien se arrodilla con vos abajo de la pileta.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poesia", "#poesiaargentina", "#convivencia", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#convivencia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-15_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 72,
+      "tonalidad": "Sol menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-15_REEL_03",
@@ -314,16 +796,62 @@
     "duracion_s": 27,
     "voz_en_off": "Esa torre de vidrio la levantaron en un año. Este muro lleva cien, y nadie le saca fotos. Alguien le arranca el pasto de las juntas cada tanto. Lo que dura no brilla. Se repara.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "Esa torre de vidrio la levantaron en un año.", "vo": "Esa torre de vidrio la levantaron en un año."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_muro_torre", "texto_pantalla": "Este muro lleva cien. Nadie le saca fotos.", "vo": "Este muro lleva cien, y nadie le saca fotos."},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Alguien le arranca el pasto de las juntas cada tanto.", "vo": "Alguien le arranca el pasto de las juntas cada tanto."},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Lo que dura no brilla. Se repara.", "vo": "Lo que dura no brilla. Se repara.", "destacado": "Se repara."},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "Esa torre de vidrio la levantaron en un año.",
+        "vo": "Esa torre de vidrio la levantaron en un año."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "book_muro_torre",
+        "texto_pantalla": "Este muro lleva cien. Nadie le saca fotos.",
+        "vo": "Este muro lleva cien, y nadie le saca fotos."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Alguien le arranca el pasto de las juntas cada tanto.",
+        "vo": "Alguien le arranca el pasto de las juntas cada tanto."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo que dura no brilla. Se repara.",
+        "vo": "Lo que dura no brilla. Se repara.",
+        "destacado": "Se repara."
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Ambiente urbano lejano y una guitarra eléctrica limpia con reverb larga; acordes que se sostienen.",
-    "portada": {"texto": "Lo que dura no brilla"},
+    "portada": {
+      "texto": "Lo que dura no brilla"
+    },
     "caption": "Los vínculos que duran no son los más vistosos.\nSon los que alguien revisa cada tanto, sin que nadie aplauda.\n¿Qué estás reparando vos en silencio?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#fotografiabyn", "#vinculos", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#vinculos",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-15_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 93,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-16_REEL_01",
@@ -342,18 +870,72 @@
     "duracion_s": 32,
     "voz_en_off": "No todo lo que amamos tiene que quedarse.\n\nHay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino.\n\nY está bien.\n\nPorque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.\n\nA veces amar también consiste en dejar al otro ser libre sin convertir nuestra tristeza en una deuda.",
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "carta", "texto_pantalla": "No todo lo que amamos tiene que quedarse.", "vo": "No todo lo que amamos tiene que quedarse."},
-      {"tiempo": "4–9 s", "motion": "carta", "texto_pantalla": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo,", "vo": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo,"},
-      {"tiempo": "9–13 s", "motion": "carta", "texto_pantalla": "aunque después sigan su camino.\n\nY está bien.", "vo": "aunque después sigan su camino. Y está bien."},
-      {"tiempo": "13–19 s", "motion": "carta", "texto_pantalla": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.", "vo": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso."},
-      {"tiempo": "19–24 s", "motion": "carta", "texto_pantalla": "A veces amar también consiste en dejar al otro ser libre", "vo": "A veces amar también consiste en dejar al otro ser libre"},
-      {"tiempo": "24–29 s", "motion": "pincel", "texto_pantalla": "sin convertir nuestra tristeza en una deuda.", "vo": "sin convertir nuestra tristeza en una deuda.", "destacado": "en una deuda"},
-      {"tiempo": "29–32 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "No todo lo que amamos tiene que quedarse.",
+        "vo": "No todo lo que amamos tiene que quedarse."
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo,",
+        "vo": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo,"
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "carta",
+        "texto_pantalla": "aunque después sigan su camino.\n\nY está bien.",
+        "vo": "aunque después sigan su camino. Y está bien."
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "carta",
+        "texto_pantalla": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.",
+        "vo": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso."
+      },
+      {
+        "tiempo": "19–24 s",
+        "motion": "carta",
+        "texto_pantalla": "A veces amar también consiste en dejar al otro ser libre",
+        "vo": "A veces amar también consiste en dejar al otro ser libre"
+      },
+      {
+        "tiempo": "24–29 s",
+        "motion": "pincel",
+        "texto_pantalla": "sin convertir nuestra tristeza en una deuda.",
+        "vo": "sin convertir nuestra tristeza en una deuda.",
+        "destacado": "en una deuda"
+      },
+      {
+        "tiempo": "29–32 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano solo, lento y abierto, con pedal largo; una cuerda grave entra en el último verso y queda sonando para el loop.",
-    "portada": {"texto": "Amar sin pertenecer"},
+    "portada": {
+      "texto": "Amar sin pertenecer"
+    },
     "caption": "Querer a alguien no es firmarle un contrato.\nEs dejarle la puerta como la encontró: abierta.\nMandáselo a quien quisiste sin pedirle que se quede.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#amarsinpertenecer", "#cartas", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#amarsinpertenecer",
+      "#cartas",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-16_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 74,
+      "tonalidad": "Do menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-16_REEL_02",
@@ -372,16 +954,62 @@
     "duracion_s": 27,
     "voz_en_off": "En el subte nadie es dueño del asiento. Te lo dan, lo cuidás, lo dejás tibio para el que sube. Así te quise: sin escritura, ocupando poco, dejando el lugar tibio para después.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "En el subte nadie es dueño del asiento.", "vo": "En el subte nadie es dueño del asiento."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_anden_subte", "texto_pantalla": "Te lo dan. Lo cuidás. Lo dejás tibio para el que sube.", "vo": "Te lo dan, lo cuidás, lo dejás tibio para el que sube."},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Así te quise:", "vo": "Así te quise:"},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "sin escritura, ocupando poco, dejando el lugar tibio para después.", "vo": "sin escritura, ocupando poco, dejando el lugar tibio para después.", "destacado": "dejando el lugar tibio"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_anden_subte",
+        "texto_pantalla": "En el subte nadie es dueño del asiento.",
+        "vo": "En el subte nadie es dueño del asiento."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "book_anden_subte",
+        "texto_pantalla": "Te lo dan. Lo cuidás. Lo dejás tibio para el que sube.",
+        "vo": "Te lo dan, lo cuidás, lo dejás tibio para el que sube."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Así te quise:",
+        "vo": "Así te quise:"
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "sin escritura, ocupando poco, dejando el lugar tibio para después.",
+        "vo": "sin escritura, ocupando poco, dejando el lugar tibio para después.",
+        "destacado": "dejando el lugar tibio"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Rumor del subte frenando como base; encima, un rhodes lento con notas que caen como estaciones.",
-    "portada": {"texto": "Nadie es dueño del asiento"},
+    "portada": {
+      "texto": "Nadie es dueño del asiento"
+    },
     "caption": "Hay amores que se ocupan como un asiento en hora pico.\nSin escritura, con cuidado, y sabiendo que alguien sube después.\n¿Dejaste tibio algún lugar para otro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#amarsinposeer", "#fotografiabyn", "#reels", "#poesia"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#amarsinposeer",
+      "#fotografiabyn",
+      "#reels",
+      "#poesia"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-16_REEL_02_MUSICA.mp3",
+      "estilo": "Piano minimalista",
+      "bpm": 63,
+      "tonalidad": "Mi menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-16_REEL_03",
@@ -399,16 +1027,61 @@
     "duracion_s": 25,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "notas", "texto_pantalla": "Cosas mías: tu buzo, tu lado de la cama, vos.", "vo": "", "borrado": "vos."},
-      {"tiempo": "5–10 s", "motion": "palabra", "texto_pantalla": "Lo borré antes de que se guardara.", "vo": ""},
-      {"tiempo": "10–15 s", "motion": "palabra", "texto_pantalla": "Le cambié el título: «Cosas que cuido».", "vo": ""},
-      {"tiempo": "15–21 s", "motion": "pincel", "texto_pantalla": "Te cuido. No te tengo. Las dos cosas caben en la misma casa.", "vo": "", "destacado": "No te tengo."},
-      {"tiempo": "21–25 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "Cosas mías: tu buzo, tu lado de la cama, vos.",
+        "vo": "",
+        "borrado": "vos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo borré antes de que se guardara.",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Le cambié el título: «Cosas que cuido».",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Te cuido. No te tengo. Las dos cosas caben en la misma casa.",
+        "vo": "",
+        "destacado": "No te tengo."
+      },
+      {
+        "tiempo": "21–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Pulso suave de sintetizador analógico, cálido, con el sonido de tecleo como percusión; final abierto para el loop.",
-    "portada": {"texto": "Cosas mías"},
+    "portada": {
+      "texto": "Cosas mías"
+    },
     "caption": "Hay listas que empiezan bien y terminan en una persona.\nAhí conviene borrar y cambiar el título.\nMandáselo a quien cuidás sin tener.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#notasdelcelular", "#amarsinposeer", "#reels", "#vinculos"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#amarsinposeer",
+      "#reels",
+      "#vinculos"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-16_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 93,
+      "tonalidad": "Fa mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-17_REEL_01",
@@ -426,16 +1099,62 @@
     "duracion_s": 28,
     "voz_en_off": "El mantel de hule guarda las migas de todos. Nadie lo sacude hasta que se va el último. Una casa también es lo que alimenta cuando ya nos fuimos.",
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "borrado", "texto_pantalla": "el mantel de hule guarda las migas de todos", "vo": "El mantel de hule guarda las migas de todos.", "fuente_borrado": "Los domingos el mantel de hule a cuadros se queda puesto hasta la noche y guarda, en cada pliegue, las migas de todos los que pasaron por la mesa."},
-      {"tiempo": "6–12 s", "motion": "borrado", "texto_pantalla": "nadie lo sacude hasta que se va el último", "vo": "Nadie lo sacude hasta que se va el último.", "fuente_borrado": "Hay una regla que nadie escribió y que todos respetan: no se lo sacude en el patio hasta que se va el último, aunque sea tarde, aunque haga calor."},
-      {"tiempo": "12–18 s", "motion": "palabra", "texto_pantalla": "Después, en la vereda, caen las migas y llegan los gorriones.", "vo": ""},
-      {"tiempo": "18–24 s", "motion": "pincel", "texto_pantalla": "Una casa también es lo que alimenta cuando ya nos fuimos.", "vo": "Una casa también es lo que alimenta cuando ya nos fuimos.", "destacado": "cuando ya nos fuimos"},
-      {"tiempo": "24–28 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "el mantel de hule guarda las migas de todos",
+        "vo": "El mantel de hule guarda las migas de todos.",
+        "fuente_borrado": "Los domingos el mantel de hule a cuadros se queda puesto hasta la noche y guarda, en cada pliegue, las migas de todos los que pasaron por la mesa."
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "nadie lo sacude hasta que se va el último",
+        "vo": "Nadie lo sacude hasta que se va el último.",
+        "fuente_borrado": "Hay una regla que nadie escribió y que todos respetan: no se lo sacude en el patio hasta que se va el último, aunque sea tarde, aunque haga calor."
+      },
+      {
+        "tiempo": "12–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Después, en la vereda, caen las migas y llegan los gorriones.",
+        "vo": ""
+      },
+      {
+        "tiempo": "18–24 s",
+        "motion": "pincel",
+        "texto_pantalla": "Una casa también es lo que alimenta cuando ya nos fuimos.",
+        "vo": "Una casa también es lo que alimenta cuando ya nos fuimos.",
+        "destacado": "cuando ya nos fuimos"
+      },
+      {
+        "tiempo": "24–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Murmullo de sobremesa lejano y cubiertos; encima, guitarra criolla rasgueada muy suave, tempo de siesta.",
-    "portada": {"texto": "Nadie lo sacude"},
+    "portada": {
+      "texto": "Nadie lo sacude"
+    },
     "caption": "En toda casa hay reglas que nadie escribió.\nLa del mantel es la más tierna: no se sacude hasta que se va el último.\n¿Cuál es la regla no escrita de tu mesa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#poemaborrado", "#domingo", "#familia", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#domingo",
+      "#familia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-17_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Sol mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-17_REEL_02",
@@ -453,16 +1172,60 @@
     "duracion_s": 23,
     "voz_en_off": null,
     "storyboard": [
-      {"tiempo": "0–4 s", "motion": "afiche", "texto_pantalla": "Domingo, una y media.", "vo": ""},
-      {"tiempo": "4–8 s", "motion": "afiche", "texto_pantalla": "Falta uno.", "vo": ""},
-      {"tiempo": "8–13 s", "motion": "afiche", "texto_pantalla": "Nadie empieza a comer.", "vo": ""},
-      {"tiempo": "13–19 s", "motion": "pincel", "texto_pantalla": "Una casa es eso: la comida enfriándose porque falta uno.", "vo": "", "destacado": "porque falta uno"},
-      {"tiempo": "19–23 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–4 s",
+        "motion": "afiche",
+        "texto_pantalla": "Domingo, una y media.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "motion": "afiche",
+        "texto_pantalla": "Falta uno.",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "afiche",
+        "texto_pantalla": "Nadie empieza a comer.",
+        "vo": ""
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Una casa es eso: la comida enfriándose porque falta uno.",
+        "vo": "",
+        "destacado": "porque falta uno"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Reloj de pared como único pulso, con un acorde grave de órgano que aparece en el último afiche.",
-    "portada": {"texto": "Falta uno"},
+    "portada": {
+      "texto": "Falta uno"
+    },
     "caption": "Ninguna mesa empieza hasta que llega el que falta.\nEsa espera es otra forma de decir «sos de acá».\nMandáselo a quien siempre llega tarde al almuerzo.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#afiche", "#domingo", "#familia", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#domingo",
+      "#familia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-17_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 90,
+      "tonalidad": "Fa menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-17_REEL_03",
@@ -481,16 +1244,62 @@
     "duracion_s": 27,
     "voz_en_off": "Domingo. La parada. El colectivo que no llega. Llamo para avisar que voy tarde al almuerzo. Del otro lado: «Andá tranquilo, te tapamos el plato». Una casa es un plato tapado con otro plato, esperándote.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Domingo. La parada. El colectivo que no llega.", "vo": "Domingo. La parada. El colectivo que no llega."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "fabricio_ventana", "texto_pantalla": "Llamo para avisar que voy tarde al almuerzo.", "vo": "Llamo para avisar que voy tarde al almuerzo."},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Del otro lado: «Andá tranquilo, te tapamos el plato».", "vo": "Del otro lado: «Andá tranquilo, te tapamos el plato»."},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Una casa es un plato tapado con otro plato, esperándote.", "vo": "Una casa es un plato tapado con otro plato, esperándote.", "destacado": "esperándote"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "fabricio_ventana",
+        "texto_pantalla": "Domingo. La parada. El colectivo que no llega.",
+        "vo": "Domingo. La parada. El colectivo que no llega."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "fabricio_ventana",
+        "texto_pantalla": "Llamo para avisar que voy tarde al almuerzo.",
+        "vo": "Llamo para avisar que voy tarde al almuerzo."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Del otro lado: «Andá tranquilo, te tapamos el plato».",
+        "vo": "Del otro lado: «Andá tranquilo, te tapamos el plato»."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Una casa es un plato tapado con otro plato, esperándote.",
+        "vo": "Una casa es un plato tapado con otro plato, esperándote.",
+        "destacado": "esperándote"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Ambiente de calle de domingo, casi vacía; un bandoneón grave y lento entra con la última frase.",
-    "portada": {"texto": "Te tapamos el plato"},
+    "portada": {
+      "texto": "Te tapamos el plato"
+    },
     "caption": "Hay frases que valen más que cualquier «te quiero».\n«Te tapamos el plato» es una.\nMandáselo a quien te guarda la comida aunque llegues tarde.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#fotografiabyn", "#domingo", "#familia", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fotografiabyn",
+      "#domingo",
+      "#familia",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-17_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 83,
+      "tonalidad": "Re menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-18_REEL_01",
@@ -508,16 +1317,60 @@
     "duracion_s": 27,
     "voz_en_off": "A la casa: perdoná estos años en que te usé de depósito. Entraba, dejaba las llaves, me iba a dormir. Ni te miraba. Hoy abrí las ventanas, barrí abajo de la cama, regué el potus que resistió solo. Volví a casa hace años. Recién hoy me quedé.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "carta", "texto_pantalla": "A la casa: perdoná estos años en que te usé de depósito.", "vo": "A la casa: perdoná estos años en que te usé de depósito."},
-      {"tiempo": "5–11 s", "motion": "carta", "texto_pantalla": "Entraba, dejaba las llaves, me iba a dormir. Ni te miraba.", "vo": "Entraba, dejaba las llaves, me iba a dormir. Ni te miraba."},
-      {"tiempo": "11–17 s", "motion": "carta", "texto_pantalla": "Hoy abrí las ventanas, barrí abajo de la cama, regué el potus que resistió solo.", "vo": "Hoy abrí las ventanas, barrí abajo de la cama, regué el potus que resistió solo."},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Volví a casa hace años. Recién hoy me quedé.", "vo": "Volví a casa hace años. Recién hoy me quedé.", "destacado": "Recién hoy me quedé."},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "A la casa: perdoná estos años en que te usé de depósito.",
+        "vo": "A la casa: perdoná estos años en que te usé de depósito."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "carta",
+        "texto_pantalla": "Entraba, dejaba las llaves, me iba a dormir. Ni te miraba.",
+        "vo": "Entraba, dejaba las llaves, me iba a dormir. Ni te miraba."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "carta",
+        "texto_pantalla": "Hoy abrí las ventanas, barrí abajo de la cama, regué el potus que resistió solo.",
+        "vo": "Hoy abrí las ventanas, barrí abajo de la cama, regué el potus que resistió solo."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Volví a casa hace años. Recién hoy me quedé.",
+        "vo": "Volví a casa hace años. Recién hoy me quedé.",
+        "destacado": "Recién hoy me quedé."
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Guitarra acústica con cuerdas de acero, arpegio luminoso de mañana, con pájaros de fondo muy bajos.",
-    "portada": {"texto": "Carta a mi casa"},
+    "portada": {
+      "texto": "Carta a mi casa"
+    },
     "caption": "Se puede vivir años en un lugar sin habitarlo.\nEl día que volvés a quedarte, la casa se da cuenta.\n¿Qué fue lo primero que hiciste cuando volviste a la tuya?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#cartas", "#volverauno", "#reels", "#casa"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#volverauno",
+      "#reels",
+      "#casa"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-18_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 88,
+      "tonalidad": "Fa mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-18_REEL_02",
@@ -536,16 +1389,60 @@
     "duracion_s": 26,
     "voz_en_off": "Durante un tiempo fui una casa con las luces prendidas para que nadie pensara que estaba vacía. Hoy apagué todo. Me senté a oscuras, y no estaba vacía.",
     "storyboard": [
-      {"tiempo": "0–6 s", "motion": "palabra", "texto_pantalla": "Durante un tiempo\nfui una casa con las luces prendidas", "vo": "Durante un tiempo fui una casa con las luces prendidas"},
-      {"tiempo": "6–12 s", "motion": "palabra", "texto_pantalla": "para que nadie pensara\nque estaba vacía.", "vo": "para que nadie pensara que estaba vacía."},
-      {"tiempo": "12–17 s", "motion": "palabra", "texto_pantalla": "Hoy apagué todo.\nMe senté a oscuras", "vo": "Hoy apagué todo. Me senté a oscuras,"},
-      {"tiempo": "17–22 s", "motion": "pincel", "texto_pantalla": "y no estaba vacía.", "vo": "y no estaba vacía.", "destacado": "no estaba vacía"},
-      {"tiempo": "22–26 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–6 s",
+        "motion": "palabra",
+        "texto_pantalla": "Durante un tiempo\nfui una casa con las luces prendidas",
+        "vo": "Durante un tiempo fui una casa con las luces prendidas"
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "para que nadie pensara\nque estaba vacía.",
+        "vo": "para que nadie pensara que estaba vacía."
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hoy apagué todo.\nMe senté a oscuras",
+        "vo": "Hoy apagué todo. Me senté a oscuras,"
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "y no estaba vacía.",
+        "vo": "y no estaba vacía.",
+        "destacado": "no estaba vacía"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Piano con sordina, casi susurrado; el sonido se apaga junto con la página y vuelve en la firma.",
-    "portada": {"texto": "Hoy apagué todo"},
+    "portada": {
+      "texto": "Hoy apagué todo"
+    },
     "caption": "Hay gente que deja todas las luces prendidas para parecer habitada.\nEl día que apagás y te quedás, aparece alguien.\nMandáselo a quien necesita apagar un rato.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#volverauno", "#poesia", "#poesiaargentina", "#reels"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#volverauno",
+      "#poesia",
+      "#poesiaargentina",
+      "#reels"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-18_REEL_02_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 73,
+      "tonalidad": "Sol menor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "HUELGA_AFECTIVA_2027-01-18_REEL_03",
@@ -564,15 +1461,61 @@
     "duracion_s": 27,
     "voz_en_off": "Ese año la casa fue de todos. Una bici en el pasillo, cajas ajenas, un sillón que no elegí. Hoy despejé el pasillo. Lo crucé de punta a punta sin chocarme con nada. Así se siente volver.",
     "storyboard": [
-      {"tiempo": "0–5 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Ese año la casa fue de todos.", "vo": "Ese año la casa fue de todos."},
-      {"tiempo": "5–11 s", "motion": "foto", "foto": "book_pared_calle_2", "texto_pantalla": "Una bici en el pasillo, cajas ajenas, un sillón que no elegí.", "vo": "Una bici en el pasillo, cajas ajenas, un sillón que no elegí."},
-      {"tiempo": "11–17 s", "motion": "palabra", "texto_pantalla": "Hoy despejé el pasillo.", "vo": "Hoy despejé el pasillo."},
-      {"tiempo": "17–23 s", "motion": "pincel", "texto_pantalla": "Lo crucé de punta a punta sin chocarme con nada. Así se siente volver.", "vo": "Lo crucé de punta a punta sin chocarme con nada. Así se siente volver.", "destacado": "sin chocarme con nada"},
-      {"tiempo": "23–27 s", "motion": "firma", "texto_pantalla": "", "vo": ""}
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "foto": "book_pared_calle_2",
+        "texto_pantalla": "Ese año la casa fue de todos.",
+        "vo": "Ese año la casa fue de todos."
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "foto": "book_pared_calle_2",
+        "texto_pantalla": "Una bici en el pasillo, cajas ajenas, un sillón que no elegí.",
+        "vo": "Una bici en el pasillo, cajas ajenas, un sillón que no elegí."
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hoy despejé el pasillo.",
+        "vo": "Hoy despejé el pasillo."
+      },
+      {
+        "tiempo": "17–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Lo crucé de punta a punta sin chocarme con nada. Así se siente volver.",
+        "vo": "Lo crucé de punta a punta sin chocarme con nada. Así se siente volver.",
+        "destacado": "sin chocarme con nada"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
     ],
     "musica": "Bajo eléctrico redondo y batería con escobillas, tempo medio, sensación de aire que vuelve a circular.",
-    "portada": {"texto": "Hoy despejé el pasillo"},
+    "portada": {
+      "texto": "Hoy despejé el pasillo"
+    },
     "caption": "A veces volver a uno no es irse a ningún lado.\nEs sacar del pasillo lo que no elegiste.\n¿Qué estás por despejar vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
-    "hashtags": ["#huelgaafectiva", "#benjaminortega", "#volverauno", "#fotografiabyn", "#reels", "#casa"]
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#volverauno",
+      "#fotografiabyn",
+      "#reels",
+      "#casa"
+    ],
+    "audio": {
+      "archivo": "HUELGA_AFECTIVA_2027-01-18_REEL_03_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 89,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]
