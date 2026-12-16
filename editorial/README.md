@@ -11,12 +11,15 @@ Plan dic 2026 – mar 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles, 
 | `semana-01/hoja_contacto_*.jpg` | Vista de toda la semana de cada marca en una imagen. |
 | `semana-01/datos/*.json` | La fuente: un archivo por marca y formato (esquema en `semana-01/esquema.md`). Se edita acá y se regenera todo. |
 | `PROYECTO/<MARCA>/DICIEMBRE/SEMANA_01/` | Las imágenes finales en JPG: posts 1080×1350, carruseles 1080×1350 por diapositiva, portadas de reel 1080×1920 (texto dentro del área segura). Nombre: `MARCA_FECHA_FORMATO_NUMERO`. |
+| `direccion/` | **Dirección creativa:** relevamiento de tendencias, laboratorio A/B/C de piezas clave (las elegidas reemplazan a las de plantilla) y prototipos de reels animados. |
 | `plantillas/` | Los 12 planos maestros (`render.html`), ilustraciones de línea, exportador y generadores. |
 
 ## Cómo se regenera
 
 ```bash
 node plantillas/exportar.js semana-01            # todas las imágenes (o un filtro: ... semana-01 2026-12-15)
+node plantillas/exportar_lab.js                  # laboratorio A/B/C (correr antes que exportar.js si cambió)
+node plantillas/exportar_motion.js               # reels animados MP4
 node plantillas/documento.js semana-01           # los dos documentos de aprobación
 python3 plantillas/hoja_contacto.py semana-01    # hojas de contacto
 ```
@@ -32,7 +35,7 @@ Fotos reales: van en `assets/fotos/` y se asignan en `plantillas/fotos.js` (`"<i
 ## Pendientes y decisiones
 
 1. **Fechas:** la semana arranca el lun 15/12 y hoy es 16/12. Lo del 15 ya no se publica a tiempo: correr la semana un día o publicar el 15 y 16 juntos.
-2. **Fotos de Fabricio:** con las dos fotos recibidas (atardecer y palmera) ya están las portadas de los 2 carruseles y los 5 reels FB-06. Se repiten (4 y 3 veces): hacen falta más fotos para que no se note, y los reels igual hay que filmarlos.
+2. **Fotos de Fabricio:** con el book de Drive y las dos fotos sueltas, cada portada FB-06 tiene su foto (7 piezas, sin repetir). Las del book son de 2017. Los reels igual hay que filmarlos, salvo los dos prototipos animados.
 3. **Textos en primera persona:** esos FB-06 cuentan vivencias de Fabricio (sets, guiones viejos, por qué escribe en dos cuentas) que Claude no conoce: confirmarlas o reescribirlas.
 4. **Fotografía cinematográfica:** FB-02 y HA-03 tienen la foto descrita en cada pieza; mientras no esté, sale una atmósfera de color y grano.
 5. **Ilustración:** los 6 posts FB-03/HA-05 tienen dibujo de línea propio; en carruseles y portadas de esos planos hay un motivo geométrico provisorio para un ilustrador.

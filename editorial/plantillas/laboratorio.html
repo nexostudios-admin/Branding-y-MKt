@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Laboratorio A/B/C · FABBenok × Huelga Afectiva</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--n:#0B0B0D;--b:#F6F5F1;--az:#1E3BFF;--azn:#081238;--am:#FFD21F;--ham:#F6D11A;--hb:#F4F3EF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#666;display:flex;flex-wrap:wrap;gap:40px;padding:40px;font-family:Inter}
+.pz{position:relative;width:1080px;height:1350px;overflow:hidden;flex:none}
+.abs{position:absolute}
+.full{position:absolute;inset:0}
+.cover{width:100%;height:100%;object-fit:cover}
+.bn{filter:grayscale(1) contrast(1.12)}
+.grano::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.papel{background:var(--hb)}
+.papel::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;z-index:5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .82 0 0 0 0 .82 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23p)'/%3E%3C/svg%3E"),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='q'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23q)'/%3E%3C/svg%3E")}
+.pincel{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035 .9' numOctaves='3' seed='4'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='7'/%3E%3C/filter%3E%3Cpath filter='url(%23r)' fill='%23F6D11A' d='M8 22 C60 10 140 18 210 12 S350 8 392 18 L396 80 C330 92 250 84 170 90 S40 94 6 84 Z'/%3E%3C/svg%3E");
+  background-size:100% 80%;background-repeat:no-repeat;background-position:0 60%;-webkit-box-decoration-break:clone;padding:0 .1em}
+.firmaFB{font:600 22px/1.3 Inter;letter-spacing:.01em}
+.firmaFB span{display:block;font-weight:400;opacity:.7}
+.firmaHA{font:italic 400 32px/1.1 "EB Garamond"}
+.firmaHA span{display:block;font:500 18px/1.6 Inter;font-style:normal;letter-spacing:.04em;opacity:.7}
+.cond{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.2em}
+.mono{font-family:"IBM Plex Mono",monospace}
+.tag{position:absolute;top:22px;right:22px;z-index:50;background:#000;color:#fff;font:700 20px/1 "Barlow Condensed";letter-spacing:.15em;padding:8px 12px;display:none}
+</style>
+</head>
+<body>
+
+<!-- ============ P1 · FABBenok · «No confundas estar ocupado…» ============ -->
+<!-- A · Editorial premium: suizo, tipografía como protagonista -->
+<div class="pz" data-id="P1_A" style="background:var(--b);color:var(--n)">
+  <div class="abs cond" style="top:70px;left:80px;right:80px;display:flex;justify-content:space-between;font-size:20px;border-bottom:2px solid var(--n);padding-bottom:16px"><span>FABBenok</span><span>Nº 01 · Pensamiento</span><span>15.12.2026</span></div>
+  <div class="abs" style="top:150px;left:72px;font:400 300px/.86 Anton;letter-spacing:-.01em">OCUPADO</div>
+  <div class="abs" style="top:420px;left:80px;font:400 220px/.8 Anton;color:var(--am)">≠</div>
+  <div class="abs" style="top:600px;left:76px;font:400 162px/.9 Anton;color:var(--az)">CONSTRUYENDO</div>
+  <div class="abs" style="top:830px;left:80px;width:440px;font:500 36px/1.28 Inter;letter-spacing:-.01em">No confundas estar ocupado con estar construyendo algo que <b style="font-weight:800">realmente te importa.</b></div>
+  <div class="abs" style="top:830px;left:580px;width:420px;font:400 22px/1.5 Inter;opacity:.65;border-left:2px solid var(--n);padding-left:20px">La agenda llena da sensación de avance. La pregunta es otra: ¿qué de todo eso va a seguir existiendo dentro de un año?</div>
+  <div class="abs firmaFB" style="left:80px;bottom:70px">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+  <div class="abs" style="right:80px;bottom:78px;width:40px;height:40px;background:var(--am)"></div>
+</div>
+<!-- B · Experimental disruptiva: tipografía gigante + recorte + cinta -->
+<div class="pz grano" data-id="P1_B" style="background:var(--n);color:var(--b)">
+  <div class="abs" style="left:-150px;top:640px;transform:rotate(-90deg);transform-origin:center;font:400 470px/.8 Anton;color:#1b1b20;white-space:nowrap;width:1400px;margin-left:-260px">OCUPADO</div>
+  <img class="abs bn" src="../assets/fotos/recortes/book_estacion_anteojos.png" style="right:-120px;bottom:-60px;height:1250px">
+  <div class="abs cond" style="left:60px;top:430px;transform:rotate(-4deg);background:var(--am);color:var(--n);font-size:46px;letter-spacing:.06em;padding:12px 18px">No confundas estar ocupado</div>
+  <div class="abs cond" style="left:110px;top:520px;transform:rotate(2deg);background:var(--b);color:var(--n);font-size:46px;letter-spacing:.06em;padding:12px 18px">con estar construyendo</div>
+  <div class="abs cond" style="left:70px;top:610px;transform:rotate(-1.5deg);background:var(--az);color:var(--b);font-size:46px;letter-spacing:.06em;padding:12px 18px">algo que realmente te importa.</div>
+  <div class="abs firmaFB" style="left:60px;bottom:60px">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+<!-- C · Conceptual cinematográfica: fotograma con subtítulo -->
+<div class="pz grano" data-id="P1_C" style="background:#000;color:#fff">
+  <img class="full cover bn" src="../assets/fotos/book/book_parada_colectivo.jpg" style="object-position:50% 22%">
+  <div class="full" style="background:linear-gradient(180deg,rgba(8,18,56,.35),rgba(8,18,56,.1) 40%,rgba(0,0,0,.7) 85%);mix-blend-mode:multiply"></div>
+  <div class="abs" style="top:0;left:0;right:0;height:130px;background:#000"></div>
+  <div class="abs" style="bottom:0;left:0;right:0;height:170px;background:#000"></div>
+  <div class="abs cond" style="top:50px;left:60px;font-size:22px;color:var(--am)">Esc. 01 · Ocupado</div>
+  <div class="abs cond" style="top:50px;right:60px;font-size:22px;opacity:.75">FABBenok</div>
+  <div class="abs" style="bottom:210px;left:70px;right:70px;text-align:center;font:600 44px/1.3 Inter;color:var(--am);text-shadow:0 2px 10px rgba(0,0,0,.9)">No confundas estar ocupado con estar construyendo algo que realmente te importa.</div>
+  <div class="abs mono" style="bottom:66px;left:60px;font-size:20px;opacity:.6">00:09:00:00</div>
+  <div class="abs firmaFB" style="right:60px;bottom:52px;text-align:right">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+
+<!-- ============ P2 · FABBenok · portada de carrusel «Lo que un set me enseñó sobre la fe» ============ -->
+<!-- A · Portada de revista: el nombre detrás de la cabeza -->
+<div class="pz grano" data-id="P2_A" style="background:#111;color:#fff">
+  <img class="full cover bn" src="../assets/fotos/book/book_camara.jpg" style="object-position:50% 0%">
+  <div class="full" style="background:linear-gradient(180deg,rgba(8,18,56,.55),rgba(8,18,56,.0) 30%,rgba(8,18,56,.0) 50%,rgba(8,18,56,.92) 88%)"></div>
+  <div class="abs" style="top:84px;left:0;right:0;text-align:center;font:400 268px/.9 Anton;letter-spacing:-.005em;color:var(--b)">FABBENOK</div>
+  <img class="full cover bn" src="../assets/fotos/recortes/book_camara.png" style="object-position:50% 0%">
+  <div class="abs cond" style="top:40px;left:60px;font-size:20px;color:var(--am)">Dic 2026 · Notas</div>
+  <div class="abs cond" style="top:40px;right:60px;font-size:20px;color:var(--am)">Nº 01</div>
+  <div class="abs" style="left:60px;bottom:250px;width:620px;font:400 104px/.95 Anton;text-transform:uppercase">Lo que un set me enseñó sobre <span style="color:var(--am)">la fe</span></div>
+  <div class="abs" style="left:60px;bottom:170px;font:500 32px/1.3 Inter">Notas de un productor a fin de año.</div>
+  <div class="abs cond" style="left:60px;bottom:70px;font-size:20px;opacity:.8">Deslizá →</div>
+  <div class="abs firmaFB" style="right:60px;bottom:62px;text-align:right">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+<!-- B · Collage: tira de película, papel y cinta -->
+<div class="pz grano" data-id="P2_B" style="background:var(--az);color:var(--n)">
+  <div class="abs" style="left:-100px;top:300px;width:1400px;height:330px;background:#0d0d10;transform:rotate(-9deg);display:flex;align-items:center;gap:22px;padding:0 30px;
+       box-shadow:0 20px 40px rgba(0,0,0,.35)">
+    <div class="abs" style="left:0;right:0;top:16px;height:22px;background:repeating-linear-gradient(90deg,#f6f5f1 0 26px,transparent 26px 52px)"></div>
+    <div class="abs" style="left:0;right:0;bottom:16px;height:22px;background:repeating-linear-gradient(90deg,#f6f5f1 0 26px,transparent 26px 52px)"></div>
+  </div>
+  <img class="abs bn" src="../assets/fotos/recortes/book_camara.png" style="left:330px;top:120px;height:1180px;filter:grayscale(1) contrast(1.25) drop-shadow(18px 18px 0 rgba(0,0,0,.35))">
+  <div class="abs" style="left:56px;top:770px;width:560px;background:var(--b);padding:34px 36px 40px;transform:rotate(-3deg);box-shadow:10px 14px 0 rgba(0,0,0,.25)">
+    <div class="cond" style="font-size:20px;color:var(--az);margin-bottom:16px">Notas de un productor a fin de año</div>
+    <div style="font:800 66px/1 Inter;letter-spacing:-.03em">Lo que un set me enseñó sobre la fe</div>
+  </div>
+  <div class="abs" style="left:420px;top:745px;width:170px;height:46px;background:rgba(255,210,31,.85);transform:rotate(8deg)"></div>
+  <div class="abs cond" style="right:60px;top:70px;border:4px solid var(--am);color:var(--am);font-size:34px;padding:8px 16px;transform:rotate(6deg)">Toma 12</div>
+  <div class="abs firmaFB" style="left:60px;bottom:60px;color:var(--b)">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+<!-- C · Claqueta: el objeto del oficio como metáfora -->
+<div class="pz grano" data-id="P2_C" style="background:var(--n);color:var(--b)">
+  <div class="abs" style="left:110px;top:170px;width:860px;transform:rotate(-2deg)">
+    <div style="height:110px;background:repeating-linear-gradient(-45deg,var(--b) 0 60px,var(--n) 60px 120px);border:6px solid var(--b);transform:rotate(-8deg);transform-origin:left bottom"></div>
+    <div style="height:90px;background:repeating-linear-gradient(45deg,var(--b) 0 60px,var(--n) 60px 120px);border:6px solid var(--b);border-top:0"></div>
+    <div style="background:#141418;border:6px solid var(--b);border-top:0;padding:30px 36px" class="cond">
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;font-size:24px">
+        <div style="border-bottom:2px solid #555;padding:10px 0">Producción<br><b style="font:400 64px/1.1 Anton;letter-spacing:0;color:var(--am)">FE</b></div>
+        <div style="border-bottom:2px solid #555;padding:10px 0">Escena<br><b style="font:400 64px/1.1 Anton;letter-spacing:0">12</b></div>
+        <div style="border-bottom:2px solid #555;padding:10px 0">Toma<br><b style="font:400 64px/1.1 Anton;letter-spacing:0">1</b></div>
+      </div>
+      <div style="font-size:24px;padding-top:18px">Director · F. B. Ortega &nbsp;&nbsp; Fecha · 17.12.2026</div>
+    </div>
+  </div>
+  <div class="abs" style="left:90px;right:90px;top:780px;font:400 112px/.95 Anton;text-transform:uppercase">Lo que un set me enseñó sobre <span style="color:var(--am)">la fe</span></div>
+  <div class="abs" style="left:90px;top:1110px;font:500 32px/1.3 Inter;opacity:.85">Notas de un productor a fin de año.</div>
+  <div class="abs firmaFB" style="left:90px;bottom:60px">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+
+<!-- ============ P3 · FABBenok · «No confundas seguir a todos con encontrar tu camino.» ============ -->
+<!-- A · Minimalismo conceptual: una flecha que no sigue -->
+<div class="pz" data-id="P3_A" style="background:var(--b);color:var(--n)">
+  <svg class="abs" style="left:90px;top:120px" width="900" height="720" viewBox="0 0 900 720" id="flechas"></svg>
+  <div class="abs" style="left:90px;top:900px;width:860px;font:800 72px/1.05 Inter;letter-spacing:-.035em">No confundas seguir a todos con encontrar <span style="color:var(--az)">tu camino.</span></div>
+  <div class="abs firmaFB" style="left:90px;bottom:70px">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+<!-- B · Tipografía experimental: la multitud hecha de texto -->
+<div class="pz" data-id="P3_B" style="background:var(--n);color:var(--b)">
+  <div class="abs" id="multitud" style="left:-40px;top:-30px;width:1300px;transform:rotate(-6deg)"></div>
+  <div class="abs" style="left:-20px;top:700px;transform:rotate(-6deg);background:var(--am);color:var(--n);font:400 104px/1 Anton;padding:12px 40px 12px 70px;white-space:nowrap;box-shadow:0 30px 60px rgba(0,0,0,.6)">ENCONTRAR TU CAMINO</div>
+  <div class="abs" style="left:70px;bottom:150px;width:700px;font:600 36px/1.25 Inter;background:var(--n);padding:18px 22px">No confundas seguir a todos con encontrar tu camino.</div>
+  <div class="abs firmaFB" style="left:92px;bottom:56px;background:var(--n);padding:6px 0">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+<!-- C · Cinematográfica: la multitud en el andén -->
+<div class="pz grano" data-id="P3_C" style="background:#000;color:#fff">
+  <img class="full cover bn" src="../assets/fotos/book/book_anden_subte.jpg" style="object-position:68% 50%;filter:grayscale(1) contrast(1.15) blur(0)">
+  <div class="full" style="background:linear-gradient(180deg,rgba(8,18,56,.2),rgba(8,18,56,.1) 50%,rgba(0,0,0,.75) 90%)"></div>
+  <div class="abs" style="top:0;left:0;right:0;height:130px;background:#000"></div>
+  <div class="abs" style="bottom:0;left:0;right:0;height:170px;background:#000"></div>
+  <div class="abs cond" style="top:50px;left:60px;font-size:22px;color:var(--am)">Esc. 07 · Andén</div>
+  <div class="abs" style="bottom:210px;left:70px;right:70px;text-align:center;font:600 46px/1.3 Inter;color:var(--am);text-shadow:0 2px 10px rgba(0,0,0,.9)">No confundas seguir a todos con encontrar tu camino.</div>
+  <div class="abs firmaFB" style="right:60px;bottom:52px;text-align:right">Fabricio Benjamín Ortega<span>@fabbenok</span></div>
+</div>
+
+<!-- ============ P4 · Huelga · «No todo amor necesita un lugar donde quedarse.» ============ -->
+<!-- A · Afiche negro cuadrado pegado sobre la página -->
+<div class="pz papel" data-id="P4_A" style="color:#141414">
+  <div class="abs" style="left:90px;top:150px;width:900px;height:900px;background:#0b0b0b;color:var(--hb);padding:90px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 2px 0 rgba(0,0,0,.08),0 30px 50px -30px rgba(0,0,0,.35);transform:rotate(-.6deg)">
+    <div style="font:400 118px/1 Anton;text-transform:uppercase">No todo amor necesita <span class="pincel" style="color:#0b0b0b">un lugar donde quedarse.</span></div>
+  </div>
+  <div class="abs cond" style="left:90px;top:80px;font-size:22px">Huelga Afectiva</div>
+  <div class="abs cond" style="right:90px;top:80px;font-size:22px">Fragmento 01</div>
+  <div class="abs firmaHA" style="left:90px;bottom:90px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+<!-- B · Experimental: la palabra que no se queda -->
+<div class="pz papel" data-id="P4_B" style="color:#141414">
+  <div class="abs cond" style="left:90px;top:80px;font-size:22px">Huelga Afectiva</div>
+  <div class="abs" style="left:90px;top:200px;width:900px;font:400 96px/1.08 'EB Garamond'">No todo amor necesita un lugar donde</div>
+  <div class="abs" id="quedarse" style="left:90px;top:640px;width:900px;height:700px"></div>
+  <div class="abs firmaHA" style="left:90px;bottom:90px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+<!-- C · Cinematográfica: la espera, sin rostro, con la línea intervenida -->
+<div class="pz grano" data-id="P4_C" style="background:#000;color:var(--hb)">
+  <img class="full cover" src="../assets/fotos/ha_espera_bn.jpg" style="object-position:50% 50%">
+  <svg class="full" viewBox="0 0 1080 1350" preserveAspectRatio="none" style="mix-blend-mode:multiply">
+    <filter id="rr"><feTurbulence type="fractalNoise" baseFrequency=".02 .5" numOctaves="3" seed="2"/><feDisplacementMap in="SourceGraphic" scale="16"/></filter>
+    <path filter="url(#rr)" d="M492 400 C430 560 300 860 150 1180 L190 1192 C340 870 470 570 520 405 Z" fill="#F6D11A"/>
+  </svg>
+  <div class="full" style="background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 55%,rgba(0,0,0,.8) 92%)"></div>
+  <div class="abs cond" style="left:80px;top:80px;font-size:22px">Huelga Afectiva</div>
+  <div class="abs" style="left:80px;right:80px;bottom:210px;font:italic 400 70px/1.15 'EB Garamond'">No todo amor necesita un lugar donde quedarse.</div>
+  <div class="abs firmaHA" style="left:80px;bottom:80px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+
+<!-- ============ P5 · Huelga · poema 01 «Amar sin pertenecer» ============ -->
+<!-- A · Página de libro -->
+<div class="pz papel" data-id="P5_A" style="color:#141414">
+  <div class="abs cond" style="left:120px;right:120px;top:90px;display:flex;justify-content:space-between;font-size:18px;opacity:.7"><span>Huelga Afectiva</span><span>Amar sin pertenecer</span></div>
+  <div class="abs" style="left:120px;right:120px;top:190px;font:400 42px/1.45 'EB Garamond'">
+    <p><span style="float:left;font:400 168px/.8 Anton;margin:10px 18px 0 0">N</span>o todo lo que amamos tiene que quedarse.</p>
+    <p style="margin-top:.7em">Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino.</p>
+    <p style="margin-top:.7em">Y está bien.</p>
+    <p style="margin-top:.7em">Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.</p>
+    <p style="margin-top:.7em">A veces amar también consiste en <span class="pincel">dejar al otro ser libre</span> sin convertir nuestra tristeza en una deuda.</p>
+  </div>
+  <div class="abs firmaHA" style="left:120px;bottom:100px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+  <div class="abs" style="right:120px;bottom:108px;font:italic 400 26px/1 'EB Garamond';opacity:.7">— 01 —</div>
+</div>
+<!-- B · Experimental: el verso que sostiene el poema -->
+<div class="pz papel" data-id="P5_B" style="color:#141414">
+  <div class="abs cond" style="left:90px;top:80px;font-size:22px">Amar sin pertenecer</div>
+  <div class="abs" style="left:90px;top:170px;width:620px;font:400 34px/1.4 'EB Garamond'">No todo lo que amamos tiene que quedarse.<br><br>Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino.</div>
+  <div class="abs" style="left:60px;top:560px;font:400 250px/.85 Anton;text-transform:uppercase;transform:rotate(-3deg)"><span class="pincel">Y está</span><br>bien.</div>
+  <div class="abs" style="right:90px;top:820px;width:520px;text-align:right;font:400 34px/1.4 'EB Garamond'">Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.<br><br>A veces amar también consiste en dejar al otro ser libre sin convertir nuestra tristeza en una deuda.</div>
+  <div class="abs firmaHA" style="left:90px;bottom:80px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+<!-- C · Créditos finales -->
+<div class="pz grano" data-id="P5_C" style="background:#0a0a0a;color:var(--hb);text-align:center">
+  <div class="abs cond" style="left:0;right:0;top:110px;font-size:22px;color:var(--ham)">Amar sin pertenecer</div>
+  <div class="abs" style="left:150px;right:150px;top:200px;font:400 36px/1.5 'EB Garamond'">
+    No todo lo que amamos tiene que quedarse.<br><br>Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino.<br><br><i style="color:var(--ham)">Y está bien.</i><br><br>Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.<br><br>A veces amar también consiste en dejar al otro ser libre sin convertir nuestra tristeza en una deuda.
+  </div>
+  <div class="abs firmaHA" style="left:0;right:0;bottom:90px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+
+<!-- ============ P6 · Huelga · «Entregar lo que sentís no obliga a nadie a devolverlo.» ============ -->
+<!-- A · Afiche negro -->
+<div class="pz" data-id="P6_A" style="background:#0b0b0b;color:var(--hb)">
+  <div class="abs cond" style="left:90px;top:80px;font-size:22px">Huelga Afectiva</div>
+  <div class="abs" style="left:90px;right:90px;top:330px;font:400 128px/1 Anton;text-transform:uppercase">Entregar lo que sentís <span class="pincel" style="color:#0b0b0b">no obliga a nadie</span> a devolverlo.</div>
+  <div class="abs firmaHA" style="left:90px;bottom:90px">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+<!-- B · El ticket: el amor no es una transacción -->
+<div class="pz grano" data-id="P6_B" style="background:#0b0b0b;color:#141414">
+  <div class="abs mono" style="left:170px;top:190px;width:740px;background:var(--hb);padding:64px 60px 76px;transform:rotate(-2deg);
+       -webkit-mask:linear-gradient(#000,#000) 0 22px/100% calc(100% - 44px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 0 0/32px 22px repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 0 100%/32px 22px repeat-x">
+    <div style="text-align:center;font:700 34px/1 'Barlow Condensed';letter-spacing:.3em">HUELGA AFECTIVA</div>
+    <div style="text-align:center;font-size:18px;margin-top:10px;opacity:.7">San Martín · 19.12.2026 · 22:00</div>
+    <div style="border-top:2px dashed #141414;margin:30px 0"></div>
+    <div style="display:flex;justify-content:space-between;font-size:24px"><span>LO QUE SENTÍ</span><span>ENTREGADO</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:24px;margin-top:12px"><span>CANTIDAD</span><span>TODO</span></div>
+    <div style="display:flex;justify-content:space-between;font-size:24px;margin-top:12px"><span>PRECIO</span><span>—</span></div>
+    <div style="border-top:2px dashed #141414;margin:30px 0"></div>
+    <div style="font:400 50px/1.2 'EB Garamond';text-align:center">Entregar lo que sentís no obliga a nadie a devolverlo.</div>
+    <div style="border-top:2px dashed #141414;margin:30px 0 20px"></div>
+    <div style="text-align:center;font-size:18px;opacity:.75">Benjamín Ortega · @huelga.afectiva · @fabbenok</div>
+    <div style="height:70px;margin-top:26px;background:repeating-linear-gradient(90deg,#141414 0 3px,transparent 3px 7px,#141414 7px 8px,transparent 8px 13px)"></div>
+  </div>
+  <div class="abs cond" style="left:640px;top:1010px;transform:rotate(-10deg);border:7px solid var(--ham);color:var(--ham);font-size:40px;letter-spacing:.12em;padding:14px 20px;opacity:.95;mix-blend-mode:normal;line-height:1.1;text-align:center">No requiere<br>devolución</div>
+</div>
+<!-- C · Fotograma negro con subtítulo -->
+<div class="pz grano" data-id="P6_C" style="background:#0a0a0a;color:var(--hb)">
+  <div class="abs" style="left:0;right:0;top:0;height:220px;background:#000"></div>
+  <div class="abs" style="left:0;right:0;bottom:0;height:220px;background:#000"></div>
+  <div class="abs" style="left:0;right:0;top:220px;bottom:220px;background:radial-gradient(60% 50% at 50% 45%,#2a2a2a,#0a0a0a)"></div>
+  <div class="abs mono" style="left:70px;top:150px;font-size:20px;opacity:.5">19.12 · 22:00</div>
+  <div class="abs" style="left:120px;right:120px;top:520px;text-align:center;font:italic 400 64px/1.25 'EB Garamond'">Entregar lo que sentís<br>no obliga a nadie<br><span style="color:var(--ham)">a devolverlo.</span></div>
+  <div class="abs firmaHA" style="left:0;right:0;bottom:70px;text-align:center">Benjamín Ortega<span>@huelga.afectiva · @fabbenok</span></div>
+</div>
+
+<script>
+// P3_A: grilla de flechas, una sola sale de la fila
+(function(){
+  const s=document.getElementById('flechas'); let h='';
+  const cols=7, rows=6, w=900/cols, hh=720/rows;
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+    const x=c*w+w/2, y=r*hh+hh/2, uno=(r===2&&c===4);
+    const col=uno?'#1E3BFF':'#b9b8b3', rot=uno?-45:0;
+    h+=`<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M-34 0 H30 M14 -16 L32 0 L14 16" stroke="${col}" stroke-width="${uno?9:6}" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    if(uno) h+=`<circle cx="${x+40}" cy="${y-40}" r="14" fill="#FFD21F"/>`;
+  }
+  s.innerHTML=h;
+})();
+// P3_B: muchas líneas iguales
+(function(){
+  const m=document.getElementById('multitud'); let h='';
+  for(let i=0;i<13;i++) h+=`<div style="font:400 118px/1 Anton;white-space:nowrap;color:transparent;-webkit-text-stroke:2px ${i%2?'#3a3a42':'#55555f'};margin-left:${(i%3)*-90}px">SEGUIR A TODOS · SEGUIR A TODOS · SEGUIR A TODOS</div>`;
+  m.innerHTML=h;
+})();
+// P4_B: la palabra que se va
+(function(){
+  const q=document.getElementById('quedarse'); const L='quedarse.'.split('');
+  const pos=[[0,0,0],[78,8,3],[150,30,-6],[222,70,10],[290,130,-14],[350,215,22],[420,320,-30],[520,440,48],[660,600,80]];
+  q.innerHTML=L.map((c,i)=>`<span style="position:absolute;left:${pos[i][0]}px;top:${pos[i][1]}px;transform:rotate(${pos[i][2]}deg);font:400 ${i<5?96:96-(i-4)*6}px/1 'EB Garamond';opacity:${1-i*.07}">${c}</span>`).join('')
+    + `<span class="pincel" style="position:absolute;left:-8px;top:12px;width:330px;height:90px;z-index:-1"></span>`;
+})();
+</script>
+</body>
+</html>

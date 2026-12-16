@@ -36,5 +36,11 @@ const numSemana = semana.replace(/\D/g,'').padStart(2,'0');
     }
   }
   await b.close();
+  // Piezas elegidas en el laboratorio A/B/C reemplazan a la versión de plantilla
+  const eleg = path.join(raiz, 'direccion', 'elegidas.json');
+  if (fs.existsSync(eleg)) for (const [lab, destino] of Object.entries(JSON.parse(fs.readFileSync(eleg, 'utf8')))) {
+    const src = path.join(raiz, 'direccion', 'laboratorio', lab + '.jpg'), dst = path.join(raiz, 'PROYECTO', destino);
+    if (fs.existsSync(src) && fs.existsSync(path.dirname(dst)) && (!filtro || destino.includes(filtro))) fs.copyFileSync(src, dst);
+  }
   console.log(`${items.length} piezas, ${total} imágenes`);
 })();

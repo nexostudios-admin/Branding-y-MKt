@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Motion · prototipos de reel</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--n:#0B0B0D;--b:#F6F5F1;--az:#1E3BFF;--am:#FFD21F;--ham:#F6D11A;--hb:#F4F3EF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#333}
+.reel{position:relative;width:1080px;height:1920px;overflow:hidden;display:none}
+.reel.on{display:block}
+.abs{position:absolute}
+.cond{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.2em}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes in{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes inS{from{opacity:0;transform:scale(1.6)}to{opacity:1;transform:scale(1)}}
+@keyframes out{to{opacity:0}}
+@keyframes tachar{from{width:0}to{width:104%}}
+@keyframes ancho{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes sube{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes negro{from{opacity:0}to{opacity:1}}
+/* ---------- Reel FABBenok ---------- */
+#fab{background:#000;color:#fff}
+#fab .foto{position:absolute;left:0;right:0;top:200px;bottom:200px;background:url('../assets/fotos/book/book_parada_colectivo.jpg') 55% 0%/cover;filter:grayscale(1) contrast(1.15);transform-origin:50% 0;animation:kb 12s linear both}
+#fab .tono{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,56,.55),rgba(8,18,56,.15) 40%,rgba(0,0,0,.85) 90%)}
+#fab .lb{position:absolute;left:0;right:0;height:200px;background:#000}
+#fab .ocupado{left:70px;top:900px;font:400 250px/.9 Anton;animation:inS .5s .6s cubic-bezier(.2,.8,.2,1) both, out .3s 5.4s both}
+#fab .raya{position:absolute;left:-2%;top:46%;height:34px;background:var(--am);animation:tachar .35s 2.2s cubic-bezier(.7,0,.3,1) both}
+#fab .pregunta{left:76px;top:1160px;font:600 54px/1.2 Inter;animation:in .5s 2.9s both, out .3s 5.4s both}
+#fab .const{left:70px;top:700px;display:flex;font:400 150px/.9 Anton;color:var(--am)}
+#fab .const span{display:inline-block;animation:sube .28s both}
+#fab .const-wrap{overflow:hidden;animation:out .3s 8.6s both}
+#fab .frase{left:80px;right:80px;bottom:300px;text-align:center;font:600 48px/1.3 Inter;color:var(--am);text-shadow:0 2px 12px #000;animation:in .6s 9.1s both}
+#fab .cierre{position:absolute;inset:0;background:var(--n);animation:negro .4s 10.6s both;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+#fab .cierre .logo{font:400 150px/1 Anton;letter-spacing:.02em}
+#fab .cierre .logo i{font-style:normal;color:var(--am)}
+#fab .cierre .lema{font-size:30px;color:var(--am)}
+#fab .esc{top:120px;left:70px;font-size:26px;color:var(--am);animation:fade .4s .2s both}
+/* ---------- Reel Huelga ---------- */
+#ha{background:var(--hb);color:#141414}
+#ha::before{content:"";position:absolute;inset:0;opacity:.55;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .82 0 0 0 0 .82 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23p)'/%3E%3C/svg%3E")}
+#ha .marca{top:300px;left:110px;font-size:26px;animation:fade .6s .2s both}
+#ha .texto{z-index:1;isolation:isolate;left:110px;right:110px;top:560px;font:400 84px/1.22 "EB Garamond"}
+#ha .texto span{opacity:0;animation:fade .45s both}
+#ha .pin{position:absolute;z-index:-1;background:var(--ham);border-radius:10px 4px 12px 3px;transform:rotate(-1deg);animation:ancho .9s cubic-bezier(.6,0,.3,1) both}
+#ha .firma{left:110px;bottom:420px;animation:in .8s 9.6s both}
+#ha .firma b{display:block;font:italic 400 60px/1 "EB Garamond"}
+#ha .firma span{display:block;font:500 26px/1.8 Inter;opacity:.7}
+#ha .lema{left:110px;bottom:330px;font-size:24px;opacity:.55;animation:fade .8s 10.2s both}
+</style>
+</head>
+<body>
+
+<div class="reel" id="fab">
+  <div class="foto"></div><div class="tono"></div>
+  <div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>
+  <div class="abs cond esc">Esc. 01 · Ocupado</div>
+  <div class="abs ocupado">OCUPADO<div class="raya"></div></div>
+  <div class="abs pregunta">¿O construyendo algo<br>que te importa?</div>
+  <div class="abs const-wrap" style="left:70px;top:960px;height:150px"><div class="const" id="const"></div></div>
+  <div class="abs frase">No confundas estar ocupado con estar construyendo algo que realmente te importa.</div>
+  <div class="cierre"><div class="logo">FAB<i>BEN</i>OK</div><div class="cond lema">Ideas que mueven.</div><div style="font:500 30px/1.4 Inter;opacity:.8">Fabricio Benjamín Ortega · @fabbenok</div></div>
+</div>
+
+<div class="reel" id="ha">
+  <div class="abs cond marca">Huelga Afectiva</div>
+  <div class="abs texto" id="hatexto"></div>
+  <div class="abs firma"><b>Benjamín Ortega</b><span>@huelga.afectiva · @fabbenok</span></div>
+  <div class="abs cond lema">Palabras que dejan huella.</div>
+</div>
+
+<script>
+// CONSTRUYENDO aparece letra por letra (6,0 s a 7,1 s)
+document.getElementById('const').innerHTML = 'CONSTRUYENDO'.split('').map((c,i)=>`<span style="animation-delay:${6 + i*0.09}s">${c}</span>`).join('');
+// Huelga: la frase aparece palabra por palabra; el pincel pinta el final
+(function(){
+  const frase = 'Hay conversaciones que no cambian nada, pero te muestran todo lo que necesitabas entender.';
+  const dest = 'todo lo que necesitabas entender';
+  const i = frase.indexOf(dest);
+  const pal = s => s.split(' ').filter(Boolean);
+  const a = pal(frase.slice(0,i)), d = pal(dest), z = frase.slice(i+dest.length);
+  let t = 0.8, h = '';
+  for (const w of a){ h += `<span style="animation-delay:${t}s">${w}</span> `; t += (w.endsWith(',')?0.55:0.24); }
+  t += 0.4;
+  h += `<em style="font-style:normal;position:relative;display:inline">`;
+  for (const w of d){ h += `<span style="animation-delay:${t}s">${w}</span> `; t += 0.3; }
+  h = h.trimEnd() + `<span style="animation-delay:${t}s">${z}</span></em>`;
+  const el = document.getElementById('hatexto'); el.innerHTML = h;
+  window.__pincelT = t + 0.3;
+})();
+// pinceladas debajo de cada renglón del destacado
+window.prepararPincel = function(){
+  const em = document.querySelector('#hatexto em'); const caja = document.getElementById('hatexto').getBoundingClientRect();
+  [...em.getClientRects()].forEach((r,k)=>{
+    const p=document.createElement('div'); p.className='pin';
+    Object.assign(p.style,{left:(r.left-caja.left-8)+'px',top:(r.top-caja.top+r.height*.42)+'px',width:(r.width+16)+'px',height:(r.height*.5)+'px',animationDelay:(window.__pincelT+k*0.7)+'s'});
+    document.getElementById('hatexto').appendChild(p);
+  });
+};
+window.mostrar = id => { document.querySelectorAll('.reel').forEach(r=>r.classList.toggle('on', r.id===id)); if(id==='ha') prepararPincel(); };
+window.irA = t => { document.getAnimations().forEach(a => { a.pause(); a.currentTime = t*1000; }); };
+</script>
+</body>
+</html>
