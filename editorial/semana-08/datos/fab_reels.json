@@ -65,7 +65,16 @@
       "#trabajo",
       "#tipografia",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-02_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 80,
+      "tonalidad": "Do menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-02_REEL_02",
@@ -135,7 +144,16 @@
       "#fotocopia",
       "#procesovisible",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-02_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 80,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-02_REEL_03",
@@ -204,7 +222,16 @@
       "#limites",
       "#primerapersona",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-02_REEL_03_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 84,
+      "tonalidad": "La menor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-03_REEL_01",
@@ -272,7 +299,16 @@
       "#procesovisible",
       "#inteligenciaemocional",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-03_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 100,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-03_REEL_02",
@@ -341,7 +377,16 @@
       "#collage",
       "#decisiones",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-03_REEL_02_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 93,
+      "tonalidad": "La mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-03_REEL_03",
@@ -405,7 +450,16 @@
       "#pausa",
       "#cine",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-03_REEL_03_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 82,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-04_REEL_01",
@@ -470,7 +524,16 @@
       "#decisiones",
       "#primerapersona",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-04_REEL_01_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 84,
+      "tonalidad": "Sol mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-04_REEL_02",
@@ -534,7 +597,16 @@
       "#cine",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-04_REEL_02_MUSICA.mp3",
+      "estilo": "Suspenso irónico",
+      "bpm": 99,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-04_REEL_03",
@@ -602,7 +674,16 @@
       "#prejuicios",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-04_REEL_03_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 91,
+      "tonalidad": "La menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-05_REEL_01",
@@ -672,7 +753,16 @@
       "#emprendimiento",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-05_REEL_01_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 98,
+      "tonalidad": "Mi mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-05_REEL_02",
@@ -742,7 +832,16 @@
       "#cine",
       "#constancia",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-05_REEL_02_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 91,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-05_REEL_03",
@@ -810,7 +909,16 @@
       "#tipografia",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-05_REEL_03_MUSICA.mp3",
+      "estilo": "Percusión que crece",
+      "bpm": 94,
+      "tonalidad": "Sol menor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-06_REEL_01",
@@ -831,7 +939,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_golf",
+        "motion": "clip",
+        "clip": "fabricio_golf",
         "foto": "fabricio_espejo",
         "texto_pantalla": "Esa idea que contás en voz baja.",
         "vo": null
@@ -875,7 +984,16 @@
       "#entusiasmo",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-06_REEL_01_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 71,
+      "tonalidad": "Do mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-06_REEL_02",
@@ -945,7 +1063,16 @@
       "#autoconocimiento",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-06_REEL_02_MUSICA.mp3",
+      "estilo": "Beat instrumental",
+      "bpm": 95,
+      "tonalidad": "Re mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-06_REEL_03",
@@ -966,7 +1093,8 @@
     "storyboard": [
       {
         "tiempo": "0–5 s",
-        "motion": "clip", "clip": "fabricio_auto_a",
+        "motion": "clip",
+        "clip": "fabricio_auto_a",
         "foto": "book_pared_calle",
         "texto_pantalla": "¿Qué harías hoy si nadie te pidiera nada?",
         "vo": "¿Qué harías hoy si nadie te pidiera nada?"
@@ -1009,7 +1137,16 @@
       "#cine",
       "#preguntas",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-06_REEL_03_MUSICA.mp3",
+      "estilo": "Guitarra",
+      "bpm": 96,
+      "tonalidad": "Sol mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-07_REEL_01",
@@ -1074,7 +1211,16 @@
       "#tristeza",
       "#primerapersona",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-07_REEL_01_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 82,
+      "tonalidad": "Re mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-07_REEL_02",
@@ -1101,7 +1247,8 @@
       },
       {
         "tiempo": "3–8 s",
-        "motion": "clip", "clip": "fabricio_traje_b",
+        "motion": "clip",
+        "clip": "fabricio_traje_b",
         "foto": "book_avenida",
         "texto_pantalla": "La fe no te saca de la avenida.",
         "vo": null
@@ -1138,7 +1285,16 @@
       "#domingo",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-07_REEL_02_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 84,
+      "tonalidad": "Si♭ mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-07_REEL_03",
@@ -1202,7 +1358,16 @@
       "#descanso",
       "#cine",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-07_REEL_03_MUSICA.mp3",
+      "estilo": "Cuerdas y piano",
+      "bpm": 67,
+      "tonalidad": "Mi mayor",
+      "lufs": -20,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-08_REEL_01",
@@ -1266,7 +1431,16 @@
       "#primerapersona",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-08_REEL_01_MUSICA.mp3",
+      "estilo": "Piano de sala, íntimo",
+      "bpm": 69,
+      "tonalidad": "Mi mayor",
+      "lufs": -18,
+      "pensada_para_voz": true,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-08_REEL_02",
@@ -1335,7 +1509,16 @@
       "#pausa",
       "#cine",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-08_REEL_02_MUSICA.mp3",
+      "estilo": "Ambient electrónico cálido",
+      "bpm": 87,
+      "tonalidad": "Do mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   },
   {
     "id": "FABBENOK_2027-02-08_REEL_03",
@@ -1403,6 +1586,15 @@
       "#emociones",
       "#sentir",
       "#reels"
-    ]
+    ],
+    "audio": {
+      "archivo": "FABBENOK_2027-02-08_REEL_03_MUSICA.mp3",
+      "estilo": "Piano cinematográfico con pulso",
+      "bpm": 88,
+      "tonalidad": "Sol mayor",
+      "lufs": -14,
+      "pensada_para_voz": false,
+      "licencia": "Composición original generada para el proyecto (sin samples ni obras de terceros). Uso libre en todas las cuentas de la marca."
+    }
   }
 ]
