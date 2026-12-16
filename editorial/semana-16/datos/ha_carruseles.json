@@ -1,0 +1,420 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que me quedo de estos meses",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "LO QUE ME QUEDO DE ESTOS MESES",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "NO TRAJE TROFEOS.",
+        "texto": "Traje cosas chicas que todavía sirven.",
+        "destacado": "cosas chicas"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "DE DICIEMBRE: CONTAR LAS SILLAS SIN RENCOR.",
+        "destacado": "SIN RENCOR"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "DE ENERO: QUE UNA CASA SE ARREGLA DE ADENTRO."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "DE FEBRERO: QUE EL CUERPO SE ACUERDA ANTES QUE YO.",
+        "destacado": "ANTES QUE YO"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "DE MARZO: QUE PUEDO CAMBIAR Y SEGUIR SIENDO DE ACÁ."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "EL BOLSO PESA MENOS. YO NO.",
+        "texto": "Guardalo. Mandáselo a quien desarmó el bolso con vos."
+      }
+    ],
+    "caption": "No es un balance ni una lista de logros.\nEs lo chico que todavía sirve, mes por mes.\nMandáselo a quien estuvo en alguna de estas placas.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#cierredetemporada",
+      "#volverami",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Objetos perdidos (poema borrado)",
+    "titulo_poema": "Objetos perdidos",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Objetos perdidos",
+        "texto": "Leé solo lo que quedó sin tapar."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Es la planilla de la ventanilla de una estación.",
+        "texto": "Alguien la llenó a fin de marzo con lo que perdió en el verano.",
+        "destacado": "a fin de marzo"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "entre diciembre y marzo\nperdí\nlas ganas de esperar\na alguien que siempre venía\nen el tren siguiente",
+        "destacado": "las ganas de esperar",
+        "fuente_borrado": "Lugar del extravío: andén dos, en algún momento entre diciembre y marzo. Detalle lo extraviado: perdí un bolso de mano negro, con el cierre roto, donde llevaba un cargador, una campera liviana y las ganas de esperar a alguien que siempre venía en el tren siguiente."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "se rompió en enero\ny lo arreglé yo mismo\nya aprendí a cargar las cosas\nde otra manera",
+        "destacado": "de otra manera",
+        "fuente_borrado": "Señas particulares: el bolso tiene una costura hecha a mano en la manija, de cuando se rompió en enero y lo arreglé yo mismo con hilo de otro color. Si aparece, no hace falta avisar: ya aprendí a cargar las cosas de otra manera, con las dos manos."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "no viene a buscar nada\npasó a dejar constancia\ny se va\nsilbando",
+        "destacado": "pasó a dejar constancia",
+        "fuente_borrado": "Observaciones del empleado: el declarante no deja teléfono de contacto. Dice que no viene a buscar nada, que pasó a dejar constancia. Firma con letra apurada y se va silbando hacia la salida que da a la calle de los tilos."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "No vine a buscar lo perdido. Vine a firmar que lo perdí.",
+        "texto": "Guardalo. Mandáselo a quien también dejó algo en un andén este verano."
+      }
+    ],
+    "caption": "Llené la planilla de objetos perdidos de una estación y tapé todo lo que sobraba.\nNo quedó un reclamo: quedó una constancia.\n¿Qué perdiste vos este verano que no pensás ir a buscar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#cierredetemporada",
+      "#soltar",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El perchero de la entrada",
+    "arte": {
+      "composicion": "Dibujo de una sola línea negra sobre papel blanco: un perchero de pared con cuatro ganchos que cambia de diapositiva en diapositiva (abrigos ajenos, una campera sola, nada, una campera y un gancho libre); un solo gancho marcado en amarillo."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El perchero de la entrada",
+        "texto": "Un dibujo por mes."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es un perchero.",
+        "texto": "Es la forma en que la casa se acuerda de quién entró.",
+        "destacado": "de quién entró"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En diciembre colgaron abrigos que no eran míos.\nLa casa se llenó de bolsillos ajenos.",
+        "destacado": "bolsillos ajenos"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En enero quedó colgada una sola campera.\nLa mía.\nY alcanzó para abrigar la casa.",
+        "destacado": "alcanzó para abrigar la casa"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En febrero no colgué nada:\nandaba en remera\ny la piel hacía de abrigo."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En marzo cuelgo la campera\ny dejo un gancho libre al lado.\nNo es para esperar a nadie:\nes para que la casa respire.",
+        "destacado": "para que la casa respire"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Los ganchos vacíos también son parte de la casa.",
+        "texto": "Guardalo. Mandáselo a quien colgó algo en tu entrada estos meses."
+      }
+    ],
+    "caption": "Un perchero cuenta quién entró a la casa mejor que cualquier álbum.\nEste es el mío, de diciembre a marzo.\n¿Qué quedó colgado en tu entrada estos meses?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#cierredetemporada",
+      "#casa",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "HA-08",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 03",
+    "titulo": "No te debo una versión de mí",
+    "titulo_poema": "No te debo una versión de mí",
+    "titulo_nota": "No te debo una versión de mí",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "No te debo una versión de mí",
+        "texto": ""
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "También tengo derecho a cambiar de dirección,"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "a descubrir otras formas de vivir,"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "a dejar de ser quien fui cuando nos conocimos."
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "El amor no debería pedirnos que nos abandonemos para que alguien decida quedarse."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Quererte no me obligaba a quedarme quieto.",
+        "texto": "Guardalo. Mandáselo a quien te conoció antes de que cambiaras."
+      }
+    ],
+    "caption": "Último día de la temporada y vuelvo a este poema.\nCambiar no desmiente lo que quise.\nMandáselo a quien te conoció antes de que cambiaras.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#poesiaargentina",
+      "#transformarse",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que me dijeron al pasar",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que me dijeron entre diciembre y marzo",
+        "texto": "Fragmentos. Los anoté tarde."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Nadie me las dijo para enseñarme nada.",
+        "texto": "Las dijeron esperando el colectivo, cortando el pasto, cerrando una persiana.",
+        "destacado": "cerrando una persiana"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Estás más flaco o más tranquilo, no me doy cuenta.»",
+        "destacado": "más tranquilo"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Dejá, esa silla no se guarda. Que quede afuera, que alguien se va a sentar.»"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Vos antes no te reías así.»",
+        "destacado": "no te reías así"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "«Ya no me preguntás si está bien. Lo hacés y listo.»",
+        "destacado": "Lo hacés y listo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Los otros vieron el cambio antes que yo.",
+        "texto": "Guardalo. Mandáselo a quien te dijo una de estas al pasar."
+      }
+    ],
+    "caption": "Nadie me las dijo para enseñarme nada.\nLas fui juntando de diciembre a marzo y recién hoy las entiendo.\n¿Quién notó tu cambio antes que vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#poesia",
+      "#transformarse",
+      "#barrio",
+      "#carrusel"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_CARRUSEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "16:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ventilador (poema en cinco páginas)",
+    "titulo_poema": "Ventilador",
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Ventilador",
+        "texto": "Lo prendí en diciembre. Hoy lo apago."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En diciembre lo prendí al máximo\npara no escuchar\nlas sillas vacías.",
+        "destacado": "las sillas vacías"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En enero lo dejé en el uno:\napenas para mover el aire\nde una casa que estaba aprendiendo a ser mía."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "En febrero giraba toda la noche\ny el cuerpo, abajo,\nse acordaba de todo\nsin que yo le preguntara.",
+        "destacado": "se acordaba de todo"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": null,
+        "texto": "Hoy, treinta y uno de marzo,\nlo apago.\nLas aspas tardan en quedarse quietas.\nYo también.",
+        "destacado": "Yo también."
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Hay cosas que se apagan despacio. Está bien que tarden.",
+        "texto": "Guardalo. Mandáselo a quien compartió el calor con vos este verano."
+      }
+    ],
+    "caption": "El ventilador estuvo prendido toda la temporada.\nHoy lo apagué y tardó en quedarse quieto.\nMandáselo a quien compartió el calor con vos este verano.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#otoño",
+      "#cierredetemporada",
+      "#carrusel"
+    ]
+  }
+]

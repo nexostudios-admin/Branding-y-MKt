@@ -1,0 +1,591 @@
+[
+  {
+    "id": "FABBENOK_2027-03-16_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-04",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 01",
+    "titulo": "Ocupado no es construir",
+    "texto": "No confundas estar ocupado con estar construyendo algo que realmente te importa.",
+    "destacado": "construyendo",
+    "sello": "Agenda",
+    "arte": {
+      "composicion": "Sello «Agenda» en amarillo sobre azul; abajo, una agenda abierta dibujada en línea con todos los renglones llenos de garabatos y uno solo en blanco, que es el único que brilla."
+    },
+    "caption": "Hay semanas llenas que no dejan nada en pie.\nLa agenda explota y la obra sigue igual que el lunes.\n¿Qué de lo que hiciste hoy va a seguir existiendo dentro de un mes?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#sociedad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-16_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Un no que no elegiste",
+    "texto": "Cada sí que das sin pensar es un no que no elegiste.",
+    "destacado": "un no que no elegiste",
+    "volanta": "Soltar · Nº 1",
+    "bajada": "La agenda llena no se arma sola: se arma con respuestas rápidas. Revisar el próximo sí antes de darlo ya es soltar algo.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada arriba, titular en condensada partido en dos columnas, bajada en serif y un filete amarillo bajo «un no que no elegiste»."
+    },
+    "caption": "Decir que sí es fácil porque el costo llega después y en cuotas.\nSoltar empieza antes: en el próximo sí.\n¿A qué le dijiste que sí esta semana sin pensarlo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#revista"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-16_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pensar sin nada en la mano",
+    "texto": "Apoyado en la pared, sin pendientes: también así se piensa.",
+    "destacado": "también así se piensa",
+    "arte": {
+      "composicion": "Recorte de Fabricio apoyado en la columna, pegado con cinta sobre papel de diario; a sus pies, post-its arrancados y arrugados en el collage; «también así se piensa» en amarillo, como etiqueta de rotulador."
+    },
+    "caption": "Parar un rato no es abandonar la semana.\nA veces es la única manera de ver qué le sobra.\n¿Cuándo fue la última vez que pensaste sin nada en la mano?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#collage"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Confiarlo",
+    "texto": "Delegar no es sacarte algo de encima. Es confiarlo.",
+    "destacado": "confiarlo",
+    "volanta": "Soltar · Nº 3",
+    "bajada": "La diferencia se nota en cómo lo pasás: con contexto y un para qué, o con un «arreglate» al pasar por el pasillo.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada, titular en condensada a página entera con «confiarlo» en amarillo, bajada en serif a una columna y una mano dibujada en línea que pasa una carpeta."
+    },
+    "caption": "Lo que se tira por arriba de la pared vuelve, y vuelve mal.\nLo que se confía viene con contexto y con tiempo.\n¿Cómo pasaste la última tarea que delegaste?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#revista"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-04",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La misma mesa",
+    "texto": "«Lo hago yo, que es más rápido.» Y así, hace años, todo pasa por la misma mesa.",
+    "destacado": "la misma mesa",
+    "sello": "Oficina",
+    "arte": {
+      "composicion": "Sello «Oficina» en amarillo sobre azul; dibujo de línea de una oficina con varias mesas vacías y una sola con una pila de carpetas que llega al techo."
+    },
+    "caption": "Es más rápido hoy y más lento todo el año.\nEl cuello de botella casi nunca se reconoce en el espejo.\n¿Qué hacés vos solo por costumbre y no por necesidad?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#sociedad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una fila",
+    "texto": "Si todo depende de vos, no construiste un equipo. Construiste una fila.",
+    "destacado": "una fila",
+    "arte": {
+      "composicion": "Blanco con mucho aire; texto en serif chico centrado en dos líneas y «una fila» subrayado en amarillo, con una hilera mínima de puntitos debajo."
+    },
+    "caption": "Una fila avanza al ritmo de una sola persona.\nUn equipo sigue andando aunque un día faltes.\nMandáselo a quien no se puede enfermar porque se frena todo.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#minimalismo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_avenida_2",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Apagar la luz",
+    "texto": "Algunos proyectos no fracasan. Terminan. Y hay que saber apagar la luz.",
+    "destacado": "apagar la luz",
+    "rotulo": "ESCENA 3 · JUEVES 18:10",
+    "arte": {
+      "composicion": "Foto en medio de la avenida, gesto sereno, con franjas de cine; rótulo en condensada chica arriba y subtítulo blanco abajo con «apagar la luz» subrayado en amarillo."
+    },
+    "caption": "No todo lo que se termina salió mal.\nHay cosas que hicieron lo suyo y siguen prendidas por miedo a decir «ya está».\n¿Qué tenés prendido que ya cumplió?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#cine"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cerré",
+    "texto": "Ese proyecto lo abandoné cuando ya no daba más.",
+    "destacado": "ya no daba más",
+    "tachado": "abandoné",
+    "correccion": "cerré",
+    "arte": {
+      "composicion": "Hoja mecanografiada con una mancha de café seca en la esquina; «abandoné» tachado con dos rayas de birome y encima, a mano en amarillo, «cerré»."
+    },
+    "caption": "Abandonar suena a huida. Cerrar suena a decisión.\nA veces es el mismo hecho contado con otra palabra, y la palabra cambia lo que hacés después.\n¿Qué cierre te estás debiendo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#procesocreativo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Empezar lo que sigue",
+    "texto": "Cerrar algo bien también es empezar lo que sigue.",
+    "destacado": "empezar",
+    "arte": {
+      "composicion": "Negro liso, condensada blanca enorme en cuatro líneas; «empezar» en amarillo, corrido hacia el borde derecho como si ya se estuviera yendo del cuadro."
+    },
+    "caption": "Los finales tienen mala prensa.\nPero lo que no se cierra sigue ocupando lugar en la cabeza.\n¿Qué estás estirando para no tener que despedirlo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cada uno cruza",
+    "texto": "En medio de la avenida, cada uno cruza a su tiempo.",
+    "destacado": "a su tiempo",
+    "arte": {
+      "composicion": "Recorte de Fabricio de frente en la avenida, pegado con cinta sobre papel madera; detrás, flechas recortadas de distintos carteles que apuntan para todos lados; «a su tiempo» en amarillo de rotulador."
+    },
+    "caption": "En una avenida nadie cruza igual: unos corren, otros esperan el verde entero.\nMirar al que ya llegó a la otra vereda no te hace cruzar mejor.\n¿Con quién te estás midiendo esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#collage"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, Colección 01 · Pensar diferente",
+    "titulo": "Tu camino",
+    "texto": "No confundas seguir a todos con encontrar tu camino.",
+    "destacado": "tu camino",
+    "arte": {
+      "composicion": "Negro liso, condensada blanca enorme en cinco líneas alineadas a la izquierda; «tu camino» en amarillo, más abajo y torcido apenas, saliendo en otra dirección que el bloque."
+    },
+    "caption": "Ir donde va la mayoría da compañía, no dirección.\nSoltar el recorrido de los demás es el primer paso del tuyo.\n¿Qué estás haciendo solo porque lo hacen todos?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Vidriera y trastienda",
+    "texto": "De los otros ves la vidriera. De lo tuyo, también la trastienda.",
+    "destacado": "la trastienda",
+    "arte": {
+      "composicion": "Blanco con mucho aire; dos líneas de serif chico, una arriba y otra abajo, separadas por un vacío amplio; «la trastienda» subrayado en amarillo."
+    },
+    "caption": "Comparamos nuestro taller desordenado con la vidriera prolija de otro.\nNo es una competencia justa y, además, no es una competencia.\nMandáselo a quien hoy se sintió atrasado mirando el celular.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#minimalismo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_pared_calle_2",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sin pedir permiso",
+    "texto": "Empieza el otoño. Los árboles no piden permiso para soltar.",
+    "destacado": "soltar",
+    "arte": {
+      "composicion": "Foto de Fabricio pensativo junto a la columna en alto contraste de fotocopia, con una sombra de ramas peladas sobre la pared; texto mecanografiado abajo y «soltar» marcado en amarillo."
+    },
+    "caption": "El equinoccio parte el día en dos mitades parecidas y arranca el otoño.\nLos árboles sueltan sin discutirlo; nosotros armamos una reunión para decidirlo.\n¿Qué hoja te está costando largar?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#fotocopia"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Haciendo lugar",
+    "texto": "El otoño es el árbol haciendo lugar.",
+    "destacado": "haciendo lugar",
+    "volanta": "Soltar · Nº 5",
+    "bajada": "Lo que cae no se desperdicia: alimenta la tierra de lo que viene. Soltar a tiempo también es cuidar lo próximo.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada, titular en condensada corto y enorme, bajada en serif y una hoja seca dibujada en línea cayendo entre las columnas; filete amarillo bajo «haciendo lugar»."
+    },
+    "caption": "Hoy el día y la noche duran casi lo mismo: buen día para hacer la cuenta.\n¿Qué estás sosteniendo que ya podría caer y abonar otra cosa?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#revista"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El puño cerrado",
+    "texto": "Contra la reja pienso qué estoy apretando de más. Con el puño cerrado no entra ninguna idea nueva.",
+    "destacado": "el puño cerrado",
+    "arte": {
+      "composicion": "Foto contra la reja de madera, mano en la cabeza, mirada intensa; texto en primera persona en serif blanco a la altura del pecho y «el puño cerrado» en amarillo."
+    },
+    "caption": "Retener cansa más que soltar, aunque no se note enseguida.\nLas ideas nuevas piden manos abiertas.\n¿Qué estás apretando de más?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#personal"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Haya aplauso o no",
+    "texto": "Hago lo que hago para que me aplaudan.",
+    "tachado": "para que me aplaudan",
+    "correccion": "porque vale la pena, haya aplauso o no",
+    "arte": {
+      "composicion": "Hoja mecanografiada con el renglón un poco torcido; «para que me aplaudan» tachado con birome y encima, a mano en amarillo y en dos líneas, «porque vale la pena, haya aplauso o no»."
+    },
+    "caption": "El aplauso es lindo y es volátil.\nSi es el motor, se apaga cuando la sala se vacía.\n¿Qué seguirías haciendo aunque nadie lo viera?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#procesocreativo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-07",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Entre ramas",
+    "texto": "Entró entre ramas y aplausos. No se quedó a vivir en ellos.",
+    "destacado": "No se quedó a vivir",
+    "volanta": "Soltar · Nº 7",
+    "bajada": "El Domingo de Ramos recuerda una entrada a Jerusalén entre mantos y ramas tendidos en el camino. Pocos días después, la misma ciudad gritaba otra cosa.",
+    "arte": {
+      "composicion": "Página de revista: volanta numerada, titular en condensada a dos columnas, bajada en serif y una rama de palma dibujada en línea en el margen; filete amarillo bajo «No se quedó a vivir»."
+    },
+    "caption": "El aplauso es sincero y cambia rápido, las dos cosas a la vez.\nPor eso no conviene apoyar la casa encima.\n¿Sobre qué estás apoyando lo que hacés?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#revista"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Rama y raíz",
+    "texto": "Una rama en la mano dura un domingo. Una raíz, años.",
+    "destacado": "Una raíz",
+    "arte": {
+      "composicion": "Dibujo de línea azul: a la izquierda una mano que sostiene una rama cortada; a la derecha un árbol chico con las raíces a la vista, mucho más largas que la copa. Las raíces, en amarillo."
+    },
+    "caption": "Lo que se festeja se corta para la foto.\nLo que sostiene crece abajo, sin público.\n¿Qué estás regando abajo de la tierra?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#ilustracion"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_estacion_anteojos",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La que menos servía",
+    "texto": "La idea que más quería era la que menos servía.",
+    "destacado": "la que menos servía",
+    "arte": {
+      "composicion": "Recorte de Fabricio en la estación, anteojos negros y sonrisa leve, pegado con cinta sobre papel cuadriculado; al lado, un post-it con una idea tachada; «la que menos servía» en amarillo."
+    },
+    "caption": "Enamorarse de una idea es fácil; aceptar que no funciona, no tanto.\nA veces la obra mejora el día que sacás tu parte favorita.\n¿Qué idea estás defendiendo solo porque es tuya?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#collage"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_anden_subte",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La película mejoró",
+    "texto": "La escena que más me gustaba quedó afuera. La película mejoró.",
+    "destacado": "La película mejoró.",
+    "rotulo": "ESCENA 1 · LUNES 8:05",
+    "arte": {
+      "composicion": "Foto en el andén de subte con franjas de cine y la gente de espaldas fuera de foco; rótulo arriba en condensada chica y subtítulo blanco abajo con «La película mejoró.» subrayado en amarillo."
+    },
+    "caption": "En el montaje se aprende rápido: lo que te emociona a vos no siempre sostiene la historia.\nCortar duele un día y ordena todo lo demás.\n¿Qué escena tuya está frenando la película?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#cine"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Borrar",
+    "texto": "Borrar también es escribir.",
+    "destacado": "escribir",
+    "arte": {
+      "composicion": "Blanco casi entero; cuatro palabras en serif chico abajo a la derecha, con «escribir» subrayado en amarillo y la huella gris de una goma de borrar arriba, donde antes hubo texto."
+    },
+    "caption": "La goma hace tanto trabajo como el lápiz, aunque nadie la exhiba.\nMandáselo a quien está por mandar algo sin sacarle nada.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#minimalismo"
+    ]
+  }
+]

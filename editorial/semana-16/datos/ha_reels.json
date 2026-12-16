@@ -1,0 +1,410 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La tabla sin pintar",
+    "concepto": "Contra la reja de madera de la entrada, alguien muestra la única tabla que dejó sin pintar: no es descuido, es la marca de dónde empezó a cambiar.",
+    "duracion_s": 25,
+    "voz_en_off": "Me apoyo en la reja que lijé en enero. Le di dos manos de pintura a todas las tablas menos a una. No me olvidé. La dejé así a propósito. Para acordarme de dónde empecé a cambiar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyo en la reja que lijé en enero.",
+        "vo": "Me apoyo en la reja que lijé en enero.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "texto_pantalla": "Le di dos manos de pintura a todas las tablas menos a una.",
+        "vo": "Le di dos manos de pintura a todas las tablas menos a una.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "palabra",
+        "texto_pantalla": "No me olvidé. La dejé así a propósito.",
+        "vo": "No me olvidé. La dejé así a propósito."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "Para acordarme de dónde empecé a cambiar.",
+        "vo": "Para acordarme de dónde empecé a cambiar.",
+        "destacado": "dónde empecé"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano vertical con sordina y un contrabajo muy bajo, 64 bpm; clima de vereda a la hora de la siesta, una lija que raspa a lo lejos.",
+    "portada": {
+      "texto": "Una tabla sin pintar"
+    },
+    "caption": "Pinté toda la reja menos una tabla.\nNo me olvidé: es la marca de dónde empecé.\n¿Qué dejaste vos sin tapar para acordarte?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#cierredetemporada",
+      "#transformarse",
+      "#casa"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que no vuelve conmigo",
+    "concepto": "Bloques negros con condensada blanca que entran de a uno, como cosas que se sacan del bolso: lo que no vuelve de la temporada, hasta que sobra lugar.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "DESARMO EL BOLSO DEL VERANO.",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "LO QUE NO VUELVE CONMIGO:",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–12 s",
+        "motion": "afiche",
+        "texto_pantalla": "ESPERAR EL MENSAJE CON EL CELULAR BOCA ARRIBA.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–16 s",
+        "motion": "afiche",
+        "texto_pantalla": "PEDIR PERDÓN POR OCUPAR UNA SILLA.",
+        "vo": ""
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "LO DEMÁS ENTRA. Y SOBRA LUGAR.",
+        "vo": "",
+        "destacado": "SOBRA LUGAR"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo con escobillas y un piano de dos notas que se repite, 72 bpm; clima de bolso abierto sobre la cama una tarde de calor.",
+    "portada": {
+      "texto": "Lo que no vuelve conmigo"
+    },
+    "caption": "Desarmé el bolso de estos meses.\nHay dos cosas que no vuelven conmigo y el resto entra solo.\nMandáselo a quien todavía duerme con el celular boca arriba.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#afiche",
+      "#poesia",
+      "#reels",
+      "#cierredetemporada",
+      "#soltar"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-30_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-30",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Desarmar el bolso de estos meses",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Llegué",
+    "concepto": "En la nota del celular alguien escribe «llegué» para avisarle a otro y lo va borrando, hasta descubrir que el aviso era para sí mismo.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nota sin título · 30 mar · 23:41",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "notas",
+        "texto_pantalla": "llegué. ¿llegaste vos?",
+        "vo": "",
+        "borrado": "¿llegaste vos?"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "notas",
+        "texto_pantalla": "se lo mando a quien me esperaba",
+        "vo": "",
+        "borrado": "a quien me esperaba"
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "llegué. me esperaba yo.",
+        "vo": "",
+        "destacado": "me esperaba yo."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano eléctrico con eco corto y el golpe sordo de una puerta que se cierra, 68 bpm; clima de casa a oscuras después de un día largo.",
+    "portada": {
+      "texto": "Llegué. ¿Le aviso a alguien?"
+    },
+    "caption": "Escribí «llegué» por costumbre.\nBorré a quién se lo mandaba y quedó lo único cierto.\n¿A quién le avisás vos que llegaste?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#notasdelcelular",
+      "#poesia",
+      "#reels",
+      "#volverami",
+      "#cierredetemporada"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Al que contaba las sillas",
+    "concepto": "Renglones de carta que aparecen sobre papel: el último día de la temporada, alguien le escribe a quien era en diciembre y le agradece haberlo traído hasta acá.",
+    "duracion_s": 29,
+    "voz_en_off": "San Martín, 31 de marzo. Al que en diciembre contaba las sillas: te escribo desde el mismo patio. Las sillas siguen ahí, algunas vacías. Ya no las cuento. Me siento en la que me queda cómoda. No te pido que me entiendas. Vos no sabías lo que yo sé ahora. Gracias por llegar hasta acá. Desde acá sigo yo.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 31 de marzo. Al que en diciembre contaba las sillas:",
+        "vo": "San Martín, 31 de marzo. Al que en diciembre contaba las sillas:"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "carta",
+        "texto_pantalla": "te escribo desde el mismo patio. Las sillas siguen ahí, algunas vacías.",
+        "vo": "te escribo desde el mismo patio. Las sillas siguen ahí, algunas vacías."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "carta",
+        "texto_pantalla": "Ya no las cuento. Me siento en la que me queda cómoda.",
+        "vo": "Ya no las cuento. Me siento en la que me queda cómoda."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "carta",
+        "texto_pantalla": "No te pido que me entiendas. Vos no sabías lo que yo sé ahora.",
+        "vo": "No te pido que me entiendas. Vos no sabías lo que yo sé ahora."
+      },
+      {
+        "tiempo": "20–26 s",
+        "motion": "pincel",
+        "texto_pantalla": "Gracias por llegar hasta acá. Desde acá sigo yo.",
+        "vo": "Gracias por llegar hasta acá. Desde acá sigo yo.",
+        "destacado": "Desde acá sigo yo."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Cello con arco largo y guitarra criolla de dedos, sin percusión, 60 bpm; clima de patio con baldosas frescas la primera noche de otoño.",
+    "portada": {
+      "texto": "Al que contaba las sillas"
+    },
+    "caption": "Le escribí al que era en diciembre.\nNo para corregirlo: para agradecerle el tramo.\nMandáselo a quien eras en diciembre.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#poesia",
+      "#reels",
+      "#cierredetemporada",
+      "#volverami"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La torre cambia de color",
+    "concepto": "Sentado en el muro de piedra, alguien mira cómo la torre de vidrio cambia de color a lo largo del día sin dejar de ser ella, y se reconoce en eso.",
+    "duracion_s": 25,
+    "voz_en_off": "Desde el muro miro la torre de vidrio. A la mañana es gris. A la tarde, naranja. De noche, una ventana prendida. Nadie le reclama que vuelva a ser la de la mañana. A mí tampoco. Ya no.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde el muro miro la torre de vidrio.",
+        "vo": "Desde el muro miro la torre de vidrio.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "foto",
+        "texto_pantalla": "A la mañana es gris. A la tarde, naranja. De noche, una ventana prendida.",
+        "vo": "A la mañana es gris. A la tarde, naranja. De noche, una ventana prendida.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "11–17 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie le reclama que vuelva a ser la de la mañana.",
+        "vo": "Nadie le reclama que vuelva a ser la de la mañana."
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "pincel",
+        "texto_pantalla": "A mí tampoco. Ya no.",
+        "vo": "A mí tampoco. Ya no.",
+        "destacado": "Ya no."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano con pedal largo y un drone grave de sintetizador analógico, 62 bpm; clima de fin de tarde en la ciudad, viento arriba de un muro.",
+    "portada": {
+      "texto": "Nadie le pide que vuelva"
+    },
+    "caption": "La torre cambia de color tres veces por día y nadie le pide explicaciones.\nTermino la temporada pidiéndome lo mismo.\n¿Quién te sigue reclamando la versión de la mañana?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#reels",
+      "#transformarse",
+      "#ciudad",
+      "#cierredetemporada"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-31_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-31",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Último día de marzo: abrir la puerta siendo otro",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El almanaque (poema borrado)",
+    "concepto": "Una página escrita sobre el almanaque de la cocina se tapa con negro renglón por renglón, hasta que queda la última hoja de marzo y un blanco que ya no asusta.",
+    "duracion_s": 29,
+    "voz_en_off": "Cada fin de mes arranco la hoja con cuidado, para no romper. La hoja de diciembre todavía está: las guardo. Mañana la pared va a quedar sin anotaciones. Me gusta ese blanco. No me asusta como antes.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "Una página sobre el almanaque de la cocina.",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "borrado",
+        "texto_pantalla": "cada fin de mes\narranco la hoja\ncon cuidado\npara no romper",
+        "vo": "Cada fin de mes arranco la hoja con cuidado, para no romper.",
+        "fuente_borrado": "En la cocina hay un almanaque de papel que regalan en la verdulería, con una foto de montañas que nadie de la casa conoce. Cada fin de mes arranco la hoja con cuidado, por el borde, para no romper el clavito de la pared."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "borrado",
+        "texto_pantalla": "la hoja de diciembre\ntodavía está\nlas guardo",
+        "vo": "La hoja de diciembre todavía está: las guardo.",
+        "fuente_borrado": "Hoy es treinta y uno de marzo y la hoja de diciembre todavía está abajo de las otras, porque nunca las tiro: las doblo y las guardo en el cajón de los repasadores, al lado de las velas."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "borrado",
+        "texto_pantalla": "mañana\nla pared va a quedar\nsin anotaciones\nme gusta ese blanco\nno me asusta como antes",
+        "vo": "Mañana la pared va a quedar sin anotaciones. Me gusta ese blanco. No me asusta como antes.",
+        "fuente_borrado": "Mañana empieza abril y la pared va a quedar con una hoja nueva, sin anotaciones, sin cumpleaños marcados en birome. Me gusta ese blanco. No me asusta como antes, cuando creía que había que llenarlo."
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "pincel",
+        "texto_pantalla": "Guardo lo que fue. Arranco con cuidado.",
+        "vo": "",
+        "destacado": "Arranco con cuidado."
+      },
+      {
+        "tiempo": "26–29 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra de nylon arpegiada y el roce de una hoja de papel como percusión, 66 bpm; clima de cocina con la luz de otoño entrando de costado.",
+    "portada": {
+      "texto": "Arranco la hoja con cuidado"
+    },
+    "titulo_poema": "Almanaque",
+    "caption": "Escribí sobre el almanaque de la cocina y tapé lo que sobraba.\nQuedó el último día de la temporada y una hoja en blanco.\n¿Qué hoja guardás vos aunque ya haya pasado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poemaborrado",
+      "#poesia",
+      "#reels",
+      "#cierredetemporada",
+      "#otoño"
+    ]
+  }
+]

@@ -51,8 +51,7 @@ html,body{background:#222;width:1080px;height:1920px;overflow:hidden}
 .ha .item b{color:var(--ht);font-family:"EB Garamond";font-style:italic}
 .num{font:400 460px/.85 Anton;color:var(--am);letter-spacing:-.02em}
 .foto{position:absolute;inset:0;background-repeat:no-repeat;transform-origin:50% 35%}
-.fab .foto{filter:grayscale(1) contrast(1.12) brightness(.9)}
-.ha .foto{filter:grayscale(1) contrast(1.05) brightness(.82)}
+/* las fotos llegan ya en blanco y negro (assets/fotos/bn): un filtro CSS en cada cuadro duplica el tiempo de render */
 .velo{position:absolute;inset:0}
 /* HA */
 .ha .serif{color:var(--ht)}
@@ -118,7 +117,7 @@ function tiempos(sb, dur){
   let t = 0; const n = sb.length;
   return out.map((r,i) => { const a = r ? r[0] : t, b = r ? r[1] : (i === n-1 ? dur : t + dur/n); t = b; return [a, b]; });
 }
-function fotoCat(k){ const c = window.CATALOGO && window.CATALOGO[k]; return c ? Object.assign({ clave:k }, c, { src:'../assets/fotos/' + c.src }) : null; }
+function fotoCat(k){ const c = window.CATALOGO && window.CATALOGO[k]; return c ? Object.assign({ clave:k }, c, { src:'../assets/fotos/bn/' + k + '.jpg' }) : null; }
 
 /* marca palabras destacadas dentro de un texto ya separado en palabras */
 function palabras(texto, dest){
@@ -280,7 +279,7 @@ ESC.foto = (nodo, e, item) => {
   const capa = document.createElement('div'); capa.className = 'foto'; nodo.appendChild(capa);
   const enc = window.encuadre(Object.assign({}, f, { zoom:1.06 }), W, H, .5, .3, 0); capa.style.cssText += ';' + enc.css;
   const velo = document.createElement('div'); velo.className = 'velo';
-  velo.style.background = fab ? 'linear-gradient(180deg,rgba(8,18,56,.45),rgba(0,0,0,.05) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.88) 85%)' : 'linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.86) 85%)';
+  velo.style.background = fab ? 'linear-gradient(180deg,rgba(8,18,56,.5),rgba(0,0,0,.14) 30%,rgba(0,0,0,.28) 55%,rgba(0,0,0,.9) 85%)' : 'linear-gradient(180deg,rgba(0,0,0,.36),rgba(0,0,0,.16) 30%,rgba(0,0,0,.36) 55%,rgba(0,0,0,.88) 85%)';
   nodo.appendChild(velo); nodo.classList.add('oscuro');
   let pintarTxt = () => '';
   if (TXT(e)) {
@@ -380,7 +379,6 @@ window.cargar = function(item){
   cab.innerHTML = fab ? `<span class="marca">FAB<i>BEN</i>OK</span><span class="eje">${esc(item.eje||'')}</span>` : `<span class="marca">Huelga Afectiva</span><span class="eje">${esc(item.eje||'')}</span>`;
   R.appendChild(cab);
   SUB = document.createElement('div'); SUB.className = 'sub'; R.appendChild(SUB);
-  if (fab) { const g = document.createElement('div'); g.className = 'grano'; R.appendChild(g); }
   return { duracion: DUR, escenas: ESCENAS.map(s => [s.tipo, s.a, s.b]) };
 };
 window.irA = function(t){

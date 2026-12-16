@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "FABBENOK_2027-03-16_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "¿Qué hiciste hoy?",
+    "concepto": "Tipografía cinética de proceso: el resumen del día escrito a máquina se corrige a mano hasta que «ocupado» deja ver lo que tapaba.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿QUÉ HICISTE HOY?",
+        "vo": null
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Hoy estuve ocupadísimo todo el día.",
+        "vo": null,
+        "tachado": "ocupadísimo",
+        "correccion": "distraído"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Contesté mensajes hasta la noche.",
+        "vo": null,
+        "tachado": "Contesté mensajes",
+        "correccion": "Esquivé la tarea difícil"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo ocupado tapa. Lo hecho queda.",
+        "vo": null,
+        "destacado": "Lo hecho queda"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina de escribir como percusión y piano en menor que se aclara en el remate, 84 bpm; clima de escritorio a la noche.",
+    "portada": {
+      "texto": "¿QUÉ HICISTE HOY?"
+    },
+    "caption": "A veces el «ocupadísimo» es una tapa prolija.\nCorregirlo en voz baja ya es empezar a soltar.\n¿Qué palabra tacharías del resumen de tu día?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-16_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-10",
+    "foto": "book_silla_blanca",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Hoy no hice nada visible",
+    "concepto": "Fotocopia en movimiento: Fabricio quieto en la silla blanca mientras, a máquina, aparece lo que soltó en el día y lo poco que quedó en pie.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy no hice nada que se pueda mostrar.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Dije que no a una reunión y cerré las pestañas de más.",
+        "vo": null
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que quedó:",
+        "vo": null,
+        "lineas": [
+          "Una idea anotada",
+          "Una llamada que importaba",
+          "Una hora sin ruido"
+        ]
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO SE VE. SE NOTA.",
+        "vo": null,
+        "destacado": "SE NOTA"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Fotocopiadora rítmica y teclas mecánicas sobre un bajo cálido, en mayor, 80 bpm; clima de taller tranquilo.",
+    "portada": {
+      "texto": "HOY NO HICE NADA (VISIBLE)"
+    },
+    "caption": "Hay días que no dan para foto y son los que más ordenan.\n¿Qué hiciste hoy que nadie vio pero se va a notar?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#fotocopia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-16_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "Vaciar la semana de lo que nadie te pidió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La cuenta al revés",
+    "concepto": "Plano de cine al atardecer: Fabricio sentado hace la cuenta del día al revés, no lo que hizo sino lo que cargó sin motivo.",
+    "duracion_s": 25,
+    "voz_en_off": "La cuenta al revés. Cae el sol y hago la cuenta al revés: qué cargué hoy sin motivo. Lo que no construye no viene conmigo mañana. Lo dejo acá, con la luz que se va.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA CUENTA AL REVÉS",
+        "vo": "La cuenta al revés."
+      },
+      {
+        "tiempo": "3–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Cae el sol y hago la cuenta al revés: qué cargué sin motivo.",
+        "vo": "Cae el sol y hago la cuenta al revés: qué cargué hoy sin motivo.",
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "10–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que no construye no viene conmigo mañana.",
+        "vo": "Lo que no construye no viene conmigo mañana.",
+        "destacado": "no viene conmigo"
+      },
+      {
+        "tiempo": "17–22 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo dejo acá, con la luz que se va.",
+        "vo": "Lo dejo acá, con la luz que se va."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra criolla arpegiada y cello largo, en mayor, 70 bpm; clima de fin de jornada.",
+    "portada": {
+      "texto": "LA CUENTA AL REVÉS"
+    },
+    "caption": "Al final del día solemos contar lo que hicimos.\nProbá contar lo que no hace falta llevar a mañana.\n¿Qué dejás hoy antes de que se vaya la luz?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#prioridades",
+      "#trabajo",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_silla_blanca",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Todo pasaba por mi silla",
+    "concepto": "Collage en movimiento: el recorte de Fabricio en la silla blanca rodeado de post-its que unas manos recortadas van despegando y llevándose.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TODO PASABA POR MI SILLA",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Cada pedido, cada duda, cada firma.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que pasé a otras manos:",
+        "vo": null,
+        "lineas": [
+          "Las respuestas de rutina",
+          "La agenda",
+          "La primera versión de algo"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La silla quedó libre para pensar.",
+        "vo": null,
+        "destacado": "libre para pensar"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel y tijera, cinta que se despega y marimba en mayor, 100 bpm; clima liviano.",
+    "portada": {
+      "texto": "TODO PASABA POR MI SILLA"
+    },
+    "caption": "Hay sillas que se vuelven ventanilla de atención al público.\nRepartir lo de rutina devuelve la silla a su uso: sentarse a pensar.\n¿Qué podrías pasar a otras manos esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_anden_subte",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie maneja en el andén",
+    "concepto": "Retrato en el andén: esperar el subte es confiar en gente que no ves, y eso se vuelve pregunta sobre cómo se suelta el trabajo.",
+    "duracion_s": 24,
+    "voz_en_off": "En el andén nadie maneja nada. Te subís y confiás en que alguien sabe frenar. Con el trabajo me cuesta más. Estoy aprendiendo a subirme a lo que hacen otros.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "En el andén nadie maneja nada.",
+        "vo": "En el andén nadie maneja nada.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Te subís y confiás en que alguien sabe frenar.",
+        "vo": "Te subís y confiás en que alguien sabe frenar."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Con el trabajo me cuesta más.",
+        "vo": "Con el trabajo me cuesta más.",
+        "destacado": "me cuesta más"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "APRENDO A SUBIRME A LO QUE HACEN OTROS",
+        "vo": "Estoy aprendiendo a subirme a lo que hacen otros.",
+        "destacado": "SUBIRME"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso de vías como base, sintetizador suave y piano en mayor, 76 bpm; clima de mañana en movimiento.",
+    "portada": {
+      "texto": "NADIE MANEJA EN EL ANDÉN"
+    },
+    "caption": "Todos los días confiamos en gente que no vemos: el que maneja, el que revisó las vías.\nEn el trabajo pedimos garantías que en el andén no pedimos.\n¿En qué tarea podrías subirte en vez de manejar?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-17_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Delegar: soltar el control sin soltar el trabajo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo hago yo (no)",
+    "concepto": "Tipografía de proceso: la frase más rápida de cualquier oficina se tacha y se reescribe hasta convertirse en enseñanza.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO HAGO YO.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Dámelo, lo hago yo que es más rápido.",
+        "vo": null,
+        "tachado": "lo hago yo que es más rápido",
+        "correccion": "te muestro cómo lo hago"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "La próxima lo hacés vos solo.",
+        "vo": null,
+        "tachado": "solo",
+        "correccion": "y me preguntás"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "TARDA MÁS HOY. TARDA MENOS SIEMPRE.",
+        "vo": null,
+        "destacado": "SIEMPRE"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina de escribir, bajo pulsado y palmas secas, en menor que pasa a mayor, 92 bpm.",
+    "portada": {
+      "texto": "LO HAGO YO (NO)"
+    },
+    "caption": "«Lo hago yo» ahorra un rato y cuesta meses.\nEnseñar es más lento al principio y después te devuelve las tardes.\nMandáselo a quien siempre agarra la tarea antes de explicarla.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#delegar",
+      "#equipo",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_camara",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La última foto del rollo",
+    "concepto": "Plano de cine en la vereda: Fabricio camina con la cámara y saca la última foto del rollo, la que hace falta para que todo se revele.",
+    "duracion_s": 25,
+    "voz_en_off": "La última foto. La última foto del rollo siempre sale rara. Igual la saco. Sin esa, no se revela nada. Hay cosas que tienen que terminar para poder verse.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA ÚLTIMA FOTO",
+        "vo": "La última foto."
+      },
+      {
+        "tiempo": "3–10 s",
+        "motion": "foto",
+        "texto_pantalla": "La última foto del rollo siempre sale rara. Igual la saco.",
+        "vo": "La última foto del rollo siempre sale rara. Igual la saco.",
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Sin esa, no se revela nada.",
+        "vo": "Sin esa, no se revela nada.",
+        "destacado": "no se revela nada"
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "HAY COSAS QUE TERMINAN PARA PODER VERSE",
+        "vo": "Hay cosas que tienen que terminar para poder verse.",
+        "destacado": "PARA PODER VERSE"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Obturador como golpe rítmico, guitarra eléctrica limpia con eco y piano en mayor, 78 bpm; clima de tarde que se va.",
+    "portada": {
+      "texto": "LA ÚLTIMA FOTO DEL ROLLO"
+    },
+    "caption": "Mientras algo sigue abierto, cuesta ver qué fue.\nCerrarlo lo revela.\n¿Qué proyecto necesitás terminar para entenderlo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Fin no es fracaso",
+    "concepto": "Tipografía cinética pura: tres palabras golpean por separado y una lista de finales felices da vuelta la mala fama de terminar.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "FIN.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ES",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "FRACASO.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Cosas que terminan bien:",
+        "vo": null,
+        "lineas": [
+          "Una película",
+          "Una temporada",
+          "Un turno de trabajo",
+          "Un proyecto que cumplió"
+        ]
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "TERMINAR TAMBIÉN ES UN RESULTADO",
+        "vo": null,
+        "destacado": "UN RESULTADO"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo sintético, con un acorde de órgano en mayor al final, 90 bpm; un tiempo de silencio antes de cada palabra.",
+    "portada": {
+      "texto": "FIN NO ES FRACASO"
+    },
+    "caption": "Confundimos final con derrota porque aprendimos a medir solo lo que dura.\nTambién vale lo que cumplió y terminó.\nMandáselo a quien está por cerrar algo y se siente culpable.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-18_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_cuclillas",
+    "eje": "Cerrar a propósito lo que ya cumplió",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Vacié el bolso",
+    "concepto": "Fotocopia en movimiento: en cuclillas junto al bolso, Fabricio saca lo que quedó de un proyecto terminado antes de arrancar el siguiente.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Antes de arrancar lo nuevo, vacié el bolso.",
+        "vo": null,
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Había papeles de algo que ya había terminado.",
+        "vo": null
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que saqué:",
+        "vo": null,
+        "lineas": [
+          "Borradores viejos",
+          "Una promesa ya cumplida",
+          "Pendientes de otro año"
+        ]
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "CERRAR ES HACER LUGAR",
+        "vo": null,
+        "destacado": "HACER LUGAR"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Ruido de fotocopiadora como pulso, cierres y papeles, contrabajo y teclado eléctrico en mayor, 86 bpm.",
+    "portada": {
+      "texto": "VACIÉ EL BOLSO"
+    },
+    "caption": "Cargamos cosas de proyectos terminados como si fueran a volver.\nVaciar el bolso es un cierre chiquito y concreto.\n¿Qué llevás encima que ya no corresponde?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#cerrarciclos",
+      "#proyectos",
+      "#fotocopia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La torre de enfrente",
+    "concepto": "Retrato sentado sobre el muro de piedra: la torre de vidrio de atrás siempre parece más alta, hasta que la mirada vuelve al propio lugar.",
+    "duracion_s": 23,
+    "voz_en_off": "Subido al muro, la torre de enfrente parece más alta. Siempre la de enfrente. Dejé de medir mi altura con edificios ajenos. Desde acá también se ve lejos.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Subido al muro, la torre de enfrente parece más alta.",
+        "vo": "Subido al muro, la torre de enfrente parece más alta.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Siempre la de enfrente.",
+        "vo": "Siempre la de enfrente."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Dejé de medir mi altura con edificios ajenos.",
+        "vo": "Dejé de medir mi altura con edificios ajenos.",
+        "destacado": "edificios ajenos"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "DESDE ACÁ TAMBIÉN SE VE LEJOS",
+        "vo": "Desde acá también se ve lejos.",
+        "destacado": "TAMBIÉN"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano en mayor con notas largas, viento suave y cuerdas que entran en el remate, 70 bpm.",
+    "portada": {
+      "texto": "LA TORRE DE ENFRENTE"
+    },
+    "caption": "Siempre hay una torre más alta enfrente.\nMirarla todo el día no te sube ni un escalón.\n¿Desde dónde mirás vos hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_parada_colectivo",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Esperá el tuyo",
+    "concepto": "Plano de cine en la parada: nadie se sube al colectivo de otro solo porque llegó antes, aunque con los proyectos lo hagamos todo el tiempo.",
+    "duracion_s": 23,
+    "voz_en_off": "En la parada, cada uno espera el suyo. Nadie se sube al de al lado porque llegó antes. Con los proyectos hacemos eso todo el tiempo. Esperá el tuyo.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "EN LA PARADA",
+        "vo": "En la parada,"
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Cada uno espera el suyo. Nadie se sube al de al lado porque llegó antes.",
+        "vo": "cada uno espera el suyo. Nadie se sube al de al lado porque llegó antes.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Con los proyectos hacemos eso todo el tiempo.",
+        "vo": "Con los proyectos hacemos eso todo el tiempo.",
+        "destacado": "todo el tiempo"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESPERÁ EL TUYO",
+        "vo": "Esperá el tuyo.",
+        "destacado": "EL TUYO"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico caminado, platillos con escobillas y teclado cálido en mayor, 88 bpm; murmullo de calle de fondo.",
+    "portada": {
+      "texto": "NO TE SUBAS AL AJENO"
+    },
+    "caption": "En la parada a nadie se le ocurre tomar el colectivo equivocado solo porque llegó primero.\nCon los proyectos, sí.\nMandáselo a quien está por subirse al de otro.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-19_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_pared_calle",
+    "eje": "Dejar de medirte con el recorrido ajeno",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tu borrador, su portada",
+    "concepto": "Fotocopia en movimiento: apoyado en la columna, Fabricio mira el perfil impecable de alguien y la máquina de escribir le recuerda lo que no se ve.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Apoyado en la pared, miré el perfil de alguien que admiro.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Todo terminado, prolijo, a tiempo.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Después me acordé: yo tampoco subo los borradores.",
+        "vo": null
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "COMPARÁS TU BORRADOR CON SU PORTADA",
+        "vo": null,
+        "destacado": "SU PORTADA"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas mecánicas como percusión, piano en menor y bajo redondo, 82 bpm; clima de noche tranquila.",
+    "portada": {
+      "texto": "TU BORRADOR, SU PORTADA"
+    },
+    "caption": "Nadie publica la versión que salió mal.\nCompararte con lo que otros muestran es enfrentar tu mitad con su final.\n¿Qué borrador tuyo merece más paciencia?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#compararse",
+      "#rumbo",
+      "#fotocopia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 02",
+    "titulo": "Manos libres para una idea",
+    "concepto": "Retrato en la silla blanca el primer día de otoño: soltar lo que ya no se sostiene deja las manos libres para la frase central.",
+    "duracion_s": 26,
+    "voz_en_off": "Para tomar algo en serio necesito las manos libres. Empieza el otoño y suelto lo que ya no sostengo. Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio. Soltá algo. Agarrá la idea.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Para tomar algo en serio necesito las manos libres.",
+        "vo": "Para tomar algo en serio necesito las manos libres.",
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Empieza el otoño y suelto lo que ya no sostengo.",
+        "vo": "Empieza el otoño y suelto lo que ya no sostengo."
+      },
+      {
+        "tiempo": "10–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio.",
+        "vo": "Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio.",
+        "destacado": "tomarlas en serio"
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "SOLTÁ ALGO. AGARRÁ LA IDEA.",
+        "vo": "Soltá algo. Agarrá la idea.",
+        "destacado": "AGARRÁ LA IDEA"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas y piano que crecen, en mayor, 72 bpm; un silencio corto antes de la frase central.",
+    "portada": {
+      "texto": "MANOS LIBRES PARA UNA IDEA"
+    },
+    "caption": "Las ideas grandes no llegan a manos ocupadas.\nEl otoño suelta para que después haya dónde crecer.\n¿Qué idea tomarías en serio si soltaras algo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Otoño, corregido a mano",
+    "concepto": "Tipografía de proceso: los propósitos de comienzo de estación se escriben a máquina y se corrigen a mano en sentido contrario.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "PRIMER DÍA DE OTOÑO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Este otoño voy a sumar cosas a la agenda.",
+        "vo": null,
+        "tachado": "sumar cosas a",
+        "correccion": "sacar cosas de"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Lo que cae es lo que perdí.",
+        "vo": null,
+        "tachado": "lo que perdí",
+        "correccion": "lo que le devuelvo a la tierra"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Soltar a tiempo también es sembrar.",
+        "vo": null,
+        "destacado": "también es sembrar"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica arpegiada, hojas secas como percusión y cello cálido, en mayor, 80 bpm.",
+    "portada": {
+      "texto": "OTOÑO, CORREGIDO A MANO"
+    },
+    "caption": "Solemos arrancar cada estación sumando propósitos.\nEste otoño puede arrancar al revés.\nMandáselo a quien ya tiene la agenda de abril llena.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-20_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_camara",
+    "eje": "Equinoccio: soltar a tiempo para tener las manos libres",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que se cae",
+    "concepto": "Collage en movimiento: el recorte de Fabricio caminando con la cámara y hojas secas recortadas que caen sobre el papel, cada una con algo escrito.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "EMPIEZA EL OTOÑO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Salí a fotografiar lo que se cae.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "En cada hoja escribí algo:",
+        "vo": null,
+        "lineas": [
+          "Un «tendría que»",
+          "Una idea que ya no me mueve",
+          "Un pendiente heredado"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Las pegué en el papel y las dejé ir.",
+        "vo": null,
+        "destacado": "las dejé ir"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel y tijera, guitarra con eco y glockenspiel en mayor, 94 bpm; clima de tarde fresca.",
+    "portada": {
+      "texto": "LO QUE SE CAE"
+    },
+    "caption": "El otoño muestra algo que el resto del año escondemos: que soltar es parte del ciclo.\n¿Qué escribirías en tu hoja?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#otoño",
+      "#equinoccio",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El burro prestado",
+    "concepto": "Plano de cine al atardecer de domingo: de la escena de Ramos, Fabricio se queda con el detalle más chico, el burro prestado, y con lo que pasa cuando el aplauso cambia de lado.",
+    "duracion_s": 24,
+    "voz_en_off": "Domingo de Ramos. De esa escena me quedo con el burro prestado, no con las ramas. Entrar sin escenario propio, con lo que había. Y seguir cuando el aplauso cambia de lado.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "DOMINGO DE RAMOS",
+        "vo": "Domingo de Ramos."
+      },
+      {
+        "tiempo": "3–10 s",
+        "motion": "foto",
+        "texto_pantalla": "De esa escena me quedo con el burro prestado, no con las ramas.",
+        "vo": "De esa escena me quedo con el burro prestado, no con las ramas.",
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Entrar sin escenario propio, con lo que había.",
+        "vo": "Entrar sin escenario propio, con lo que había.",
+        "destacado": "sin escenario propio"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "Y SEGUIR CUANDO EL APLAUSO CAMBIA DE LADO",
+        "vo": "Y seguir cuando el aplauso cambia de lado.",
+        "destacado": "SEGUIR"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Órgano suave y cuerdas en mayor que crecen despacio, 66 bpm; clima de atardecer de domingo.",
+    "portada": {
+      "texto": "EL BURRO PRESTADO"
+    },
+    "caption": "Hay entradas que se arman con lo prestado y lo poco.\nY hay fidelidad que sigue cuando cambia el ruido de la calle.\n¿Qué sostenés aunque no haya ramas en el camino?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Aplausos. Silencio.",
+    "concepto": "Tipografía cinética: el aplauso se corta en seco y, en el silencio, queda a la vista lo que no cambió.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "APLAUSOS.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "SILENCIO.",
+        "vo": null
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que sigue igual en los dos:",
+        "vo": null,
+        "lineas": [
+          "Lo que hiciste",
+          "Por qué lo hiciste",
+          "A quién le sirvió"
+        ]
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL RUIDO CAMBIA. LA OBRA NO.",
+        "vo": null,
+        "destacado": "LA OBRA NO"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Palmas grabadas que se cortan de golpe, bombo seco y bajo sintético, 92 bpm; un compás entero de silencio en el medio.",
+    "portada": {
+      "texto": "APLAUSOS. SILENCIO."
+    },
+    "caption": "Si una obra solo vale con aplausos, vale lo que dura el ruido.\nMandáselo a quien hoy publicó algo y nadie dijo nada.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-21_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "fabricio_palmera",
+    "eje": "Domingo de Ramos: no vivir del aplauso",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Chico en el paisaje",
+    "concepto": "Retrato bajo la palmera enorme: ser una figura chica en el paisaje se vuelve alivio, no derrota.",
+    "duracion_s": 24,
+    "voz_en_off": "Debajo de algo tan grande, nadie te mira. Y está bien. Hay domingos para ser chico en el paisaje. Lo que hago no necesita testigos para ser verdad.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Debajo de algo tan grande, nadie te mira.",
+        "vo": "Debajo de algo tan grande, nadie te mira.",
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Y está bien.",
+        "vo": "Y está bien."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Hay domingos para ser chico en el paisaje.",
+        "vo": "Hay domingos para ser chico en el paisaje.",
+        "destacado": "chico en el paisaje"
+      },
+      {
+        "tiempo": "16–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO NECESITA TESTIGOS PARA SER VERDAD",
+        "vo": "Lo que hago no necesita testigos para ser verdad.",
+        "destacado": "PARA SER VERDAD"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra criolla y viento suave, piano en mayor con mucho espacio, 68 bpm; clima de siesta nublada.",
+    "portada": {
+      "texto": "CHICO EN EL PAISAJE"
+    },
+    "caption": "Hay un alivio en no ser el centro de nada.\nDesde ahí se trabaja tranquilo, sin pose.\n¿Cuándo fue la última vez que hiciste algo sin que nadie mirara?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#domingoderamos",
+      "#fe",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_avenida",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi idea favorita",
+    "concepto": "Plano de cine en medio de la avenida: la idea que defendía como un apellido se suelta como una bolsa pesada, y la que llega después es de otro.",
+    "duracion_s": 24,
+    "voz_en_off": "Tenía una idea favorita. La defendía en cada reunión, como quien defiende un apellido. Un lunes la solté, como quien suelta una bolsa pesada. La siguiente era mejor. Y era de otro.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TENÍA UNA IDEA FAVORITA",
+        "vo": "Tenía una idea favorita."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "La defendía en cada reunión, como quien defiende un apellido.",
+        "vo": "La defendía en cada reunión, como quien defiende un apellido.",
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Un lunes la solté, como quien suelta una bolsa pesada.",
+        "vo": "Un lunes la solté, como quien suelta una bolsa pesada.",
+        "destacado": "una bolsa pesada"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA SIGUIENTE ERA MEJOR. Y ERA DE OTRO.",
+        "vo": "La siguiente era mejor. Y era de otro.",
+        "destacado": "ERA DE OTRO"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico pulsado, batería con escobillas y piano en mayor que se abre al final, 84 bpm.",
+    "portada": {
+      "texto": "MI IDEA FAVORITA"
+    },
+    "caption": "Defender una idea propia tiene algo de orgullo de apellido.\nSoltarla deja lugar para que aparezca la de otro, que a veces es mejor.\n¿Cuándo fue la última vez que te convenció una idea ajena?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tu idea favorita puede ser el problema",
+    "concepto": "Tipografía cinética: tres golpes arman una advertencia incómoda y una lista corta de señales para reconocerla.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TU IDEA FAVORITA",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "PUEDE SER",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL PROBLEMA.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Señales:",
+        "vo": null,
+        "lineas": [
+          "La explicás demasiado",
+          "Nadie más la entiende",
+          "Todo gira para salvarla"
+        ]
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "SOLTALA. LA OBRA RESPIRA.",
+        "vo": null,
+        "destacado": "RESPIRA"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y sintetizador grave en menor que pasa a mayor en el remate, 90 bpm.",
+    "portada": {
+      "texto": "TU IDEA FAVORITA"
+    },
+    "caption": "Cuando una idea necesita guardaespaldas, algo está diciendo.\nMandáselo a quien está salvando una idea a cualquier precio.",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-22_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "Soltar la idea favorita para que funcione la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que despegué",
+    "concepto": "Collage en movimiento: el recorte de Fabricio sentado en el muro frente a un tablero de papeles pegados, que se va despejando de a uno.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL TABLERO DEL LUNES",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Arriba del muro, mirando el tablero de ideas.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que despegué:",
+        "vo": null,
+        "lineas": [
+          "La que me gustaba solo a mí",
+          "La que era para impresionar",
+          "La que ya estaba hecha"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Quedaron pocas, y por fin se ven.",
+        "vo": null,
+        "destacado": "por fin se ven"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cinta que se despega como percusión, papel, marimba y bajo suave en mayor, 98 bpm.",
+    "portada": {
+      "texto": "LO QUE DESPEGUÉ"
+    },
+    "caption": "Un tablero lleno de ideas no deja ver ninguna.\nDespegar algunas es el trabajo menos vistoso y más útil del lunes.\n¿Qué despegarías del tuyo?",
+    "hashtags": [
+      "#fabbenok",
+      "#transformarse",
+      "#soltar",
+      "#ideas",
+      "#edicion",
+      "#collage",
+      "#reels"
+    ]
+  }
+]
