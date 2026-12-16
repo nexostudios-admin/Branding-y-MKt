@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "FABBENOK_2027-02-16_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle",
+    "eje": "No encajar, sin hacer escena",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No entré",
+    "concepto": "Plano de cine en la vereda: Fabricio apoyado en la columna, del lado de afuera, descubre que mirar desde ahí también es un lugar.",
+    "duracion_s": 23,
+    "voz_en_off": "No entré. Me quedé en la vereda, apoyado en la columna, mirando la puerta. Desde afuera se ve lo que adentro nadie tiene tiempo de mirar. Estar afuera también es un lugar.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ENTRÉ.",
+        "vo": "No entré."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Me quedé en la vereda, apoyado en la columna, mirando la puerta.",
+        "vo": "Me quedé en la vereda, apoyado en la columna, mirando la puerta.",
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Desde afuera se ve lo que adentro nadie tiene tiempo de mirar.",
+        "vo": "Desde afuera se ve lo que adentro nadie tiene tiempo de mirar.",
+        "destacado": "nadie tiene tiempo de mirar"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "ESTAR AFUERA TAMBIÉN ES UN LUGAR",
+        "vo": "Estar afuera también es un lugar.",
+        "destacado": "UN LUGAR"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Contrabajo pulsado lento y piano en menor con pedal largo, 72 bpm; rumor de calle lejano por debajo.",
+    "portada": {
+      "texto": "NO ENTRÉ"
+    },
+    "caption": "No todas las puertas son para cruzarlas.\nQuedarse afuera, sin portazo y sin queja, te deja ver lo que adentro se pierde.\n¿Qué viste vos desde la vereda?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#encajar",
+      "#construir",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-16_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_camara",
+    "eje": "No encajar, sin hacer escena",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Medio afuera del encuadre",
+    "concepto": "Collage en movimiento: recortes de fotos grupales donde alguien siempre queda cortado, hasta que la cámara cambia de mano.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ME SALEN LAS FOTOS DE GRUPO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Siempre quedo medio afuera del encuadre.",
+        "vo": null,
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Archivo de fotos grupales:",
+        "vo": null,
+        "lineas": [
+          "Ojos cerrados",
+          "Mirando a otro lado",
+          "Cortado por la mitad"
+        ]
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Por eso aprendí a estar del otro lado de la cámara.",
+        "vo": null,
+        "destacado": "del otro lado"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ENCAJAR TAMBIÉN TE ENSEÑA A MIRAR",
+        "vo": null,
+        "destacado": "MIRAR"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel, tijera y cinta sobre un ukelele seco en mayor, 96 bpm; clima liviano, casi de chiste.",
+    "portada": {
+      "texto": "MEDIO AFUERA DEL ENCUADRE"
+    },
+    "caption": "Hay gente que nunca sale bien en la foto de grupo.\nA veces es porque está mirando otra cosa, y eso también es un oficio.\n¿Qué aprendiste por no encajar en el cuadro?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#encajar",
+      "#construir",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-16_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-16",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "No encajar, sin hacer escena",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ese molde no es el tuyo",
+    "concepto": "Tipografía cinética pura: una lista de cosas que tampoco encajan da vuelta la culpa del que no entra al molde.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ENCAJÁS.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "¿Y?",
+        "vo": null
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "lista",
+        "texto_pantalla": "Cosas que tampoco encajan:",
+        "vo": null,
+        "lineas": [
+          "Una tapa nueva en un frasco viejo",
+          "El pie izquierdo en el zapato derecho",
+          "Una idea nueva en una reunión vieja"
+        ]
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ES QUE ESTÉS MAL HECHO",
+        "vo": null
+      },
+      {
+        "tiempo": "16–20 s",
+        "motion": "golpe",
+        "texto_pantalla": "ES QUE ESE MOLDE NO ES EL TUYO",
+        "vo": null,
+        "destacado": "EL TUYO"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo sintético en negras, 90 bpm; un tiempo de silencio antes del «¿Y?».",
+    "portada": {
+      "texto": "NO ENCAJÁS. ¿Y?"
+    },
+    "caption": "Que algo no entre no siempre habla mal de lo que no entra.\nA veces habla del molde.\nMandáselo a quien hoy se siente pieza suelta.",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#encajar",
+      "#construir",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-17_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Decir «no sé» en voz alta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dos segundos para inventar",
+    "concepto": "Plano de cine contra la columna, mirada al costado: los dos segundos entre una pregunta difícil y la decisión de no inventar.",
+    "duracion_s": 22,
+    "voz_en_off": "Me hicieron una pregunta. Tenía dos segundos para inventar algo que sonara bien. Dije: no sé, dejame averiguarlo. No se cayó nada. Y la respuesta llegó mejor.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "ME HICIERON UNA PREGUNTA",
+        "vo": "Me hicieron una pregunta."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Tenía dos segundos para inventar algo que sonara bien.",
+        "vo": "Tenía dos segundos para inventar algo que sonara bien.",
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Dije: «No sé. Dejame averiguarlo».",
+        "vo": "Dije: no sé, dejame averiguarlo."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No se cayó nada. Y la respuesta llegó mejor.",
+        "vo": "No se cayó nada. Y la respuesta llegó mejor.",
+        "destacado": "llegó mejor"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano íntimo en menor con notas sueltas, 70 bpm; un reloj de pared marca el tiempo en los primeros segundos.",
+    "portada": {
+      "texto": "DOS SEGUNDOS PARA INVENTAR"
+    },
+    "caption": "Hay un instante, después de una pregunta difícil, en que podés inventar o decir la verdad.\nLa verdad tarda un poco más y dura mucho más.\n¿Qué hacés vos en esos dos segundos?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#preguntar",
+      "#trabajo",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-17_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "Decir «no sé» en voz alta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Explicámelo de nuevo",
+    "concepto": "Retrato contra la reja, mano en la cabeza: el gesto de no entender deja de esconderse y se vuelve pedido.",
+    "duracion_s": 21,
+    "voz_en_off": "Me agarro la cabeza cuando no entiendo algo. Antes lo hacía a escondidas. Ahora lo digo: esto no lo entiendo, explicámelo de nuevo. La segunda explicación suele ser la buena.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Me agarro la cabeza cuando no entiendo algo.",
+        "vo": "Me agarro la cabeza cuando no entiendo algo.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Antes lo hacía a escondidas.",
+        "vo": "Antes lo hacía a escondidas."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Ahora lo digo: esto no lo entiendo, explicámelo de nuevo.",
+        "vo": "Ahora lo digo: esto no lo entiendo, explicámelo de nuevo.",
+        "destacado": "explicámelo de nuevo"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA SEGUNDA EXPLICACIÓN SUELE SER LA BUENA",
+        "vo": "La segunda explicación suele ser la buena.",
+        "destacado": "LA BUENA"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con trémolo suave y bajo redondo, 76 bpm; clima de confesión sin dramatismo.",
+    "portada": {
+      "texto": "EXPLICÁMELO DE NUEVO"
+    },
+    "caption": "Pedir que te expliquen dos veces parece poco profesional.\nPoco profesional es entregar algo sobre lo que no entendiste.\n¿Qué te gustaría que te expliquen de nuevo?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#preguntar",
+      "#trabajo",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-17_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-17",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_silla_blanca",
+    "eje": "Decir «no sé» en voz alta",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sillas donde hay que saber",
+    "concepto": "Sentado en la silla blanca: un repaso por las sillas donde se supone que hay que saber todo, y ninguna se rompe con un «no sé».",
+    "duracion_s": 25,
+    "voz_en_off": "Hay sillas en las que se supone que tenés que saber todo. Por ejemplo: la de la entrevista, la de la reunión con un cliente, la de la sobremesa familiar. En todas se puede decir no sé. Ninguna silla se rompió por eso. Sentate igual.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay sillas en las que se supone que tenés que saber todo.",
+        "vo": "Hay sillas en las que se supone que tenés que saber todo.",
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Por ejemplo:",
+        "vo": "Por ejemplo: la de la entrevista, la de la reunión con un cliente, la de la sobremesa familiar.",
+        "lineas": [
+          "La de la entrevista",
+          "La de la reunión con un cliente",
+          "La de la sobremesa familiar"
+        ]
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "En todas se puede decir «no sé».",
+        "vo": "En todas se puede decir no sé."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Ninguna silla se rompió por eso.",
+        "vo": "Ninguna silla se rompió por eso.",
+        "destacado": "Ninguna silla se rompió"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "SENTATE IGUAL",
+        "vo": "Sentate igual."
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Vibráfono en mayor sobre un pulso de contrabajo, 84 bpm; aire de sala de espera que se va aflojando.",
+    "portada": {
+      "texto": "SILLAS DONDE HAY QUE SABER"
+    },
+    "caption": "Hay sillas que vienen con la obligación de saberlo todo.\nNinguna se cae si decís que no sabés algo.\n¿En qué silla te cuesta más decirlo?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#preguntar",
+      "#trabajo",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-18_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Contar lo que pesa, no lo que vende",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Honesto no es expuesto",
+    "concepto": "Retrato sereno en el medio de la avenida: la diferencia entre ser honesto y quedar expuesto se dice mirando a cámara, sin subir el tono.",
+    "duracion_s": 21,
+    "voz_en_off": "Pensé que ser honesto era contarlo todo. Después entendí que honesto no es lo mismo que expuesto. Lo que pesa se cuenta a alguien, no a la avenida. Menos público, más verdad.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Pensé que ser honesto era contarlo todo.",
+        "vo": "Pensé que ser honesto era contarlo todo.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Después entendí que honesto no es lo mismo que expuesto.",
+        "vo": "Después entendí que honesto no es lo mismo que expuesto."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que pesa se cuenta a alguien, no a la avenida.",
+        "vo": "Lo que pesa se cuenta a alguien, no a la avenida.",
+        "destacado": "a alguien"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "MENOS PÚBLICO, MÁS VERDAD",
+        "vo": "Menos público, más verdad.",
+        "destacado": "MÁS VERDAD"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves sostenidas y piano en menor, 68 bpm; tráfico de avenida muy bajo, casi un susurro.",
+    "portada": {
+      "texto": "HONESTO NO ES EXPUESTO"
+    },
+    "caption": "Ser transparente no te obliga a contar todo en voz alta.\nLo que pesa merece un oído, no una tribuna.\n¿Dónde termina para vos lo honesto y empieza lo expuesto?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#honestidad",
+      "#intimidad",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-18_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Contar lo que pesa, no lo que vende",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cómo estoy, versión corregida",
+    "concepto": "La respuesta automática a «¿cómo estás?» escrita a máquina y corregida a mano en vivo, hasta que queda la versión que se le dice a alguien de confianza.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Cómo estoy, versión pública:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Todo bien, a full.",
+        "vo": null,
+        "tachado": "a full",
+        "correccion": "cansado"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Nada que contar.",
+        "vo": null,
+        "tachado": "Nada",
+        "correccion": "Algo"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Ya se me va a pasar.",
+        "vo": null,
+        "tachado": "Ya se me va a pasar",
+        "correccion": "Necesito hablarlo"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La versión corregida no es para todos. Es para quien pregunta en serio.",
+        "vo": null,
+        "destacado": "quien pregunta en serio"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "CORREGILA HOY",
+        "vo": null,
+        "destacado": "HOY"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome sobre un piano grave de dos notas, 66 bpm; silencio antes del remate.",
+    "portada": {
+      "texto": "CÓMO ESTOY, VERSIÓN CORREGIDA"
+    },
+    "caption": "Todos tenemos una versión pública de cómo estamos.\nLa corregida no se publica: se le dice a alguien.\n¿Quién merece tu versión corregida esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#honestidad",
+      "#intimidad",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-18_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-18",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_avenida",
+    "eje": "Contar lo que pesa, no lo que vende",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Transparente con puertas",
+    "concepto": "Mirada directa a cámara en la avenida: se puede mostrar la cara sin mostrarlo todo; la transparencia también tiene puertas.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "SIN FILTRO NO ES SIN CRITERIO",
+        "vo": null,
+        "destacado": "CRITERIO"
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Mirar de frente no te obliga a contar todo.",
+        "vo": null,
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Se puede ser transparente y tener puertas.",
+        "vo": null,
+        "destacado": "tener puertas"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo íntimo se cuida. Lo verdadero se comparte.",
+        "vo": null
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso electrónico suave con sintetizador cálido y palmas lejanas, 82 bpm; clima de ciudad de noche.",
+    "portada": {
+      "texto": "SIN FILTRO NO ES SIN CRITERIO"
+    },
+    "caption": "Hay una moda de contarlo todo para parecer auténtico.\nLo auténtico también sabe qué guardar.\nMandáselo a quien confunde intimidad con contenido.",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#honestidad",
+      "#intimidad",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-19_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "Pedir ayuda aunque nadie alrededor lo haga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Subí solo",
+    "concepto": "Collage sobre la foto en el muro: arriba se ve lejos, pero el recorte muestra todo lo que costó subir sin que nadie hiciera pie.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "SUBÍ SOLO",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Me costó el doble subir este muro sin pedir que me hicieran pie.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que me perdí por orgullo:",
+        "vo": null,
+        "lineas": [
+          "Una charla",
+          "Una mano",
+          "Media hora de mi vida"
+        ]
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La próxima pido que me hagan pie. La vista es la misma.",
+        "vo": null,
+        "destacado": "que me hagan pie"
+      },
+      {
+        "tiempo": "18–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "PEDIR NO TE BAJA DEL MURO",
+        "vo": null,
+        "destacado": "PEDIR"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel y cinta, bajo eléctrico simple y un silbido corto en el remate, 92 bpm; clima de taller.",
+    "portada": {
+      "texto": "SUBÍ SOLO"
+    },
+    "caption": "Llegar arriba sin ayuda tiene su orgullo.\nLlegar con ayuda tiene la misma vista y menos raspones.\n¿Quién te hace pie a vos?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#pedirayuda",
+      "#entorno",
+      "#collage",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-19_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_estacion_anteojos",
+    "eje": "Pedir ayuda aunque nadie alrededor lo haga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cara de todo bajo control",
+    "concepto": "Retrato en la estación con anteojos negros: la cara de «todo bajo control» funciona tan bien que espanta la ayuda.",
+    "duracion_s": 22,
+    "voz_en_off": "Tengo una cara de todo bajo control muy bien ensayada. La uso en estaciones, reuniones y almuerzos de domingo. El problema: con esa cara nadie te ofrece ayuda. Sacate los anteojos un rato.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Tengo una cara de «todo bajo control» muy bien ensayada.",
+        "vo": "Tengo una cara de todo bajo control muy bien ensayada.",
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "La uso en estaciones, reuniones y almuerzos de domingo.",
+        "vo": "La uso en estaciones, reuniones y almuerzos de domingo."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "El problema: con esa cara nadie te ofrece ayuda.",
+        "vo": "El problema: con esa cara nadie te ofrece ayuda.",
+        "destacado": "nadie te ofrece ayuda"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "golpe",
+        "texto_pantalla": "SACATE LOS ANTEOJOS UN RATO",
+        "vo": "Sacate los anteojos un rato.",
+        "destacado": "UN RATO"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica rasgueada suave y caja con escobillas, 88 bpm; ruido de estación que se apaga en el remate.",
+    "portada": {
+      "texto": "CARA DE TODO BAJO CONTROL"
+    },
+    "caption": "La cara de «está todo bien» es cómoda: nadie pregunta.\nY justamente por eso nadie ayuda.\nMandáselo a quien tiene la mejor cara de póker que conocés.",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#pedirayuda",
+      "#entorno",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-19_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-19",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_muro_torre",
+    "eje": "Pedir ayuda aunque nadie alrededor lo haga",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Pedí para que otros puedan",
+    "concepto": "Fotocopia en alto contraste sobre el muro: la costumbre de no pedir se hereda, y cada pedido rompe la cadena para quien mira.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay casas donde nadie pide ayuda. Se aguanta.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Esa costumbre se aprende sin que nadie la enseñe.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Desaprenderla lleva más tiempo.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Cada vez que pedís, alguien cerca ve que se puede.",
+        "vo": null,
+        "destacado": "ve que se puede"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "PEDÍ PARA QUE OTROS PUEDAN",
+        "vo": null,
+        "destacado": "OTROS"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Drone grave de órgano y piano con notas espaciadas, 64 bpm; textura de fotocopiadora al principio de cada escena.",
+    "portada": {
+      "texto": "PEDÍ PARA QUE OTROS PUEDAN"
+    },
+    "caption": "Pedir ayuda no solo te alivia a vos.\nLe muestra a quien está cerca que también puede hacerlo.\n¿Quién te enseñó, sin saberlo, a no pedir?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#pedirayuda",
+      "#entorno",
+      "#fotocopia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-20_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "La constancia también se cansa",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 06",
+    "titulo": "Cuánto tiempo adentro",
+    "concepto": "Tipografía cinética: dos palabras golpean por separado y se juntan en la frase aprobada; después, lo que pasa adentro cuando la constancia se cansa.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TALENTO.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "CONSTANCIA.",
+        "vo": null
+      },
+      {
+        "tiempo": "6–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "El talento abre puertas. La constancia decide cuánto tiempo permanecés adentro.",
+        "vo": null,
+        "destacado": "permanecés adentro"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "lista",
+        "texto_pantalla": "Adentro también:",
+        "vo": null,
+        "lineas": [
+          "Te cansás",
+          "Lo decís",
+          "Volvés"
+        ]
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "QUEDARSE TAMBIÉN CUESTA",
+        "vo": null,
+        "destacado": "CUESTA"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y bajo sintético en negras, 88 bpm; cuerdas en menor que entran con la frase central y se cortan en seco.",
+    "portada": {
+      "texto": "CUÁNTO TIEMPO ADENTRO"
+    },
+    "caption": "Entrar es la parte que se festeja.\nQuedarse tiene días cansados, y decirlo no te saca de adentro.\n¿Qué te ayuda a quedarte cuando cuesta?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#constancia",
+      "#descanso",
+      "#ideasquemueven",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-20_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_parada_colectivo",
+    "eje": "La constancia también se cansa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Llego tarde, pero llego",
+    "concepto": "Plano de cine en la parada, teléfono en la oreja: avisar que vas a llegar tarde también es una forma de sostener el compromiso.",
+    "duracion_s": 21,
+    "voz_en_off": "Llego tarde. Llamé para avisar que llegaba tarde. Cansado, pero llegaba. Avisar no es fallar. Es sostener el compromiso con lo que hay. Llegar tarde también es llegar.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LLEGO TARDE",
+        "vo": "Llego tarde."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Llamé para avisar que llegaba tarde. Cansado, pero llegaba.",
+        "vo": "Llamé para avisar que llegaba tarde. Cansado, pero llegaba.",
+        "foto": "book_parada_colectivo",
+        "destacado": "pero llegaba"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Avisar no es fallar. Es sostener el compromiso con lo que hay.",
+        "vo": "Avisar no es fallar. Es sostener el compromiso con lo que hay.",
+        "destacado": "con lo que hay"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "maquina",
+        "texto_pantalla": "Llegar tarde también es llegar.",
+        "vo": "Llegar tarde también es llegar."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso de bajo eléctrico y piano Rhodes, 80 bpm; motor de colectivo que se acerca y frena justo en el remate.",
+    "portada": {
+      "texto": "LLEGO TARDE, PERO LLEGO"
+    },
+    "caption": "La constancia no siempre llega puntual.\nA veces llega tarde, cansada y avisando, pero llega.\n¿A qué estás llegando tarde y todavía vale la pena ir?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#constancia",
+      "#descanso",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-20_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-20",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_pared_calle",
+    "eje": "La constancia también se cansa",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me apoyé un rato",
+    "concepto": "Retrato apoyado en la columna con un pie contra la pared: parar un rato no es salirse, es parte de seguir.",
+    "duracion_s": 21,
+    "voz_en_off": "Hoy me apoyé en la pared un rato. No porque haya abandonado. Porque venía sin parar. Apoyarse un rato es parte de seguir. Pará. Después seguí.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy me apoyé en la pared un rato.",
+        "vo": "Hoy me apoyé en la pared un rato.",
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "No porque haya abandonado. Porque venía sin parar.",
+        "vo": "No porque haya abandonado. Porque venía sin parar."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Apoyarse un rato es parte de seguir.",
+        "vo": "Apoyarse un rato es parte de seguir.",
+        "destacado": "parte de seguir"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "PARÁ. DESPUÉS SEGUÍ.",
+        "vo": "Pará. Después seguí."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica en arpegio lento y un pad cálido, 70 bpm; clima de siesta de febrero.",
+    "portada": {
+      "texto": "ME APOYÉ UN RATO"
+    },
+    "caption": "Hay una épica del que nunca para que no le sirve a casi nadie.\nApoyarse un rato también es parte del trabajo.\n¿Cuándo fue tu última pausa sin culpa?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#constancia",
+      "#descanso",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-21_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-10",
+    "foto": "book_silla_blanca",
+    "eje": "Creer también con preguntas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Compañía para esperar",
+    "concepto": "Fotocopia en alto contraste de la silla blanca: una pregunta a Dios que no tiene respuesta inmediata y la decisión de quedarse.",
+    "duracion_s": 25,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Domingo. Silla, silencio y una pregunta que no se va.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Le pregunté a Dios por qué. No respondió enseguida.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Me quedé igual, sentado, sin la respuesta.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La fe no siempre trae respuestas. A veces trae compañía para esperarlas.",
+        "vo": null,
+        "destacado": "compañía para esperarlas"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "golpe",
+        "texto_pantalla": "QUEDATE",
+        "vo": null
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Órgano suave sostenido y piano íntimo en menor, 60 bpm; silencio completo de un segundo antes del «QUEDATE».",
+    "portada": {
+      "texto": "UNA PREGUNTA QUE NO SE VA"
+    },
+    "caption": "Hay preguntas que se quedan todo el domingo.\nNo siempre llega la respuesta; a veces llega alguien que espera con vos.\n¿Qué pregunta estás esperando que se responda?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#fe",
+      "#domingo",
+      "#fotocopia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-21_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Creer también con preguntas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Amén, con birome",
+    "concepto": "Una oración de domingo escrita a máquina y corregida a mano en vivo, hasta quedar más corta y más cierta.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Oración de domingo, primer borrador:",
+        "vo": null
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "tachado",
+        "texto_pantalla": "Señor, perdón por dudar.",
+        "vo": null,
+        "tachado": "perdón por dudar",
+        "correccion": "acá están mis dudas"
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Dame todas las respuestas.",
+        "vo": null,
+        "tachado": "todas las respuestas",
+        "correccion": "paciencia para las preguntas"
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Que no se note que estoy mal.",
+        "vo": null,
+        "tachado": "Que no se note",
+        "correccion": "Que alguien lo note"
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "La oración corregida es más corta y más cierta.",
+        "vo": null,
+        "destacado": "más cierta"
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "AMÉN, CON BIROME",
+        "vo": null,
+        "destacado": "CON BIROME"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Tecleo de máquina de escribir y raspado de birome sobre un coro de voces sin letra, muy bajo, 64 bpm.",
+    "portada": {
+      "texto": "AMÉN, CON BIROME"
+    },
+    "caption": "Las oraciones también tienen borradores.\nLa versión corregida suele ser menos solemne y más verdadera.\n¿Qué línea de tu oración corregirías hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#fe",
+      "#domingo",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-21_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-21",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "fabricio_atardecer",
+    "eje": "Creer también con preguntas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Contarle cómo estuvo el día",
+    "concepto": "Retrato al atardecer con luz cálida: creer como una charla al final del día, no como un examen.",
+    "duracion_s": 21,
+    "voz_en_off": "Al atardecer me siento y no pido nada. Solo cuento cómo estuvo el día, como a un amigo. Creer, para mí, se parece más a una charla que a un examen. Hoy contale cómo estás.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Al atardecer me siento y no pido nada.",
+        "vo": "Al atardecer me siento y no pido nada.",
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Solo cuento cómo estuvo el día, como a un amigo.",
+        "vo": "Solo cuento cómo estuvo el día, como a un amigo."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Creer, para mí, se parece más a una charla que a un examen.",
+        "vo": "Creer, para mí, se parece más a una charla que a un examen.",
+        "destacado": "una charla"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "HOY CONTALE CÓMO ESTÁS",
+        "vo": "Hoy contale cómo estás.",
+        "destacado": "CÓMO ESTÁS"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra criolla en arpegio y cuerdas cálidas en mayor, 66 bpm; pájaros de fin de tarde muy lejos.",
+    "portada": {
+      "texto": "COMO A UN AMIGO"
+    },
+    "caption": "No todas las oraciones son pedidos.\nAlgunas son contar cómo estuvo el día, sin maquillarlo.\n¿Qué le contarías hoy a Dios si fuera una charla?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#fe",
+      "#domingo",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-22_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-02-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_anden_subte",
+    "eje": "Decir «me equivoqué» y seguir trabajando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Bajate y cruzá",
+    "concepto": "Retrato en el andén: equivocarse de dirección y volver enseguida, sin seguir de largo por vergüenza.",
+    "duracion_s": 21,
+    "voz_en_off": "Me equivoqué de andén. Me di cuenta cuando el subte ya arrancaba. Bajé en la siguiente, crucé y volví. Equivocarse de dirección no es grave. Lo grave es seguir por vergüenza. Bajate y cruzá.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Me equivoqué de andén. Me di cuenta cuando el subte ya arrancaba.",
+        "vo": "Me equivoqué de andén. Me di cuenta cuando el subte ya arrancaba.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Bajé en la siguiente, crucé y volví.",
+        "vo": "Bajé en la siguiente, crucé y volví."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Equivocarse de dirección no es grave. Lo grave es seguir por vergüenza.",
+        "vo": "Equivocarse de dirección no es grave. Lo grave es seguir por vergüenza.",
+        "destacado": "seguir por vergüenza"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "golpe",
+        "texto_pantalla": "BAJATE Y CRUZÁ",
+        "vo": "Bajate y cruzá.",
+        "destacado": "CRUZÁ"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pulso electrónico con bajo sintético y campanita de andén, 96 bpm; ruido de vagón que frena en el segundo 9.",
+    "portada": {
+      "texto": "ME EQUIVOQUÉ DE ANDÉN"
+    },
+    "caption": "El error no es subirse al subte equivocado.\nEs quedarse hasta la terminal para no admitirlo.\n¿En qué estás siguiendo de largo por vergüenza?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#errores",
+      "#lunes",
+      "#personal",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-22_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-02-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_avenida_2",
+    "eje": "Decir «me equivoqué» y seguir trabajando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lunes. Error.",
+    "concepto": "Plano de cine en la avenida, gesto sereno: un error del lunes que se cuenta temprano y a las once ya es anécdota.",
+    "duracion_s": 22,
+    "voz_en_off": "Lunes. Error. Lo vi a las nueve y cinco. Podía taparlo o contarlo. Avisé, pedí perdón y lo arreglé. A las once ya era una anécdota.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LUNES. ERROR.",
+        "vo": "Lunes. Error."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo vi a las nueve y cinco. Podía taparlo o contarlo.",
+        "vo": "Lo vi a las nueve y cinco. Podía taparlo o contarlo.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que hice:",
+        "vo": "Avisé, pedí perdón y lo arreglé.",
+        "lineas": [
+          "Avisé",
+          "Pedí perdón",
+          "Lo arreglé"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "A las once ya era una anécdota.",
+        "vo": "A las once ya era una anécdota.",
+        "destacado": "una anécdota"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Caja con escobillas y piano en mayor, 92 bpm; un tic de reloj que se acelera y se suelta en el remate.",
+    "portada": {
+      "texto": "LUNES. ERROR."
+    },
+    "caption": "Un error de las nueve puede ser anécdota a las once.\nO problema el viernes, si lo tapás.\n¿Qué hacés vos con el error del lunes?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#errores",
+      "#lunes",
+      "#cine",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-02-22_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-02-22",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Decir «me equivoqué» y seguir trabajando",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi colección de errores",
+    "concepto": "Collage en movimiento: errores recortados y pegados en la pared como recordatorio, no como castigo.",
+    "duracion_s": 26,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "MI COLECCIÓN DE ERRORES",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "Los recorto y los pego. No para avergonzarme: para acordarme.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "para acordarme"
+      },
+      {
+        "tiempo": "8–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que enseñaron:",
+        "vo": null,
+        "lineas": [
+          "Revisar antes de mandar",
+          "Preguntar antes de asumir",
+          "Avisar antes de que explote"
+        ]
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Un error pegado en la pared enseña más que uno escondido en un cajón.",
+        "vo": null,
+        "destacado": "escondido en un cajón"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "golpe",
+        "texto_pantalla": "PEGÁ EL TUYO",
+        "vo": null,
+        "destacado": "EL TUYO"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Percusión de papel, tijera y cinta sobre un piano en mayor con notas cortas, 100 bpm; clima de taller ordenando cosas.",
+    "portada": {
+      "texto": "MI COLECCIÓN DE ERRORES"
+    },
+    "caption": "Los errores escondidos se repiten.\nLos que están a la vista enseñan.\n¿Cuál pegarías vos en la pared?",
+    "hashtags": [
+      "#fabbenok",
+      "#sentir",
+      "#vulnerabilidad",
+      "#errores",
+      "#lunes",
+      "#collage",
+      "#reels"
+    ]
+  }
+]
