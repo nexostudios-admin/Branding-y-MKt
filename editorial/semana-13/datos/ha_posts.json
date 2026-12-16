@@ -1,0 +1,711 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-07",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, Colección 02 · Lo que sentimos",
+    "titulo": "Ticket de lo entregado",
+    "ticket": {
+      "comercio": "MERCERÍA DE LA AVENIDA · SAN MARTÍN",
+      "lineas": [
+        [
+          "Buzo prestado que no volvió",
+          "1"
+        ],
+        [
+          "Esperas en la parada, con vos",
+          "14"
+        ],
+        [
+          "Apuntes fotocopiados y abrochados",
+          "2 juegos"
+        ],
+        [
+          "Bufanda tejida a mano",
+          "1"
+        ],
+        [
+          "Mensajes de «¿llegaste?»",
+          "s/c"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "entregado"
+      ],
+      "pie": "No se aceptan reclamos. No se emiten notas de crédito."
+    },
+    "texto": "Entregar lo que sentís no obliga a nadie a devolverlo.",
+    "arte": {
+      "composicion": "Ticket térmico largo sobre la mesada, apenas curvado; el total «entregado» marcado con resaltador amarillo y la frase aprobada impresa al pie en serif, limpia, sin ninguna marca encima."
+    },
+    "caption": "Hice la cuenta de lo que di el año pasado.\nNo la hice para cobrarla: la hice para cerrarla.\n¿Qué diste vos que ya no estás esperando de vuelta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La libreta del fiado",
+    "texto": "En el almacén de mi abuela\nla libreta del fiado\ntenía una página con tu nombre.\n\nLa arranqué.\nNo porque pagaste.\nPorque nunca fue fiado.",
+    "destacado": "Porque nunca fue fiado.",
+    "arte": {
+      "composicion": "Dibujo de una sola línea negra: una libreta de almacén abierta sobre el mostrador, con el lápiz atado de un hilo; el borde de la hoja arrancada en amarillo."
+    },
+    "caption": "En los almacenes de antes había una libreta con los nombres de los que debían.\nHay cariños que anotamos ahí sin darnos cuenta.\n¿Qué página tendrías que arrancar vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#metaforas",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La ventana abierta (poema borrado)",
+    "fuente_borrado": "Aquella primavera te quise como se quiere a los veinte, con las dos manos y sin mirar el reloj de la cocina. Cuando te fuiste no te dejé ningún mensaje largo en la heladera, ninguna cuenta de lo que había puesto en la casa, ningún reclamo pegado con imán. Solo la ventana abierta del cuarto, para que entrara el aire de la tarde.",
+    "texto": "te quise\ncon las dos manos\nno te dejé\nninguna cuenta\nsolo la ventana abierta",
+    "destacado": "ninguna cuenta",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; sobreviven en blanco las palabras del poema y un marco de ventana mínimo dibujado en amarillo junto a «abierta»."
+    },
+    "caption": "Escribí la tarde en que te fuiste y tapé todo lo que era reproche.\nQuedó una ventana abierta.\n¿Qué dejaste vos abierto cuando alguien se fue?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El mismo cordón",
+    "texto": "Me sigo sentando en el mismo cordón. Lo que cambió es que, si me gritás el apodo de antes, ya no me doy vuelta.",
+    "destacado": "ya no me doy vuelta",
+    "arte": {
+      "composicion": "Foto de las botas al borde del cordón en blanco y negro, grano de película; el verso en serif blanca abajo y «ya no me doy vuelta» con trazo amarillo."
+    },
+    "caption": "Hay nombres que te quedan como el guardapolvo de primaria.\nNo los odiás: simplemente ya no responden por vos.\n¿Qué apodo dejó de llamarte?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-10",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "apodo (definición)",
+    "termino": "apodo",
+    "categoria": "s. m.",
+    "acepciones": [
+      "Nombre que alguien te puso cuando eras otro y que sigue usando como si no hubieras crecido.",
+      "Llave vieja que algunos conservan para entrar a una casa que ya cambió la cerradura.",
+      "Coloq. Lo que te gritan desde la vereda de enfrente y te hace darte vuelta con cara de quince años."
+    ],
+    "ejemplo": "Me llamó por el apodo del secundario y tardé en darme cuenta de que era conmigo.",
+    "texto": "Nombre que alguien te puso cuando eras otro y que sigue usando como si no hubieras crecido.",
+    "destacado": "como si no hubieras crecido",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado, término en negrita y acepciones numeradas; una llave vieja dibujada en línea fina al margen y resaltador amarillo en «como si no hubieras crecido»."
+    },
+    "caption": "Hay quien te sigue llamando como cuando tenías doce.\nNo es maldad: es que se quedó con esa foto.\nMandáselo a quien todavía te grita el apodo desde la vereda de enfrente.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#definiciones",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi nombre completo",
+    "titulo_nota": "cómo me llamo ahora",
+    "texto": "me decías chiquito\ny yo me achicaba para que te entrara la palabra\nya no\nme llamo con mi nombre completo\nel que dice mi vieja cuando está seria\ny cuando está orgullosa\nlas dos cosas me quedan bien",
+    "tachado": "chiquito",
+    "destacado": "me llamo con mi nombre completo",
+    "arte": {
+      "composicion": "Captura de la app de notas en modo claro; «chiquito» tachado con una raya torcida y resaltador amarillo sobre «me llamo con mi nombre completo»."
+    },
+    "caption": "Durante años me achiqué para que me entrara un diminutivo.\nAhora uso el nombre entero, el que dice mi vieja cuando está seria y cuando está orgullosa.\n¿Con qué nombre te gustaría que te llamen ahora?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-09",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Toda la tarde (poema borrado)",
+    "fuente_borrado": "Esperé tu respuesta sentado en el escalón del patio, con el celular boca arriba sobre la rodilla, toda la tarde, mientras la sombra de la medianera subía por la pared. Cuando se prendió la luz de la calle me levanté a cerrar la persiana y me hice una pregunta en voz alta. Hasta que me contesté, no supe que la estaba esperando yo.",
+    "texto": "esperé\ntu respuesta\ntoda la tarde\nhasta que me contesté\nyo",
+    "destacado": "hasta que me contesté",
+    "arte": {
+      "composicion": "Página de prosa tapada con marcador negro; quedan en blanco las palabras del poema, y la sombra de una medianera dibujada en gris; un círculo amarillo a mano alrededor de «yo»."
+    },
+    "caption": "Escribí una tarde entera esperando un mensaje y tapé lo que sobraba.\nQuedó alguien que al final se contestó solo.\n¿Cuánto hace que no te preguntás algo en voz alta?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "También podía entrar",
+    "texto": "«Te esperé tanto en la puerta que me olvidé de que también podía entrar yo.»",
+    "destacado": "también podía entrar yo",
+    "arte": {
+      "composicion": "Fragmento entre comillas grandes, serif centrada con aire sobre blanco; subrayado amarillo a mano bajo «también podía entrar yo»."
+    },
+    "caption": "Hay puertas en las que uno espera tanto que se olvida de que tiene llave.\nEsta vez entré.\nMandáselo a quien sigue esperando en el umbral de su propia casa.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#fragmentos",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me la doy hoy",
+    "texto": "ME DEBÍA UNA CHARLA. ME LA DOY HOY.",
+    "destacado": "ME LA DOY HOY",
+    "arte": {
+      "composicion": "Afiche negro cuadrado, condensada blanca en dos bloques; «ME LA DOY HOY» con un trazo amarillo a pincel, como una firma apurada."
+    },
+    "caption": "Tenía una charla pendiente y no era con nadie de mi agenda.\nHoy me senté a tenerla.\n¿Qué charla te estás debiendo vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#afiche",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-07",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de la verdulería",
+    "ticket": {
+      "comercio": "VERDULERÍA DE LA PLAZA · SAN MARTÍN",
+      "lineas": [
+        [
+          "Mandarinas (antes no me gustaban)",
+          "1 kg"
+        ],
+        [
+          "Pomelo amargo, elegido a propósito",
+          "2"
+        ],
+        [
+          "Cilantro, que vos odiabas",
+          "1 atado"
+        ],
+        [
+          "Tomate para salsa, sin receta de nadie",
+          "1 kg"
+        ],
+        [
+          "Disculpas por mis gustos nuevos",
+          "$ 0"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "pagado con lo mío"
+      ],
+      "pie": "Cambios: no se aceptan. Gustos: sí."
+    },
+    "texto": "Antes compraba lo que comíamos; hoy llevo lo que me gusta, y la bolsa pesa distinto.",
+    "destacado": "la bolsa pesa distinto",
+    "arte": {
+      "composicion": "Ticket térmico arrugado sobre una bolsa de red con mandarinas en blanco y negro; la línea «Disculpas por mis gustos nuevos» tachada con birome y el remate en serif con resaltador amarillo."
+    },
+    "caption": "Antes llenaba la bolsa con lo que comíamos los dos.\nHoy llevo cilantro, pomelo y mandarinas, y nadie me pregunta por qué.\n¿Qué te empezó a gustar que antes no te permitías?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ahora me gusta la lluvia",
+    "texto": "AHORA ME GUSTA LA LLUVIA. NO TE DEBO EXPLICACIONES.",
+    "destacado": "LA LLUVIA",
+    "arte": {
+      "composicion": "Afiche negro cuadrado, condensada blanca; «LA LLUVIA» con un trazo amarillo a pincel y unas gotas blancas mínimas cayendo sobre la última línea."
+    },
+    "caption": "Antes la lluvia me arruinaba los planes.\nAhora abro la ventana para escucharla, y no tengo que explicárselo a nadie.\nMandáselo a quien cambió de gustos y todavía pide perdón.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#afiche",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La peluquería del barrio",
+    "texto": "«Durante cuatro años me corté el pelo como te gustaba. Hoy me senté en la peluquería del barrio y dije: lo que quieras.»",
+    "destacado": "lo que quieras",
+    "arte": {
+      "composicion": "Fragmento entre comillas grandes, serif centrada sobre blanco; una tijera abierta dibujada en línea fina en el margen y subrayado amarillo a mano bajo «lo que quieras»."
+    },
+    "caption": "Hay cambios que empiezan en una silla de peluquería.\nNo por rebeldía: por curiosidad.\n¿Cuánto hace que no dejás que te sorprendan?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#fragmentos",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una estación antes",
+    "texto": "Me bajé una estación antes de la tuya. No me equivoqué de tren: cambié de destino.",
+    "destacado": "cambié de destino",
+    "arte": {
+      "composicion": "Foto del andén de subte en blanco y negro, grano grueso, gente de espaldas; el verso en serif blanca abajo y «cambié de destino» con trazo amarillo."
+    },
+    "caption": "Me bajé antes de la estación de siempre.\nNo fue un error: quería ver qué había en otra salida.\n¿Dónde te bajarías vos si nadie te esperara en el andén?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La veleta",
+    "texto": "La veleta del techo del vecino\nno traiciona a nadie\ncuando gira.\n\nHace lo que hace el aire\ny nadie le pide\nque apunte siempre al norte.",
+    "destacado": "que apunte siempre al norte",
+    "arte": {
+      "composicion": "Dibujo de una sola línea negra: un techo de chapa con una veleta de gallo arriba, girada; la flecha de la veleta en amarillo."
+    },
+    "caption": "Arriba del techo del vecino hay una veleta que gira con el aire.\nNunca escuché a nadie decirle traidora.\n¿Quién te pide a vos que apuntes siempre para el mismo lado?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#metaforas",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Direcciones nuevas",
+    "titulo_nota": "direcciones nuevas",
+    "texto": "me mudé a dos cuadras de la vía\nel colectivo que me sirve es otro\nla panadería abre más tarde\ntodavía me equivoco de esquina\npero ya no me voy a mudar de vuelta\npara que encuentres la casa de antes",
+    "tachado": "para que encuentres la casa de antes",
+    "destacado": "ya no me voy a mudar de vuelta",
+    "arte": {
+      "composicion": "Captura de la app de notas en modo claro; la última línea tachada con una raya torcida y resaltador amarillo sobre «ya no me voy a mudar de vuelta»."
+    },
+    "caption": "Me mudé a dos cuadras de la vía y todavía me equivoco de esquina.\nLo que tacho es la idea de volver para que me encuentren.\n¿Qué dirección nueva te está costando aprender?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-10",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "talle (definición)",
+    "termino": "talle",
+    "categoria": "s. m.",
+    "acepciones": [
+      "Medida que alguien te tomó una vez y sigue usando para elegirte la ropa.",
+      "Lo que cambia sin pedir permiso entre un invierno y el otro.",
+      "Coloq. Excusa con que se devuelve un regalo que en realidad ya no era para vos."
+    ],
+    "ejemplo": "Me regaló un buzo de mi talle de hace diez años y me lo probé igual, por cariño.",
+    "texto": "Medida que alguien te tomó una vez y sigue usando para elegirte la ropa.",
+    "destacado": "sigue usando",
+    "arte": {
+      "composicion": "Entrada de diccionario sobre papel ahuesado; una cinta métrica dibujada en línea fina atravesando la página y resaltador amarillo en «sigue usando»."
+    },
+    "caption": "Hay quien te sigue regalando ropa con la medida de hace diez años.\nTe la probás igual, por cariño.\n¿Quién te sigue comprando con tu talle de antes?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#definiciones",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-07",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de arreglos",
+    "ticket": {
+      "comercio": "MODISTA DEL PASAJE · ARREGLOS · SAN MARTÍN",
+      "lineas": [
+        [
+          "Saco del cumpleaños de tu hermana, soltar",
+          "1"
+        ],
+        [
+          "Pantalón de la primera cita, bajar ruedo",
+          "1"
+        ],
+        [
+          "Camisa que elegiste vos, achicar",
+          "no"
+        ],
+        [
+          "Buzo prestado, devolver a su dueño",
+          "1"
+        ],
+        [
+          "Botones de repuesto, por las dudas",
+          "3"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "a mi medida"
+      ],
+      "pie": "Retirar en 7 días. Lo que no se retira, se dona."
+    },
+    "texto": "Arreglé lo que todavía me queda; lo demás que lo use alguien que tenga esa forma.",
+    "destacado": "alguien que tenga esa forma",
+    "arte": {
+      "composicion": "Ticket de papel con carbónico, abrochado a una percha de alambre; el total con resaltador amarillo y el remate en serif debajo, sobre fondo blanco."
+    },
+    "caption": "Llevé a arreglar la ropa de los años en que me vestía para otro.\nAlgunas cosas se ajustaron. Otras las dejé para que las use alguien con esa forma.\n¿Qué tendrías vos para llevar a la modista?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Placard (poema)",
+    "titulo_poema": "Placard",
+    "texto": "Abrí el placard un domingo\ny encontré a uno que no soy.\n\nUna camisa planchada para tus padres,\nun pantalón de cuando comía poco para gustarte,\nla campera con tu perfume en el cuello.\n\nNo la quemé, no la lloré.\nLa puse en la bolsa de donar\ncon una nota:\nle va a quedar bien a otro.",
+    "destacado": "le va a quedar bien a otro",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con mucho aire; una percha vacía dibujada en línea fina arriba y pincelada amarilla bajo «le va a quedar bien a otro»."
+    },
+    "caption": "Domingo de ordenar el placard.\nEncontré la ropa de alguien que no soy, y no la lloré: la doné.\n¿Qué guardás vos que ya le quedaría mejor a otro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mucho gusto (poema)",
+    "titulo_poema": "Mucho gusto",
+    "texto": "Te di la mano\ncomo si fuera la primera vez.\nTe reíste:\n«si nos conocemos hace años».\n\nNo.\nConocés al de la otra casa,\nal que llegaba tarde y pedía perdón.\n\nMucho gusto.\nEste soy yo, un lunes,\ncon los mismos ojos y otra voz.",
+    "destacado": "Mucho gusto.",
+    "arte": {
+      "composicion": "Página blanca, poema en serif con mucho aire; dos manos a punto de saludarse dibujadas en línea fina arriba y pincelada amarilla bajo «Mucho gusto.»."
+    },
+    "caption": "Hay gente que te conoce hace años y no conoce al de ahora.\nEste lunes me presenté de nuevo, con la mano extendida.\n¿A quién te gustaría presentarte otra vez?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me conoció en el patio de la secundaria",
+    "fecha_carta": "San Martín, 15 de marzo de 2027",
+    "texto": "Vos, que me conociste en el patio de la secundaria:\nel lunes vas a ver a alguien con mi cara en la fila del banco. No lo saludes con el chiste de siempre. Preguntale el nombre, como a un vecino nuevo. Tiene la misma risa y otras preguntas. Va a tardar en contestarte, porque está aprendiendo a decir lo que quiere sin mirar antes tu reacción.",
+    "destacado": "como a un vecino nuevo",
+    "arte": {
+      "composicion": "Hoja de carta con renglones tenues y la fecha manuscrita arriba a la derecha; subrayado amarillo bajo «como a un vecino nuevo» y la firma con mucho aire abajo."
+    },
+    "caption": "Hay amigos que te siguen viendo con el guardapolvo puesto.\nEsta carta es para pedirles que me pregunten el nombre otra vez.\nMandásela a quien te conoce desde siempre y no desde ahora.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cartasquenoenvie",
+      "#cartas",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-07",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ticket de la fotocopiadora",
+    "ticket": {
+      "comercio": "FOTOCOPIADORA DE LA ESTACIÓN · SAN MARTÍN",
+      "lineas": [
+        [
+          "Foto carnet, cara actual",
+          "4"
+        ],
+        [
+          "Copia de documento con la cara de antes",
+          "descartada"
+        ],
+        [
+          "Firma practicada en el margen",
+          "12 veces"
+        ],
+        [
+          "Segunda toma",
+          "no pedida"
+        ]
+      ],
+      "total": [
+        "TOTAL",
+        "presentado"
+      ],
+      "pie": "Verifique sus datos antes de retirarse."
+    },
+    "texto": "Saqué una foto nueva para el carnet y por primera vez no le pedí al fotógrafo que repitiera.",
+    "destacado": "no le pedí al fotógrafo que repitiera",
+    "arte": {
+      "composicion": "Ticket térmico corto con cuatro fotos carnet en blanco y negro abrochadas al costado; «Segunda toma» con resaltador amarillo y el remate en serif debajo."
+    },
+    "caption": "Me saqué una foto nueva para el carnet y no pedí que la repitieran.\nEs la primera en años en la que me reconozco.\n¿Cuándo fue la última vez que te gustó tu cara en una foto?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#ticket",
+      "#volverauno",
+      "#transformarse"
+    ]
+  }
+]

@@ -1,0 +1,463 @@
+[
+  {
+    "id": "FABBENOK_2027-03-30_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Frases de diciembre, corregidas en marzo",
+    "arte": {
+      "composicion": "Hojas mecanografiadas, una por mes; en cada una, una tachadura en birome y la corrección a mano en amarillo, con el nombre del mes escrito chico en el margen."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Frases de diciembre, corregidas a fin de marzo",
+        "texto": "Mismas palabras, otra mano.",
+        "destacado": "corregidas"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es que estaban mal",
+        "texto": "Es que se escribieron antes de vivir estos cuatro meses.",
+        "destacado": "antes de vivir"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Este año voy a creer.",
+        "texto": "Creer resultó ser un verbo de todos los días.",
+        "tachado": "voy a creer",
+        "correccion": "creo un poco cada mañana"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Voy a construir algo grande.",
+        "texto": "Lo grande llegó por partes, como llega casi todo.",
+        "tachado": "algo grande",
+        "correccion": "algo que aguante"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Sentir me distrae del trabajo.",
+        "texto": "Lo que sentís te avisa qué trabajo vale la pena.",
+        "tachado": "me distrae del",
+        "correccion": "me orienta en el"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Cuando cambie, se va a notar.",
+        "texto": "Casi todo cambio se nota primero adentro y tarde afuera.",
+        "tachado": "se va a notar",
+        "correccion": "me voy a dar cuenta después"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "La corrección es la prueba de que hubo temporada",
+        "texto": "Guardalo y escribí en comentarios qué frase tuya de diciembre corregirías hoy. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "la prueba"
+      }
+    ],
+    "caption": "Diciembre, enero, febrero y marzo, en cuatro tachaduras.\nNo borro lo que se pensó al principio: lo dejo a la vista, con la corrección arriba.\n¿Qué frase tuya de diciembre corregirías hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#cierredetemporada",
+      "#borrador",
+      "#transformarse",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-30_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-04",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Qué hiciste estos meses, según quién pregunta",
+    "sello": "Balance",
+    "arte": {
+      "composicion": "Sello «Balance» en amarillo en cada diapositiva; el interlocutor en condensada negra sobre papel y la respuesta entre comillas en serif más chica, con un dibujo de línea mínimo por escena."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Qué hiciste estos meses, según quién pregunta",
+        "texto": "Misma respuesta, cuatro versiones.",
+        "destacado": "según quién pregunta"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "La verdad es una sola",
+        "texto": "Lo que cambia es cuánto la maquillamos.",
+        "destacado": "cuánto la maquillamos"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Al pariente en un cumpleaños",
+        "texto": "«Bien, bien, ahí andamos, con muchos proyectos.» Nombre de ningún proyecto.",
+        "destacado": "Nombre de ningún proyecto."
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "En un perfil profesional",
+        "texto": "«Un período de enorme crecimiento y aprendizaje.» Fue marzo.",
+        "destacado": "Fue marzo."
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Al grupo de amigos",
+        "texto": "«Ni idea, pasó volando.» Y todos asienten, aliviados.",
+        "destacado": "aliviados"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "A vos mismo, en el colectivo de vuelta",
+        "texto": "La única versión sin adornos: hice menos de lo que quería y más de lo que creía.",
+        "destacado": "más de lo que creía"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Esa última es la que vale",
+        "texto": "Mandáselo a quien siempre contesta «con muchos proyectos». Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "la que vale"
+      }
+    ],
+    "caption": "Fin de marzo: alguien te va a preguntar cómo vas.\nTenemos una respuesta para cada público, y casi ninguna es la que nos decimos a solas.\n¿Cuál de estas versiones usaste esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#sociedad",
+      "#humor",
+      "#balance",
+      "#cierredetemporada",
+      "#marzo"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-30_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "book_silla_blanca",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La temporada en cuatro planos",
+    "arte": {
+      "composicion": "Foto de Fabricio en la silla blanca con franjas negras de cine; cada diapositiva es un cuadro distinto (plano general, medio, detalle de manos, primer plano) con su rótulo en mayúsculas chicas y el texto como subtítulo."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una silla, después de cuatro meses de obra.",
+        "texto": "No es el trono de nadie. Es para sentarse a mirar.",
+        "rotulo": "ESCENA FINAL · MARTES 18:40",
+        "destacado": "a mirar"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Sentarse no es rendirse.",
+        "texto": "Es la única forma de ver lo que hiciste parado.",
+        "destacado": "lo que hiciste parado"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Plano 1 · Diciembre",
+        "texto": "Creer de nuevo, sin pruebas nuevas.",
+        "destacado": "sin pruebas nuevas"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Plano 2 · Enero",
+        "texto": "Ladrillos chicos, todos los días, sin público.",
+        "destacado": "sin público"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Plano 3 · Febrero",
+        "texto": "Dejar de esconder lo que se sentía mientras se trabajaba.",
+        "destacado": "lo que se sentía"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Plano 4 · Marzo",
+        "texto": "Darse cuenta de que el que construye también cambió.",
+        "destacado": "también cambió"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Corte. No fin.",
+        "texto": "Guardalo para tu próxima pausa en la silla. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "No fin."
+      }
+    ],
+    "caption": "Cuatro meses de temporada caben en cuatro planos.\nNinguno tiene una escena heroica, y está bien: era una película de todos los días.\n¿Cuál fue tu plano de estos meses?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#cierredetemporada",
+      "#volveracreer",
+      "#construir",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-07",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Manual para cerrar sin clausurar",
+    "arte": {
+      "composicion": "Páginas de revista con volanta numerada, titulares en condensada a dos columnas y, en el margen, una llave de obra dibujada en línea fina colgada de un clavo, con el llavero en amarillo."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Manual para cerrar sin clausurar",
+        "texto": "Cuatro meses, una obra abierta y una pregunta: ¿y ahora?",
+        "volanta": "Transformarse · Último número",
+        "destacado": "sin clausurar"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Cerrar no es terminar",
+        "texto": "Se cierra una etapa. La obra sigue con las luces prendidas.",
+        "destacado": "las luces prendidas"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "1 · Anotá qué cambió en cómo trabajás",
+        "texto": "No qué lograste: cómo lo hacés ahora.",
+        "destacado": "cómo lo hacés ahora"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "2 · Dejá una tarea empezada a propósito",
+        "texto": "Así mañana tenés de dónde agarrarte.",
+        "destacado": "de dónde agarrarte"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "3 · Agradecé con nombre y apellido",
+        "texto": "A quien sostuvo algo para que vos pudieras construir. Decíselo hoy.",
+        "destacado": "con nombre y apellido"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "4 · Soltá un pensamiento que no creés",
+        "texto": "Repetirlo cuatro meses no lo convirtió en verdad.",
+        "destacado": "no lo convirtió en verdad"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "La obra sigue en abril",
+        "texto": "Guardalo para el próximo cierre y mandáselo a quien construyó con vos. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "sigue en abril"
+      }
+    ],
+    "caption": "Fin de temporada no es fin de obra.\nEs el día de barrer, anotar qué falta y dejar las herramientas donde mañana las encuentres.\n¿Qué vas a dejar empezado para abril?",
+    "hashtags": [
+      "#fabbenok",
+      "#revista",
+      "#cierredetemporada",
+      "#trabajo",
+      "#gratitud",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Los anillos del tronco",
+    "arte": {
+      "composicion": "Serie de dibujos de línea: un tronco cortado visto de frente que, diapositiva a diapositiva, suma anillos finos y anchos; el último anillo, todavía abierto, en amarillo."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Un árbol no festeja la temporada.",
+        "texto": "Le deja un anillo.",
+        "destacado": "un anillo"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Desde afuera no se ve.",
+        "texto": "El tronco parece el mismo. Adentro, es más ancho.",
+        "destacado": "más ancho"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Hay anillos finitos",
+        "texto": "Meses de sequía y poco avance. También cuentan: sostuvieron el tronco.",
+        "destacado": "También cuentan"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "Hay anillos anchos",
+        "texto": "Meses en que todo creció. No se fuerzan; se aprovechan.",
+        "destacado": "se aprovechan"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Ninguno se borra",
+        "texto": "Lo que construiste en estos meses queda adentro, aunque nadie lo cuente.",
+        "destacado": "queda adentro"
+      },
+      {
+        "n": 6,
+        "rol": "firma",
+        "titular": "Abril empieza otro anillo",
+        "texto": "Guardalo para el día en que sientas que no creciste nada. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "otro anillo"
+      }
+    ],
+    "caption": "Los árboles no publican balances. Crecen hacia adentro y se nota con los años.\nCuatro meses también dejan marca, aunque desde afuera parezcas el mismo.\n¿Cómo fue tu anillo de esta temporada: fino o ancho?",
+    "hashtags": [
+      "#fabbenok",
+      "#metafora",
+      "#crecer",
+      "#cierredetemporada",
+      "#paciencia",
+      "#ideasquemueven"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-08",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Frases de último día, corregidas",
+    "arte": {
+      "composicion": "Hojas mecanografiadas con fondo de papel de cuaderno; en cada una, una tachadura en birome y la corrección a mano en amarillo, la última con la letra más firme."
+    },
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Frases de último día, corregidas a mano",
+        "texto": "Las que decimos cuando algo cierra.",
+        "destacado": "corregidas a mano"
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Todo cierre suena a final",
+        "texto": "Casi ninguno lo es.",
+        "destacado": "Casi ninguno"
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Ya está, se terminó.",
+        "texto": "Las temporadas terminan; lo aprendido no trae fecha de vencimiento.",
+        "tachado": "se terminó",
+        "correccion": "sigue en abril"
+      },
+      {
+        "n": 4,
+        "rol": "desarrollo",
+        "titular": "No llegué a todo.",
+        "texto": "Nadie llega a todo. Se llega a lo que se sostuvo.",
+        "tachado": "a todo",
+        "correccion": "a lo que importaba"
+      },
+      {
+        "n": 5,
+        "rol": "desarrollo",
+        "titular": "Ahora descanso y después veo.",
+        "texto": "Descansar, sí. El «después» sin fecha, no.",
+        "tachado": "después veo",
+        "correccion": "el lunes retomo"
+      },
+      {
+        "n": 6,
+        "rol": "desarrollo",
+        "titular": "Soy el mismo de diciembre.",
+        "texto": "Mismo nombre, otra manera de pararse.",
+        "tachado": "el mismo de diciembre",
+        "correccion": "otro desde diciembre"
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Cerrar con birome, no con goma",
+        "texto": "Mandáselo a quien hoy siente que no llegó. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "con birome"
+      }
+    ],
+    "caption": "Los últimos días tienen sus frases hechas, y casi todas exageran el final.\nCorregidas a mano dicen otra cosa: que esto sigue.\n¿Cuál de estas dijiste hoy?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#cierredetemporada",
+      "#borrador",
+      "#descanso",
+      "#abril"
+    ]
+  }
+]

@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "FABBENOK_2027-03-09_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-09",
+    "foto": "book_avenida",
+    "eje": "Cambiar de opinión no es quedarte sin voz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mismo tipo, otra idea",
+    "concepto": "Collage con el recorte de Fabricio en la avenida: la cinta lo sostiene sobre el papel mientras una idea vieja se despega y se pega una nueva; él sigue en el mismo lugar.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "golpe",
+        "texto_pantalla": "MISMA AVENIDA.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Mismo tipo. Otra idea en la cabeza.",
+        "vo": null,
+        "foto": "book_avenida",
+        "destacado": "Otra idea"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Si cambio de idea, dejo de ser yo.",
+        "vo": null,
+        "tachado": "dejo de ser yo",
+        "correccion": "sigo siendo yo, más despierto"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Cambiar de opinión no te borra la cara.",
+        "vo": null,
+        "destacado": "no te borra la cara"
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico con groove lento y palmas secas en menor, 90 bpm; papel que se rasga sobre cada corte.",
+    "portada": {
+      "texto": "MISMO TIPO, OTRA IDEA"
+    },
+    "caption": "Hay miedo a cambiar de opinión porque parece que te convertís en otro.\nNo pasa. Seguís siendo vos, con una idea mejor en la cabeza.\n¿Qué idea cambiaste sin dejar de ser vos?",
+    "hashtags": [
+      "#fabbenok",
+      "#cambiardeopinion",
+      "#collage",
+      "#identidad",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-09_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_camara",
+    "eje": "Cambiar de opinión no es quedarte sin voz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dos pasos al costado",
+    "concepto": "Fabricio camina con la cámara y cuenta que una idea, como una foto, suele verse mejor cuando te movés dos pasos del lugar donde te paraste primero.",
+    "duracion_s": 25,
+    "voz_en_off": "Antes pensaba que tener una opinión firme era no moverse. Con la cámara aprendí otra cosa: la foto que buscaba casi nunca estaba donde me paré primero. Dos pasos al costado y el cuadro cambiaba. Con las ideas me pasa igual. Moverme no es perder el lugar. Es encontrar el cuadro.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Antes creía que tener opinión firme era no moverse.",
+        "vo": "Antes pensaba que tener una opinión firme era no moverse.",
+        "foto": "book_camara"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "maquina",
+        "texto_pantalla": "La foto que buscaba casi nunca estaba donde me paré primero.",
+        "vo": "Con la cámara aprendí otra cosa: la foto que buscaba casi nunca estaba donde me paré primero."
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que cambia con dos pasos:",
+        "vo": "Dos pasos al costado y el cuadro cambiaba.",
+        "lineas": [
+          "La luz",
+          "El fondo",
+          "Lo que ves"
+        ]
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Moverme no es perder el lugar. Es encontrar el cuadro.",
+        "vo": "Con las ideas me pasa igual. Moverme no es perder el lugar. Es encontrar el cuadro.",
+        "foto": "book_camara",
+        "destacado": "encontrar el cuadro"
+      },
+      {
+        "tiempo": "22–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica en arpegio en mayor, 84 bpm, con el clic de un obturador marcando los cortes; deja aire para la voz.",
+    "portada": {
+      "texto": "DOS PASOS AL COSTADO"
+    },
+    "caption": "Cualquiera que sacó una foto sabe que el primer lugar casi nunca es el bueno.\nCon lo que pensás pasa lo mismo: moverte un poco te deja ver otra cosa.\n¿Qué idea tuya necesita dos pasos al costado?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#fotografia",
+      "#cambiardeopinion",
+      "#creatividad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-09_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-09",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_cuclillas",
+    "eje": "Cambiar de opinión no es quedarte sin voz",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Bajarse a mirar",
+    "concepto": "Fotocopia de Fabricio en cuclillas en la calle: para cambiar de opinión a veces hay que bajar a la altura de lo que estás juzgando.",
+    "duracion_s": 19,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde arriba todo parece simple.",
+        "vo": null,
+        "foto": "book_cuclillas"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Desde abajo ves el cordón roto, el bolso pesado, la vereda real.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Ya sé cómo es eso.",
+        "vo": null,
+        "tachado": "Ya sé",
+        "correccion": "Lo miré de cerca y no sabía"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Agacharte también es pensar.",
+        "vo": null,
+        "foto": "book_cuclillas",
+        "destacado": "Agacharte"
+      },
+      {
+        "tiempo": "17–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Fotocopiadora rítmica como pulso y contrabajo pellizcado en menor, 88 bpm; seco, sin melodía protagonista.",
+    "portada": {
+      "texto": "BAJARSE A MIRAR"
+    },
+    "caption": "Muchas opiniones firmes están hechas desde lejos.\nCuando te acercás a la altura del problema, se ablandan solas.\n¿Sobre qué opinás sin haberte agachado nunca a mirar?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#cambiardeopinion",
+      "#empatia",
+      "#sociedad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-10_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_muro_torre",
+    "eje": "Escuchar antes de tener razón",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Desde arriba del muro",
+    "concepto": "Plano de cine de Fabricio sentado en el muro mirando lejos: arriba todo se ve claro porque nadie te contradice, y escuchar es bajar.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Arriba del muro todo se ve claro.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "Nadie te contradice ahí arriba.",
+        "vo": null,
+        "destacado": "Nadie"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "El problema: tampoco te enseña nadie.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "Bajar a escuchar no es perder altura. Es ganar voces.",
+        "vo": null,
+        "foto": "book_muro_torre",
+        "destacado": "ganar voces"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves sostenidas y un piano de pocas notas en menor, 70 bpm; viento urbano de fondo, clima de película.",
+    "portada": {
+      "texto": "DESDE ARRIBA DEL MURO"
+    },
+    "caption": "Todos tenemos un muro: el lugar donde nuestra opinión no corre peligro.\nSe está cómodo. Se aprende poco.\n¿Qué voz te estás perdiendo por no bajar?",
+    "hashtags": [
+      "#fabbenok",
+      "#cinematico",
+      "#escuchar",
+      "#cambiardeopinion",
+      "#humildad",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-10_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Escuchar antes de tener razón",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Tres correcciones",
+    "concepto": "Texto mecanografiado que se corrige a mano en tres tiempos: así cambia una conversación cuando dejás de defenderte y empezás a escuchar.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "maquina",
+        "texto_pantalla": "Una charla. Tres correcciones.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "tachado",
+        "texto_pantalla": "No, lo que pasa es que…",
+        "vo": null,
+        "tachado": "No, lo que pasa es que",
+        "correccion": "A ver, contame más"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "tachado",
+        "texto_pantalla": "Eso ya lo sé.",
+        "vo": null,
+        "tachado": "ya lo sé",
+        "correccion": "no lo había pensado"
+      },
+      {
+        "tiempo": "13–17 s",
+        "motion": "tachado",
+        "texto_pantalla": "Tenés razón, pero…",
+        "vo": null,
+        "tachado": "pero…",
+        "correccion": "y me cuesta decirlo"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir como percusión y bajo sintetizado suave en mayor, 92 bpm; cada tachado cae en el tiempo fuerte.",
+    "portada": {
+      "texto": "TRES CORRECCIONES"
+    },
+    "caption": "La forma en que contestás dice si estás escuchando.\n«Lo que pasa es que» casi siempre significa «no te escuché».\nMandáselo a tu compañero de discusiones favorito.",
+    "hashtags": [
+      "#fabbenok",
+      "#procesocreativo",
+      "#escuchar",
+      "#conversaciones",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-10_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-10",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_parada_colectivo",
+    "eje": "Escuchar antes de tener razón",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me prestaron otros ojos",
+    "concepto": "Fabricio en la parada de colectivo, con el teléfono: habla de esas llamadas en las que atendés seguro de algo y cortás pensando distinto.",
+    "duracion_s": 28,
+    "voz_en_off": "Me pasó más de una vez. Atiendo el teléfono seguro de algo. Del otro lado alguien me cuenta cómo lo vive. Y cuando corto, ya no estoy tan seguro. No me ganaron una discusión. Me prestaron otros ojos. Desde ahí, intento atender con menos respuestas y más preguntas.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Atiendo seguro de algo.",
+        "vo": "Me pasó más de una vez. Atiendo el teléfono seguro de algo.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "maquina",
+        "texto_pantalla": "Del otro lado, alguien me cuenta cómo lo vive.",
+        "vo": "Del otro lado alguien me cuenta cómo lo vive."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "tachado",
+        "texto_pantalla": "Corto y estoy seguro.",
+        "vo": "Y cuando corto, ya no estoy tan seguro.",
+        "tachado": "seguro",
+        "correccion": "pensando"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "subrayado",
+        "texto_pantalla": "No me ganaron una discusión. Me prestaron otros ojos.",
+        "vo": "No me ganaron una discusión. Me prestaron otros ojos.",
+        "destacado": "otros ojos"
+      },
+      {
+        "tiempo": "21–25 s",
+        "motion": "foto",
+        "texto_pantalla": "Menos respuestas. Más preguntas.",
+        "vo": "Desde ahí, intento atender con menos respuestas y más preguntas.",
+        "foto": "book_parada_colectivo"
+      },
+      {
+        "tiempo": "25–28 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano eléctrico con eco y bajo redondo en mayor, 80 bpm; ruido de calle bajito y un colectivo que frena al final.",
+    "portada": {
+      "texto": "ME PRESTARON OTROS OJOS"
+    },
+    "caption": "Hay llamadas en las que no discutís nada y cortás pensando distinto.\nNo te convencieron: te mostraron cómo se ve desde otro lado.\n¿Quién te prestó otros ojos últimamente?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#escuchar",
+      "#cambiardeopinion",
+      "#conversaciones",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-11_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Tus ideas viejas no son un contrato",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que pensabas no es lo que firmaste",
+    "concepto": "Tipografía de impacto sobre negro: una idea vieja se presenta como contrato y un contador muestra que no tiene cláusulas de permanencia.",
+    "duracion_s": 17,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE PENSABAS",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO ES LO QUE FIRMASTE",
+        "vo": null,
+        "destacado": "FIRMASTE"
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "contador",
+        "texto_pantalla": "cláusulas que te obligan a pensar igual para siempre",
+        "vo": null,
+        "numero": "0"
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "REVISALO. ES TUYO.",
+        "vo": null,
+        "destacado": "ES TUYO."
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco y sintetizador grave en menor, 100 bpm; corte a silencio antes de la última frase para que el loop empalme.",
+    "portada": {
+      "texto": "LO QUE PENSABAS"
+    },
+    "caption": "Ninguna idea vieja trae cláusula de permanencia.\nLa podés revisar, quedarte con una parte o soltarla entera.\n¿Qué seguís pensando igual que hace años sin saber por qué?",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#cambiardeopinion",
+      "#transformarse",
+      "#impacto",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-11_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_reja",
+    "eje": "Tus ideas viejas no son un contrato",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Era de madera",
+    "concepto": "Plano de cine de Fabricio contra la reja de madera, mano en la cabeza: la idea que parecía de hierro resulta ser de madera, y se puede abrir.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay ideas que parecen rejas.",
+        "vo": null,
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Las heredaste, las repetiste, te quedaste adentro.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "golpe",
+        "texto_pantalla": "Tocala. Es de madera.",
+        "vo": null,
+        "destacado": "de madera"
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que se construyó con ideas se puede abrir con ideas.",
+        "vo": null,
+        "foto": "book_reja",
+        "destacado": "se puede abrir"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Violonchelo en pizzicato y percusión de madera, en menor que resuelve a mayor, 76 bpm; clima de película de autor.",
+    "portada": {
+      "texto": "ERA DE MADERA"
+    },
+    "caption": "Algunas opiniones las vivimos como encierro, y nadie cerró con llave.\nLas construimos con frases, y con frases se abren.\n¿Qué reja tuya resultó ser de madera?",
+    "hashtags": [
+      "#fabbenok",
+      "#cinematico",
+      "#cambiardeopinion",
+      "#creencias",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-11_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-11",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-10",
+    "foto": "book_silla_blanca",
+    "eje": "Tus ideas viejas no son un contrato",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sentarse a revisar",
+    "concepto": "Fotocopia de Fabricio en la silla blanca: revisar una idea vieja es trabajo de escritorio, sin épica, como ordenar papeles.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Revisar lo que pensás no tiene épica.",
+        "vo": null,
+        "foto": "book_silla_blanca"
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "lista",
+        "texto_pantalla": "Se hace así:",
+        "vo": null,
+        "lineas": [
+          "Sacar la idea del cajón",
+          "Leerla en voz alta",
+          "Preguntar de dónde salió",
+          "Quedarte con lo que sirve"
+        ]
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "maquina",
+        "texto_pantalla": "Lo que no sirve se archiva. No se quema.",
+        "vo": null
+      },
+      {
+        "tiempo": "15–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Sentate. Es trabajo.",
+        "vo": null,
+        "foto": "book_silla_blanca",
+        "destacado": "Es trabajo."
+      },
+      {
+        "tiempo": "18–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Teclas de máquina de escribir y piano de pocas notas en mayor, 86 bpm; papeles que se mueven entre frase y frase.",
+    "portada": {
+      "texto": "SENTARSE A REVISAR"
+    },
+    "caption": "Cambiar de opinión parece un rayo, y casi siempre es trabajo de escritorio.\nSacar la idea, mirarla, ver qué queda.\n¿Qué idea vas a sacar del cajón esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#fotocopia",
+      "#cambiardeopinion",
+      "#metodo",
+      "#pensamientocritico",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-12_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "fabricio_palmera",
+    "eje": "Corregir el rumbo en movimiento",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No se ve lejos",
+    "concepto": "Plano abierto de Fabricio chiquito bajo la palmera enorme y el cielo nublado: no se ve el final, pero sí el próximo paso, y con eso alcanza para moverse.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Cielo nublado. No se ve lejos.",
+        "vo": null,
+        "foto": "fabricio_palmera"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "Se ve lo suficiente para el próximo paso.",
+        "vo": null,
+        "destacado": "el próximo paso"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me muevo cuando se despeje.",
+        "vo": null,
+        "tachado": "cuando se despeje",
+        "correccion": "y se va despejando"
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "foto",
+        "texto_pantalla": "El rumbo se corrige mejor si ya estás andando.",
+        "vo": null,
+        "foto": "fabricio_palmera",
+        "destacado": "si ya estás andando"
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pads cálidos y guitarra eléctrica con eco en mayor, 78 bpm; viento suave entre las hojas, clima abierto.",
+    "portada": {
+      "texto": "NO SE VE LEJOS"
+    },
+    "caption": "Casi nunca se ve el final. Se ve el próximo tramo.\nY moverse es lo que despeja el resto.\n¿Qué paso estás esperando que el cielo te habilite?",
+    "hashtags": [
+      "#fabbenok",
+      "#cinematico",
+      "#fe",
+      "#cambio",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-12_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_camara",
+    "eje": "Corregir el rumbo en movimiento",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Despegar y volver a pegar",
+    "concepto": "Collage: el recorte de Fabricio con la cámara se despega, se corre sobre el papel y se vuelve a pegar con cinta; corregir el rumbo es reacomodar, no rehacer.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO HACE FALTA REHACER TODO.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–8 s",
+        "motion": "foto",
+        "texto_pantalla": "A veces alcanza con despegar y volver a pegar un poco más allá.",
+        "vo": null,
+        "foto": "book_camara",
+        "destacado": "un poco más allá"
+      },
+      {
+        "tiempo": "8–13 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que se reacomoda:",
+        "vo": null,
+        "lineas": [
+          "Un horario",
+          "Una costumbre",
+          "Una opinión"
+        ]
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Mismo papel. Otro lugar.",
+        "vo": null,
+        "destacado": "Otro lugar."
+      },
+      {
+        "tiempo": "16–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra acústica rasgueada y palmas en mayor, 104 bpm; sonido de cinta que se despega en cada corte.",
+    "portada": {
+      "texto": "DESPEGAR Y VOLVER A PEGAR"
+    },
+    "caption": "Corregir el rumbo no siempre es empezar de cero.\nMuchas veces es correr un poco lo que ya tenés y pegarlo de nuevo.\n¿Qué pieza de tu semana necesita moverse unos centímetros?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#cambio",
+      "#constancia",
+      "#procesocreativo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-12_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-12",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_anden_subte",
+    "eje": "Corregir el rumbo en movimiento",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Combinar no es perderse",
+    "concepto": "Fabricio en el andén del subte: cuando la línea que tomaste no llega a donde querés, no volvés a casa; bajás y combinás.",
+    "duracion_s": 24,
+    "voz_en_off": "En el subte aprendí algo que me sirve para todo. A veces la línea que tomaste no llega a donde querés. No hace falta volver a casa y empezar de nuevo. Bajás, combinás, seguís. Con las ideas me pasa igual. Cambiar de línea no es perderse. Es la forma de llegar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "La línea que tomaste no siempre llega.",
+        "vo": "En el subte aprendí algo que me sirve para todo. A veces la línea que tomaste no llega a donde querés.",
+        "foto": "book_anden_subte"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Me equivoqué de línea. Vuelvo a casa.",
+        "vo": "No hace falta volver a casa y empezar de nuevo.",
+        "tachado": "Vuelvo a casa.",
+        "correccion": "Combino."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "lista",
+        "texto_pantalla": "Qué se hace:",
+        "vo": "Bajás, combinás, seguís.",
+        "lineas": [
+          "Bajás",
+          "Combinás",
+          "Seguís"
+        ]
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "foto",
+        "texto_pantalla": "Cambiar de línea no es perderse. Es la forma de llegar.",
+        "vo": "Con las ideas me pasa igual. Cambiar de línea no es perderse. Es la forma de llegar.",
+        "foto": "book_anden_subte",
+        "destacado": "la forma de llegar"
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico con groove y teclado suave en mayor, 94 bpm; el pitido de puertas del subte como golpe final.",
+    "portada": {
+      "texto": "COMBINAR NO ES PERDERSE"
+    },
+    "caption": "Cuando te das cuenta de que vas para otro lado, la tentación es volver al principio.\nCasi siempre alcanza con bajar en la próxima y combinar.\n¿En qué estación de tu semana te toca combinar?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#subte",
+      "#cambio",
+      "#cambiardeopinion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-13_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-06",
+    "foto": "book_avenida_2",
+    "eje": "Revisar sin condenar a quien fuiste",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 12",
+    "titulo": "Sin condena",
+    "concepto": "Fabricio de frente en la avenida, gesto sereno: una voz en primera persona deja de mirar atrás como un expediente y la frase central aparece en dos tiempos sobre la foto.",
+    "duracion_s": 26,
+    "voz_en_off": "Durante un tiempo miré atrás como quien revisa un expediente. Buscaba culpables y siempre encontraba al mismo. Hasta que entendí algo. A veces el mayor acto de valentía es volver a empezar sin convertir el pasado en una condena.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Miraba atrás como quien revisa un expediente.",
+        "vo": "Durante un tiempo miré atrás como quien revisa un expediente.",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "Buscaba culpables.",
+        "vo": "Buscaba culpables y siempre encontraba al mismo.",
+        "tachado": "culpables",
+        "correccion": "aprendizajes"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "foto",
+        "texto_pantalla": "A veces el mayor acto de valentía",
+        "vo": "Hasta que entendí algo. A veces el mayor acto de valentía",
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "subrayado",
+        "texto_pantalla": "es volver a empezar sin convertir el pasado en una condena.",
+        "vo": "es volver a empezar sin convertir el pasado en una condena.",
+        "destacado": "volver a empezar"
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano y cuerdas suaves en mayor, 72 bpm; entra un bombo leve cuando aparece la frase central.",
+    "portada": {
+      "texto": "SIN CONDENA"
+    },
+    "caption": "Mirar atrás sirve si vas a aprender algo, no si vas a dictar sentencia.\nEl que fuiste hizo lo que pudo. Podés empezar de nuevo sin cargarlo como castigo.\n¿Qué estás listo para retomar sin culpa?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#volveraempezar",
+      "#perdon",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-13_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-08",
+    "eje": "Revisar sin condenar a quien fuiste",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Acta de mi yo de antes",
+    "concepto": "Texto a máquina con formato de acta que se corrige a mano: la condena contra el yo de antes se convierte en registro de lo aprendido.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "ACTA. Acusado: yo, hace unos años.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "Cargo: pensar lo que pensaba.",
+        "vo": null,
+        "tachado": "Cargo",
+        "correccion": "Dato"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Sentencia: no volver a intentarlo.",
+        "vo": null,
+        "tachado": "no volver a intentarlo",
+        "correccion": "intentarlo sabiendo más"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Caso cerrado. Aprendizaje abierto.",
+        "vo": null,
+        "destacado": "Aprendizaje abierto."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir, contrabajo con arco y un sello que golpea en cada corte, en menor que abre a mayor, 90 bpm.",
+    "portada": {
+      "texto": "ACTA DE MI YO DE ANTES"
+    },
+    "caption": "Hay juicios contra nosotros mismos que no aguantarían un tribunal serio.\nPensar algo con lo que sabías entonces no es un delito. Es un dato.\nMandáselo a quien se sigue juzgando por lo de antes.",
+    "hashtags": [
+      "#fabbenok",
+      "#procesocreativo",
+      "#perdon",
+      "#aprender",
+      "#tipografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-13_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-13",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Revisar sin condenar a quien fuiste",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Material, no condena",
+    "concepto": "Tipografía de impacto en negro: lo que pensaste, dijiste y elegiste cae palabra por palabra y se resignifica como material de trabajo.",
+    "duracion_s": 16,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE PENSASTE.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE DIJISTE.",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "LO QUE ELEGISTE.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "golpe",
+        "texto_pantalla": "ES MATERIAL. NO ES CONDENA.",
+        "vo": null,
+        "destacado": "MATERIAL"
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Batería seca con bombo marcado y sintetizador grave en menor, 110 bpm; cada frase cae en un golpe y el final empalma con el principio.",
+    "portada": {
+      "texto": "MATERIAL, NO CONDENA"
+    },
+    "caption": "Lo que fuiste no es una sentencia: es el material con el que trabajás hoy.\nSe usa, se corta, se reacomoda.\n¿Qué parte de tu pasado podés usar de material esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#impacto",
+      "#transformarse",
+      "#crecer",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-14_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_estacion_anteojos",
+    "eje": "Dejar que otro te corrija la idea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Alguien ve lo que vos no",
+    "concepto": "Plano de cine en la estación con gente pasando detrás: entre tanta gente, alguien ve tu idea desde un lugar donde vos nunca te vas a parar.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Vos ves tu idea desde un solo lugar.",
+        "vo": null,
+        "foto": "book_estacion_anteojos"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "EL TUYO.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Cualquiera que pasa la ve desde otro ángulo.",
+        "vo": null
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Preguntale qué ve. Te va a mover la idea.",
+        "vo": null,
+        "foto": "book_estacion_anteojos",
+        "destacado": "qué ve"
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica con eco en mayor, 96 bpm, sobre un murmullo de estación; clima luminoso de domingo.",
+    "portada": {
+      "texto": "ALGUIEN VE LO QUE VOS NO"
+    },
+    "caption": "Por más que la mires, tu idea siempre la ves desde el mismo lugar.\nOtra persona la ve desde donde vos nunca te vas a parar.\n¿A quién le vas a preguntar qué ve?",
+    "hashtags": [
+      "#fabbenok",
+      "#cinematico",
+      "#feedback",
+      "#ideas",
+      "#cambiardeopinion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-14_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_muro_torre",
+    "eje": "Dejar que otro te corrija la idea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Notas al margen",
+    "concepto": "Collage: el recorte de Fabricio sentado en el muro y, alrededor, papelitos con correcciones de otros que se van pegando; la idea crece con letra ajena.",
+    "duracion_s": 19,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Una idea, sola, arriba del muro.",
+        "vo": null,
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que le pegaron otros:",
+        "vo": null,
+        "lineas": [
+          "«No se entiende»",
+          "«Probá al revés»",
+          "«Esto sobra»",
+          "«Esto, más»"
+        ]
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Cada papelito dolió un poco y la mejoró bastante.",
+        "vo": null,
+        "destacado": "la mejoró bastante"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "golpe",
+        "texto_pantalla": "DEJÁ QUE TE PEGUEN NOTAS.",
+        "vo": null
+      },
+      {
+        "tiempo": "17–19 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Marimba y bajo pulsado en mayor, 100 bpm; cinta adhesiva y papel en cada aparición.",
+    "portada": {
+      "texto": "NOTAS AL MARGEN"
+    },
+    "caption": "Las ideas crecen mejor con notas de otros pegadas alrededor.\nAlgunas molestan; casi todas ayudan.\n¿Quién le pegó la última nota a tu idea?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#feedback",
+      "#procesocreativo",
+      "#ideas",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-14_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-14",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_muro_torre",
+    "eje": "Dejar que otro te corrija la idea",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La que dolió, sirvió",
+    "concepto": "Fabricio sentado en el muro cuenta en primera persona que la corrección que le dolió y la que le sirvió muchas veces fueron la misma.",
+    "duracion_s": 27,
+    "voz_en_off": "Hay correcciones que me dolieron. Las escuché con la mandíbula apretada. Me fui pensando que el otro no entendía. Días después, estaba haciendo exactamente lo que me había dicho. La que duele y la que sirve, muchas veces, son la misma. Solo llegan en momentos distintos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Hay correcciones que me dolieron.",
+        "vo": "Hay correcciones que me dolieron. Las escuché con la mandíbula apretada.",
+        "foto": "book_muro_torre"
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "tachado",
+        "texto_pantalla": "El otro no entendía nada.",
+        "vo": "Me fui pensando que el otro no entendía.",
+        "tachado": "no entendía nada",
+        "correccion": "vio antes que yo"
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "maquina",
+        "texto_pantalla": "Días después, estaba haciendo lo que me había dicho.",
+        "vo": "Días después, estaba haciendo exactamente lo que me había dicho."
+      },
+      {
+        "tiempo": "16–23 s",
+        "motion": "foto",
+        "texto_pantalla": "La que duele y la que sirve suelen ser la misma.",
+        "vo": "La que duele y la que sirve, muchas veces, son la misma. Solo llegan en momentos distintos.",
+        "foto": "book_muro_torre",
+        "destacado": "la misma"
+      },
+      {
+        "tiempo": "23–27 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Piano con pedal y violonchelo, en menor que resuelve a mayor, 74 bpm; aire para la voz.",
+    "portada": {
+      "texto": "LA QUE DOLIÓ, SIRVIÓ"
+    },
+    "caption": "No todas las críticas sirven. Pero muchas de las que sirven duelen primero.\nLa clave es no contestar con la mandíbula apretada.\n¿Qué corrección te dolió y terminaste usando?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#feedback",
+      "#humildad",
+      "#cambiardeopinion",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-15_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-02",
+    "foto": "book_pared_calle_2",
+    "eje": "Cambiar el cómo sin soltar el para qué",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mirar al costado",
+    "concepto": "Plano de cine de Fabricio pensativo, mirando al costado: antes de cambiar de método, mirás cómo lo resuelven en otros oficios.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Mirar al costado no es distraerse.",
+        "vo": null,
+        "foto": "book_pared_calle_2"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Ahí están las formas que en tu oficio nadie probó.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "tachado",
+        "texto_pantalla": "Siempre se hizo así.",
+        "vo": null,
+        "tachado": "Siempre",
+        "correccion": "Hasta hoy"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Mismo para qué. Otro cómo.",
+        "vo": null,
+        "foto": "book_pared_calle_2",
+        "destacado": "Otro cómo."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con trémolo y batería con escobillas en mayor, 88 bpm; clima de lunes temprano.",
+    "portada": {
+      "texto": "MIRAR AL COSTADO"
+    },
+    "caption": "Las mejores ideas para tu trabajo a veces están en el trabajo de otro.\nUn panadero organiza distinto que un diseñador, y los dos pueden aprenderse algo.\n¿De qué otro oficio podrías tomar una forma?",
+    "hashtags": [
+      "#fabbenok",
+      "#cinematico",
+      "#metodo",
+      "#creatividad",
+      "#oficio",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-15_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-06",
+    "foto": "book_reja",
+    "eje": "Cambiar el cómo sin soltar el para qué",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "No era mi estilo",
+    "concepto": "Fabricio contra la reja, mano en la cabeza, cuenta que lo que más le costó cambiar no fue una idea grande sino una costumbre de trabajo que defendía como identidad.",
+    "duracion_s": 26,
+    "voz_en_off": "Defendí durante mucho tiempo una forma de trabajar. Decía que era mi estilo. En realidad era una costumbre que me daba miedo soltar. Cuando la cambié, el trabajo no se perdió. Se soltó. Lo que me hacía ser yo nunca estuvo en el método.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Defendía una forma de trabajar.",
+        "vo": "Defendí durante mucho tiempo una forma de trabajar.",
+        "foto": "book_reja"
+      },
+      {
+        "tiempo": "5–11 s",
+        "motion": "tachado",
+        "texto_pantalla": "Decía que era mi estilo.",
+        "vo": "Decía que era mi estilo. En realidad era una costumbre que me daba miedo soltar.",
+        "tachado": "mi estilo",
+        "correccion": "mi costumbre"
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA CAMBIÉ.",
+        "vo": "Cuando la cambié, el trabajo no se perdió. Se soltó."
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo que me hace ser yo nunca estuvo en el método.",
+        "vo": "Lo que me hacía ser yo nunca estuvo en el método.",
+        "foto": "book_reja",
+        "destacado": "nunca estuvo en el método"
+      },
+      {
+        "tiempo": "22–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bajo eléctrico con eco, guitarra con slide suave y batería tenue, en menor que abre a mayor, 82 bpm.",
+    "portada": {
+      "texto": "NO ERA MI ESTILO"
+    },
+    "caption": "A veces llamamos «estilo» a una costumbre que nos da miedo soltar.\nCambiarla no te borra: te muestra dónde estabas de verdad.\n¿Qué costumbre tuya estás defendiendo como si fuera tu identidad?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#metodo",
+      "#trabajo",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-15_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-15",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Cambiar el cómo sin soltar el para qué",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El cómo cambia",
+    "concepto": "Tipografía de impacto en loop: el para qué queda fijo mientras el cómo se apila en variantes, y un contador pide un solo cambio esta semana.",
+    "duracion_s": 18,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "PARA QUÉ: EL MISMO.",
+        "vo": null,
+        "destacado": "EL MISMO."
+      },
+      {
+        "tiempo": "3–9 s",
+        "motion": "lista",
+        "texto_pantalla": "CÓMO:",
+        "vo": null,
+        "lineas": [
+          "Otro horario",
+          "Otra herramienta",
+          "Otra gente",
+          "Otra calle"
+        ]
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "contador",
+        "texto_pantalla": "cambio chico esta semana. Solo uno.",
+        "vo": null,
+        "numero": "1"
+      },
+      {
+        "tiempo": "13–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "CAMBIÁ EL CÓMO.",
+        "vo": null,
+        "destacado": "EL CÓMO"
+      },
+      {
+        "tiempo": "16–18 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Sintetizador con arpegio rápido y bombo en negras en mayor, 112 bpm; el final empalma con el arranque para el loop.",
+    "portada": {
+      "texto": "EL CÓMO CAMBIA"
+    },
+    "caption": "Lunes de marzo: el para qué ya lo tenés.\nLo que pide revisión es el cómo, y alcanza con un cambio por vez.\n¿Cuál es el tuyo esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#metodo",
+      "#lunes",
+      "#transformarse",
+      "#reels"
+    ]
+  }
+]

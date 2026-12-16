@@ -1,0 +1,413 @@
+[
+  {
+    "id": "FABBENOK_2027-03-30_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-08",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Inventario corregido",
+    "concepto": "Una hoja mecanografiada hace el inventario de la temporada: «no hice nada importante» se tacha a mano y aparece lo que de verdad quedó en pie.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "maquina",
+        "texto_pantalla": "Inventario de fin de temporada.",
+        "vo": null
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "tachado",
+        "texto_pantalla": "No hice nada importante.",
+        "vo": null,
+        "tachado": "nada importante",
+        "correccion": "cosas chicas, todas las semanas"
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "lista",
+        "texto_pantalla": "Lo que quedó en pie:",
+        "vo": null,
+        "lineas": [
+          "Una costumbre nueva",
+          "Una pregunta mejor",
+          "Una idea que no solté",
+          "Menos miedo a corregir"
+        ]
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo importante casi nunca se anota como importante.",
+        "vo": null,
+        "destacado": "casi nunca se anota"
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Máquina de escribir, contrabajo pulsado y piano con sordina en menor, 80 bpm; la birome raspa en el tachado y todo vuelve al primer tecleo para el loop.",
+    "portada": {
+      "texto": "INVENTARIO CORREGIDO"
+    },
+    "caption": "Al hacer balance, la primera frase suele ser injusta.\nSi la corregís con calma, aparecen cosas que no tenían cara de logro pero cambiaron tus semanas.\n¿Qué anotarías vos en ese inventario?",
+    "hashtags": [
+      "#fabbenok",
+      "#procesovisible",
+      "#balance",
+      "#cierredetemporada",
+      "#constancia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-30_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-09",
+    "foto": "book_pared_calle",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cuatro papelitos en la pared",
+    "concepto": "Collage animado: recorte de Fabricio apoyado en la columna y, al lado, cuatro papelitos pegados con cinta, uno por mes de la temporada, que siguen ahí aunque torcidos.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "Cuatro meses, cuatro papelitos.",
+        "vo": null,
+        "foto": "book_pared_calle"
+      },
+      {
+        "tiempo": "4–11 s",
+        "motion": "lista",
+        "texto_pantalla": "Pegados con cinta en la pared:",
+        "vo": null,
+        "lineas": [
+          "Diciembre: creer",
+          "Enero: construir",
+          "Febrero: sentir",
+          "Marzo: transformarse"
+        ]
+      },
+      {
+        "tiempo": "11–16 s",
+        "motion": "golpe",
+        "texto_pantalla": "NINGUNO SE DESPEGÓ DEL TODO.",
+        "vo": null,
+        "destacado": "DEL TODO"
+      },
+      {
+        "tiempo": "16–19 s",
+        "motion": "foto",
+        "texto_pantalla": "La pared aguanta. Vos también.",
+        "vo": null,
+        "foto": "book_pared_calle",
+        "destacado": "Vos también."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra criolla rasgueada suave en mayor, 88 bpm, con el ruido de la cinta que se corta en cada papel; cierra en un acorde abierto que empalma con el inicio.",
+    "portada": {
+      "texto": "CUATRO PAPELITOS EN LA PARED"
+    },
+    "caption": "Hay ideas que pegás en la pared y a la semana se caen.\nOtras quedan torcidas, con la cinta medio despegada, pero siguen ahí.\n¿Cuál de los cuatro verbos te quedó pegado?",
+    "hashtags": [
+      "#fabbenok",
+      "#collage",
+      "#cierredetemporada",
+      "#volveracreer",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-30_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-30",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-02",
+    "foto": "fabricio_atardecer",
+    "eje": "Inventario de cuatro meses: lo que quedó en pie",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mismo sol, otro vos",
+    "concepto": "Fabricio al atardecer en clave de película: el sol baja como en diciembre, pero el que lo mira tiene una temporada encima.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA 16 · MARTES 19:20",
+        "vo": null,
+        "foto": "fabricio_atardecer"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "El sol baja como en diciembre.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "El que lo mira ya no es el mismo.",
+        "vo": null,
+        "destacado": "ya no es el mismo"
+      },
+      {
+        "tiempo": "14–17 s",
+        "motion": "foto",
+        "texto_pantalla": "Mismo atardecer. Otra temporada encima.",
+        "vo": null,
+        "foto": "fabricio_atardecer",
+        "destacado": "Otra temporada encima."
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Pad cálido de cuerdas y un piano de dos notas en mayor, 66 bpm; un respiro de silencio antes de la firma para volver al loop.",
+    "portada": {
+      "texto": "MISMO SOL, OTRO VOS"
+    },
+    "caption": "Hay cosas que en cuatro meses no cambian: el sol sigue bajando, la tarde sigue llegando.\nLo que cambia es quién está sentado mirando.\n¿Qué mirás distinto hoy que en diciembre?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#atardecer",
+      "#cierredetemporada",
+      "#transformarse",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_REEL_01",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Termina marzo, la obra no",
+    "concepto": "Tipografía de impacto sobre negro: termina el mes y termina la temporada, pero la obra no; cierra con una frase en serif que se queda con vos.",
+    "duracion_s": 20,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "golpe",
+        "texto_pantalla": "TERMINA MARZO.",
+        "vo": null
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "golpe",
+        "texto_pantalla": "TERMINA LA TEMPORADA.",
+        "vo": null
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "golpe",
+        "texto_pantalla": "NO TERMINA",
+        "vo": null
+      },
+      {
+        "tiempo": "9–12 s",
+        "motion": "golpe",
+        "texto_pantalla": "LA OBRA.",
+        "vo": null,
+        "destacado": "LA OBRA."
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "subrayado",
+        "texto_pantalla": "Lo que construiste en estos meses se queda con vos.",
+        "vo": null,
+        "destacado": "se queda con vos"
+      },
+      {
+        "tiempo": "17–20 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Bombo seco, bajo grave y un platillo apagado, 92 bpm, un golpe por palabra; medio tiempo de silencio antes de «LA OBRA» y vuelta al primer golpe para el loop.",
+    "portada": {
+      "texto": "TERMINA MARZO. LA OBRA NO."
+    },
+    "caption": "Los cierres tienen algo de puerta que se cierra.\nPero lo que levantaste no se queda adentro del mes: viene con vos.\nMandáselo a quien construyó algo en estos meses, aunque sea chiquito.",
+    "hashtags": [
+      "#fabbenok",
+      "#tipografia",
+      "#cierredetemporada",
+      "#construir",
+      "#marzo",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_REEL_02",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "FB-02",
+    "foto": "book_avenida_2",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Continuará",
+    "concepto": "Fabricio de frente en la avenida, en plano de cine: la temporada no termina con créditos sino con un «continuará» y el mismo semáforo de mañana.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "foto",
+        "texto_pantalla": "ESCENA ÚLTIMA · MIÉRCOLES 20:10",
+        "vo": null,
+        "foto": "book_avenida_2"
+      },
+      {
+        "tiempo": "4–9 s",
+        "motion": "maquina",
+        "texto_pantalla": "Cuatro meses cruzando la misma avenida.",
+        "vo": null
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "maquina",
+        "texto_pantalla": "Mismo semáforo. Otro paso.",
+        "vo": null,
+        "destacado": "Otro paso."
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "foto",
+        "texto_pantalla": "Créditos, no. Continuará.",
+        "vo": null,
+        "foto": "book_avenida_2",
+        "destacado": "Continuará."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Cuerdas graves en pizzicato y piano en mayor, 74 bpm, con rumor de tránsito de fondo; el rumor queda solo antes de la firma para el loop.",
+    "portada": {
+      "texto": "CONTINUARÁ"
+    },
+    "caption": "Las películas cierran con créditos; los días, casi nunca.\nMañana la avenida va a estar igual, y vos la vas a cruzar con lo que juntaste en estos meses.\n¿Qué escena sigue en abril?",
+    "hashtags": [
+      "#fabbenok",
+      "#cine",
+      "#avenida",
+      "#cierredetemporada",
+      "#abril",
+      "#reels"
+    ]
+  },
+  {
+    "id": "FABBENOK_2027-03-31_REEL_03",
+    "marca": "FABBenok",
+    "fecha": "2027-03-31",
+    "hora": "21:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "FB-06",
+    "foto": "book_avenida",
+    "eje": "Cerrar la temporada sin cerrar la obra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una sola pregunta de cierre",
+    "concepto": "Fabricio de frente en la avenida cuenta en primera persona cómo cierra la temporada: sin números, con una sola pregunta sobre lo que hoy cree.",
+    "duracion_s": 26,
+    "voz_en_off": "No voy a hacer un balance con números. Voy a hacerme una sola pregunta: ¿qué creo hoy que en diciembre no me animaba a creer? Esa respuesta es lo que construimos en estos meses. Lo demás lo pensé. Esto lo creo.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "foto",
+        "texto_pantalla": "Nada de balance con números.",
+        "vo": "No voy a hacer un balance con números.",
+        "foto": "book_avenida"
+      },
+      {
+        "tiempo": "6–13 s",
+        "motion": "subrayado",
+        "texto_pantalla": "¿Qué creo hoy que en diciembre no me animaba a creer?",
+        "vo": "Voy a hacerme una sola pregunta: ¿qué creo hoy que en diciembre no me animaba a creer?",
+        "destacado": "no me animaba a creer"
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "tachado",
+        "texto_pantalla": "Esto es lo que pensé en estos meses.",
+        "vo": "Esa respuesta es lo que construimos en estos meses.",
+        "tachado": "pensé",
+        "correccion": "construimos"
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "foto",
+        "texto_pantalla": "Lo demás lo pensé. Esto lo creo.",
+        "vo": "Lo demás lo pensé. Esto lo creo.",
+        "foto": "book_avenida",
+        "destacado": "Esto lo creo."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": null
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con reverb y un pad de órgano suave en mayor, 70 bpm; deja aire para la voz y se apaga en un acorde sostenido.",
+    "portada": {
+      "texto": "UNA SOLA PREGUNTA DE CIERRE"
+    },
+    "caption": "Cerrar una temporada no necesita planilla.\nAlcanza con encontrar una cosa que hoy creés y en diciembre no te animabas.\n¿Cuál es la tuya?",
+    "hashtags": [
+      "#fabbenok",
+      "#primerapersona",
+      "#fe",
+      "#cierredetemporada",
+      "#transformarse",
+      "#reels"
+    ]
+  }
+]

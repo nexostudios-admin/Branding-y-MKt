@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nada en los bolsillos",
+    "concepto": "Sentado en lo alto de un muro, frente a un edificio que mira de lejos, la voz revisa si quedó alguna deuda y baja con los bolsillos vacíos.",
+    "duracion_s": 23,
+    "voz_en_off": "Me subí al muro de la plaza como cuando éramos chicos. Desde acá se ve tu edificio. No vine a esperar que te asomes. Vine a ver si todavía me debías algo. Bajé con las manos sucias de cal y nada en los bolsillos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me subí al muro de la plaza como cuando éramos chicos.",
+        "foto": "book_muro_torre",
+        "vo": "Me subí al muro de la plaza como cuando éramos chicos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde acá se ve tu edificio. No vine a esperar que te asomes.",
+        "foto": "book_muro_torre",
+        "vo": "Desde acá se ve tu edificio. No vine a esperar que te asomes."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Vine a ver si todavía me debías algo.",
+        "vo": "Vine a ver si todavía me debías algo."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Bajé con las manos sucias de cal y nada en los bolsillos.",
+        "destacado": "nada en los bolsillos",
+        "vo": "Bajé con las manos sucias de cal y nada en los bolsillos."
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano grave y contrabajo con arco, en menor, 62 bpm, clima de tarde nublada en la plaza; el último acorde vuelve al primero para el loop.",
+    "portada": {
+      "texto": "Nada en los bolsillos"
+    },
+    "caption": "Me subí al muro de la plaza como cuando éramos chicos.\nDesde arriba se veía tu edificio.\nNo bajé con nada que reclamarte.\n¿Desde dónde mirás vos lo que ya diste?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_anden_subte",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Estamos a mano",
+    "concepto": "En un andén de subte, alguien ve del otro lado a quien quiso y lo saluda con la mano: el gesto no pide nada, cierra una cuenta.",
+    "duracion_s": 21,
+    "voz_en_off": "En el andén cada uno sube al tren que le toca. Te vi del otro lado, esperando el que va para el otro lado. Levanté la mano. No para que cruzaras: para decirte que estamos a mano.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "En el andén cada uno sube al tren que le toca.",
+        "foto": "book_anden_subte",
+        "vo": "En el andén cada uno sube al tren que le toca."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Te vi del otro lado, esperando el que va para el otro lado.",
+        "foto": "book_anden_subte",
+        "vo": "Te vi del otro lado, esperando el que va para el otro lado."
+      },
+      {
+        "tiempo": "10–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Levanté la mano.",
+        "vo": "Levanté la mano."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "pincel",
+        "texto_pantalla": "No para que cruzaras: para decirte que estamos a mano.",
+        "destacado": "estamos a mano",
+        "vo": "No para que cruzaras: para decirte que estamos a mano."
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Vibráfono lento sobre rumor de andén grabado, en menor, 66 bpm, clima de hora pico ya pasada; el chirrido del tren cierra y abre el loop.",
+    "portada": {
+      "texto": "Estamos a mano"
+    },
+    "caption": "En el andén cada uno sube al tren que le toca.\nTe vi del otro lado y levanté la mano.\nNo era para que cruzaras.\nMandáselo a quien ya no te debe nada.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-09_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-09",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_parada_colectivo",
+    "eje": "Haber querido no es una deuda pendiente",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ya llegó",
+    "concepto": "En una parada, hablando por teléfono, alguien deja pasar su colectivo para terminar de explicarle al otro que no le debe nada.",
+    "duracion_s": 24,
+    "voz_en_off": "Me llamaste para decirme que te sentías en deuda. Te dije que no, mientras pasaba el colectivo que me servía. Lo dejé ir. Tenía que terminar de explicarte que lo que te di ya llegó a destino.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me llamaste para decirme que te sentías en deuda.",
+        "foto": "book_parada_colectivo",
+        "vo": "Me llamaste para decirme que te sentías en deuda."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Te dije que no, mientras pasaba el colectivo que me servía.",
+        "foto": "book_parada_colectivo",
+        "vo": "Te dije que no, mientras pasaba el colectivo que me servía."
+      },
+      {
+        "tiempo": "10–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo dejé ir.",
+        "vo": "Lo dejé ir."
+      },
+      {
+        "tiempo": "13–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Tenía que terminar de explicarte que lo que te di ya llegó a destino.",
+        "destacado": "ya llegó a destino",
+        "vo": "Tenía que terminar de explicarte que lo que te di ya llegó a destino."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra criolla de nylon en arpegio menor, 70 bpm, y un motor de colectivo que se aleja; termina en el mismo arpegio del comienzo.",
+    "portada": {
+      "texto": "Ya llegó a destino"
+    },
+    "caption": "Me llamaste para decirme que te sentías en deuda.\nPerdí el colectivo explicándote que no.\n¿A quién tendrías que decirle vos que ya está, que no hay nada pendiente?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Por reflejo",
+    "concepto": "Apoyado en una columna, alguien se da vuelta al oír un apodo viejo y descubre que respondió por reflejo, no porque ese nombre todavía sea suyo.",
+    "duracion_s": 22,
+    "voz_en_off": "Desde la vereda de enfrente alguien gritó mi apodo de la secundaria. Me di vuelta por reflejo, no por nombre. Lo saludé con la mano. Seguí apoyado en la columna, llamándome como me llamo ahora.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Desde la vereda de enfrente alguien gritó mi apodo de la secundaria.",
+        "foto": "book_pared_calle_2",
+        "vo": "Desde la vereda de enfrente alguien gritó mi apodo de la secundaria."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Me di vuelta por reflejo, no por nombre.",
+        "foto": "book_pared_calle_2",
+        "vo": "Me di vuelta por reflejo, no por nombre."
+      },
+      {
+        "tiempo": "9–12 s",
+        "motion": "palabra",
+        "texto_pantalla": "Lo saludé con la mano.",
+        "vo": "Lo saludé con la mano."
+      },
+      {
+        "tiempo": "12–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Seguí apoyado en la columna, llamándome como me llamo ahora.",
+        "destacado": "como me llamo ahora",
+        "vo": "Seguí apoyado en la columna, llamándome como me llamo ahora."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Contrabajo pulsado y un piano de tres notas, en menor, 60 bpm, clima de vereda a la siesta; el contrabajo vuelve a la nota inicial para el loop.",
+    "portada": {
+      "texto": "Me di vuelta por reflejo"
+    },
+    "caption": "Alguien gritó mi apodo de la secundaria desde la vereda de enfrente.\nMe di vuelta, pero no por el nombre.\n¿Te pasó de no reconocerte en cómo te llaman?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me puso el apodo",
+    "concepto": "Una carta breve, renglón por renglón, a quien puso un apodo de chico: agradece el nombre y le pide, sin enojo, que lo llame por el de ahora.",
+    "duracion_s": 26,
+    "voz_en_off": "A quien todavía me llama por el apodo: no te pido que lo olvides. Me lo pusiste en una pileta de lona, con los dientes castañeteando de frío. Te lo agradezco. Pero ya no salto a la pileta para que me aplaudas. Si me llamás por mi nombre, también te contesto.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 10 de marzo.\nA quien todavía me llama por el apodo:",
+        "vo": "A quien todavía me llama por el apodo:"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "carta",
+        "texto_pantalla": "no te pido que lo olvides.",
+        "vo": "no te pido que lo olvides."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "carta",
+        "texto_pantalla": "Me lo pusiste en una pileta de lona, con los dientes castañeteando de frío.",
+        "vo": "Me lo pusiste en una pileta de lona, con los dientes castañeteando de frío."
+      },
+      {
+        "tiempo": "15–19 s",
+        "motion": "carta",
+        "texto_pantalla": "Te lo agradezco. Pero ya no salto a la pileta para que me aplaudas.",
+        "vo": "Te lo agradezco. Pero ya no salto a la pileta para que me aplaudas."
+      },
+      {
+        "tiempo": "19–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "Si me llamás por mi nombre, también te contesto.",
+        "destacado": "por mi nombre",
+        "vo": "Si me llamás por mi nombre, también te contesto."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Acordeón muy suave sobre un cuarteto de cuerdas en pizzicato, en mayor con un giro menor, 72 bpm, clima de patio de verano que termina; cierra en la nota de apertura.",
+    "portada": {
+      "texto": "Llamame por mi nombre"
+    },
+    "caption": "Hay apodos que nacieron en una pileta de lona y están bien guardados ahí.\nNo hace falta borrarlos: alcanza con no vivir adentro.\nMandásela a quien te puso un nombre que ya no usás.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cartasquenoenvie",
+      "#cartas",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-10_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-10",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "El apodo que ya no me queda",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Firmo con mi nombre",
+    "concepto": "En la nota del celular, alguien escribe lo que hacía para caer bien, borra las partes que dolían y termina firmando con su nombre.",
+    "duracion_s": 23,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "firmar los mensajes con el apodo que me pusiste",
+        "borrado": "con el apodo que me pusiste",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "notas",
+        "texto_pantalla": "reírme primero para que no notaras que me dolía",
+        "borrado": "para que no notaras que me dolía",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ahora firmo con mi nombre. Tarda más en escribirse.",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Y es la primera vez que me reconozco en la pantalla.",
+        "destacado": "me reconozco",
+        "vo": ""
+      },
+      {
+        "tiempo": "20–23 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano con sordina y clics suaves de teclado, en menor, 58 bpm, clima de cuarto a oscuras con la pantalla prendida; termina en la misma nota con que empieza.",
+    "portada": {
+      "texto": "Firmo con mi nombre"
+    },
+    "caption": "Revisé los mensajes viejos y me encontré firmando con un apodo que no elegí.\nLo borré de la nota. Tardó más en escribirse el nombre entero.\n¿Qué cosas hacías vos para caerle bien a alguien?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#vinculos",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Las nueve",
+    "titulo_poema": "Las nueve",
+    "concepto": "Un poema breve sobre apagar el celular aparece verso por verso en página blanca, con la voz de Benjamín, hasta que el único ruido que queda es el de uno pensando.",
+    "duracion_s": 24,
+    "voz_en_off": "Apagué el celular a las nueve.\nNo para castigarte:\npara escucharme.\n\nAl principio no dije nada.\nDespués la heladera hizo su ruido de siempre\ny me di cuenta\nde que hacía años que no me oía pensar.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "palabra",
+        "texto_pantalla": "Apagué el celular a las nueve.\nNo para castigarte:\npara escucharme.",
+        "vo": "Apagué el celular a las nueve.\nNo para castigarte:\npara escucharme."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Al principio no dije nada.",
+        "vo": "Al principio no dije nada."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Después la heladera hizo su ruido de siempre\ny me di cuenta",
+        "vo": "Después la heladera hizo su ruido de siempre\ny me di cuenta"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "de que hacía años que no me oía pensar.",
+        "destacado": "no me oía pensar",
+        "vo": "de que hacía años que no me oía pensar."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Zumbido grave de heladera grabado y un piano minimalista en menor, 56 bpm, clima de cocina de noche; dos segundos de silencio antes de la firma para que el loop empiece limpio.",
+    "portada": {
+      "texto": "Hacía años que no me oía"
+    },
+    "caption": "Apagué el celular a las nueve, no para castigar a nadie.\nLo primero que escuché fue la heladera. Lo segundo, a mí.\n¿Cuándo fue la última vez que te oíste pensar?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Me tenía en espera",
+    "concepto": "Afiches negros que imitan la espera de un llamado telefónico: uno mismo se tenía en espera, y al final atiende.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "ME TENÍA EN ESPERA",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "motion": "afiche",
+        "texto_pantalla": "CON MUSIQUITA Y TODO",
+        "vo": ""
+      },
+      {
+        "tiempo": "7–11 s",
+        "motion": "afiche",
+        "texto_pantalla": "SU LLAMADO SERÁ ATENDIDO EN ORDEN DE LLEGADA",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–14 s",
+        "motion": "afiche",
+        "texto_pantalla": "LLEGUÉ ÚLTIMO",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hoy atendí yo.",
+        "destacado": "atendí yo",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Melodía de espera telefónica tocada en un piano de juguete, desafinada, 90 bpm, que se corta en seco en el afiche final; un golpe de bombo grave por cada afiche y el loop vuelve a la melodía.",
+    "portada": {
+      "texto": "Hoy atendí yo"
+    },
+    "caption": "Me tuve en espera mucho tiempo, con musiquita y todo.\nHoy atendí yo.\nMandáselo a quien se está dejando para el final de la lista.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#afiche",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-11_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-11",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-09",
+    "eje": "La conversación pendiente conmigo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El asiento doble",
+    "concepto": "Dos párrafos sobre un recorrido en colectivo se tapan con negro hasta dejar un poema mínimo: el asiento guardado para otro termina siendo de uno.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "dejé un lugar\npara vos\ny me quedé\nparado",
+        "fuente_borrado": "En el colectivo dejé un lugar libre a mi lado para vos durante seis paradas, con la mochila en la falda para que se viera vacío, y me quedé así, medio parado en mi propio asiento, cuidando un espacio que nadie iba a ocupar.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "me senté\nen el medio\nentero",
+        "fuente_borrado": "En la parada de Ballester no subiste. Entonces corrí la mochila, me senté en el medio del asiento doble, entero, con las piernas estiradas como cuando era chico e iba a upa de mi viejo en el asiento de atrás.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hay asientos que guardás tanto que te olvidás de que también son tuyos.",
+        "destacado": "también son tuyos",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "palabra",
+        "texto_pantalla": "Seis paradas tarde. Pero me senté.",
+        "vo": ""
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Clarinete bajo y guitarra eléctrica limpia con trémolo, en menor, 64 bpm, sobre el traqueteo de un colectivo; el último acorde queda abierto para empalmar con el inicio.",
+    "portada": {
+      "texto": "También son tuyos"
+    },
+    "caption": "Durante seis paradas cuidé un asiento para alguien que no subió.\nEn la séptima me senté en el medio, entero.\n¿Qué lugar tuyo estás guardando para otro?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "fabricio_palmera",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Bajo la palmera",
+    "concepto": "Una figura chica sentada bajo una palmera enorme: la voz cuenta que la quietud, que antes aburría, ahora es un gusto propio que nadie le enseñó.",
+    "duracion_s": 24,
+    "voz_en_off": "Antes me aburría quedarme quieto. Decía que la calma era para los viejos. Hoy me siento bajo esta palmera y no pido que pase nada. Si me preguntás quién me cambió, no fue nadie. Fue escucharme sin apuro.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Antes me aburría quedarme quieto. Decía que la calma era para los viejos.",
+        "foto": "fabricio_palmera",
+        "vo": "Antes me aburría quedarme quieto. Decía que la calma era para los viejos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Hoy me siento bajo esta palmera y no pido que pase nada.",
+        "foto": "fabricio_palmera",
+        "vo": "Hoy me siento bajo esta palmera y no pido que pase nada."
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Si me preguntás quién me cambió, no fue nadie.",
+        "vo": "Si me preguntás quién me cambió, no fue nadie."
+      },
+      {
+        "tiempo": "14–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Fue escucharme sin apuro.",
+        "destacado": "sin apuro",
+        "vo": "Fue escucharme sin apuro."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra acústica con slide muy lento y viento grabado entre hojas, en mayor, 54 bpm, clima de tarde nublada al aire libre; la última nota se sostiene hasta empalmar con la primera.",
+    "portada": {
+      "texto": "No pido que pase nada"
+    },
+    "caption": "Antes me aburría la quietud. Decía que era para los viejos.\nHoy me siento bajo un árbol enorme y no pido que pase nada.\n¿Qué te empezó a gustar que antes te parecía de otros?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_reja",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Los silencios también son míos",
+    "concepto": "Contra una reja de madera, mano en la cabeza, alguien responde a la pregunta de si se volvió serio: dejó de llenar los silencios para caer bien.",
+    "duracion_s": 22,
+    "voz_en_off": "Me preguntaste si me había vuelto serio. No: me volví atento. Ya no me río primero para llenar los silencios. Ahora los dejo. Algunos silencios también son míos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me preguntaste si me había vuelto serio.",
+        "foto": "book_reja",
+        "vo": "Me preguntaste si me había vuelto serio."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "No: me volví atento.",
+        "foto": "book_reja",
+        "vo": "No: me volví atento."
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "palabra",
+        "texto_pantalla": "Ya no me río primero para llenar los silencios. Ahora los dejo.",
+        "vo": "Ya no me río primero para llenar los silencios. Ahora los dejo."
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Algunos silencios también son míos.",
+        "destacado": "también son míos",
+        "vo": "Algunos silencios también son míos."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Chelo solo con notas largas y mucho espacio entre frases, en menor, 50 bpm, clima de habitación en penumbra; el silencio final empalma con la primera nota.",
+    "portada": {
+      "texto": "Me volví atento"
+    },
+    "caption": "Me preguntaron si me había vuelto serio.\nNo: me volví atento. Ya no lleno los silencios con chistes.\nMandáselo a quien te extraña más gracioso.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-12_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-12",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-03",
+    "foto": "book_muro_torre",
+    "eje": "Cambiar de gustos sin pedir disculpas",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El vértigo me gusta",
+    "concepto": "Sentado arriba de un muro de piedra, alguien que antes le tenía miedo a la altura descubre que ahora el vértigo es un gusto propio.",
+    "duracion_s": 25,
+    "voz_en_off": "Antes me daba vértigo la altura. Me subía a los muros solamente si vos me dabas la mano. Hoy subí solo, sin pedir permiso, y me quedé mirando lejos. No te lo cuento para que vengas. Te lo cuento porque ahora el vértigo me gusta.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Antes me daba vértigo la altura.",
+        "foto": "book_muro_torre",
+        "vo": "Antes me daba vértigo la altura."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Me subía a los muros solamente si vos me dabas la mano.",
+        "foto": "book_muro_torre",
+        "vo": "Me subía a los muros solamente si vos me dabas la mano."
+      },
+      {
+        "tiempo": "10–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Hoy subí solo, sin pedir permiso, y me quedé mirando lejos.",
+        "vo": "Hoy subí solo, sin pedir permiso, y me quedé mirando lejos."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "No te lo cuento para que vengas. Te lo cuento porque ahora el vértigo me gusta.",
+        "destacado": "el vértigo me gusta",
+        "vo": "No te lo cuento para que vengas. Te lo cuento porque ahora el vértigo me gusta."
+      },
+      {
+        "tiempo": "21–25 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Sintetizador analógico en pad grave y un piano agudo que sube por escalones, en menor, 68 bpm, clima de altura con viento; termina en el acorde del inicio.",
+    "portada": {
+      "texto": "Ahora el vértigo me gusta"
+    },
+    "caption": "Antes solo me subía a los muros si alguien me daba la mano.\nHoy subí solo y me quedé mirando lejos.\n¿Qué miedo viejo se te volvió gusto?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "book_parada_colectivo",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 03",
+    "titulo": "No te debo una versión de mí",
+    "titulo_poema": "No te debo una versión de mí",
+    "concepto": "En una parada de colectivo, hablando por teléfono, alguien dice el poema entero, verso por verso, como quien avisa con calma que cambió de dirección.",
+    "duracion_s": 32,
+    "voz_en_off": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.\n\nTambién tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos.\n\nEl amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "motion": "palabra",
+        "texto_pantalla": "No te debo una versión de mí",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–10 s",
+        "motion": "foto",
+        "texto_pantalla": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.",
+        "foto": "book_parada_colectivo",
+        "vo": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise."
+      },
+      {
+        "tiempo": "10–16 s",
+        "motion": "foto",
+        "texto_pantalla": "También tengo derecho a cambiar de dirección,",
+        "foto": "book_parada_colectivo",
+        "vo": "También tengo derecho a cambiar de dirección,"
+      },
+      {
+        "tiempo": "16–22 s",
+        "motion": "palabra",
+        "texto_pantalla": "a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos.",
+        "vo": "a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos."
+      },
+      {
+        "tiempo": "22–29 s",
+        "motion": "palabra",
+        "texto_pantalla": "El amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+        "vo": "El amor no debería pedirnos que nos abandonemos para que alguien decida quedarse."
+      },
+      {
+        "tiempo": "29–32 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano minimalista en menor y cuerdas con arco muy bajas, 60 bpm, sin percusión, clima de parada a la hora del regreso; se abre a mayor en el último verso y vuelve al primer acorde para el loop.",
+    "portada": {
+      "texto": "No te debo una versión"
+    },
+    "caption": "Un poema para quien se fue cambiando mientras lo querían.\nNadie firmó que íbamos a quedarnos quietos.\nMandáselo a quien te conoció en otra dirección.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#poemas",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-09",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "De quedarme",
+    "concepto": "Dos párrafos sobre el final de una cena se tapan con negro hasta dejar un poema: el que era «de quedarse» aprende a quedarse en uno.",
+    "duracion_s": 24,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "borrado",
+        "texto_pantalla": "dijiste\nque yo era\nde quedarme",
+        "fuente_borrado": "En la última cena dijiste, con la boca llena y riéndote, que yo era de esos que no se van nunca, de quedarme hasta que levantan las sillas y apagan las luces del salón.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–12 s",
+        "motion": "borrado",
+        "texto_pantalla": "tenías razón\nme quedé\nconmigo",
+        "fuente_borrado": "Tenías razón, a medias. Esa noche me quedé hasta el final, pero cuando salí a la vereda no busqué tu auto: me quedé un rato largo conmigo, mirando la calle vacía.",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–17 s",
+        "motion": "pincel",
+        "texto_pantalla": "Ser de quedarse también puede ser quedarse en uno.",
+        "destacado": "quedarse en uno",
+        "vo": ""
+      },
+      {
+        "tiempo": "17–21 s",
+        "motion": "palabra",
+        "texto_pantalla": "Esta vez me fui antes que vos. Y no me perdí.",
+        "vo": ""
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Rhodes con trémolo suave y contrabajo, en menor, 66 bpm, clima de salón que se vacía; la última nota queda suspendida para empalmar con el inicio.",
+    "portada": {
+      "texto": "Me quedé conmigo"
+    },
+    "caption": "Me dijeron que yo era de los que se quedan hasta que apagan las luces.\nTenían razón, a medias: esta vez me quedé conmigo.\n¿De qué te dicen que sos vos que ya no te representa?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poemaborrado",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-13_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-13",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-08",
+    "eje": "Tengo derecho a cambiar de dirección",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Salgo 19:30",
+    "concepto": "En la nota del celular alguien escribe el aviso de siempre, borra el destino de memoria y sale sin saber para dónde.",
+    "duracion_s": 21,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "notas",
+        "texto_pantalla": "salgo 19:30 para lo de siempre, guardame lugar",
+        "borrado": "para lo de siempre, guardame lugar",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "salgo 19:30. no sé para dónde todavía.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–14 s",
+        "motion": "pincel",
+        "texto_pantalla": "No avisar adónde voy también es un derecho nuevo.",
+        "destacado": "un derecho nuevo",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–18 s",
+        "motion": "palabra",
+        "texto_pantalla": "Te mando una foto cuando llegue.",
+        "vo": ""
+      },
+      {
+        "tiempo": "18–21 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con delay y batería con escobillas, en mayor, 84 bpm, clima de sábado a la tardecita; el último golpe de escobilla empalma con el primero.",
+    "portada": {
+      "texto": "No sé para dónde todavía"
+    },
+    "caption": "Durante años avisé adónde iba antes de salir.\nHoy salí sin saberlo, y estuvo bien.\nMandáselo a quien todavía pide permiso para cambiar de plan.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#notasdelcelular",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "foto": "ha_espera_bn",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Los pies que tengo",
+    "concepto": "Piernas y botas al borde del cordón, en blanco y negro: alguien afloja unas botas viejas que aprietan y decide salir con los pies que tiene.",
+    "duracion_s": 24,
+    "voz_en_off": "Me puse las botas viejas para salir un domingo. Me apretaban como antes. Me senté en el cordón a aflojarlas. No pienso volver a caminar con la medida de otro tiempo. Hoy salgo con los pies que tengo.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me puse las botas viejas para salir un domingo.",
+        "foto": "ha_espera_bn",
+        "vo": "Me puse las botas viejas para salir un domingo."
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apretaban como antes. Me senté en el cordón a aflojarlas.",
+        "foto": "ha_espera_bn",
+        "vo": "Me apretaban como antes. Me senté en el cordón a aflojarlas."
+      },
+      {
+        "tiempo": "9–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "No pienso volver a caminar con la medida de otro tiempo.",
+        "vo": "No pienso volver a caminar con la medida de otro tiempo."
+      },
+      {
+        "tiempo": "15–20 s",
+        "motion": "pincel",
+        "texto_pantalla": "Hoy salgo con los pies que tengo.",
+        "destacado": "los pies que tengo",
+        "vo": "Hoy salgo con los pies que tengo."
+      },
+      {
+        "tiempo": "20–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano vertical un poco desafinado y pasos grabados sobre la vereda, en menor, 62 bpm, clima de domingo a la mañana; el último paso empalma con el primero.",
+    "portada": {
+      "texto": "Los pies que tengo"
+    },
+    "caption": "Me puse las botas viejas para salir un domingo y me apretaban como antes.\nMe senté en el cordón a aflojarlas.\n¿Qué te seguís poniendo aunque te apriete?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-02",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La lana",
+    "titulo_poema": "La lana",
+    "concepto": "Un poema sobre destejer un pulóver aparece verso por verso en página blanca, con la voz de Benjamín: cambiar de forma con la misma lana.",
+    "duracion_s": 24,
+    "voz_en_off": "Mi abuela descosía los pulóveres\ny con la misma lana\ntejía otra cosa.\n\nNadie le decía\nque traicionaba al pulóver.\n\nYo también me estoy destejiendo\npara volver a tejerme.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "palabra",
+        "texto_pantalla": "Mi abuela descosía los pulóveres\ny con la misma lana\ntejía otra cosa.",
+        "vo": "Mi abuela descosía los pulóveres\ny con la misma lana\ntejía otra cosa."
+      },
+      {
+        "tiempo": "6–11 s",
+        "motion": "palabra",
+        "texto_pantalla": "Nadie le decía\nque traicionaba al pulóver.",
+        "vo": "Nadie le decía\nque traicionaba al pulóver."
+      },
+      {
+        "tiempo": "11–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "Yo también me estoy destejiendo",
+        "vo": "Yo también me estoy destejiendo"
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "para volver a tejerme.",
+        "destacado": "volver a tejerme",
+        "vo": "para volver a tejerme."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Arpa y clarinete en registro medio, en menor, 58 bpm, clima de living de abuela con la estufa prendida; el arpa repite la figura inicial para el loop.",
+    "portada": {
+      "texto": "Con la misma lana"
+    },
+    "caption": "Mi abuela descosía los pulóveres viejos y tejía otra cosa con la misma lana.\nNadie le decía que traicionaba al pulóver.\nMandáselo a quien se está destejiendo para volver a tejerse.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#memoria",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-14_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-14",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "La ropa de antes ya no me entra",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "A quien me regaló la camisa",
+    "concepto": "Una carta breve, renglón por renglón, a quien regaló una camisa que ya no se usa: no devuelve el regalo, devuelve la medida.",
+    "duracion_s": 26,
+    "voz_en_off": "A quien me regaló la camisa que ya no me pongo: la tengo colgada, planchada, al fondo del placard. No la dejé por enojo ni por olvido. La dejé porque ahora me gustan las mangas arremangadas. No te devuelvo el regalo. Te devuelvo la medida.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "carta",
+        "texto_pantalla": "San Martín, 14 de marzo.\nA quien me regaló la camisa que ya no me pongo:",
+        "vo": "A quien me regaló la camisa que ya no me pongo:"
+      },
+      {
+        "tiempo": "5–9 s",
+        "motion": "carta",
+        "texto_pantalla": "la tengo colgada, planchada, al fondo del placard.",
+        "vo": "la tengo colgada, planchada, al fondo del placard."
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "carta",
+        "texto_pantalla": "No la dejé por enojo ni por olvido.",
+        "vo": "No la dejé por enojo ni por olvido."
+      },
+      {
+        "tiempo": "13–18 s",
+        "motion": "carta",
+        "texto_pantalla": "La dejé porque ahora me gustan las mangas arremangadas.",
+        "vo": "La dejé porque ahora me gustan las mangas arremangadas."
+      },
+      {
+        "tiempo": "18–23 s",
+        "motion": "pincel",
+        "texto_pantalla": "No te devuelvo el regalo. Te devuelvo la medida.",
+        "destacado": "Te devuelvo la medida.",
+        "vo": "No te devuelvo el regalo. Te devuelvo la medida."
+      },
+      {
+        "tiempo": "23–26 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bandoneón grave y piano con pedal, en menor, 64 bpm, clima de domingo a la tarde con la persiana a medio bajar; cierra en la nota del comienzo.",
+    "portada": {
+      "texto": "Te devuelvo la medida"
+    },
+    "caption": "Hay regalos que se guardan planchados aunque ya no se usen.\nNo es desprecio: es que cambió la medida.\nMandásela a quien te regaló algo que ya no te ponés.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cartasquenoenvie",
+      "#cartas",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Sí, soy yo",
+    "concepto": "Afiches negros como un diálogo en la puerta: alguien se presenta de nuevo, ni el de antes ni otro, el que llegó después y se quedó.",
+    "duracion_s": 22,
+    "voz_en_off": null,
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "motion": "afiche",
+        "texto_pantalla": "HOLA",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "motion": "afiche",
+        "texto_pantalla": "SÍ, SOY YO",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–10 s",
+        "motion": "afiche",
+        "texto_pantalla": "NO, NO SOY EL DE ANTES",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–14 s",
+        "motion": "afiche",
+        "texto_pantalla": "TAMPOCO SOY OTRO",
+        "vo": ""
+      },
+      {
+        "tiempo": "14–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Soy el que llegó después y se quedó.",
+        "destacado": "se quedó",
+        "vo": ""
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Bombo legüero grave, un golpe por afiche, y una nota larga de chelo en menor, 76 bpm, clima de puerta que se abre; el último golpe empalma con el primero.",
+    "portada": {
+      "texto": "Sí, soy yo"
+    },
+    "caption": "Hay reencuentros en los que te miran buscando al de antes.\nNo soy el de antes. Tampoco soy otro.\nMandáselo a quien te volvió a ver este verano y no supo qué decir.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#afiche",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "foto": "book_pared_calle_2",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Ese segundo de duda",
+    "concepto": "Apoyado en una columna de piedra, alguien registra el segundo en que los conocidos dudan antes de reconocerlo: el tiempo de presentarse otra vez.",
+    "duracion_s": 22,
+    "voz_en_off": "Me apoyé en la misma columna donde me esperabas. Pasó gente que me conocía y no me reconoció enseguida. Me gustó ese segundo de duda. Es lo que tarda uno en presentarse otra vez.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "motion": "foto",
+        "texto_pantalla": "Me apoyé en la misma columna donde me esperabas.",
+        "foto": "book_pared_calle_2",
+        "vo": "Me apoyé en la misma columna donde me esperabas."
+      },
+      {
+        "tiempo": "5–10 s",
+        "motion": "foto",
+        "texto_pantalla": "Pasó gente que me conocía y no me reconoció enseguida.",
+        "foto": "book_pared_calle_2",
+        "vo": "Pasó gente que me conocía y no me reconoció enseguida."
+      },
+      {
+        "tiempo": "10–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "Me gustó ese segundo de duda.",
+        "vo": "Me gustó ese segundo de duda."
+      },
+      {
+        "tiempo": "13–19 s",
+        "motion": "pincel",
+        "texto_pantalla": "Es lo que tarda uno en presentarse otra vez.",
+        "destacado": "presentarse otra vez",
+        "vo": "Es lo que tarda uno en presentarse otra vez."
+      },
+      {
+        "tiempo": "19–22 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Guitarra eléctrica limpia con reverb larga y contrabajo, en menor, 60 bpm, clima de lunes temprano en la calle; la última nota queda abierta y vuelve al inicio.",
+    "portada": {
+      "texto": "Un segundo de duda"
+    },
+    "caption": "Me apoyé en la misma columna de siempre y pasó gente que me conocía.\nTardaron un segundo en reconocerme. Me gustó ese segundo.\n¿Quién tardó en reconocerte a vos últimamente?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cinematico",
+      "#volverauno",
+      "#transformarse"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2027-03-15_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2027-03-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Presentarme de nuevo a quien creía conocerme",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mi cara",
+    "titulo_poema": "Mi cara",
+    "concepto": "Un poema breve sobre afeitarse como enseñó el padre, y dejar de hacerlo, aparece verso por verso en página blanca con la voz de Benjamín.",
+    "duracion_s": 24,
+    "voz_en_off": "Me afeitaba como me enseñó mi viejo,\nde abajo para arriba,\ncon la canilla abierta.\n\nEste lunes cerré la canilla\ny dejé la barba de tres días\nque a él no le gustaba.\n\nNo es rebeldía.\nEs mi cara.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "motion": "palabra",
+        "texto_pantalla": "Me afeitaba como me enseñó mi viejo,\nde abajo para arriba,\ncon la canilla abierta.",
+        "vo": "Me afeitaba como me enseñó mi viejo,\nde abajo para arriba,\ncon la canilla abierta."
+      },
+      {
+        "tiempo": "6–9 s",
+        "motion": "palabra",
+        "texto_pantalla": "Este lunes cerré la canilla",
+        "vo": "Este lunes cerré la canilla"
+      },
+      {
+        "tiempo": "9–13 s",
+        "motion": "palabra",
+        "texto_pantalla": "y dejé la barba de tres días\nque a él no le gustaba.",
+        "vo": "y dejé la barba de tres días\nque a él no le gustaba."
+      },
+      {
+        "tiempo": "13–15 s",
+        "motion": "palabra",
+        "texto_pantalla": "No es rebeldía.",
+        "vo": "No es rebeldía."
+      },
+      {
+        "tiempo": "15–21 s",
+        "motion": "pincel",
+        "texto_pantalla": "Es mi cara.",
+        "destacado": "mi cara",
+        "vo": "Es mi cara."
+      },
+      {
+        "tiempo": "21–24 s",
+        "motion": "firma",
+        "texto_pantalla": "",
+        "vo": ""
+      }
+    ],
+    "musica": "Piano minimalista en menor con agua de canilla grabada muy baja, 56 bpm, clima de baño a la mañana con la ventana empañada; al cerrar la canilla queda solo el piano, que vuelve al primer acorde.",
+    "portada": {
+      "texto": "Es mi cara"
+    },
+    "caption": "Mi viejo me enseñó a afeitarme de abajo para arriba, con la canilla abierta.\nEste lunes cerré la canilla y dejé la barba que a él no le gustaba.\nMandáselo a quien está aprendiendo a mirarse con sus propios ojos.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#poesiaargentina",
+      "#volverauno",
+      "#transformarse"
+    ]
+  }
+]
