@@ -1,0 +1,622 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Amar sin pertenecer",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 01",
+    "titulo": "Amar sin pertenecer",
+    "titulo_poema": "Amar sin pertenecer",
+    "texto": "No todo lo que amamos tiene que quedarse.\n\nHay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino.\n\nY está bien.\n\nPorque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.\n\nA veces amar también consiste en dejar al otro ser libre sin convertir nuestra tristeza en una deuda.",
+    "destacado": "dejar al otro ser libre",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "Hay amores que no vinieron a quedarse.\nVinieron a enseñarnos a mirar.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#amarsinpertenecer",
+      "#cartasquenoenvie",
+      "#escribir"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "Amar sin pertenecer",
+    "estado": "aprobado",
+    "fuente": "Plan editorial, ejemplo de jornada 01",
+    "titulo": "Un lugar donde quedarse",
+    "texto": "No todo amor necesita un lugar donde quedarse.",
+    "destacado": "un lugar donde quedarse",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Algunos amores no se mudan.\nPasan, iluminan y siguen.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#amarsinpertenecer",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "Amar sin pertenecer",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo más libre",
+    "texto": "Te quise sin pedirte que te quedaras. Fue lo más libre que hice.",
+    "destacado": "lo más libre",
+    "arte": {
+      "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo"
+    },
+    "caption": "Querer sin retener también es querer.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#fragmentos",
+      "#amarsinpertenecer",
+      "#libertad"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-01",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Aprendió a vivir conmigo",
+    "texto": "Lo que no te dije no desapareció. Aprendió a vivir conmigo.",
+    "destacado": "Aprendió a vivir conmigo",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Las palabras que no salen no se van.\nSe acomodan.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#loquenodijimos",
+      "#frases",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Silencios que cuidan",
+    "texto": "Hay silencios que fueron la única forma que encontramos de cuidarnos.",
+    "destacado": "cuidarnos",
+    "arte": {
+      "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo"
+    },
+    "caption": "No todo silencio es ausencia.\nA veces fue lo único que supimos hacer.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#fragmentos",
+      "#loquenodijimos",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La frase en el bolsillo",
+    "texto": "Guardé en el bolsillo\nuna frase para vos.\n\nTodavía la llevo,\nno por esperar que vuelvas,\nsino porque era verdad.",
+    "destacado": "era verdad",
+    "arte": {
+      "composicion": "Ilustración en línea negra fina en la mitad superior; texto en serif debajo, alineado a la izquierda; firma al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para el texto · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo (solo en un detalle de la ilustración o en el destacado)",
+      "ilustracion": "Un abrigo colgado de un perchero de pared, dibujado en una sola línea negra fina. Del bolsillo asoma un papel doblado; el papel es lo único intervenido en amarillo."
+    },
+    "caption": "Hay cosas que no dijimos\ny no por eso dejaron de ser ciertas.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#loquenodijimos",
+      "#ilustracion"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "El momento equivocado",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 02",
+    "titulo": "El momento equivocado",
+    "titulo_poema": "El momento equivocado",
+    "texto": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia.\n\nQuizás en otro tiempo hubiéramos escrito algo distinto.\n\nPero no quiero inventar futuros para justificar lo que sentimos.\n\nLo nuestro existió. Y aunque no haya encontrado un lugar donde quedarse, no necesita convertirse en mentira.",
+    "destacado": "Lo nuestro existió.",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "No hace falta otro final\npara que lo que vivimos haya sido cierto.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#elmomentoequivocado",
+      "#escribir"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "El momento equivocado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Llegamos distintos",
+    "texto": "No llegamos tarde. Llegamos distintos.",
+    "destacado": "distintos",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "A veces no es el reloj.\nEs quiénes éramos cuando nos cruzamos.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#elmomentoequivocado",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "El momento equivocado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Real",
+    "texto": "Que no haya sido el momento no quiere decir que no haya sido real.",
+    "destacado": "real",
+    "arte": {
+      "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo"
+    },
+    "caption": "Lo que no tuvo tiempo\ntambién tuvo verdad.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#fragmentos",
+      "#elmomentoequivocado",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Lo que permanece",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 04",
+    "titulo": "Lo que permanece",
+    "titulo_poema": "Lo que permanece",
+    "texto": "Hay historias que terminan sin que desaparezca todo lo que dejaron.\n\nUna canción, una manera de mirar la lluvia, una calle que todavía recuerda lo que nosotros ya no hablamos.\n\nNo todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+    "destacado": "la posibilidad de haber sido hermoso",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "Algunas historias terminan.\nLo que dejaron, no.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#loquepermanece",
+      "#nostalgia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "Lo que permanece",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una manera de mirar",
+    "texto": "Algunas personas se van\ny dejan encendida\nuna manera de mirar.",
+    "destacado": "una manera de mirar",
+    "arte": {
+      "composicion": "Ilustración en línea negra fina en la mitad superior; texto en serif debajo, alineado a la izquierda; firma al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para el texto · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo (solo en un detalle de la ilustración o en el destacado)",
+      "ilustracion": "Una habitación vacía en línea negra fina: una silla, una ventana y un velador encendido sobre una mesa baja. El haz de luz del velador es la única mancha amarilla."
+    },
+    "caption": "Para las personas que nos marcaron\ny siguen alumbrando sin estar.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#loquepermanece",
+      "#ilustracion",
+      "#nostalgia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Lo que permanece",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Del todo",
+    "texto": "Nadie que te enseñó a querer se va del todo.",
+    "destacado": "del todo",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Lo que aprendimos de alguien\nse queda con nosotros.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#loquepermanece",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "La reciprocidad",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 05",
+    "titulo": "La reciprocidad",
+    "titulo_poema": "La reciprocidad",
+    "texto": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos.\n\nQuiero un amor que no necesite ser perseguido, que no confunda distancia con misterio ni silencio con profundidad.\n\nPorque yo también quiero descansar en el lugar donde me quieren.",
+    "destacado": "descansar en el lugar donde me quieren",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "El amor también es un lugar para descansar.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#reciprocidad",
+      "#amorpropio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "La reciprocidad",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Que me lo abran",
+    "texto": "No quiero ganarme un lugar. Quiero que me lo abran.",
+    "destacado": "que me lo abran",
+    "arte": {
+      "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo"
+    },
+    "caption": "Hay puertas que no se empujan.\nSe abren, o no son para uno.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#fragmentos",
+      "#reciprocidad",
+      "#vinculos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "La reciprocidad",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Que se note",
+    "texto": "Quiero un amor que se note sin que yo tenga que buscarlo.",
+    "destacado": "se note",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Lo recíproco no se adivina.\nSe ve.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#reciprocidad",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "No te debo una versión de mí",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 03",
+    "titulo": "No te debo una versión de mí",
+    "titulo_poema": "No te debo una versión de mí",
+    "texto": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise.\n\nTambién tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos.\n\nEl amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+    "destacado": "que nos abandonemos",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "Quererte nunca fue prometerte que no iba a cambiar.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#amorpropio",
+      "#despedidas"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-01",
+    "eje": "No te debo una versión de mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una forma de respeto",
+    "texto": "Despedirse también puede ser una forma de respeto.",
+    "destacado": "respeto",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Irse bien también es cuidar lo que fue.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#despedidas",
+      "#literatura"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "No te debo una versión de mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cerré despacio",
+    "texto": "Me fui sin portazo.\nCerré despacio,\npara que lo que fuimos\npudiera seguir durmiendo.",
+    "destacado": "Cerré despacio",
+    "arte": {
+      "composicion": "Ilustración en línea negra fina en la mitad superior; texto en serif debajo, alineado a la izquierda; firma al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para el texto · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo (solo en un detalle de la ilustración o en el destacado)",
+      "ilustracion": "Una puerta entornada dibujada en línea negra fina, vista de frente. Por la rendija del marco entra una línea de luz: es lo único en amarillo."
+    },
+    "caption": "No todas las despedidas hacen ruido.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#despedidas",
+      "#ilustracion"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_POST_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "HA-02",
+    "eje": "Volver a mí",
+    "estado": "aprobado",
+    "fuente": "Biblioteca Huelga Afectiva, poema 06",
+    "titulo": "Volver a mí",
+    "titulo_poema": "Volver a mí",
+    "texto": "Me pasé demasiado tiempo intentando entender por qué alguien no podía elegirme.\n\nHasta que comprendí que también estaba dejando de elegirme yo.\n\nY no fue una derrota.\n\nFue el comienzo de una conversación pendiente con la persona que más había postergado:\n\nyo mismo.",
+    "destacado": "yo mismo.",
+    "arte": {
+      "composicion": "Página blanca vertical. Título del poema en sans condensada negra arriba a la izquierda; poema en serif negra, interlineado amplio, márgenes generosos; firma abajo a la derecha. Una sola intervención amarilla pintada a mano sobre el fragmento destacado.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Titular: sans condensada · Poema: serif · Firma: serif itálica",
+      "paleta": "Blanco, negro, amarillo (solo en la intervención)"
+    },
+    "caption": "La conversación más postergada\nera con uno mismo.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#poesiaargentina",
+      "#volverami",
+      "#amorpropio",
+      "#cerrarciclos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_POST_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "HA-04",
+    "eje": "Volver a mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día más largo",
+    "texto": "Hoy es el día más largo del año. Alcanza para empezar a quererme.",
+    "destacado": "empezar a quererme",
+    "arte": {
+      "composicion": "Fragmento: una frase en serif, tamaño medio, centrada con mucho aire alrededor. Subrayado amarillo a mano bajo el destacado. Firma mínima al pie.",
+      "fondo": "Blanco papel con textura sutil",
+      "tipografia": "Serif para la frase · sans condensada pequeña para la firma",
+      "paleta": "Blanco, negro, amarillo"
+    },
+    "caption": "21 de diciembre.\nMás luz que nunca para volver a uno.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#fragmentos",
+      "#amorpropio",
+      "#solsticio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_POST_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "10:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "Volver a mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dejar de vivir adentro",
+    "texto": "Cerrar un ciclo no es olvidar. Es dejar de vivir adentro.",
+    "destacado": "dejar de vivir adentro",
+    "arte": {
+      "composicion": "Afiche negro. Frase en sans condensada blanca, grande, alineada a la izquierda en el tercio superior; trazo amarillo pintado a mano sobre el destacado; firma pequeña abajo.",
+      "fondo": "Negro pleno con grano sutil",
+      "tipografia": "Sans condensada en mayúsculas · firma en serif",
+      "paleta": "Negro, blanco, amarillo"
+    },
+    "caption": "Lo que fue sigue siendo parte.\nSolo que ya no es casa.",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#poesia",
+      "#frases",
+      "#cerrarciclos",
+      "#literatura"
+    ]
+  }
+]

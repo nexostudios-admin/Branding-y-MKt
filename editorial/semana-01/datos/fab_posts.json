@@ -1,0 +1,629 @@
+[
+  {
+    "id": "FABBENOK_2026-12-15_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Ocupado no es construir",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 01",
+    "titulo": "Ocupado no es construir",
+    "texto": "No confundas estar ocupado con estar construyendo algo que realmente te importa.",
+    "destacado": "construyendo",
+    "arte": {
+      "composicion": "Frase en cuatro o cinco líneas alineada a la izquierda, ocupando dos tercios del lienzo; firma y @fabbenok abajo a la izquierda",
+      "fondo": "Negro liso con grano fino",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "Hay días que terminan llenos de pendientes tachados y vacíos de sentido.\nEsta semana, antes de sumar una tarea, preguntate qué estás levantando con ella.\n¿Qué de lo que hiciste hoy va a seguir en pie dentro de un año?",
+    "hashtags": [
+      "#fabbenok",
+      "#proposito",
+      "#productividad",
+      "#creatividad",
+      "#emprendimiento",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-15_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Ocupado no es construir",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 08",
+    "titulo": "No todo pensamiento",
+    "texto": "No todo pensamiento merece convertirse en una decisión.",
+    "destacado": "decisión",
+    "arte": {
+      "composicion": "Frase centrada en el tercio superior; abajo, un único punto azul solo en el centro como \"decisión\" entre mucho espacio vacío",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "La cabeza produce ideas, miedos y conclusiones a una velocidad que no podemos seguir.\nNo hace falta obedecerlas todas.\nPensar también es elegir qué dejar pasar.",
+    "hashtags": [
+      "#fabbenok",
+      "#pensamientocritico",
+      "#mentalidad",
+      "#saludmental",
+      "#reflexion"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-15_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Ocupado no es construir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Correr sin moverse",
+    "texto": "Se puede correr todo el día sin moverse de lugar.",
+    "destacado": "sin moverse de lugar",
+    "arte": {
+      "composicion": "Ilustración en el centro, frase arriba en dos líneas, firma abajo",
+      "fondo": "Blanco",
+      "tipografia": "Barlow Condensed 600 para la frase, 70–80 px; firma en Inter",
+      "paleta": "Fondo blanco, ilustración en línea negra con relleno azul #1F3FD1 y un acento amarillo",
+      "ilustracion": "Una figura de línea corriendo sobre una cinta de correr; detrás de la cinta, dibujado con la misma línea, un camino que sale hacia el horizonte y nadie lo usa. El camino tiene un toque amarillo."
+    },
+    "caption": "Responder mensajes, apagar incendios, decir que sí a todo.\nCansa igual que avanzar, pero no te deja en otro lugar.\n¿Hacia dónde va lo que estás haciendo esta semana?",
+    "hashtags": [
+      "#fabbenok",
+      "#proposito",
+      "#emprendedores",
+      "#ilustracion",
+      "#reflexion",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "Las ideas que sobreviven",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 02",
+    "titulo": "Tomarlas en serio",
+    "texto": "Hay ideas que parecen imposibles hasta que alguien decide tomarlas en serio.",
+    "destacado": "tomarlas en serio",
+    "arte": {
+      "composicion": "Frase a la izquierda en el centro vertical; una línea azul fina subraya el final, como si alguien la hubiera marcado",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "Lo imposible muchas veces es solo lo que nadie se sentó a trabajar.\nUna idea cambia de categoría el día que alguien le pone horas, nombre y fecha.\n¿Qué idea tuya está esperando que la tomes en serio?",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#creatividad",
+      "#emprendimiento",
+      "#proposito"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Las ideas que sobreviven",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 10",
+    "titulo": "Qué se supone",
+    "texto": "La creatividad empieza cuando dejás de preguntarte qué se supone que deberías hacer.",
+    "destacado": "qué se supone",
+    "arte": {
+      "composicion": "Titular gigante que llena el lienzo de borde a borde; \"qué se supone\" tachado con una pincelada amarilla",
+      "fondo": "Negro liso",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "El manual sirve para aprender. Para crear, en algún momento hay que soltarlo.\nLas mejores ideas suelen aparecer cuando cambiás la pregunta: ya no qué se espera, sino qué querés decir.",
+    "hashtags": [
+      "#fabbenok",
+      "#creatividad",
+      "#procesocreativo",
+      "#arte",
+      "#ideas",
+      "#diseño"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-02",
+    "eje": "Las ideas que sobreviven",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Las ideas que sobreviven",
+    "texto": "Las ideas que sobreviven no son las más brillantes. Son las que alguien siguió cuidando cuando nadie miraba.",
+    "destacado": "cuando nadie miraba",
+    "arte": {
+      "composicion": "Foto a sangre; frase en el tercio inferior sobre una zona oscura de la imagen; firma pequeña abajo",
+      "fondo": "Fotografía",
+      "tipografia": "Barlow Condensed 600 en blanco sobre la foto, 72–84 px; firma en Inter",
+      "paleta": "Fotografía con gradación fría (azules y negros), texto blanco, acento amarillo",
+      "foto": "Mesa de trabajo de noche: un cuaderno gastado abierto con anotaciones y tachones, una lámpara cálida a un costado y el resto en penumbra azul que entra por la ventana. Sin personas. Foto propia del estudio de Fabricio o producida para la pieza."
+    },
+    "caption": "Toda idea tiene una etapa en la que no le importa a nadie.\nAhí se define si sigue: en las noches sin aplausos, en las versiones que nadie ve.\nCuidá eso que estás armando aunque todavía no tenga público.",
+    "hashtags": [
+      "#fabbenok",
+      "#ideas",
+      "#proceso",
+      "#constancia",
+      "#creatividad",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-02",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 04",
+    "titulo": "La fe y las preguntas",
+    "texto": "La fe no elimina las preguntas. Te da motivos para seguir caminando mientras buscás respuestas.",
+    "destacado": "seguir caminando",
+    "arte": {
+      "composicion": "Foto vertical a sangre; frase en el tercio superior sobre el cielo; firma abajo",
+      "fondo": "Fotografía",
+      "tipografia": "Barlow Condensed 600 en blanco sobre la foto, 72–84 px; firma en Inter",
+      "paleta": "Fotografía con gradación fría (azules y negros), texto blanco, acento amarillo",
+      "foto": "Camino de tierra al amanecer con niebla baja, la ruta se pierde en el horizonte; luz fría que empieza a calentarse en el fondo. Sin personas, o una silueta muy lejana y anónima de espaldas."
+    },
+    "caption": "Creer no es tener todo resuelto.\nEs seguir andando aunque haya preguntas que todavía no tienen respuesta.\nA veces la respuesta llega caminando, no esperando.",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#esperanza",
+      "#proposito",
+      "#reflexion",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 11",
+    "titulo": "Humildad",
+    "texto": "No confundas humildad con esconder aquello que Dios puso en vos.",
+    "destacado": "Dios puso en vos",
+    "arte": {
+      "composicion": "Frase centrada con margen generoso; un pequeño trazo amarillo, como una luz, debajo de \"Dios puso en vos\"",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "Ser humilde no es achicarse.\nEs reconocer de dónde viene lo que tenés y ponerlo a trabajar para otros.\nUn don guardado no le sirve a nadie.",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#talento",
+      "#proposito",
+      "#humildad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Se turnan",
+    "texto": "Rezar y trabajar no compiten. Se turnan.",
+    "destacado": "Se turnan.",
+    "arte": {
+      "composicion": "Dos líneas enormes: \"Rezar y trabajar no compiten.\" arriba en blanco, \"Se turnan.\" abajo en amarillo, separadas por aire",
+      "fondo": "Negro liso",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "La fe no reemplaza el esfuerzo y el esfuerzo no reemplaza la fe.\nUna te sostiene cuando no ves resultados; el otro te pone en movimiento.\n¿Con cuál de las dos estás en deuda?",
+    "hashtags": [
+      "#fabbenok",
+      "#fe",
+      "#trabajo",
+      "#constancia",
+      "#proposito",
+      "#mentalidad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Insistir sin repetirse (talento y constancia)",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 06",
+    "titulo": "Talento y constancia",
+    "texto": "El talento abre puertas. La constancia decide cuánto tiempo permanecés adentro.",
+    "destacado": "La constancia",
+    "arte": {
+      "composicion": "Dos bloques: \"El talento abre puertas.\" arriba más chico; \"La constancia decide cuánto tiempo permanecés adentro.\" abajo, grande, con \"La constancia\" en amarillo",
+      "fondo": "Negro con una franja azul profunda vertical a la izquierda",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "Entrar es una cosa. Quedarse es otra.\nLo que sostiene una carrera, un proyecto o una relación no es el primer impulso: es lo que hacés el día 200.",
+    "hashtags": [
+      "#fabbenok",
+      "#constancia",
+      "#talento",
+      "#disciplina",
+      "#emprendimiento"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Insistir sin repetirse (talento y constancia)",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 03",
+    "titulo": "Las que ya tenés",
+    "texto": "No siempre necesitás más oportunidades. A veces necesitás dejar de abandonar las que ya tenés.",
+    "destacado": "las que ya tenés",
+    "arte": {
+      "composicion": "Ilustración en la mitad inferior; frase arriba en tres líneas",
+      "fondo": "Blanco",
+      "tipografia": "Barlow Condensed 600 para la frase, 70–80 px; firma en Inter",
+      "paleta": "Fondo blanco, ilustración en línea negra con relleno azul #1F3FD1 y un acento amarillo",
+      "ilustracion": "Una figura de línea camina hacia una puerta lejana en el horizonte; detrás de ella quedan varias puertas ya abiertas, en azul, con una luz amarilla saliendo de cada una, que no mira."
+    },
+    "caption": "Esperamos la oportunidad perfecta mientras dejamos a medio camino las que ya llegaron.\nAntes de buscar una puerta nueva, revisá cuántas dejaste abiertas detrás.",
+    "hashtags": [
+      "#fabbenok",
+      "#oportunidades",
+      "#constancia",
+      "#ilustracion",
+      "#mentalidad",
+      "#emprendedores"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Insistir sin repetirse (talento y constancia)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Volver con algo aprendido",
+    "texto": "Insistir no es repetir. Es volver con algo aprendido.",
+    "destacado": "algo aprendido",
+    "arte": {
+      "composicion": "Frase en dos líneas separadas: \"Insistir no es repetir.\" y, más abajo con aire, \"Es volver con algo aprendido.\"; una flecha curva azul mínima une las dos líneas",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "Golpear la misma pared de la misma forma no es constancia: es costumbre.\nLa insistencia que sirve vuelve distinta cada vez.\n¿Qué cambiaste desde el último intento?",
+    "hashtags": [
+      "#fabbenok",
+      "#constancia",
+      "#aprendizaje",
+      "#mentalidad",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-04",
+    "eje": "El balance de fin de año (humor y sociedad)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Balance de fin de año",
+    "texto": "Balance de fin de año: 3 proyectos empezados, 0 terminados y 47 audios que dicen \"después lo vemos\".",
+    "destacado": "47 audios que dicen \"después lo vemos\"",
+    "arte": {
+      "composicion": "Formato de planilla o informe de balance con tres renglones (proyectos empezados / terminados / audios); el último renglón resaltado en amarillo",
+      "fondo": "Azul FABBenok con textura de papel cuadriculado tenue",
+      "tipografia": "Anton para el remate, Inter para el planteo; tono de cartel",
+      "paleta": "Fondo azul #1F3FD1, texto blanco, destacado sobre bloque amarillo con texto negro"
+    },
+    "caption": "Diciembre tiene esa costumbre de pasarnos la cuenta.\nNo pasa nada: el balance no es una sentencia, es información.\nContá cuántos \"después lo vemos\" juntaste este año. Prometemos no juzgar.",
+    "hashtags": [
+      "#fabbenok",
+      "#humor",
+      "#findeaño",
+      "#balance",
+      "#emprendedores",
+      "#diciembre"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "El balance de fin de año (humor y sociedad)",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 07",
+    "titulo": "Nunca te conocieron",
+    "texto": "Hay personas que necesitan verte cambiar para entender que nunca te conocieron del todo.",
+    "destacado": "nunca te conocieron",
+    "arte": {
+      "composicion": "Titular grande en cinco líneas, alineado a la izquierda; \"nunca te conocieron\" con pincelada amarilla",
+      "fondo": "Negro liso",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "Cambiar incomoda, sobre todo a quienes se acostumbraron a una versión tuya.\nNo es traición: es crecimiento.\nEl que te quiere de verdad aprende a conocerte otra vez.",
+    "hashtags": [
+      "#fabbenok",
+      "#cambio",
+      "#identidad",
+      "#vinculos",
+      "#crecimientopersonal"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-04",
+    "eje": "El balance de fin de año (humor y sociedad)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Vernos antes de fin de año",
+    "texto": "En diciembre todos queremos \"vernos antes de fin de año\". En marzo seguimos coordinando.",
+    "destacado": "En marzo seguimos coordinando.",
+    "arte": {
+      "composicion": "Captura estilizada de un chat grupal: arriba el mensaje \"¡Vernos antes de fin de año!\" con muchas reacciones; abajo, separado por aire, el remate en grande",
+      "fondo": "Azul FABBenok",
+      "tipografia": "Anton para el remate, Inter para el planteo; tono de cartel",
+      "paleta": "Fondo azul #1F3FD1, texto blanco, destacado sobre bloque amarillo con texto negro"
+    },
+    "caption": "Todos tenemos ese grupo.\nY ese mismo grupo nos recuerda algo: los vínculos también necesitan que alguien proponga fecha.\nEtiquetá a quien tiene que mandar la encuesta.",
+    "hashtags": [
+      "#fabbenok",
+      "#humor",
+      "#diciembre",
+      "#amistad",
+      "#findeaño",
+      "#sociedad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "Un lugar propio",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 05",
+    "titulo": "Uno propio",
+    "texto": "No naciste para encajar en todos los lugares. También podés construir uno propio.",
+    "destacado": "uno propio",
+    "arte": {
+      "composicion": "Frase arriba; abajo, una grilla de cuadrados grises iguales y uno solo, distinto, en azul con borde amarillo",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "A veces no encajás porque el lugar no fue pensado para vos.\nNo siempre hay que achicarse para entrar.\nHay espacios que todavía no existen porque te están esperando.",
+    "hashtags": [
+      "#fabbenok",
+      "#identidad",
+      "#emprendimiento",
+      "#proposito",
+      "#creatividad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Un lugar propio",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Armá la mesa",
+    "texto": "Si no hay lugar en la mesa para tu idea, armá la mesa.",
+    "destacado": "armá la mesa",
+    "arte": {
+      "composicion": "Ilustración centrada; frase arriba en dos líneas; firma abajo",
+      "fondo": "Blanco",
+      "tipografia": "Barlow Condensed 600 para la frase, 70–80 px; firma en Inter",
+      "paleta": "Fondo blanco, ilustración en línea negra con relleno azul #1F3FD1 y un acento amarillo",
+      "ilustracion": "A la izquierda, una mesa larga llena de sillas ocupadas, en gris. A la derecha, una figura de línea clavando la última pata de una mesa nueva en azul, con una lamparita amarilla apoyada encima."
+    },
+    "caption": "Esperar que te inviten puede llevar años.\nConstruir lo propio cuesta, pero te deja decidir quién se sienta.\nY quizás después seas vos el que invita.",
+    "hashtags": [
+      "#fabbenok",
+      "#emprendimiento",
+      "#ideas",
+      "#ilustracion",
+      "#liderazgo",
+      "#creatividad"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Un lugar propio",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie te pidió",
+    "texto": "No necesitás permiso para empezar algo que nadie te pidió.",
+    "destacado": "permiso",
+    "arte": {
+      "composicion": "Titular enorme en cuatro líneas; \"permiso\" tachado con una pincelada amarilla",
+      "fondo": "Negro liso",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "Casi todo lo que vale la pena empezó sin que nadie lo encargara.\nUn libro, una banda, un negocio, un programa.\nSi lo estás esperando, esta es la señal que no va a llegar.",
+    "hashtags": [
+      "#fabbenok",
+      "#emprendimiento",
+      "#creatividad",
+      "#accion",
+      "#mentalidad",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_POST_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 1,
+    "plano": "FB-02",
+    "eje": "Volver a empezar (el día más largo del año)",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 12",
+    "titulo": "Volver a empezar",
+    "texto": "A veces el mayor acto de valentía es volver a empezar sin convertir el pasado en una condena.",
+    "destacado": "volver a empezar",
+    "arte": {
+      "composicion": "Foto a sangre; frase en el tercio inferior; firma abajo a la derecha",
+      "fondo": "Fotografía",
+      "tipografia": "Barlow Condensed 600 en blanco sobre la foto, 72–84 px; firma en Inter",
+      "paleta": "Fotografía con gradación fría (azules y negros), texto blanco, acento amarillo",
+      "foto": "Primeras luces del 21 de diciembre: una ventana abierta con la cortina movida por el viento y la luz del sol entrando en diagonal sobre un piso vacío. Ambiente de mudanza o de casa recién ordenada. Sin personas."
+    },
+    "caption": "El pasado enseña. No tiene por qué seguir dictando.\nEmpezar de nuevo no borra lo que pasó: lo pone en su lugar.\nHoy, el día más largo del año, es un buen día para eso.",
+    "hashtags": [
+      "#fabbenok",
+      "#nuevoscomienzos",
+      "#valentia",
+      "#fe",
+      "#volveracreer"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_POST_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Volver a empezar (el día más largo del año)",
+    "estado": "aprobado",
+    "fuente": "Biblioteca FABBenok, frase 09",
+    "titulo": "El futuro",
+    "texto": "El futuro no se adivina: se trabaja, se imagina y se construye.",
+    "destacado": "se construye",
+    "arte": {
+      "composicion": "Titular grande; los tres verbos (\"se trabaja, se imagina y se construye\") en líneas separadas, el último en amarillo",
+      "fondo": "Negro con un degradé azul muy oscuro en la base",
+      "tipografia": "Anton en mayúsculas, cuerpo grande (120–150 px), interlineado apretado; firma en Barlow Condensed 600",
+      "paleta": "Fondo negro, texto blanco, amarillo #F5C400 solo en el destacado"
+    },
+    "caption": "Se cierra el año y empiezan las predicciones.\nPreferimos otra cosa: imaginar en serio y ponernos a trabajar.\n¿Qué vas a empezar a construir antes de que termine diciembre?",
+    "hashtags": [
+      "#fabbenok",
+      "#futuro",
+      "#proposito",
+      "#creatividad",
+      "#emprendimiento",
+      "#nuevoscomienzos"
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_POST_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "09:00",
+    "formato": "post",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "Volver a empezar (el día más largo del año)",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día más largo",
+    "texto": "Hoy es el día más largo del año. Usalo para empezar, no para explicar por qué no.",
+    "destacado": "para empezar",
+    "arte": {
+      "composicion": "Frase centrada; arriba, un pequeño sol de línea azul con un único rayo amarillo; mucho espacio libre",
+      "fondo": "Blanco roto liso",
+      "tipografia": "Inter 500 en caja baja, 64–72 px, mucho aire; firma en Barlow Condensed 600 pequeña",
+      "paleta": "Fondo blanco roto, texto negro, un punto o línea en azul #1F3FD1"
+    },
+    "caption": "Solsticio de verano en el sur: más luz que nunca.\nNo hace falta un año nuevo para arrancar algo.\nAlcanza con un día y una decisión.",
+    "hashtags": [
+      "#fabbenok",
+      "#solsticio",
+      "#nuevoscomienzos",
+      "#accion",
+      "#volveracreer"
+    ]
+  }
+]

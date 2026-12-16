@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Planos maestros · FABBenok × Huelga Afectiva</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --fb-negro:#0B0B0D; --fb-blanco:#F6F5F1; --fb-azul:#1E3BFF; --fb-azul-noche:#081238; --fb-amarillo:#FFD21F;
+  --ha-negro:#0B0B0B; --ha-blanco:#F4F3EF; --ha-amarillo:#F6D11A; --ha-tinta:#141414;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777;font-family:Inter,sans-serif}
+#stage{display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.pieza{position:relative;overflow:hidden;width:1080px;height:1350px;flex:none}
+.pieza.reel{height:1920px}
+.capa{position:absolute;inset:0}
+.marco{position:absolute;inset:84px 90px;display:flex;flex-direction:column}
+.reel .marco{inset:300px 90px 440px}           /* área segura central del reel */
+.fit{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.meta{display:flex;justify-content:space-between;align-items:center;font:600 22px/1 "Barlow Condensed";letter-spacing:.18em;text-transform:uppercase}
+.firma{display:flex;justify-content:space-between;align-items:flex-end;font:500 24px/1.25 Inter;letter-spacing:.01em}
+.firma b{font-weight:600}
+.cont{position:absolute;top:0;left:0;height:8px;background:currentColor;opacity:.9}
+/* intervención amarilla pintada a mano */
+.dest{position:relative;white-space:normal;z-index:0;-webkit-box-decoration-break:clone;box-decoration-break:clone;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.035 .9' numOctaves='3' seed='4'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='7'/%3E%3C/filter%3E%3Cpath filter='url(%23r)' fill='%23F6D11A' d='M8 22 C60 10 140 18 210 12 S350 8 392 18 L396 80 C330 92 250 84 170 90 S40 94 6 84 Z'/%3E%3Cpath filter='url(%23r)' fill='%23F6D11A' opacity='.55' d='M2 30 C100 26 300 24 398 34 L396 44 C300 40 100 44 4 46Z'/%3E%3C/svg%3E");
+  background-size:100% 78%;background-repeat:no-repeat;background-position:0 62%;padding:0 .12em;margin:0 -.06em}
+.dest.txt{background:none;color:var(--fb-amarillo);padding:0;margin:0}
+.dest.sub{background:none;padding:0;margin:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 20' preserveAspectRatio='none'%3E%3Cfilter id='r'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .8' numOctaves='2' seed='9'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='8'/%3E%3C/filter%3E%3Cpath filter='url(%23r)' fill='%23F6D11A' d='M4 6 C120 2 280 4 396 8 L394 17 C280 14 120 16 6 18Z'/%3E%3C/svg%3E");
+  background-size:100% .34em;background-position:0 92%;background-repeat:no-repeat}
+.grano::after{content:"";position:absolute;inset:-50%;opacity:.16;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.papel::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .82 0 0 0 0 .82 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23p)'/%3E%3C/svg%3E"),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='q'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23q)'/%3E%3C/svg%3E")}
+.foto{background-size:cover;background-position:center}
+
+/* ============ FABBenok ============ */
+.fb{color:var(--fb-blanco)}
+.fb .meta{color:inherit;opacity:.85}
+.fb .marca{font:400 30px/1 Anton;letter-spacing:.04em}
+.fb .marca i{font-style:normal;color:var(--fb-amarillo)}
+/* FB-01 Impacto */
+.fb01{background:var(--fb-negro)}
+.fb01 .t{font:400 120px/.98 Anton;text-transform:uppercase;letter-spacing:.005em}
+.fb01 .dest{background:none;color:var(--fb-amarillo);padding:0;margin:0}
+.fb01 .barra{width:120px;height:14px;background:var(--fb-amarillo);margin-bottom:44px}
+.fb01.claro{background:var(--fb-blanco);color:var(--fb-negro)}
+.fb01.claro .dest{color:var(--fb-negro);background:linear-gradient(transparent 10%,var(--fb-amarillo) 10%,var(--fb-amarillo) 94%,transparent 94%);padding:0 .1em;-webkit-box-decoration-break:clone}
+.fb01.claro .barra{background:var(--fb-negro)}
+/* FB-02 Cinemático */
+.fb02{background:#05060c}
+.fb02 .atm{position:absolute;inset:0;background:
+  radial-gradient(80% 55% at 70% 28%,rgba(70,100,255,.55),transparent 70%),
+  radial-gradient(60% 40% at 18% 80%,rgba(255,210,31,.16),transparent 70%),
+  linear-gradient(180deg,#0a1440 0%,#05060c 62%,#000 100%)}
+.fb02 .lb{position:absolute;left:0;right:0;height:96px;background:#000}
+.fb02 .t{font:500 64px/1.18 Inter;letter-spacing:-.01em}
+.fb02 .dest{background:none;color:var(--fb-amarillo);padding:0;margin:0}
+.fb02 .rotulo{font:600 22px/1 "Barlow Condensed";letter-spacing:.3em;text-transform:uppercase;color:var(--fb-amarillo);margin-bottom:34px}
+/* FB-03 Metáfora */
+.fb03{background:var(--fb-blanco);color:var(--fb-negro)}
+.fb03 .ilu{flex:1.25;display:flex;align-items:center;justify-content:center;min-height:0}
+.fb03 .ilu svg{width:100%;height:100%;max-height:640px}
+.fb03 .t{font:600 70px/1.12 Inter;letter-spacing:-.015em}
+.fb03 .dest{background:none;padding:0;margin:0;color:var(--fb-azul)}
+/* FB-04 Sociedad */
+.fb04{background:var(--fb-azul)}
+.fb04 .sello{display:inline-block;align-self:flex-start;background:var(--fb-amarillo);color:var(--fb-negro);font:700 30px/1 "Barlow Condensed";letter-spacing:.12em;text-transform:uppercase;padding:14px 20px 12px;transform:rotate(-2.5deg);margin-bottom:46px}
+.fb04 .t{font:800 76px/1.06 Inter;letter-spacing:-.03em}
+.fb04 .dest{background:var(--fb-negro);color:var(--fb-amarillo);padding:0 .12em;margin:0;-webkit-box-decoration-break:clone}
+.fb04 .nota{font:500 28px/1.3 Inter;opacity:.85;margin-top:36px}
+/* FB-05 Minimalismo */
+.fb05{background:var(--fb-blanco);color:var(--fb-negro)}
+.fb05 .fit{align-items:center;text-align:center}
+.fb05 .punto{width:34px;height:34px;border-radius:50%;background:var(--fb-amarillo);margin:0 auto 64px}
+.fb05 .t{font:500 64px/1.26 Inter;letter-spacing:-.02em;max-width:840px}
+.fb05 .dest{background:none;padding:0;margin:0;font-weight:800}
+.fb05.oscuro{background:var(--fb-negro);color:var(--fb-blanco)}
+/* FB-06 Personal */
+.fb06{background:var(--fb-azul-noche)}
+.fb06 .retrato{position:absolute;inset:0 0 38% 0;background:
+  radial-gradient(50% 60% at 50% 45%,rgba(30,59,255,.55),transparent 70%),linear-gradient(180deg,#132063,#081238)}
+.fb06 .retrato.foto{filter:grayscale(1) contrast(1.1)}
+.fb06 .retrato::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--fb-azul-noche) 100%)}
+.fb06 .marco{justify-content:flex-end}
+.fb06 .t{font:500 54px/1.2 Inter;letter-spacing:-.01em}
+.fb06 .dest{background:none;color:var(--fb-amarillo);padding:0;margin:0}
+.fb06 .voz{font:600 22px/1 "Barlow Condensed";letter-spacing:.28em;text-transform:uppercase;color:var(--fb-amarillo);margin-bottom:28px}
+
+/* ============ Huelga Afectiva ============ */
+.ha .marca{font:700 28px/1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase}
+.ha .firma{font:400 26px/1.3 "EB Garamond";letter-spacing:.01em}
+.ha .firma .autor{font:italic 400 34px/1.1 "EB Garamond"}
+.ha .firma .user{font:500 20px/1.4 Inter;letter-spacing:.04em;opacity:.75}
+/* HA-01 Afiche negro */
+.ha01{background:var(--ha-negro);color:var(--ha-blanco)}
+.ha01 .t{font:400 104px/1.0 Anton;text-transform:uppercase;letter-spacing:.01em}
+.ha01 .dest{color:var(--ha-negro)}
+.ha01 .pie{font:italic 400 34px/1.3 "EB Garamond";margin-top:44px;opacity:.9}
+/* HA-02 Página blanca */
+.ha02{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha02 .titulo{font:700 30px/1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase;margin:56px 0 46px}
+.ha02 .t{font:400 47px/1.4 "EB Garamond";white-space:pre-line}
+.ha02 .t p+p{margin-top:.75em}
+.ha02 .marco{inset:110px 120px 96px}
+/* HA-03 Cinemático */
+.ha03{background:#070707;color:var(--ha-blanco)}
+.ha03 .atm{position:absolute;inset:0;background:
+  radial-gradient(70% 50% at 30% 30%,rgba(255,255,255,.16),transparent 70%),
+  radial-gradient(40% 30% at 78% 70%,rgba(246,209,26,.12),transparent 70%),
+  linear-gradient(170deg,#262626,#0b0b0b 60%,#000)}
+.ha03 .foto{filter:grayscale(1) contrast(1.05) brightness(.75)}
+.ha03 .t{font:italic 400 66px/1.22 "EB Garamond"}
+.ha03 .dest{color:var(--ha-negro);font-style:normal}
+.ha03 .marco{justify-content:flex-end}
+/* HA-04 Fragmentos */
+.ha04{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha04.negro{background:var(--ha-negro);color:var(--ha-blanco)}
+.ha04.negro .dest{color:var(--ha-negro)}
+.ha04 .num{font:700 26px/1 "Barlow Condensed";letter-spacing:.24em;text-transform:uppercase;margin-bottom:54px}
+.ha04 .t{font:400 90px/1.1 "EB Garamond";letter-spacing:-.01em;white-space:pre-line}
+.ha04 .comilla{font:400 220px/.6 "EB Garamond";color:var(--ha-amarillo);height:90px}
+/* HA-05 Metáforas */
+.ha05{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha05 .ilu{flex:1.3;display:flex;align-items:center;justify-content:center;min-height:0}
+.ha05 .ilu svg{width:100%;height:100%;max-height:660px}
+.ha05 .t{font:italic 400 52px/1.25 "EB Garamond";text-align:center;white-space:pre-line}
+/* HA-06 Cartas */
+.ha06{background:var(--ha-blanco);color:var(--ha-tinta)}
+.ha06 .marco{inset:120px 130px 100px}
+.ha06 .fecha{font:italic 400 28px/1 "EB Garamond";text-align:right;margin-bottom:56px;opacity:.75}
+.ha06 .t{font:400 46px/1.48 "EB Garamond";white-space:pre-line}
+.ha06 .t p+p{margin-top:.7em}
+.ha06 .fit{padding-top:50px}
+.ha06 .linea{height:2px;background:currentColor;opacity:.15;margin:40px 0 0}
+
+/* carrusel */
+.ctr{font:600 22px/1 "Barlow Condensed";letter-spacing:.18em}
+.slide-titular{margin-bottom:34px}
+.fb .slide-titular{font:400 92px/1 Anton;text-transform:uppercase}
+.fb05 .slide-titular,.fb03 .slide-titular{font:800 84px/1.04 Inter;text-transform:none;letter-spacing:-.03em}
+.fb02 .slide-titular,.fb06 .slide-titular{font:400 84px/1 Anton;text-transform:uppercase}
+.fb04 .slide-titular{font:800 88px/1.02 Inter;text-transform:none;letter-spacing:-.03em}
+.fb .slide-texto{font:500 60px/1.28 Inter;letter-spacing:-.015em}
+.fb01 .slide-texto{font:500 56px/1.28 Inter}
+.ha .slide-titular{font:400 86px/1 Anton;text-transform:uppercase}
+.ha02 .slide-titular,.ha06 .slide-titular,.ha05 .slide-titular{font:700 34px/1.1 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase}
+.ha04 .slide-titular{font:700 30px/1.1 "Barlow Condensed";letter-spacing:.22em;text-transform:uppercase}
+.ha03 .slide-titular{font:italic 400 80px/1.1 "EB Garamond";text-transform:none}
+.ha .slide-texto{font:400 58px/1.36 "EB Garamond";white-space:pre-line}
+.ha01 .slide-texto{font:italic 400 60px/1.3 "EB Garamond"}
+.ha04 .slide-texto{font:400 76px/1.18 "EB Garamond"}
+.portada .slide-titular{font-size:128px}
+.fb05.portada .slide-titular,.fb03.portada .slide-titular,.fb04.portada .slide-titular{font-size:92px}
+.ha02.portada .slide-titular,.ha05.portada .slide-titular,.ha06.portada .slide-titular,.ha04.portada .slide-titular{font:400 104px/1 Anton;letter-spacing:.01em}
+.ha03.portada .slide-titular{font-size:100px}
+.deslizar{font:600 22px/1 "Barlow Condensed";letter-spacing:.3em;text-transform:uppercase;margin-top:44px;opacity:.8}
+.cierre{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px}
+.cierre .cta{font:500 44px/1.3 Inter;max-width:820px;margin-bottom:40px}
+.ha .cierre .cta{font:italic 400 52px/1.3 "EB Garamond"}
+.cierre .nombre{font:400 96px/1 Anton;text-transform:uppercase;letter-spacing:.01em}
+.ha .cierre .nombre{font:italic 400 104px/1 "EB Garamond";text-transform:none}
+.cierre .trazo{width:260px;height:14px;background:var(--fb-amarillo)}
+.ha .cierre .trazo{background:var(--ha-amarillo);transform:rotate(-1.5deg);border-radius:8px 3px 9px 2px}
+.cierre .user{font:600 30px/1.4 "Barlow Condensed";letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.reel .rotulo-reel{font:600 24px/1 "Barlow Condensed";letter-spacing:.34em;text-transform:uppercase;margin-bottom:40px}
+.reel .play{width:84px;height:84px;border-radius:50%;border:3px solid currentColor;display:flex;align-items:center;justify-content:center;margin-top:52px}
+.reel .play::after{content:"";border-left:26px solid currentColor;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:8px}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="ilustraciones.js"></script>
+<script>
+const FIRMA_FB = 'Fabricio Benjamín Ortega';
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function marcar(texto, dest, cls='dest'){
+  let h = esc(texto);
+  if (dest) {
+    const d = esc(dest), i = h.indexOf(d);
+    if (i >= 0) h = h.slice(0,i) + `<span class="${cls}">${d}</span>` + h.slice(i+d.length);
+  }
+  return h;
+}
+const parrafos = h => h.split(/\n\s*\n/).map(p => `<p>${p}</p>`).join('');
+const fechaLarga = f => { const [y,m,d] = f.split('-').map(Number);
+  return `${d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m-1]} de ${y}`; };
+
+function firmaFB(extra=''){ return `<div class="firma"><div><b>${FIRMA_FB}</b><br><span style="opacity:.7">@fabbenok</span></div>${extra}</div>`; }
+function firmaHA(extra=''){ return `<div class="firma"><div><span class="autor">Benjamín Ortega</span><br><span class="user">@huelga.afectiva · @fabbenok</span></div>${extra}</div>`; }
+function metaFB(izq, der){ return `<div class="meta"><span class="marca">FAB<i>BEN</i>OK</span><span>${der||''}</span></div>`; }
+function metaHA(izq, der){ return `<div class="meta"><span class="marca">Huelga Afectiva</span><span>${der||''}</span></div>`; }
+
+function ilu(item, slide){
+  const key = slide ? `${item.id}#${slide.n}` : item.id;
+  const lib = window.ILUSTRACIONES || {};
+  return lib[key] || lib[item.id] || (window.iluGenerica ? window.iluGenerica(item, slide) : '');
+}
+function fotoDe(item, slide){
+  const lib = window.FOTOS || {};
+  const key = slide ? `${item.id}#${slide.n}` : item.id;
+  return lib[key] || lib[item.id] || null;
+}
+
+/* ---------- cuerpo según plano ---------- */
+function cuerpo(item, o){
+  // o: {titular, texto, dest, rol, ctr, n, total}
+  const p = item.plano, fb = p.startsWith('FB');
+  const tit = o.titular ? `<div class="slide-titular">${marcar(o.titular, o.dest)}</div>` : '';
+  const txtCls = o.esSlide ? 'slide-texto' : 't';
+  const txtHtml = o.texto ? (o.titular ? marcar(o.texto, o.titular.includes(o.dest||'\u0000') ? null : o.dest) : marcar(o.texto, o.dest)) : '';
+  let txt = txtHtml ? `<div class="${txtCls}">${/HA-0[26]/.test(p) ? parrafos(txtHtml) : txtHtml}</div>` : '';
+  const extra = o.extra || '';
+  switch(p){
+    case 'FB-01': return `<div class="fit">${o.esSlide?'':'<div class="barra"></div>'}${tit}${txt}${extra}</div>`;
+    case 'FB-02': return `<div class="fit" style="justify-content:flex-end;padding-bottom:40px">${o.rotulo?`<div class="rotulo">${esc(o.rotulo)}</div>`:''}${tit}${txt}${extra}</div>`;
+    case 'FB-03': return `<div class="ilu">${ilu(item, o.slide)}</div><div class="fit" style="flex:1">${tit}${txt}${extra}</div>`;
+    case 'FB-04': return `<div class="fit">${o.sello!==false?`<div class="sello">${esc(o.selloTxt||'Sociedad')}</div>`:''}${tit}${txt}${extra}</div>`;
+    case 'FB-05': return `<div class="fit">${o.esSlide&&o.rol!=='portada'?'':'<div class="punto"></div>'}${tit}${txt}${extra}</div>`;
+    case 'FB-06': return `<div class="fit" style="justify-content:flex-end">${o.esSlide?'':'<div class="voz">En primera persona</div>'}${tit}${txt}${extra}</div>`;
+    case 'HA-01': return `<div class="fit">${tit}${txt}${extra}</div>`;
+    case 'HA-02': return `<div class="fit" style="justify-content:${o.esSlide?'center':'flex-start'}">${o.tituloPoema?`<div class="titulo">${esc(o.tituloPoema)}</div>`:''}${tit}${txt}${extra}</div>`;
+    case 'HA-03': return `<div class="fit" style="justify-content:flex-end;padding-bottom:30px">${tit}${txt}${extra}</div>`;
+    case 'HA-04': return `<div class="fit">${o.esSlide&&o.rol!=='portada'?'':'<div class="comilla">“</div>'}${tit}${txt}${extra}</div>`;
+    case 'HA-05': return `<div class="ilu">${ilu(item, o.slide)}</div><div class="fit" style="flex:1;text-align:center">${tit}${txt}${extra}</div>`;
+    case 'HA-06': return `${(!o.esSlide||o.n===1||o.rol==='portada')?`<div class="fecha">San Martín, ${fechaLarga(item.fecha)}</div>`:''}<div class="fit" style="justify-content:flex-start">${tit}${txt}${extra}</div><div class="linea"></div>`;
+  }
+  return `<div class="fit">${tit}${txt}</div>`;
+}
+function fondo(item, o){
+  const p = item.plano, f = fotoDe(item, o.slide);
+  if (p==='FB-02') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.85)),url('${f}')"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`
+                            : `<div class="atm"></div><div class="lb" style="top:0"></div><div class="lb" style="bottom:0"></div>`;
+  if (p==='FB-06') return `<div class="retrato ${f?'foto':''}" ${f?`style="background:url('${f}') center/cover"`:''}></div>`;
+  if (p==='HA-03') return f ? `<div class="capa foto" style="background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.85)),url('${f}')"></div>` : `<div class="atm"></div>`;
+  return '';
+}
+function clases(item, o){
+  const p = item.plano.toLowerCase().replace('-','');
+  const fb = item.plano.startsWith('FB');
+  let c = `pieza ${fb?'fb':'ha'} ${p}`;
+  if (['FB-02','HA-03','FB-06'].includes(item.plano)) c += ' grano';
+  if (['HA-02','HA-04','HA-05','HA-06'].includes(item.plano)) c += ' papel';
+  if (o.variante) c += ' ' + o.variante;
+  if (o.rol==='portada') c += ' portada';
+  if (o.rol==='firma') c += ' firma-slide';
+  if (item.formato==='reel') c += ' reel';
+  return c;
+}
+
+function cierre(item, o){
+  const fb = item.plano.startsWith('FB');
+  const firmaTxt = /benjam[ií]n ortega|@fabbenok|@huelga/i;
+  const cta = [o.titular, o.texto].filter(t => t && !firmaTxt.test(t)).map(t => esc(t)).join('<br>');
+  return `<div class="cierre">${cta?`<div class="cta">${cta}</div>`:''}<div class="nombre">${fb?'Fabricio Benjamín Ortega':'Benjamín Ortega'}</div><div class="trazo"></div><div class="user">${fb?'@fabbenok':'@huelga.afectiva · @fabbenok'}</div></div>`;
+}
+function pieza(item, o){
+  const fb = item.plano.startsWith('FB');
+  if (o.rol==='firma') { o.sinFirma = true; }
+  const der = o.ctr || item.plano;
+  const meta = fb ? metaFB('', der) : metaHA('', der);
+  const pie = o.sinFirma ? '' : (fb ? firmaFB() : firmaHA());
+  const cont = o.total ? `<div class="cont" style="width:${(o.n/o.total)*100}%;color:${fb?'var(--fb-amarillo)':'var(--ha-amarillo)'}"></div>` : '';
+  return `<div class="${clases(item,o)}" data-id="${esc(o.archivo)}">${fondo(item,o)}${cont}<div class="marco">${meta}${o.rol==='firma'?cierre(item,o):cuerpo(item,o)}${pie}</div></div>`;
+}
+
+/* ---------- vistas por formato ---------- */
+function vistasPost(item){
+  const o = { texto:item.texto, dest:item.destacado, archivo:item.id };
+  if (item.plano==='HA-02') { o.tituloPoema = item.titulo_poema; }
+  if (item.plano==='FB-01' && item.numero===2) o.variante = 'claro';
+  if (item.plano==='HA-04' && item.numero===2) o.variante = 'negro';
+  if (item.plano==='FB-02') o.rotulo = item.eje;
+  return [o];
+}
+function vistasCarrusel(item){
+  const S = item.slides || [], total = S.length;
+  return S.map((s,i) => {
+    const o = { esSlide:true, slide:s, n:i+1, total, rol:s.rol, titular:s.titular, texto:s.texto, dest:s.destacado,
+                ctr:`${String(i+1).padStart(2,'0')} / ${String(total).padStart(2,'0')}`,
+                archivo:`${item.id}_${String(i+1).padStart(2,'0')}`, sinFirma: !(i===0 || i===total-1) };
+    // alternancia para que no se repita la composición
+    if (item.plano==='FB-01' && i%2===1) o.variante='claro';
+    if (item.plano==='FB-05' && i%3===2) o.variante='oscuro';
+    if (item.plano==='HA-04' && i%2===1) o.variante='negro';
+    if (item.plano==='FB-04' && i>0) o.sello=false;
+    if (s.rol==='portada') o.extra = `<div class="deslizar">Deslizá →</div>`;
+    return o;
+  });
+}
+function vistasReel(item){
+  const p = item.portada || {};
+  return [{ texto:null, titular:p.texto || item.titulo, dest:null, archivo:`${item.id}_PORTADA`, esSlide:true, rol:'portada',
+            extra:`<div class="play"></div>`, ctr:`Reel · ${item.duracion_s||''} s` }];
+}
+function vistas(item){
+  return item.formato==='post' ? vistasPost(item) : item.formato==='carrusel' ? vistasCarrusel(item) : vistasReel(item);
+}
+
+/* achica la tipografía hasta que el contenido entra en su caja */
+function ajustar(el){
+  const fit = el.querySelector('.fit'); if (!fit) return;
+  const nodos = [...fit.querySelectorAll('.t,.slide-titular,.slide-texto')];
+  const marco = el.querySelector('.marco');
+  const jc = fit.style.justifyContent; fit.style.justifyContent = 'flex-start';   // medir sin desborde hacia arriba
+  const base = nodos.map(n => parseFloat(getComputedStyle(n).fontSize));
+  for (let k=0; k<40; k++){
+    const desborda = marco.scrollHeight > marco.clientHeight + 2 || fit.scrollHeight > fit.clientHeight + 2
+      || nodos.some(n => n.scrollWidth > n.clientWidth + 2);
+    if (!desborda) break;
+    nodos.forEach((n,i) => { const fs = parseFloat(getComputedStyle(n).fontSize); n.style.fontSize = Math.max(fs*0.95, base[i]*0.4)+'px'; });
+  }
+  fit.style.justifyContent = jc;
+}
+window.renderItem = function(item){
+  const st = document.getElementById('stage');
+  const html = vistas(item).map(o => pieza(item, o)).join('');
+  st.insertAdjacentHTML('beforeend', html);
+  [...st.children].forEach(ajustar);
+  return [...st.children].map(e => e.dataset.id);
+};
+window.limpiar = () => { document.getElementById('stage').innerHTML=''; };
+</script>
+</body>
+</html>

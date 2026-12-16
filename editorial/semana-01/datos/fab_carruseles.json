@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "FABBENOK_2026-12-15_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-03",
+    "eje": "Ocupado no es construir",
+    "estado": "borrador",
+    "fuente": "Título aprobado por la dirección (ejemplo de ejecución, sección 6); desarrollo nuevo",
+    "titulo": "7 formas de sabotear una idea antes de darle una oportunidad",
+    "caption": "Las ideas casi nunca mueren de un golpe. Se apagan con excusas chiquitas y muy razonables.\n\nAcá van siete. Yo usé varias. ¿Y vos?",
+    "hashtags": [
+      "#ideas",
+      "#creatividad",
+      "#emprendimiento",
+      "#procesocreativo",
+      "#fabbenok",
+      "#mentalidad"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "7 formas de sabotear una idea",
+        "texto": "antes de darle una oportunidad.",
+        "destacado": "sabotear",
+        "visual": "Portada sobre azul profundo. Una lamparita dibujada a mano, línea blanca, adentro de una vitrina con candado. Titular en sans condensada blanca; 'sabotear' intervenido en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "1. Esperar a que esté perfecta",
+        "texto": "Una idea perfecta es una idea que nunca salió del cuaderno. Se pule andando, no antes de nacer.",
+        "destacado": "nunca salió del cuaderno",
+        "visual": "Fondo blanco. La lamparita encerrada en un marco de museo con cartel 'NO TOCAR'. Número grande en amarillo arriba a la izquierda."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "2. Contársela primero a quien siempre dice que no",
+        "texto": "Hay personas que aman tus ideas y personas que aman tener razón. Elegí bien al primer público.",
+        "destacado": "quien siempre dice que no",
+        "visual": "Fondo negro. La lamparita frente a un personaje de palitos con un balde de agua fría. Texto abajo, alineado a la izquierda."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "3. Compararla con el proyecto terminado de otro",
+        "texto": "Tu boceto contra su versión diez. Así cualquiera pierde.",
+        "destacado": "Así cualquiera pierde",
+        "visual": "Split en dos columnas: a la izquierda un garabato de lamparita, a la derecha un edificio enorme dibujado con regla. Línea divisoria amarilla."
+      },
+      {
+        "n": 5,
+        "rol": "continuidad",
+        "titular": "4. Pedirle resultados antes de darle tiempo",
+        "texto": "Una idea de dos semanas no puede pagarte el alquiler. Todavía.",
+        "destacado": "Todavía.",
+        "visual": "Fondo azul. Una plantita recién brotada con una calculadora gigante al lado. 'Todavía.' subrayado con pincelada amarilla."
+      },
+      {
+        "n": 6,
+        "rol": "reflexion",
+        "titular": "5, 6 y 7. Llenarla, postergarla, abandonarla",
+        "texto": "Agregarle funciones hasta que nadie la entienda. Decir 'algún día' en vez de poner fecha. Soltarla en la parte aburrida, justo antes de que funcione.",
+        "destacado": "justo antes de que funcione",
+        "visual": "Tres viñetas horizontales en tira de historieta: lamparita cargada de cosas, lamparita en un almanaque sin fecha, lamparita sola en una vereda."
+      },
+      {
+        "n": 7,
+        "rol": "cierre",
+        "titular": "Ninguna idea se muere por mala",
+        "texto": "Se muere por sola. Detectar cuál de las siete usás ya es empezar a salvarla.",
+        "destacado": "Se muere por sola.",
+        "visual": "Fondo negro casi vacío. La lamparita encendida, chica, en el centro, con un hilo de luz amarilla. Titular grande arriba."
+      },
+      {
+        "n": 8,
+        "rol": "firma",
+        "titular": "¿Cuál de las siete te pasó este año?",
+        "texto": "Contalo en comentarios y guardalo para la próxima vez que dudes. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "¿Cuál de las siete",
+        "visual": "Cierre de marca: fondo azul, firma en blanco abajo, la lamparita dibujada en el ángulo superior derecho a modo de sello."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-15_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-04",
+    "eje": "Ocupado no es construir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Diccionario del muy ocupado",
+    "caption": "Diciembre: el mes en que todos estamos 'a full' y nadie sabe bien con qué.\n\nUn diccionario para reírnos un poco y, después, preguntarnos en serio en qué se nos fue la semana.",
+    "hashtags": [
+      "#humor",
+      "#productividad",
+      "#diciembre",
+      "#sociedad",
+      "#fabbenok",
+      "#trabajo"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Diccionario del muy ocupado",
+        "texto": "Términos para sobrevivir a diciembre sin hacer lo que de verdad importa.",
+        "destacado": "muy ocupado",
+        "visual": "Parodia de tapa de diccionario: fondo amarillo, lomo negro, titular en sans condensada negra, sello 'Edición fin de año' en azul."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Reunión rápida (s.)",
+        "texto": "Encuentro de una hora para acordar que va a haber otra reunión.",
+        "destacado": "otra reunión",
+        "visual": "Página de diccionario: fondo blanco, entrada en negrita, definición en sans editorial. Ilustración chica de un reloj derritiéndose sobre una mesa."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Estoy a full (expr.)",
+        "texto": "Respuesta universal. Puede significar trabajo, estrés o tres series empezadas al mismo tiempo.",
+        "destacado": "tres series",
+        "visual": "Misma página de diccionario, ilustración de un control remoto con tres pantallas. Nota al pie en azul: 'Ver también: estoy a mil'."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Lo veo después (loc.)",
+        "texto": "Fórmula mágica que convierte cualquier tarea en un pendiente de 2027.",
+        "destacado": "un pendiente de 2027",
+        "visual": "Entrada de diccionario con un post-it amarillo pegado en diagonal que dice '2027'."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Productividad (s.)",
+        "texto": "Sensación de haber tachado doce cosas de la lista. Ninguna era la importante.",
+        "destacado": "Ninguna era la importante",
+        "visual": "Lista manuscrita con doce tachaduras y un ítem sin tachar marcado con círculo amarillo."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "El chiste tiene una parte seria",
+        "texto": "Llenar el día es fácil. Lo difícil es que al terminar la semana algo tuyo haya avanzado un centímetro.",
+        "destacado": "un centímetro",
+        "visual": "Cambio de tono: fondo negro, sin ilustración, una regla dibujada en amarillo con un solo centímetro marcado."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Agregá una palabra al diccionario",
+        "texto": "Dejala en comentarios con su definición. Las mejores entran en la próxima edición. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Agregá una palabra",
+        "visual": "Contratapa del diccionario: fondo azul, firma centrada, espacio en blanco simulando una entrada vacía."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-15_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-15",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-01",
+    "eje": "Ocupado no es construir",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cinco preguntas antes de cerrar la compu",
+    "caption": "Estar ocupado todo el día y llegar a la noche sin saber qué hiciste. Nos pasa a todos.\n\nCinco preguntas para hacerte antes de apagar la pantalla. Guardalo y probalo una semana.",
+    "hashtags": [
+      "#mentalidad",
+      "#proposito",
+      "#preguntas",
+      "#habitos",
+      "#fabbenok",
+      "#crecimientopersonal"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Hoy estuviste ocupado. ¿Pero en qué?",
+        "texto": "Cinco preguntas para hacerte antes de cerrar la compu.",
+        "destacado": "¿Pero en qué?",
+        "visual": "Negro total. Titular gigante en sans condensada blanca ocupando dos tercios. '¿Pero en qué?' en amarillo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "¿Qué hice hoy que dentro de un año siga importando?",
+        "texto": "Si la respuesta es 'nada', no es un drama. Es un dato.",
+        "destacado": "Es un dato.",
+        "visual": "Fondo amarillo, texto negro, número '01' enorme recortado contra el borde izquierdo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "¿Qué tarea elegí solo porque era fácil de tachar?",
+        "texto": "Las tareas fáciles dan alivio. Las importantes dan resultados.",
+        "destacado": "dan resultados",
+        "visual": "Fondo negro, número '02' en contorno amarillo, pregunta alineada abajo."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "¿A quién le dije que sí sin querer?",
+        "texto": "Cada sí que no querías dar le quita tiempo a algo que sí querías hacer.",
+        "destacado": "sin querer",
+        "visual": "Fondo blanco, texto negro, tachadura amarilla sobre el 'sí'."
+      },
+      {
+        "n": 5,
+        "rol": "continuidad",
+        "titular": "¿Qué parte de mi proyecto toqué, aunque sea un poco?",
+        "texto": "Diez minutos cuentan. Cero, no.",
+        "destacado": "Diez minutos cuentan.",
+        "visual": "Fondo azul, número '04' en blanco, frase corta muy grande."
+      },
+      {
+        "n": 6,
+        "rol": "reflexion",
+        "titular": "¿Qué voy a hacer primero mañana?",
+        "texto": "Antes de abrir los mensajes. Antes de que el día decida por vos.",
+        "destacado": "Antes de que el día decida por vos.",
+        "visual": "Fondo negro, número '05', una flecha amarilla pintada a mano que sale del texto hacia el borde derecho."
+      },
+      {
+        "n": 7,
+        "rol": "cierre",
+        "titular": "Si hoy no contestaste ninguna, tranqui",
+        "texto": "Mañana empezá por la última. Un día bien elegido vale más que una semana llena.",
+        "destacado": "Un día bien elegido",
+        "visual": "Negro con titular en blanco y la segunda línea en amarillo, composición en escalera."
+      },
+      {
+        "n": 8,
+        "rol": "firma",
+        "titular": "Guardalo y leelo el viernes a la tarde",
+        "texto": "Contame en comentarios cuál te costó más responder. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "leelo el viernes",
+        "visual": "Cierre: fondo amarillo, firma en negro, logo @fabbenok abajo al centro."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Las ideas que sobreviven",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que tienen en común las ideas que sobreviven",
+    "caption": "No sobrevive la idea más brillante. Sobrevive la que alguien sigue cuidando cuando ya dejó de ser novedad.\n\nCuatro rasgos que se repiten en las ideas que llegan lejos.",
+    "hashtags": [
+      "#ideas",
+      "#emprendedores",
+      "#creatividad",
+      "#constancia",
+      "#fabbenok",
+      "#proyectos"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "No sobrevive la idea más brillante",
+        "texto": "Sobrevive la que alguien sigue cuidando cuando ya no es novedad.",
+        "destacado": "Sobrevive",
+        "visual": "Negro. Titular blanco en tres líneas, 'Sobrevive' del texto intervenido en amarillo con pincelada."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Tienen un dueño terco",
+        "texto": "Alguien que vuelve a ellas cuando nadie pregunta cómo van.",
+        "destacado": "un dueño terco",
+        "visual": "Fondo amarillo, '01' en negro enorme, titular a la derecha."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Se explican en una frase",
+        "texto": "Si necesitás diez minutos para contarla, todavía la estás buscando.",
+        "destacado": "todavía la estás buscando",
+        "visual": "Fondo negro, '02' en contorno blanco, frase centrada."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Se animan a una versión fea",
+        "texto": "La primera versión casi nunca es linda. Las que sobreviven salen igual.",
+        "destacado": "salen igual",
+        "visual": "Fondo blanco, tipografía negra deliberadamente torcida y tachada en una palabra, '03' en amarillo."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Cambian sin perder el centro",
+        "texto": "Cambian el nombre, el formato, el precio. Lo que no cambia es por qué existen.",
+        "destacado": "por qué existen",
+        "visual": "Fondo azul, '04', círculo amarillo pintado alrededor de 'por qué existen'."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Una idea no muere cuando falla",
+        "texto": "Muere cuando dejás de volver a ella.",
+        "destacado": "dejás de volver a ella",
+        "visual": "Negro absoluto, titular enorme en blanco, texto en amarillo debajo. Sin otros elementos."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Qué idea tuya sigue viva hace años?",
+        "texto": "Contámela en una línea. Prometo leerlas todas. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "sigue viva",
+        "visual": "Cierre amarillo con firma negra y logo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-05",
+    "eje": "Las ideas que sobreviven",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una idea en cinco tiempos",
+    "caption": "Del 'es genial' al 'qué suerte tuviste' hay un año que casi nadie ve.\n\n¿En qué día estás vos?",
+    "hashtags": [
+      "#ideas",
+      "#proceso",
+      "#emprender",
+      "#minimalismo",
+      "#fabbenok",
+      "#paciencia"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Una idea en cinco tiempos",
+        "texto": "Lo que nadie ve entre el chispazo y el resultado.",
+        "destacado": "cinco tiempos",
+        "visual": "Blanco. Titular chico negro arriba a la izquierda. Una línea fina horizontal atraviesa la diapositiva: es la línea de tiempo que sigue en todas."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Día 1",
+        "texto": "Es genial.",
+        "destacado": "Es genial.",
+        "visual": "Blanco. 'Día 1' pequeño, 'Es genial.' grande. Sobre la línea, un punto amarillo al principio."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Día 15",
+        "texto": "Es una locura.",
+        "destacado": "locura",
+        "visual": "Blanco. El punto avanza un poco sobre la línea. Texto mismo tamaño."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Día 60",
+        "texto": "Es demasiado trabajo.",
+        "destacado": "demasiado trabajo",
+        "visual": "Blanco. Punto a la mitad; la línea se vuelve apenas ondulada."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Día 200",
+        "texto": "Funciona. Un poco.",
+        "destacado": "Un poco.",
+        "visual": "Blanco. Punto casi al final; la línea vuelve a ser recta."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Día 365",
+        "texto": "Alguien te dice: qué suerte tuviste.",
+        "destacado": "qué suerte tuviste",
+        "visual": "Negro por primera vez. Línea blanca completa, punto amarillo al final. Texto en blanco."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿En qué día estás vos?",
+        "texto": "Respondé con un número. Nos vemos en el 365. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "¿En qué día",
+        "visual": "Blanco, firma centrada abajo, la línea de tiempo completa como cierre gráfico."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-16_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-16",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Las ideas que sobreviven",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Fuegos artificiales o semilla",
+    "caption": "Diciembre está lleno de fuegos artificiales: anuncios, promesas, planes gigantes para enero.\n\nEste año probá otra cosa: plantá algo, aunque nadie lo aplauda todavía.",
+    "hashtags": [
+      "#metafora",
+      "#ideas",
+      "#crecimiento",
+      "#finDeAño",
+      "#fabbenok",
+      "#ilustracion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Fuegos artificiales o semilla",
+        "texto": "Dos maneras de tener una idea.",
+        "destacado": "o semilla",
+        "visual": "Fondo azul noche. Mitad superior: fuegos artificiales dibujados en línea blanca y amarilla. Mitad inferior: una semilla chiquita en la tierra."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "El fuego artificial",
+        "texto": "Explota, ilumina, todos aplauden. A los tres segundos, humo.",
+        "destacado": "humo",
+        "visual": "Fondo negro, explosión en trazos amarillos que se desarma en garabatos grises hacia abajo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "La semilla",
+        "texto": "No hace ruido. Nadie la aplaude. Durante semanas parece que no pasa nada.",
+        "destacado": "parece que no pasa nada",
+        "visual": "Fondo blanco, corte de tierra en sección: la semilla sola, mucho espacio vacío arriba."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Lo que pasa abajo",
+        "texto": "Mientras arriba no se ve nada, crecen raíces. Es la parte más importante y la menos fotografiable.",
+        "destacado": "la menos fotografiable",
+        "visual": "Misma sección de tierra, ahora con raíces dibujadas en azul que ocupan toda la diapositiva. Arriba, todavía nada."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Diciembre está lleno de fuegos",
+        "texto": "Anuncios, promesas, planes enormes para enero. Lindos de mirar.",
+        "destacado": "Lindos de mirar",
+        "visual": "Collage de mini fuegos artificiales dibujados con palabras adentro: 'este año sí', 'nuevo yo', 'lanzamiento'."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Este año, plantá algo",
+        "texto": "Aunque nadie lo vea todavía.",
+        "destacado": "plantá algo",
+        "visual": "Fondo blanco. Un brote verde mínimo, la única mancha de color además del amarillo del destacado."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Guardalo para el 1° de enero",
+        "texto": "Y compartilo con alguien que está regando una semilla en silencio. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "regando una semilla",
+        "visual": "Cierre azul con la semilla como sello de firma."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-02",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Cuatro cosas que la fe no es",
+    "caption": "La fe tiene mala prensa: algunos la confunden con quedarse quieto, otros con no pensar.\n\nCuatro cosas que no es, y una que sí.",
+    "hashtags": [
+      "#fe",
+      "#proposito",
+      "#esperanza",
+      "#reflexion",
+      "#fabbenok",
+      "#espiritualidad"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Cuatro cosas que la fe no es",
+        "texto": "Y una que sí.",
+        "destacado": "Y una que sí.",
+        "visual": "Foto cinematográfica: ruta de tierra al amanecer, cámara a la altura de los pies, horizonte desenfocado. Titular blanco abajo con sombra suave."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "No es esperar sentado",
+        "texto": "Es hacer tu parte y confiar en la que no te toca.",
+        "destacado": "confiar en la que no te toca",
+        "visual": "Foto: manos atándose los cordones de unas zapatillas gastadas, luz lateral cálida. Texto en franja negra inferior."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "No es no tener miedo",
+        "texto": "Es no dejar que el miedo tenga la última palabra.",
+        "destacado": "la última palabra",
+        "visual": "Foto: silueta en el borde de un muelle de cara al agua, contraluz azul. Texto arriba, mucho aire."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "No es negar la realidad",
+        "texto": "Es mirarla de frente sin creer que es lo único que existe.",
+        "destacado": "lo único que existe",
+        "visual": "Foto: ventana con lluvia y una luz encendida del otro lado. Texto centrado en blanco."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "No es un premio por portarte bien",
+        "texto": "Es una relación. Con días claros y días de silencio.",
+        "destacado": "días de silencio",
+        "visual": "Foto: banco vacío en una plaza al atardecer, plano general. Texto en serif editorial chico a la izquierda."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Lo que sí es",
+        "texto": "Una manera de caminar. Con los ojos abiertos y los pies en el suelo.",
+        "destacado": "los pies en el suelo",
+        "visual": "Foto: pies caminando sobre asfalto mojado, cámara baja en movimiento (desenfoque leve). Titular amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Con cuál te quedás?",
+        "texto": "Compartilo con alguien que está atravesando un año difícil. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "un año difícil",
+        "visual": "Cierre: negro con fotograma del amanecer de la portada en franja estrecha, firma blanca."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El puente que aparece mientras caminás",
+    "caption": "Querer ver el final antes de dar el primer paso es humano. Pero casi nada importante funciona así.\n\nPara los que arrancaron algo sin garantías.",
+    "hashtags": [
+      "#fe",
+      "#metafora",
+      "#incertidumbre",
+      "#emprender",
+      "#fabbenok",
+      "#ilustracion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Nadie te muestra el puente entero",
+        "texto": "Una metáfora para los que arrancan algo sin garantías.",
+        "destacado": "el puente entero",
+        "visual": "Ilustración en línea blanca sobre azul: un abismo de lado a lado, un personaje chiquito en el borde izquierdo, niebla dibujada en el centro."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Querés ver el otro lado",
+        "texto": "Antes del primer paso, querés saber exactamente adónde llegás.",
+        "destacado": "exactamente adónde llegás",
+        "visual": "El personaje con binoculares; del otro lado, solo niebla."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Pero el puente no está terminado",
+        "texto": "Cada tabla aparece recién cuando apoyás el pie en la anterior.",
+        "destacado": "cuando apoyás el pie",
+        "visual": "Primer plano dibujado: un pie sobre una tabla, y la siguiente tabla apareciendo con un brillo amarillo."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Eso da vértigo",
+        "texto": "Es normal. Nadie cruza tranquilo algo que se arma debajo suyo.",
+        "destacado": "Es normal.",
+        "visual": "Plano picado ilustrado: el personaje a mitad de camino, mucho vacío abajo. Texto pequeño en un rincón."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Mirá para atrás",
+        "texto": "Ya cruzaste tramos que este año parecían imposibles.",
+        "destacado": "parecían imposibles",
+        "visual": "Plano invertido: detrás del personaje, un puente largo y completo que ya recorrió, tablas amarillas."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "La próxima tabla",
+        "texto": "No necesitás ver el final. Necesitás apoyar bien el próximo paso.",
+        "destacado": "el próximo paso",
+        "visual": "Fondo blanco, una sola tabla amarilla dibujada en el centro. Nada más."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Mandáselo a alguien que está cruzando",
+        "texto": "Y guardalo para tus días de vértigo. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "días de vértigo",
+        "visual": "Cierre azul con el puente completo en miniatura y la firma."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-17_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-17",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-06",
+    "eje": "Fe con los pies en el suelo",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lo que un set me enseñó sobre la fe",
+    "caption": "Producir te enseña algo que no está en ningún manual: podés preparar todo y algo va a fallar igual.\n\nNotas de fin de año sobre la fe, desde atrás de cámara.",
+    "hashtags": [
+      "#fe",
+      "#produccionaudiovisual",
+      "#detrasdecamara",
+      "#aprendizajes",
+      "#fabbenok",
+      "#oficio"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que un set me enseñó sobre la fe",
+        "texto": "Notas de un productor a fin de año.",
+        "destacado": "sobre la fe",
+        "visual": "Retrato real de Fabricio en un set (foto a producir, no generada): plano medio, luces de rodaje desenfocadas atrás. Titular abajo en blanco."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Planificás todo",
+        "texto": "Escaleta, horarios, plan B. Y aun así algo falla a cinco minutos de grabar.",
+        "destacado": "a cinco minutos de grabar",
+        "visual": "Foto real de una escaleta impresa con anotaciones a mano sobre una mesa de producción. Texto en franja negra."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Ahí aparece la diferencia",
+        "texto": "Entre el que se paraliza y el que dice: con lo que tenemos, hacemos lo mejor posible.",
+        "destacado": "hacemos lo mejor posible",
+        "visual": "Foto de Fabricio de espaldas mirando monitores, contraluz azul de pantallas."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "La fe se parece a eso",
+        "texto": "Preparás todo lo que está en tus manos. Lo demás lo soltás sin dejar de trabajar.",
+        "destacado": "sin dejar de trabajar",
+        "visual": "Primer plano de manos sobre una consola o un claquetero (foto real). Texto centrado."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Nunca se graba solo",
+        "texto": "Creer también es dejar que otros carguen parte del equipo.",
+        "destacado": "parte del equipo",
+        "visual": "Foto real de equipo en set, varias personas trabajando, sin posar."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Prepará. Confiá. Grabá.",
+        "texto": "En ese orden, y todos los días.",
+        "destacado": "Confiá.",
+        "visual": "Negro, tres palabras en sans condensada gigantes en columna; 'Confiá.' en amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Qué te enseñó tu oficio sobre creer?",
+        "texto": "Te leo en comentarios. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "tu oficio",
+        "visual": "Cierre con retrato de Fabricio mirando a cámara, firma manuscrita digitalizada y @fabbenok."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-05",
+    "eje": "Insistir sin repetirse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Insistir no es repetir",
+    "caption": "Hay una constancia que te hace avanzar y otra que solo te cansa.\n\nLa diferencia, en cuatro pares.",
+    "hashtags": [
+      "#constancia",
+      "#mentalidad",
+      "#aprendizaje",
+      "#disciplina",
+      "#fabbenok",
+      "#minimalismo"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Insistir no es repetir",
+        "texto": "La diferencia, en cuatro pares.",
+        "destacado": "no es repetir",
+        "visual": "Blanco. Titular negro centrado. Dos puntos, uno gris y uno amarillo, separados abajo: el código que sigue en todo el carrusel."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Repetir es empujar más fuerte",
+        "texto": "Insistir es empujar distinto.",
+        "destacado": "empujar distinto",
+        "visual": "Blanco dividido en dos mitades por una línea fina: arriba gris (repetir), abajo negro con punto amarillo (insistir)."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Repetir es mandar el mismo mensaje",
+        "texto": "Insistir es preguntarte por qué no lo respondieron.",
+        "destacado": "por qué no lo respondieron",
+        "visual": "Mismo sistema de dos mitades, texto alineado a la izquierda."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Repetir es enojarte con el resultado",
+        "texto": "Insistir es estudiarlo.",
+        "destacado": "estudiarlo",
+        "visual": "Mismo sistema; la palabra 'estudiarlo' sola, grande."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Repetir es esperar otro final",
+        "texto": "Insistir es cambiar algo del medio.",
+        "destacado": "cambiar algo del medio",
+        "visual": "Mismo sistema, pero el punto amarillo se mueve al centro de la línea divisoria."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Repetir cansa. Insistir enseña.",
+        "texto": "La constancia vale cuando cada intento te deja una pista nueva.",
+        "destacado": "una pista nueva",
+        "visual": "Negro total, por única vez. Texto blanco, punto amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Guardalo para tu próximo intento",
+        "texto": "Y contame qué vas a cambiar esta vez. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "qué vas a cambiar",
+        "visual": "Blanco, firma centrada, los dos puntos del sistema al pie."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Insistir sin repetirse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Nadie sube el intento número 12",
+    "caption": "Vemos el resultado, nunca los once intentos anteriores.\n\nEste es para los que van por el 4, el 7 o el 11. Sigan.",
+    "hashtags": [
+      "#constancia",
+      "#fracaso",
+      "#emprendedores",
+      "#procesocreativo",
+      "#fabbenok",
+      "#motivacion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Nadie sube a redes el intento número 12",
+        "texto": "Pero casi todo lo que admirás empezó ahí.",
+        "destacado": "el intento número 12",
+        "visual": "Negro, '12' gigante en amarillo de fondo, titular blanco encima."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Intento 1",
+        "texto": "Entusiasmo total. Se lo contás a todo el mundo.",
+        "destacado": "Entusiasmo total.",
+        "visual": "Blanco, '1' enorme en negro a la izquierda, texto a la derecha."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Intento 4",
+        "texto": "Ya no se lo contás a nadie. Lo hacés igual.",
+        "destacado": "Lo hacés igual.",
+        "visual": "Negro, '4' en contorno blanco."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Intento 8",
+        "texto": "Empezás a entender qué estabas haciendo mal.",
+        "destacado": "qué estabas haciendo mal",
+        "visual": "Amarillo, '8' en negro, texto negro."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Intento 12",
+        "texto": "Sale algo que vale la pena. Y nadie vio los once anteriores.",
+        "destacado": "nadie vio los once anteriores",
+        "visual": "Negro, '12' en blanco y once rayitas amarillas tipo conteo al pie."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Los once anteriores no fueron fracasos",
+        "texto": "Fueron el precio de entrada.",
+        "destacado": "el precio de entrada",
+        "visual": "Negro total, tipografía al máximo tamaño, sin números."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿En qué intento vas?",
+        "texto": "Contalo sin vergüenza. Acá nadie se ríe del intento 5. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "¿En qué intento vas?",
+        "visual": "Cierre amarillo, firma negra, logo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-18_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-18",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-04",
+    "eje": "Insistir sin repetirse",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Los cinco tipos de constancia",
+    "caption": "Todos somos constantes en algo. El problema es en qué.\n\nIdentificá la tuya sin ofenderte (y etiquetá a tu compañero de racha).",
+    "hashtags": [
+      "#humor",
+      "#constancia",
+      "#habitos",
+      "#enero",
+      "#fabbenok",
+      "#sociedad"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Los 5 tipos de constancia",
+        "texto": "Identificá la tuya sin ofenderte.",
+        "destacado": "sin ofenderte",
+        "visual": "Parodia de ficha de catálogo: fondo amarillo, cinco casilleros con íconos dibujados, titular negro."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "La de gimnasio en enero",
+        "texto": "Intensa, comprometida, con foto en el espejo. Dura hasta el 19.",
+        "destacado": "Dura hasta el 19.",
+        "visual": "Ilustración humorística: una pesa con telarañas y un almanaque en el 19 marcado con círculo."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "La de idioma en una app",
+        "texto": "Racha de 200 días. Sabés decir 'la manzana es roja' en cuatro idiomas.",
+        "destacado": "en cuatro idiomas",
+        "visual": "Ilustración: un celular con una llamita de racha enorme y una manzana con cuatro globos de diálogo."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "La de proyecto personal",
+        "texto": "Se activa a las 2 de la mañana con una idea genial y se apaga a las 9 con el despertador.",
+        "destacado": "se apaga a las 9",
+        "visual": "Viñeta doble: lamparita encendida bajo la luna / lamparita apagada al lado de un despertador sonando."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "La de responder audios",
+        "texto": "No existe. Nadie la tiene. No te sientas mal.",
+        "destacado": "No existe.",
+        "visual": "Ilustración: un celular con '47 audios sin escuchar' y un personaje mirando para otro lado."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "La que funciona",
+        "texto": "Aburrida, chiquita, diaria. No se publica. Se nota al año.",
+        "destacado": "Se nota al año.",
+        "visual": "Cambio de tono: fondo negro, sin chiste, una fila de 365 puntitos blancos con el último amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Etiquetá a tu compañero de constancia",
+        "texto": "El que en febrero te va a preguntar cómo va lo de enero. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "cómo va lo de enero",
+        "visual": "Cierre: fondo azul, firma blanca, los cinco íconos en fila como sello."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-04",
+    "eje": "El balance de fin de año",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El balance de fin de año, versión honesta",
+    "caption": "Todos publican el balance perfecto. Este es el otro.\n\nUna cosa que salió y una que no: dejala en comentarios, sin filtro.",
+    "hashtags": [
+      "#findeaño",
+      "#balance",
+      "#humor",
+      "#sociedad",
+      "#fabbenok",
+      "#2026"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "El balance de fin de año",
+        "texto": "Versión honesta, sin filtros de LinkedIn.",
+        "destacado": "Versión honesta",
+        "visual": "Parodia de informe corporativo: fondo blanco, logo falso 'Balance 2026 S.A.', gráfico de torta dibujado a mano."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Objetivos cumplidos",
+        "texto": "Sobreviví. Aprendí a decir 'te comparto pantalla'. Encontré un cargador que anda.",
+        "destacado": "un cargador que anda",
+        "visual": "Tabla de informe con tildes verdes dibujados a mano al lado de cada logro."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Objetivos en proceso",
+        "texto": "Ordenar el placard. En proceso desde 2023.",
+        "destacado": "desde 2023",
+        "visual": "Barra de progreso al 3% en amarillo, estilo informe."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Lo que no salió",
+        "texto": "Varias cosas. Algunas por miedo, otras por fiaca, una por mala suerte de verdad.",
+        "destacado": "una por mala suerte de verdad",
+        "visual": "Gráfico de torta: 'miedo', 'fiaca' y una porción mínima 'mala suerte', esta en amarillo."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Lo que salió sin planearlo",
+        "texto": "Una conversación, una persona nueva, una idea que apareció en el colectivo.",
+        "destacado": "sin planearlo",
+        "visual": "Hoja de informe arrugada con un dibujo de colectivo en el margen, como garabato."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Lo que no entra en la planilla",
+        "texto": "Lo que más te cambió este año probablemente no estaba en ninguna lista.",
+        "destacado": "en ninguna lista",
+        "visual": "Cambio de tono: fondo negro, la planilla se ve desenfocada atrás, texto blanco."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Hacé tu balance honesto",
+        "texto": "Una cosa que salió y una que no. En comentarios, sin filtro. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "sin filtro",
+        "visual": "Cierre: fondo azul, firma blanca, sello 'Aprobado' en amarillo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-03",
+    "eje": "El balance de fin de año",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La mochila de diciembre",
+    "caption": "Antes de arrancar otro año, conviene abrir la mochila y ver qué venís cargando.\n\nNo para ir más rápido. Para llegar con fuerzas a lo importante.",
+    "hashtags": [
+      "#metafora",
+      "#findeaño",
+      "#soltar",
+      "#reflexion",
+      "#fabbenok",
+      "#ilustracion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Lo que cargás en la mochila de diciembre",
+        "texto": "Antes de arrancar otro año, revisala.",
+        "destacado": "revisala",
+        "visual": "Ilustración en color sobre azul: una mochila enorme, desbordada, sobre la espalda de un personaje chiquito."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Lo que pesa y no sirve",
+        "texto": "Rencores viejos, comparaciones, el 'qué van a decir'.",
+        "destacado": "el 'qué van a decir'",
+        "visual": "La mochila abierta: piedras grises con palabras escritas que caen hacia afuera."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Lo que pesa y sí sirve",
+        "texto": "Lo que aprendiste a los golpes. Pesa, pero te va a hacer falta.",
+        "destacado": "te va a hacer falta",
+        "visual": "Una caja de herramientas dibujada adentro de la mochila, con brillo amarillo."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Lo que no pesa y te olvidaste",
+        "texto": "Esa idea que dejaste en marzo. Todavía entra.",
+        "destacado": "Todavía entra.",
+        "visual": "Del bolsillo chico de la mochila asoma un papel doblado con una lamparita dibujada."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Lo que es de otro",
+        "texto": "Expectativas ajenas que cargaste todo el año como si fueran tuyas.",
+        "destacado": "como si fueran tuyas",
+        "visual": "Paquetes con etiquetas de remitente ajeno ('mamá', 'el jefe', 'la gente') apilados al lado."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Viajá con lo justo",
+        "texto": "No para ir más rápido. Para llegar con fuerzas a lo importante.",
+        "destacado": "Viajá con lo justo",
+        "visual": "Fondo blanco: el personaje camina erguido con una mochila chica. Mucho aire."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Qué sacás de la mochila este año?",
+        "texto": "Una sola cosa. Escribila acá y soltala. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Una sola cosa",
+        "visual": "Cierre azul con la mochila liviana como sello de firma."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-19_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-19",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-05",
+    "eje": "El balance de fin de año",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Un balance en cinco preguntas",
+    "caption": "Sin números, sin comparaciones, sin LinkedIn.\n\nCinco preguntas para cerrar el año. Respondelas en papel, no en la cabeza.",
+    "hashtags": [
+      "#balance",
+      "#findeaño",
+      "#preguntas",
+      "#autoconocimiento",
+      "#fabbenok",
+      "#minimalismo"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Un balance en cinco preguntas",
+        "texto": "Sin números. Sin comparaciones.",
+        "destacado": "Sin comparaciones.",
+        "visual": "Blanco, titular negro chico en el centro, mucho margen. Un renglón fino abajo, como de cuaderno."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "¿Qué aprendí?",
+        "texto": "No lo que logré. Lo que aprendí.",
+        "destacado": "Lo que aprendí.",
+        "visual": "Blanco, pregunta grande, renglón vacío debajo para 'escribir'."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "¿Quién estuvo?",
+        "texto": "Las personas que aparecieron cuando no había nada para festejar.",
+        "destacado": "no había nada para festejar",
+        "visual": "Mismo sistema, pregunta alineada a la derecha."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "¿Qué dejé de hacer?",
+        "texto": "A veces el mayor avance es lo que soltaste.",
+        "destacado": "lo que soltaste",
+        "visual": "Mismo sistema; la pregunta con una palabra tachada en amarillo ('hacer' → nada)."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "¿De qué me reí?",
+        "texto": "Si no te acordás, anotalo como objetivo para 2027.",
+        "destacado": "objetivo para 2027",
+        "visual": "Mismo sistema, pregunta abajo, aire arriba."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "¿Qué me llevo?",
+        "texto": "Una sola cosa. La que querés que siga con vos en enero.",
+        "destacado": "Una sola cosa.",
+        "visual": "Negro, única diapositiva oscura. Pregunta en blanco, renglón amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Guardalo para el 31",
+        "texto": "Y respondelas en papel. La lapicera piensa distinto que el pulgar. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "en papel",
+        "visual": "Blanco, firma centrada, cinco renglones vacíos en miniatura."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-06",
+    "eje": "Un lugar propio",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Por qué escribo desde dos lugares",
+    "caption": "@fabbenok y @huelga.afectiva. Dos cuentas, una misma persona.\n\nTe cuento por qué no elegí una sola.",
+    "hashtags": [
+      "#escritura",
+      "#creatividad",
+      "#marcapersonal",
+      "#poesia",
+      "#fabbenok",
+      "#huelgaafectiva"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Por qué escribo desde dos lugares",
+        "texto": "@fabbenok y @huelga.afectiva, explicados por mí.",
+        "destacado": "dos lugares",
+        "visual": "Retrato real de Fabricio (foto a producir) escribiendo en un cuaderno, luz de ventana. Titular arriba en blanco."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "En uno pienso en voz alta",
+        "texto": "Ideas, fe, creatividad, sociedad, humor. Lo que me pregunto cuando miro el mundo.",
+        "destacado": "en voz alta",
+        "visual": "Diapositiva en paleta FABBenok: azul, foto de Fabricio hablando a cámara en plano medio."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "En el otro siento en voz baja",
+        "texto": "Poemas, cartas, lo que no se dice en una reunión. Ahí firmo Benjamín Ortega.",
+        "destacado": "en voz baja",
+        "visual": "Mostrar una pieza real de Huelga Afectiva (página blanca con poema) apoyada sobre una mesa, foto cenital. No rediseñar la pieza de Huelga: se muestra tal cual."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Durante años quise elegir uno",
+        "texto": "Pensaba que tenía que ser una sola cosa. Hasta que entendí que no hacía falta.",
+        "destacado": "no hacía falta",
+        "visual": "Foto real de Fabricio de perfil, contraluz, mucho espacio negativo para el texto."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Así que armé los dos",
+        "texto": "Con sus reglas, sus colores y su voz. Dos casas con la misma puerta.",
+        "destacado": "la misma puerta",
+        "visual": "Composición dividida: mitad izquierda pieza FABBenok (azul y amarillo), mitad derecha pieza Huelga (negro y amarillo). Línea divisoria limpia."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Tu lugar propio no tiene que ser uno solo",
+        "texto": "Tiene que ser tuyo.",
+        "destacado": "Tiene que ser tuyo.",
+        "visual": "Negro, texto blanco grande, sin foto."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "¿Ya conocés @huelga.afectiva?",
+        "texto": "Pasá, la puerta está abierta. Y si ya la conocés, contame qué poema te quedó. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "la puerta está abierta",
+        "visual": "Cierre con retrato de Fabricio mirando a cámara, firma y los dos usuarios."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-01",
+    "eje": "Un lugar propio",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Señales de que te toca construir algo propio",
+    "caption": "No hace falta renunciar mañana. Hace falta empezar algo tuyo, aunque sea chico.\n\nCompartilo con quien está esperando permiso.",
+    "hashtags": [
+      "#emprendimiento",
+      "#proposito",
+      "#creatividad",
+      "#proyectopropio",
+      "#fabbenok",
+      "#mentalidad"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Señales de que te toca construir algo propio",
+        "texto": "Leelas con calma. Alguna te va a sonar.",
+        "destacado": "algo propio",
+        "visual": "Negro, titular blanco en cuatro líneas, 'algo propio' en amarillo con pincelada."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Te piden que te achiques para caber",
+        "texto": "Y cada vez queda menos de vos en lo que hacés.",
+        "destacado": "menos de vos",
+        "visual": "Amarillo, texto negro, una caja dibujada demasiado chica para la tipografía, que la desborda."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Tus ideas siempre son 'para más adelante'",
+        "texto": "En reuniones, en proyectos ajenos, en el plan de otro.",
+        "destacado": "'para más adelante'",
+        "visual": "Negro, titular blanco, texto gris claro."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Envidiás más el proceso que el resultado",
+        "texto": "No querés lo que tienen. Querés lo que hacen todos los días.",
+        "destacado": "lo que hacen todos los días",
+        "visual": "Blanco, tipografía negra, flecha amarilla pintada."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Ya probaste esperar",
+        "texto": "Y la puerta sigue igual de cerrada.",
+        "destacado": "igual de cerrada",
+        "visual": "Azul, frase corta gigante, mucho aire."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "No hace falta renunciar mañana",
+        "texto": "Hace falta empezar algo tuyo, aunque sea chico, aunque sea los domingos.",
+        "destacado": "aunque sea los domingos",
+        "visual": "Negro total, titular enorme, texto en amarillo."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Compartilo con quien está esperando permiso",
+        "texto": "No lo necesita. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "No lo necesita.",
+        "visual": "Cierre amarillo, firma negra, logo."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-20_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-20",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-02",
+    "eje": "Un lugar propio",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Toda obra empezó en una mesa prestada",
+    "caption": "No hace falta un estudio para tener un lugar propio. Hace falta un rincón al que vuelvas.\n\nMostrame el tuyo: subilo a historias y etiquetá a @fabbenok.",
+    "hashtags": [
+      "#lugarpropio",
+      "#creatividad",
+      "#procesocreativo",
+      "#escritura",
+      "#fabbenok",
+      "#historias"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Toda obra empezó en una mesa prestada",
+        "texto": "Una historia corta sobre lugares propios.",
+        "destacado": "una mesa prestada",
+        "visual": "Foto cinematográfica: mesa de cocina de noche, una sola lámpara cálida, notebook y cuaderno. Titular abajo."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Una cocina a las once de la noche",
+        "texto": "La mesa todavía tiene migas. Encima, una notebook y un cuaderno abierto.",
+        "destacado": "todavía tiene migas",
+        "visual": "Primer plano: migas y una lapicera sobre el cuaderno, profundidad de campo corta."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Nadie lo llama estudio",
+        "texto": "Pero ahí se escribe, se edita, se piensa. Todas las noches, un rato.",
+        "destacado": "Todas las noches, un rato.",
+        "visual": "Plano general de la cocina en penumbra, persona de espaldas (sin rostro identificable) trabajando."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Pasan los meses",
+        "texto": "La mesa sigue siendo la misma. Lo que cambió es lo que sale de ella.",
+        "destacado": "lo que sale de ella",
+        "visual": "Misma toma que la portada, pero con hojas impresas, post-its y bocetos sobre la mesa."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Un lugar propio",
+        "texto": "No es el que tiene tu nombre en la puerta. Es donde volvés a hacer lo tuyo aunque nadie mire.",
+        "destacado": "aunque nadie mire",
+        "visual": "Plano detalle: la lámpara apagándose, último reflejo sobre el cuaderno cerrado."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "¿Cuál es tu mesa?",
+        "texto": "Ese rincón donde las cosas empiezan.",
+        "destacado": "las cosas empiezan",
+        "visual": "Negro con un rectángulo de luz cálida en el centro, como ventana encendida."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Mostrame tu rincón",
+        "texto": "Subilo a historias y etiquetá a @fabbenok. Comparto los mejores. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Mostrame tu rincón",
+        "visual": "Cierre: fotograma de la mesa en franja, firma blanca sobre negro."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_CARRUSEL_01",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 1,
+    "plano": "FB-01",
+    "eje": "Volver a empezar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Volver a empezar no es empezar de cero",
+    "caption": "Arrancar de nuevo da miedo porque parece que volvés al principio. No es así.\n\nPara quien está empezando otra vez: mandáselo.",
+    "hashtags": [
+      "#volveraempezar",
+      "#resiliencia",
+      "#emprendedores",
+      "#mentalidad",
+      "#fabbenok",
+      "#nuevoscomienzos"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "Volver a empezar no es empezar de cero",
+        "texto": "Lo que te llevás aunque tengas que arrancar de nuevo.",
+        "destacado": "no es empezar de cero",
+        "visual": "Negro, '0' gigante en contorno tachado con pincelada amarilla, titular encima."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Te llevás el oficio",
+        "texto": "Lo que aprendiste haciendo no se borra porque un proyecto cerró.",
+        "destacado": "no se borra",
+        "visual": "Amarillo, texto negro, número '01'."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Te llevás a la gente",
+        "texto": "Los que estuvieron en la primera vuelta conocen tu trabajo mejor que nadie.",
+        "destacado": "mejor que nadie",
+        "visual": "Negro, '02' en contorno blanco."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Te llevás los errores",
+        "texto": "Ya sabés dónde está el pozo. Esta vez lo esquivás.",
+        "destacado": "lo esquivás",
+        "visual": "Blanco, '03', ilustración mínima de un pozo con señal amarilla."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Te llevás la prueba",
+        "texto": "Ya lo hiciste una vez. Sabés que podés construir algo desde la nada.",
+        "destacado": "desde la nada",
+        "visual": "Azul, '04', titular blanco."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Empezás desde la experiencia",
+        "texto": "Que es un lugar mucho más alto que el cero.",
+        "destacado": "mucho más alto",
+        "visual": "Negro total, una escalera de cuatro escalones en amarillo, el texto arriba del último."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Para quien está arrancando de nuevo",
+        "texto": "Mandáselo. Puede que hoy lo necesite. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "Puede que hoy lo necesite.",
+        "visual": "Cierre amarillo con firma negra."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_CARRUSEL_02",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 2,
+    "plano": "FB-02",
+    "eje": "Volver a empezar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día más largo del año",
+    "caption": "Hoy, en el sur, es el día con más horas de sol de todo el año.\n\nUsá una de esas horas extra para empezar algo. Después contame qué fue.",
+    "hashtags": [
+      "#solsticio",
+      "#diciembre",
+      "#reflexion",
+      "#nuevoscomienzos",
+      "#fabbenok",
+      "#luz"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "21 de diciembre. El día más largo del año",
+        "texto": "En el sur, hoy el sol tarda más en irse.",
+        "destacado": "El día más largo",
+        "visual": "Foto cinematográfica: atardecer muy tardío sobre una ciudad o un campo abierto, sol bajo y dorado-amarillo. Titular en blanco arriba."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Más luz que nunca",
+        "texto": "Hoy hay más horas de sol que cualquier otro día del año. Desde mañana, empiezan a bajar de a poco.",
+        "destacado": "de a poco",
+        "visual": "Foto: sombras larguísimas de una persona caminando sobre el pasto (sin rostro)."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Y aun así, se hace de noche",
+        "texto": "Ni el día más largo dura para siempre. Tampoco las épocas más oscuras.",
+        "destacado": "Tampoco las épocas más oscuras.",
+        "visual": "Foto: misma locación en hora azul, primeras luces de la ciudad encendiéndose."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "Hay años que se sienten así",
+        "texto": "Mucha luz, mucho movimiento, y un final que llega igual.",
+        "destacado": "un final que llega igual",
+        "visual": "Foto: ventanilla de colectivo con reflejos del atardecer, movimiento."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Lo importante no es cuánto dura",
+        "texto": "Es qué hiciste con la luz mientras la tenías.",
+        "destacado": "con la luz mientras la tenías",
+        "visual": "Foto: manos escribiendo a la luz del sol que entra por una ventana, rayo marcado."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Hoy tenés unas horas extra",
+        "texto": "Usá una para empezar algo.",
+        "destacado": "empezar algo",
+        "visual": "Negro con un borde superior de luz cálida, como el último rayo. Titular blanco."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Guardalo para el próximo 21 de diciembre",
+        "texto": "Y fijate qué empezaste hoy. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "qué empezaste hoy",
+        "visual": "Cierre: fotograma del atardecer en franja inferior, firma sobre negro."
+      }
+    ]
+  },
+  {
+    "id": "FABBENOK_2026-12-21_CARRUSEL_03",
+    "marca": "FABBenok",
+    "fecha": "2026-12-21",
+    "hora": "14:00",
+    "formato": "carrusel",
+    "numero": 3,
+    "plano": "FB-03",
+    "eje": "Volver a empezar",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La goma está en el lápiz",
+    "caption": "Alguien decidió poner la goma en el mismo lápiz. Escribir y corregir con la misma mano.\n\nUna metáfora para los que están volviendo a empezar.",
+    "hashtags": [
+      "#metafora",
+      "#volveraempezar",
+      "#error",
+      "#creatividad",
+      "#fabbenok",
+      "#ilustracion"
+    ],
+    "slides": [
+      {
+        "n": 1,
+        "rol": "portada",
+        "titular": "La goma está en el lápiz",
+        "texto": "No es casualidad.",
+        "destacado": "No es casualidad.",
+        "visual": "Ilustración a color sobre azul: un lápiz amarillo enorme en diagonal con la goma rosada arriba, trazo conceptual."
+      },
+      {
+        "n": 2,
+        "rol": "desarrollo",
+        "titular": "Alguien decidió ponerlos juntos",
+        "texto": "Escribir y corregir en la misma mano. Como si equivocarse fuera parte del trabajo.",
+        "destacado": "parte del trabajo",
+        "visual": "Detalle dibujado: una mano sosteniendo el lápiz, con la goma y la punta visibles a la vez."
+      },
+      {
+        "n": 3,
+        "rol": "desarrollo",
+        "titular": "Mirá cuál se gasta primero",
+        "texto": "Casi siempre, la goma. Se aprende más borrando que acertando de una.",
+        "destacado": "Casi siempre, la goma.",
+        "visual": "Dos lápices dibujados lado a lado: uno con punta larga y la goma gastada hasta el metal."
+      },
+      {
+        "n": 4,
+        "rol": "continuidad",
+        "titular": "La hoja queda marcada",
+        "texto": "Volver a empezar no te devuelve la hoja en blanco. Te deja rastros de lo que intentaste.",
+        "destacado": "rastros de lo que intentaste",
+        "visual": "Fondo de hoja con marcas de borrado grisáceas, palabras fantasma apenas legibles."
+      },
+      {
+        "n": 5,
+        "rol": "reflexion",
+        "titular": "Y está bien",
+        "texto": "Esos rastros prueban que no te quedaste mirando la hoja.",
+        "destacado": "no te quedaste mirando la hoja",
+        "visual": "Sobre las marcas, un trazo nuevo y firme en negro que atraviesa la diapositiva."
+      },
+      {
+        "n": 6,
+        "rol": "cierre",
+        "titular": "Borrá lo necesario",
+        "texto": "No la hoja entera.",
+        "destacado": "No la hoja entera.",
+        "visual": "Fondo blanco limpio, una sola mancha de goma en la esquina y el texto grande."
+      },
+      {
+        "n": 7,
+        "rol": "firma",
+        "titular": "Compartilo con alguien que está corrigiendo",
+        "texto": "Y guardalo para tu próximo borrador. Fabricio Benjamín Ortega · @fabbenok",
+        "destacado": "tu próximo borrador",
+        "visual": "Cierre azul con el lápiz en miniatura como sello de firma."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "eje": "Amar sin pertenecer",
+    "estado": "aprobado",
+    "fuente": "Frase aprobada del plan editorial (ejemplo de ejecución, reel lun 15). Guion visual y storyboard: borrador.",
+    "titulo": "Conversaciones que no cambian nada",
+    "concepto": "Una conversación en un banco de plaza, vista desde lejos y sin audio. No sabemos qué se dicen: sabemos que uno de los dos entiende algo. La frase aprobada cae al final como una conclusión, no como un golpe.",
+    "duracion_s": 22,
+    "voz_en_off": "Hay conversaciones que no cambian nada, pero te muestran todo lo que necesitabas entender.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "plano": "Plano general de una plaza de barrio al atardecer: dos personas en un banco, de espaldas, a distancia prudente entre ellas.",
+        "camara": "Fija, trípode, teleobjetivo largo que comprime el fondo.",
+        "luz": "Contraluz de sol bajo, siluetas con borde de luz.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–8 s",
+        "plano": "Detalle: dos manos apoyadas en el banco, separadas por un palmo de madera.",
+        "camara": "Leve slider lateral que no llega a juntarlas.",
+        "luz": "Luz rasante de tarde.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–13 s",
+        "plano": "Perfil desenfocado de una de las personas que mira hacia adelante; el otro se levanta y sale de cuadro.",
+        "camara": "Mano, respiración natural, foco que se queda en el banco vacío.",
+        "luz": "Última luz, se pierde el borde.",
+        "texto_pantalla": "Hay conversaciones que no cambian nada,",
+        "vo": "Hay conversaciones que no cambian nada,"
+      },
+      {
+        "tiempo": "13–18 s",
+        "plano": "El que se quedó, de espaldas, mirando la plaza. Una hoja cae.",
+        "camara": "Fija.",
+        "luz": "Hora azul convertida a blanco y negro: cielo claro, figura oscura.",
+        "texto_pantalla": "pero te muestran todo",
+        "vo": "pero te muestran todo"
+      },
+      {
+        "tiempo": "18–22 s",
+        "plano": "Cartela: fondo negro, la frase completa en blanco; «todo lo que necesitabas entender» subrayado con un trazo amarillo que se pinta en vivo.",
+        "camara": "Animación de pincel en 1 s.",
+        "luz": "—",
+        "texto_pantalla": "Hay conversaciones que no cambian nada, pero te muestran todo lo que necesitabas entender.\nBenjamín Ortega",
+        "vo": "lo que necesitabas entender."
+      }
+    ],
+    "direccion_fotografia": "Distancia, no intimidad: teleobjetivo, nada de primeros planos de rostro. La gente es silueta; el protagonista es el espacio vacío entre los dos. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Lento. Cortes por corte seco, sin transiciones. Dejar 1 s de aire antes de la cartela.",
+    "musica": "Piano solo, pocas notas, mucha reverberación de sala; sin percusión.",
+    "portada": {
+      "texto": "Hay conversaciones que no cambian nada",
+      "visual": "Fotograma del banco con dos siluetas a contraluz; título en sans condensada blanca, un trazo amarillo bajo «nada». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Hay conversaciones que no te devuelven a nadie.\nPero te devuelven la claridad.\n\nA veces entender también es una forma de quedarse en paz.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#amarsinpertenecer",
+      "#cerrarciclos",
+      "#reels",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Amar sin pertenecer",
+    "estado": "borrador",
+    "fuente": "Voz en off: fragmento literal del poema aprobado 01 «Amar sin pertenecer». Guion: borrador.",
+    "titulo": "Carta que no voy a mandar",
+    "concepto": "Una carta manuscrita sobre una mesa de cocina. La voz en off lee el poema aprobado «Amar sin pertenecer» mientras una mano la escribe, la dobla y la guarda en un libro en lugar de un sobre.",
+    "duracion_s": 33,
+    "voz_en_off": "No todo lo que amamos tiene que quedarse. Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino. Y está bien. Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "plano": "Cenital de una hoja en blanco, una lapicera y una taza.",
+        "camara": "Cenital fija.",
+        "luz": "Luz de ventana lateral, suave.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "4–10 s",
+        "plano": "Detalle de la mano escribiendo la primera línea del poema.",
+        "camara": "Macro, foco que sigue la tinta.",
+        "luz": "Ventana lateral.",
+        "texto_pantalla": "No todo lo que amamos tiene que quedarse.",
+        "vo": "No todo lo que amamos tiene que quedarse."
+      },
+      {
+        "tiempo": "10–17 s",
+        "plano": "La ventana: cortina que se mueve, calle de barrio afuera.",
+        "camara": "Mano, lenta.",
+        "luz": "Exterior sobreexpuesto, interior oscuro.",
+        "texto_pantalla": "",
+        "vo": "Hay personas que llegan para enseñarnos una forma nueva de mirar el mundo, aunque después sigan su camino."
+      },
+      {
+        "tiempo": "17–21 s",
+        "plano": "Primer plano de la hoja: la mano deja la lapicera.",
+        "camara": "Fija.",
+        "luz": "Ventana lateral.",
+        "texto_pantalla": "Y está bien.",
+        "vo": "Y está bien."
+      },
+      {
+        "tiempo": "21–28 s",
+        "plano": "La mano dobla la carta y la guarda entre las páginas de un libro; cierra el libro.",
+        "camara": "Plano medio cerrado, ligero push in.",
+        "luz": "Ventana lateral.",
+        "texto_pantalla": "",
+        "vo": "Porque sentir no es firmar un contrato, ni entregar el corazón para cobrarlo de regreso."
+      },
+      {
+        "tiempo": "28–33 s",
+        "plano": "Cartela negra: «Amar sin pertenecer» en sans condensada blanca; un punto amarillo pintado al final.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Amar sin pertenecer\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Doméstica y cercana. Solo manos y objetos. Papel blanco que brilla en el gris, tinta negra. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Montaje al ritmo de la lectura: cada corte entra en el silencio entre versos.",
+    "musica": "Cello y piano, tempo lento, tono menor sin dramatismo.",
+    "portada": {
+      "texto": "Carta que no voy a mandar",
+      "visual": "Cenital de la hoja manuscrita; el título encima en blanco sobre una franja negra; una línea amarilla tachando «mandar». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Fragmento de «Amar sin pertenecer».\n\nHay cartas que no se escriben para que alguien las lea.\nSe escriben para poder soltar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#cartas",
+      "#amarsinpertenecer",
+      "#vozenoff",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-15_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-15",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "Amar sin pertenecer",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La puerta abierta",
+    "concepto": "Metáfora dibujada: una línea de tinta dibuja una casa con la puerta abierta. Alguien entra, se queda un rato, sale. La casa no se derrumba: queda la puerta abierta y una luz amarilla adentro.",
+    "duracion_s": 18,
+    "voz_en_off": "Que alguien se vaya no significa que haya sido un error dejarlo entrar. La casa sigue en pie. Y la puerta, si quiero, sigue abierta.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Papel blanco: una línea negra dibuja una casa mínima.",
+        "camara": "Animación 2D de trazo, cámara fija.",
+        "luz": "Papel con textura sutil.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "plano": "Una figura de palitos entra por la puerta; adentro se enciende una ventana amarilla.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "Que alguien se vaya no significa"
+      },
+      {
+        "tiempo": "7–11 s",
+        "plano": "La figura sale y se aleja por una línea de horizonte.",
+        "camara": "Leve paneo animado siguiéndola.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "que haya sido un error dejarlo entrar."
+      },
+      {
+        "tiempo": "11–15 s",
+        "plano": "La casa sola; la ventana sigue amarilla.",
+        "camara": "Zoom in muy lento.",
+        "luz": "—",
+        "texto_pantalla": "La casa sigue en pie.",
+        "vo": "La casa sigue en pie."
+      },
+      {
+        "tiempo": "15–18 s",
+        "plano": "La puerta queda abierta; firma.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Y la puerta, si quiero, sigue abierta.\nBenjamín Ortega",
+        "vo": "Y la puerta, si quiero, sigue abierta."
+      }
+    ],
+    "direccion_fotografia": "Ilustración minimalista en tinta negra sobre papel blanco con grano; el amarillo solo en la ventana encendida, con textura de pincel. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Animación pausada, un gesto por plano, sin rebotes ni efectos.",
+    "musica": "Glockenspiel y pad ambiental suave, casi una canción de cuna.",
+    "portada": {
+      "texto": "La puerta abierta",
+      "visual": "Ilustración de la casa de línea con la ventana amarilla; título en serif negra arriba. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "No todos los que se van se llevan algo.\nAlgunos dejan la luz prendida.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#poesiavisual",
+      "#amarsinpertenecer",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Borradores",
+    "concepto": "La pantalla de un teléfono: un mensaje que se escribe y se borra tres veces. Nunca vemos el nombre del destinatario. La voz dice lo que el mensaje no se animó a decir.",
+    "duracion_s": 24,
+    "voz_en_off": "Escribí «te extraño» y lo borré. Escribí «¿cómo estás?» y lo borré. Escribí «gracias» y tampoco. Al final no mandé nada. Pero esta vez no fue miedo: fue entender que hay cosas que ya dijimos con todo lo demás.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Detalle de un pulgar escribiendo en el teclado; en la pantalla se lee «te extraño».",
+        "camara": "Macro, mano.",
+        "luz": "Solo la luz de la pantalla en una habitación oscura.",
+        "texto_pantalla": "",
+        "vo": "Escribí «te extraño» y lo borré."
+      },
+      {
+        "tiempo": "5–9 s",
+        "plano": "El texto se borra letra por letra; se escribe «¿cómo estás?».",
+        "camara": "Igual.",
+        "luz": "Igual.",
+        "texto_pantalla": "",
+        "vo": "Escribí «¿cómo estás?» y lo borré."
+      },
+      {
+        "tiempo": "9–13 s",
+        "plano": "Se escribe «gracias». El pulgar se queda quieto encima de enviar.",
+        "camara": "Igual, foco en el botón.",
+        "luz": "Igual.",
+        "texto_pantalla": "",
+        "vo": "Escribí «gracias» y tampoco."
+      },
+      {
+        "tiempo": "13–17 s",
+        "plano": "El teléfono se apaga y queda boca abajo sobre una sábana.",
+        "camara": "Cenital fija.",
+        "luz": "La pantalla deja de iluminar; queda la luz de la calle por la ventana.",
+        "texto_pantalla": "",
+        "vo": "Al final no mandé nada."
+      },
+      {
+        "tiempo": "17–24 s",
+        "plano": "Cartela negra con la frase final; «con todo lo demás» intervenido en amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Hay cosas que ya dijimos con todo lo demás.\nBenjamín Ortega",
+        "vo": "Pero esta vez no fue miedo: fue entender que hay cosas que ya dijimos con todo lo demás."
+      }
+    ],
+    "direccion_fotografia": "Penumbra nocturna; la pantalla es la única fuente fuerte. La interfaz del teléfono debe ser genérica (sin marca ni app reconocible), en modo oscuro. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Tiempo real en el tipeo, cortes secos en cada borrado; respiro largo antes de la cartela.",
+    "musica": "Electrónica ambiental mínima, un pulso grave y lejano.",
+    "portada": {
+      "texto": "Borradores",
+      "visual": "Primer plano de la pantalla con «te extraño» a medio borrar; título en sans condensada blanca; cursor amarillo. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "¿Cuántas cosas dijiste sin mandarlas?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#loquenodijimos",
+      "#poesia",
+      "#vozenoff",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Andén",
+    "concepto": "Un andén de tren de noche. Alguien espera de espaldas; el tren llega, abre las puertas, la persona no sube. La voz habla de las palabras que también se quedan en el andén.",
+    "duracion_s": 27,
+    "voz_en_off": "Hay palabras que esperan como en un andén. Ven pasar el tren, y otro, y otro. Y un día entendés que no se quedaron por cobardía: se quedaron porque ya no tenían a dónde ir.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Plano general de un andén del conurbano de noche, una figura de espaldas cerca de la línea amarilla.",
+        "camara": "Fija, gran angular a la altura de los ojos.",
+        "luz": "Luces de andén, tubos fluorescentes.",
+        "texto_pantalla": "",
+        "vo": "Hay palabras que esperan como en un andén."
+      },
+      {
+        "tiempo": "5–10 s",
+        "plano": "Faros del tren entrando; la figura no se mueve.",
+        "camara": "Fija; el tren cruza el cuadro.",
+        "luz": "El faro barre la escena.",
+        "texto_pantalla": "",
+        "vo": "Ven pasar el tren, y otro, y otro."
+      },
+      {
+        "tiempo": "10–15 s",
+        "plano": "Las puertas se abren delante de la figura; nadie sube.",
+        "camara": "Plano medio de espaldas, mano.",
+        "luz": "Luz interior del vagón saliendo hacia el andén.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–21 s",
+        "plano": "El tren se va; el andén queda vacío salvo la figura.",
+        "camara": "Paneo lento acompañando la salida.",
+        "luz": "Vuelven los fluorescentes.",
+        "texto_pantalla": "",
+        "vo": "Y un día entendés que no se quedaron por cobardía:"
+      },
+      {
+        "tiempo": "21–27 s",
+        "plano": "Detalle de la línea amarilla de seguridad del andén, el único color de la pieza.",
+        "camara": "Fija, baja.",
+        "luz": "Fluorescente.",
+        "texto_pantalla": "Se quedaron porque ya no tenían a dónde ir.\nBenjamín Ortega",
+        "vo": "se quedaron porque ya no tenían a dónde ir."
+      }
+    ],
+    "direccion_fotografia": "Nocturna, documental. El amarillo real de la línea de seguridad se deja en color y todo lo demás en blanco y negro. Grabar con permiso de la estación o en andén de baja circulación. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Ritmo marcado por el tren: tensión en la llegada, respiración larga en la salida.",
+    "musica": "Sonido ambiente del tren como base; debajo, guitarra eléctrica limpia con delay, muy lejana.",
+    "portada": {
+      "texto": "Andén",
+      "visual": "Figura de espaldas en el andén con la línea amarilla en color; «Andén» en sans condensada blanca centrada. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Lo que no dijimos también viajó.\nSolo que nunca subió al tren.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#loquenodijimos",
+      "#poesia",
+      "#cinematografia",
+      "#reels"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-16_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-16",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Lo que no dijimos",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "La página que quedó en blanco",
+    "concepto": "Página blanca vertical en movimiento: el poema se escribe solo, verso por verso, en serif negra; una palabra queda tachada en amarillo y no se reemplaza.",
+    "duracion_s": 20,
+    "voz_en_off": "Nos quedó una frase sin decir. No era una declaración, ni una disculpa. Era algo más simple: que fuiste importante. Hoy la escribo acá, donde no tiene que llegar a ningún lado.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Página blanca con textura de papel; arriba aparece «Lo que no dijimos» en sans condensada.",
+        "camara": "Fija.",
+        "luz": "Luz pareja, papel.",
+        "texto_pantalla": "Lo que no dijimos",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–8 s",
+        "plano": "Aparecen los dos primeros versos en serif.",
+        "camara": "Muy leve push in.",
+        "luz": "—",
+        "texto_pantalla": "Nos quedó una frase sin decir.\nNo era una declaración, ni una disculpa.",
+        "vo": "Nos quedó una frase sin decir. No era una declaración, ni una disculpa."
+      },
+      {
+        "tiempo": "8–13 s",
+        "plano": "Aparece «Era algo más simple: que fuiste importante.» y un trazo amarillo pintado a mano subraya «importante».",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Era algo más simple:\nque fuiste importante.",
+        "vo": "Era algo más simple: que fuiste importante."
+      },
+      {
+        "tiempo": "13–18 s",
+        "plano": "Últimos versos.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Hoy la escribo acá,\ndonde no tiene que llegar a ningún lado.",
+        "vo": "Hoy la escribo acá, donde no tiene que llegar a ningún lado."
+      },
+      {
+        "tiempo": "18–20 s",
+        "plano": "Firma al pie de la página.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Benjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Diseño editorial animado: página blanca vertical, serif para el poema, márgenes amplios, una sola intervención amarilla de pincel. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Cada verso entra con fundido de 0,4 s sincronizado con la voz.",
+    "musica": "Piano y respiración de cuerdas, muy bajo; la voz manda.",
+    "portada": {
+      "texto": "La página que quedó en blanco",
+      "visual": "Página blanca con el título en sans condensada negra y un trazo amarillo debajo. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "A veces la frase pendiente no necesita destinatario.\nNecesita lugar.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#poesia",
+      "#loquenodijimos",
+      "#paginablanca",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "eje": "El momento equivocado",
+    "estado": "borrador",
+    "fuente": "Voz en off: fragmento literal del poema aprobado 02 «El momento equivocado». Guion: borrador.",
+    "titulo": "Dos relojes",
+    "concepto": "Dos personas en la misma ciudad a horas distintas: una sale a la calle cuando la otra ya volvió. Montaje paralelo de dos departamentos, dos ventanas, la misma esquina. Sobre el final, la voz lee un fragmento del poema aprobado «El momento equivocado».",
+    "duracion_s": 30,
+    "voz_en_off": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia. Quizás en otro tiempo hubiéramos escrito algo distinto. Pero no quiero inventar futuros para justificar lo que sentimos.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Un reloj de pared marca las 19:10; una mano apaga una lámpara.",
+        "camara": "Detalle fijo.",
+        "luz": "Lámpara cálida que se apaga.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–10 s",
+        "plano": "Persona A sale por una puerta de edificio, de espaldas, a la vereda.",
+        "camara": "Mano, sigue a distancia.",
+        "luz": "Atardecer.",
+        "texto_pantalla": "",
+        "vo": "Nos encontramos cuando cada uno estaba intentando sobrevivir a su propia historia."
+      },
+      {
+        "tiempo": "10–15 s",
+        "plano": "En otro departamento, persona B entra y cuelga una campera; otro reloj marca 21:40.",
+        "camara": "Fija.",
+        "luz": "Noche, luz de pasillo.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–21 s",
+        "plano": "La misma esquina en dos tiempos: de día pasa A, de noche pasa B (encadenado).",
+        "camara": "Fija, mismo encuadre exacto en trípode.",
+        "luz": "Luz de día / farol de calle.",
+        "texto_pantalla": "",
+        "vo": "Quizás en otro tiempo hubiéramos escrito algo distinto."
+      },
+      {
+        "tiempo": "21–26 s",
+        "plano": "Las dos ventanas, una al lado de la otra en pantalla partida; una se apaga cuando la otra se enciende.",
+        "camara": "Fijas.",
+        "luz": "Interiores.",
+        "texto_pantalla": "",
+        "vo": "Pero no quiero inventar futuros para justificar lo que sentimos."
+      },
+      {
+        "tiempo": "26–30 s",
+        "plano": "Cartela negra; «El momento equivocado» con un círculo amarillo de pincel alrededor de «momento».",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "El momento equivocado\nBenjamín Ortega",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Encuadres simétricos y repetidos para que el espectador compare. Trípode marcado en la esquina para el encadenado. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Montaje paralelo con cortes alternados regulares, como un péndulo.",
+    "musica": "Cuerdas en ostinato suave, tic de reloj integrado al ritmo.",
+    "portada": {
+      "texto": "El momento equivocado",
+      "visual": "Pantalla partida de dos ventanas, una encendida y otra apagada; título en sans condensada blanca, círculo amarillo en «momento». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Fragmento de «El momento equivocado».\n\nNo siempre falta amor. A veces falta tiempo compartido.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#elmomentoequivocado",
+      "#poesia",
+      "#cinematografia",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-05",
+    "eje": "El momento equivocado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Dos trenes",
+    "concepto": "Metáfora ilustrada: dos líneas de tren paralelas dibujadas en tinta. Dos trenes se cruzan a la misma altura un segundo, se ven por la ventanilla y siguen. Las vías nunca se tocan, y no hace falta que se toquen para que el cruce haya existido.",
+    "duracion_s": 16,
+    "voz_en_off": "Nos cruzamos un segundo, en vías paralelas. No hizo falta chocar para que fuera verdad.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Papel blanco; dos líneas horizontales se dibujan de lado a lado.",
+        "camara": "Fija.",
+        "luz": "Papel.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–7 s",
+        "plano": "Un tren entra por la izquierda en la línea de arriba, otro por la derecha en la de abajo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "Nos cruzamos un segundo,"
+      },
+      {
+        "tiempo": "7–10 s",
+        "plano": "Los trenes quedan alineados; dos ventanillas se iluminan en amarillo al mismo tiempo.",
+        "camara": "Zoom in al cruce.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "en vías paralelas."
+      },
+      {
+        "tiempo": "10–14 s",
+        "plano": "Los trenes siguen y salen de cuadro; quedan las dos líneas.",
+        "camara": "Zoom out.",
+        "luz": "—",
+        "texto_pantalla": "No hizo falta chocar para que fuera verdad.",
+        "vo": "No hizo falta chocar para que fuera verdad."
+      },
+      {
+        "tiempo": "14–16 s",
+        "plano": "Firma.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Benjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Ilustración minimalista de tinta; amarillo de pincel solo en las dos ventanillas. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Animación sobria, movimiento lineal constante, pausa de 1 s en el cruce.",
+    "musica": "Piano rítmico tipo traqueteo, minimalista.",
+    "portada": {
+      "texto": "Dos trenes",
+      "visual": "Las dos vías con las ventanillas amarillas enfrentadas; título en serif negra. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Lo que fue, fue. Aunque haya durado un cruce.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#elmomentoequivocado",
+      "#poesiavisual",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-17_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-17",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-06",
+    "eje": "El momento equivocado",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Carta para otro tiempo",
+    "concepto": "Una carta fechada «para cuando sea el momento», escrita a mano. La voz la lee como quien no espera respuesta. Se guarda en una caja con otras cosas: una entrada de cine, una llave, una foto boca abajo.",
+    "duracion_s": 32,
+    "voz_en_off": "Te escribo para otro tiempo. No para pedirte que vuelvas, sino para dejar constancia de que acá estuviste. Si algún día nos cruzamos con la vida más tranquila, ojalá nos reconozcamos sin deudas. Y si no, que esta carta sea suficiente: lo que sentimos no necesitaba un final feliz para ser cierto.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Detalle de la fecha escrita a mano: «Para cuando sea el momento».",
+        "camara": "Macro fija.",
+        "luz": "Ventana lateral de tarde.",
+        "texto_pantalla": "Para cuando sea el momento",
+        "vo": ""
+      },
+      {
+        "tiempo": "5–12 s",
+        "plano": "Mano que escribe; el papel se llena de líneas.",
+        "camara": "Mano, foco al trazo.",
+        "luz": "Ventana lateral.",
+        "texto_pantalla": "",
+        "vo": "Te escribo para otro tiempo. No para pedirte que vuelvas, sino para dejar constancia de que acá estuviste."
+      },
+      {
+        "tiempo": "12–19 s",
+        "plano": "Una caja de cartón abierta: entrada de cine, llave, foto boca abajo.",
+        "camara": "Cenital, leve rotación.",
+        "luz": "Luz suave.",
+        "texto_pantalla": "",
+        "vo": "Si algún día nos cruzamos con la vida más tranquila, ojalá nos reconozcamos sin deudas."
+      },
+      {
+        "tiempo": "19–26 s",
+        "plano": "La carta doblada entra en la caja.",
+        "camara": "Cenital.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "Y si no, que esta carta sea suficiente:"
+      },
+      {
+        "tiempo": "26–32 s",
+        "plano": "La tapa se cierra; cartela con la última frase en serif blanca sobre negro; «para ser cierto» con trazo amarillo.",
+        "camara": "Fija.",
+        "luz": "La luz baja al cerrar.",
+        "texto_pantalla": "Lo que sentimos no necesitaba un final feliz para ser cierto.\nBenjamín Ortega",
+        "vo": "lo que sentimos no necesitaba un final feliz para ser cierto."
+      }
+    ],
+    "direccion_fotografia": "Objetos con historia, texturas de papel y cartón. Nada de rostros. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Tranquilo, al compás de la lectura; un único fundido a negro al cerrar la caja.",
+    "musica": "Guitarra criolla arpegiada, lenta, íntima.",
+    "portada": {
+      "texto": "Carta para otro tiempo",
+      "visual": "Cenital de la caja abierta con la carta encima; título en sans condensada blanca; un trazo amarillo bajo «otro tiempo». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Hay cartas que no se mandan.\nSe guardan donde se guardan las cosas verdaderas.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#cartas",
+      "#elmomentoequivocado",
+      "#vozenoff",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "Lo que permanece",
+    "estado": "borrador",
+    "fuente": "Voz en off: poema aprobado 04 «Lo que permanece», completo y literal. Guion: borrador.",
+    "titulo": "Lo que permanece",
+    "concepto": "Lectura del poema aprobado «Lo que permanece» completo, sobre imágenes de las huellas que deja alguien: una canción, la lluvia en un vidrio, una calle. Cada verso tiene su imagen literal.",
+    "duracion_s": 30,
+    "voz_en_off": "Hay historias que terminan sin que desaparezca todo lo que dejaron. Una canción, una manera de mirar la lluvia, una calle que todavía recuerda lo que nosotros ya no hablamos. No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "plano": "Una mano apoya la púa de un tocadiscos (o un parlante viejo encendiéndose).",
+        "camara": "Detalle.",
+        "luz": "Luz de lámpara.",
+        "texto_pantalla": "",
+        "vo": "Hay historias que terminan sin que desaparezca todo lo que dejaron."
+      },
+      {
+        "tiempo": "6–11 s",
+        "plano": "Gotas sobre un vidrio con la calle desenfocada detrás.",
+        "camara": "Macro fija.",
+        "luz": "Contraluz gris de día de lluvia.",
+        "texto_pantalla": "",
+        "vo": "Una canción, una manera de mirar la lluvia,"
+      },
+      {
+        "tiempo": "11–18 s",
+        "plano": "Una calle de barrio mojada, de noche, vacía.",
+        "camara": "Travelling lento caminando.",
+        "luz": "Faroles reflejados en el asfalto.",
+        "texto_pantalla": "",
+        "vo": "una calle que todavía recuerda lo que nosotros ya no hablamos."
+      },
+      {
+        "tiempo": "18–25 s",
+        "plano": "Una persona de espaldas se detiene en la esquina y mira la calle.",
+        "camara": "Fija.",
+        "luz": "Farol.",
+        "texto_pantalla": "",
+        "vo": "No todo lo que se va se lleva consigo la posibilidad de haber sido hermoso."
+      },
+      {
+        "tiempo": "25–30 s",
+        "plano": "Cartela negra con «Lo que permanece»; «permanece» con trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Lo que permanece\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Lluvia real o con manguera de lluvia contra un vidrio. Reflejos y agua como textura principal. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Pausado, con disoluciones cortas entre la canción, la lluvia y la calle.",
+    "musica": "Piano con lluvia ambiente de fondo; un solo motivo que se repite.",
+    "portada": {
+      "texto": "Lo que permanece",
+      "visual": "Gotas en el vidrio con la calle detrás; título en sans condensada blanca, trazo amarillo bajo «permanece». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Poema «Lo que permanece».\n\n¿Qué te quedó de alguien que ya no está?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#loquepermanece",
+      "#poesia",
+      "#vozenoff",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "eje": "Lo que permanece",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Las manos que nos enseñaron",
+    "concepto": "Las personas que nos marcaron no siempre fueron parejas: una abuela, un profesor, un amigo. Detalles de manos haciendo algo que nos enseñaron: atar un cordón, cebar agua para el mate, afinar una guitarra. La voz agradece sin nombrar a nadie.",
+    "duracion_s": 26,
+    "voz_en_off": "Hay personas que no se quedaron, pero siguen en mis manos. En cómo ato los cordones, en cómo afino una guitarra, en cómo espero. No se fueron del todo: se volvieron costumbre.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Manos atando un cordón doble.",
+        "camara": "Detalle, mano.",
+        "luz": "Luz de ventana.",
+        "texto_pantalla": "",
+        "vo": "Hay personas que no se quedaron, pero siguen en mis manos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "plano": "Manos cargando agua caliente en una pava para el mate.",
+        "camara": "Detalle.",
+        "luz": "Luz de cocina de mañana.",
+        "texto_pantalla": "",
+        "vo": "En cómo ato los cordones,"
+      },
+      {
+        "tiempo": "10–15 s",
+        "plano": "Manos girando la clavija de una guitarra.",
+        "camara": "Macro.",
+        "luz": "Lámpara lateral.",
+        "texto_pantalla": "",
+        "vo": "en cómo afino una guitarra,"
+      },
+      {
+        "tiempo": "15–20 s",
+        "plano": "Manos quietas sobre las rodillas, esperando, en un banco.",
+        "camara": "Fija.",
+        "luz": "Tarde.",
+        "texto_pantalla": "",
+        "vo": "en cómo espero."
+      },
+      {
+        "tiempo": "20–26 s",
+        "plano": "Cartela negra; «se volvieron costumbre» con trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "No se fueron del todo:\nse volvieron costumbre.\nBenjamín Ortega",
+        "vo": "No se fueron del todo: se volvieron costumbre."
+      }
+    ],
+    "direccion_fotografia": "Detalles táctiles con mucha textura de piel, madera y metal. Las manos pueden ser de personas de distintas edades. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Un plano por gesto, cortes en el momento exacto en que el gesto se completa.",
+    "musica": "Guitarra acústica fingerpicking, cálida, tempo medio-lento.",
+    "portada": {
+      "texto": "Las manos que nos enseñaron",
+      "visual": "Detalle de dos manos atando un cordón; título en serif blanca sobre negro, una línea amarilla abajo. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Para las personas que no se quedaron pero se volvieron costumbre.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#loquepermanece",
+      "#gratitud",
+      "#poesia",
+      "#cinematografia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-18_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-18",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-04",
+    "eje": "Lo que permanece",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Una frase, una calle",
+    "concepto": "Fragmento: una sola frase escrita, sin más, mientras la cámara recorre una cuadra de barrio en un solo plano. Pieza corta para guardar.",
+    "duracion_s": 12,
+    "voz_en_off": "Algunas personas se van de tu vida y se quedan en tu forma de caminar el barrio.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Cuadra de barrio, veredas con árboles, de tarde.",
+        "camara": "Plano secuencia caminando, estabilizador, a la altura de los ojos.",
+        "luz": "Sol bajo entre los árboles.",
+        "texto_pantalla": "Algunas personas se van de tu vida",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "plano": "La cámara sigue la vereda, pasa una persiana baja, una bicicleta.",
+        "camara": "Continúa el plano secuencia.",
+        "luz": "Manchas de luz.",
+        "texto_pantalla": "y se quedan en tu forma",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–9 s",
+        "plano": "La cámara pasa junto a un portón con una enredadera y un buzón viejo.",
+        "camara": "Continúa el plano secuencia, más lento.",
+        "luz": "Sombra de los árboles.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–12 s",
+        "plano": "La cámara se detiene en la esquina; texto completo y firma.",
+        "camara": "Se detiene.",
+        "luz": "Contraluz.",
+        "texto_pantalla": "de caminar el barrio.\nBenjamín Ortega",
+        "vo": "Algunas personas se van de tu vida y se quedan en tu forma de caminar el barrio."
+      }
+    ],
+    "direccion_fotografia": "Un solo plano sin cortes. Texto en sans condensada blanca, centrado, con una palabra («barrio») intervenida en amarillo. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Sin cortes; el texto entra en tres partes.",
+    "musica": "Sonido ambiente de barrio (pájaros, una persiana) y una nota sostenida de sintetizador suave.",
+    "portada": {
+      "texto": "Una frase, una calle",
+      "visual": "Fotograma de la vereda con árboles; la frase completa en sans condensada blanca centrada. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Hay barrios que caminamos con alguien que ya no está.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#fragmentos",
+      "#loquepermanece",
+      "#poesia",
+      "#barrio"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "eje": "La reciprocidad",
+    "estado": "borrador",
+    "fuente": "Voz en off: fragmentos literales del poema aprobado 05 «La reciprocidad». Guion: borrador.",
+    "titulo": "Descansar donde me quieren",
+    "concepto": "Una persona llega cansada a una casa, de espaldas; deja la mochila, se saca las zapatillas, se recuesta. La voz lee el cierre del poema aprobado «La reciprocidad»: el amor como lugar de descanso, no de persecución.",
+    "duracion_s": 25,
+    "voz_en_off": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos. Quiero un amor que no necesite ser perseguido. Porque yo también quiero descansar en el lugar donde me quieren.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Una puerta que se abre desde adentro; una persona entra de espaldas.",
+        "camara": "Fija desde el pasillo.",
+        "luz": "Contraluz de la calle.",
+        "texto_pantalla": "",
+        "vo": "No quiero que me quieran por obligación, por costumbre ni por miedo a quedarse solos."
+      },
+      {
+        "tiempo": "5–10 s",
+        "plano": "La mochila cae al piso; las zapatillas, al lado.",
+        "camara": "Detalle bajo.",
+        "luz": "Luz de tarde por la ventana.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "10–16 s",
+        "plano": "La persona se acuesta en una cama con sábanas blancas, de espaldas a cámara.",
+        "camara": "Plano medio, cámara se acerca lentamente.",
+        "luz": "Ventana lateral, sábanas que brillan.",
+        "texto_pantalla": "",
+        "vo": "Quiero un amor que no necesite ser perseguido."
+      },
+      {
+        "tiempo": "16–21 s",
+        "plano": "Una mano se abre sobre la sábana y descansa.",
+        "camara": "Macro.",
+        "luz": "Ventana.",
+        "texto_pantalla": "",
+        "vo": "Porque yo también quiero descansar en el lugar donde me quieren."
+      },
+      {
+        "tiempo": "21–25 s",
+        "plano": "Cartela negra; «descansar» con trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Quiero descansar en el lugar donde me quieren.\nBenjamín Ortega",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Sábanas blancas como gran superficie de luz; todo lo demás en grises. Sin rostro. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Lento, sensación de llegada; un solo movimiento de cámara en todo el reel.",
+    "musica": "Pad ambiental y piano suave, sin percusión, que baja hasta el silencio.",
+    "portada": {
+      "texto": "Descansar donde me quieren",
+      "visual": "Sábanas blancas y una mano abierta; título en sans condensada negra sobre blanco, trazo amarillo bajo «descansar». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Fragmento de «La reciprocidad».\n\nQue el amor sea casa, no carrera.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#reciprocidad",
+      "#poesia",
+      "#amorpropio",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "La reciprocidad",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Mensajes de un solo lado",
+    "concepto": "Una carta en forma de inventario: alguien enumera, sin reproche, todas las veces que fue el primero en escribir. La carta termina con una decisión tranquila: dejar de llevar la cuenta y, también, dejar de correr.",
+    "duracion_s": 29,
+    "voz_en_off": "Fui el primero en escribir los cumpleaños, los domingos, los «llegaste bien». No lo cuento para cobrarlo. Lo cuento porque recién ahora lo veo. Y no quiero ganar esta cuenta: quiero dejar de llevarla. Lo que sea mutuo va a llegar caminando.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Una libreta abierta con una lista manuscrita de fechas.",
+        "camara": "Cenital.",
+        "luz": "Luz de lámpara de escritorio.",
+        "texto_pantalla": "",
+        "vo": "Fui el primero en escribir los cumpleaños, los domingos, los «llegaste bien»."
+      },
+      {
+        "tiempo": "5–11 s",
+        "plano": "La mano sigue la lista con la lapicera, renglón por renglón.",
+        "camara": "Macro siguiendo la lapicera.",
+        "luz": "Lámpara.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "11–17 s",
+        "plano": "La mano se detiene; deja la lapicera.",
+        "camara": "Fija.",
+        "luz": "Lámpara.",
+        "texto_pantalla": "No lo cuento para cobrarlo.",
+        "vo": "No lo cuento para cobrarlo. Lo cuento porque recién ahora lo veo."
+      },
+      {
+        "tiempo": "17–23 s",
+        "plano": "La mano cierra la libreta y apaga la lámpara.",
+        "camara": "Fija.",
+        "luz": "Se apaga la lámpara; queda la luz de la ventana.",
+        "texto_pantalla": "",
+        "vo": "Y no quiero ganar esta cuenta: quiero dejar de llevarla."
+      },
+      {
+        "tiempo": "23–29 s",
+        "plano": "Cartela negra; «llegar caminando» con trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Lo que sea mutuo va a llegar caminando.\nBenjamín Ortega",
+        "vo": "Lo que sea mutuo va a llegar caminando."
+      }
+    ],
+    "direccion_fotografia": "Escritorio de noche, lámpara única. La interfaz de teléfono no aparece: todo es papel. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Al ritmo de la voz, con un silencio de 1 s cuando se apaga la lámpara.",
+    "musica": "Piano y contrabajo, jazz lento de madrugada, muy suave.",
+    "portada": {
+      "texto": "Mensajes de un solo lado",
+      "visual": "Cenital de la libreta con la lista de fechas; título en sans condensada blanca, una tachadura amarilla sobre la lista. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Dejar de llevar la cuenta también es una forma de quererte.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#reciprocidad",
+      "#cartas",
+      "#vozenoff",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-19_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-19",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-01",
+    "eje": "La reciprocidad",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Afiche: lo mutuo",
+    "concepto": "Afiche negro animado: el lenguaje de los afiches cuadrados de Huelga llevado a 9:16. Una frase en sans condensada blanca se arma palabra por palabra sobre fondo negro y una intervención amarilla pintada a mano la cierra.",
+    "duracion_s": 11,
+    "voz_en_off": "El amor mutuo no se persigue. Se encuentra caminando para el mismo lado.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Fondo negro con textura sutil; aparece «EL AMOR MUTUO».",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "EL AMOR MUTUO",
+        "vo": ""
+      },
+      {
+        "tiempo": "3–6 s",
+        "plano": "Se suma «NO SE PERSIGUE.»",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "NO SE PERSIGUE.",
+        "vo": ""
+      },
+      {
+        "tiempo": "6–9 s",
+        "plano": "Se suma la segunda línea; «para el mismo lado» se subraya con un trazo amarillo pintado en vivo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Se encuentra caminando para el mismo lado.",
+        "vo": ""
+      },
+      {
+        "tiempo": "9–11 s",
+        "plano": "Firma abajo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Benjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Gráfica pura: negro, blanco, amarillo. El área del afiche cuadrado centrada en el 9:16 para que también funcione recortada. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Golpes tipográficos secos, cada palabra en el tiempo de la música.",
+    "musica": "Beat lo-fi lento, bombo suave, sin voz.",
+    "portada": {
+      "texto": "El amor mutuo no se persigue",
+      "visual": "El afiche final completo: texto en sans condensada blanca centrado en el cuadrado, trazo amarillo, firma. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Guardalo para el día que te encuentres corriendo detrás de alguien.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#reciprocidad",
+      "#afiche",
+      "#frases",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-06",
+    "eje": "No te debo una versión de mí",
+    "estado": "borrador",
+    "fuente": "Voz en off: poema aprobado 03 «No te debo una versión de mí», completo y literal. Guion: borrador.",
+    "titulo": "No te debo una versión de mí",
+    "concepto": "Un espejo de pasillo con fotos viejas pegadas en el marco. Una mano las despega una por una y las guarda, sin romperlas. La voz lee completo el poema aprobado «No te debo una versión de mí».",
+    "duracion_s": 33,
+    "voz_en_off": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise. También tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos. El amor no debería pedirnos que nos abandonemos para que alguien decida quedarse.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "plano": "Un espejo de pared con fotos pegadas en el marco; en el espejo, solo el reflejo de una pared y una ventana.",
+        "camara": "Fija, frontal.",
+        "luz": "Luz de pasillo.",
+        "texto_pantalla": "",
+        "vo": "No tengo que convertirme en la persona que imaginaste para demostrarte que te quise."
+      },
+      {
+        "tiempo": "6–12 s",
+        "plano": "Una mano despega la primera foto (la imagen de la foto no se ve, está de canto).",
+        "camara": "Detalle.",
+        "luz": "Pasillo.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "12–19 s",
+        "plano": "La mano despega las demás y las apila en un sobre.",
+        "camara": "Detalle, mano.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "También tengo derecho a cambiar de dirección, a descubrir otras formas de vivir, a dejar de ser quien fui cuando nos conocimos."
+      },
+      {
+        "tiempo": "19–26 s",
+        "plano": "El espejo limpio; en el reflejo entra la luz de la ventana.",
+        "camara": "Push in lento.",
+        "luz": "La luz de la ventana sube.",
+        "texto_pantalla": "",
+        "vo": "El amor no debería pedirnos que nos abandonemos para que alguien decida quedarse."
+      },
+      {
+        "tiempo": "26–33 s",
+        "plano": "Cartela negra con el título; «versión» tachado con un trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "No te debo una versión de mí\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "El espejo nunca refleja a una persona: solo espacio y luz. Ese vacío es la idea. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Pausado, en función de la lectura; el push in final dura todo el último verso.",
+    "musica": "Cuerdas en crescendo muy contenido que se resuelve en un acorde mayor.",
+    "portada": {
+      "texto": "No te debo una versión de mí",
+      "visual": "El espejo con fotos de canto en el marco; título en sans condensada blanca, trazo amarillo sobre «versión». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Poema «No te debo una versión de mí».\n\nCambiar no es traicionar a nadie.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#amorpropio",
+      "#poesia",
+      "#despedidas",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-03",
+    "eje": "No te debo una versión de mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El último colectivo",
+    "concepto": "Una despedida en una parada de colectivo de noche, contada solo con dos pares de zapatillas en la vereda. Una sube, la otra se queda. Sin dramatismo: un hasta acá dicho con cariño.",
+    "duracion_s": 24,
+    "voz_en_off": "No todas las despedidas son peleas. Algunas son un abrazo largo en una parada y un «cuidate» dicho en serio. Te vas siendo quien sos. Me quedo siendo quien soy. Y ninguno de los dos pierde.",
+    "storyboard": [
+      {
+        "tiempo": "0–5 s",
+        "plano": "Detalle a ras del piso: dos pares de zapatillas enfrentados en la vereda junto a la parada.",
+        "camara": "Fija, baja.",
+        "luz": "Farol de la parada.",
+        "texto_pantalla": "",
+        "vo": "No todas las despedidas son peleas."
+      },
+      {
+        "tiempo": "5–10 s",
+        "plano": "Los dos pares se acercan; un talón se levanta (abrazo fuera de cuadro).",
+        "camara": "Fija.",
+        "luz": "Farol.",
+        "texto_pantalla": "",
+        "vo": "Algunas son un abrazo largo en una parada y un «cuidate» dicho en serio."
+      },
+      {
+        "tiempo": "10–15 s",
+        "plano": "Llega el colectivo; las luces del interior iluminan la vereda; un par sube el escalón.",
+        "camara": "Fija baja.",
+        "luz": "Luz fluorescente del colectivo.",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "15–20 s",
+        "plano": "El colectivo se va; queda un solo par de zapatillas en la vereda.",
+        "camara": "Fija.",
+        "luz": "Vuelve el farol.",
+        "texto_pantalla": "",
+        "vo": "Te vas siendo quien sos. Me quedo siendo quien soy."
+      },
+      {
+        "tiempo": "20–24 s",
+        "plano": "Cartela negra; «ninguno de los dos pierde» con trazo amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Y ninguno de los dos pierde.\nBenjamín Ortega",
+        "vo": "Y ninguno de los dos pierde."
+      }
+    ],
+    "direccion_fotografia": "Todo a la altura del piso, como si la cámara fuera una tercera persona sentada en el cordón. Parada real de barrio de noche. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Planos largos, un solo cambio de ritmo cuando arranca el colectivo.",
+    "musica": "Ambiente de calle nocturna y una guitarra eléctrica limpia con trémolo, lenta.",
+    "portada": {
+      "texto": "El último colectivo",
+      "visual": "Las dos zapatillas enfrentadas bajo el farol; título en sans condensada blanca, un trazo amarillo entre los dos pares. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Hay despedidas que también son respeto.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#despedidas",
+      "#poesia",
+      "#cinematografia",
+      "#cerrarciclos"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-20_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-20",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-05",
+    "eje": "No te debo una versión de mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El abrigo que ya no entra",
+    "concepto": "Metáfora ilustrada: una figura se prueba un abrigo de otro tiempo; ya no le entra. No lo rompe ni lo tira: lo cuelga con cuidado en una percha y sale a la calle con lo que es ahora.",
+    "duracion_s": 17,
+    "voz_en_off": "Hay versiones de uno que fueron abrigo. No hace falta romperlas para dejar de usarlas. Alcanza con colgarlas con cariño y salir.",
+    "storyboard": [
+      {
+        "tiempo": "0–4 s",
+        "plano": "Ilustración de línea: una figura intenta ponerse un abrigo que le queda chico.",
+        "camara": "Fija.",
+        "luz": "Papel.",
+        "texto_pantalla": "",
+        "vo": "Hay versiones de uno que fueron abrigo."
+      },
+      {
+        "tiempo": "4–8 s",
+        "plano": "La figura se saca el abrigo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": ""
+      },
+      {
+        "tiempo": "8–12 s",
+        "plano": "Lo cuelga en una percha; el abrigo queda dibujado con un borde amarillo.",
+        "camara": "Zoom in suave.",
+        "luz": "—",
+        "texto_pantalla": "",
+        "vo": "No hace falta romperlas para dejar de usarlas."
+      },
+      {
+        "tiempo": "12–17 s",
+        "plano": "La figura sale por una puerta; firma.",
+        "camara": "Zoom out.",
+        "luz": "—",
+        "texto_pantalla": "Alcanza con colgarlas con cariño y salir.\nBenjamín Ortega",
+        "vo": "Alcanza con colgarlas con cariño y salir."
+      }
+    ],
+    "direccion_fotografia": "Ilustración minimalista de tinta negra sobre papel con grano; amarillo de pincel solo en el contorno del abrigo colgado. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Animación pausada, un gesto por plano.",
+    "musica": "Piano minimalista con una caja de música de fondo.",
+    "portada": {
+      "texto": "El abrigo que ya no entra",
+      "visual": "Ilustración del abrigo colgado con contorno amarillo; título en serif negra arriba. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "No todo lo que dejamos atrás estaba mal. Solo ya no nos entra.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#ilustracion",
+      "#amorpropio",
+      "#poesiavisual",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_REEL_01",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 1,
+    "plano": "HA-03",
+    "eje": "Volver a mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "El día más largo",
+    "concepto": "21 de diciembre: el día más largo del año en el hemisferio sur. Un timelapse de luz que recorre una habitación desde la mañana hasta la noche, y una persona que, de espaldas, se queda con ella todo el día. Volver a uno también lleva tiempo.",
+    "duracion_s": 28,
+    "voz_en_off": "Hoy es el día más largo del año. Lo pasé entero conmigo. Sin esperar mensajes, sin explicar nada. Y descubrí que tengo muchas horas de luz para darme.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "plano": "Timelapse: rectángulo de sol entrando por una ventana y moviéndose por el piso.",
+        "camara": "Fija, trípode, timelapse.",
+        "luz": "Sol directo, de mañana a tarde.",
+        "texto_pantalla": "21 de diciembre",
+        "vo": "Hoy es el día más largo del año."
+      },
+      {
+        "tiempo": "6–12 s",
+        "plano": "Persona de espaldas sentada en el piso, junto al rectángulo de luz, leyendo.",
+        "camara": "Fija.",
+        "luz": "Sol de mediodía.",
+        "texto_pantalla": "",
+        "vo": "Lo pasé entero conmigo."
+      },
+      {
+        "tiempo": "12–18 s",
+        "plano": "Detalles: una taza, una planta regada, una ventana abierta.",
+        "camara": "Mano, cortes cortos.",
+        "luz": "Tarde.",
+        "texto_pantalla": "",
+        "vo": "Sin esperar mensajes, sin explicar nada."
+      },
+      {
+        "tiempo": "18–24 s",
+        "plano": "Timelapse del atardecer por la ventana; la luz se hace larga en la pared.",
+        "camara": "Fija.",
+        "luz": "Sol bajo.",
+        "texto_pantalla": "",
+        "vo": "Y descubrí que tengo muchas horas de luz para darme."
+      },
+      {
+        "tiempo": "24–28 s",
+        "plano": "Cartela negra; «luz» intervenido en amarillo.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "Muchas horas de luz para darme.\nBenjamín Ortega",
+        "vo": ""
+      }
+    ],
+    "direccion_fotografia": "Timelapse con trípode fijo (intervalo de 10 s durante varias horas). Exposición controlada para que el rectángulo de sol sea el blanco más alto del cuadro. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Comprime un día en 28 s; aceleración en los timelapses, calma en los planos de la persona.",
+    "musica": "Ambient luminoso con piano y sintetizadores cálidos, crescendo suave.",
+    "portada": {
+      "texto": "El día más largo",
+      "visual": "El rectángulo de sol en el piso; título en sans condensada blanca; «largo» con trazo amarillo. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Hoy, el día más largo del año en el sur.\n¿Cuántas de estas horas te diste a vos?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#volverami",
+      "#amorpropio",
+      "#solsticio",
+      "#poesia"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_REEL_02",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 2,
+    "plano": "HA-06",
+    "eje": "Volver a mí",
+    "estado": "borrador",
+    "fuente": "Voz en off: poema aprobado 06 «Volver a mí», completo y literal. Guion: borrador.",
+    "titulo": "Volver a mí",
+    "concepto": "Lectura completa del poema aprobado «Volver a mí». Una persona vuelve a su casa después de mucho tiempo, de espaldas: abre las ventanas, saca las sábanas que cubrían los muebles. Volverse a elegir es volver a habitar el propio lugar.",
+    "duracion_s": 34,
+    "voz_en_off": "Me pasé demasiado tiempo intentando entender por qué alguien no podía elegirme. Hasta que comprendí que también estaba dejando de elegirme yo. Y no fue una derrota. Fue el comienzo de una conversación pendiente con la persona que más había postergado: yo mismo.",
+    "storyboard": [
+      {
+        "tiempo": "0–6 s",
+        "plano": "Una llave que gira en una cerradura; la puerta se abre a una casa en penumbra con muebles tapados con sábanas.",
+        "camara": "Detalle y luego plano general de espaldas.",
+        "luz": "Penumbra, polvo en el contraluz.",
+        "texto_pantalla": "",
+        "vo": "Me pasé demasiado tiempo intentando entender por qué alguien no podía elegirme."
+      },
+      {
+        "tiempo": "6–12 s",
+        "plano": "Una mano abre la persiana; entra luz.",
+        "camara": "Fija.",
+        "luz": "La luz invade la habitación.",
+        "texto_pantalla": "",
+        "vo": "Hasta que comprendí que también estaba dejando de elegirme yo."
+      },
+      {
+        "tiempo": "12–19 s",
+        "plano": "La sábana se levanta de un sillón y flota en el aire antes de caer.",
+        "camara": "Cámara lenta, 50% velocidad.",
+        "luz": "Contraluz de ventana.",
+        "texto_pantalla": "",
+        "vo": "Y no fue una derrota."
+      },
+      {
+        "tiempo": "19–27 s",
+        "plano": "La persona, de espaldas, se sienta en el sillón descubierto.",
+        "camara": "Push in lento.",
+        "luz": "Luz plena de mañana.",
+        "texto_pantalla": "",
+        "vo": "Fue el comienzo de una conversación pendiente con la persona que más había postergado:"
+      },
+      {
+        "tiempo": "27–34 s",
+        "plano": "Cartela negra; «yo mismo.» en serif blanca grande, subrayado amarillo pintado.",
+        "camara": "—",
+        "luz": "—",
+        "texto_pantalla": "yo mismo.\nVolver a mí · Benjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": "yo mismo."
+      }
+    ],
+    "direccion_fotografia": "Pasaje de oscuridad a luz como único arco visual. Sábanas blancas como elemento central. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Lento al principio, se abre con la luz; la sábana en cámara lenta es el punto alto.",
+    "musica": "Cuerdas y piano que crecen hasta un acorde abierto; silencio antes de «yo mismo».",
+    "portada": {
+      "texto": "Volver a mí",
+      "visual": "La sábana blanca suspendida en el aire a contraluz; título en sans condensada negra; trazo amarillo bajo «mí». Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "Poema «Volver a mí».\n\nCerrar el año eligiéndote.\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#volverami",
+      "#amorpropio",
+      "#cerrarciclos",
+      "#poesiaenespañol"
+    ]
+  },
+  {
+    "id": "HUELGA_AFECTIVA_2026-12-21_REEL_03",
+    "marca": "Huelga Afectiva",
+    "fecha": "2026-12-21",
+    "hora": "22:00",
+    "formato": "reel",
+    "numero": 3,
+    "plano": "HA-02",
+    "eje": "Volver a mí",
+    "estado": "borrador",
+    "fuente": "Nuevo",
+    "titulo": "Lista para cerrar el año",
+    "concepto": "Página blanca animada: una lista manuscrita de cosas que se cierran este año, escrita como poema. Cada ítem se tacha con amarillo; el último no se tacha, se subraya.",
+    "duracion_s": 22,
+    "voz_en_off": "Cierro el año con una lista corta. Dejo de esperar respuestas que no me corresponden. Dejo de pedir perdón por cambiar. Dejo de achicarme para entrar. Y me quedo con una sola cosa: volver a elegirme todos los días.",
+    "storyboard": [
+      {
+        "tiempo": "0–3 s",
+        "plano": "Página blanca con textura de papel; arriba «Lista para cerrar el año» en sans condensada negra.",
+        "camara": "Fija.",
+        "luz": "Papel.",
+        "texto_pantalla": "Lista para cerrar el año",
+        "vo": "Cierro el año con una lista corta."
+      },
+      {
+        "tiempo": "3–8 s",
+        "plano": "Aparece en serif: «Dejo de esperar respuestas que no me corresponden.» y se tacha en amarillo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Dejo de esperar respuestas que no me corresponden.",
+        "vo": "Dejo de esperar respuestas que no me corresponden."
+      },
+      {
+        "tiempo": "8–12 s",
+        "plano": "«Dejo de pedir perdón por cambiar.» Tachado amarillo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Dejo de pedir perdón por cambiar.",
+        "vo": "Dejo de pedir perdón por cambiar."
+      },
+      {
+        "tiempo": "12–16 s",
+        "plano": "«Dejo de achicarme para entrar.» Tachado amarillo.",
+        "camara": "Fija.",
+        "luz": "—",
+        "texto_pantalla": "Dejo de achicarme para entrar.",
+        "vo": "Dejo de achicarme para entrar."
+      },
+      {
+        "tiempo": "16–22 s",
+        "plano": "Última línea, subrayada (no tachada) en amarillo; firma.",
+        "camara": "Leve push in.",
+        "luz": "—",
+        "texto_pantalla": "Me quedo con una sola cosa:\nvolver a elegirme todos los días.\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+        "vo": "Y me quedo con una sola cosa: volver a elegirme todos los días."
+      }
+    ],
+    "direccion_fotografia": "Diseño editorial animado en página blanca vertical; serif para la lista, trazos amarillos pintados a mano. Blanco y negro de contraste suave, negros profundos sin aplastar, grano fino de 35 mm. El amarillo aparece solo donde lo marca el storyboard (intervención pintada a mano o un objeto real aislado por color). Nada de azul, dorado ni sepia.",
+    "ritmo_edicion": "Cada línea entra con la voz; el tachado dura 0,5 s y suena con un roce de pincel.",
+    "musica": "Piano solo, luminoso, en tonalidad mayor.",
+    "portada": {
+      "texto": "Lista para cerrar el año",
+      "visual": "Página blanca con la lista y tres tachaduras amarillas; título en sans condensada negra. Texto dentro del área segura central (1080×1420 centrales); firma «Benjamín Ortega» abajo, dentro del área segura."
+    },
+    "caption": "¿Qué tachás vos este año? ¿Y qué subrayás?\n\nBenjamín Ortega\n@huelga.afectiva · @fabbenok",
+    "hashtags": [
+      "#huelgaafectiva",
+      "#benjaminortega",
+      "#volverami",
+      "#cerrarciclos",
+      "#findeaño",
+      "#poesia"
+    ]
+  }
+]
