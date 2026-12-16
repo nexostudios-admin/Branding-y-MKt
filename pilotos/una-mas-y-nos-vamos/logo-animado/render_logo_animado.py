@@ -233,9 +233,9 @@ def render(t):
         Y0, Y1, X0, X1, gg = g; img[Y0:Y1, X0:X1] += gg[..., :3] * .22
     else:
         img = np.zeros((H, W, 4), np.float32)
-        Y0, Y1, X0, X1, gg = g; gg = gg[..., :3] * .6
-        img[Y0:Y1, X0:X1, :3] += gg; img[Y0:Y1, X0:X1, 3:4] = np.clip(gg.max(-1, keepdims=True), 0, 1)
-        Y0, Y1, X0, X1, ll = l; img[Y0:Y1, X0:X1] = ll + img[Y0:Y1, X0:X1] * (1 - ll[..., 3:4])
+        # sin halo exterior: alfa = contorno del logo; brillo solo adentro
+        Y0, Y1, X0, X1, ll = l; ll = ll.copy(); ll[..., :3] += g[4][..., :3] * .35 * ll[..., 3:4]
+        img[Y0:Y1, X0:X1] = ll
     # destello de la moneda en la ranura
     if glint > .02:
         px, py = W / 2 + (P(500, 0)[0] - f[0]) * s, H * CY + (P(0, 340)[1] - f[1]) * s
@@ -245,7 +245,7 @@ def render(t):
         dx, dy = (gx_ - px) / R, (gy_ - py) / R
         star = (np.exp(-(dx / .9) ** 2 - (dy / .035) ** 2) + np.exp(-(dx / .035) ** 2 - (dy / .5) ** 2) + np.exp(-(dx * dx + dy * dy) / .02)) * glint
         img[y0:y1, x0:x1, :3] += star[..., None] * np.array([1, .95, .85], np.float32)
-        if not FONDO: img[y0:y1, x0:x1, 3] = np.clip(img[y0:y1, x0:x1, 3] + star, 0, 1)
+        if not FONDO: img[y0:y1, x0:x1, :3] -= star[..., None] * np.array([1, .95, .85], np.float32) * (1 - img[y0:y1, x0:x1, 3:4])
     # firma Nexo
     k = oc(seg(t, 4.8, 5.6))
     if k > 0:
@@ -271,7 +271,7 @@ if FONDO:
            '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart', OUT]
 else:
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-           '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt', 'yuva444p10le', '-alpha_bits', '16', '-vendor', 'apl0', OUT]
+           '-c:v', 'png', '-pred', 'mixed', OUT]
 p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 for i in range(N):
     p.stdin.write(render(i / FPS).tobytes())

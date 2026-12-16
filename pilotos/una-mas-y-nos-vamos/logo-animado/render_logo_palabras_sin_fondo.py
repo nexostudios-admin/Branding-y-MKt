@@ -189,10 +189,12 @@ def render(t):
     pe = oc(seg(t, .8, 1.5))
     f = F_JUKE * (1 - pe) + F_LOGO * pe
     img = np.zeros((H, W, 4), np.float32)
-    Y0, Y1, X0, X1, gg = proyectar(G, s, f); gg = gg[..., :3] * .6
-    img[Y0:Y1, X0:X1, :3] += gg; img[Y0:Y1, X0:X1, 3:4] = np.clip(gg.max(-1, keepdims=True), 0, 1)
+    # sin halo exterior: la transparencia sigue exactamente el contorno del logo;
+    # el brillo de neón se suma solo dentro del logo
     Y0, Y1, X0, X1, ll = proyectar(L, s, f)
-    img[Y0:Y1, X0:X1] = ll + img[Y0:Y1, X0:X1] * (1 - ll[..., 3:4])
+    gg = proyectar(G, s, f)[4][..., :3]
+    ll = ll.copy(); ll[..., :3] += gg * .35 * ll[..., 3:4]
+    img[Y0:Y1, X0:X1] = ll
     img *= cl(k * 4)
     a = np.clip(img[..., 3:4], 0, 1); rgb = np.clip(img[..., :3] / np.maximum(a, 1e-5), 0, 1)
     return (np.concatenate([rgb, a], -1) * 255 + .5).astype(np.uint8)
