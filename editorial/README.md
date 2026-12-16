@@ -12,7 +12,7 @@ Plan dic 2026 – mar 2027: 9 piezas diarias por cuenta (3 posts, 3 carruseles, 
 | `semana-01/datos/*.json` | La fuente: un archivo por marca y formato (esquema en `semana-01/esquema.md`). Se edita acá y se regenera todo. |
 | `PROYECTO/<MARCA>/DICIEMBRE/SEMANA_01/` | Las imágenes finales en JPG: posts 1080×1350, carruseles 1080×1350 por diapositiva, portadas de reel 1080×1920 (texto dentro del área segura). Nombre: `MARCA_FECHA_FORMATO_NUMERO`. |
 | `PROYECTO/.../REELS/*_MUSICA.mp3` | **Música original de cada reel** (42 pistas + 2 de los reels animados, que ya la tienen mezclada en el MP4). Sin copyright de terceros: ver `direccion/sonido.md`. |
-| `web/` | Web privada con usuario y clave: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). |
+| `web/` | Web privada con usuario y clave: `USUARIO=… CLAVE=… node web/build.js` genera `web/dist/` cifrado (la clave no se guarda en ningún archivo). Publicada en https://nexostudios-admin.github.io/Branding-y-MKt/fabbenok/ (rama `gh-pages`, carpeta `fabbenok/`): para actualizarla, copiar `web/dist/` ahí. |
 | `direccion/` | **Dirección creativa:** relevamiento de tendencias, laboratorio A/B/C de piezas clave (las elegidas reemplazan a las de plantilla) y prototipos de reels animados. |
 | `plantillas/` | Los 12 planos maestros (`render.html`), ilustraciones de línea, exportador y generadores. |
 

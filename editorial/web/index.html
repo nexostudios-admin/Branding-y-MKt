@@ -267,7 +267,11 @@ function iniciar(){
   $('#acceso').hidden = true; $('#app').hidden = false;
   const f = new Date(DATA.generado);
   $('#pie').textContent = `Semana 01 · 15 al 21 de diciembre de 2026 · actualizado el ${f.toLocaleDateString('es-AR')} · contenido cifrado de punta a punta`;
-  window.claude?.use?.('downloads').then(d => { downloads = d; document.body.classList.toggle('con-descargas', !!d); ruta(); }).catch(() => {});
+  if (window.claude?.use) window.claude.use('downloads').then(d => { downloads = d; ruta(); }).catch(() => {});
+  else downloads = { save: async ({filename, data}) => {   // fuera de Claude: descarga normal del navegador
+    const a = document.createElement('a'); a.href = URL.createObjectURL(data); a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  } };
   ruta();
 }
 window.addEventListener('hashchange', () => { if (DATA) ruta(); });
