@@ -4,13 +4,17 @@ const fs = require('fs'), path = require('path'), { webcrypto: c } = require('cr
 const AQUI = __dirname;
 const C = { rosa: ['#ff6aa8', '#e2357f', '#8e1a4c'], sol: ['#ffd23f', '#f0a21a', '#9a6206'], mar: ['#2fd0dc', '#139aa8', '#0a5a63'], nar: ['#ff9e5c', '#f06a2a', '#93360c'],
   azul: ['#4f8cff', '#2a5fd6', '#173477'], verde: ['#5ee07a', '#2fae4c', '#17652a'], lila: ['#b07cff', '#7f49e0', '#43207f'], gris: ['#7d8a96', '#56636f', '#2b343c'], rojo: ['#ff5a63', '#e0303c', '#7c1018'] };
+const ESCALETA = JSON.parse(fs.readFileSync(path.join(AQUI, '..', 'plan-maestro', 'escaleta-20-12.json'), 'utf8'));
 const DATA = {
+  escaleta: ESCALETA,
   media: [
     { id: 'cancion', tipo: 'audio', titulo: 'Canción oficial', sub: 'Tercer Tiempo · 2:46', src: 'cancion-oficial-tercer-tiempo.mp3', ico: '🎵', c: C.rosa, key: '1' },
     { id: 'intro', tipo: 'video', titulo: 'Intro Summer 2027', sub: 'Loop 15 s · sin sonido', src: '../summer-2027/Intro_Summer2027_v2_loop_1920x1080.mp4', loop: true, ico: '🌅', c: C.sol, key: '2' },
     { id: 'trailerh', tipo: 'video', titulo: 'Tráiler horizontal', sub: '38 s · con música', src: '../summer-2027/Trailer_Summer2027_v2_horizontal_1920x1080.mp4', sonido: true, ico: '🎬', c: C.nar, key: '3' },
     { id: 'trailerv', tipo: 'video', titulo: 'Tráiler vertical', sub: '38 s · para celular', src: '../summer-2027/Trailer_Summer2027_v2_vertical_1080x1920.mp4', sonido: true, ico: '📱', c: C.mar, key: '4' },
     { id: 'creditos', tipo: 'video', titulo: 'Créditos finales', sub: '28 s · cierre del programa', src: '../zocalos-vmix/Creditos_TercerTiempo_vMix.mp4', ico: '🎞', c: C.azul, key: '5' },
+    { id: 'crnav', tipo: 'video', titulo: 'Créditos navideños', sub: '28 s · cierre del 20/12', src: '../zocalos-vmix/Creditos_Navidad_vMix.mp4', ico: '🎄', c: C.rojo, key: '6' },
+    { id: 'crfa', tipo: 'video', titulo: 'Créditos fin de año', sub: '28 s · cierre del 27/12', src: '../zocalos-vmix/Creditos_FinDeAno_vMix.mp4', ico: '🥂', c: C.sol, key: '7' },
   ],
   fx: [
     { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },

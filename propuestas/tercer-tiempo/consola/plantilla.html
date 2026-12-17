@@ -347,6 +347,14 @@ const SVG={
  navi:'<img class="ico img navi" src="img/mosca-navidad.png" alt="">',
  fa:'<img class="ico img fa" src="img/mosca-findeano.png" alt="">',
  sol:'<img class="ico img sol" src="img/mosca-summer.png" alt="">',
+ carta:'<svg class="ico" viewBox="0 0 100 100" style="height:104px;--rot:-7deg"><rect x="8" y="22" width="84" height="58" rx="6" fill="#fff8e6" stroke="#05070a" stroke-width="4"/><path d="M10 26l40 30 40-30" fill="none" stroke="#c0121f" stroke-width="5"/><circle cx="50" cy="56" r="9" fill="#c0121f"/><path d="M46 56l4 4 6-8" stroke="#fff" stroke-width="3" fill="none"/></svg>',
+ pelota:'<svg class="ico" viewBox="0 0 100 100" style="height:104px;--rot:-10deg"><circle cx="50" cy="50" r="44" fill="#fff" stroke="#05070a" stroke-width="4"/><path d="M50 30l16 11-6 19H40l-6-19z" fill="#05070a"/><path d="M50 30V8M66 41l20-7M60 60l12 18M40 60L28 78M34 41l-20-7" stroke="#05070a" stroke-width="4"/></svg>',
+ reel:'<svg class="ico" viewBox="0 0 100 100" style="height:108px;--rot:-6deg"><rect x="24" y="4" width="52" height="92" rx="10" fill="#05070a" stroke="#fff" stroke-width="4"/><rect x="30" y="14" width="40" height="70" rx="4" fill="url(#rg)"/><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset=".5" stop-color="#ff3b6b"/><stop offset="1" stop-color="#9b4dff"/></linearGradient></defs><path d="M44 38v22l18-11z" fill="#fff"/></svg>',
+ rayo:'<svg class="ico" viewBox="0 0 100 100" style="height:106px;--rot:-8deg"><circle cx="50" cy="50" r="45" fill="#2a1a52" stroke="#ffd23f" stroke-width="4"/><path d="M56 10L28 56h18l-8 34 34-48H52z" fill="#ffd23f" stroke="#05070a" stroke-width="3" stroke-linejoin="round"/></svg>',
+ regalo:'<svg class="ico" viewBox="0 0 100 100" style="height:106px;--rot:-6deg"><rect x="12" y="40" width="76" height="52" rx="4" fill="#c0121f" stroke="#05070a" stroke-width="4"/><rect x="6" y="28" width="88" height="16" rx="3" fill="#e8303c" stroke="#05070a" stroke-width="4"/><rect x="44" y="28" width="12" height="64" fill="#ffd23f"/><path d="M50 28c-8-16-30-18-26-6 3 8 18 6 26 6zM50 28c8-16 30-18 26-6-3 8-18 6-26 6z" fill="#ffd23f" stroke="#05070a" stroke-width="3"/></svg>',
+ mic:'<svg class="ico" viewBox="0 0 100 100" style="height:106px;--rot:-10deg"><rect x="34" y="6" width="32" height="50" rx="16" fill="#9aa4ad" stroke="#05070a" stroke-width="4"/><path d="M38 20h24M38 30h24M38 40h24" stroke="#05070a" stroke-width="2.5"/><path d="M24 44c0 16 12 26 26 26s26-10 26-26" fill="none" stroke="#fff" stroke-width="5"/><path d="M50 70v20M34 92h32" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>',
+ copas:'<svg class="ico" viewBox="0 0 100 100" style="height:108px"><g transform="rotate(-14 34 50)"><path d="M20 10h28l-3 30a11 11 0 0 1-22 0z" fill="#ffe58a" stroke="#05070a" stroke-width="3.5"/><path d="M34 51v30M24 84h20" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g><g transform="rotate(14 66 50)"><path d="M52 10h28l-3 30a11 11 0 0 1-22 0z" fill="#ffe58a" stroke="#05070a" stroke-width="3.5"/><path d="M66 51v30M56 84h20" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g><path d="M50 4l3 7 7 1-6 4 2 7-6-4-6 4 2-7-6-4 7-1z" fill="#fff"/></svg>',
+ nota:'<svg class="ico" viewBox="0 0 100 100" style="height:106px;--rot:-8deg"><circle cx="50" cy="50" r="45" fill="#ff3d7f" stroke="#05070a" stroke-width="4"/><path d="M40 70V26l32-8v42" fill="none" stroke="#fff" stroke-width="6"/><ellipse cx="33" cy="70" rx="10" ry="8" fill="#fff"/><ellipse cx="65" cy="62" rx="10" ry="8" fill="#fff"/></svg>',
  birras:'<div class="ico plate"><img src="img/birras-leon-logo-rojo.png" alt="Birras León"></div>',
 };
 // a/b vienen con marcas {pin} {ig}; los textos escritos por el operador ya llegan escapados
@@ -526,7 +534,7 @@ function iniciar(D){
       <li>Desde el <b>celular</b>: escaneá el código, entrá y usá <b>Textos en vivo</b> o los botones de zócalos. Lo que mandes se ve en la vista previa de todos los aparatos.</li>
       <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca zócalo, cinta y comentario (la mosca queda).</li>
       <li><b>Mosca</b>: elegí el logo (normal o navideño), posición y tamaño y tocá PONER MOSCA. Si cambiás el logo con la mosca al aire, se actualiza sola. Su <b>🔗 vMix</b> da un link fijo solo con la mosca.</li>
-      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · <kbd>Q</kbd> <kbd>W</kbd> sponsors · <kbd>A</kbd> <kbd>S</kbd> WhatsApp · <kbd>D</kbd> suscribite · <kbd>F</kbd> redes · <kbd>G</kbd> <kbd>H</kbd> Feliz Navidad / Feliz 2027 · <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> próximo programa (27/12, 3/1, Summer).</li>
+      <li>Atajos en la PC: <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · de <kbd>Q</kbd> a <kbd>D</kbd> los zócalos del programa del 20/12, en el orden del guion. Cada tarjeta muestra su tecla.</li>
       <li><b>Estilo del aire</b>: elegí Navidad, Fin de año o Summer y todo lo que salga al aire toma esos colores, en la PC, el celular y vMix.</li>
       <li><b>Créditos</b>: tocá el de la temporada (Tercer Tiempo, Navidad, Fin de año o Summer). Tapan toda la pantalla; SACAR CRÉDITOS o SACAR TODO los sacan.</li>
       <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>
@@ -537,7 +545,7 @@ function iniciar(D){
   const pesc=$('pesc'),prev=$('prev');
   const fit=()=>{pesc.style.transform=`scale(${prev.clientWidth/1920})`};addEventListener('resize',fit);fit();
   const toast=m=>{const t=$('toast');t.textContent=m;t.style.opacity=1;clearTimeout(t._t);t._t=setTimeout(()=>t.style.opacity=0,2400)};
-  const TECLAS=['1','2','3','4','5','6','7','q','w','a','s','d','f','g','h','j','k','l','z','x'];
+  const TECLAS='1234567qwertyuiopasdfghjklzxcvbnm'.split('');
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');

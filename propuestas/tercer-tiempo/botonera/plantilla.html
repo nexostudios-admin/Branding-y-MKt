@@ -24,6 +24,14 @@ header h1 small{display:block;font:600 13px/1.6 system-ui,sans-serif;color:var(-
 .stop{background:var(--rojo);border:0;border-radius:14px;padding:12px 18px;font:400 16px/1 Bungee,sans-serif;box-shadow:0 5px 0 #8a1520}
 .stop:active{transform:translateY(3px);box-shadow:0 2px 0 #8a1520}
 .btn2{background:transparent;border:1px solid var(--linea);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--soft)}
+.esca{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.esca li{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:9px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);cursor:pointer}
+.esca li .h{font:700 15px/1.1 system-ui,sans-serif}.esca li .h small{display:block;font-weight:500;font-size:12px;opacity:.6}
+.esca li .c b{display:block;font-size:14px;line-height:1.25}.esca li .q{display:block;font-size:12.5px;opacity:.75;margin-top:2px}
+.esca li .m{display:block;font-size:12px;opacity:.8;margin-top:4px}.esca li .m i{font-style:normal;font-weight:700;background:#ffd23f;color:#1a1200;border-radius:5px;padding:1px 6px;margin-right:4px}
+.esca li.ok{opacity:.4}.esca li.ok .c b{text-decoration:line-through}
+.esca li.ahora{border-color:#ff5a63;box-shadow:0 0 0 2px #ff5a63;background:rgba(255,90,99,.12)}
+.esca-nota{font-size:12.5px;opacity:.75;margin:-4px 0 10px}
 .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
 @media(max-width:900px){.grid{grid-template-columns:1fr}}
 .caja{background:var(--panel);border:1px solid var(--linea);border-radius:18px;padding:14px}
@@ -113,13 +121,25 @@ function iniciar(d){D=d;
      <div class="fila"><button class="btn2" id="fs">⛶ Pantalla completa</button><button class="btn2" id="vstop">■ Parar video</button><label class="btn2"><input type="checkbox" id="mute"> Video sin sonido</label></div>
      <div class="ahora" id="ahora"></div>
      <div class="fila" id="descargas"></div></div>
-    <details class="ayuda caja" style="margin-top:16px" open><summary>Cómo se usa</summary><ul>
+    <div class="caja" style="margin-top:16px"><h2>Escaleta · ${esc(d.escaleta.fecha)} · ${esc(d.escaleta.titulo)}</h2>
+     <div class="esca-nota">${esc(d.escaleta.nota)} Tocá un bloque para marcarlo como hecho. <b>Zócalo</b> = tecla en la consola de zócalos.</div>
+     <ol class="esca" id="esca">${d.escaleta.bloques.map((b,i)=>`<li data-i="${i}" data-h="${esc(b.h)}" data-d="${b.d}"><span class="h">${esc(b.h)}<small>${b.d}'</small></span><span class="c"><b>${esc(b.t)}</b><span class="q">${esc(b.q)}</span><span class="m"><i>Zócalo ${esc(b.z)}</i> ${esc(b.b)}</span></span></li>`).join('')}</ol>
+     <div class="fila"><a class="btn2" href="../consola/" target="_blank" rel="noopener" style="text-decoration:none">🖥 Abrir consola de zócalos</a><button class="btn2" id="escaReset">Desmarcar todo</button></div></div>
+    <details class="ayuda caja" style="margin-top:16px"><summary>Cómo se usa</summary><ul>
      <li>Tocá un pad para <b>arrancar</b>; tocalo de nuevo para <b>parar</b>. También con el teclado (la letra o número de cada pad).</li>
      <li><kbd>Esc</kbd> o <b>STOP TODO</b> corta todo al instante.</li>
      <li>La <b>canción oficial</b> y la <b>intro en loop</b> pueden ir juntas (la intro no tiene sonido). Los tráileres tienen su propia música: al arrancarlos se pausa la canción.</li>
      <li>Para sacar el sonido al aire, el audio de esta PC tiene que entrar a vMix (como hacemos con la web del juego).</li>
      <li>Para el video al aire lo más prolijo es cargar el MP4 directo en vMix: abajo de la pantalla tenés la descarga de cada uno.</li></ul></details>
    </div></div></div>`;
+  // escaleta: marcar hechos y resaltar el bloque en curso (solo el día del programa)
+  const EK='tt-botonera-escaleta';let hechos={};try{hechos=JSON.parse(localStorage.getItem(EK)||'{}')}catch(_){}
+  const pintaEsca=()=>{const now=new Date(),hoy=now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()===20,min=now.getHours()*60+now.getMinutes();
+    document.querySelectorAll('#esca li').forEach(li=>{const [hh,mm]=li.dataset.h.split(':').map(Number),ini=hh*60+mm;li.classList.toggle('ok',!!hechos[li.dataset.i]);
+      li.classList.toggle('ahora',hoy&&min>=ini&&min<ini+(+li.dataset.d))})};
+  document.getElementById('esca').onclick=e=>{const li=e.target.closest('li');if(!li)return;hechos[li.dataset.i]=!hechos[li.dataset.i];try{localStorage.setItem(EK,JSON.stringify(hechos))}catch(_){}pintaEsca()};
+  document.getElementById('escaReset').onclick=()=>{hechos={};try{localStorage.removeItem(EK)}catch(_){}pintaEsca()};
+  pintaEsca();setInterval(pintaEsca,30000);
   const vid=document.getElementById('vid'),aud=new Audio(d.media.find(p=>p.tipo==='audio').src);aud.preload='auto';
   const S={aud,vid,vidId:null};window._S=S;
   const pad=id=>document.querySelector(`.pad[data-id="${id}"]`);
