@@ -1,30 +1,36 @@
-# BBM STORE · tienda online
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Sitio estático (HTML, CSS y JS, sin dependencias) armado a partir del mockup de BBM Store.
-Abrí `index.html` en el navegador o subí la carpeta completa a cualquier hosting estático (Netlify, Vercel, GitHub Pages, Hostinger, etc.).
+## Getting Started
 
-## Cómo funciona la compra
-1. El cliente agrega productos al carrito (con talle/color si corresponde).
-2. Revisa el carrito y completa sus datos (entrega y forma de pago).
-3. Confirma el resumen y se abre WhatsApp con el pedido ya escrito, al número de la tienda.
-4. La tienda responde y coordina pago y entrega.
+First, run the development server:
 
-El carrito, los favoritos y los datos del cliente quedan guardados en su navegador.
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## Qué hay que completar antes de publicar
-Todo se edita en `js/productos.js`:
-- `CONFIG.whatsapp`: **número real** de WhatsApp (ej. `5491123456789`). Hoy tiene uno de ejemplo.
-- Teléfono visible, email, horario, links de Instagram y Facebook.
-- Costo de envío y monto para envío gratis.
-- `PRODUCTOS`: nombre, precio, precio anterior (oferta), cuotas, talles/colores.
-- **Fotos**: guardar las fotos en `img/productos/` y poner `foto: 'img/productos/archivo.jpg'` en cada producto. Mientras no haya foto se muestra una ilustración.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Los textos de Envíos, Formas de pago y Cambios están en `js/tienda.js` (objeto `INFO`).
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Archivos
-- `index.html` · estructura de la página
-- `css/estilos.css` · estilos (escritorio y celular)
-- `js/productos.js` · datos de la tienda (lo único que hace falta tocar)
-- `js/tienda.js` · catálogo, buscador, favoritos, carrito y armado del mensaje
-- `img/` · logos (azul, blanco 3D, isotipos) y favicon
-- `fonts/` · Montserrat (incluida, no depende de Google Fonts)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

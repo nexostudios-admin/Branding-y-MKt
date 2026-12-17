@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* ===== Sistema visual BBM STORE ===== */
+@theme {
+  --font-sans: var(--fuente-texto), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--fuente-marca), var(--fuente-texto), ui-sans-serif, sans-serif;
+
+  /* Azul royal institucional (derivado del logo) */
+  --color-marca-50: #eef2ff;
+  --color-marca-100: #dfe6ff;
+  --color-marca-200: #c3cffe;
+  --color-marca-300: #9aaefb;
+  --color-marca-400: #6a82f5;
+  --color-marca-500: #3a55ea;
+  --color-marca-600: #1534c8;
+  --color-marca-700: #1029a6;
+  --color-marca-800: #0c1f80;
+  --color-marca-900: #08165c;
+
+  --color-tinta: #0b0e17;
+  --color-texto: #3d4352;
+  --color-suave: #6b7284;
+  --color-linea: #e6e8ee;
+  --color-fondo: #f4f5f8;
+  --color-oferta: #d92d3a;
+  --color-whatsapp: #1fae54;
+
+  --radius-tarjeta: 14px;
+  --shadow-suave: 0 1px 2px rgb(11 14 23 / 0.04), 0 8px 24px -12px rgb(12 31 128 / 0.18);
+  --shadow-flotante: 0 18px 48px -16px rgb(8 22 92 / 0.35);
+  --animate-entrar: entrar 0.35s cubic-bezier(.2,.8,.2,1) both;
+  --animate-panel: panel 0.3s cubic-bezier(.2,.8,.2,1) both;
+  --animate-panel-izq: panelIzq 0.3s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes entrar { from { opacity: 0; transform: translateY(8px); } }
+@keyframes panel { from { transform: translateX(100%); } }
+@keyframes panelIzq { from { transform: translateX(-100%); } }
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+  body { @apply bg-white text-tinta antialiased; font-feature-settings: "ss01", "cv11"; }
+  :focus-visible { outline: 2px solid var(--color-marca-500); outline-offset: 2px; }
+  input, select, textarea { font-size: 16px; } /* evita el zoom automático en iOS */
+  @media (min-width: 768px) { input, select, textarea { font-size: 14px; } }
+}
+
+@utility contenedor { @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 h-12 text-sm font-semibold tracking-wide transition active:scale-[.98] disabled:opacity-50 disabled:pointer-events-none; }
+@utility btn-primario { @apply btn bg-marca-600 text-white hover:bg-marca-700 shadow-[0_8px_20px_-8px_rgb(21_52_200/0.6)]; }
+@utility btn-secundario { @apply btn bg-white text-tinta ring-1 ring-linea hover:ring-tinta/30 hover:bg-fondo; }
+@utility btn-oscuro { @apply btn bg-tinta text-white hover:bg-black; }
+@utility btn-whatsapp { @apply btn bg-whatsapp text-white hover:brightness-95 shadow-[0_8px_20px_-8px_rgb(31_174_84/0.6)]; }
+@utility campo { @apply w-full h-12 rounded-xl border border-linea bg-white px-4 text-tinta placeholder:text-suave/70 outline-none transition focus:border-marca-500 focus:ring-4 focus:ring-marca-100 aria-[invalid=true]:border-oferta aria-[invalid=true]:ring-red-100; }
+@utility etiqueta-campo { @apply mb-1.5 block text-[13px] font-semibold text-texto; }
+@utility titulo-seccion { @apply font-display text-xl sm:text-2xl font-bold tracking-tight text-tinta; }
+@utility chip { @apply inline-flex h-9 items-center gap-1.5 rounded-full border border-linea bg-white px-4 text-[13px] font-medium text-texto transition hover:border-marca-400 hover:text-marca-700; }
+@utility chip-activo { @apply border-marca-600 bg-marca-600 text-white hover:text-white; }
+@utility sin-barra { scrollbar-width: none; }
+@utility sin-barra { &::-webkit-scrollbar { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
