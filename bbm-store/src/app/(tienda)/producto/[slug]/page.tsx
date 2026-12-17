@@ -35,7 +35,7 @@ export default async function Producto({ params }: P) {
   const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
   const stockTotal = variantes.length ? variantes.reduce((s, v) => s + Math.max(0, v.stock), 0) : p.stock;
   const disponible = !p.trackStock || stockTotal > 0;
-  const precios = variantes.length ? variantes.map((v) => v.price ?? p.price) : [p.price];
+  const precios = variantes.length ? variantes.map((v) => v.price || p.price) : [p.price];
   const off = porcentajeOff(p.price, p.compareAtPrice);
 
   const ld = {

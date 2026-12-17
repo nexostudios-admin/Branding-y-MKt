@@ -9,7 +9,7 @@ function crearConexion() {
   const url = process.env.DATABASE_URL;
   if (!url) throw new Error('Falta la variable DATABASE_URL');
   // prepare:false es necesario con el pooler de Supabase (modo transacción).
-  return postgres(url, { max: Number(process.env.DATABASE_POOL_MAX ?? 5), prepare: false, idle_timeout: 20 });
+  return postgres(url, { max: Number(process.env.DATABASE_POOL_MAX) || 5, prepare: false, idle_timeout: 20 });
 }
 
 const sql = globalForDb.sql ?? crearConexion();

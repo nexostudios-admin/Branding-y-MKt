@@ -55,7 +55,7 @@ export async function cotizar(items: z.infer<typeof lineaSchema>[]) {
       lineas.push({ ...it, nombre: pr.name, variante: null, sku: pr.sku, precio: pr.price, precioAnterior: null, cantidad: it.cantidad, subtotal: 0, slug: pr.slug, disponible: false, stock: 0, mensaje: 'Elegí una variante disponible.' });
       continue;
     }
-    const precio = v?.price ?? pr.price;
+    const precio = v?.price || pr.price;
     const anterior = v ? (v.compareAtPrice ?? (v.price == null ? pr.compareAtPrice : null)) : pr.compareAtPrice;
     const stock = pr.trackStock ? Math.max(0, v ? v.stock : pr.stock) : null;
     const disponible = stock == null || stock >= it.cantidad;
@@ -234,6 +234,12 @@ export async function cambiarEstado(pedidoId: number, nuevo: OrderStatus, nota: 
         if (it.productId) await tx.update(schema.products).set({ salesCount: sql`greatest(0, ${schema.products.salesCount} + ${-signo * it.quantity})` }).where(eq(schema.products.id, it.productId));
       }
       stockApplied = aplicar;
+    }
+    // Un pedido cancelado libera el uso del cupón; si se reactiva, lo vuelve a consumir.
+    if (pedido.couponCode && (nuevo === 'cancelado') !== (pedido.status === 'cancelado')) {
+      const delta = nuevo === 'cancelado' ? -1 : 1;
+      await tx.update(schema.coupons).set({ usedCount: sql`greatest(0, ${schema.coupons.usedCount} + ${delta})` })
+        .where(sql`upper(${schema.coupons.code}) = upper(${pedido.couponCode})`);
     }
     const [act] = await tx.update(schema.orders).set({ status: nuevo, stockApplied, updatedAt: new Date() }).where(eq(schema.orders.id, pedidoId)).returning();
     await tx.insert(schema.orderStatusHistory).values({ orderId: pedidoId, status: nuevo, note: nota, adminUserId: adminId });

@@ -29,7 +29,7 @@ export function SelectorCompra({ producto, variantes, imagen, umbral }: Props) {
   const [agregado, setAgregado] = useState(false);
 
   const variante = conVariantes ? variantes.find((v) => opciones.every((o) => v.options[o.name] === sel[o.name])) ?? null : null;
-  const precio = variante?.price ?? producto.price;
+  const precio = variante?.price || producto.price;
   const anterior = variante ? (variante.compareAtPrice ?? (variante.price == null ? producto.compareAtPrice : null)) : producto.compareAtPrice;
   const stock = !producto.trackStock ? null : conVariantes ? (variante?.stock ?? 0) : producto.stock;
   const disponible = stock == null || stock > 0;

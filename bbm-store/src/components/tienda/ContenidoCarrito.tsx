@@ -39,7 +39,7 @@ export function LineaItem({ l, cot }: { l: LineaCarrito; cot: Cotizacion | null 
             value={l.variantId ?? ''} aria-label="Cambiar variante"
             onChange={(e) => {
               const v = variantes.find((x) => x.id === Number(e.target.value));
-              if (v) cambiarVariante(l.clave, { variantId: v.id, variante: v.titulo, precio: v.precio ?? precioBase, precioAnterior: v.precioAnterior, stock: v.stock });
+              if (v) cambiarVariante(l.clave, { variantId: v.id, variante: v.titulo, precio: v.precio || precioBase, precioAnterior: v.precioAnterior, stock: v.stock });
             }}
             className="mt-1.5 h-8 max-w-full rounded-lg border border-linea bg-white pl-2 pr-7 text-[13px] text-texto"
           >

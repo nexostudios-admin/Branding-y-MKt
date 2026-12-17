@@ -37,7 +37,7 @@ function Contenido({ subcategorias, atributos, precioMin, precioMax, alAplicar }
   useEffect(() => { setMin(sp.get('min') ?? ''); setMax(sp.get('max') ?? ''); }, [sp]);
   const ir = (cambios: Record<string, string | null>) => {
     const u = new URLSearchParams(sp);
-    for (const [k, v] of Object.entries(cambios)) (v ? u.set(k, v) : u.delete(k));
+    for (const [k, v] of Object.entries(cambios)) { if (v) u.set(k, v); else u.delete(k); }
     u.delete('pagina');
     router.push(u.size ? `${ruta}?${u}` : ruta, { scroll: false });
   };

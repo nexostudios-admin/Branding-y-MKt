@@ -34,7 +34,7 @@ export async function categoriaPorSlug(slug: string) {
 const imagenN = (n: number) => sql<string | null>`(select i.url from product_images i where i.product_id = ${p.id} order by i.sort_order, i.id offset ${n} limit 1)`;
 const tieneVariantes = sql<boolean>`exists(select 1 from product_variants v where v.product_id = ${p.id} and v.active)`;
 const stockTotal = sql<number>`(case when ${tieneVariantes} then coalesce((select sum(greatest(v.stock,0)) from product_variants v where v.product_id = ${p.id} and v.active),0) else greatest(${p.stock},0) end)::int`;
-const precioMin = sql<number>`(case when ${tieneVariantes} then coalesce((select min(coalesce(v.price, ${p.price})) from product_variants v where v.product_id = ${p.id} and v.active), ${p.price}) else ${p.price} end)::int`;
+const precioMin = sql<number>`(case when ${tieneVariantes} then coalesce((select min(coalesce(nullif(v.price, 0), ${p.price})) from product_variants v where v.product_id = ${p.id} and v.active), ${p.price}) else ${p.price} end)::int`;
 const precioVaria = sql<boolean>`(${tieneVariantes} and (select count(distinct coalesce(v.price, ${p.price})) from product_variants v where v.product_id = ${p.id} and v.active) > 1)`;
 const disponible = sql<boolean>`(not ${p.trackStock} or ${stockTotal} > 0)`;
 
