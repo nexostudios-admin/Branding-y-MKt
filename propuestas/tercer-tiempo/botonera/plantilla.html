@@ -113,6 +113,9 @@ function iniciar(d){D=d;
     <div class="caja"><h2>Música y videos</h2><div class="pads" id="media">${d.media.map(padHTML).join('')}</div>
      <div class="cancion"><div class="fila"><span class="tiempo" id="tA">0:00</span><div class="prog" id="progA" title="Tocá para saltar"><i></i></div><span class="tiempo" id="tB">0:00</span></div>
      <div class="fila"><button class="btn2" id="fade">Bajar la canción de a poco (3 s)</button><button class="btn2" id="rew">⏮ Canción desde el principio</button><label class="btn2"><input type="checkbox" id="loopSong"> Repetir canción</label></div></div></div>
+    <div class="caja" style="margin-top:16px"><h2>Analizando el reel · especial navideño</h2>
+     <div class="esca-nota">Los 8 reels ya tienen el marco de Tercer Tiempo. Teclas <b>A a K</b>. Al terminar, el reel queda congelado en el último cuadro hasta que pongas el siguiente o pares el video.</div>
+     <div class="pads" id="reels">${(d.reels||[]).map(padHTML).join('')}</div></div>
     <div class="caja fx" style="margin-top:16px"><h2>Efectos</h2><div class="pads" id="fx">${d.fx.map(padHTML).join('')}</div></div>
    </div>
    <div>
@@ -143,11 +146,12 @@ function iniciar(d){D=d;
   const vid=document.getElementById('vid'),aud=new Audio(d.media.find(p=>p.tipo==='audio').src);aud.preload='auto';
   const S={aud,vid,vidId:null};window._S=S;
   const pad=id=>document.querySelector(`.pad[data-id="${id}"]`);
-  const marcar=()=>{document.querySelectorAll('#media .pad').forEach(b=>{const p=d.media.find(x=>x.id===b.dataset.id);
+  const VIDS=[...d.media,...(d.reels||[])];
+  const marcar=()=>{document.querySelectorAll('#media .pad,#reels .pad').forEach(b=>{const p=VIDS.find(x=>x.id===b.dataset.id);
     const on=p.tipo==='audio'?!aud.paused:(S.vidId===p.id&&!vid.paused);b.classList.toggle('on',on)})};
   const vol=()=>{aud.volume=master*(aud._f??1);vid.volume=master};
   function tocarVideo(p){if(S.vidId===p.id&&!vid.paused){pararVideo();return}
-    vid.src=p.src;vid.loop=!!p.loop;S.vidId=p.id;vid.muted=document.getElementById('mute').checked;vol();
+    vid.src=p.src;vid.loop=!!p.loop;S.vidId=p.id;S.queda=!!p.queda;vid.muted=document.getElementById('mute').checked;vol();
     if(p.sonido&&!vid.muted&&!aud.paused)aud.pause();
     document.getElementById('vacia').style.display='none';vid.play().catch(()=>{});
     document.getElementById('ahora').innerHTML='En pantalla: <b>'+esc(p.titulo)+'</b> · '+esc(p.sub);marcar()}
@@ -155,14 +159,15 @@ function iniciar(d){D=d;
   function tocarCancion(){if(!aud.paused){aud.pause()}else{clearInterval(S.fd);aud._f=1;vol();aud.play().catch(()=>{})}marcar()}
   function stopTodo(){aud.pause();clearInterval(S.fd);aud._f=1;pararVideo();FX.stop()}
   d.media.forEach(p=>pad(p.id).addEventListener('click',()=>p.tipo==='audio'?tocarCancion():tocarVideo(p)));
+  (d.reels||[]).forEach(p=>pad(p.id).addEventListener('click',()=>tocarVideo(p)));
   d.fx.forEach(p=>pad(p.id).addEventListener('click',()=>{const b=pad(p.id);FX.play(p.id);b.classList.add('on');setTimeout(()=>b.classList.remove('on'),p.dur*1000)}));
   ['play','pause','ended'].forEach(ev=>{aud.addEventListener(ev,marcar);vid.addEventListener(ev,marcar)});
-  vid.addEventListener('ended',()=>{if(!vid.loop)pararVideo()});
+  vid.addEventListener('ended',()=>{if(!vid.loop&&!S.queda)pararVideo();else marcar()});
   aud.addEventListener('ended',()=>{if(document.getElementById('loopSong').checked){aud.currentTime=0;aud.play()}});
   setInterval(()=>{const pa=pad('cancion');if(pa)pa.querySelector('.bar').style.width=(aud.duration?aud.currentTime/aud.duration*100:0)+'%';
     document.getElementById('tA').textContent=fmt(aud.currentTime);document.getElementById('tB').textContent=fmt(aud.duration);
     document.querySelector('#progA i').style.width=(aud.duration?aud.currentTime/aud.duration*100:0)+'%';
-    document.querySelectorAll('#media .pad').forEach(b=>{if(b.dataset.id!=='cancion')b.querySelector('.bar').style.width=(S.vidId===b.dataset.id&&vid.duration?vid.currentTime/vid.duration*100:0)+'%'})},200);
+    document.querySelectorAll('#media .pad,#reels .pad').forEach(b=>{if(b.dataset.id!=='cancion')b.querySelector('.bar').style.width=(S.vidId===b.dataset.id&&vid.duration?vid.currentTime/vid.duration*100:0)+'%'})},200);
   document.getElementById('progA').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();if(aud.duration)aud.currentTime=(e.clientX-r.left)/r.width*aud.duration});
   document.getElementById('fade').onclick=()=>{if(aud.paused)return;clearInterval(S.fd);aud._f=1;S.fd=setInterval(()=>{aud._f=Math.max(0,aud._f-0.05/1);vol();if(aud._f<=0){clearInterval(S.fd);aud.pause();aud._f=1;vol()}},150)};
   document.getElementById('rew').onclick=()=>{aud.currentTime=0};
@@ -172,8 +177,8 @@ function iniciar(d){D=d;
   document.getElementById('vstop').onclick=pararVideo;
   document.getElementById('fs').onclick=()=>{const el=document.getElementById('pant');(el.requestFullscreen||el.webkitRequestFullscreen||(()=>{})).call(el)};
   document.getElementById('salir').onclick=()=>{stopTodo();try{localStorage.removeItem(LLAVE)}catch(_){}pantallaLogin()};
-  document.getElementById('descargas').innerHTML=d.media.map(p=>`<a class="btn2" href="${esc(p.src)}" download>⬇ ${esc(p.titulo)}</a>`).join('');
-  const teclas={};[...d.media,...d.fx].forEach(p=>teclas[p.key.toLowerCase()]=p.id);
+  document.getElementById('descargas').innerHTML=VIDS.map(p=>`<a class="btn2" href="${esc(p.src)}" download>⬇ ${esc(p.titulo)}</a>`).join('');
+  const teclas={};[...VIDS,...d.fx].forEach(p=>teclas[p.key.toLowerCase()]=p.id);
   document.onkeydown=e=>{if(e.target.matches('input,textarea'))return;if(e.key==='Escape'){stopTodo();return}
     const id=teclas[e.key.toLowerCase()];if(id&&!e.repeat){e.preventDefault();pad(id).click()}};
   vol();

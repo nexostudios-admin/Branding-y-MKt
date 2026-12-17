@@ -36,7 +36,7 @@ GUION = [
         ("21:20", "1'", "Entrada de la columna", "Diego y Juan", "", "Plano de dos", "[[B·Q]] corneta · [[Z·E]] columna deportiva", "", ""),
         ("21:21", "7'", "Partido despedida de Carlos Tevez", "", "Lo que dejó la despedida de Tevez.", "Fotos fijas {{solo con permiso}}", "[[Z·R]] despedida de Tevez", "Fecha, resultado e invitados del partido: {{a cargar por Diego y Juan}}. Sin imágenes de la transmisión oficial.", ""),
         ("21:28", "7'", "Final de la Copa Argentina: River vs Belgrano", "", "Resumen de la final del sábado 19.30 y la posible triple final con Boca.", "Placa con el resultado {{a cargar el sábado}}", "[[Z·T]] final de la Copa Argentina", "Resultado y figura: {{cargar el sábado al terminar}}. Qué sería la triple final con Boca: {{confirmar con Diego y Juan}}.", ""),
-        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel en pantalla {{archivo a confirmar}} → reacciones de la mesa", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Nico (Cuervo) entrega el reel antes del domingo a las 19 h. Si es de otra cuenta, va con crédito.", ""),
+        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "8 reels con marco de Tercer Tiempo, en orden → reacciones de la mesa y del chat", "[[Z·Y]] analizando el reel · reels [[B·A]] a [[B·K]] · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Los 8 reels ya están en la botonera con el crédito de cada cuenta. Al terminar quedan congelados hasta el siguiente.", ""),
     ]),
     ("Bloque 3 · Tema principal e intervalo · Todos", "21:45 a 22:15 · tema 25' e intervalo 5'", "tema", [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
@@ -77,7 +77,7 @@ AVISOS = [
 CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·Z", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·C", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
-    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("Esc", "Corta todo")]),
+    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–K", "Reels 1 a 8"), ("Esc", "Corta todo")]),
     ("Botonera · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
 ]
 
@@ -91,7 +91,7 @@ ROLES = [
 SEMANA = [
     ("Jue 17/12", "Guion técnico; zócalos del programa en la consola y escaleta en la botonera", "Producción integral"),
     ("Vie 18/12 · 21:00", "Mecánica del juego de Harry Potter y lo que necesita en pantalla", "Guido"),
-    ("Vie 18/12 · 21:00", "Reel navideño elegido, en archivo", "Nico (Cuervo)"),
+    ("Vie 18/12 · 21:00", "Probar los 8 reels en la botonera con audio a vMix", "Mago"),
     ("Sáb 19/12 · 22:00", "Resultado de la final River vs Belgrano y datos de la despedida de Tevez", "Diego y Juan"),
     ("Sáb 19/12", "Disfraces de Papá Noel y del Grinch, gorritos, deco del estudio y regalos del amigo invisible", "Juan, Papagol y todos"),
     ("Dom 20/12 · 18:00", "Sidra, copas y pedido de comida para las 22:10", "Producción integral"),
@@ -103,7 +103,7 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input Web Browser. Resp
                  "Se atrasa el programa: se recorta el tema principal; el intervalo de las 22:10 no se mueve porque llega la comida.",
                  "Se demora la comida: el intervalo va igual, con la intro en loop y la canción, y se come durante el juego.",
                  "Falla el video de créditos: créditos navideños desde la consola."]
-PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).", "Reel navideño en archivo (Nico «Cuervo» Lahargou).",
+PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).",
               "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
               "Monami el 27/12: ¿tocan en vivo en el estudio?", "Quién cubre la operación mientras el Mago abre su regalo.",
               "Micrófonos del sketch de apertura."]
