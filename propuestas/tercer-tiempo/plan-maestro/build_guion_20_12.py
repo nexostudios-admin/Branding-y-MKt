@@ -13,11 +13,11 @@ EQUIPO = "Producción integral · Fabricio Ortega y equipo de Tercer Tiempo"
 ESTRUCTURA = [
     # hora, dur, momento, responsable, sector, qué pasa, sponsor, es_corte
     ("21:00", "20'", "Apertura", "Juan, Papagol, Diego, Fede y todos", "Live set y mesa", "Sketch de la cartita a Papá Noel, qué es Tercer Tiempo y la semana de cada uno.", "Mosca navideña las dos horas.", False),
-    ("21:20", "25'", "Columna deportiva y reel", "Diego y Juan · Cuervo", "Mesa", "Despedida de Carlos Tevez, final de la Copa Argentina y Analizando el reel navideño.", "—", False),
+    ("21:20", "25'", "Columna deportiva y reel", "Diego, Juan y Nico (Cuervo)", "Mesa", "Despedida de Carlos Tevez, final de la Copa Argentina y Analizando el reel navideño.", "—", False),
     ("21:45", "25'", "Tema principal: la Navidad", "Todos; modera Fede", "Mesa", "Recuerdos de chicos, Papá Noel y cómo la vivimos de grandes, con hijos.", "—", False),
-    ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Mesa", "Entran Tostado, pizza y empanadas.", "Tostado Café Club.", True),
+    ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Mesa", "Entran la pizza y las empanadas.", "Zócalo sponsor Tostado Café Club.", True),
     ("22:15", "30'", "Juegos del día", "Guido · el Mago y todos", "Mesa", "Juego de Harry Potter y amigo invisible.", "—", False),
-    ("22:45", "7'", "Stand up: sketch Harry", "Guido y Cuervo", "Live set", "Sketch de Guido y Cuervo.", "—", False),
+    ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "Live set", "Sketch de Guido y Nico «Cuervo» Lahargou.", "—", False),
     ("22:52", "8'", "Brindis, anuncio y cierre", "Todos · Fede y Guido", "Mesa", "Brindis con sidra, anuncio de Monami para el 27/12 y créditos navideños.", "—", False),
 ]
 
@@ -32,22 +32,22 @@ GUION = [
         ("21:05", "3'", "Presentación y qué es Tercer Tiempo", "Fede", "Bienvenida al especial de Navidad y el significado de Tercer Tiempo.", "Plano de Fede", "[[Z·W]] bienvenida · bajar la canción de a poco", "Ideas guía, no texto leído. Pie: «A ver cómo llegó cada uno».", ""),
         ("21:08", "12'", "El equipo y la semana de cada uno", "Todos", "Unos 2' por integrante: cómo llega y qué le pasó en la semana.", "Plano del que habla y general de mesa", "[[Z·1]] a [[Z·6]] nombre e Instagram de cada uno", "Aviso a los 10'. Pie de Fede a la columna deportiva.", ""),
     ]),
-    ("Bloque 2 · Columna deportiva y reel · Diego, Juan y Cuervo", "21:20 a 21:45 · 25 minutos", "deportiva", [
+    ("Bloque 2 · Columna deportiva y reel · Diego, Juan y Nico «Cuervo» Lahargou", "21:20 a 21:45 · 25 minutos", "deportiva", [
         ("21:20", "1'", "Entrada de la columna", "Diego y Juan", "", "Plano de dos", "[[B·Q]] corneta · [[Z·E]] columna deportiva", "", ""),
         ("21:21", "7'", "Partido despedida de Carlos Tevez", "", "Lo que dejó la despedida de Tevez.", "Fotos fijas {{solo con permiso}}", "[[Z·R]] despedida de Tevez", "Fecha, resultado e invitados del partido: {{a cargar por Diego y Juan}}. Sin imágenes de la transmisión oficial.", ""),
         ("21:28", "7'", "Final de la Copa Argentina: River vs Belgrano", "", "Resumen de la final del sábado 19.30 y la posible triple final con Boca.", "Placa con el resultado {{a cargar el sábado}}", "[[Z·T]] final de la Copa Argentina", "Resultado y figura: {{cargar el sábado al terminar}}. Qué sería la triple final con Boca: {{confirmar con Diego y Juan}}.", ""),
-        ("21:35", "10'", "Analizando el reel: especial navideño", "Cuervo", "Participan todos.", "Reel en pantalla {{archivo a confirmar}} → reacciones de la mesa", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Cuervo entrega el reel antes del domingo a las 19 h. Si es de otra cuenta, va con crédito.", ""),
+        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel en pantalla {{archivo a confirmar}} → reacciones de la mesa", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Nico (Cuervo) entrega el reel antes del domingo a las 19 h. Si es de otra cuenta, va con crédito.", ""),
     ]),
     ("Bloque 3 · Tema principal e intervalo · Todos", "21:45 a 22:15 · tema 25' e intervalo 5'", "tema", [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
         ("21:47", "21'", "La Navidad", "Todos", "Cómo te preparabas para las fiestas de chico, cómo te enteraste de que Papá Noel no existía, recuerdos y reflexiones, cómo la vemos ahora de grandes, con hijos.", "Orador, reacciones y general", "Micrófonos de mesa · comentarios del chat con el cartel de la consola", "Fede modera y reparte la palabra. Si prende, se estira hasta las 22:08.", ""),
         ("22:08", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z·U]] fuera", "Pie: «Llega la comida, ya volvemos».", ""),
-        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran Tostado, pizza y empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] intervalo con Tostado", "Mención a Tostado Café Club {{texto a confirmar}}. Se vuelve a las 22:15.", "sep"),
+        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
         ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · [[B·R]] correcto · [[B·T]] error · [[B·U]] suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
         ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · [[B·W]] redoble antes de cada regalo · [[B·I]] aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
-        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Cuervo", "", "Live set · plano de dos", "[[Z·A]] stand up · [[B·E]] ba-dum-tss · [[B·I]] aplausos", "Micrófono de mano.", ""),
+        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · [[B·E]] ba-dum-tss · [[B·I]] aplausos", "Micrófono de mano.", ""),
         ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "[[B·P]] cuenta 3-2-1 · [[Z·S]] brindis · [[Z·Z]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
         ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede", "[[B·W]] redoble · [[Z·D]] Monami · [[Z·C]] próximo programa 27/12", "Cómo participa Monami: {{¿tocan en vivo en el estudio? confirmar}}.", ""),
         ("22:58", "2'", "Despedida y créditos navideños", "Fede y Guido", "", "Créditos navideños a pantalla completa", "Consola: créditos Navidad, o [[B·6]] video de créditos · [[B·1]] canción oficial", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
@@ -65,17 +65,17 @@ TEMAS = [
 RONDAS = [
     ("Apertura · 21:00", "Sketch: la cartita", "Juan es Papá Noel, Papagol es el Grinch y Diego es Juancito. Vestuario: disfraz de Papá Noel y del Grinch."),
     ("Juegos · 22:15", "Harry Potter y amigo invisible", "Guido conduce el juego de Harry Potter; mecánica {{a definir}}. Después, amigo invisible con el Mago y todos."),
-    ("Stand up · 22:45", "Sketch Harry", "Guido y Cuervo en el live set, con micrófono de mano."),
+    ("Stand up · 22:45", "Sketch Harry", "Guido y Nico «Cuervo» Lahargou en el live set, con micrófono de mano."),
 ]
 AVISOS = [
     ("Marcas", "En pantalla va «Harry Potter» como texto, sin logos oficiales de la saga.", True),
     ("Derechos", "Reel, videos y música de terceros se muestran con crédito y sin audio con derechos: YouTube puede silenciar el vivo.", True),
-    ("Comida", "Intervalo de 5' a las 22:10: Tostado, pizza y empanadas. Mención a Tostado Café Club.", False),
+    ("Comida", "Intervalo de 5' a las 22:10: pizza y empanadas, con el zócalo sponsor de Tostado Café Club (Av. Cabildo 2700).", False),
     ("Clip", "El sketch de apertura y el amigo invisible son los clips más probables: grabar aparte la cámara general.", False),
 ]
 
 CODIGOS = [
-    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Intervalo · Tostado")]),
+    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·Z", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·C", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
     ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("Esc", "Corta todo")]),
     ("Botonera · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
@@ -91,7 +91,7 @@ ROLES = [
 SEMANA = [
     ("Jue 17/12", "Guion técnico; zócalos del programa en la consola y escaleta en la botonera", "Producción integral"),
     ("Vie 18/12 · 21:00", "Mecánica del juego de Harry Potter y lo que necesita en pantalla", "Guido"),
-    ("Vie 18/12 · 21:00", "Reel navideño elegido, en archivo", "Cuervo"),
+    ("Vie 18/12 · 21:00", "Reel navideño elegido, en archivo", "Nico (Cuervo)"),
     ("Sáb 19/12 · 22:00", "Resultado de la final River vs Belgrano y datos de la despedida de Tevez", "Diego y Juan"),
     ("Sáb 19/12", "Disfraces de Papá Noel y del Grinch, gorritos, deco del estudio y regalos del amigo invisible", "Juan, Papagol y todos"),
     ("Dom 20/12 · 18:00", "Sidra, copas y pedido de comida para las 22:10", "Producción integral"),
@@ -103,10 +103,10 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input Web Browser. Resp
                  "Se atrasa el programa: se recorta el tema principal; el intervalo de las 22:10 no se mueve porque llega la comida.",
                  "Se demora la comida: el intervalo va igual, con la intro en loop y la canción, y se come durante el juego.",
                  "Falla el video de créditos: créditos navideños desde la consola."]
-PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).", "Reel navideño en archivo (Cuervo).",
+PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).", "Reel navideño en archivo (Nico «Cuervo» Lahargou).",
               "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
               "Monami el 27/12: ¿tocan en vivo en el estudio?", "Quién cubre la operación mientras el Mago abre su regalo.",
-              "Micrófonos del sketch de apertura.", "Texto de la mención a Tostado Café Club."]
+              "Micrófonos del sketch de apertura."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
            "Lunes: clips del sketch de apertura, el amigo invisible y el brindis.",
            "Lunes: anunciar en redes a Monami para el 27/12."]
@@ -266,16 +266,16 @@ td.opc, td .opc { color:var(--gris); }
 <p>Arranca con el sketch de la cartita a Papá Noel. La columna llega un día después de la final de la Copa Argentina: los datos se cargan el sábado a la noche y no se improvisan.</p></div>
 {tabla(GUION[0:2])}</section>""")
     h.append(f"""<section class="g"><div class="top"><div><div class="kick">03 · Guion técnico · 21:45 a 22:15</div><h2>Tema principal<br><span class="h">e intervalo.</span></h2></div>
-<p>La Navidad, con todos en la mesa. A las 22:10 se corta 5 minutos para que entre la comida: Tostado, pizza y empanadas.</p></div>
+<p>La Navidad, con todos en la mesa. A las 22:10 se corta 5 minutos para que entre la comida (pizza y empanadas), con el zócalo sponsor de Tostado.</p></div>
 {tabla(GUION[2:3])}</section>""")
     h.append(f"""<section class="g"><div class="top"><div><div class="kick">04 · Guion técnico · 22:15 a 23:00</div><h2>Juegos, stand up<br><span class="h">y brindis.</span></h2></div>
-<p>Juego de Harry Potter con Guido, amigo invisible con el Mago, el sketch Harry de Guido y Cuervo, brindis con sidra y el anuncio de Monami para el cierre del año.</p></div>
+<p>Juego de Harry Potter con Guido, amigo invisible con el Mago, el sketch Harry de Guido y Nico «Cuervo» Lahargou, brindis con sidra y el anuncio de Monami para el cierre del año.</p></div>
 {tabla(GUION[3:])}</section>""")
     temas = "".join(f'<div class="card{" n" if i == 0 else ""}"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p>{f"<p><b>Pregunta:</b> {q}</p>" if q else ""}</div>' for i, (k, t, d, q) in enumerate(TEMAS))
     rondas = "".join(f'<div class="card"><div class="k">{k}</div><div class="t">{t}</div><p>{d}</p></div>' for k, t, d in RONDAS)
     avisos = "".join(f'<div class="card{" a" if a else ""}"><div class="k">{k}</div><p>{d}</p></div>' for k, d, a in AVISOS)
     h.append(f"""<section><div class="top"><div><div class="kick">05 · Contenidos del domingo</div><h2>Tema principal<br><span class="h">y sketches.</span></h2></div>
-<p>El tema es la Navidad y participan todos. Los sketches los hacen Juan, Papagol y Diego en la apertura, y Guido y Cuervo en el stand up.</p></div>
+<p>El tema es la Navidad y participan todos. Los sketches los hacen Juan, Papagol y Diego en la apertura, y Guido y Nico «Cuervo» Lahargou en el stand up.</p></div>
 <h3>Tema principal: <em>la Navidad</em></h3><div class="grid3">{temas}</div>
 <h3>Sketches y <em>juegos</em></h3><div class="grid3">{rondas}</div>
 <div class="grid4" style="margin-top:3mm">{avisos}</div></section>""")
