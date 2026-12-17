@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BBM STORE · Bazar, blanquería, mueblería e indumentaria</title>
+<meta name="description" content="Tu tienda online de bazar, blanquería, mueblería e indumentaria. Envíos a todo el país, cuotas sin interés y atención por WhatsApp.">
+<meta name="theme-color" content="#1534C8">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<!-- Barra superior -->
+<div class="topbar">
+  <div class="contenedor topbar__in">
+    <span><i data-i="camion"></i>Envíos a todo el país</span>
+    <span><i data-i="tarjeta"></i>3 y 6 cuotas sin interés</span>
+    <span><i data-i="escudo"></i>Compra 100% segura</span>
+    <span><i data-i="wa"></i>Atención por WhatsApp</span>
+  </div>
+</div>
+
+<!-- Encabezado -->
+<header class="header">
+  <div class="contenedor header__in">
+    <button class="icono-btn solo-movil" id="btnMenu" aria-label="Abrir categorías"><i data-i="menu"></i></button>
+    <a href="#inicio" class="marca" aria-label="BBM Store, inicio">
+      <img src="img/isotipo-azul.png" alt="" class="marca__iso marca__iso--azul">
+      <img src="img/isotipo-blanco.png" alt="" class="marca__iso marca__iso--blanco">
+      <span class="marca__txt">BBM<br>STORE</span>
+    </a>
+    <form class="buscador" id="buscador" role="search">
+      <input type="search" id="q" placeholder="Buscar productos…" aria-label="Buscar productos" autocomplete="off">
+      <button type="submit" aria-label="Buscar"><i data-i="lupa"></i></button>
+    </form>
+    <div class="header__acc">
+      <button class="acc solo-desk" data-ver="favoritos"><i data-i="corazon"></i><span><b>Favoritos</b><small id="favTxt">Guardados</small></span></button>
+      <button class="acc" id="btnCarrito" aria-label="Abrir carrito">
+        <span class="acc__ico"><i data-i="carrito"></i><em class="burbuja" id="cantCarrito">0</em></span>
+        <span class="solo-desk"><b>Carrito</b><small id="totalCarrito">$0</small></span>
+      </button>
+    </div>
+  </div>
+  <nav class="nav" id="nav">
+    <div class="contenedor nav__in">
+      <button class="nav__cat solo-desk" data-ver="todo"><i data-i="menu"></i>Categorías</button>
+      <a href="#catalogo" data-cat="bazar">Bazar</a>
+      <a href="#catalogo" data-cat="blanqueria">Blanquería</a>
+      <a href="#catalogo" data-cat="muebleria">Mueblería</a>
+      <a href="#catalogo" data-cat="indumentaria">Indumentaria</a>
+      <a href="#catalogo" data-ver="ofertas">Ofertas</a>
+      <a href="#catalogo" data-ver="novedades">Novedades</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main id="inicio">
+
+  <!-- Portada -->
+  <section class="hero">
+    <div class="contenedor hero__in">
+      <div class="hero__txt">
+        <span class="etiqueta">Envíos a todo el país</span>
+        <h1>Todo lo que necesitás, en un solo lugar</h1>
+        <p>Bazar, blanquería, mueblería e indumentaria con la mejor calidad y al mejor precio.</p>
+        <a href="#catalogo" class="btn btn--blanco" data-ver="todo">Ver productos</a>
+      </div>
+      <div class="hero__arte" aria-hidden="true">
+        <div class="hero__aro"></div>
+        <img src="img/logo-blanco-3d.png" alt="" class="hero__logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="beneficios contenedor">
+    <div><i data-i="camion"></i><p><b>Envíos rápidos</b>a todo el país</p></div>
+    <div><i data-i="candado"></i><p><b>Compra segura</b>Tus datos protegidos</p></div>
+    <div><i data-i="wa"></i><p><b>Atención personalizada</b>por WhatsApp</p></div>
+    <div><i data-i="caja"></i><p><b>Miles de productos</b>y nuevas ofertas</p></div>
+  </section>
+
+  <!-- Categorías -->
+  <section class="seccion contenedor" id="categorias">
+    <div class="seccion__cab">
+      <h2>Comprá por categoría</h2>
+      <a href="#catalogo" class="ver-todo" data-ver="todo">Ver todas<span class="largo"> las categorías</span> <i data-i="flecha"></i></a>
+    </div>
+    <div class="cats" id="cats"></div>
+  </section>
+
+  <!-- Banners -->
+  <section class="banners contenedor">
+    <a href="#catalogo" class="banner banner--azul" data-ver="ofertas">
+      <div>
+        <small>Ofertas imperdibles</small>
+        <strong>Hasta 40% OFF</strong>
+        <span class="btn btn--borde-blanco">Ver ofertas</span>
+      </div>
+      <span class="sello" aria-hidden="true">%</span>
+    </a>
+    <a href="#catalogo" class="banner banner--gris" data-ver="novedades">
+      <div>
+        <small>Nuevos productos</small>
+        <strong>Renová tu hogar</strong>
+        <span class="btn btn--borde">Ver novedades</span>
+      </div>
+      <span class="banner__arte" id="bannerArte" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- Catálogo -->
+  <section class="seccion contenedor" id="catalogo">
+    <div class="seccion__cab">
+      <h2 id="catTitulo">Los más vendidos</h2>
+      <a href="#catalogo" class="ver-todo" id="verTodos" data-ver="todo">Ver todos <i data-i="flecha"></i></a>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="grilla" id="grilla"></div>
+    <p class="vacio" id="vacio" hidden>No encontramos productos. Probá con otra búsqueda o <a href="#catalogo" data-ver="todo">mirá todo el catálogo</a>.</p>
+  </section>
+
+  <!-- Franja de confianza -->
+  <section class="franja">
+    <div class="contenedor franja__in">
+      <div><i data-i="escudo"></i><p><b>Compra 100% segura</b>Protegemos tus datos</p></div>
+      <div><i data-i="camion"></i><p><b>Envíos a todo el país</b>Llegamos donde estés</p></div>
+      <div><i data-i="wa"></i><p><b>Atención por WhatsApp</b>Respondemos al instante</p></div>
+      <div><i data-i="tarjeta"></i><p><b>Múltiples medios de pago</b>Tarjetas y transferencias</p></div>
+    </div>
+  </section>
+
+  <!-- Cómo comprar -->
+  <section class="seccion contenedor" id="como-comprar">
+    <h2 class="centrado">¿Cómo comprar?</h2>
+    <ol class="pasos">
+      <li><span><i data-i="carrito"></i></span><b>Elegí tus productos</b>Explorá y agregá al carrito</li>
+      <li><span><i data-i="lista"></i></span><b>Revisá tu carrito</b>Confirmá tus productos</li>
+      <li><span><i data-i="usuario"></i></span><b>Completá tus datos</b>Ingresá tu información</li>
+      <li><span><i data-i="check"></i></span><b>Confirmá tu pedido</b>Revisá el resumen</li>
+      <li><span><i data-i="wa"></i></span><b>Enviamos a WhatsApp</b>Te redirigimos automáticamente</li>
+      <li><span><i data-i="charla"></i></span><b>Te contactamos</b>Coordinamos tu compra</li>
+    </ol>
+  </section>
+</main>
+
+<!-- Pie -->
+<footer class="pie" id="contacto">
+  <div class="contenedor pie__in">
+    <div class="pie__marca">
+      <a href="#inicio" class="marca"><img src="img/isotipo-azul.png" alt="" class="marca__iso"><span class="marca__txt">BBM<br>STORE</span></a>
+      <p>Tu tienda online de bazar, blanquería, mueblería e indumentaria. Calidad, precio y confianza.</p>
+      <div class="redes">
+        <a id="lnkIg" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i data-i="ig"></i></a>
+        <a id="lnkFb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><i data-i="fb"></i></a>
+        <a class="js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-i="wa"></i></a>
+      </div>
+    </div>
+    <div class="pie__der">
+      <form class="news" id="news">
+        <div><b>Recibí nuestras ofertas</b><small>Sumate a nuestra lista de difusión por WhatsApp</small></div>
+        <div class="news__campo"><input type="text" id="newsNombre" placeholder="Tu nombre" aria-label="Tu nombre"><button class="btn btn--azul">Suscribirme</button></div>
+      </form>
+      <div class="pie__cols">
+        <div><h4>Categorías</h4><ul>
+          <li><a href="#catalogo" data-cat="bazar">Bazar</a></li><li><a href="#catalogo" data-cat="blanqueria">Blanquería</a></li>
+          <li><a href="#catalogo" data-cat="muebleria">Mueblería</a></li><li><a href="#catalogo" data-cat="indumentaria">Indumentaria</a></li>
+          <li><a href="#catalogo" data-ver="ofertas">Ofertas</a></li><li><a href="#catalogo" data-ver="novedades">Novedades</a></li></ul></div>
+        <div><h4>Información</h4><ul>
+          <li><a href="#como-comprar">Cómo comprar</a></li>
+          <li><a href="#" class="js-info" data-tema="envios">Envíos</a></li>
+          <li><a href="#" class="js-info" data-tema="pagos">Formas de pago</a></li>
+          <li><a href="#" class="js-info" data-tema="cambios">Cambios y devoluciones</a></li></ul></div>
+        <div><h4>Contacto</h4><ul class="contacto">
+          <li><i data-i="wa"></i><a class="js-wa" href="#" target="_blank" rel="noopener" id="telTxt"></a></li>
+          <li><i data-i="mail"></i><a id="mailTxt" href="#"></a></li>
+          <li><i data-i="reloj"></i><span id="horarioTxt"></span></li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div class="contenedor pie__base">
+    <span>© <span id="anio"></span> BBM STORE · Todos los derechos reservados</span>
+    <span class="pagos-chips"><em>Visa</em><em>Mastercard</em><em>Amex</em><em>Mercado Pago</em><em>Transferencia</em></span>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-flotante js-wa" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><i data-i="wa"></i></a>
+
+<!-- Barra inferior (celular) -->
+<nav class="barra-movil" aria-label="Navegación">
+  <a href="#inicio"><i data-i="casa"></i>Inicio</a>
+  <a href="#categorias"><i data-i="grilla"></i>Categorías</a>
+  <a href="#catalogo" data-ver="favoritos"><i data-i="corazon"></i>Favoritos</a>
+  <button id="btnCarritoMovil"><span class="acc__ico"><i data-i="carrito"></i><em class="burbuja" id="cantCarritoMovil">0</em></span>Carrito</button>
+  <a class="js-wa" href="#" target="_blank" rel="noopener"><i data-i="wa"></i>Ayuda</a>
+</nav>
+
+<!-- Menú de categorías (celular) -->
+<div class="capa" id="capaMenu" hidden></div>
+<aside class="menu-movil" id="menuMovil" aria-label="Categorías" hidden>
+  <div class="panel__cab"><b>Categorías</b><button class="icono-btn" data-cerrar aria-label="Cerrar"><i data-i="x"></i></button></div>
+  <div class="menu-movil__lista">
+    <a href="#catalogo" data-ver="todo">Todos los productos</a>
+    <a href="#catalogo" data-cat="bazar">Bazar</a><a href="#catalogo" data-cat="blanqueria">Blanquería</a>
+    <a href="#catalogo" data-cat="muebleria">Mueblería</a><a href="#catalogo" data-cat="indumentaria">Indumentaria</a>
+    <a href="#catalogo" data-ver="ofertas">Ofertas</a><a href="#catalogo" data-ver="novedades">Novedades</a>
+    <a href="#catalogo" data-ver="favoritos">Mis favoritos</a><a href="#contacto">Contacto</a>
+  </div>
+</aside>
+
+<!-- Carrito y checkout -->
+<div class="capa" id="capaCarrito" hidden></div>
+<aside class="carrito" id="carrito" aria-label="Carrito" hidden>
+  <div class="panel__cab">
+    <button class="icono-btn" id="carritoAtras" aria-label="Volver" hidden><i data-i="atras"></i></button>
+    <b id="carritoTitulo">Mi carrito</b>
+    <button class="icono-btn" data-cerrar aria-label="Cerrar"><i data-i="x"></i></button>
+  </div>
+
+  <!-- Paso 1: productos -->
+  <div class="carrito__paso" id="paso1">
+    <ul class="items" id="items"></ul>
+    <div class="carrito__vacio" id="carritoVacio"><i data-i="carrito"></i><p>Tu carrito está vacío</p><button class="btn btn--azul" data-cerrar>Ver productos</button></div>
+  </div>
+
+  <!-- Paso 2: datos -->
+  <form class="carrito__paso datos" id="paso2" hidden novalidate>
+    <label>Nombre y apellido<input name="nombre" required autocomplete="name"></label>
+    <label>Teléfono<input name="telefono" type="tel" required autocomplete="tel" placeholder="11 1234 5678"></label>
+    <fieldset><legend>Entrega</legend>
+      <label class="opcion"><input type="radio" name="entrega" value="envio" checked> Envío a domicilio</label>
+      <label class="opcion"><input type="radio" name="entrega" value="retiro"> Retiro / coordinar entrega</label>
+    </fieldset>
+    <div id="camposEnvio">
+      <label>Dirección<input name="direccion" autocomplete="street-address" placeholder="Calle, número, piso"></label>
+      <div class="dos"><label>Localidad<input name="localidad" autocomplete="address-level2"></label><label>Provincia<input name="provincia" autocomplete="address-level1"></label></div>
+      <label>Código postal<input name="cp" autocomplete="postal-code" inputmode="numeric"></label>
+    </div>
+    <label>Forma de pago<select name="pago" id="selPago"></select></label>
+    <label>Notas (opcional)<textarea name="notas" rows="2" placeholder="Horario para recibir, aclaraciones…"></textarea></label>
+    <p class="error" id="errorDatos" hidden></p>
+  </form>
+
+  <!-- Paso 3: resumen -->
+  <div class="carrito__paso" id="paso3" hidden>
+    <div class="resumen" id="resumen"></div>
+    <p class="aviso"><i data-i="wa"></i>Al confirmar se abre WhatsApp con tu pedido listo para enviar. Te respondemos para coordinar el pago y la entrega.</p>
+  </div>
+
+  <div class="carrito__pie" id="carritoPie">
+    <div class="fila"><span>Subtotal</span><span id="subtotal">$0</span></div>
+    <div class="fila"><span>Envío</span><span id="envio">$0</span></div>
+    <p class="envio-gratis" id="envioGratis"></p>
+    <div class="fila fila--total"><span>Total</span><span id="total">$0</span></div>
+    <button class="btn btn--azul btn--ancho" id="btnAvanzar">Finalizar compra <i data-i="wa"></i></button>
+  </div>
+</aside>
+
+<!-- Ventana de información -->
+<dialog class="info" id="info"><button class="icono-btn" data-cerrar-info aria-label="Cerrar"><i data-i="x"></i></button><div id="infoTxt"></div></dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/productos.js"></script>
+<script src="js/tienda.js"></script>
+</body>
+</html>
