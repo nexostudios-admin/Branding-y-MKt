@@ -1,6 +1,6 @@
 # Catálogo importado desde Drive · puntos para revisar
 
-Se cargaron **398 productos** sin precio (“a consultar”) y sin control de stock. Todo se corrige desde el panel (Productos).
+Se cargaron **423 productos** sin precio (“a consultar”) y sin control de stock. Todo se corrige desde el panel (Productos).
 
 - Fotos: optimizadas a WebP con una marca chica de BBM en la esquina. Los originales siguen en Drive.
 - Videos: todavía no se publicaron en la tienda.
@@ -315,6 +315,21 @@ Se cargaron **398 productos** sin precio (“a consultar”) y sin control de st
 | [Molde para muffins antiadherente color cobre](/producto/molde-muffins-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/MUFFINS | DUDA: el nombre del archivo y la etiqueta dicen 12 cupcakes, pero la bandeja fotografiada muestra 6 cavidades. No se puso cantidad en el nombre. |
 | [Tartera desmontable antiadherente color cobre 27 cm](/producto/tartera-desmontable-antiadherente-cobre-27-cm-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/TARTERAS | Medida y código MTAD01 leídos en la etiqueta. Subcarpeta con más fotos sin revisar. |
 | [Placa para galletitas antiadherente color cobre](/producto/placa-galletitas-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/ASADERA GALLETAS | Medida no visible. La foto muestra leves marcas de uso en la superficie. |
+| [Rallador mandolina con contenedor y 4 cuchillas](/producto/mandolina-rallador-con-contenedor-hudson) | FOTOS/HUDSON/UTENSILIOS/MANDOLINA SLICER 4 CUCHILLAS CON CONTENEDOR DE 18.L | El nombre de carpeta dice 'contenedor de 18.L' (probablemente 1,8 L); no se puso capacidad en el nombre. En la foto se ven 3 cuchillas sueltas + la montada. |
+| [Apoya fuentes de corcho 18 cm](/producto/apoya-fuentes-de-corcho-18-cm-hudson) | FOTOS/HUDSON/UTENSILIOS/APOYA FUENTES DE CORCHO DE 18 CM DE DIAMETRO | Medida tomada del nombre de la carpeta. |
+| [Cernidor de harina de acero inoxidable](/producto/cernidor-de-harina-acero-inoxidable-hudson) | FOTOS/HUDSON/UTENSILIOS/CERNIDOR | Se descartó la foto collage de 2025 (imagen genérica sin marca visible). |
+| [Set de 6 utensilios de nylon con mango de acero y base colgante MasterChef](/producto/set-6-utensilios-nylon-mango-acero-con-base-masterchef-hudson) | FOTOS/HUDSON/UTENSILIOS/SET 6 UTENSILIOS DE NYLON c/BASE COLGANTE | Es el set con base; los utensilios sueltos ya están como utensilios-de-nylon-mango-acero-hudson. Verificar si se quiere como producto aparte. |
+| [Set de 6 utensilios de nylon con mango de madera y vaso](/producto/set-6-utensilios-nylon-con-vaso-hudson) | FOTOS/HUDSON/UTENSILIOS/SET DE 6 UTENSILIOS C/ MANGO DE MADERA CON VASO | 01 = vaso gris; 02 = vaso blanco (en esa foto no se ven los mangos de madera). Fotos de catálogo con fondo blanco. |
+| [Salero / pimentero de vidrio con tapa de acero](/producto/salero-pimentero-de-vidrio-hudson) | FOTOS/HUDSON/UTENSILIOS/SALERO | Se vende por unidad o por par: no se sabe. |
+| [Exprimidor de limones manual tipo pinza](/producto/exprimidor-de-limones-manual-hudson) | FOTOS/HUDSON/UTENSILIOS/EXPRIMIDOR CITRICO | Carpeta con 4 fotos; se miró 1. Podría haber otros colores en las fotos restantes. |
+| [Espumadera colador de alambre de acero](/producto/espumadera-colador-de-alambre-acero-hudson) | FOTOS/HUDSON/UTENSILIOS (foto suelta 'Diseño sin título (1)') | Foto collage de diseño propio, sin precios. |
+| [Cafetera italiana de acero inoxidable negra](/producto/cafetera-italiana-acero-inoxidable-negra-hudson) | FOTOS/HUDSON/CAFETERAS/ITALAINAS NEGRO ACERO | Capacidades leídas en las cajas (12 cups, 9 tazas, 6 cups). Modelo distinto a la mirror (mango plástico negro). Categoría: no hay slug de cafeteras manuales; se usó bazar-cocina (otras cafeteras de Hudson podrían estar en otra categoría, unificar). |
+| [Molde para flan y budín savarín antiadherente cobre 25 cm](/producto/molde-savarin-flan-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/BUDIN/SAVARIN | Medida 25 x 8 cm leída en la etiqueta. Hay otro archivo cuyo nombre dice '28,4x26,5x7,5 cm' (posible segunda medida, no verificada). |
+| [Asadera cuadrada antiadherente cobre 22,5 cm](/producto/asadera-cuadrada-antiadherente-cobre-22-5-cm-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/ASADERAS/ASADERA 22.5 | Medida leída en la etiqueta. |
+| [Asadera rectangular antiadherente cobre](/producto/asadera-rectangular-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/ASADERAS (fotos sueltas) | 01 = 37,5 x 25,5 cm; 02 = 34 x 24 cm (medidas leídas en etiquetas). Es la versión cobre; la negra 35 x 27 cm ya está cargada como asadera-antiadherente-negra-35x27-cm-hudson (medidas distintas). Quedan 4 fotos sin revisar en la carpeta. |
+| [Tortera desmontable antiadherente cobre 24 cm](/producto/tortera-desmontable-antiadherente-cobre-24-cm-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/TORTERAS (fotos sueltas) | Medida leída en la etiqueta. Distinta de la tartera desmontable de borde ondulado ya cargada. |
+| [Molde desmontable para pan dulce antiadherente cobre](/producto/molde-desmontable-pan-dulce-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/TORTERAS/MTD06 | Código MTD06 (nombre de carpeta). 'Pan dulce' se lee parcialmente en la etiqueta; medida no visible. |
+| [Molde redondo para torta antiadherente cobre](/producto/molde-para-torta-redondo-antiadherente-cobre-hudson) | FOTOS/HUDSON/MOLDES ANTIADHERENTE/TORTERAS/MTF03 | Código MTF03 (nombre de carpeta). No se ve traba: parece de base fija, aunque la etiqueta dice 'springform'. Medida no visible; quedan 3 fotos sin revisar. |
 
 ## Material de Drive que no se cargó
 
@@ -381,3 +396,11 @@ Se cargaron **398 productos** sin precio (“a consultar”) y sin control de st
 - hudson2: TOTAL BLACK: ~6 fotos sin revisar
 - hudson2: STONE FORJADO GRANITO: subcarpetas por medida de SARTENES y algunas subcarpetas de LINEA STONE FORJADO sin listar
 - hudson2: PAVAS: páginas adicionales de SILBADORA MADERA y PICO MATERO MADERA sin leer
+- hudson3: UTENSILIOS/MAZO: ya cargado como martillo-ablandador-de-carne-hudson (mismo martillo de aluminio con mango negro)
+- hudson3: UTENSILIOS/SET ESPECIEROS DE VIDRIO Y ACERO INOX. - 5 PZS: ya cargado como rack-especieros-tapa-acero-hudson (rack de 4 especieros con tapa de acero)
+- hudson3: UTENSILIOS (foto suelta WhatsApp 2023-09-18 11.35.30): ya cargado como utensilios-de-nylon-mango-acero-hudson
+- hudson3: UTENSILIOS (foto suelta WhatsApp 2023-05-29 11.05.12, espumadera de nylon mango acero): ya cargado como utensilios-de-nylon-mango-acero-hudson
+- hudson3: UTENSILIOS (foto suelta WhatsApp 2023-09-18 11.35.12): ya cargado como utensilios-de-nylon-mango-madera-hudson
+- hudson3: UTENSILIOS/CERNIDOR (foto collage 2025-11-03): descartada, imagen genérica sin marca; el producto se cargó con la otra foto
+- hudson3: CAFETERAS/EMBOLO BLANCO: color blanco de la cafetera de émbolo ya cargada como cafetera-embolo-prensa-francesa-hudson (800 ml según la caja) y del set ya cargado set-cafetera-embolo-con-2-vasos-doble-pared-hudson (variante Blanco). No se creó producto; sugerencia: agregar Terminación "Blanco" a cafetera-embolo-prensa-francesa-hudson. Fotos útiles: 1C1Lmgb8S5BHf1natBoU1V1AL_NuXSFDk (cafetera con caja 800 ml), 14G6UQeTJGrRGpkRlDl6aj0v-cN4wXTD7 (con 2 vasos); videos 1itU7sxWBzCL3vUhfHKLWXwjrtnxhsvaq, 1GbB10klXgtdoZd56nIl2a52hwkTumRO2
+- hudson3: MOLDES ANTIADHERENTE/ASADERAS NEGRO, PIZZERAS, ASADERA GALLETAS, BUDINERA, MUFFINS, TARTERAS: fuera del alcance (ya procesadas en tandas anteriores)
