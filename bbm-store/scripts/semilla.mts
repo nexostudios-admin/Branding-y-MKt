@@ -10,6 +10,7 @@ const ARBOL: Record<string, { descripcion: string; hijos: string[] }> = {
   Mueblería: { descripcion: 'Colchones, sommiers, mesas, sillas y muebles para cada ambiente.', hijos: ['Colchones y sommiers', 'Mesas', 'Sillas', 'Sillones', 'Escritorios', 'Muebles para dormitorio', 'Muebles para living', 'Organizadores'] },
   Electrodomésticos: { descripcion: 'Pequeños electrodomésticos para la cocina y el hogar.', hijos: ['Cocina', 'Hogar'] },
   Indumentaria: { descripcion: 'Ropa, calzado y accesorios para hombre, mujer y unisex.', hijos: ['Hombre', 'Mujer', 'Unisex', 'Remeras', 'Pantalones', 'Camperas', 'Buzos', 'Calzado', 'Accesorios'] },
+  'Aire libre y recreación': { descripcion: 'Bicicletas para chicos y grandes: mountain bike, urbanas e infantiles.', hijos: ['Bicicletas'] },
 };
 
 let orden = 0;

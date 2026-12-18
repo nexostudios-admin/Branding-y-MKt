@@ -8,12 +8,12 @@ const sitio = URL_SITIO;
 export const metadata: Metadata = {
   metadataBase: new URL(sitio),
   title: { default: 'BBM STORE · Bazar, blanquería, mueblería e indumentaria', template: '%s · BBM STORE' },
-  description: 'Tienda online de bazar, blanquería, mueblería, electrodomésticos e indumentaria. Comprá online y confirmá tu pedido por WhatsApp.',
+  description: 'Tienda online de bazar, blanquería, mueblería, electrodomésticos, indumentaria y bicicletas. Comprá online y confirmá tu pedido por WhatsApp.',
   icons: { icon: '/marca/favicon.png', apple: '/marca/isotipo-azul.png' },
   openGraph: {
     type: 'website', locale: 'es_AR', siteName: 'BBM STORE', url: '/',
     title: 'BBM STORE · Todo para tu casa y tu estilo',
-    description: 'Bazar, blanquería, mueblería, electrodomésticos e indumentaria. Armá tu pedido y confirmalo por WhatsApp.',
+    description: 'Bazar, blanquería, mueblería, electrodomésticos, indumentaria y bicicletas. Armá tu pedido y confirmalo por WhatsApp.',
     images: [{ url: '/marca/compartir.png', width: 1200, height: 630, alt: 'BBM STORE' }],
   },
   twitter: { card: 'summary_large_image', images: ['/marca/compartir.png'] },

@@ -34,9 +34,9 @@ export default async function Inicio() {
           <h2 id="t-categorias" className="titulo-seccion">Comprá por categoría</h2>
           <Link href="/catalogo" className="flex items-center gap-1 text-sm font-semibold text-marca-700">Ver todo<Icono nombre="derecha" className="size-4" /></Link>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5">
           {categorias.map((c, i) => (
-            <Link key={c.id} href={`/categoria/${c.slug}`} className={`group relative flex flex-col justify-end overflow-hidden rounded-2xl bg-fondo p-4 sm:p-6 ${i === categorias.length - 1 && categorias.length % 2 ? 'col-span-2 aspect-[2/1] lg:col-span-1 lg:aspect-[5/6]' : 'aspect-[4/5] sm:aspect-[5/6]'}`}>
+            <Link key={c.id} href={`/categoria/${c.slug}`} className={`group relative flex flex-col justify-end overflow-hidden rounded-2xl bg-fondo p-4 sm:p-6 ${i === categorias.length - 1 && categorias.length % 2 ? 'col-span-2 aspect-[2/1] sm:col-span-1 sm:aspect-[5/6]' : 'aspect-[4/5] sm:aspect-[5/6]'}`}>
               {c.imageUrl ? (
                 <>
                   <Image src={c.imageUrl} alt="" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover transition duration-700 group-hover:scale-105" />

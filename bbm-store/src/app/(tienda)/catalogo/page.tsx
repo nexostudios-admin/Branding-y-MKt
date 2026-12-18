@@ -8,7 +8,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   const q = typeof sp.q === 'string' ? sp.q : '';
   return q
     ? { title: `Resultados para “${q}”`, robots: { index: false, follow: true } }
-    : { title: 'Catálogo completo', description: 'Todos los productos de BBM STORE: bazar, blanquería, mueblería, electrodomésticos e indumentaria.', alternates: { canonical: '/catalogo' } };
+    : { title: 'Catálogo completo', description: 'Todos los productos de BBM STORE: bazar, blanquería, mueblería, electrodomésticos, indumentaria y bicicletas.', alternates: { canonical: '/catalogo' } };
 }
 
 export default async function Catalogo({ searchParams }: { searchParams: Promise<Params> }) {

@@ -404,3 +404,10 @@ Se cargaron **423 productos** sin precio (“a consultar”) y sin control de st
 - hudson3: UTENSILIOS/CERNIDOR (foto collage 2025-11-03): descartada, imagen genérica sin marca; el producto se cargó con la otra foto
 - hudson3: CAFETERAS/EMBOLO BLANCO: color blanco de la cafetera de émbolo ya cargada como cafetera-embolo-prensa-francesa-hudson (800 ml según la caja) y del set ya cargado set-cafetera-embolo-con-2-vasos-doble-pared-hudson (variante Blanco). No se creó producto; sugerencia: agregar Terminación "Blanco" a cafetera-embolo-prensa-francesa-hudson. Fotos útiles: 1C1Lmgb8S5BHf1natBoU1V1AL_NuXSFDk (cafetera con caja 800 ml), 14G6UQeTJGrRGpkRlDl6aj0v-cN4wXTD7 (con 2 vasos); videos 1itU7sxWBzCL3vUhfHKLWXwjrtnxhsvaq, 1GbB10klXgtdoZd56nIl2a52hwkTumRO2
 - hudson3: MOLDES ANTIADHERENTE/ASADERAS NEGRO, PIZZERAS, ASADERA GALLETAS, BUDINERA, MUFFINS, TARTERAS: fuera del alcance (ya procesadas en tandas anteriores)
+
+## Bicicletas (Aire libre y recreación) — cargadas desde imágenes enviadas por WhatsApp
+
+- Fichas técnicas tomadas de las páginas del catálogo Olmo/Fischer. Fotos recortadas de esas páginas y de las placas promocionales, con fondo blanco y la marca BBM.
+- Fire Bird Turbo y Fire Bird Aluminio: no hay ficha; falta confirmar rodado, talle y velocidades (en la descripción se pide consultarlo).
+- Los precios que figuraban en las imágenes ($190.000 / $205.000) NO se cargaron, como en el resto del catálogo.
+- Colores de las líneas 26/29 (Safari 290/295, Wish, Flash, All Terra, etc.): el catálogo sólo muestra muestras de color; se pide consultar por WhatsApp.
