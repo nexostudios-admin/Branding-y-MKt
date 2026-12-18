@@ -7,6 +7,8 @@ import { Icono } from '@/components/ui/Icono';
 import { useCarrito, type LineaCarrito } from '@/lib/carrito';
 import { pesos } from '@/lib/formato';
 import type { Cotizacion } from '@/lib/useCotizacion';
+import { useMostrarPrecios } from '@/components/tienda/ModoPrecios';
+import { precioVisible } from '@/lib/ajustes';
 
 export function Cantidad({ valor, max, onChange, chico }: { valor: number; max: number | null; onChange: (n: number) => void; chico?: boolean }) {
   const tope = Math.min(99, max ?? 99);
@@ -21,6 +23,7 @@ export function Cantidad({ valor, max, onChange, chico }: { valor: number; max: 
 
 export function LineaItem({ l, cot }: { l: LineaCarrito; cot: Cotizacion | null }) {
   const { cantidad, quitar, cambiarVariante, setAbierto } = useCarrito.getState();
+  const mostrarPrecios = useMostrarPrecios();
   const info = cot?.lineas.find((x) => x.productId === l.productId && x.variantId === l.variantId);
   const variantes = cot?.variantes[l.productId] ?? [];
   const precioBase = l.precio;
@@ -48,10 +51,12 @@ export function LineaItem({ l, cot }: { l: LineaCarrito; cot: Cotizacion | null 
         ) : l.variante ? <p className="mt-1 text-[13px] text-suave">{l.variante}</p> : null}
         <div className="mt-2.5 flex items-end justify-between gap-2">
           <Cantidad chico valor={l.cantidad} max={l.stock} onChange={(n) => cantidad(l.clave, n)} />
-          <div className="text-right">
-            <p className="text-[12px] text-suave">{pesos(l.precio)} c/u</p>
-            <p className="font-semibold">{pesos(l.precio * l.cantidad)}</p>
-          </div>
+          {precioVisible(mostrarPrecios, l.precio) && (
+            <div className="text-right">
+              <p className="text-[12px] text-suave">{pesos(l.precio)} c/u</p>
+              <p className="font-semibold">{pesos(l.precio * l.cantidad)}</p>
+            </div>
+          )}
         </div>
         {info && !info.disponible && <p className="mt-2 flex items-center gap-1.5 rounded-lg bg-red-50 px-2.5 py-1.5 text-[12px] font-medium text-oferta"><Icono nombre="alerta" className="size-4" />{info.mensaje}</p>}
       </div>
@@ -64,7 +69,8 @@ export function CampoCupon() {
   const setCupon = useCarrito((s) => s.setCupon);
   const [valor, setValor] = useState('');
   const [abierto, setAbierto] = useState(false);
-  if (cupon) return null;
+  const mostrarPrecios = useMostrarPrecios();
+  if (cupon || !mostrarPrecios) return null;
   if (!abierto) return <button type="button" onClick={() => setAbierto(true)} className="flex items-center gap-1.5 text-[13px] font-semibold text-marca-700"><Icono nombre="etiqueta" className="size-4" />¿Tenés un cupón de descuento?</button>;
   return (
     <form onSubmit={(e) => { e.preventDefault(); if (valor.trim()) setCupon(valor.trim().toUpperCase()); }} className="flex gap-2">
@@ -81,6 +87,17 @@ export function Resumen({ cot, envio }: { cot: Cotizacion | null; envio?: { text
   const ahorro = cot?.ahorro ?? items.reduce((s, i) => s + (i.precioAnterior ? (i.precioAnterior - i.precio) * i.cantidad : 0), 0);
   const desc = cot?.cupon && !cot.cupon.error ? cot.cupon.descuento : 0;
   const total = subtotal - desc + (envio?.monto ?? 0);
+  const mostrarPrecios = useMostrarPrecios();
+  if (!mostrarPrecios || items.some((i) => !(i.precio > 0))) {
+    const unidades = items.reduce((s, i) => s + i.cantidad, 0);
+    return (
+      <div className="space-y-2 text-sm">
+        <div className="flex justify-between text-texto"><span>Productos</span><span className="tabular-nums">{unidades} {unidades === 1 ? 'unidad' : 'unidades'}</span></div>
+        {envio && <div className="flex justify-between text-texto"><span>Entrega</span><span>{envio.texto}</span></div>}
+        <p className="rounded-xl bg-marca-50 px-3 py-2.5 text-[13px] text-marca-800">Te confirmamos precios, disponibilidad y total por WhatsApp antes de cerrar la compra.</p>
+      </div>
+    );
+  }
   return (
     <div className="space-y-2 text-sm">
       {cot?.cupon && (

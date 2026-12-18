@@ -7,7 +7,7 @@ import { Encabezado, EstadoPedido, Tarjeta } from '@/components/admin/ui';
 import { FormDatos, FormEstado } from '@/components/admin/FormulariosPedido';
 import { ESTADOS } from '@/lib/servidor/pedidos';
 import { linkWhatsApp } from '@/lib/ajustes';
-import { fecha, pesos, telefonoWhatsApp } from '@/lib/formato';
+import { fecha, pesos, pesosOCotizar, telefonoWhatsApp } from '@/lib/formato';
 
 export default async function DetallePedido({ params }: { params: Promise<{ id: string }> }) {
   const id = Number((await params).id);
@@ -37,18 +37,18 @@ export default async function DetallePedido({ params }: { params: Promise<{ id: 
                   <tr key={i.id}>
                     <td className="px-5 py-3">{i.productId ? <Link href={`/admin/productos/${i.productId}`} className="font-medium hover:text-marca-700">{i.productName}</Link> : <span className="font-medium">{i.productName}</span>}
                       <span className="block text-xs text-suave">{i.variantTitle ?? 'Única'}{i.sku ? ` · SKU ${i.sku}` : ''}</span></td>
-                    <td className="px-5 py-3 text-right text-suave">{i.quantity} × {pesos(i.unitPrice)}</td>
-                    <td className="px-5 py-3 text-right font-semibold tabular-nums">{pesos(i.subtotal)}</td>
+                    <td className="px-5 py-3 text-right text-suave">{i.quantity} × {pesosOCotizar(i.unitPrice)}</td>
+                    <td className="px-5 py-3 text-right font-semibold tabular-nums">{pesosOCotizar(i.subtotal, '—')}</td>
                   </tr>
                 ))}
               </tbody>
             </table></div>
             <dl className="space-y-1.5 border-t border-linea px-5 py-4 text-sm">
-              <div className="flex justify-between"><dt className="text-suave">Subtotal</dt><dd>{pesos(p.subtotal)}</dd></div>
+              <div className="flex justify-between"><dt className="text-suave">Subtotal</dt><dd>{pesosOCotizar(p.subtotal)}</dd></div>
               {p.productSavings > 0 && <div className="flex justify-between"><dt className="text-suave">Ahorro por ofertas (incluido)</dt><dd>{pesos(p.productSavings)}</dd></div>}
               <div className="flex justify-between"><dt className="text-suave">Descuento{p.couponCode ? ` · cupón ${p.couponCode}` : ''}</dt><dd>{p.couponDiscount ? `-${pesos(p.couponDiscount)}` : '$0'}</dd></div>
               <div className="flex justify-between"><dt className="text-suave">Envío</dt><dd>{p.shippingCost == null ? 'A confirmar' : pesos(p.shippingCost)}</dd></div>
-              <div className="flex justify-between pt-1 text-base font-bold"><dt>Total</dt><dd>{pesos(p.total)}</dd></div>
+              <div className="flex justify-between pt-1 text-base font-bold"><dt>Total</dt><dd>{pesosOCotizar(p.total)}</dd></div>
             </dl>
           </Tarjeta>
           <Tarjeta titulo="Pago, envío y notas"><FormDatos p={p} /></Tarjeta>

@@ -68,7 +68,8 @@ export async function cotizar(items: z.infer<typeof lineaSchema>[]) {
   }
   const subtotal = lineas.reduce((s, l) => s + l.subtotal, 0);
   const ahorro = lineas.reduce((s, l) => s + (l.precioAnterior ? (l.precioAnterior - l.precio) * l.cantidad : 0), 0);
-  return { lineas, subtotal, ahorro, variantes: vars };
+  const sinControl = new Set(prods.filter((x) => !x.trackStock).map((x) => x.id));
+  return { lineas, subtotal, ahorro, variantes: vars, sinControl };
 }
 
 /* ---------- Cupones ---------- */
@@ -95,6 +96,7 @@ export function costoEntrega(m: MetodoEntrega, subtotalConDescuento: number): nu
 export function armarMensaje(o: {
   codigo: string; cliente: PedidoEntrada['cliente']; lineas: LineaCotizada[]; subtotal: number;
   descuento: number; cupon: string | null; envio: number | null; total: number; entrega: MetodoEntrega;
+  conPrecios: boolean;
 }) {
   const r: string[] = [];
   r.push('¡Hola BBM STORE! Quiero realizar el siguiente pedido:', '');
@@ -112,14 +114,22 @@ export function armarMensaje(o: {
     r.push(`* Producto: ${l.nombre}`);
     r.push(`* Variante: ${l.variante ?? 'Única'}`);
     r.push(`* Cantidad: ${l.cantidad}`);
-    r.push(`* Precio unitario: ${pesos(l.precio)}`);
-    r.push(`* Subtotal: ${pesos(l.subtotal)}`);
+    if (o.conPrecios) {
+      r.push(`* Precio unitario: ${pesos(l.precio)}`);
+      r.push(`* Subtotal: ${pesos(l.subtotal)}`);
+    }
   }
-  r.push('', 'RESUMEN:');
-  r.push(`Subtotal: ${pesos(o.subtotal)}`);
-  r.push(`Descuentos: ${o.descuento ? `-${pesos(o.descuento)}${o.cupon ? ` (cupón ${o.cupon})` : ''}` : '$0'}`);
-  r.push(`Envío: ${o.envio == null ? 'a confirmar' : o.envio === 0 ? 'sin costo' : pesos(o.envio)}`);
-  r.push(`Total estimado: ${pesos(o.total)}${o.envio == null ? ' + envío' : ''}`);
+  if (o.conPrecios) {
+    r.push('', 'RESUMEN:');
+    r.push(`Subtotal: ${pesos(o.subtotal)}`);
+    r.push(`Descuentos: ${o.descuento ? `-${pesos(o.descuento)}${o.cupon ? ` (cupón ${o.cupon})` : ''}` : '$0'}`);
+    r.push(`Envío: ${o.envio == null ? 'a confirmar' : o.envio === 0 ? 'sin costo' : pesos(o.envio)}`);
+    r.push(`Total estimado: ${pesos(o.total)}${o.envio == null ? ' + envío' : ''}`);
+  } else {
+    r.push('', 'RESUMEN:');
+    r.push(`Unidades: ${o.lineas.reduce((n, l) => n + l.cantidad, 0)}`);
+    r.push('Precios y total: a confirmar por WhatsApp');
+  }
   r.push('');
   r.push(`Modalidad de entrega: ${o.entrega.nombre}`);
   r.push(`Observaciones: ${o.cliente.observaciones || 'Sin observaciones'}`);
@@ -151,10 +161,12 @@ export async function crearPedido(entrada: PedidoEntrada, ajustes: Ajustes) {
   const conProblemas = lineas.filter((l) => !l.disponible);
   if (conProblemas.length) throw new ErrorPedido('Algunos productos cambiaron de disponibilidad. Revisá tu carrito.', conProblemas);
 
-  const { cupon, descuento, error } = await evaluarCupon(entrada.cupon, subtotal);
+  // Sin precios visibles (o con algún producto sin precio cargado) el pedido es una consulta: precios, cupón y envío se cotizan por WhatsApp.
+  const conPrecios = ajustes.mostrarPrecios && lineas.every((l) => l.precio > 0);
+  const { cupon, descuento, error } = conPrecios ? await evaluarCupon(entrada.cupon, subtotal) : { cupon: null, descuento: 0, error: null };
   if (error) throw new ErrorPedido(error);
-  const envio = costoEntrega(entrega, subtotal - descuento);
-  const total = subtotal - descuento + (envio ?? 0);
+  const envio = conPrecios ? costoEntrega(entrega, subtotal - descuento) : null;
+  const total = conPrecios ? subtotal - descuento + (envio ?? 0) : 0;
   const telefono = soloDigitos(entrada.cliente.telefono);
 
   return db.transaction(async (tx) => {
@@ -164,7 +176,7 @@ export async function crearPedido(entrada: PedidoEntrada, ajustes: Ajustes) {
       if (!existe) break;
       codigo = generarCodigo();
     }
-    const mensaje = armarMensaje({ codigo, cliente: entrada.cliente, lineas, subtotal, descuento, cupon: cupon?.code ?? null, envio, total, entrega });
+    const mensaje = armarMensaje({ codigo, cliente: entrada.cliente, lineas, subtotal, descuento, cupon: cupon?.code ?? null, envio, total, entrega, conPrecios });
 
     const [cliente] = await tx.insert(schema.customers).values({
       name: entrada.cliente.nombre, phone: telefono, province: entrada.cliente.provincia, city: entrada.cliente.localidad,

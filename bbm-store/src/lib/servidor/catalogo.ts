@@ -18,7 +18,7 @@ export type CategoriaNodo = Category & { hijos: Category[] };
 export const leerCategorias = unstable_cache(async (): Promise<CategoriaNodo[]> => {
   const todas = await db.select().from(c).where(eq(c.active, true)).orderBy(asc(c.sortOrder), asc(c.name));
   return todas.filter((x) => !x.parentId).map((x) => ({ ...x, hijos: todas.filter((h) => h.parentId === x.id) }));
-}, ['categorias'], { tags: ['catalogo'] });
+}, ['categorias'], { tags: ['catalogo'], revalidate: 300 });
 
 export async function categoriaPorSlug(slug: string) {
   const arbol = await leerCategorias();
@@ -150,7 +150,15 @@ export const seccionesInicio = unstable_cache(async () => {
     db.select(columnasTarjeta).from(p).leftJoin(c, eq(c.id, p.categoryId)).where(and(eq(p.active, true), sql`${p.compareAtPrice} > ${p.price}`)).orderBy(sql`(${p.compareAtPrice} - ${p.price})::float / ${p.compareAtPrice} desc`).limit(8),
     db.select(columnasTarjeta).from(p).leftJoin(c, eq(c.id, p.categoryId)).where(and(eq(p.active, true), eq(p.featured, true))).orderBy(desc(p.updatedAt)).limit(8),
   ]);
-  return { masVendidos, novedades, ofertas, recomendados } as Record<'masVendidos' | 'novedades' | 'ofertas' | 'recomendados', ProductoTarjeta[]>;
+  /* Vidriera por rubro: siempre hay algo que mostrar aunque todavía no haya ventas, destacados ni novedades. */
+  const cats = await db.select({ id: c.id, name: c.name, slug: c.slug, parentId: c.parentId }).from(c).where(eq(c.active, true)).orderBy(asc(c.sortOrder));
+  const porCategoria = (await Promise.all(cats.filter((x) => !x.parentId).map(async (r) => {
+    const ids = [r.id, ...cats.filter((h) => h.parentId === r.id).map((h) => h.id)];
+    const items = await db.select(columnasTarjeta).from(p).leftJoin(c, eq(c.id, p.categoryId))
+      .where(and(eq(p.active, true), inArray(p.categoryId, ids))).orderBy(desc(p.featured), desc(p.salesCount), desc(p.createdAt), desc(p.id)).limit(8);
+    return { nombre: r.name, slug: r.slug, items: items as ProductoTarjeta[] };
+  }))).filter((x) => x.items.length);
+  return { masVendidos, novedades, ofertas, recomendados, porCategoria } as Record<'masVendidos' | 'novedades' | 'ofertas' | 'recomendados', ProductoTarjeta[]> & { porCategoria: typeof porCategoria };
 }, ['inicio'], { tags: ['catalogo'], revalidate: 300 });
 
 export const bannersActivos = unstable_cache(async () => {

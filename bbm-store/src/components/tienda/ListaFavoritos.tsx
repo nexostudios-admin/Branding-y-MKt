@@ -8,9 +8,12 @@ import { pesos, porcentajeOff } from '@/lib/formato';
 import type { ProductoTarjeta } from '@/lib/servidor/catalogo';
 import { ImagenProducto } from './ImagenProducto';
 import { BotonFavorito } from './BotonFavorito';
+import { useMostrarPrecios } from './ModoPrecios';
+import { precioVisible } from '@/lib/ajustes';
 
 export function ListaFavoritos() {
   const montado = useMontado();
+  const mostrarPrecios = useMostrarPrecios();
   const favs = useCliente((s) => s.favoritos);
   const [items, setItems] = useState<ProductoTarjeta[] | null>(null);
   const clave = favs.join(',');
@@ -39,7 +42,7 @@ export function ListaFavoritos() {
           <Link href={`/producto/${p.slug}`} className="relative block aspect-[4/5] overflow-hidden rounded-tarjeta bg-fondo"><ImagenProducto src={p.imagen} alt={p.name} sizes="25vw" /></Link>
           <BotonFavorito id={p.id} nombre={p.name} className="absolute right-2.5 top-2.5" />
           <h3 className="mt-3 line-clamp-2 text-[15px] font-medium"><Link href={`/producto/${p.slug}`}>{p.name}</Link></h3>
-          <p className="mt-1 font-bold">{pesos(p.price)} {porcentajeOff(p.price, p.compareAtPrice) > 0 && <s className="ml-1 text-sm font-normal text-suave">{pesos(p.compareAtPrice)}</s>}</p>
+          {precioVisible(mostrarPrecios, p.price) && <p className="mt-1 font-bold">{pesos(p.price)} {porcentajeOff(p.price, p.compareAtPrice) > 0 && <s className="ml-1 text-sm font-normal text-suave">{pesos(p.compareAtPrice)}</s>}</p>}
           {!p.disponible && <p className="text-xs font-semibold text-oferta">Sin stock</p>}
         </article>
       ))}

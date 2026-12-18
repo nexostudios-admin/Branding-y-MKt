@@ -8,7 +8,7 @@ import { Icono } from '@/components/ui/Icono';
 export type BannerVista = { id: number; eyebrow: string | null; title: string; subtitle: string | null; ctaLabel: string | null; ctaHref: string | null; imageUrl: string | null; theme: string };
 
 const INSTITUCIONAL: BannerVista = {
-  id: 0, eyebrow: 'Bazar · Blanquería · Mueblería · Indumentaria', title: 'Todo para tu casa y tu estilo, en un solo lugar',
+  id: 0, eyebrow: 'Bazar · Blanquería · Mueblería · Electro · Indumentaria', title: 'Todo para tu casa y tu estilo, en un solo lugar',
   subtitle: 'Elegí tus productos, armá tu pedido y confirmalo por WhatsApp con atención personalizada.', ctaLabel: 'Ver catálogo', ctaHref: '/catalogo', imageUrl: null, theme: 'azul',
 };
 

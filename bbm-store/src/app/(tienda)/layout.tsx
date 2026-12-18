@@ -6,6 +6,7 @@ import { PanelCarrito } from '@/components/tienda/PanelCarrito';
 import { NavegacionMovil } from '@/components/tienda/AccionesCabecera';
 import { WhatsAppFlotante } from '@/components/tienda/WhatsAppFlotante';
 import { Analitica } from '@/components/tienda/Analitica';
+import { ProveedorPrecios } from '@/components/tienda/ModoPrecios';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,7 +19,7 @@ export default async function LayoutTienda({ children }: { children: React.React
     sameAs: [ajustes.instagram, ajustes.facebook, ajustes.tiktok].filter(Boolean),
   };
   return (
-    <>
+    <ProveedorPrecios mostrar={ajustes.mostrarPrecios}>
       <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:shadow">Saltar al contenido</a>
       <Cabecera categorias={categorias} ajustes={ajustes} />
       <main id="contenido" className="min-h-[60vh] pb-20 md:pb-0">{children}</main>
@@ -29,6 +30,6 @@ export default async function LayoutTienda({ children }: { children: React.React
       <WhatsAppFlotante numero={ajustes.whatsapp} />
       <Analitica ga={ajustes.googleAnalyticsId} pixel={ajustes.metaPixelId} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
-    </>
+    </ProveedorPrecios>
   );
 }

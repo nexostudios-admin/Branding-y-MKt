@@ -31,6 +31,8 @@ export const ajustesSchema = z.object({
   metodosEntrega: z.array(metodoEntregaSchema).max(8).default([]),
   mediosDePago: z.array(z.string().max(60)).max(10).default([]),
   cuotasTexto: z.string().max(80).default(''),
+  // false = la tienda no muestra precios: el cliente arma el pedido y el precio se informa por WhatsApp.
+  mostrarPrecios: z.boolean().default(false),
   umbralStockBajo: z.number().int().min(0).max(1000).default(3),
   textoEnvios: z.string().max(4000).default(''),
   textoCambios: z.string().max(4000).default(''),
@@ -42,7 +44,7 @@ export type Ajustes = z.infer<typeof ajustesSchema>;
 
 export const AJUSTES_INICIALES: Ajustes = {
   nombreTienda: 'BBM STORE',
-  descripcion: 'Tienda online de bazar, blanquería, mueblería e indumentaria.',
+  descripcion: 'Tienda online de bazar, blanquería, mueblería, electrodomésticos e indumentaria.',
   whatsapp: '',
   telefonoVisible: '',
   email: '',
@@ -64,6 +66,7 @@ export const AJUSTES_INICIALES: Ajustes = {
   ],
   mediosDePago: ['Transferencia bancaria', 'Mercado Pago', 'Efectivo'],
   cuotasTexto: '',
+  mostrarPrecios: false,
   umbralStockBajo: 3,
   textoEnvios: '',
   textoCambios: '',
@@ -74,3 +77,7 @@ export const AJUSTES_INICIALES: Ajustes = {
 
 export const linkWhatsApp = (numero: string, texto?: string) =>
   `https://wa.me/${numero}${texto ? `?text=${encodeURIComponent(texto)}` : ''}`;
+
+/** Un precio se muestra solo si la tienda tiene los precios activados y el producto tiene uno cargado (> 0). */
+export const precioVisible = (mostrarPrecios: boolean, precio: number | null | undefined): precio is number =>
+  mostrarPrecios && !!precio && precio > 0;

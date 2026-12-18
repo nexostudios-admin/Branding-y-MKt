@@ -29,7 +29,7 @@ export function MiCuenta() {
             {pedidos.map((p) => (
               <li key={p.codigo}>
                 <Link href={`/pedido/${p.codigo}?t=${p.token}`} className="flex items-center gap-4 px-5 py-4 hover:bg-fondo">
-                  <span className="min-w-0 flex-1"><b className="block text-sm font-semibold">{p.codigo}</b><span className="text-xs text-suave">{fecha(new Date(p.fecha))} · {pesos(p.total)}</span></span>
+                  <span className="min-w-0 flex-1"><b className="block text-sm font-semibold">{p.codigo}</b><span className="text-xs text-suave">{fecha(new Date(p.fecha))}{p.total > 0 ? ` · ${pesos(p.total)}` : ''}</span></span>
                   <span className="rounded-full bg-marca-50 px-2.5 py-1 text-xs font-semibold text-marca-700">{NOMBRES[estados[p.codigo]] ?? '…'}</span>
                   <Icono nombre="derecha" className="size-4 text-suave" />
                 </Link>

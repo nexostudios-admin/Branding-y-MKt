@@ -3,7 +3,7 @@ import { and, desc, eq, ilike, or, sql, type SQL } from 'drizzle-orm';
 import { db, schema } from '@/db';
 import { Encabezado, EstadoPedido, Paginacion, Tarjeta, Vacio, td, th } from '@/components/admin/ui';
 import { ESTADOS } from '@/lib/servidor/pedidos';
-import { fecha, pesos } from '@/lib/formato';
+import { fecha, pesos, pesosOCotizar } from '@/lib/formato';
 import type { OrderStatus } from '@/db/schema';
 
 export const metadata = { title: 'Pedidos' };
@@ -52,7 +52,7 @@ export default async function Pedidos({ searchParams }: { searchParams: Promise<
                   <td className={td}>{p.customerName}<span className="block text-xs text-suave">{p.customerPhone} · {p.city}, {p.province}</span></td>
                   <td className={td}>{p.deliveryMethodName}</td>
                   <td className={td}><EstadoPedido estado={p.status} />{p.status === 'nuevo' && !p.whatsappOpenedAt && <span className="mt-1 block text-[11px] text-suave">WhatsApp sin abrir</span>}</td>
-                  <td className={`${td} text-right font-semibold tabular-nums`}>{pesos(p.total)}</td>
+                  <td className={`${td} text-right font-semibold tabular-nums`}>{pesosOCotizar(p.total)}</td>
                 </tr>
               ))}
             </tbody>

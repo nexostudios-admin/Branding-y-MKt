@@ -19,6 +19,7 @@ export default async function Pedido({ params, searchParams }: P) {
   if (!sp.t) notFound();
   const pedido = await db.query.orders.findFirst({ where: and(eq(schema.orders.code, codigo), eq(schema.orders.accessToken, sp.t)) });
   if (!pedido) notFound();
+  const cotizado = pedido.total > 0;
   const [items, historial, ajustes] = await Promise.all([
     db.select().from(schema.orderItems).where(eq(schema.orderItems.orderId, pedido.id)).orderBy(asc(schema.orderItems.id)),
     db.select().from(schema.orderStatusHistory).where(eq(schema.orderStatusHistory.orderId, pedido.id)).orderBy(asc(schema.orderStatusHistory.createdAt)),
@@ -54,17 +55,17 @@ export default async function Pedido({ params, searchParams }: P) {
           <ul className="divide-y divide-linea px-5">
             {items.map((i) => (
               <li key={i.id} className="flex justify-between gap-4 py-3.5 text-sm">
-                <span><b className="block font-medium">{i.productName}</b><span className="text-suave">{i.variantTitle ? `${i.variantTitle} · ` : ''}{i.quantity} × {pesos(i.unitPrice)}</span></span>
-                <span className="font-semibold tabular-nums">{pesos(i.subtotal)}</span>
+                <span><b className="block font-medium">{i.productName}</b><span className="text-suave">{i.variantTitle ? `${i.variantTitle} · ` : ''}{i.quantity} {cotizado ? `× ${pesos(i.unitPrice)}` : i.quantity === 1 ? 'unidad' : 'unidades'}</span></span>
+                {cotizado && <span className="font-semibold tabular-nums">{pesos(i.subtotal)}</span>}
               </li>
             ))}
           </ul>
-          <dl className="space-y-1.5 border-t border-linea px-5 py-4 text-sm">
+          {cotizado ? <dl className="space-y-1.5 border-t border-linea px-5 py-4 text-sm">
             <div className="flex justify-between text-texto"><dt>Subtotal</dt><dd>{pesos(pedido.subtotal)}</dd></div>
             <div className="flex justify-between text-texto"><dt>Descuentos{pedido.couponCode ? ` (${pedido.couponCode})` : ''}</dt><dd>{pedido.couponDiscount ? `-${pesos(pedido.couponDiscount)}` : '$0'}</dd></div>
             <div className="flex justify-between text-texto"><dt>Envío</dt><dd>{pedido.shippingCost == null ? 'A confirmar' : pedido.shippingCost === 0 ? 'Sin costo' : pesos(pedido.shippingCost)}</dd></div>
             <div className="flex justify-between pt-2 text-base font-bold"><dt>Total estimado</dt><dd>{pesos(pedido.total)}{pedido.shippingCost == null ? ' + envío' : ''}</dd></div>
-          </dl>
+          </dl> : <p className="border-t border-linea px-5 py-4 text-sm text-texto">Precios, envío y total: <b>a confirmar por WhatsApp</b>.</p>}
         </section>
         <aside className="space-y-6">
           <section className="rounded-3xl bg-fondo p-5 text-sm">

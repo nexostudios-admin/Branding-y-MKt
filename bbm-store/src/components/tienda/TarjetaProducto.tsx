@@ -4,6 +4,7 @@ import { porcentajeOff } from '@/lib/formato';
 import { ImagenProducto } from './ImagenProducto';
 import { Precio } from './Precio';
 import { BotonFavorito } from './BotonFavorito';
+import { InsigniaOff } from './InsigniaOff';
 
 export function TarjetaProducto({ p, umbral = 3, prioridad }: { p: ProductoTarjeta; umbral?: number; prioridad?: boolean }) {
   const off = porcentajeOff(p.price, p.compareAtPrice);
@@ -16,7 +17,7 @@ export function TarjetaProducto({ p, umbral = 3, prioridad }: { p: ProductoTarje
         {p.imagen2 && <ImagenProducto src={p.imagen2} alt="" sizes="(min-width:1280px) 300px, 33vw" className="opacity-0 transition duration-500 group-hover:opacity-100" />}
         <div className="absolute left-2.5 top-2.5 flex flex-col items-start gap-1.5">
           {p.isDemo && <span className="rounded-md bg-amber-400 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-950">Demo</span>}
-          {off > 0 && <span className="rounded-md bg-oferta px-2 py-0.5 text-[11px] font-bold text-white">-{off}%</span>}
+          <InsigniaOff off={off} />
           {p.isNew && <span className="rounded-md bg-marca-600 px-2 py-0.5 text-[11px] font-bold text-white">Nuevo</span>}
         </div>
         {!p.disponible && <span className="absolute inset-x-2.5 bottom-2.5 rounded-lg bg-white/90 py-1.5 text-center text-xs font-semibold text-texto backdrop-blur">Sin stock</span>}

@@ -153,7 +153,7 @@ export function EditorProducto({ inicial, categorias, imagenes: imgsIniciales }:
           <section className={seccion}>
             <h2 className="mb-4 font-semibold">Precio</h2>
             <div className="grid gap-4">
-              <div><label className={lbl} htmlFor="p-precio">Precio de venta ($)</label><input id="p-precio" inputMode="numeric" value={d.price || ''} onChange={(e) => set('price', aNum(e.target.value) ?? 0)} className="campo text-lg font-semibold" /></div>
+              <div><label className={lbl} htmlFor="p-precio">Precio de venta ($) <span className="font-normal text-suave">vacío = a consultar</span></label><input id="p-precio" inputMode="numeric" value={d.price || ''} onChange={(e) => set('price', aNum(e.target.value) ?? 0)} placeholder="A consultar" className="campo text-lg font-semibold" /></div>
               <div><label className={lbl} htmlFor="p-antes">Precio anterior ($) <span className="font-normal text-suave">para mostrar oferta</span></label><input id="p-antes" inputMode="numeric" value={numOVacio(d.compareAtPrice)} onChange={(e) => set('compareAtPrice', aNum(e.target.value))} className="campo" /></div>
               {off > 0 ? <p className="rounded-lg bg-red-50 px-3 py-2 text-sm font-semibold text-oferta">Se muestra con {off}% OFF y aparece en Ofertas</p>
                 : d.compareAtPrice ? <p className="text-xs text-suave">El precio anterior debe ser mayor al de venta para mostrar la oferta.</p> : null}

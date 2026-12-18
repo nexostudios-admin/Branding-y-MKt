@@ -6,7 +6,7 @@ import { Encabezado, EstadoPedido, Tarjeta, Vacio, td, th } from '@/components/a
 import { exigirSesion } from '@/lib/servidor/auth';
 import { leerAjustes } from '@/lib/servidor/ajustes';
 import { borrarDemo } from '@/lib/servidor/acciones/general';
-import { fecha, pesos } from '@/lib/formato';
+import { fecha, pesos, pesosOCotizar } from '@/lib/formato';
 
 const VENTA = ['confirmado', 'preparando', 'despachado', 'entregado'] as const;
 
@@ -107,7 +107,7 @@ export default async function Panel({ searchParams }: { searchParams: Promise<{ 
                     <td className={td}><Link href={`/admin/pedidos/${p.id}`} className="font-semibold text-marca-700">{p.code}</Link><span className="block text-xs text-suave">{fecha(p.createdAt)}</span></td>
                     <td className={td}>{p.customerName}</td>
                     <td className={td}><EstadoPedido estado={p.status} /></td>
-                    <td className={`${td} text-right font-semibold tabular-nums`}>{pesos(p.total)}</td>
+                    <td className={`${td} text-right font-semibold tabular-nums`}>{pesosOCotizar(p.total)}</td>
                   </tr>
                 ))}
               </tbody>

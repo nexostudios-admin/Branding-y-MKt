@@ -63,7 +63,7 @@ export function Cabecera({ categorias, ajustes }: { categorias: CategoriaNodo[];
                 )}
               </div>
             ))}
-            <Link href="/ofertas" className="flex items-center border-b-2 border-transparent px-3.5 uppercase tracking-wide text-oferta hover:border-oferta">Ofertas</Link>
+            {ajustes.mostrarPrecios && <Link href="/ofertas" className="flex items-center border-b-2 border-transparent px-3.5 uppercase tracking-wide text-oferta hover:border-oferta">Ofertas</Link>}
             <Link href="/novedades" className="flex items-center border-b-2 border-transparent px-3.5 uppercase tracking-wide hover:border-marca-600 hover:text-marca-700">Novedades</Link>
           </div>
         </nav>

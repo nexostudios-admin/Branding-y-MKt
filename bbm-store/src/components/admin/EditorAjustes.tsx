@@ -39,6 +39,14 @@ export function EditorAjustes({ inicial }: { inicial: Ajustes }) {
       </section>
 
       <section className={sec}>
+        <h2 className="font-semibold">Precios en la tienda</h2>
+        <label className="mt-3 flex cursor-pointer items-start gap-3 text-sm text-texto">
+          <input type="checkbox" checked={a.mostrarPrecios} onChange={(e) => set('mostrarPrecios', e.target.checked)} className="mt-0.5 size-[18px] accent-marca-600" />
+          <span><b className="block text-tinta">Mostrar precios</b>Desactivado: el catálogo no muestra precios, ofertas ni cupones, y cada pedido llega por WhatsApp para cotizarlo. Activado: se muestran los precios cargados (los productos sin precio siguen como “a consultar”).</span>
+        </label>
+      </section>
+
+      <section className={sec}>
         <h2 className="font-semibold">Datos de la tienda</h2>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <label className={lbl}>Nombre<input value={a.nombreTienda} onChange={(e) => set('nombreTienda', e.target.value)} className="campo h-11" /></label>

@@ -5,6 +5,8 @@ import { Icono } from '@/components/ui/Icono';
 import { useCarrito } from '@/lib/carrito';
 import { evento } from '@/lib/analitica';
 import { Precio } from './Precio';
+import { useMostrarPrecios } from './ModoPrecios';
+import { precioVisible } from '@/lib/ajustes';
 import { Cantidad } from './ContenidoCarrito';
 import { BotonFavorito } from './BotonFavorito';
 
@@ -16,6 +18,7 @@ type Props = {
 
 export function SelectorCompra({ producto, variantes, imagen, umbral }: Props) {
   const agregar = useCarrito((s) => s.agregar);
+  const mostrarPrecios = useMostrarPrecios();
   const opciones = producto.options.filter((o) => o.values.length);
   const conVariantes = variantes.length > 0;
   const hayStock = (v: Variante) => !producto.trackStock || v.stock > 0;
@@ -92,7 +95,7 @@ export function SelectorCompra({ producto, variantes, imagen, umbral }: Props) {
 
       {/* Barra fija en celular */}
       <div className="fixed inset-x-0 bottom-[calc(57px+env(safe-area-inset-bottom))] z-30 flex items-center gap-3 border-t border-linea bg-white/95 px-4 py-3 backdrop-blur md:hidden">
-        <div className="min-w-0 flex-1"><p className="truncate text-xs text-suave">{variante?.title ?? producto.name}</p><p className="font-bold">{'$' + precio.toLocaleString('es-AR')}</p></div>
+        <div className="min-w-0 flex-1"><p className="truncate text-xs text-suave">{variante?.title ?? producto.name}</p><p className="font-bold">{precioVisible(mostrarPrecios, precio) ? '$' + precio.toLocaleString('es-AR') : 'Precio por WhatsApp'}</p></div>
         <button type="button" onClick={agregarAlCarrito} disabled={!completo || !disponible} className="btn-primario h-11 px-5">
           {agregado ? 'Agregado' : disponible ? 'Agregar' : 'Sin stock'}
         </button>

@@ -30,7 +30,7 @@ export function Pie({ ajustes, categorias }: { ajustes: Ajustes; categorias: Cat
           <h2 className="text-xs font-bold uppercase tracking-[.14em] text-white">Categorías</h2>
           <ul className="mt-4 space-y-2.5 text-sm">
             {categorias.map((c) => <li key={c.id}><Link href={`/categoria/${c.slug}`} className="hover:text-white">{c.name}</Link></li>)}
-            <li><Link href="/ofertas" className="hover:text-white">Ofertas</Link></li>
+            {ajustes.mostrarPrecios && <li><Link href="/ofertas" className="hover:text-white">Ofertas</Link></li>}
             <li><Link href="/novedades" className="hover:text-white">Novedades</Link></li>
           </ul>
         </div>
@@ -62,7 +62,7 @@ export function Pie({ ajustes, categorias }: { ajustes: Ajustes; categorias: Cat
       <div className="border-t border-white/10">
         <div className="contenedor flex flex-col justify-between gap-2 py-5 text-xs text-white/50 sm:flex-row">
           <span>© {new Date().getFullYear()} {ajustes.nombreTienda}. Todos los derechos reservados.</span>
-          <span>Los precios y la disponibilidad se confirman al cerrar cada pedido.</span>
+          <span>{ajustes.mostrarPrecios ? 'Los precios y la disponibilidad se confirman al cerrar cada pedido.' : 'Consultá precios y disponibilidad por WhatsApp.'}</span>
         </div>
       </div>
     </footer>

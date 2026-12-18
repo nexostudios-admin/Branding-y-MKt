@@ -4,11 +4,13 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Icono } from '@/components/ui/Icono';
 import { Logo } from './Logo';
+import { useMostrarPrecios } from './ModoPrecios';
 
 type Cat = { id: number; name: string; slug: string; hijos: { id: number; name: string; slug: string }[] };
 
 export function MenuMovil({ categorias }: { categorias: Cat[] }) {
   const [abierto, setAbierto] = useState(false);
+  const mostrarPrecios = useMostrarPrecios();
   const [expandida, setExpandida] = useState<number | null>(null);
   const ruta = usePathname();
   useEffect(() => setAbierto(false), [ruta]);
@@ -29,7 +31,7 @@ export function MenuMovil({ categorias }: { categorias: Cat[] }) {
             </div>
             <nav className="flex-1 overflow-y-auto py-2">
               <Link href="/catalogo" className="flex items-center justify-between px-5 py-3.5 font-semibold">Todos los productos <Icono nombre="derecha" className="size-4 text-suave" /></Link>
-              <Link href="/ofertas" className="flex items-center justify-between px-5 py-3.5 font-semibold text-oferta">Ofertas <Icono nombre="derecha" className="size-4" /></Link>
+              {mostrarPrecios && <Link href="/ofertas" className="flex items-center justify-between px-5 py-3.5 font-semibold text-oferta">Ofertas <Icono nombre="derecha" className="size-4" /></Link>}
               <Link href="/novedades" className="flex items-center justify-between px-5 py-3.5 font-semibold">Novedades <Icono nombre="derecha" className="size-4 text-suave" /></Link>
               <div className="my-2 border-t border-linea" />
               {categorias.map((c) => (

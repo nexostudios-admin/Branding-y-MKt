@@ -6,7 +6,7 @@ import { Icono } from '@/components/ui/Icono';
 import { Encabezado, Paginacion, Tarjeta, Vacio, td, th } from '@/components/admin/ui';
 import { Interruptor } from '@/components/admin/InterruptorProducto';
 import { leerAjustes } from '@/lib/servidor/ajustes';
-import { pesos } from '@/lib/formato';
+import { pesos, pesosOCotizar } from '@/lib/formato';
 
 export const metadata = { title: 'Productos' };
 const POR_PAGINA = 30;
@@ -67,7 +67,7 @@ export default async function Productos({ searchParams }: { searchParams: Promis
                     </Link>
                   </td>
                   <td className={td}>{f.categoria ?? <span className="text-suave">—</span>}</td>
-                  <td className={`${td} text-right tabular-nums`}>{pesos(f.price)}{f.compareAtPrice && f.compareAtPrice > f.price ? <s className="block text-xs text-suave">{pesos(f.compareAtPrice)}</s> : null}</td>
+                  <td className={`${td} text-right tabular-nums`}>{pesosOCotizar(f.price, 'A consultar')}{f.compareAtPrice && f.compareAtPrice > f.price ? <s className="block text-xs text-suave">{pesos(f.compareAtPrice)}</s> : null}</td>
                   <td className={`${td} text-right`}>{!f.trackStock ? <span className="text-suave">No controla</span> : <span className={f.stock <= 0 ? 'font-semibold text-oferta' : f.stock <= umbral ? 'font-semibold text-amber-700' : ''}>{f.stock}</span>}</td>
                   <td className={td}><Interruptor id={f.id} campo="active" valor={f.active} etiqueta={`Publicar ${f.name}`} /></td>
                   <td className={td}><Interruptor id={f.id} campo="featured" valor={f.featured} etiqueta={`Destacar ${f.name}`} /></td>

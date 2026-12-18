@@ -48,10 +48,11 @@ npm install
 cp .env.example .env.local      # completar DATABASE_URL y AUTH_SECRET (openssl rand -base64 48)
 
 npm run db:migrar               # crea tablas, índices y extensiones (unaccent, pg_trgm)
-npm run db:semilla              # 4 categorías + subcategorías y configuración inicial
+npm run db:semilla              # 5 categorías + subcategorías y configuración inicial
+npm run catalogo:importar       # catálogo real (productos y fotos de catalogo/ y public/catalogo/)
 ADMIN_PASSWORD="una-clave-segura" npm run admin:crear -- vos@tudominio.com "Tu Nombre" admin
 
-npm run db:demo                 # OPCIONAL: 16 productos de demostración (marcados DEMO, sin fotos)
+# npm run db:demo               # OPCIONAL: productos de demostración (no hace falta con el catálogo real)
 npm run dev                     # http://localhost:3000 · panel en /admin
 ```
 
@@ -62,11 +63,24 @@ Comandos útiles:
 | `npm run typecheck` / `npm run lint` | Verificación de tipos y lint |
 | `npm run build` && `npm start` | Compilación y servidor de producción |
 | `npm run db:generar` | Genera una nueva migración después de cambiar `src/db/schema.ts` |
+| `npm run catalogo:importar` | Carga o actualiza el catálogo real. Es repetible: no pisa precio, stock ni publicación editados en el panel. `-- --borrar-demo` además quita los productos de demostración |
 | `npm run db:demo -- --borrar` | Elimina los productos de demostración (también desde el panel) |
 | `npm run admin:crear -- email "Nombre" staff` | Crea o restablece un usuario (la clave va en `ADMIN_PASSWORD`) |
 
 > **Productos de demostración.** Sirven solo para ver la tienda funcionando: llevan la etiqueta DEMO, no tienen fotos,
 > no se indexan en buscadores y el tablero muestra un aviso con el botón para eliminarlos. **Borralos antes de publicar.**
+
+### Catálogo real y modo “sin precios”
+
+- `catalogo/productos.json` + `public/catalogo/<producto>/NN.webp`: productos tomados de la carpeta de Drive del
+  comercio (FOTOS), con fotos optimizadas a WebP (máx. 1200 px) y una marca de agua chica de BBM en la esquina. Los
+  videos de la carpeta todavía no se importaron. La lista de precios de Drive **no** se usó.
+- Los productos importados entran con **precio 0 = “a consultar”** y **sin control de stock**.
+- Configuración → **Mostrar precios** (apagado por defecto). Apagado: la tienda no muestra precios, ofertas, cupones ni
+  filtros/orden por precio; el carrito muestra unidades; el pedido se guarda con total 0 (“a cotizar”) y el mensaje
+  de WhatsApp dice “Precios y total: a confirmar por WhatsApp”. Encendido: se muestran los precios cargados; un producto
+  sin precio sigue como “Consultá el precio por WhatsApp” y, si el carrito tiene alguno así, el pedido entero se cotiza
+  por WhatsApp.
 
 ## 3. Estructura
 

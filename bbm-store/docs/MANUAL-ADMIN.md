@@ -57,7 +57,7 @@ En la lista podés filtrar por estado y buscar por número, nombre, teléfono o 
 | Categoría | Elegí la subcategoría más específica (ej.: Blanquería → Sábanas). |
 | Descripción corta | Una línea que aparece junto al precio. |
 | Descripción completa | Medidas, materiales, cuidados, contenido. |
-| Precio de venta | En pesos, sin puntos ni signos. |
+| Precio de venta | En pesos, sin puntos ni signos. **Vacío = “a consultar”**: la tienda muestra “Consultá el precio por WhatsApp”. |
 | Precio anterior | Solo si está en oferta: debe ser **mayor** al precio de venta. Se muestra tachado con el % OFF y el producto aparece en **Ofertas**. |
 | Controlar stock | Activado: no se puede pedir más de lo disponible. Desactivado: siempre se puede pedir y la disponibilidad se confirma por WhatsApp. |
 | Publicado / Destacado / Novedad | Visible en la tienda / aparece en “Recomendados” / etiqueta “Nuevo” y sección Novedades. |
@@ -124,6 +124,7 @@ En el detalle ves sus pedidos, el total comprado (solo pedidos confirmados) y el
 
 | Sección | Qué cargar |
 |---|---|
+| **Precios en la tienda** | “Mostrar precios” apagado (así arranca): no se ven precios, ofertas ni cupones; los pedidos llegan **a cotizar** y les pasás el precio por WhatsApp. Encendelo cuando tengas los precios cargados. |
 | **WhatsApp comercial** | Número que recibe los pedidos, **solo números** con código de país: `549` + área sin 0 + número sin 15 → `5491123456789`. Usá **Probar el enlace** después de guardar. |
 | Datos de la tienda | Nombre, email, dirección, horario, descripción, redes, umbral de “stock bajo”. |
 | **Entregas** | Modalidades (Envío a domicilio, Retiro en el local, Correo…): costo fijo, vacío = “a confirmar por WhatsApp”, envío gratis desde cierto monto, si pide dirección y si está habilitada. |

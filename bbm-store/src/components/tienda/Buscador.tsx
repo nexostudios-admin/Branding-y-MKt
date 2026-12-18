@@ -6,11 +6,14 @@ import Image from 'next/image';
 import { Icono } from '@/components/ui/Icono';
 import { pesos } from '@/lib/formato';
 import { evento } from '@/lib/analitica';
+import { useMostrarPrecios } from './ModoPrecios';
+import { precioVisible } from '@/lib/ajustes';
 
 type Sug = { slug: string; nombre: string; precio: number; imagen: string | null; categoria: string | null };
 
 export function Buscador({ className }: { className?: string }) {
   const router = useRouter();
+  const mostrarPrecios = useMostrarPrecios();
   const params = useSearchParams();
   const [q, setQ] = useState(params.get('q') ?? '');
   const [sug, setSug] = useState<Sug[]>([]);
@@ -79,7 +82,7 @@ export function Buscador({ className }: { className?: string }) {
                       <span className="block truncate text-sm font-medium text-tinta">{s.nombre}</span>
                       {s.categoria && <span className="block text-xs text-suave">{s.categoria}</span>}
                     </span>
-                    <span className="text-sm font-semibold">{pesos(s.precio)}</span>
+                    {precioVisible(mostrarPrecios, s.precio) && <span className="text-sm font-semibold">{pesos(s.precio)}</span>}
                   </Link>
                 </li>
               ))}

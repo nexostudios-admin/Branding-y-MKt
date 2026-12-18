@@ -11,6 +11,7 @@
     "db:migrar": "tsx --env-file-if-exists=.env.local scripts/migrar.mts",
     "db:semilla": "tsx --env-file-if-exists=.env.local scripts/semilla.mts",
     "db:demo": "tsx --env-file-if-exists=.env.local scripts/demo.mts",
+    "catalogo:importar": "tsx --env-file-if-exists=.env.local scripts/importar-catalogo.mts",
     "admin:crear": "tsx --env-file-if-exists=.env.local scripts/crear-admin.mts",
     "typecheck": "tsc --noEmit"
   },

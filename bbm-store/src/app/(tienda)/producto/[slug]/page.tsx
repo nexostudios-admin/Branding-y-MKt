@@ -36,15 +36,16 @@ export default async function Producto({ params }: P) {
   const stockTotal = variantes.length ? variantes.reduce((s, v) => s + Math.max(0, v.stock), 0) : p.stock;
   const disponible = !p.trackStock || stockTotal > 0;
   const precios = variantes.length ? variantes.map((v) => v.price || p.price) : [p.price];
-  const off = porcentajeOff(p.price, p.compareAtPrice);
+  const conPrecio = ajustes.mostrarPrecios && precios.every((x) => x > 0);
+  const off = conPrecio ? porcentajeOff(p.price, p.compareAtPrice) : 0;
 
   const ld = {
     '@context': 'https://schema.org', '@type': 'Product', name: p.name, sku: p.sku || undefined, brand: p.brand ? { '@type': 'Brand', name: p.brand } : undefined,
     description: p.shortDescription || p.description || undefined, image: imagenes.map((i) => i.url.startsWith('http') ? i.url : sitio + i.url), category: categoria?.name,
-    offers: {
+    offers: conPrecio ? {
       '@type': 'AggregateOffer', priceCurrency: 'ARS', lowPrice: Math.min(...precios), highPrice: Math.max(...precios), offerCount: Math.max(1, variantes.length),
       availability: disponible ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: `${sitio}/producto/${p.slug}`,
-    },
+    } : undefined,
   };
   const migas = [padre, categoria].filter(Boolean) as { name: string; slug: string }[];
 

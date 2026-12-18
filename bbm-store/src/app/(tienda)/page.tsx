@@ -10,7 +10,8 @@ import { linkWhatsApp } from '@/lib/ajustes';
 export default async function Inicio() {
   const [banners, categorias, secciones, ajustes] = await Promise.all([bannersActivos(), leerCategorias(), seccionesInicio(), leerAjustes()]);
   const umbral = ajustes.umbralStockBajo;
-  const vacio = !Object.values(secciones).some((s) => s.length);
+  const { porCategoria, ...listas } = secciones;
+  const vacio = !porCategoria.length && !Object.values(listas).some((s) => s.length);
   return (
     <>
       <Portada banners={banners.map(({ id, eyebrow, title, subtitle, ctaLabel, ctaHref, imageUrl, theme }) => ({ id, eyebrow, title, subtitle, ctaLabel, ctaHref, imageUrl, theme }))} />
@@ -33,9 +34,9 @@ export default async function Inicio() {
           <h2 id="t-categorias" className="titulo-seccion">Comprá por categoría</h2>
           <Link href="/catalogo" className="flex items-center gap-1 text-sm font-semibold text-marca-700">Ver todo<Icono nombre="derecha" className="size-4" /></Link>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-5">
           {categorias.map((c, i) => (
-            <Link key={c.id} href={`/categoria/${c.slug}`} className="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-2xl bg-fondo p-4 sm:aspect-[5/6] sm:p-6">
+            <Link key={c.id} href={`/categoria/${c.slug}`} className={`group relative flex flex-col justify-end overflow-hidden rounded-2xl bg-fondo p-4 sm:p-6 ${i === categorias.length - 1 && categorias.length % 2 ? 'col-span-2 aspect-[2/1] lg:col-span-1 lg:aspect-[5/6]' : 'aspect-[4/5] sm:aspect-[5/6]'}`}>
               {c.imageUrl ? (
                 <>
                   <Image src={c.imageUrl} alt="" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover transition duration-700 group-hover:scale-105" />
@@ -48,7 +49,7 @@ export default async function Inicio() {
                 </>
               )}
               <div className="relative text-white">
-                <h3 className="font-display text-xl font-extrabold uppercase tracking-tight sm:text-2xl">{c.name}</h3>
+                <h3 lang="es" className="hyphens-auto break-words font-display text-xl font-extrabold uppercase tracking-tight sm:text-2xl lg:text-xl xl:text-2xl">{c.name}</h3>
                 <p className="mt-1 hidden text-[13px] text-white/80 sm:line-clamp-2">{c.hijos.slice(0, 4).map((h) => h.name).join(' · ')}</p>
                 <span className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold">Ver productos<Icono nombre="derecha" className="size-4 transition group-hover:translate-x-1" /></span>
               </div>
@@ -68,7 +69,7 @@ export default async function Inicio() {
       ) : (
         <>
           <Seccion titulo="Los más vendidos" bajada="Lo que más eligen nuestros clientes" href="/catalogo?orden=populares" items={secciones.masVendidos} umbral={umbral} />
-          {secciones.ofertas.length > 0 && (
+          {ajustes.mostrarPrecios && secciones.ofertas.length > 0 && (
             <section className="contenedor mt-14 sm:mt-20">
               <Link href="/ofertas" className="group relative flex items-center justify-between overflow-hidden rounded-3xl bg-[linear-gradient(110deg,#0c1f80,#1534c8_60%,#3a55ea)] px-6 py-8 text-white sm:px-12 sm:py-12">
                 <div className="relative">
@@ -80,9 +81,12 @@ export default async function Inicio() {
               </Link>
             </section>
           )}
-          <Seccion titulo="Ofertas imperdibles" bajada="Precios especiales por tiempo limitado" href="/ofertas" items={secciones.ofertas} umbral={umbral} />
+          {ajustes.mostrarPrecios && <Seccion titulo="Ofertas imperdibles" bajada="Precios especiales por tiempo limitado" href="/ofertas" items={secciones.ofertas} umbral={umbral} />}
           <Seccion titulo="Novedades" bajada="Lo último que llegó a BBM STORE" href="/novedades" items={secciones.novedades} umbral={umbral} />
           <Seccion titulo="Recomendados para vos" bajada="Una selección de nuestro equipo" href="/catalogo" items={secciones.recomendados} umbral={umbral} />
+          {porCategoria.map((g) => (
+            <Seccion key={g.slug} titulo={g.nombre} bajada="Elegí, sumá al carrito y consultanos por WhatsApp" href={`/categoria/${g.slug}`} items={g.items} umbral={umbral} />
+          ))}
         </>
       )}
 

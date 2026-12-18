@@ -1,7 +1,18 @@
-import { pesos, porcentajeOff } from '@/lib/formato';
+'use client';
 import { clsx } from 'clsx';
+import { pesos, porcentajeOff } from '@/lib/formato';
+import { precioVisible } from '@/lib/ajustes';
+import { useMostrarPrecios } from './ModoPrecios';
 
 export function Precio({ precio, anterior, desde, grande, className }: { precio: number; anterior?: number | null; desde?: boolean; grande?: boolean; className?: string }) {
+  const mostrar = useMostrarPrecios();
+  if (!precioVisible(mostrar, precio)) {
+    return (
+      <p className={clsx('font-semibold text-marca-700', grande ? 'text-lg' : 'text-[13px]', className)}>
+        Consultá el precio por WhatsApp
+      </p>
+    );
+  }
   const off = porcentajeOff(precio, anterior);
   return (
     <div className={clsx('flex flex-wrap items-baseline gap-x-2 gap-y-0.5', className)}>

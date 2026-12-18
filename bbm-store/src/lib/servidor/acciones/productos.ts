@@ -20,7 +20,7 @@ const productoSchema = z.object({
   categoryId: z.number().int().nullable(),
   brand: z.string().trim().max(120).default(''),
   sku: z.string().trim().max(80).default(''),
-  price: entero.refine((n) => n > 0, 'El precio debe ser mayor a 0'),
+  price: entero, // 0 = “precio a consultar”
   compareAtPrice: opcional,
   stock: entero.default(0),
   trackStock: z.boolean(),

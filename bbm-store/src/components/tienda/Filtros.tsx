@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import { clsx } from 'clsx';
 import { Icono } from '@/components/ui/Icono';
 import { pesos } from '@/lib/formato';
+import { useMostrarPrecios } from '@/components/tienda/ModoPrecios';
 
 type Props = {
   subcategorias: { nombre: string; href: string; activa: boolean }[];
@@ -18,13 +19,15 @@ const ORDEN = [
 
 export function OrdenSelect() {
   const sp = useSearchParams(); const router = useRouter(); const ruta = usePathname();
+  const mostrarPrecios = useMostrarPrecios();
+  const opciones = mostrarPrecios ? ORDEN : ORDEN.filter(([v]) => !v.startsWith('precio'));
   return (
     <label className="flex items-center gap-2 text-sm text-suave">
       <span className="hidden sm:inline">Ordenar por</span>
       <select value={sp.get('orden') ?? 'relevancia'} aria-label="Ordenar productos"
         onChange={(e) => { const u = new URLSearchParams(sp); u.set('orden', e.target.value); u.delete('pagina'); router.push(`${ruta}?${u}`, { scroll: false }); }}
         className="h-10 rounded-xl border border-linea bg-white pl-3 pr-8 text-sm font-medium text-tinta">
-        {ORDEN.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
+        {opciones.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
       </select>
     </label>
   );
@@ -34,6 +37,7 @@ function Contenido({ subcategorias, atributos, precioMin, precioMax, alAplicar }
   const sp = useSearchParams(); const router = useRouter(); const ruta = usePathname();
   const [min, setMin] = useState(sp.get('min') ?? '');
   const [max, setMax] = useState(sp.get('max') ?? '');
+  const mostrarPrecios = useMostrarPrecios();
   useEffect(() => { setMin(sp.get('min') ?? ''); setMax(sp.get('max') ?? ''); }, [sp]);
   const ir = (cambios: Record<string, string | null>) => {
     const u = new URLSearchParams(sp);
@@ -59,7 +63,7 @@ function Contenido({ subcategorias, atributos, precioMin, precioMax, alAplicar }
           </ul>
         </div>
       )}
-      <div>
+      {mostrarPrecios && <div>
         <h3 className={titulo}>Precio</h3>
         {precioMax > 0 && <p className="mt-1 text-xs text-suave">Entre {pesos(precioMin)} y {pesos(precioMax)}</p>}
         <form className="mt-3 flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); ir({ min: min || null, max: max || null }); alAplicar?.(); }}>
@@ -68,7 +72,7 @@ function Contenido({ subcategorias, atributos, precioMin, precioMax, alAplicar }
           <input value={max} onChange={(e) => setMax(e.target.value.replace(/\D/g, ''))} inputMode="numeric" placeholder="Máximo" aria-label="Precio máximo" className="campo h-10 px-3" />
           <button className="grid size-10 shrink-0 place-items-center rounded-xl bg-tinta text-white" aria-label="Aplicar precio"><Icono nombre="derecha" className="size-4" grosor={2.4} /></button>
         </form>
-      </div>
+      </div>}
       <div>
         <h3 className={titulo}>Disponibilidad</h3>
         <label className="mt-3 flex cursor-pointer items-center gap-2.5 text-sm text-texto">

@@ -8,11 +8,11 @@ const entrada = z.object({ items: z.array(lineaSchema).max(50), cupon: z.string(
 export async function POST(req: Request) {
   const r = entrada.safeParse(await req.json().catch(() => null));
   if (!r.success) return NextResponse.json({ error: 'Datos inválidos' }, { status: 400 });
-  const { lineas, subtotal, ahorro, variantes } = await cotizar(r.data.items);
+  const { lineas, subtotal, ahorro, variantes, sinControl } = await cotizar(r.data.items);
   const cup = await evaluarCupon(r.data.cupon, subtotal);
   const porProducto: Record<number, { id: number; titulo: string; precio: number | null; precioAnterior: number | null; stock: number }[]> = {};
   for (const v of variantes.filter((x) => x.active)) {
-    (porProducto[v.productId] ??= []).push({ id: v.id, titulo: v.title, precio: v.price, precioAnterior: v.compareAtPrice, stock: v.stock });
+    (porProducto[v.productId] ??= []).push({ id: v.id, titulo: v.title, precio: v.price, precioAnterior: v.compareAtPrice, stock: sinControl.has(v.productId) ? 99 : v.stock });
   }
   return NextResponse.json({
     lineas, subtotal, ahorro, variantes: porProducto,

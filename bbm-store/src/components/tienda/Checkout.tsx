@@ -9,6 +9,7 @@ import { useCarrito, useCliente } from '@/lib/carrito';
 import { useCotizacion } from '@/lib/useCotizacion';
 import { useMontado } from '@/lib/useMontado';
 import { pesos, soloDigitos } from '@/lib/formato';
+import { useMostrarPrecios } from '@/components/tienda/ModoPrecios';
 import { evento } from '@/lib/analitica';
 import type { MetodoEntrega } from '@/lib/ajustes';
 import { CampoCupon, Resumen } from './ContenidoCarrito';
@@ -18,8 +19,9 @@ const PROVINCIAS = ['Buenos Aires', 'Ciudad Autónoma de Buenos Aires', 'Catamar
 type Datos = { nombre: string; telefono: string; provincia: string; localidad: string; direccion: string; codigoPostal: string; observaciones: string };
 const VACIO: Datos = { nombre: '', telefono: '', provincia: '', localidad: '', direccion: '', codigoPostal: '', observaciones: '' };
 
-function costoTexto(m: MetodoEntrega | undefined, base: number) {
+function costoTexto(m: MetodoEntrega | undefined, base: number, conPrecios: boolean) {
   if (!m) return { texto: '—', monto: null as number | null };
+  if (!conPrecios) return { texto: m.costo === 0 ? 'Sin costo' : 'A coordinar', monto: null };
   if (m.costo == null) return { texto: 'A confirmar', monto: null };
   const monto = m.gratisDesde != null && base >= m.gratisDesde ? 0 : m.costo;
   return { texto: monto === 0 ? 'Sin costo' : pesos(monto), monto };
@@ -35,6 +37,7 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
   const guardarDatos = useCliente((s) => s.guardarDatos);
   const registrarPedido = useCliente((s) => s.registrarPedido);
   const { datos: cot } = useCotizacion(true);
+  const mostrarPrecios = useMostrarPrecios();
 
   const [paso, setPaso] = useState<'datos' | 'resumen'>('datos');
   const [d, setD] = useState<Datos>(VACIO);
@@ -63,7 +66,8 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
   const metodo = metodos.find((m) => m.id === entregaId);
   const descuento = cot?.cupon && !cot.cupon.error ? cot.cupon.descuento : 0;
   const subtotal = cot?.subtotal ?? items.reduce((s, i) => s + i.precio * i.cantidad, 0);
-  const envio = costoTexto(metodo, subtotal - descuento);
+  const conPrecios = mostrarPrecios && items.every((i) => i.precio > 0);
+  const envio = costoTexto(metodo, subtotal - descuento, conPrecios);
   const problemas = cot?.lineas.some((l) => !l.disponible);
   const set = (k: keyof Datos) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     setD((x) => ({ ...x, [k]: e.target.value }));
@@ -178,14 +182,14 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
               {metodos.length === 0 ? <p className="text-sm text-oferta">No hay modalidades de entrega habilitadas.</p> : (
                 <div className="grid gap-3" role="radiogroup" id="campo-entrega" tabIndex={-1}>
                   {metodos.map((m) => {
-                    const c = costoTexto(m, subtotal - descuento);
+                    const c = costoTexto(m, subtotal - descuento, conPrecios);
                     return (
                       <label key={m.id} className={clsx('flex cursor-pointer items-start gap-3 rounded-2xl p-4 ring-1 transition', entregaId === m.id ? 'bg-marca-50/60 ring-2 ring-marca-600' : 'ring-linea hover:ring-tinta/30')}>
                         <input type="radio" name="entrega" value={m.id} checked={entregaId === m.id} onChange={() => { setEntregaId(m.id); setErrores((x) => ({ ...x, entrega: '', direccion: '' })); }} className="mt-1 size-[18px] accent-marca-600" />
                         <span className="flex-1">
                           <span className="flex justify-between gap-3 font-semibold"><span>{m.nombre}</span><span className="text-sm">{c.texto}</span></span>
                           {m.descripcion && <span className="mt-0.5 block text-[13px] text-suave">{m.descripcion}</span>}
-                          {m.gratisDesde != null && m.costo ? <span className="mt-1 block text-[12px] font-medium text-emerald-700">Sin costo en compras desde {pesos(m.gratisDesde)}</span> : null}
+                          {conPrecios && m.gratisDesde != null && m.costo ? <span className="mt-1 block text-[12px] font-medium text-emerald-700">Sin costo en compras desde {pesos(m.gratisDesde)}</span> : null}
                         </span>
                       </label>
                     );
@@ -227,8 +231,8 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
                     <span className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-fondo">
                       {i.imagen ? <Image src={i.imagen} alt="" fill sizes="56px" className="object-cover" /> : <Image src="/marca/isotipo-azul.png" alt="" width={20} height={24} className="absolute inset-0 m-auto w-4 opacity-20" />}
                     </span>
-                    <span className="min-w-0 flex-1 text-sm"><b className="block truncate font-medium">{i.nombre}</b><span className="text-suave">{i.variante ? `${i.variante} · ` : ''}{i.cantidad} × {pesos(i.precio)}</span></span>
-                    <span className="font-semibold tabular-nums">{pesos(i.precio * i.cantidad)}</span>
+                    <span className="min-w-0 flex-1 text-sm"><b className="block truncate font-medium">{i.nombre}</b><span className="text-suave">{i.variante ? `${i.variante} · ` : ''}{i.cantidad} {conPrecios ? `× ${pesos(i.precio)}` : i.cantidad === 1 ? 'unidad' : 'unidades'}</span></span>
+                    {conPrecios && <span className="font-semibold tabular-nums">{pesos(i.precio * i.cantidad)}</span>}
                   </li>
                 ))}
               </ul>
@@ -245,7 +249,7 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
             </section>
             <div className="flex gap-3 rounded-2xl bg-marca-50 p-4 text-[13px] text-marca-900">
               <Icono nombre="info" className="size-5 shrink-0 text-marca-600" />
-              <p>Al confirmar, guardamos tu pedido y abrimos WhatsApp con el mensaje listo. <b>Tenés que tocar “Enviar” en WhatsApp</b> para que lo recibamos. Después te confirmamos disponibilidad, pago y entrega.</p>
+              <p>Al confirmar, guardamos tu pedido y abrimos WhatsApp con el mensaje listo. <b>Tenés que tocar “Enviar” en WhatsApp</b> para que lo recibamos. Después te confirmamos precios, disponibilidad, pago y entrega.</p>
             </div>
           </div>
         )}
@@ -254,7 +258,7 @@ export function Checkout({ metodos, whatsappConfigurado }: { metodos: MetodoEntr
           <h2 className="font-display text-lg font-bold">Resumen del pedido</h2>
           {paso === 'datos' && (
             <ul className="space-y-2 text-sm">
-              {items.map((i) => <li key={i.clave} className="flex justify-between gap-3"><span className="min-w-0 truncate text-texto">{i.cantidad} × {i.nombre}{i.variante ? ` (${i.variante})` : ''}</span><span className="tabular-nums">{pesos(i.precio * i.cantidad)}</span></li>)}
+              {items.map((i) => <li key={i.clave} className="flex justify-between gap-3"><span className="min-w-0 truncate text-texto">{i.cantidad} × {i.nombre}{i.variante ? ` (${i.variante})` : ''}</span>{conPrecios && <span className="tabular-nums">{pesos(i.precio * i.cantidad)}</span>}</li>)}
             </ul>
           )}
           <CampoCupon />

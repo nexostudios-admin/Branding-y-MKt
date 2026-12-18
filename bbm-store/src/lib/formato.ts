@@ -18,7 +18,7 @@ export const slugify = (t: string) =>
 export const soloDigitos = (t: string) => t.replace(/\D/g, '');
 
 export const porcentajeOff = (precio: number, antes?: number | null) =>
-  antes && antes > precio ? Math.round((1 - precio / antes) * 100) : 0;
+  precio > 0 && antes && antes > precio ? Math.round((1 - precio / antes) * 100) : 0;
 
 /** Convierte un teléfono argentino cargado por el cliente al formato de WhatsApp (549 + área + número). */
 export function telefonoWhatsApp(tel: string) {
@@ -27,3 +27,6 @@ export function telefonoWhatsApp(tel: string) {
   if (d.startsWith('0')) d = d.slice(1);
   return d.length === 10 ? `549${d}` : d;
 }
+
+/** Para importes que pueden faltar (precio 0 = “a consultar”): muestra el monto o un texto. */
+export const pesosOCotizar = (n: number | null | undefined, texto = 'A cotizar') => (n && n > 0 ? pesos(n) : texto);
