@@ -1,0 +1,647 @@
+[
+ {
+  "c": "MX01",
+  "g": "mx",
+  "f1": 1,
+  "t": "La valija",
+  "cu": "Insinuar · lun 28 dic",
+  "fm": "Reel y TikTok · 20 s",
+  "ob": "Generar intriga sin decir el destino.",
+  "gh": "Valija abierta sobre la cama. Seba mete una camisa blanca, mira a cámara: «Todavía no puedo decir a dónde voy…»",
+  "di": [
+   "Guarda objetos de a uno: el cuaderno de canciones, el micrófono, la camisa de los shows.",
+   "Un boleto con el destino tapado con el dedo: se alcanza a leer «ME…».",
+   "No explica nada. Sonríe y cierra la valija."
+  ],
+  "pa": "Algo se viene.",
+  "ci": "«…pero ustedes ya saben qué canciones me llevo.»",
+  "cp": "Preparando algo que tengo ganas de hacer hace mucho. ¿Adivinan a dónde voy?",
+  "gr": "Luz de ventana, plano cenital de la valija y plano medio de Seba. Sin música de fondo de Arjona: tararea él."
+ },
+ {
+  "c": "MX02",
+  "g": "mx",
+  "f1": 1,
+  "t": "La canción que más me piden desde allá",
+  "cu": "Insinuar · lun 4 ene",
+  "fm": "Reel y TikTok · 45 s",
+  "ob": "Mostrar que ya hay público en México y nombrarlo.",
+  "gh": "Seba con el celular en la mano: «Me puse a leer de dónde me escriben. Y hay un país que no para…»",
+  "di": [
+   "Lee dos o tres comentarios reales de seguidores de México (sin apellidos).",
+   "Cuenta qué canción le piden más.",
+   "Canta un fragmento de esa canción, en voz y guitarra."
+  ],
+  "pa": "La más pedida desde México.",
+  "ci": "«Esta va para ustedes. Pronto, más cerca.»",
+  "cp": "Me escriben mucho desde México y siempre me piden esta. ¿De qué ciudad me escuchas?",
+  "gr": "Comentarios en pantalla como capturas. La canción en vivo, plano fijo.",
+  "oj": "Solo si hay comentarios reales desde México. Si no, se reemplaza por PR09."
+ },
+ {
+  "c": "MX03",
+  "g": "mx",
+  "f1": 1,
+  "t": "La hora de allá",
+  "cu": "Insinuar · sáb 2 ene",
+  "fm": "Reel y TikTok · 15 s",
+  "ob": "Una pista ingeniosa que se comparte.",
+  "gh": "Dos relojes en pantalla: Buenos Aires 23:00, Ciudad de México 20:00.",
+  "di": [
+   "Seba en el camarín o en casa: «Acá son las once de la noche…»",
+   "«…allá son las ocho. La hora justa en que empieza un show.»",
+   "Mira el reloj y se ríe."
+  ],
+  "pa": "Buenos Aires 23:00 · Ciudad de México 20:00",
+  "ci": "«Me voy acostumbrando al horario.»",
+  "cp": "Tres horas de diferencia. Por ahora.",
+  "gr": "Diferencia real: Ciudad de México va 3 horas detrás de Argentina (CDMX no cambia de horario desde 2022)."
+ },
+ {
+  "c": "MX04",
+  "g": "mx",
+  "f1": 1,
+  "t": "¿A qué ciudad voy?",
+  "cu": "Preguntar · lun 11 ene",
+  "fm": "Reel, TikTok y Facebook · 30 s",
+  "ob": "Que la gente elija y comente: datos para la gira y alcance.",
+  "gh": "Seba frente a un mapa de México dibujado a mano: «Necesito que me ayuden a decidir algo.»",
+  "di": [
+   "«Voy a ir a México. Lo que no sé es a qué ciudades.»",
+   "Señala el mapa: «¿Ciudad de México? ¿Guadalajara? ¿Mérida? ¿Monterrey?»",
+   "«Las que más comenten van primero en la lista.»"
+  ],
+  "pa": "¿En qué ciudad quieres que cante?",
+  "ci": "«Escríbanla en los comentarios y etiqueten a quien iría con ustedes.»",
+  "cp": "Comenta tu ciudad y etiqueta a quien vendría contigo. Las más pedidas entran en el mapa.",
+  "gr": "El mapa es real, de papel, con alfileres. Se reusa en MX06 y MX07."
+ },
+ {
+  "c": "MX05",
+  "g": "mx",
+  "f1": 0,
+  "t": "Encuestas de historias",
+  "cu": "Preguntar · 11 a 17 ene, diario",
+  "fm": "Historias · 5 placas",
+  "ob": "Interacción diaria y datos por ciudad.",
+  "gh": "Placa negra con la tarjeta de embarque a medio completar.",
+  "di": [
+   "Día 1: votación «¿Ciudad de México o Guadalajara?»",
+   "Día 2: «¿Mérida o Monterrey?» · Día 3: «¿Puebla o Querétaro?»",
+   "Día 4: caja de preguntas «¿Qué canción no puede faltar en tu ciudad?»",
+   "Día 5: deslizador «¿Cuántas ganas tienes?» y video de Seba respondiendo preguntas."
+  ],
+  "pa": "Destino: ¿?",
+  "ci": "Cada placa termina en «Mañana, otra pista».",
+  "cp": "(Historias sin caption)",
+  "gr": "Usar las placas del manual: fondo negro, Bebas Neue, champaña."
+ },
+ {
+  "c": "MX06",
+  "g": "mx",
+  "f1": 0,
+  "t": "Leo sus comentarios",
+  "cu": "Preguntar · vie 15 ene",
+  "fm": "Reel y TikTok · 40 s",
+  "ob": "Devolver la participación: la gente ve su ciudad nombrada.",
+  "gh": "Seba con el celular y el mapa: «Leí los mil comentarios. Bueno, casi.»",
+  "di": [
+   "Lee las ciudades más pedidas y pone un alfiler en cada una.",
+   "Reacciona a dos comentarios graciosos o emotivos (reales).",
+   "«Todavía falta una semana para contarles.»"
+  ],
+  "pa": "Las ciudades que más pidieron",
+  "ci": "«El lunes les cuento algo.»",
+  "cp": "Estas fueron las ciudades más pedidas. ¿La tuya está? El lunes hay noticias.",
+  "gr": "Los números de comentarios, solo si son reales."
+ },
+ {
+  "c": "MX07",
+  "g": "mx",
+  "f1": 0,
+  "t": "Tarjeta de embarque",
+  "cu": "Revelar · lun 18 ene",
+  "fm": "Reel, TikTok y Facebook · 30 s",
+  "ob": "El anuncio que todo el mundo comparte.",
+  "gh": "Voz en off de Seba como capitán: «Señoras y señores, les habla su capitán…»",
+  "di": [
+   "Plano de una tarjeta de embarque impresa: Vuelo SM 2027 · Origen BUE · Destino MEX.",
+   "Se van revelando las ciudades y los meses.",
+   "Seba a cámara, con la tarjeta: «Nos vemos en México.»"
+  ],
+  "pa": "Vuelo SM 2027 · Destino: México",
+  "ci": "«Abróchense los cinturones. Toda la información, en la web.»",
+  "cp": "Próximo destino: México. Ciudades y fechas en la web (enlace en la bio). Un espectáculo de Sebastián Molina.",
+  "gr": "Imprimir la tarjeta real en cartulina. Grabar la voz en off en un lugar silencioso.",
+  "oj": "Solo con ciudades y salas cerradas."
+ },
+ {
+  "c": "MX08",
+  "g": "mx",
+  "f1": 0,
+  "t": "Anuncio oficial",
+  "cu": "Revelar · mar 19 ene",
+  "fm": "Reel, Facebook y YouTube Shorts · 60 s",
+  "ob": "Explicar qué trae, dónde y cómo comprar.",
+  "gh": "Seba directo a cámara: «Lo que les venía insinuando ya es oficial.»",
+  "di": [
+   "Qué es la Experiencia Arjona y sus formatos: VIVO ARJONA en teatros, Arjona a la carta en restaurantes y bares.",
+   "Las ciudades y los meses.",
+   "Dónde comprar o pedir el show para un lugar."
+  ],
+  "pa": "Experiencia Arjona · México 2027",
+  "ci": "«Un espectáculo de Sebastián Molina. Los espero.»",
+  "cp": "Llega la Experiencia Arjona a México. VIVO ARJONA y Arjona a la carta en [ciudades]. Entradas y contratación en la web.",
+  "gr": "Mismo plano que la foto de la web. Sin cortes rápidos: que se entienda."
+ },
+ {
+  "c": "MX09",
+  "g": "mx",
+  "f1": 0,
+  "t": "Le pregunto a alguien de México",
+  "cu": "Vender · semana del 1 feb",
+  "fm": "Reel y TikTok · 45 s",
+  "ob": "Voz mexicana en la cuenta; cruce de audiencias.",
+  "gh": "Videollamada o encuentro: «¿Qué canción de Arjona te marcó la vida?»",
+  "di": [
+   "Un amigo, músico o creador mexicano cuenta su canción y por qué.",
+   "Seba la canta un fragmento para él o ella.",
+   "Se invitan mutuamente a la fecha de su ciudad."
+  ],
+  "pa": "«La canción que me marcó»",
+  "ci": "«Nos vemos en [ciudad].»",
+  "cp": "Le pregunté a [nombre] qué canción le cambió la vida. ¿Y la tuya?",
+  "gr": "Publicar como colaboración para que salga en las dos cuentas.",
+  "oj": "Solo con una persona real que acepte participar."
+ },
+ {
+  "c": "MX10",
+  "g": "mx",
+  "f1": 0,
+  "t": "Palabras que voy a necesitar",
+  "cu": "Vender · opcional",
+  "fm": "TikTok · 30 s",
+  "ob": "Humor liviano y cercanía con el público mexicano.",
+  "gh": "Seba con una libreta: «Me dijeron que antes de ir tengo que aprender algunas palabras.»",
+  "di": [
+   "Alguien de México le enseña tres palabras cotidianas.",
+   "Seba las repite, se equivoca, se ríe.",
+   "Termina usando una en una frase sobre el show."
+  ],
+  "pa": "Clase de mexicano, parte 1",
+  "ci": "«¿Qué palabra me falta?»",
+  "cp": "¿Qué palabra tengo que aprender antes de llegar?",
+  "gr": "Con respeto: nada de estereotipos ni burlas."
+ },
+ {
+  "c": "MX11",
+  "g": "mx",
+  "f1": 0,
+  "t": "Cuenta regresiva de embarque",
+  "cu": "Vender · 7 días antes de cada fecha",
+  "fm": "Historias diarias",
+  "ob": "Recordar la fecha y empujar la compra.",
+  "gh": "Placa: «Faltan 7 días para abordar · [ciudad]».",
+  "di": [
+   "Cada día una pista del show: una canción, un ensayo, la carta del restaurante.",
+   "Día 1: «Último aviso de embarque»."
+  ],
+  "pa": "Faltan N días · [ciudad]",
+  "ci": "Botón o enlace a entradas.",
+  "cp": "(Historias)",
+  "gr": "Plantilla fija; solo cambian número y ciudad."
+ },
+ {
+  "c": "MX12",
+  "g": "mx",
+  "f1": 0,
+  "t": "Para quien me escribe desde México",
+  "cu": "Vender · semana del 25 ene",
+  "fm": "Reel y TikTok · 45 s",
+  "ob": "Emoción: un seguidor real en el centro.",
+  "gh": "Seba lee un mensaje: «[Nombre] me escribió desde [ciudad] y me dijo esto…»",
+  "di": [
+   "Lee el mensaje (con permiso).",
+   "Cuenta por qué lo emocionó.",
+   "Canta la canción que esa persona pidió."
+  ],
+  "pa": "Para [nombre], de [ciudad]",
+  "ci": "«Nos vemos en [ciudad]. Esta vez, en persona.»",
+  "cp": "Esta va para [nombre]. ¿A quién se la dedicarías tú?",
+  "gr": "Pedir permiso por mensaje directo antes de nombrar a la persona."
+ },
+ {
+  "c": "PR01",
+  "g": "pr",
+  "f1": 0,
+  "t": "Qué es la Experiencia Arjona",
+  "cu": "Preguntar · mié 13 ene",
+  "fm": "Reel, Facebook y YouTube · 50 s",
+  "ob": "Ordenar los formatos en la cabeza del público y de los programadores.",
+  "gh": "«Me preguntan qué es exactamente lo que hago. Se los explico en un minuto.»",
+  "di": [
+   "VIVO ARJONA: el show grande, contado como un vuelo.",
+   "Arjona Íntimo: la canción con su historia, de cerca.",
+   "Arjona a la carta: el público elige del menú, en restaurantes y bares."
+  ],
+  "pa": "Experiencia Arjona: tres formas de vivirla",
+  "ci": "«Un homenaje en vivo. Un espectáculo de Sebastián Molina.»",
+  "cp": "Tres formatos, las mismas canciones, distintas formas de vivirlas. ¿Cuál quieres en tu ciudad?",
+  "gr": "Insertar 3 segundos de cada formato."
+ },
+ {
+  "c": "PR02",
+  "g": "pr",
+  "f1": 0,
+  "t": "Así es un vuelo",
+  "cu": "Revelar · jue 21 ene",
+  "fm": "Reel y TikTok · 40 s",
+  "ob": "Mostrar la puesta de VIVO ARJONA como algo distinto a un recital.",
+  "gh": "Pantalla negra, voz de cabina: «Tripulación, prepararse para el despegue.»",
+  "di": [
+   "Detrás de escena: camarín, luces, banda.",
+   "El primer acorde y el público de pie.",
+   "Seba a cámara: qué siente cuando «despega»."
+  ],
+  "pa": "VIVO ARJONA · el vuelo",
+  "ci": "«Abordamos en [ciudad].»",
+  "cp": "Así se vive VIVO ARJONA. Próximo vuelo: México.",
+  "gr": "Usar material de archivo de shows reales y marcar fecha y ciudad del archivo.",
+  "oj": "Confirmar con Seba cómo es hoy la puesta del vuelo."
+ },
+ {
+  "c": "PR03",
+  "g": "pr",
+  "f1": 1,
+  "t": "La carta",
+  "cu": "Insinuar · mié 6 ene",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Presentar Arjona a la carta y atraer restaurantes y bares.",
+  "gh": "Seba abre una carta de restaurante: «Esta noche el menú lo eligen ustedes.»",
+  "di": [
+   "Muestra la carta: entradas, platos fuertes, postres. Cada uno es una canción.",
+   "Una mesa pide; él canta un fragmento a metros de distancia.",
+   "«Si tienes un lugar y quieres esta noche, escríbenos.»"
+  ],
+  "pa": "Arjona a la carta",
+  "ci": "«¿Qué pedirías tú?»",
+  "cp": "Entrada, plato fuerte y postre. ¿Qué canción pedirías?",
+  "gr": "Grabar en un show real en restobar (como Malala). La carta impresa es parte de la marca."
+ },
+ {
+  "c": "PR04",
+  "g": "pr",
+  "f1": 0,
+  "t": "La canción sin escenario",
+  "cu": "Revelar · sáb 23 ene",
+  "fm": "Reel y YouTube · 60 s",
+  "ob": "Mostrar el formato Íntimo y la voz de Seba sin artificio.",
+  "gh": "Una silla, una lámpara, la guitarra. Sin palabras: empieza a cantar.",
+  "di": [
+   "Una canción completa o un fragmento largo, toma única.",
+   "Al final, una sola frase sobre por qué eligió esa canción."
+  ],
+  "pa": "Arjona Íntimo",
+  "ci": "«Así suena de cerca.»",
+  "cp": "Sin escenario, sin banda. Solo la canción.",
+  "gr": "Estética El Diván: lámpara cálida, fondo oscuro."
+ },
+ {
+  "c": "PR05",
+  "g": "pr",
+  "f1": 1,
+  "t": "La primera vez que canté Arjona",
+  "cu": "Insinuar · dom 10 ene",
+  "fm": "Reel y TikTok · 60 s",
+  "ob": "Que el público conozca su historia, no solo su voz.",
+  "gh": "«La primera vez que canté una canción de Arjona en público, me temblaban las piernas.»",
+  "di": [
+   "Dónde fue, quién estaba, qué canción.",
+   "Qué pasó después: cómo eso se convirtió en VIVO ARJONA.",
+   "Qué le diría a aquel Seba."
+  ],
+  "pa": "La primera vez",
+  "ci": "«Y acá estamos.»",
+  "cp": "Todo empezó con una canción. ¿Te acuerdas de la primera vez que la escuchaste?",
+  "gr": "Si hay una foto o video de esa época, usarlo.",
+  "oj": "Historia real de Seba: completar con él."
+ },
+ {
+  "c": "PR06",
+  "g": "pr",
+  "f1": 0,
+  "t": "Lo que me dicen al final",
+  "cu": "Vender · semana del 25 ene",
+  "fm": "Reel y TikTok · 40 s",
+  "ob": "Prueba social con el público real.",
+  "gh": "Pasillo después del show: «Al final siempre se acerca alguien y me dice algo que no me olvido.»",
+  "di": [
+   "Tres frases de personas del público, grabadas con permiso.",
+   "Seba cierra con la que más lo marcó."
+  ],
+  "pa": "Lo que dice la gente",
+  "ci": "«Por eso sigo.»",
+  "cp": "Lo mejor del show pasa después del show.",
+  "gr": "Pedir permiso de imagen. Nunca inventar ni actuar testimonios."
+ },
+ {
+  "c": "PR07",
+  "g": "pr",
+  "f1": 1,
+  "t": "Por qué Arjona",
+  "cu": "Insinuar · mié 30 dic",
+  "fm": "Reel, Facebook y YouTube · 60 s",
+  "ob": "Dejar clara la relación: gratitud y homenaje, no imitación.",
+  "gh": "«Me preguntan si no me cansa cantar canciones de otro. La respuesta es no, y les cuento por qué.»",
+  "di": [
+   "Qué le dieron esas canciones a él.",
+   "Que no imita: interpreta, con respeto por el autor.",
+   "Que el homenaje sigue y que también hay algo nuevo en camino."
+  ],
+  "pa": "Por qué Arjona",
+  "ci": "«Gracias, Ricardo. Y lo que viene, se los cuento pronto.»",
+  "cp": "Homenaje no es imitación. Es gratitud.",
+  "gr": "Plano íntimo, sin música. Este guion fija el tono del año."
+ },
+ {
+  "c": "PR08",
+  "g": "pr",
+  "f1": 0,
+  "t": "El ritual antes de salir",
+  "cu": "Escalas · febrero",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Detrás de escena, el artista detrás del show.",
+  "gh": "Camarín, cinco minutos antes: «Esto es lo que hago siempre antes de salir.»",
+  "di": [
+   "Su ritual real: vocalizar, una foto, una oración, un mensaje a la familia.",
+   "La puerta del camarín se abre."
+  ],
+  "pa": "5 minutos antes",
+  "ci": "Corte al primer acorde.",
+  "cp": "Antes de cada show, siempre lo mismo.",
+  "gr": "Cámara en mano, luz del camarín."
+ },
+ {
+  "c": "PR09",
+  "g": "pr",
+  "f1": 0,
+  "t": "Una canción, dos versiones",
+  "cu": "Vender · semana del 25 ene",
+  "fm": "Reel y TikTok · 40 s",
+  "ob": "Mostrar los formatos con la misma canción.",
+  "gh": "Pantalla dividida: la misma canción en VIVO ARJONA y en Íntimo.",
+  "di": [
+   "Diez segundos de cada versión.",
+   "Seba pregunta cuál prefieren."
+  ],
+  "pa": "¿Escenario o cerquita?",
+  "ci": "«¿Cuál quieres en tu ciudad?»",
+  "cp": "Misma canción, dos maneras. ¿Con cuál te quedas?",
+  "gr": "Sirve como reemplazo de MX02."
+ },
+ {
+  "c": "PR10",
+  "g": "pr",
+  "f1": 0,
+  "t": "El pedido del público",
+  "cu": "Vender · semana del 1 feb",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Mostrar Arjona a la carta en acción.",
+  "gh": "Una mesa levanta la mano: «¡La de nuestro aniversario!»",
+  "di": [
+   "Seba se acerca a la mesa y la canta.",
+   "Reacción de la pareja o del grupo."
+  ],
+  "pa": "Pedido de la mesa 4",
+  "ci": "«¿Qué pedirían ustedes?»",
+  "cp": "Cada mesa pide su canción. Esto es Arjona a la carta.",
+  "gr": "Pedir permiso a la mesa antes de publicar."
+ },
+ {
+  "c": "FU01",
+  "g": "fu",
+  "f1": 1,
+  "t": "Esta no es de Arjona",
+  "cu": "Insinuar · dom 3 ene",
+  "fm": "Reel y TikTok · 25 s",
+  "ob": "Primera señal del futuro: una canción propia.",
+  "gh": "Seba canta 15 segundos y corta: «Esta no la escribió Arjona. La escribí yo.»",
+  "di": [
+   "Un fragmento del estribillo de una canción propia.",
+   "Se queda callado, mira a cámara.",
+   "«¿Quieren escuchar más?»"
+  ],
+  "pa": "Esta es mía.",
+  "ci": "«Si llega a mil comentarios, subo la canción completa.»",
+  "cp": "Esta no es de Arjona. Es mía. ¿Quieren escucharla completa?",
+  "gr": "Voz y guitarra, luz cálida. Es la pieza más importante del futuro.",
+  "oj": "Confirmar qué canción propia está lista para mostrar."
+ },
+ {
+  "c": "FU02",
+  "g": "fu",
+  "f1": 1,
+  "t": "El cuaderno",
+  "cu": "Insinuar · vie 8 ene",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Mostrar que escribe desde hace tiempo.",
+  "gh": "Un cuaderno gastado: «Esto nunca se lo mostré a nadie.»",
+  "di": [
+   "Pasa páginas con letras y tachones.",
+   "Lee dos versos de una canción.",
+   "«Algunas de estas van a ver la luz este año.»"
+  ],
+  "pa": "Lo que escribí en la ruta",
+  "ci": "«Pronto.»",
+  "cp": "Años escribiendo en hoteles y camarines. Este año salen.",
+  "gr": "Plano detalle de las manos y la letra.",
+  "oj": "Solo si el cuaderno existe."
+ },
+ {
+  "c": "FU03",
+  "g": "fu",
+  "f1": 0,
+  "t": "La historia detrás",
+  "cu": "Preguntar · dom 17 ene",
+  "fm": "Reel y YouTube · 60 s",
+  "ob": "Conectar la canción propia con su vida.",
+  "gh": "«Esta canción la escribí la noche que…»",
+  "di": [
+   "Dónde estaba, qué le pasaba.",
+   "Un fragmento de la canción.",
+   "Qué espera que sienta quien la escuche."
+  ],
+  "pa": "De dónde salió esta canción",
+  "ci": "«Se va a llamar…» (o deja el título en suspenso).",
+  "cp": "Cada canción tiene una noche. Esta es la de [título].",
+  "gr": "Formato El Diván corto."
+ },
+ {
+  "c": "FU04",
+  "g": "fu",
+  "f1": 0,
+  "t": "Ayúdenme a elegir",
+  "cu": "Vender · semana del 25 ene",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Que el público se sienta parte del lanzamiento.",
+  "gh": "«Tengo dos estribillos y no me decido. Ustedes eligen.»",
+  "di": [
+   "Estribillo A, estribillo B.",
+   "O dos títulos posibles para la canción."
+  ],
+  "pa": "¿A o B?",
+  "ci": "«Comenten A o B.»",
+  "cp": "Tú decides cómo termina esta canción. ¿A o B?",
+  "gr": "Repetir en historias con votación."
+ },
+ {
+  "c": "FU05",
+  "g": "fu",
+  "f1": 0,
+  "t": "Del celular al estudio",
+  "cu": "Vender · semana del 1 feb",
+  "fm": "Reel y TikTok · 30 s",
+  "ob": "Mostrar el proceso profesional del lanzamiento.",
+  "gh": "Nota de voz del celular con la idea original, y corte a la versión de estudio.",
+  "di": [
+   "La nota de voz (5 a 10 segundos).",
+   "La misma parte grabada con banda o productor.",
+   "Seba escuchando en el estudio."
+  ],
+  "pa": "Así empezó · así suena",
+  "ci": "«Falta poco.»",
+  "cp": "De una nota de voz a esto.",
+  "gr": "Solo cuando haya grabación en estudio.",
+  "oj": "Depende de la fecha de grabación del primer single."
+ },
+ {
+  "c": "FU06",
+  "g": "fu",
+  "f1": 0,
+  "t": "Lo que todavía puedo ser",
+  "cu": "El vuelo · marzo",
+  "fm": "Reel, YouTube y Facebook · 60 s",
+  "ob": "El manifiesto del lanzamiento en la voz de Seba.",
+  "gh": "«No se trata de dejar de ser quien fui.»",
+  "di": [
+   "Imágenes de archivo de años de shows.",
+   "Su voz: lo que le dieron esas canciones.",
+   "«Se trata de descubrir todo lo que todavía puedo ser.»",
+   "Primer plano: título y fecha del single."
+  ],
+  "pa": "Sebastián Molina · primer single · [fecha]",
+  "ci": "Pre-guardado en plataformas.",
+  "cp": "No se trata de dejar de ser quien fui. Se trata de descubrir todo lo que todavía puedo ser.",
+  "gr": "Pieza de alta producción: grabar con equipo."
+ },
+ {
+  "c": "FU07",
+  "g": "fu",
+  "f1": 0,
+  "t": "La primera canción propia en un show",
+  "cu": "El vuelo · marzo",
+  "fm": "Reel y TikTok · 45 s",
+  "ob": "Medir y mostrar la reacción del público a su canción.",
+  "gh": "En pleno VIVO ARJONA: «Ahora les quiero cantar algo que no es de Ricardo. Es mío.»",
+  "di": [
+   "El público en silencio, después aplaude.",
+   "Plano del público cantando el estribillo si lo aprendió por redes."
+  ],
+  "pa": "Primera vez en vivo · [ciudad]",
+  "ci": "«Gracias, [ciudad]. Esta ya es de ustedes también.»",
+  "cp": "La primera vez que canté una canción mía en México.",
+  "gr": "Dos cámaras: escenario y público.",
+  "oj": "Propuesta: estrenar la canción en vivo en la Ciudad de México."
+ },
+ {
+  "c": "FU08",
+  "g": "fu",
+  "f1": 0,
+  "t": "Cuenta regresiva del single",
+  "cu": "El vuelo · 3 piezas",
+  "fm": "Historias y reels cortos · 15 s",
+  "ob": "Empujar el pre-guardado y el día del estreno.",
+  "gh": "Pantalla negra: «Faltan 3 días.»",
+  "di": [
+   "Día 3: un verso. Día 2: la portada. Día 1: el estribillo.",
+   "Día 0: «Ya salió», con enlace."
+  ],
+  "pa": "Faltan N días",
+  "ci": "Enlace de pre-guardado.",
+  "cp": "Faltan 3 días para mi primera canción.",
+  "gr": "Usar la portada del manual (Bebas Neue sobre foto)."
+ },
+ {
+  "c": "RE01",
+  "g": "re",
+  "f1": 1,
+  "t": "Bitácora de vuelo",
+  "cu": "Todos los días",
+  "fm": "Historias · 3 a 6 por día",
+  "ob": "Mantener la cercanía que ya funciona en su cuenta.",
+  "gh": "Cada día abre con una placa: «Bitácora · día N».",
+  "di": [
+   "Dónde está y qué hace hoy.",
+   "Un momento del día: ensayo, ruta, comida, familia si él quiere.",
+   "Una pregunta al público (encuesta o caja)."
+  ],
+  "pa": "Bitácora · día N",
+  "ci": "«Mañana, más.»",
+  "cp": "(Historias)",
+  "gr": "Lo que ya hace, con una placa de apertura fija."
+ },
+ {
+  "c": "RE02",
+  "g": "re",
+  "f1": 0,
+  "t": "Tú eliges",
+  "cu": "Semanal",
+  "fm": "Historias y un reel con el resultado",
+  "ob": "Que el público arme la carta de la próxima noche.",
+  "gh": "«La carta de esta semana la arman ustedes.»",
+  "di": [
+   "Votaciones de canciones en historias, de a pares.",
+   "El ganador se canta en el próximo show o en un vivo."
+  ],
+  "pa": "Tú eliges · semana N",
+  "ci": "«Ganó [canción]. Se canta el [día].»",
+  "cp": "Ganó [canción]. Gracias por votar.",
+  "gr": "Se conecta con Arjona a la carta en cada ciudad."
+ },
+ {
+  "c": "RE03",
+  "g": "re",
+  "f1": 0,
+  "t": "Live Session",
+  "cu": "Mensual",
+  "fm": "YouTube horizontal + 3 cortes verticales",
+  "ob": "Mostrar a Seba como músico, con su banda.",
+  "gh": "Plano general del set: «Live Session número…»",
+  "di": [
+   "Una canción completa, una toma, músicos a la vista.",
+   "Alternar: una de Arjona, una propia."
+  ],
+  "pa": "Sebastián Molina · Live Session N.º",
+  "ci": "Placa con el título y créditos.",
+  "cp": "Live Session N.º [n]: [canción].",
+  "gr": "Ver identidad de Live Session en el manual."
+ },
+ {
+  "c": "RE04",
+  "g": "re",
+  "f1": 0,
+  "t": "El Diván",
+  "cu": "Cada dos semanas",
+  "fm": "YouTube + 3 cortes",
+  "ob": "Conversaciones que muestran quién es Seba.",
+  "gh": "Seba en el diván: «Hoy me preguntaron algo que nunca había contado.»",
+  "di": [
+   "Preguntas disparadoras: ¿Qué te dio cantar canciones de otro? ¿Qué te da miedo de cantar las tuyas? ¿Qué te dijo tu familia cuando decidiste dedicarte a esto? ¿Qué canción no cantarías nunca? ¿Qué le pedirías a México?",
+   "Una canción al final."
+  ],
+  "pa": "El Diván · episodio N",
+  "ci": "«Gracias por quedarse hasta acá.»",
+  "cp": "El Diván, episodio [n]: [tema].",
+  "gr": "Lámpara, diván, fondo oscuro: ver el manual."
+ }
+]

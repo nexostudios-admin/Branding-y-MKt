@@ -22,4 +22,4 @@ Estrategia de comunicación para llevar VIVO ARJONA y Arjona a la carta a CDMX, 
 ## Presente y Futuro: web y guiones
 
 - `web/`: prototipo de la web de Sebastián (Presente · Experiencia Arjona, Futuro · canciones propias, México 2027, agenda, contratación). Se abre con `web/index.html`; no está publicada.
-- `redes/`: estrategia de redes, campaña "Próximo destino: México" y 34 guiones disparadores para Seba. Página: https://claude.ai/artifact/Y2uWF6gpwM8UbPEPEVYRa3 · PDF: `redes/Presente_y_Futuro_guiones.pdf`
+- `redes/`: documento vertical A4 «Vuelo SM 2027» (estética de vuelo: tarjeta de embarque, tablero de salidas, ruta) con la estrategia de redes, la web, la campaña «Próximo destino: México», el calendario y los 34 guiones disparadores como tarjetas de embarque. Página: https://claude.ai/artifact/Y2uWF6gpwM8UbPEPEVYRa3 · PDF: `redes/Sebastian_Molina_Vuelo_SM2027.pdf` · versión interactiva de los guiones (filtros y copiar): `redes/interactivo.html` · generador: `redes/fuente/build.py`
