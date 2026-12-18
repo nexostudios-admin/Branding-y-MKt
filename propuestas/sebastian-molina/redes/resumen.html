@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presente y Futuro: resumen en 5 hojas</title>
+<meta name="claude:search" content="Resumen de cinco hojas A4 verticales de la estrategia de lanzamiento de carrera de un cantante con estética de vuelo: tarjeta de embarque, ruta de campaña, calendario y guiones para redes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&display=swap">
+<style>
+/* VOICE clara, cálida, de equipo creativo que prepara un despegue
+   IDEA el lanzamiento de carrera como un vuelo: tarjeta, tablero, ruta, embarque
+   PICTURE tarjetas de embarque, tablero de salidas y la ruta BUE a MEX dibujada
+   COLOUR negro profundo, blanco cálido, champaña como acento; grafito y pizarra por grupo
+   TYPE Montserrat 15 px para leer, Playfair Display en títulos, Bebas Neue en códigos de vuelo
+   LAYOUT hojas A4 verticales apiladas; en pantallas chicas se reducen enteras */
+:root{--ne:#0A0A0A;--ca:#1E1E1E;--gr:#333;--pi:#D8D6CF;--bl:#F1EFEA;--ch:#C8A97E;--chd:#7A6038;--ce:#706F6B;--pz:#415161}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#262626;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:15px/1.55 Montserrat,Arial,sans-serif;padding:16px 0;color:var(--ne)}
+.pg{width:794px;height:1123px;margin:0 auto 16px;position:relative;overflow:hidden;padding:92px 60px 70px;break-after:page;background:var(--bl)}
+.dk{background:var(--ne);color:var(--bl)}
+@media print{body{padding:0;background:none}.pg{margin:0;zoom:1!important}}
+h1,h2,h3,p{margin:0}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:38px;line-height:1.1;margin-bottom:18px}
+h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;line-height:1.2;margin-bottom:8px}
+.lab{font-size:12.5px;font-weight:600;color:var(--chd);margin-bottom:4px}
+.dk .lab{color:var(--ch)}
+.lead{font-family:'Playfair Display',Georgia,serif;font-size:20px;line-height:1.45}
+p+p{margin-top:10px}
+.mut{color:#5d5c58}.dk .mut{color:#B8B8B7}
+ul,ol{margin:0;padding-left:20px}li{margin-bottom:6px}
+.bb{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:1}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+/* cabecera y pie de cada hoja */
+.hd{position:absolute;left:0;right:0;top:0;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;background:var(--ne);color:var(--bl);font-size:13px}
+.hd b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:20px;letter-spacing:.06em;color:var(--ch)}
+.hd::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;background:radial-gradient(circle at 6px 0,transparent 3px,var(--ne) 3.5px) 0 0/12px 6px repeat-x}
+.dk .hd{border-bottom:1px solid #2a2a2a}
+.ft{position:absolute;left:60px;right:60px;bottom:26px;display:flex;justify-content:space-between;font-size:12.5px;color:#706F6B}
+.dk .ft{color:#8E8D89}
+/* logo */
+.lg{font-weight:300;text-transform:uppercase;letter-spacing:.3em;line-height:1.25;white-space:nowrap}
+.lg>span{display:block}
+.acc{position:relative;display:inline-block}
+.acc i{position:absolute;display:block;left:.3em;top:.13em;width:.5em;height:.05em;background:var(--ch);transform:rotate(-28deg);transform-origin:0 50%}
+.mn{font-family:'Playfair Display',serif;font-weight:600;letter-spacing:-.06em;line-height:1;white-space:nowrap}
+.mn .acc i{top:.1em;width:.42em}
+/* tarjeta de embarque */
+.pass{display:grid;grid-template-columns:minmax(0,1fr) 150px;background:var(--bl);color:var(--ne);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px #0008}
+.pass .top{grid-column:1/-1;background:var(--ch);color:var(--ne);display:flex;justify-content:space-between;align-items:center;padding:12px 24px;font-size:13px;font-weight:600}
+.pass .m{padding:22px 24px;border-right:2px dashed #b9b2a3}
+.pass .s{padding:22px 16px;background:#e9e6df;display:flex;flex-direction:column;gap:12px}
+.fld small{display:block;font-size:12.5px;color:#706F6B}
+.fld b{font-weight:600}
+.code{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:.9}
+.bars{height:58px;background:repeating-linear-gradient(90deg,#1E1E1E 0 2px,transparent 2px 4px,#1E1E1E 4px 5px,transparent 5px 9px,#1E1E1E 9px 12px,transparent 12px 14px)}
+/* tablero de salidas */
+.board{background:#111;border-radius:10px;padding:18px;border:1px solid #2a2a2a}
+.board table{width:100%;border-collapse:separate;border-spacing:0 6px}
+.board th{font-size:12.5px;color:#8E8D89;text-align:left;font-weight:500;padding:0 10px}
+.board td{background:#1a1a1a;padding:12px 10px;color:var(--bl);font-size:15px;vertical-align:middle}
+.board td:first-child{border-radius:6px 0 0 6px}.board td:last-child{border-radius:0 6px 6px 0}
+.flap{display:inline-flex;gap:3px}
+.flap span{display:inline-block;width:20px;height:30px;background:#262626;border-radius:3px;color:var(--ch);font:400 21px/30px 'Bebas Neue',sans-serif;text-align:center;position:relative}
+.flap span::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0a0a0a}
+.st{font-size:13px;font-weight:600;color:var(--ch)}
+/* tarjetas de guion */
+.gu{border-radius:12px;overflow:hidden;background:#fff;display:grid;grid-template-columns:minmax(0,1fr) 112px;border:1px solid #D8D6CF;margin-bottom:16px}
+.gu .tp{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding:7px 18px;font-size:13px;font-weight:600;color:#fff}
+.gu .m{padding:13px 18px 14px;border-right:2px dashed #cfc9bd;display:grid;gap:7px;font-size:13.5px;line-height:1.45}
+.gu .s{background:#f4f2ed;padding:13px 11px;display:flex;flex-direction:column;gap:8px;font-size:12.5px}
+.gu h3{font-family:'Playfair Display',serif;font-weight:500;font-size:21px;line-height:1.15}
+.gu .hook{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;line-height:1.35;background:#f6efe3;padding:7px 12px;border-left:3px solid var(--ch)}
+.gu ol{padding-left:18px}.gu li{margin-bottom:3px}
+.gu .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px 16px}
+.gu .ojo{font-size:13px;background:#fbf3e4;padding:7px 10px;border-left:3px solid #B3232F}
+.gu .s .code{font-size:42px}
+.gu .fld small{font-size:11.5px;font-weight:600;letter-spacing:.02em;color:#7A6038}
+.stamp{border:2px solid #B3232F;color:#B3232F;font-weight:700;font-size:12.5px;text-align:center;padding:4px;transform:rotate(-6deg);border-radius:4px}
+.gp{padding:70px 60px 46px}
+.box{background:#fff;border:1px solid #D8D6CF;border-radius:12px;padding:20px}
+.dk .box{background:#151515;border-color:#2a2a2a}
+.phone{width:206px;border-radius:28px;border:7px solid #1a1a1a;outline:1px solid #444;overflow:hidden;background:#000;flex:none}
+.phone img{width:100%;display:block}
+.chk{list-style:none;padding:0}
+.chk li{padding-left:30px;position:relative;margin-bottom:10px}
+.chk li::before{content:"";position:absolute;left:0;top:2px;width:18px;height:18px;border:2px solid var(--chd);border-radius:4px}
+.chk.no li::before{border-color:#B3232F;background:linear-gradient(45deg,transparent 45%,#B3232F 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,#B3232F 45% 55%,transparent 55%)}
+.chk.si li::before{background:linear-gradient(var(--chd),var(--chd)) 4px 4px/6px 6px no-repeat}
+.tagx{display:inline-block;border:1px solid var(--ch);color:var(--ch);padding:3px 9px;font-size:11.5px;letter-spacing:.2em;font-weight:600}
+
+.pg{padding:84px 52px 56px}
+.ft{left:52px;right:52px}
+.hd{padding:0 52px}
+.t2{font-size:13.5px;line-height:1.5}
+.mini{border-radius:10px;overflow:hidden;background:#fff;border:1px solid #D8D6CF;display:grid;grid-template-columns:minmax(0,1fr) 78px}
+.mini .m{padding:10px 14px;border-right:2px dashed #cfc9bd}
+.mini .s{background:#f4f2ed;padding:10px 8px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.mini h3{font-family:'Playfair Display',serif;font-weight:500;font-size:17px;line-height:1.2;margin:2px 0 5px}
+.mini .hook{font-family:'Playfair Display',serif;font-style:italic;font-size:13.5px;line-height:1.38;color:#333}
+.mini .meta{font-size:11.5px;font-weight:600;color:#7A6038}
+.dep{width:100%;border-collapse:collapse;font-size:13px}
+.dep td{padding:5px 8px;border-bottom:1px solid #222;vertical-align:top}
+.dep td:first-child{font:400 17px/1.1 'Bebas Neue',sans-serif;color:#C8A97E;width:52px}
+.dep th{font-size:11.5px;color:#8E8D89;text-align:left;font-weight:500;padding:0 8px 6px}
+</style></head><body>
+<section class="pg dk">
+<svg width="794" height="1123" viewBox="0 0 794 1123" style="position:absolute;inset:0" aria-hidden="true">
+<path d="M-40 520 C 200 330, 420 440, 560 240 S 760 80, 860 60" fill="none" stroke="#C8A97E" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="6 8"/></svg>
+<div style="position:absolute;left:666px;top:92px"><svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true" style="transform:rotate(35deg)"><path fill="#C8A97E" d="M32 2c2.2 0 3.6 2.4 3.6 5.6V24l22.4 13v5.6L35.6 35v15l7 5.2V60L32 57l-10.6 3v-4.8l7-5.2V35L6 42.6V37l22.4-13V7.6C28.4 4.4 29.8 2 32 2z"/></svg></div>
+<div style="position:relative;margin-top:-26px">
+<p class="lab">Lanzamiento de carrera 2027 · resumen</p>
+<h1 style="font-size:52px;line-height:1.02;margin:4px 0 12px">Presente y <i style="color:#C8A97E">Futuro</i></h1>
+<p class="lead mut" style="font-size:18px;max-width:560px">Estrategia de redes, web y guiones para el despegue de Sebastián Molina, con México como primer destino.</p>
+</div>
+<div class="pass" style="position:relative;margin-top:26px;grid-template-columns:minmax(0,1fr) 130px">
+<div class="top" style="padding:9px 22px"><span>Tarjeta de embarque</span><span>Vuelo SM 2027</span></div>
+<div class="m" style="padding:16px 22px">
+<div class="fld"><small>Pasajero</small></div><div style="margin:4px 0 14px"><div class="lg" style="font-size:24px;color:#0A0A0A"><span>Sebasti<span class="acc">A<i></i></span>n</span><span>Molina</span></div></div>
+<div style="display:flex;align-items:center;gap:18px;margin-bottom:14px">
+<div class="fld"><small>Origen</small><span class="code" style="font-size:52px">BUE</span></div>
+<div style="flex:1;border-top:2px dashed #b9b2a3;position:relative;height:0"><span style="position:absolute;left:50%;top:-15px;transform:translateX(-50%)"><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true" style="transform:rotate(90deg)"><path fill="#7A6038" d="M32 2c2.2 0 3.6 2.4 3.6 5.6V24l22.4 13v5.6L35.6 35v15l7 5.2V60L32 57l-10.6 3v-4.8l7-5.2V35L6 42.6V37l22.4-13V7.6C28.4 4.4 29.8 2 32 2z"/></svg></span></div>
+<div class="fld" style="text-align:right"><small>Destino</small><span class="code" style="font-size:52px">MEX</span><small>CDMX · Guadalajara · Mérida</small></div></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;font-size:14px">
+<div class="fld"><small>Embarque</small><b>28 dic</b></div><div class="fld"><small>Revelación</small><b>18 ene</b></div><div class="fld"><small>Escalas</small><b>Febrero</b></div><div class="fld"><small>Vuelo</small><b>Marzo</b></div></div>
+</div>
+<div class="s" style="padding:16px 12px"><div class="fld"><small>Clase</small><b>Presente y Futuro</b></div><div class="fld"><small>Asiento</small><b>Primera fila</b></div><div class="bars" style="margin-top:auto;height:46px"></div></div>
+</div>
+<div class="g2" style="margin-top:26px;gap:18px">
+<div class="box"><p class="lab">Presente · Experiencia Arjona</p><p class="t2" style="color:#D8D6CF">VIVO ARJONA (2.000 a 5.000 personas, contado como un vuelo), Arjona Íntimo y Arjona a la carta (hasta 500). Siempre «un espectáculo de Sebastián Molina», como homenaje.</p></div>
+<div class="box"><p class="lab">Futuro · canciones propias</p><p class="t2" style="color:#D8D6CF">Se insinúan con fragmentos, se cuentan sus historias, se estrena una en vivo en México (a confirmar) y se lanza el primer single.</p></div>
+</div>
+<div class="box" style="margin-top:16px;border-left:4px solid #C8A97E">
+<p class="lab">Qué tiene que hacer Seba ahora</p>
+<ol class="t2" style="color:#F1EFEA"><li>Grabar antes del 10 de enero los <b>10 guiones de la Fase 1</b> (hoja 4).</li><li>Aprobar la bio, la foto de perfil y los destacados nuevos (hoja 2).</li><li>Contarnos su historia real para los guiones marcados «antes de grabar».</li></ol>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px">
+<div class="box" style="padding:12px;text-align:center"><span class="bb" style="font-size:26px;color:#C8A97E">28 dic</span><p style="font-size:12.5px;color:#B8B8B7;margin-top:2px">Empiezan las pistas</p></div><div class="box" style="padding:12px;text-align:center"><span class="bb" style="font-size:26px;color:#C8A97E">18 ene</span><p style="font-size:12.5px;color:#B8B8B7;margin-top:2px">Se revela el vuelo</p></div><div class="box" style="padding:12px;text-align:center"><span class="bb" style="font-size:26px;color:#C8A97E">Febrero</span><p style="font-size:12.5px;color:#B8B8B7;margin-top:2px">Arjona a la carta</p></div><div class="box" style="padding:12px;text-align:center"><span class="bb" style="font-size:26px;color:#C8A97E">Marzo</span><p style="font-size:12.5px;color:#B8B8B7;margin-top:2px">VIVO ARJONA en CDMX</p></div>
+</div>
+<div style="position:absolute;left:52px;right:52px;bottom:46px;display:flex;justify-content:space-between;align-items:flex-end;font-size:13px;color:#B8B8B7">
+<div>Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br>18 de diciembre de 2026</div><span class="tagx">NEXO PRODUCE</span></div>
+</section><section class="pg "><div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Estrategia</span></div>
+<p class="lab">Carga a bordo</p>
+<h1 style="font-size:32px;margin-bottom:12px">Qué publica Seba de enero a marzo</h1>
+<div style="display:flex;height:70px;border-radius:10px;overflow:hidden">
+<div style="width:40%;background:#D8D6CF;color:#0A0A0A;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between"><b style="font-size:13.5px">Presente</b><span class="bb" style="font-size:28px">40%</span></div><div style="width:30%;background:#C8A97E;color:#0A0A0A;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between"><b style="font-size:13.5px">México</b><span class="bb" style="font-size:28px">30%</span></div><div style="width:20%;background:#7A6038;color:#F1EFEA;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between"><b style="font-size:13.5px">Futuro</b><span class="bb" style="font-size:28px">20%</span></div><div style="width:10%;background:#333;color:#F1EFEA;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between"><b style="font-size:13.5px">Vida</b><span class="bb" style="font-size:28px">10%</span></div>
+</div>
+<p class="t2 mut" style="margin-top:8px">Presente: shows, ensayos y público. México: la campaña. Futuro: fragmentos y el cuaderno de canciones. Vida: bitácora de ruta. Lo propio crece por etapas, según responda el público.</p>
+<div class="g2" style="margin-top:22px;gap:22px">
+<div>
+<p class="lab">Estado de la aeronave · sus redes hoy</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px">
+<div class="box" style="padding:12px"><span class="bb" style="font-size:32px;color:#7A6038">160 mil</span><p class="mut" style="font-size:12.5px">seguidores en Instagram</p></div>
+<div class="box" style="padding:12px"><span class="bb" style="font-size:32px;color:#7A6038">2.556</span><p class="mut" style="font-size:12.5px">publicaciones</p></div></div>
+<p class="t2">Funciona el tono de diario de ruta, la prueba social de TV y teatros, y el formato restobar. Falta un plan: hoy la bio dice «Interpreto a Ricardo Arjona» y la foto de perfil es el logo de VIVO ARJONA.</p>
+</div>
+<div>
+<p class="lab">Ajustes antes del despegue</p>
+<div style="background:#fff;border:1px solid #D8D6CF;border-radius:14px;padding:14px">
+<div style="display:flex;gap:12px;align-items:center"><div style="width:50px;height:50px;border-radius:50%;background:#0A0A0A;display:grid;place-items:center;flex:none;box-shadow:0 0 0 3px #C8A97E"><div class="mn" style="font-size:20px;color:#F1EFEA">S<span class="acc">M<i></i></span></div></div>
+<div><b style="font-size:14px">sebastianmolinaokey</b><p class="mut" style="font-size:12px">Sebastián Molina</p></div></div>
+<p class="t2" style="margin-top:10px">Cantante<br>Experiencia Arjona en vivo<br>Canciones propias en 2027<br>Próximo destino: México<br><span style="color:#7A6038">sebastianmolina.com</span></p>
+</div>
+<ul class="t2" style="margin-top:10px"><li>Foto de perfil: Seba solo.</li><li>Destacados: México 2027, Shows, Canciones, Prensa, Con Ricardo.</li><li>Sin #YoSoyRicardoArjona; enlace a la web.</li></ul>
+</div></div>
+<div style="margin-top:20px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:start">
+<div class="phone" style="width:150px;border-width:5px;border-radius:22px"><img src="img/m-mexico.jpg" alt="La web en el celular: sección México 2027"></div>
+<div><p class="lab">La web · prototipo</p><h2 style="font-size:21px">Dos puertas, Presente y Futuro; la bio lleva ahí</h2>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 18px;margin-top:6px">
+<div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">Inicio</b><p class="mut" style="font-size:12.5px;line-height:1.4">Nombre, frase y botón a México.</p></div><div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">Presente</b><p class="mut" style="font-size:12.5px;line-height:1.4">Los formatos con contratación y aviso de homenaje.</p></div><div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">Futuro</b><p class="mut" style="font-size:12.5px;line-height:1.4">Primer single 2027 con aviso por correo.</p></div><div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">México 2027</b><p class="mut" style="font-size:12.5px;line-height:1.4">Tarjeta de embarque y elección de ciudad.</p></div><div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">Agenda</b><p class="mut" style="font-size:12.5px;line-height:1.4">Próximas fechas y las últimas realizadas.</p></div><div style="border-top:1px solid #D8D6CF;padding:7px 0"><b style="font-size:13.5px">Contratación</b><p class="mut" style="font-size:12.5px;line-height:1.4">Formulario por tipo de show y ciudad.</p></div>
+</div></div></div>
+<div class="ft"><span>Sebastián Molina · Presente y Futuro · resumen</span><span>Estrategia</span><span>02 / 05</span></div></section><section class="pg dk"><div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Campaña</span></div>
+<p class="lab">Ruta de vuelo · campaña en redes</p>
+<h1 style="font-size:32px;margin-bottom:8px">Próximo destino: México</h1>
+<p class="t2 mut" style="margin-bottom:14px">Seba no anuncia de golpe: deja pistas, pregunta a qué ciudad ir y recién entonces revela el vuelo. Revelar exige salas confirmadas con Gerardo Sherry.</p>
+<div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:7px"><div style="text-align:right"><span class="bb" style="font-size:22px;color:#C8A97E">BUE</span></div><div style="position:relative"><span style='position:absolute;left:11px;top:20px;bottom:-14px;border-left:2px dashed #C8A97E'></span><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#C8A97E"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">Insinuar</b><span class="st" style="font-size:12px">28 dic a 10 ene</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">Pistas sin decir el destino: la valija, la hora de allá, la canción que le piden.</p></div></div><div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:7px"><div style="text-align:right"><span class="bb" style="font-size:17px;color:#8E8D89">?</span></div><div style="position:relative"><span style='position:absolute;left:11px;top:20px;bottom:-14px;border-left:2px dashed #C8A97E'></span><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#0A0A0A"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">Preguntar</b><span class="st" style="font-size:12px">11 a 17 ene</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">«¿A qué ciudad voy?» en comentarios e historias.</p></div></div><div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:7px"><div style="text-align:right"><span class="bb" style="font-size:17px;color:#8E8D89">✓</span></div><div style="position:relative"><span style='position:absolute;left:11px;top:20px;bottom:-14px;border-left:2px dashed #C8A97E'></span><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#0A0A0A"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">Revelar</b><span class="st" style="font-size:12px">18 a 24 ene</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">Tarjeta de embarque con ciudades, anuncio oficial y venta. Se prende la pauta.</p></div></div><div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:7px"><div style="text-align:right"><span class="bb" style="font-size:17px;color:#8E8D89">$</span></div><div style="position:relative"><span style='position:absolute;left:11px;top:20px;bottom:-14px;border-left:2px dashed #C8A97E'></span><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#0A0A0A"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">Vender</b><span class="st" style="font-size:12px">desde 25 ene</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">Cuenta regresiva, dedicatorias y pedidos del público.</p></div></div><div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:7px"><div style="text-align:right"><span class="bb" style="font-size:17px;color:#8E8D89">MID GDL</span></div><div style="position:relative"><span style='position:absolute;left:11px;top:20px;bottom:-14px;border-left:2px dashed #C8A97E'></span><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#0A0A0A"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">Escalas</b><span class="st" style="font-size:12px">febrero</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">Arjona a la carta en Mérida y Guadalajara.</p></div></div><div style="display:grid;grid-template-columns:62px 24px minmax(0,1fr);gap:10px;padding-bottom:0px"><div style="text-align:right"><span class="bb" style="font-size:22px;color:#C8A97E">MEX</span></div><div style="position:relative"><span style="position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;border:2px solid #C8A97E;background:#C8A97E"></span></div><div class="box" style="padding:8px 14px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:15px">El vuelo</b><span class="st" style="font-size:12px">marzo</span></div><p style="font-size:13px;color:#D8D6CF;line-height:1.4">VIVO ARJONA en la Ciudad de México y estreno de una canción propia (a confirmar).</p></div></div>
+<div class="board" style="margin-top:16px;padding:12px 14px"><table style="border-spacing:0 4px">
+<thead><tr><th>Semana</th><th>Movimiento</th><th>Reels y TikTok (4 por semana)</th></tr></thead>
+<tbody><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>2</span><span>8</span><span> </span><span>D</span><span>I</span><span>C</span></span></td><td class="st" style="width:96px;padding:6px 8px">Insinuar</td><td style="font-size:13.5px;padding:6px 8px">MX01 · PR07 · MX03 · FU01</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>0</span><span>4</span><span> </span><span>E</span><span>N</span><span>E</span></span></td><td class="st" style="width:96px;padding:6px 8px">Insinuar</td><td style="font-size:13.5px;padding:6px 8px">MX02 · PR03 · FU02 · PR05</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>1</span><span>1</span><span> </span><span>E</span><span>N</span><span>E</span></span></td><td class="st" style="width:96px;padding:6px 8px">Preguntar</td><td style="font-size:13.5px;padding:6px 8px">MX04 · PR01 · MX06 · FU03</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>1</span><span>8</span><span> </span><span>E</span><span>N</span><span>E</span></span></td><td class="st" style="width:96px;padding:6px 8px">Revelar</td><td style="font-size:13.5px;padding:6px 8px">MX07 · MX08 · PR02 · PR04</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>2</span><span>5</span><span> </span><span>E</span><span>N</span><span>E</span></span></td><td class="st" style="width:96px;padding:6px 8px">Vender</td><td style="font-size:13.5px;padding:6px 8px">MX12 · PR09 · FU04 · PR06</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>0</span><span>1</span><span> </span><span>F</span><span>E</span><span>B</span></span></td><td class="st" style="width:96px;padding:6px 8px">Vender</td><td style="font-size:13.5px;padding:6px 8px">MX09 · PR10 · FU05 · RE03</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>0</span><span>8</span><span> </span><span>F</span><span>E</span><span>B</span></span></td><td class="st" style="width:96px;padding:6px 8px">Escalas</td><td style="font-size:13.5px;padding:6px 8px">Piezas de cada ciudad · PR08 · RE04</td></tr><tr><td style="width:150px;padding:6px 8px"><span class="flap"><span>M</span><span>A</span><span>R</span></span></td><td class="st" style="width:96px;padding:6px 8px">El vuelo</td><td style="font-size:13.5px;padding:6px 8px">FU07 · FU06 · FU08</td></tr></tbody></table></div>
+<p style="font-size:12.5px;color:#B8B8B7;margin-top:8px">Además: historias todos los días (RE01), encuesta semanal (RE02) y un vivo cada dos semanas.</p>
+<div class="ft"><span>Sebastián Molina · Presente y Futuro · resumen</span><span>Campaña</span><span>03 / 05</span></div></section><section class="pg "><div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Fase 1</span></div>
+<p class="lab">Tarjetas de embarque · Fase 1</p>
+<h1 style="font-size:32px;margin-bottom:6px">Los 10 guiones para grabar antes del 10 de enero</h1>
+<p class="t2 mut" style="margin-bottom:14px">Son disparadores, no textos para leer: el gancho de los primeros segundos y Seba lo cuenta con sus palabras. Cada guion completo (qué dice, cierre, texto en pantalla y cómo grabarlo) está en el documento extendido.</p>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px"><div class="mini"><div class="m"><p class="meta">México · Insinuar · lun 28 dic</p><h3>La valija</h3><p class="hook">Valija abierta sobre la cama. Seba mete una camisa blanca, mira a cámara: «Todavía no puedo decir a dónde voy…»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">MX01</span><span style="font-size:11.5px;font-weight:600">20 s</span></div></div><div class="mini"><div class="m"><p class="meta">México · Insinuar · lun 4 ene</p><h3>La canción que más me piden desde allá</h3><p class="hook">Seba con el celular en la mano: «Me puse a leer de dónde me escriben. Y hay un país que no para…»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">MX02</span><span style="font-size:11.5px;font-weight:600">45 s</span></div></div><div class="mini"><div class="m"><p class="meta">México · Insinuar · sáb 2 ene</p><h3>La hora de allá</h3><p class="hook">Dos relojes en pantalla: Buenos Aires 23:00, Ciudad de México 20:00.</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">MX03</span><span style="font-size:11.5px;font-weight:600">15 s</span></div></div><div class="mini"><div class="m"><p class="meta">México · Preguntar · lun 11 ene</p><h3>¿A qué ciudad voy?</h3><p class="hook">Seba frente a un mapa de México dibujado a mano: «Necesito que me ayuden a decidir algo.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">MX04</span><span style="font-size:11.5px;font-weight:600">30 s</span></div></div><div class="mini"><div class="m"><p class="meta">Presente · Insinuar · mié 6 ene</p><h3>La carta</h3><p class="hook">Seba abre una carta de restaurante: «Esta noche el menú lo eligen ustedes.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">PR03</span><span style="font-size:11.5px;font-weight:600">30 s</span></div></div><div class="mini"><div class="m"><p class="meta">Presente · Insinuar · dom 10 ene</p><h3>La primera vez que canté Arjona</h3><p class="hook">«La primera vez que canté una canción de Arjona en público, me temblaban las piernas.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">PR05</span><span style="font-size:11.5px;font-weight:600">60 s</span></div></div><div class="mini"><div class="m"><p class="meta">Presente · Insinuar · mié 30 dic</p><h3>Por qué Arjona</h3><p class="hook">«Me preguntan si no me cansa cantar canciones de otro. La respuesta es no, y les cuento por qué.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">PR07</span><span style="font-size:11.5px;font-weight:600">60 s</span></div></div><div class="mini"><div class="m"><p class="meta">Futuro · Insinuar · dom 3 ene</p><h3>Esta no es de Arjona</h3><p class="hook">Seba canta 15 segundos y corta: «Esta no la escribió Arjona. La escribí yo.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">FU01</span><span style="font-size:11.5px;font-weight:600">25 s</span></div></div><div class="mini"><div class="m"><p class="meta">Futuro · Insinuar · vie 8 ene</p><h3>El cuaderno</h3><p class="hook">Un cuaderno gastado: «Esto nunca se lo mostré a nadie.»</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">FU02</span><span style="font-size:11.5px;font-weight:600">30 s</span></div></div><div class="mini"><div class="m"><p class="meta">Recurrentes · Todos los días</p><h3>Bitácora de vuelo</h3><p class="hook">Cada día abre con una placa: «Bitácora · día N».</p></div><div class="s"><span class="bb" style="font-size:26px;color:#7A6038">RE01</span><span style="font-size:11.5px;font-weight:600">3 a 6 por día</span></div></div></div>
+<div class="ft"><span>Sebastián Molina · Presente y Futuro · resumen</span><span>Fase 1</span><span>04 / 05</span></div></section><section class="pg dk"><div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Guiones y reglas</span></div>
+<p class="lab">Próximas salidas · los otros 24 guiones</p>
+<div class="g2" style="gap:18px;margin-top:4px"><table class="dep"><thead><tr><th></th><th>Guion</th><th>Momento</th></tr></thead><tbody><tr><td>MX05</td><td style="color:#F1EFEA">Encuestas de historias</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Preguntar</td></tr><tr><td>MX06</td><td style="color:#F1EFEA">Leo sus comentarios</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Preguntar</td></tr><tr><td>MX07</td><td style="color:#F1EFEA">Tarjeta de embarque</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Revelar</td></tr><tr><td>MX08</td><td style="color:#F1EFEA">Anuncio oficial</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Revelar</td></tr><tr><td>MX09</td><td style="color:#F1EFEA">Le pregunto a alguien de México</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>MX10</td><td style="color:#F1EFEA">Palabras que voy a necesitar</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>MX11</td><td style="color:#F1EFEA">Cuenta regresiva de embarque</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>MX12</td><td style="color:#F1EFEA">Para quien me escribe desde México</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>PR01</td><td style="color:#F1EFEA">Qué es la Experiencia Arjona</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Preguntar</td></tr><tr><td>PR02</td><td style="color:#F1EFEA">Así es un vuelo</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Revelar</td></tr><tr><td>PR04</td><td style="color:#F1EFEA">La canción sin escenario</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Revelar</td></tr><tr><td>PR06</td><td style="color:#F1EFEA">Lo que me dicen al final</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr></tbody></table><table class="dep"><thead><tr><th></th><th>Guion</th><th>Momento</th></tr></thead><tbody><tr><td>PR08</td><td style="color:#F1EFEA">El ritual antes de salir</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Escalas</td></tr><tr><td>PR09</td><td style="color:#F1EFEA">Una canción, dos versiones</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>PR10</td><td style="color:#F1EFEA">El pedido del público</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>FU03</td><td style="color:#F1EFEA">La historia detrás</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Preguntar</td></tr><tr><td>FU04</td><td style="color:#F1EFEA">Ayúdenme a elegir</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>FU05</td><td style="color:#F1EFEA">Del celular al estudio</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Vender</td></tr><tr><td>FU06</td><td style="color:#F1EFEA">Lo que todavía puedo ser</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">El vuelo</td></tr><tr><td>FU07</td><td style="color:#F1EFEA">La primera canción propia en un show</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">El vuelo</td></tr><tr><td>FU08</td><td style="color:#F1EFEA">Cuenta regresiva del single</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">El vuelo</td></tr><tr><td>RE02</td><td style="color:#F1EFEA">Tú eliges</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Semanal</td></tr><tr><td>RE03</td><td style="color:#F1EFEA">Live Session</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Mensual</td></tr><tr><td>RE04</td><td style="color:#F1EFEA">El Diván</td><td style="color:#B8B8B7;font-size:12.5px;white-space:nowrap">Cada dos semanas</td></tr></tbody></table></div>
+<div class="g2" style="gap:16px;margin-top:18px">
+<div class="box" style="padding:14px 16px"><p class="lab">Sí</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>Firmar «un espectáculo de Sebastián Molina».</li><li>Nombrar a Arjona con gratitud, como autor.</li><li>Captions en «tú» para México; subtítulos siempre.</li><li>Cara y frase en los primeros dos segundos.</li></ul></div>
+<div class="box" style="padding:14px 16px"><p class="lab" style="color:#e0646d">No</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>«Soy Arjona», «el doble de Arjona».</li><li>Audios, fotos o videos originales de Arjona.</li><li>Estereotipos de México.</li><li>Prometer fechas o inventar historias.</li></ul></div>
+</div>
+<div class="box" style="margin-top:12px;padding:14px 16px"><p class="lab">Pendientes antes del despegue</p>
+<p class="t2" style="color:#D8D6CF;font-size:13px">Ciudades, salas y fechas con Gerardo Sherry (antes del 18 ene) · historia real de Seba · cuántas canciones propias hay y cuál se muestra · cifras de VIVO ARJONA a verificar · seguidores de México · consulta legal sobre el uso del nombre «Arjona».</p></div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+<p style="font-size:12.5px;color:#B8B8B7">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok</p><span class="tagx">NEXO PRODUCE</span></div>
+<div class="ft"><span>Sebastián Molina · Presente y Futuro · resumen</span><span>Guiones y reglas</span><span>05 / 05</span></div></section>
+<script>{const f=()=>{const z=Math.min(1,(window.innerWidth-24)/794);document.querySelectorAll('.pg').forEach(p=>p.style.zoom=z)};if(!window.matchMedia('print').matches){f();addEventListener('resize',f)}}</script>
+</body></html>
