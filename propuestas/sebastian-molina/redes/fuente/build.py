@@ -90,7 +90,7 @@ ul,ol{margin:0;padding-left:20px}li{margin-bottom:6px}
 .gp{padding:70px 60px 46px}
 .box{background:#fff;border:1px solid #D8D6CF;border-radius:12px;padding:20px}
 .dk .box{background:#151515;border-color:#2a2a2a}
-.phone{width:206px;border-radius:28px;border:7px solid #1a1a1a;overflow:hidden;box-shadow:0 0 0 1px #444,0 20px 40px #0007;background:#000;flex:none}
+.phone{width:206px;border-radius:28px;border:7px solid #1a1a1a;outline:1px solid #444;overflow:hidden;background:#000;flex:none}
 .phone img{width:100%;display:block}
 .chk{list-style:none;padding:0}
 .chk li{padding-left:30px;position:relative;margin-bottom:10px}
@@ -284,14 +284,15 @@ pages.append(('dk', f'''{hd(5,'La web')}
 ''', 'La web'))
 
 pages.append(('', f'''{hd(5,'La web')}
-<div style="display:grid;grid-template-columns:200px minmax(0,1fr);gap:34px;align-items:start">
-<div style="display:flex;flex-direction:column;gap:22px">{ph('m-futuro.jpg','Futuro: primer single 2027').replace('#B8B8B7','#5d5c58')}{ph('m-contacto.jpg','Contratación por tipo de show').replace('#B8B8B7','#5d5c58')}</div>
-<div>
 <p class="lab">Mapa del sitio</p>
-<h2 style="margin-bottom:16px">Seis secciones, cada una con su destino en redes</h2>
-{''.join(f'<div style="border-top:1px solid #D8D6CF;padding:12px 0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="font-size:16px">{n}</b><span class="bb" style="font-size:20px;color:#7A6038">{c}</span></div><p class="mut" style="font-size:14px;margin-top:2px">{d}</p></div>' for n,d,c in [('Inicio','Nombre, «Canciones. Historias. Verdad.», frase rectora y botón a México.','MX07'),('Presente','VIVO ARJONA, Íntimo, a la carta, Sinfónico y Acústico, con botón de contratación y aviso de homenaje.','PR01–PR10'),('Futuro','Frase de Seba, primer single 2027 con aviso por correo, Live Session y El Diván.','FU01–FU08'),('México 2027','Tarjeta de embarque y elección de ciudad; fechas cuando se anuncien.','MX01–MX12'),('Agenda','Próximas fechas y las últimas realizadas (Argentina, agosto de 2025).','MX08 · MX11'),('Contratación','Formulario por tipo de show, ciudad y cantidad de personas; enlaces a redes.','PR03 · MX08')])}
-<div class="box" style="margin-top:18px;font-size:14px"><b>Estado:</b> prototipo en el repositorio (propuestas/sebastian-molina/web/). Falta conectar el formulario y la lista de correo, comprar el dominio y reemplazar las imágenes conceptuales por una sesión de fotos real.</div>
-</div></div>
+<h1>Seis secciones, cada una con su destino en redes</h1>
+<div style="display:grid;grid-template-columns:206px 206px minmax(0,1fr);gap:24px;align-items:start;margin-top:6px">
+{ph('m-futuro.jpg','Futuro: primer single 2027').replace('#B8B8B7','#5d5c58')}{ph('m-contacto.jpg','Contratación por tipo de show').replace('#B8B8B7','#5d5c58')}
+<div class="box" style="font-size:14px;line-height:1.55"><p class="lab">Estado</p>Prototipo guardado en el repositorio. Falta conectar el formulario y la lista de correo, comprar el dominio y reemplazar las imágenes conceptuales por una sesión de fotos real.</div>
+</div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 30px;margin-top:20px">
+{''.join(f'<div style="border-top:1px solid #D8D6CF;padding:11px 0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="font-size:15.5px">{n}</b><span class="bb" style="font-size:19px;color:#7A6038">{c}</span></div><p class="mut" style="font-size:13.5px;margin-top:2px">{d}</p></div>' for n,d,c in [('Inicio','Nombre, «Canciones. Historias. Verdad.», frase rectora y botón a México.','MX07'),('Presente','VIVO ARJONA, Íntimo, a la carta, Sinfónico y Acústico, con contratación y aviso de homenaje.','PR01–PR10'),('Futuro','Frase de Seba, primer single 2027 con aviso por correo, Live Session y El Diván.','FU01–FU08'),('México 2027','Tarjeta de embarque y elección de ciudad; fechas cuando se anuncien.','MX01–MX12'),('Agenda','Próximas fechas y las últimas realizadas (Argentina, agosto de 2025).','MX08 · MX11'),('Contratación','Formulario por tipo de show, ciudad y cantidad de personas; enlaces a redes.','PR03 · MX08')])}
+</div>
 ''', 'La web'))
 
 # 9 RUTA DE VUELO ---------------------------------------------------------
