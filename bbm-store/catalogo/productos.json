@@ -9800,15 +9800,34 @@
  },
  {
   "slug": "bicicleta-fire-bird-negra-gris",
-  "nombre": "Bicicleta Fire Bird negra y gris",
+  "nombre": "Bicicleta Fire Bird",
   "marca": "Fire Bird",
   "categoria": "aire-libre-y-recreacion-bicicletas",
-  "corta": "Mountain bike Fire Bird negra con detalles grises, horquilla con suspensión y frenos a disco delanteros y traseros.",
-  "descripcion": "Mountain bike Fire Bird negra con detalles grises, horquilla con suspensión y frenos a disco delanteros y traseros.\n\nConsultá modelo, rodado, talle y cantidad de velocidades por WhatsApp.\n\nFicha técnica:\n• Horquilla: Con suspensión\n• Frenos: A disco, delantero y trasero\n• Color: Negro con detalles grises\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
-  "opciones": [],
+  "corta": "Mountain bike Fire Bird con el logo en panel diagonal, horquilla con suspensión y frenos a disco delanteros y traseros.",
+  "descripcion": "Mountain bike Fire Bird con el logo en panel diagonal, horquilla con suspensión y frenos a disco delanteros y traseros.\n\nConsultá modelo, rodado, talle y cantidad de velocidades por WhatsApp.\n\nFicha técnica:\n• Horquilla: Con suspensión\n• Frenos: A disco, delantero y trasero\n• Colores: Negro y gris, negro y verde lima, blanco y rosa\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Color",
+    "values": [
+     "Negro y gris",
+     "Negro y verde lima",
+     "Blanco y rosa"
+    ]
+   }
+  ],
   "fotos": [
    {
     "url": "/catalogo/bicicleta-fire-bird-negra-gris/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-fire-bird-negra-gris/02.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-fire-bird-negra-gris/03.webp",
     "ancho": 1000,
     "alto": 1250
    }
