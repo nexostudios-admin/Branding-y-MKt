@@ -18,3 +18,8 @@ Página publicada: https://claude.ai/artifact/J8U5YhANNE3hXvsWjqdPnY
 ## Estrategia México 2027
 
 Estrategia de comunicación para llevar VIVO ARJONA y Arjona a la carta a CDMX, Guadalajara y Mérida (enero a marzo de 2027), con Gerardo Sherry como manager en México. Documento editable: https://claude.ai/artifact/2GX9oeqki2XPGa1FkyWQ7e
+
+## Presente y Futuro: web y guiones
+
+- `web/`: prototipo de la web de Sebastián (Presente · Experiencia Arjona, Futuro · canciones propias, México 2027, agenda, contratación). Se abre con `web/index.html`; no está publicada.
+- `redes/`: estrategia de redes, campaña "Próximo destino: México" y 34 guiones disparadores para Seba. Página: https://claude.ai/artifact/Y2uWF6gpwM8UbPEPEVYRa3 · PDF: `redes/Presente_y_Futuro_guiones.pdf`

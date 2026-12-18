@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebastián Molina</title>
+<meta name="claude:search" content="Prototipo de sitio web de un cantante: presente con los espectáculos de la Experiencia Arjona y futuro con sus canciones propias. Tiene una tarjeta de embarque para votar ciudades de México, agenda y formulario de contratación. Fondo negro, tipografía editorial y detalles en champaña.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0A0A0A;--ink:#F1EFEA;--mut:#B8B8B7;--line:#333;--ch:#C8A97E;--chd:#7A6038;--ca:#1E1E1E;--pi:#D8D6CF;--vi:#B3232F}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:24px}
+p{margin:0 0 14px}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.proto{background:var(--ch);color:#0A0A0A;font-size:13px;text-align:center;padding:6px 16px;font-weight:500}
+header{position:sticky;top:0;z-index:5;background:#0A0A0Ae6;backdrop-filter:blur(8px);border-bottom:1px solid #222}
+header .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+nav{display:flex;gap:22px;margin-left:auto;overflow-x:auto;font-size:14px}
+nav a{text-decoration:none;color:var(--mut);white-space:nowrap;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.mn{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:28px;letter-spacing:-.06em;line-height:1;text-decoration:none;white-space:nowrap}
+.acc{position:relative;display:inline-block}
+.acc i{position:absolute;display:block;left:.3em;top:.13em;width:.5em;height:.045em;background:var(--ch);transform:rotate(-28deg);transform-origin:0 50%}
+.mn .acc i{top:.1em;width:.42em;height:.05em}
+.lg{font-weight:300;text-transform:uppercase;letter-spacing:.32em;line-height:1.25;white-space:nowrap;margin-right:-.32em}
+.lg span.w{display:block}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid var(--ch);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;background:none;font-family:inherit;cursor:pointer}
+.btn.f{background:var(--ch);color:#0A0A0A}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.city:focus-visible{outline:2px solid var(--ch);outline-offset:3px}
+.tag{position:absolute;z-index:2;left:10px;bottom:10px;background:#0A0A0Acc;color:var(--ch);border:1px solid var(--ch);font-size:13px;padding:2px 8px}
+.k{color:var(--ch);font-size:14px;font-weight:500;margin-bottom:14px}
+.mut{color:var(--mut)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center;padding-top:clamp(32px,6vw,72px)}
+.hero .lg{font-size:clamp(30px,5.4vw,66px)}
+.hero .tl{font-family:'Playfair Display',serif;font-style:italic;color:var(--ch);font-size:clamp(20px,2.4vw,26px);margin:22px 0 26px}
+.hero .lead{max-width:34em;color:var(--pi);font-size:17px}
+.hero .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#0A0A0A)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* presente y futuro */
+.pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #222;border-bottom:1px solid #222}
+.pf a{display:block;padding:clamp(28px,4vw,56px) max(5vw,16px);text-decoration:none}
+.pf a+a{border-left:1px solid #222;background:#141414}
+.pf b{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(44px,6vw,80px);letter-spacing:.02em;display:block;line-height:1}
+.pf a:first-child b{color:var(--ink)}.pf a+a b{color:var(--ch)}
+.pf span{display:block;color:var(--mut);max-width:30em;margin-top:8px}
+
+/* experiencias */
+.xg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.x{background:var(--ca);display:flex;flex-direction:column}
+.x .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}
+.x .ph img{width:100%;height:100%;object-fit:cover}
+.x .bd{padding:22px;display:flex;flex-direction:column;flex:1}
+.x .cap{font-family:'Bebas Neue',sans-serif;font-size:19px;letter-spacing:.04em;color:var(--ch)}
+.x h3{margin:4px 0 10px}
+.x p{color:var(--pi);font-size:15px}
+.x .bd .btn{margin-top:auto;align-self:flex-start}
+.x.va{background:#1a0d0f;outline:1px solid #4a1a20}
+.x.va .cap{color:#e0646d}
+.x.va .btn{border-color:var(--vi)}
+.va-logo{background:radial-gradient(circle at 50% 45%,#2a1013,#0A0A0A 70%)}
+.va-logo img{object-fit:contain!important;padding:12px}
+.menu{background:#F1EFEA;color:#1E1E1E;display:grid;place-items:center}
+.menu .card{width:78%;max-width:300px;border:1px solid #b9b2a3;padding:14px 18px;font-size:13px;line-height:1.45;background:#fbfaf7;box-shadow:6px 6px 0 #d8d6cf}
+.menu .card h4{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:20px;margin:0 0 6px;text-align:center}
+.menu .card p{margin:0;color:#1E1E1E;font-size:13px;display:flex;justify-content:space-between;gap:8px}
+.menu .card p i{color:#7A6038;font-style:normal}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.mini .x{flex-direction:row;align-items:stretch}
+.mini .x .ph{aspect-ratio:auto;width:38%;flex:none}
+.legal{margin-top:28px;font-size:14px;color:var(--mut);max-width:60em}
+
+/* futuro */
+.fut{background:#F1EFEA;color:#1E1E1E}
+.fut .k{color:var(--chd)}
+.fut .mut{color:#5d5c58}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.quote{font-family:'Playfair Display',serif;font-size:clamp(26px,3.4vw,40px);line-height:1.2;font-style:italic;margin:24px 0 8px}
+.single{background:#0A0A0A;color:var(--ink);padding:28px}
+.single .cv{aspect-ratio:1;background:#111;position:relative;overflow:hidden;display:grid;place-items:center;margin-bottom:20px}
+.single .cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.single .cv .lg{position:relative;font-size:22px}
+form{display:grid;gap:12px}
+label{font-size:14px;color:var(--mut)}
+.fut label{color:#5d5c58}
+input,select,textarea{width:100%;font:16px Montserrat,sans-serif;padding:12px 14px;min-height:46px;background:#141414;color:var(--ink);border:1px solid #3a3a3a}
+.single input{background:#1E1E1E}
+.ok{font-size:14px;color:var(--ch);min-height:1.4em;margin:0}
+.formats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.formats div{border-top:2px solid #1E1E1E;padding-top:14px}
+.formats h3{font-size:22px}
+
+/* mexico */
+.mx{background:radial-gradient(120% 90% at 80% 0%,#2b2418,#0A0A0A 60%)}
+.mxg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.pass{background:#F1EFEA;color:#1E1E1E;display:grid;grid-template-columns:minmax(0,1fr) 120px;box-shadow:0 24px 60px #000a;transform:rotate(-2deg)}
+.pass .m{padding:22px 24px;border-right:2px dashed #b9b2a3}
+.pass .s{padding:22px 16px;display:flex;flex-direction:column;justify-content:space-between;background:#e9e6df}
+.pass small{display:block;font-size:13px;color:#706F6B}
+.pass .big{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,6vw,64px);line-height:1;letter-spacing:.02em}
+.pass .rt{display:flex;align-items:center;gap:14px;margin:10px 0 16px}
+.pass .rt svg{flex:none}
+.pass .gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-weight:600;font-size:15px}
+.pass .q{color:#7A6038}
+.bars{height:44px;background:repeating-linear-gradient(90deg,#1E1E1E 0 2px,transparent 2px 4px,#1E1E1E 4px 5px,transparent 5px 9px)}
+.cities{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 10px}
+.city{min-height:44px;padding:0 18px;border:1px solid #555;background:none;color:var(--ink);font:500 15px Montserrat,sans-serif;cursor:pointer}
+.city[aria-pressed=true]{background:var(--ch);border-color:var(--ch);color:#0A0A0A}
+
+/* agenda */
+.ag{width:100%;border-collapse:collapse;margin-top:28px}
+.ag td,.ag th{padding:16px 10px;border-bottom:1px solid #2a2a2a;text-align:left;vertical-align:top}
+.ag th{font-size:13px;color:var(--mut);font-weight:500}
+.ag .d{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--ch);white-space:nowrap}
+.soon td{background:#16130e}
+
+/* sobre */
+.sob{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.sob .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
+.sob .ph img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.sob blockquote{margin:0;font-family:'Playfair Display',serif;font-size:clamp(20px,2.2vw,25px);line-height:1.45}
+.sob .sig{width:220px;margin-top:18px;mix-blend-mode:screen}
+
+/* contacto */
+.ct{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+.ct form{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ct form .full{grid-column:1/-1}
+.soc{display:grid;gap:10px;margin-top:22px}
+.soc a{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #2a2a2a;padding:12px 0;text-decoration:none}
+.soc a span{color:var(--mut)}
+footer{border-top:1px solid #222;padding:32px max(5vw,16px);font-size:13px;color:var(--mut)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+
+@media(max-width:860px){
+.hero,.mxg,.sob,.ct,.fgrid{grid-template-columns:minmax(0,1fr)}
+.hero .ph{max-width:420px}
+.xg{grid-template-columns:minmax(0,1fr)}
+.mini,.formats{grid-template-columns:minmax(0,1fr)}
+nav{display:none}
+}
+@media(max-width:600px){
+.pf{grid-template-columns:minmax(0,1fr)}
+.pf a+a{border-left:0;border-top:1px solid #222}
+.ct form{grid-template-columns:minmax(0,1fr)}
+.pass{grid-template-columns:minmax(0,1fr);transform:none}
+.pass .m{border-right:0;border-bottom:2px dashed #b9b2a3}
+.ag .hide{display:none}
+}
+</style>
+</head>
+<body>
+<div class="proto">Prototipo de la web oficial · propuesta de diseño, todavía no publicada</div>
+<header><div class="wrap">
+<a class="mn" href="#inicio" aria-label="Sebastián Molina, inicio">S<span class="acc">M<i></i></span></a>
+<nav aria-label="Secciones">
+<a href="#presente">Presente</a><a href="#futuro">Futuro</a><a href="#mexico">México 2027</a><a href="#agenda">Agenda</a><a href="#sobre">Sobre Seba</a><a href="#contacto">Contratación</a>
+</nav>
+</div></header>
+
+<main id="inicio">
+<section class="band"><div class="wrap hero">
+<div>
+<div class="lg"><span class="w">Sebasti<span class="acc">A<i></i></span>n</span><span class="w">Molina</span></div>
+<p class="tl">Canciones. Historias. Verdad.</p>
+<p class="lead">No se trata de dejar de ser quien fui. Se trata de descubrir todo lo que todavía puedo ser.</p>
+<div class="row" style="margin-top:28px"><a class="btn f" href="#mexico">Próximo destino: México</a><a class="btn" href="#presente">Ver los espectáculos</a></div>
+</div>
+<div class="ph"><img src="img/c_hero2.jpg" alt="Retrato de Sebastián Molina en clave baja"><span class="tag">Imagen conceptual · se reemplaza por la sesión de fotos</span></div>
+</div></section>
+
+<div class="pf">
+<a href="#presente"><b>Presente</b><span>La Experiencia Arjona: los espectáculos que llevan las canciones de Ricardo Arjona a teatros, auditorios y mesas de todo el continente.</span></a>
+<a href="#futuro"><b>Futuro</b><span>Las canciones propias de Sebastián Molina. El capítulo que empieza ahora.</span></a>
+</div>
+
+<section class="band" id="presente"><div class="wrap">
+<p class="k">Presente · Experiencia Arjona</p>
+<h2>Las canciones que el público ya sabe de memoria, vividas de cerca</h2>
+<p class="mut" style="max-width:44em;margin-top:18px">Un homenaje en vivo a la obra de Ricardo Arjona, en el formato que cada lugar necesita: del gran escenario a la mesa de un restaurante.</p>
+<div class="xg">
+<article class="x va">
+<div class="ph va-logo"><img src="img/vivo_arjona.jpg" alt="Logo de VIVO ARJONA"></div>
+<div class="bd"><span class="cap">Gran formato · 2.000 a 5.000 personas</span><h3>VIVO ARJONA</h3>
+<p>La puesta en escena completa, contada como un vuelo: el público aborda, despega y aterriza con las canciones de toda una vida.</p>
+<a class="btn" href="#contacto" data-show="VIVO ARJONA">Pedir este espectáculo</a></div>
+</article>
+<article class="x">
+<div class="ph"><img src="img/c_show1.jpg" alt="Escenario íntimo con una lámpara"><span class="tag">Imagen conceptual</span></div>
+<div class="bd"><span class="cap">Teatros y salas · formato cercano</span><h3>Arjona Íntimo</h3>
+<p>Voz, banda reducida y luz cálida. Las canciones con espacio para la historia que hay detrás de cada una.</p>
+<a class="btn" href="#contacto" data-show="Arjona Íntimo">Pedir este espectáculo</a></div>
+</article>
+<article class="x">
+<div class="ph menu"><div class="card" aria-label="Ejemplo de carta de canciones"><h4>La carta</h4>
+<p><span>Entrada · canción para empezar</span><i>I</i></p><p><span>Plato fuerte · la que todos piden</span><i>II</i></p><p><span>Postre · la de la dedicatoria</span><i>III</i></p></div></div>
+<div class="bd"><span class="cap">Restaurantes y bares · hasta 500 personas</span><h3>Arjona a la carta</h3>
+<p>Una noche donde el público elige del menú. Cada mesa pide su canción y Sebastián la canta a metros de distancia.</p>
+<a class="btn" href="#contacto" data-show="Arjona a la carta">Pedir este espectáculo</a></div>
+</article>
+</div>
+<div class="mini">
+<article class="x"><div class="ph"><img src="img/c_show2.jpg" alt="Escenario con orquesta sinfónica"><span class="tag">Conceptual</span></div><div class="bd"><span class="cap">Formato especial</span><h3>Arjona Sinfónico</h3><p>Las canciones con orquesta, para teatros y auditorios.</p></div></article>
+<article class="x"><div class="ph"><img src="img/c_show3.jpg" alt="Sebastián con guitarra acústica"><span class="tag">Conceptual</span></div><div class="bd"><span class="cap">Formato especial</span><h3>Arjona Acústico</h3><p>Voz y guitarra. La versión más desnuda.</p></div></article>
+</div>
+<p class="legal">La Experiencia Arjona es un espectáculo de Sebastián Molina en homenaje a la obra de Ricardo Arjona. No es un espectáculo oficial de Ricardo Arjona ni cuenta con su producción.</p>
+</div></section>
+
+<section class="band fut" id="futuro"><div class="wrap fgrid">
+<div>
+<p class="k">Futuro · canciones propias</p>
+<h2>Lo que todavía puedo ser</h2>
+<p class="quote">“Cada escenario, cada canción y cada persona formaron parte de mi historia. Hoy sigo adelante, listo para contar la mía.”</p>
+<p class="mut">Sebastián Molina</p>
+<div class="formats">
+<div><h3>Live Session</h3><p class="mut">Una canción, una toma, músicos a la vista. Una vez por mes.</p></div>
+<div><h3>El Diván</h3><p class="mut">Conversaciones sin escenario sobre las canciones y la vida que las escribió.</p></div>
+</div>
+</div>
+<aside class="single" aria-label="Primer single">
+<div class="cv"><img src="img/c_foto2.jpg" alt=""><div class="lg"><span class="w">Primer single</span><span class="w">2027</span></div></div>
+<h3 style="font-size:22px">La primera canción propia llega en 2027</h3>
+<p class="mut" style="margin-top:8px">Déjanos tu correo y te avisamos el día del estreno.</p>
+<form id="fs" novalidate>
+<label for="fs-mail">Correo electrónico</label>
+<input id="fs-mail" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+<button class="btn f" type="submit">Avísame</button>
+<p class="ok" id="fs-ok" role="status"></p>
+</form>
+</aside>
+</div></section>
+
+<section class="band mx" id="mexico"><div class="wrap mxg">
+<div>
+<p class="k">Enero a marzo de 2027</p>
+<h2>Próximo destino: México</h2>
+<p class="mut" style="margin:18px 0 0;max-width:34em">La Experiencia Arjona prepara su llegada a México. ¿En qué ciudad quieres que aterrice? Elige la tuya.</p>
+<div class="cities" id="cities" role="group" aria-label="Ciudades de México"></div>
+<p class="ok" id="c-ok" role="status"></p>
+</div>
+<div class="pass" aria-label="Tarjeta de embarque Vuelo SM 2027 a México">
+<div class="m">
+<small>Tarjeta de embarque · Experiencia Arjona</small>
+<div class="rt"><div><small>Origen</small><div class="big">BUE</div></div>
+<svg width="64" height="24" viewBox="0 0 64 24" aria-hidden="true"><path d="M2 12h52" stroke="#7A6038" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M50 4l10 8-10 8z" fill="#7A6038"/></svg>
+<div><small>Destino</small><div class="big">MEX</div></div></div>
+<div class="gr"><div><small>Vuelo</small>SM 2027</div><div><small>Embarque</small>Enero</div><div><small>Asiento</small><span class="q" id="seat">Elige ciudad</span></div></div>
+</div>
+<div class="s"><small>Pasajero</small><b style="font-size:17px">Tú</b><div class="bars" aria-hidden="true"></div></div>
+</div>
+</div></section>
+
+<section class="band" id="agenda"><div class="wrap">
+<p class="k">Agenda</p>
+<h2>Fechas</h2>
+<div style="overflow-x:auto"><table class="ag">
+<thead><tr><th>Fecha</th><th>Ciudad</th><th class="hide">Espectáculo</th><th></th></tr></thead>
+<tbody>
+<tr class="soon"><td class="d">Ene–Mar 2027</td><td>Ciudad de México · Guadalajara · Mérida</td><td class="hide">Experiencia Arjona</td><td class="mut">Fechas por anunciar</td></tr>
+<tr><td class="d">08 ago 2025</td><td>San Nicolás, Argentina</td><td class="hide">VIVO ARJONA</td><td class="mut">Realizado</td></tr>
+<tr><td class="d">06 ago 2025</td><td>Buenos Aires, Argentina</td><td class="hide">VIVO ARJONA</td><td class="mut">Realizado</td></tr>
+<tr><td class="d">03 ago 2025</td><td>Zapala, Argentina</td><td class="hide">VIVO ARJONA</td><td class="mut">Realizado</td></tr>
+<tr><td class="d">02 ago 2025</td><td>Neuquén, Argentina</td><td class="hide">VIVO ARJONA</td><td class="mut">Realizado</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="sobre" style="background:#141414"><div class="wrap sob">
+<div class="ph"><img src="img/r_musical.jpg" alt="Sebastián Molina cantando con micrófono"><span class="tag">Fotografía real · Instagram</span></div>
+<div>
+<p class="k">Sobre Seba</p>
+<h2 style="margin-bottom:24px">Soñador. Padre. Aprendiz.</h2>
+<blockquote>Durante años canté con una voz prestada. Con ella crucé fronteras, subí a escenarios que antes miraba desde la platea y conocí gente que todavía me escribe después de cada función. No es una ruptura. Es el acento cayendo, por fin, en mi propia sílaba.</blockquote>
+<img class="sig" src="img/firma_simple.jpg" alt="Firma de Seba Molina">
+</div>
+</div></section>
+
+<section class="band" id="contacto"><div class="wrap ct">
+<div>
+<p class="k">Contratación y prensa</p>
+<h2>Lleva la experiencia a tu ciudad</h2>
+<p class="mut" style="margin-top:18px">Cuéntanos qué espectáculo buscas, dónde y para cuántas personas. El equipo responde en 48 horas hábiles.</p>
+<div class="soc">
+<a href="https://www.instagram.com/sebastianmolinaokey/">Instagram <span>@sebastianmolinaokey</span></a>
+<a href="https://www.instagram.com/vivoarjonashow/">VIVO ARJONA <span>@vivoarjonashow</span></a>
+<a href="https://linktr.ee/sebastianmolinaokey">Todos los enlaces <span>linktr.ee/sebastianmolinaokey</span></a>
+</div>
+</div>
+<form id="fc" novalidate>
+<div class="full"><label for="fc-tipo">Qué buscas</label>
+<select id="fc-tipo"><option>VIVO ARJONA</option><option>Arjona Íntimo</option><option>Arjona a la carta</option><option>Arjona Sinfónico</option><option>Arjona Acústico</option><option>Música propia y colaboraciones</option><option>Prensa y entrevistas</option></select></div>
+<div><label for="fc-nombre">Nombre</label><input id="fc-nombre" autocomplete="name"></div>
+<div><label for="fc-mail">Correo</label><input id="fc-mail" type="email" autocomplete="email"></div>
+<div><label for="fc-ciudad">Ciudad y país</label><input id="fc-ciudad" placeholder="Guadalajara, México"></div>
+<div><label for="fc-aforo">Personas estimadas</label><input id="fc-aforo" inputmode="numeric" placeholder="300"></div>
+<div class="full"><label for="fc-msg">Mensaje</label><textarea id="fc-msg" rows="4" placeholder="Fecha tentativa, lugar, tipo de evento"></textarea></div>
+<div class="full"><button class="btn f" type="submit">Enviar consulta</button><p class="ok" id="fc-ok" role="status"></p></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2027 Sebastián Molina · Canciones. Historias. Verdad.</span>
+<span>La Experiencia Arjona es un homenaje de Sebastián Molina a la obra de Ricardo Arjona. No es un espectáculo oficial.</span>
+<span>Dirección creativa: Fabricio Ortega · Nexo Produce</span>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const cities=['Ciudad de México','Guadalajara','Mérida','Monterrey','Puebla','Querétaro','Tijuana','León','Otra ciudad'];
+const box=$('cities');
+box.innerHTML=cities.map(c=>`<button type="button" class="city" aria-pressed="false">${c}</button>`).join('');
+let saved='';try{saved=localStorage.getItem('sm-ciudad')||''}catch(e){}
+const pick=c=>{
+  for(const b of box.children)b.setAttribute('aria-pressed',b.textContent===c);
+  $('seat').textContent=c||'Elige ciudad';
+  $('c-ok').textContent=c?`Anotado: ${c}. Te avisamos cuando abra la venta.`:'';
+};
+box.addEventListener('click',e=>{const b=e.target.closest('.city');if(!b)return;const c=b.textContent;pick(c);try{localStorage.setItem('sm-ciudad',c)}catch(e){}});
+if(saved)pick(saved);
+for(const a of document.querySelectorAll('[data-show]'))a.addEventListener('click',()=>{$('fc-tipo').value=a.dataset.show});
+$('fs').addEventListener('submit',e=>{e.preventDefault();const v=$('fs-mail').value.trim();$('fs-ok').textContent=/.+@.+\..+/.test(v)?'Listo. En la versión final este correo entra a la lista de lanzamiento.':'Revisa el correo.';});
+$('fc').addEventListener('submit',e=>{e.preventDefault();$('fc-ok').textContent='Prototipo: en la versión final esta consulta llega al correo de contratación.';});
+}
+</script>
+</body>
+</html>
