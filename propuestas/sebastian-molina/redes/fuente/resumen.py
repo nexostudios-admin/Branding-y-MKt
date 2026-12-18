@@ -69,7 +69,7 @@ P.append(('dk', f'''
 {''.join(f'<div class="box" style="padding:12px;text-align:center"><span class="bb" style="font-size:26px;color:#C8A97E">{d}</span><p style="font-size:12.5px;color:#B8B8B7;margin-top:2px">{t}</p></div>' for d,t in [('28 dic','Empiezan las pistas'),('18 ene','La voz tiene rostro'),('Febrero','Arjona a la carta'),('Marzo','VIVO ARJONA en CDMX')])}
 </div>
 <div style="position:absolute;left:52px;right:52px;bottom:46px;display:flex;justify-content:space-between;align-items:flex-end;font-size:13px;color:#B8B8B7">
-<div>Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br>Integra la estrategia de management de Gerardo Muñoz (Jerry)<br>18 de diciembre de 2026 · versión 2</div><span class="tagx">NEXO PRODUCE</span></div>
+<div>Propuesta de Fabricio Benjamin Ortega · @fabbenok · Director creativo · Nexo Produce<br>Integra la estrategia de management de Gerardo Muñoz (Jerry)<br>18 de diciembre de 2026 · versión 2</div><span class="tagx">NEXO PRODUCE</span></div>
 ''', None))
 
 # 2 · Estrategia: mezcla, redes y web ---------------------------------------------
@@ -146,7 +146,7 @@ def mini(g):
 P.append(('', f'''{hdr('Fase 1')}
 <p class="lab">Tarjetas de embarque · Fase 1</p>
 <h1 style="font-size:32px;margin-bottom:6px">Los 10 guiones para grabar antes del 10 de enero</h1>
-<p class="t2 mut" style="margin-bottom:14px">Son disparadores, no textos para leer: cada tarjeta trae el gancho de los primeros segundos y Seba lo cuenta con sus palabras. Cada guion completo (qué dice, cierre, texto en pantalla y cómo grabarlo) está en el documento extendido.</p>
+<p class="t2 mut" style="margin-bottom:14px">Son disparadores, no textos para leer: cada tarjeta trae el gancho de los primeros segundos y Seba lo cuenta con sus palabras. Cada guion completo (qué dice, cierre, texto en pantalla y cómo grabarlo) está en los documentos de las etapas 2 y 3.</p>
 <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">{''.join(mini(g) for g in f1)}</div>
 ''', 'Fase 1'))
 
@@ -164,9 +164,15 @@ P.append(('dk', f'''{hdr('Guiones y reglas')}
 <div class="box" style="padding:14px 16px"><p class="lab" style="color:#e0646d">No</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>«Soy Arjona», «el doble de Arjona» o material original de Arjona.</li><li>Antes del 18 ene: nombrar los shows o sumarse a #UnaVozMilHistorias desde su cuenta.</li><li>Estereotipos de México; prometer fechas o inventar historias.</li></ul></div>
 </div>
 <div class="box" style="margin-top:12px;padding:14px 16px"><p class="lab">Pendientes antes del despegue</p>
-<p class="t2" style="color:#D8D6CF;font-size:13px">Ciudades, salas y fechas con Jerry (antes del 18 ene) · cuenta y pauta del misterio (antes del 28 dic) · foto oficial, audio de 15 s y contacto para contratar · historia real de Seba · cuántas canciones propias hay y cuál se muestra · cifras de VIVO ARJONA a verificar · canción del cover · consulta legal sobre el uso del nombre «Arjona».</p></div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
-<p style="font-size:12.5px;color:#B8B8B7">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br>Management y #UnaVozMilHistorias: Gerardo Muñoz (Jerry)</p><span class="tagx">NEXO PRODUCE</span></div>
+<p class="t2" style="color:#D8D6CF;font-size:13px">Ciudades y salas (antes del 18 ene) · cuenta y pauta del misterio (antes del 28 dic) · foto oficial y audio de 15 s · historia real de Seba · canciones propias listas · canción del cover · cifras de VIVO ARJONA · consulta legal por el nombre «Arjona».</p></div>
+<div style="margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px">
+<div class="pass" style="grid-template-columns:minmax(0,1fr);box-shadow:none;border-radius:10px">
+<div class="top" style="padding:7px 16px;font-size:12px"><span>Contacto · México</span><span class="bb" style="font-size:18px">MEX</span></div>
+<div style="padding:9px 16px;font-size:13px;line-height:1.5"><b style="font-size:14.5px">Gerardo Muñoz (Jerry)</b> · management en México<br>+52 55 4345 7279 · jerrymv@me.com<br>Instagram @jerry70_10</div></div>
+<div class="pass" style="grid-template-columns:minmax(0,1fr);box-shadow:none;border-radius:10px">
+<div class="top" style="padding:7px 16px;font-size:12px"><span>Contacto · Argentina</span><span class="bb" style="font-size:18px">BUE</span></div>
+<div style="padding:9px 16px;font-size:13px;line-height:1.5"><b style="font-size:14.5px">Fabricio Benjamin Ortega</b><br>Director creativo · Nexo Produce<br>Instagram @fabbenok</div></div>
+</div>
 ''', 'Guiones y reglas'))
 
 secs = []

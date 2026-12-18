@@ -118,7 +118,7 @@ def plane(w=28, c='#C8A97E', r=90):
 
 
 def hd(gate, name, dark=False):
-    return f'<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Puerta {gate:02d} · {name}</span></div>'
+    return f'<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>@@ETAPA@@ · {name}</span></div>'
 
 
 
@@ -160,7 +160,7 @@ pages.append(('dk', f'''
 <div class="s"><div class="fld"><small>Clase</small><b>Presente y Futuro</b></div><div class="fld"><small>Puerta</small><span class="code" style="font-size:44px">01</span></div><div class="fld"><small>Asiento</small><b>Primera fila</b></div><div class="bars" style="margin-top:auto"></div></div>
 </div>
 <div style="position:absolute;left:60px;right:60px;bottom:54px;display:flex;justify-content:space-between;align-items:flex-end;font-size:14px;color:#B8B8B7">
-<div>Propuesta de Fabricio Ortega · Dirección creativa<br>Integra la estrategia de management de Gerardo Muñoz (Jerry)<br>18 de diciembre de 2026 · versión 2</div><span class="tagx">NEXO PRODUCE</span></div>
+<div>Propuesta de Fabricio Benjamin Ortega · Director creativo · Nexo Produce<br>Integra la estrategia de management de Gerardo Muñoz (Jerry)<br>18 de diciembre de 2026 · versión 2</div><span class="tagx">NEXO PRODUCE</span></div>
 ''', None))
 
 # 2 TABLERO DE SALIDAS (índice) -----------------------------------------
@@ -182,10 +182,10 @@ pages.append(('', f'''{hd(1,'Briefing del capitán')}
 </div>
 <div class="box" style="margin-top:26px;border-left:5px solid #C8A97E">
 <p class="lab">Qué tiene que hacer Seba ahora</p>
-<ol style="font-size:16px"><li>Grabar antes del 10 de enero los <b>10 guiones de la Fase 1</b> (puerta 11).</li><li>Aprobar la bio, la foto de perfil y los destacados nuevos (puerta 04).</li><li>Contarnos su historia real para los guiones marcados «antes de grabar».</li></ol>
+<ol style="font-size:16px"><li>Grabar antes del 10 de enero los <b>10 guiones de la Fase 1</b> (etapa 2).</li><li>Aprobar la bio, la foto de perfil y los destacados nuevos (hoja «Sus redes hoy»).</li><li>Contarnos su historia real para los guiones marcados «antes de grabar».</li></ol>
 </div>
 <div class="box" style="margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:16px 20px">
-<div><p class="lab">Tripulación · dirección creativa</p><p style="font-size:14.5px">Fabricio Ortega: identidad, redes, web y guiones.</p></div>
+<div><p class="lab">Tripulación · dirección creativa</p><p style="font-size:14.5px">Fabricio Benjamin Ortega: identidad, redes, web y guiones.</p></div>
 <div><p class="lab">Tripulación · management en México</p><p style="font-size:14.5px">Gerardo Muñoz (Jerry): estrategia, campaña #UnaVozMilHistorias, medios y empresarios.</p></div></div>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px">
 {''.join(f'<div class="box" style="padding:16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{d}</span><p class="mut" style="font-size:13.5px;margin-top:4px">{t}</p></div>' for d,t in [('28 dic','Embarque: empiezan las pistas'),('18 ene','Revelación: la voz tiene rostro'),('Febrero','Escalas: Arjona a la carta'),('Marzo','Vuelo: VIVO ARJONA')])}
@@ -503,7 +503,7 @@ back = ('dk', f'''
 {mono(72)}
 <p class="lead" style="color:#C8A97E;font-style:italic">Canciones. Historias. Verdad.</p>
 </div>
-<div style="position:absolute;left:60px;right:60px;bottom:50px;text-align:center;font-size:14px;color:#B8B8B7">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br>Estrategia de management y campaña #UnaVozMilHistorias: Gerardo Muñoz (Jerry)<br><span class="tagx" style="margin-top:10px">NEXO PRODUCE</span></div>
+<div style="position:absolute;left:60px;right:60px;bottom:50px;text-align:center;font-size:14px;color:#B8B8B7">Fabricio Benjamin Ortega · @fabbenok · Director creativo · Nexo Produce<br>Estrategia de management y campaña #UnaVozMilHistorias: Gerardo Muñoz (Jerry)<br><span class="tagx" style="margin-top:10px">NEXO PRODUCE</span></div>
 ''', None)
 
 
@@ -538,33 +538,167 @@ if len(sys.argv) > 1 and sys.argv[1] == 'measure':
 
 hts = json.load(open('heights.json'))
 AVAIL = 1123 - 70 - 46 + 16  # alto útil (el último margen inferior de tarjeta no cuenta)
-gpages, cur, h = [], [], 0
-for g in G:
-    ch = hts[g['c']] + 16
-    if cur and h + ch > AVAIL:
-        gpages.append(cur); cur, h = [], 0
-    cur.append(g); h += ch
-gpages.append(cur)
-gp = []
-for grp in gpages:
-    ks = list(dict.fromkeys(g['g'] for g in grp))
-    nm = ' y '.join(GN[k] for k in ks)
-    gp.append(('gp', hd(11, f'Guiones · {nm}') + ''.join(card(g) for g in grp), f'Guiones · {nm}'))
 
-all_pages = pages[:]
-all_pages += gp + [check, pend, back]
-# índice con páginas reales
-pn = {}
-for i, (cls, body, name) in enumerate(all_pages, 1):
-    if name and name not in pn:
-        pn[name] = i
-gate_pages = {1: pn['Briefing'], 2: pn['Dos rutas'], 3: pn['Carga a bordo'], 4: pn['Sus redes hoy'], 5: pn['La web'], 6: pn['Dos carriles'], 7: pn['#UnaVozMilHistorias'], 8: pn['Ruta de vuelo'], 9: pn['Calendario'], 10: pn['En tierra'], 11: pn['Guiones'], 12: pn['Verificación'], 13: pn['Pendientes']}
-rows = ''.join(f'<tr><td style="width:96px">{flap(f"{g:02d}")}</td><td style="font-size:16px">{n}</td><td style="width:90px">{flap(f"{gate_pages[g]:02d}")}</td><td class="st" style="width:110px">{s}</td></tr>' for g, n, _, s in idx)
-all_pages[1] = ('dk', f'''<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Salidas</span></div>
-<p class="lab">Tablero de salidas</p>
+def paginate(gs):
+    gpages, cur, h = [], [], 0
+    for g in gs:
+        ch = hts[g['c']] + 16
+        if cur and h + ch > AVAIL:
+            gpages.append(cur); cur, h = [], 0
+        cur.append(g); h += ch
+    gpages.append(cur)
+    out = []
+    for grp in gpages:
+        nm = ' y '.join(GN[k] for k in dict.fromkeys(g['g'] for g in grp))
+        out.append(('gp', hd(0, f'Guiones · {nm}') + ''.join(card(g) for g in grp), f'Guiones · {nm}'))
+    return out, [len(x) for x in gpages]
+
+BY = {}
+for cls, body, name in pages:
+    BY.setdefault(name, []).append((cls, body, name))
+one = lambda n: BY[n][0]
+
+def cal_page(rows, title, lab, extra=''):
+    return ('dk', f"""{hd(0,'Tablero de salidas')}
+<p class="lab">{lab}</p>
+<h1>{title}</h1>
+<div class="board" style="margin-top:10px;padding:14px"><table style="border-spacing:0 5px">
+<thead><tr><th>Semana</th><th>#UnaVozMilHistorias</th><th>Cuenta de Seba</th><th>En tierra</th></tr></thead>
+<tbody>{''.join(f'<tr><td style="width:138px;padding:9px 8px">{flap(w)}</td><td style="padding:9px 8px;width:170px"><span class="st" style="color:#e0646d">{m}</span><br><span style="font-size:12.5px;color:#B8B8B7">{v}</span></td><td style="font-size:13.5px;padding:9px 8px">{r}</td><td style="font-size:12.5px;color:#B8B8B7;width:150px;padding:9px 8px">{h}</td></tr>' for w,m,v,r,h in rows)}</tbody>
+</table></div>{extra}""", 'Calendario')
+
+def gintro(gs, title, lead, box):
+    return ('dk', f"""{hd(0,'Tarjetas de embarque')}
+<p class="lab">Tarjetas de embarque · guiones disparadores</p>
+<h1>{title}</h1>
+<p class="lead mut" style="max-width:640px">{lead}</p>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0">
+{''.join(f'<div style="background:{GC[k]};color:{"#0A0A0A" if k=="mx" else "#F1EFEA"};border-radius:10px;padding:14px"><span class="bb" style="font-size:40px">{sum(1 for g in gs if g["g"]==k)}</span><p style="font-size:14px;font-weight:600">{GN[k]}</p></div>' for k in GN)}
+</div>
+{box}
+<div class="box" style="margin-top:16px"><p class="lab">Cómo leer cada tarjeta</p>
+<p style="font-size:14.5px">Arriba: grupo y fecha de publicación. Centro: objetivo, gancho, qué dice, texto en pantalla, cierre, caption y cómo grabarlo. Talón: código, formato, duración y el sello <b style="color:#e0646d">Fase 1</b> si se graba primero. La franja roja «antes de grabar» marca lo que hay que confirmar con Seba. Las tarjetas van en orden de fecha. En la <a href="interactivo.html" style="color:#C8A97E">versión interactiva</a> se filtran por grupo y se copian con un botón.</p></div>""", 'Guiones')
+
+def codes(gs, ncol=2):
+    return f'<div style="display:grid;grid-template-columns:repeat({ncol},minmax(0,1fr));gap:6px 24px;margin-top:8px">' + ''.join(f'<p style="margin:0;font-size:15px"><span class="bb" style="color:#C8A97E;font-size:20px">{g["c"]}</span>&nbsp; {e(g["t"])} <span style="color:#8E8D89;font-size:12.5px">· {e(g["cu"].split(" · ")[-1])}</span></p>' for g in gs) + '</div>'
+
+order = lambda gs: sorted(gs, key=lambda g: (fecha(g), g['c']))
+E2 = order([g for g in G if fecha(g) <= (1, 24)])
+E3 = order([g for g in G if fecha(g) > (1, 24)])
+assert len(E2) + len(E3) == len(G)
+
+ETAPAS = [
+  dict(n=1, nom='Preparación', fechas='hasta el 27 de diciembre', file='etapa1', pdf='Sebastian_Molina_Vuelo_SM2027_Etapa1_Preparacion.pdf',
+       lead='La base antes de publicar: la idea, las dos rutas, sus redes, la web, los dos carriles, el trabajo en tierra con Jerry, las reglas y lo que falta confirmar.',
+       when=('Hasta', '27 dic'), dest='Plan y base',
+       obj='Dejar todo listo antes de publicar la primera pieza: el plan, el perfil, la web, la cuenta del misterio y las carpetas para medios y empresarios.',
+       hitos=[('Seba', 'aprueba bio, foto de perfil y destacados'), ('Fabricio', 'web con dominio, formulario y lista de correo'), ('Jerry', 'cuenta del misterio, pauta y carpetas 1 y 2'), ('Todos', 'sesión de fotos con el look y grabación de la Fase 1')]),
+  dict(n=2, nom='Despegue', fechas='del 28 de diciembre al 24 de enero', file='etapa2', pdf='Sebastian_Molina_Vuelo_SM2027_Etapa2_Despegue.pdf',
+       lead='Semanas 1 a 4: el misterio #UnaVozMilHistorias, las pistas en la cuenta de Seba y la revelación del 18 de enero, con sus guiones y la Fase 1.',
+       when=('Del', '28 dic al 24 ene'), dest='Misterio y revelación',
+       obj='Generar intriga con el público nuevo, cuidar al que ya sigue a Seba, medir en qué ciudades lo esperan y revelar los dos shows el 18 de enero.',
+       hitos=[('28 dic', 'primera silueta y primera pista'), ('10 ene', 'Fase 1 grabada'), ('11 ene', '«¿A qué ciudad voy?»'), ('18 ene', 'revelación conjunta y boletín de prensa')]),
+  dict(n=3, nom='Vuelo y aterrizaje', fechas='del 25 de enero a marzo', file='etapa3', pdf='Sebastian_Molina_Vuelo_SM2027_Etapa3_Vuelo.pdf',
+       lead='Semanas 5 a 7 de venta, las escalas en Mérida y Guadalajara, el vuelo de marzo en la Ciudad de México y el primer single, con sus guiones.',
+       when=('Del', '25 ene a marzo'), dest='Venta, gira y single',
+       obj='Vender los shows a empresarios y público, cumplir las escalas de febrero, llegar al vuelo grande de marzo y lanzar lo propio.',
+       hitos=[('25 ene', 'showcase ante medios y VIP'), ('1 feb', 'contrataciones abiertas y canción inédita'), ('Febrero', 'Arjona a la carta en Mérida y Guadalajara'), ('Marzo', 'VIVO ARJONA en CDMX y primer single')]),
+]
+
+UV_E3 = ''.join(f'<div class="box" style="padding:12px 14px"><p class="lab" style="color:#e0646d">Semana {n} · {t} · {d}</p><p style="font-size:13.5px;color:#D8D6CF;font-family:Playfair Display,serif;font-style:italic">«{x}»</p><p style="font-size:12px;color:#8E8D89;margin-top:4px">{v}</p></div>' for n,t,d,x,v in UV[4:])
+cal3_extra = f"""<div class="g3" style="gap:12px;margin-top:16px">{UV_E3}</div>
+<div class="g3" style="gap:12px;margin-top:12px">
+<div class="box" style="padding:12px 14px;border-color:#C8A97E"><p class="lab">Escalas · febrero</p><p style="font-size:13.5px;color:#D8D6CF">Arjona a la carta en Mérida y Guadalajara. Cada noche deja material: el ritual (PR08), los pedidos (PR10) y la bitácora.</p></div>
+<div class="box" style="padding:12px 14px;border-color:#C8A97E"><p class="lab">El vuelo · marzo</p><p style="font-size:13.5px;color:#D8D6CF">VIVO ARJONA en la Ciudad de México y estreno en vivo de la primera canción propia (FU07, a confirmar).</p></div>
+<div class="box" style="padding:12px 14px;border-color:#C8A97E"><p class="lab">El single</p><p style="font-size:13.5px;color:#D8D6CF">Manifiesto (FU06), cuenta regresiva y preguardado (FU08). La fecha depende de la grabación en estudio (FU05).</p></div>
+</div>
+<p style="font-size:13px;color:#B8B8B7;margin-top:12px">Las piezas de las semanas 5 a 7 llevan el logo del show, #UnaVozMilHistorias y el contacto para contratar. En febrero, cada noche de Arjona a la carta en Mérida y Guadalajara se convierte en contenido para vender el vuelo grande de marzo.</p>"""
+cal2_extra = """<div style="margin-top:16px;background:#151515;border:1px solid #8E1F2B;border-radius:14px;padding:18px 22px">
+<p class="lab" style="color:#e0646d">18 de enero · los carriles se unen</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:6px;font-size:14px;color:#D8D6CF">
+<div><b style="color:#F1EFEA">1. La voz</b><br>15 segundos a oscuras: la voz de la silueta canta.</div>
+<div><b style="color:#F1EFEA">2. El rostro</b><br>Se prende la luz: es Seba. La cuenta del misterio lo presenta.</div>
+<div><b style="color:#F1EFEA">3. El vuelo</b><br>En su cuenta, la tarjeta de embarque: los dos shows y México (MX07).</div>
+</div></div>
+<p style="font-size:13.5px;color:#B8B8B7;margin-top:14px">Cuenta de Seba: 3 reels por semana hasta la revelación y 4 desde el 18 de enero, los mismos en TikTok y Facebook; historias todos los días (RE01) y la votación «Tú eliges» (RE02) desde la revelación. El misterio corre en su propia cuenta y con pauta en México.</p>"""
+
+f1box = f'<div class="box"><p class="lab">Fase 1 · grabar antes del 10 de enero</p>{codes(f1)}</div>'
+oj3 = [g for g in E3 if g.get('oj')]
+e3box = f'<div class="box"><p class="lab">Antes de grabar · lo que hay que confirmar en esta etapa</p>{codes(oj3)}</div>'
+
+def cover(E):
+    c = one(None)
+    cls, body, _ = pages[0]
+    body = body.replace('<p class="lab">Lanzamiento de carrera 2027</p>', f'<p class="lab">Lanzamiento de carrera 2027 · Presente y Futuro</p>')
+    body = body.replace('Presente<br>y <i style="color:#C8A97E">Futuro</i>', f'Etapa {E["n"]}<br><i style="color:#C8A97E">{E["nom"]}</i>')
+    body = body.replace('Estrategia de redes, web y guiones para el despegue de Sebastián Molina.', E['lead'])
+    body = body.replace('<span class="code" style="font-size:44px">01</span>', f'<span class="code" style="font-size:44px">0{E["n"]}</span>')
+    body = body.replace('<small>Clase</small><b>Presente y Futuro</b>', f'<small>Etapa</small><b>{E["n"]} de 3</b>')
+    body = body.replace('<p class="lead mut" style="max-width:520px">', '<p class="lead mut" style="max-width:560px;font-size:18px">')
+    return (cls, body, None)
+
+def index_page(E, plist):
+    pn = []
+    for i, (cls, body, name) in enumerate(plist, 1):
+        if name and name not in ('Plan de vuelo',) and name not in [x[0] for x in pn]:
+            pn.append((name, i))
+    # agrupa las hojas de guiones en una sola línea
+    rows_ = [(n, i) for n, i in pn if not n.startswith('Guiones · ')]
+    rows = ''.join(f'<tr><td style="width:80px;padding:6px 10px">{flap(f"{k:02d}")}</td><td style="font-size:16px;padding:6px 10px">{n}</td><td style="width:80px;padding:6px 10px">{flap(f"{i:02d}")}</td></tr>' for k, (n, i) in enumerate(rows_, 1))
+    strip = ''.join(f'<div style="flex:1;border-radius:10px;padding:12px 14px;{"background:#C8A97E;color:#0A0A0A" if X["n"]==E["n"] else "background:#151515;color:#B8B8B7;border:1px solid #2a2a2a"}"><span class="bb" style="font-size:22px">Etapa {X["n"]}</span><p style="font-size:13px;font-weight:600">{X["nom"]}</p><p style="font-size:12px">{X["fechas"]}</p></div>' for X in ETAPAS)
+    return ('dk', f"""<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Etapa {E['n']} · Salidas</span></div>
+<p class="lab">Tablero de salidas · etapa {E['n']} de 3</p>
 <h1>Plan de vuelo</h1>
-<p class="lead mut" style="max-width:600px;margin-bottom:24px">Trece puertas, de la idea a los guiones. Cada una indica la hoja donde empieza. Las marcadas «Nuevo» suman la estrategia de Gerardo Muñoz (Jerry).</p>
-<div class="board"><table><thead><tr><th>Puerta</th><th>Destino</th><th>Hoja</th><th>Estado</th></tr></thead><tbody>{rows}</tbody></table></div>
-''', 'Plan de vuelo')
-open(OUT + 'index.html', 'w').write(doc(render(all_pages)))
-print(len(all_pages), 'hojas;', len(gp), 'de guiones:', [len(x) for x in gpages])
+<div style="display:flex;gap:10px;margin:6px 0 22px">{strip}</div>
+<div class="board" style="padding:12px 16px"><table style="border-spacing:0 4px"><thead><tr><th>N.º</th><th>Destino</th><th>Hoja</th></tr></thead><tbody>{rows}</tbody></table></div>
+<div class="g2" style="gap:16px;margin-top:18px">
+<div class="box"><p class="lab">Objetivo de la etapa</p><p style="font-size:15px;color:#F1EFEA">{E['obj']}</p></div>
+<div class="box"><p class="lab">Hitos</p><ul style="font-size:14px;color:#D8D6CF">{''.join(f'<li><b style="color:#C8A97E">{d}</b> · {t}</li>' for d,t in E['hitos'])}</ul></div>
+</div>
+""", 'Plan de vuelo')
+
+BODIES = {
+  1: [one('Briefing'), one('Dos rutas'), one('Carga a bordo'), one('Sus redes hoy')] + BY['La web'] + [one('Dos carriles'), one('En tierra'), check, pend],
+  2: [one('#UnaVozMilHistorias'), one('Ruta de vuelo'), cal_page(cal[:4], 'Semanas 1 a 4: del misterio a la revelación', 'Tablero de salidas · calendario de la etapa 2', cal2_extra),
+      gintro(E2, f'{len(E2)} guiones para el despegue', 'Del 28 de diciembre al 24 de enero. Son disparadores, no textos para leer: cada tarjeta trae el gancho, lo que tiene que tocar y el cierre. Si suena leído, se graba otra vez.', f1box)],
+  3: [cal_page(cal[4:], 'Semanas 5 a 7 y el vuelo de marzo', 'Tablero de salidas · calendario de la etapa 3', cal3_extra),
+      gintro(E3, f'{len(E3)} guiones para el vuelo', 'Del 25 de enero a marzo: venta, escalas, el vuelo grande y la primera canción propia. Los que no tienen fecha son recurrentes o dependen de las fechas de los shows.', e3box)],
+}
+GUIONES = {2: E2, 3: E3}
+
+def render_e(E, plist):
+    out = []
+    for i, (cls, body, name) in enumerate(plist, 1):
+        body = body.replace('@@ETAPA@@', f'Etapa {E["n"]}')
+        ft = '' if name is None else f'<div class="ft"><span>Sebastián Molina · Presente y Futuro · Etapa {E["n"]}</span><span>{name}</span><span>{i:02d}</span></div>'
+        out.append(f'<section class="pg {cls}">{body}{ft}</section>')
+    return out
+
+for E in ETAPAS:
+    plist = [cover(E), ('dk', '', 'Plan de vuelo')] + BODIES[E['n']]
+    info = ''
+    if E['n'] in GUIONES:
+        gp, sizes = paginate(GUIONES[E['n']])
+        plist += gp; info = f' · guiones por hoja {sizes}'
+    if E['n'] == 2:
+        plist.append(check)
+    plist.append(back)
+    plist[1] = index_page(E, plist)
+    open(OUT + E['file'] + '.html', 'w').write(doc(render_e(E, plist), title=f'Presente y Futuro · Etapa {E["n"]}: {E["nom"]}'))
+    print(E['file'], len(plist), 'hojas' + info)
+
+# PORTADA DE LA PÁGINA: enlaces a las tres etapas y al resumen --------------------
+cards = ''.join(f"""<a href="{E['file']}.html" style="text-decoration:none;color:inherit"><div class="pass" style="grid-template-columns:minmax(0,1fr) 110px;box-shadow:none;margin-bottom:14px">
+<div class="top" style="padding:8px 20px"><span>Etapa {E['n']} de 3 · {E['fechas']}</span><span>Vuelo SM 2027</span></div>
+<div class="m" style="padding:14px 20px"><p class="bb" style="font-size:34px">{E['nom']}</p><p style="font-size:13.5px;color:#333">{E['lead']}</p></div>
+<div class="s" style="padding:14px 10px;justify-content:center;text-align:center"><small style="font-size:12px;color:#706F6B">Puerta</small><span class="code" style="font-size:46px">0{E['n']}</span></div></div></a>""" for E in ETAPAS)
+hubpg = ('dk', f"""{hd(0,'Embarque')}
+<p class="lab">Lanzamiento de carrera 2027 · versión 2</p>
+<h1 style="font-size:44px;margin-bottom:8px">Presente y <i style="color:#C8A97E">Futuro</i></h1>
+<p class="lead mut" style="font-size:17px;margin-bottom:20px">La propuesta en tres etapas y un resumen de cinco hojas. Elegí tu puerta de embarque.</p>
+{cards}
+<a href="resumen.html" style="text-decoration:none"><div class="box" style="display:flex;justify-content:space-between;align-items:center;border-color:#C8A97E"><div><p class="lab">Resumen</p><p style="font-size:15px;color:#F1EFEA">Las tres etapas en cinco hojas, con los contactos de México y Argentina.</p></div><span class="bb" style="font-size:40px;color:#C8A97E;white-space:nowrap">5 hojas</span></div></a>
+<p style="font-size:13px;color:#B8B8B7;margin-top:14px">Propuesta de Fabricio Benjamin Ortega · @fabbenok · Director creativo · Nexo Produce. Integra la estrategia de management de Gerardo Muñoz (Jerry).</p>
+""", 'Embarque')
+open(OUT + 'index.html', 'w').write(doc([f'<section class="pg dk">{hubpg[1].replace("@@ETAPA@@", "Presente y Futuro")}</section>'], title='Presente y Futuro: redes y guiones'))
+print('index.html (portada con enlaces)')
