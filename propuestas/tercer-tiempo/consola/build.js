@@ -47,7 +47,7 @@ const DATA = {
       { id: 'n-brindis', tab: '¡BRINDIS!', izq: 'copas', a: 'Brindamos con sidra: <em>¡Feliz Navidad!</em>',
         b: 'Gracias por acompañarnos cada domingo', card: { k: 'Brindis · 22:52', n: 'Brindis con sidra', s: '¡Feliz Navidad!' } },
       { id: 'n-monami', tab: 'ANUNCIO', izq: 'nota', a: 'Cerramos el año con <em>Monami</em>',
-        b: 'Banda de cumbia · <span>Domingo 27/12 · 21 h</span> · Especial de Fin de Año', card: { k: 'Anuncio · 22:55', n: 'Monami en el cierre del año', s: 'Domingo 27/12 · banda de cumbia' } },
+        b: 'Banda de cumbia · <span>Domingo 27/12 · 21 h</span> · IG @monamicumbia', card: { k: 'Anuncio · 22:55', n: 'Monami en el cierre del año', s: 'Domingo 27/12 · banda de cumbia' } },
     ] },
     { titulo: 'Sponsors', items: [
       { id: 'sp-tostado', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'tostado', sep: '#3ff02a', sangria: true, a: '{pin}Av. Cabildo 2700', b: 'Esquina Pedro Rivera',

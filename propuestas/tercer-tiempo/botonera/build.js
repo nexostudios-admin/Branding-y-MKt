@@ -15,6 +15,7 @@ const DATA = {
     { id: 'creditos', tipo: 'video', titulo: 'Créditos finales', sub: '28 s · cierre del programa', src: '../zocalos-vmix/Creditos_TercerTiempo_vMix.mp4', ico: '🎞', c: C.azul, key: '5' },
     { id: 'crnav', tipo: 'video', titulo: 'Créditos navideños', sub: '28 s · cierre del 20/12', src: '../zocalos-vmix/Creditos_Navidad_vMix.mp4', ico: '🎄', c: C.rojo, key: '6' },
     { id: 'crfa', tipo: 'video', titulo: 'Créditos fin de año', sub: '28 s · cierre del 27/12', src: '../zocalos-vmix/Creditos_FinDeAno_vMix.mp4', ico: '🥂', c: C.sol, key: '7' },
+    { id: 'monami', tipo: 'video', titulo: 'Anuncio Monami 27/12', sub: '0:50 · cierre del 20/12', src: '../monami/Anuncio_Monami_27-12_TercerTiempo.mp4', sonido: true, queda: true, ico: '🎺', c: C.lila, key: '8' },
   ],
   // Analizando el reel · especial navideño (20/12): videos con el marco de Tercer Tiempo (ver ../reels-navidad)
   reels: [

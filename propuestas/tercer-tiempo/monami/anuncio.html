@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Anuncio Monami · marco</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}
+@font-face{font-family:Bungee;src:url(fonts/Bungee.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+.capa{position:absolute;inset:0}
+:root{--mg:#ff2bd6;--cy:#22e6ff;--oro:#ffd23f;--ve:#3ff02a}
+.dis{background:radial-gradient(50% 60% at 6% 4%,rgba(255,43,214,.38),transparent 60%),radial-gradient(50% 60% at 98% 98%,rgba(34,230,255,.30),transparent 60%),radial-gradient(35% 40% at 78% 40%,rgba(255,210,63,.10),transparent 70%),#07060c;color:#fff;font-family:Anton}
+.dis::after{content:"";position:absolute;inset:0;background:url(img/grano.png);opacity:.35;mix-blend-mode:overlay}
+.marco{position:absolute;border-radius:30px;padding:8px;background:linear-gradient(120deg,var(--mg),#9b4dff 50%,var(--cy));box-shadow:0 0 50px rgba(255,43,214,.45),0 0 110px rgba(34,230,255,.3)}
+.pista{position:absolute;height:10px;border-radius:5px;background:rgba(255,255,255,.14)}
+.kick{position:absolute;display:flex;align-items:center;gap:18px}
+.kick .tag{background:linear-gradient(90deg,var(--mg),#b11fa0);font:400 30px/1 Bungee;letter-spacing:.08em;padding:15px 24px 13px;border-radius:14px;box-shadow:0 7px 0 #5e0a52}
+.kick .t{font:400 30px/1 Bungee;letter-spacing:.06em;color:var(--oro)}
+.pie{position:absolute;display:flex;align-items:center;gap:26px}
+.pie img{height:130px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.pie .a{font-size:56px;line-height:1;text-transform:uppercase}
+.pie .a em{font-style:normal;color:var(--cy)}
+.pie .b{font:400 24px/1.3 Bungee;color:var(--ve);letter-spacing:.06em;margin-top:8px}
+.panel{position:absolute;display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
+.logo{width:330px;height:330px;border-radius:50%;box-shadow:0 0 40px rgba(255,43,214,.55),0 0 90px rgba(34,230,255,.35)}
+.nom{font-size:150px;line-height:.85;letter-spacing:.04em;text-transform:uppercase;color:#fff;text-shadow:0 0 10px var(--mg),0 0 28px var(--mg),0 0 60px rgba(34,230,255,.6)}
+.sub{font:400 28px/1.3 Bungee;letter-spacing:.08em;color:var(--cy)}
+.fecha{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.16);border-radius:24px;padding:18px 26px;width:100%}
+.fecha svg{width:112px;height:112px;flex:none}
+.fecha .a{font-size:54px;white-space:nowrap;line-height:1;text-transform:uppercase;text-align:left}
+.fecha .a em{font-style:normal;color:var(--oro)}
+.fecha .b{font:400 22px/1.35 Bungee;color:var(--ve);letter-spacing:.05em;margin-top:8px;text-align:left}
+.ig{display:flex;align-items:center;gap:16px;font:400 38px/1 Bungee;letter-spacing:.03em}
+.ig svg{width:54px;height:54px}
+/* capa animada: luces y papel picado neón, loop de 4 s */
+.anim{pointer-events:none}
+.anim i{position:absolute;top:-30px;border-radius:2px;animation:cae linear infinite}
+@keyframes cae{from{transform:translate(0,-40px) rotate(0)}50%{transform:translate(var(--dx),540px) rotate(360deg)}to{transform:translate(0,1120px) rotate(720deg)}}
+.luces{position:absolute;left:0;right:0;top:0;height:80px}
+.luces svg{width:100%;height:100%;display:block}
+.luces circle{animation:foco 1s ease-in-out infinite alternate}
+.luces circle:nth-of-type(2n){animation-delay:-1s}
+@keyframes foco{from{opacity:.3}to{opacity:1}}
+</style></head><body>
+<script>
+const P=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));
+const H={x:70,y:190,w:1120,h:630,r:22};window.HUECO=H;
+const r=H.r,hueco=`M0 0H1920V1080H0Z M${H.x+r} ${H.y}H${H.x+H.w-r}A${r} ${r} 0 0 1 ${H.x+H.w} ${H.y+r}V${H.y+H.h-r}A${r} ${r} 0 0 1 ${H.x+H.w-r} ${H.y+H.h}H${H.x+r}A${r} ${r} 0 0 1 ${H.x} ${H.y+H.h-r}V${H.y+r}A${r} ${r} 0 0 1 ${H.x+r} ${H.y}Z`;
+const clip=`clip-path:path(evenodd,'${hueco}')`;
+const cal=`<svg viewBox="0 0 100 100"><rect x="6" y="14" width="88" height="80" rx="12" fill="#fff"/><rect x="6" y="14" width="88" height="26" rx="12" fill="#ff2bd6"/><rect x="6" y="30" width="88" height="10" fill="#ff2bd6"/><rect x="24" y="4" width="10" height="20" rx="4" fill="#07060c"/><rect x="66" y="4" width="10" height="20" rx="4" fill="#07060c"/><text x="50" y="35" text-anchor="middle" font-family="Bungee" font-size="16" fill="#fff">DIC</text><text x="50" y="84" text-anchor="middle" font-family="Anton" font-size="46" fill="#07060c">27</text></svg>`;
+const ig=`<svg viewBox="0 0 24 24"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#g)"/><rect x="6" y="6" width="12" height="12" rx="6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="#fff"/></svg>`;
+if(P.capa==='anim'){
+  let f='',s=11;const rnd=()=>(s=(s*9301+49297)%233280)/233280;const C=['#ff2bd6','#22e6ff','#ffd23f','#3ff02a','#ffffff'];
+  for(let k=0;k<60;k++){const d=[2,4][k%2];f+=`<i style="left:${(rnd()*1920).toFixed(0)}px;width:${(6+rnd()*8).toFixed(0)}px;height:${(10+rnd()*10).toFixed(0)}px;background:${C[k%5]};opacity:${(.45+rnd()*.45).toFixed(2)};--dx:${(rnd()*80-40).toFixed(0)}px;animation-duration:${d}s;animation-delay:-${(rnd()*d).toFixed(2)}s"></i>`}
+  let c='';const L=['#ff2bd6','#ffd23f','#22e6ff','#3ff02a'];
+  for(let k=0;k<25;k++){const x=40+k*76,y=26+Math.sin(k*1.1)*9;c+=`<circle cx="${x}" cy="${y.toFixed(1)}" r="8" fill="${L[k%4]}" style="filter:drop-shadow(0 0 8px ${L[k%4]})"/>`}
+  document.body.innerHTML=`<div class="capa anim" style="${clip}">${f}<div class="luces"><svg viewBox="0 0 1920 80"><path d="M0 16 Q 96 48 192 20 T 384 20 T 576 20 T 768 20 T 960 20 T 1152 20 T 1344 20 T 1536 20 T 1728 20 T 1920 20" stroke="#2a1d33" stroke-width="3" fill="none"/>${c}</svg></div></div>`;
+}else{
+  document.body.innerHTML=`<div class="capa dis" style="${clip}">
+   <div class="kick" style="left:${H.x}px;top:100px"><span class="tag">ANUNCIO ESPECIAL</span><span class="t">Último programa del año</span></div>
+   <div class="marco" style="left:${H.x-8}px;top:${H.y-8}px;width:${H.w+16}px;height:${H.h+16}px"></div>
+   <div class="pista" style="left:${H.x}px;top:${H.y+H.h+16}px;width:${H.w}px"></div>
+   <div class="pie" style="left:${H.x}px;top:878px"><img src="img/mosca-findeano.png" alt=""><div><div class="a">Cerramos el año <em>con cumbia</em></div><div class="b">Tercer Tiempo · YouTube · Kick · Twitch</div></div></div>
+   <div class="panel" style="left:1270px;top:70px;width:590px">
+    <img class="logo" src="img/monami-logo.png" alt="Monami">
+    <div class="nom">Monami</div>
+    <div class="sub">Banda de cumbia · 10 músicos</div>
+    <div class="fecha">${cal}<div><div class="a">Domingo 27/12<br><em>21 h · Fin de año</em></div><div class="b">Viene a Tercer Tiempo</div></div></div>
+    <div class="ig">${ig}@monamicumbia</div>
+   </div></div>`;
+}
+</script></body></html>

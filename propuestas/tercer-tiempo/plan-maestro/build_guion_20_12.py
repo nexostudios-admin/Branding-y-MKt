@@ -49,7 +49,7 @@ GUION = [
         ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · [[B·W]] redoble antes de cada regalo · [[B·I]] aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
         ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · [[B·E]] ba-dum-tss · [[B·I]] aplausos", "Micrófono de mano.", ""),
         ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "[[B·P]] cuenta 3-2-1 · [[Z·S]] brindis · [[Z·Z]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
-        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede", "[[B·W]] redoble · [[Z·D]] Monami · [[Z·C]] próximo programa 27/12", "Cómo participa Monami: {{¿tocan en vivo en el estudio? confirmar}}.", ""),
+        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "[[B·W]] redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·C]] próximo programa 27/12", "Fede presenta y tira el video. Cómo participa Monami el 27/12: {{¿tocan en vivo en el estudio? confirmar}}.", ""),
         ("22:58", "2'", "Despedida y créditos navideños", "Fede y Guido", "", "Créditos navideños a pantalla completa", "Consola: créditos Navidad, o [[B·6]] video de créditos · [[B·1]] canción oficial", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
     ]),
 ]
@@ -77,7 +77,7 @@ AVISOS = [
 CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·Z", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·C", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
-    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("Esc", "Corta todo")]),
+    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("Esc", "Corta todo")]),
     ("Botonera · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
 ]
 
