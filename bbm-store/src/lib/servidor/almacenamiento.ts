@@ -1,4 +1,5 @@
 import 'server-only';
+import { claveSupabase, urlSupabase } from '@/db/url';
 import { mkdir, writeFile, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { randomBytes } from 'node:crypto';
@@ -14,7 +15,7 @@ const CARPETA_LOCAL = path.join(process.cwd(), '.uploads');
 const TIPOS = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/gif']);
 export const MAX_BYTES = 8 * 1024 * 1024;
 
-const usarSupabase = () => Boolean((process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL) && process.env.SUPABASE_SERVICE_ROLE_KEY);
+const usarSupabase = () => Boolean(urlSupabase() && claveSupabase());
 
 export type ImagenGuardada = { url: string; width: number; height: number };
 
@@ -28,11 +29,11 @@ export async function guardarImagen(archivo: File, carpeta: 'productos' | 'categ
   const nombre = `${carpeta}/${new Date().toISOString().slice(0, 7)}/${randomBytes(10).toString('hex')}.webp`;
 
   if (usarSupabase()) {
-    const base = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL)!.replace(/\/$/, '');
+    const base = urlSupabase()!.replace(/\/$/, '');
     const r = await fetch(`${base}/storage/v1/object/${BUCKET}/${nombre}`, {
       method: 'POST',
       headers: {
-        Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`,
+        Authorization: `Bearer ${claveSupabase()}`,
         'Content-Type': 'image/webp',
         'Cache-Control': '31536000',
         'x-upsert': 'false',
@@ -59,10 +60,10 @@ export async function borrarImagen(url: string) {
     }
     const marca = `/storage/v1/object/public/${BUCKET}/`;
     if (usarSupabase() && url.includes(marca)) {
-      const base = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL)!.replace(/\/$/, '');
+      const base = urlSupabase()!.replace(/\/$/, '');
       await fetch(`${base}/storage/v1/object/${BUCKET}`, {
         method: 'DELETE',
-        headers: { Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`, 'Content-Type': 'application/json' },
+        headers: { Authorization: `Bearer ${claveSupabase()}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ prefixes: [url.split(marca)[1]] }),
       });
     }

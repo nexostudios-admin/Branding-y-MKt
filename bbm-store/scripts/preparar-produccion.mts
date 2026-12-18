@@ -12,7 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import postgres from 'postgres';
-import { urlBaseDeDatos } from '../src/db/url.ts';
+import { claveSupabase, urlBaseDeDatos, urlSupabase } from '../src/db/url.ts';
 
 const url = urlBaseDeDatos();
 if (!url) {
@@ -50,8 +50,8 @@ if (wa.length >= 10) {
 }
 await sql.end();
 
-const sb = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL)?.replace(/\/$/, '');
-const clave = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const sb = urlSupabase()?.replace(/\/$/, '');
+const clave = claveSupabase();
 if (sb && clave) {
   const bucket = process.env.SUPABASE_STORAGE_BUCKET || 'bbm-store';
   const r = await fetch(`${sb}/storage/v1/bucket`, {

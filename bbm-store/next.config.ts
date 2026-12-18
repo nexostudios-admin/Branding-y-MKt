@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next';
 
-const urlSupabase = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+const urlSupabase = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL
+  || Object.entries(process.env).find(([k, v]) => /_SUPABASE_URL$/.test(k) && v)?.[1];
 const supabase = urlSupabase ? new URL(urlSupabase) : null;
 
 const nextConfig: NextConfig = {

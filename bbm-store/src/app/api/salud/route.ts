@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import postgres from 'postgres';
-import { urlBaseDeDatos } from '@/db/url';
+import { claveSupabase, urlBaseDeDatos, urlSupabase } from '@/db/url';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,9 +9,9 @@ export async function GET() {
   const url = urlBaseDeDatos();
   const r: Record<string, unknown> = {
     base_configurada: Boolean(url),
-    variable_base: process.env.DATABASE_URL ? 'DATABASE_URL' : process.env.POSTGRES_URL ? 'POSTGRES_URL' : null,
+    variable_base: process.env.DATABASE_URL ? 'DATABASE_URL' : (Object.keys(process.env).find((k) => k === 'POSTGRES_URL' || k.endsWith('_POSTGRES_URL')) ?? null),
     auth_secret_ok: (process.env.AUTH_SECRET?.length ?? 0) >= 32,
-    supabase_storage: Boolean((process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL) && process.env.SUPABASE_SERVICE_ROLE_KEY),
+    supabase_storage: Boolean(urlSupabase() && claveSupabase()),
   };
   if (url) {
     const sql = postgres(url, { max: 1, prepare: false, connect_timeout: 8, onnotice: () => {} });
