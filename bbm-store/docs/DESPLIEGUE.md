@@ -52,8 +52,8 @@ Las 423 fotos del catálogo importado ya viajan con el código; Supabase guarda 
    ```
 3. Listo: la tienda queda en `https://<nombre-del-proyecto>.vercel.app` y el panel en `/admin`.
 
-> **Rama.** Vercel publica como *Production* la rama principal del repositorio (`main`). Si el código está en otra
-> rama, en *Settings → Git → Production Branch* poné esa rama, o uní la rama a `main`.
+> **Rama.** Vercel publica como *Production* la rama principal del repositorio (`master`). Si el código está en otra
+> rama, en *Settings → Git → Production Branch* poné esa rama, o uní la rama a `master`.
 
 ## 4. Primeros pasos en el panel
 
