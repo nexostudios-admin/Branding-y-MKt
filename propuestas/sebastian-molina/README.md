@@ -14,3 +14,7 @@ Propuesta de Fabricio Ortega (@Fabbenok), dirección creativa. Etiqueta: Nexo Pr
 
 `manual/` tiene el manual de identidad (35 páginas A4): `index.html`, `img/`, el PDF y en `fuente/` los scripts que lo generan.
 Página publicada: https://claude.ai/artifact/J8U5YhANNE3hXvsWjqdPnY
+
+## Estrategia México 2027
+
+Estrategia de comunicación para llevar VIVO ARJONA y Arjona a la carta a CDMX, Guadalajara y Mérida (enero a marzo de 2027), con Gerardo Sherry como manager en México. Documento editable: https://claude.ai/artifact/2GX9oeqki2XPGa1FkyWQ7e
