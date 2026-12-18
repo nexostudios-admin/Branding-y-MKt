@@ -414,3 +414,5 @@ Se cargaron **423 productos** sin precio (“a consultar”) y sin control de st
 - Fire Bird (logo en panel diagonal): negra y gris, negra y verde lima, blanca y rosa. Falta confirmar el modelo (¿es la "Aluminio"?).
 - Pleggo: la foto del catálogo tenía trazos azules a mano; se borraron digitalmente.
 - Segunda tanda: Amelie (Rapide/Plume), Pleggo P10/P20, Reaktor 16/20, Raven R20 y fotos nuevas de Neo.
+
+- All Terra 29, Raven R20 29 y Wish 26/29: las fotos del catálogo venían cortadas; se reemplazaron por las fotos oficiales de Olmo (olmobikes.net) con el branding de BBM. Wish ahora muestra 260, 265, 290 (dos colores) y 295; All Terra muestra Pro y Elite.
