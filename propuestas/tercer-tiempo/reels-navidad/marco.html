@@ -34,6 +34,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
 .h .num{font-size:118px}
 .h .tit{font-size:64px}
 .h .cred{font-size:24px}
+.c .tit{font-size:76px}.c .chat .a{font-size:46px}.c .num{font-size:170px}
 .h .chat{padding:18px 22px;gap:18px}.h .chat svg{width:64px;height:64px}.h .chat .a{font-size:40px}.h .chat .b{font-size:18px}
 /* capa animada: nieve y luces (se renderiza aparte, en loop de 4 s) */
 .niv{pointer-events:none}
@@ -47,14 +48,14 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
 </style></head><body>
 <script>
 const P=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));
-const H=P.lay==='h'?{x:70,y:170,w:1110,h:730,r:24}:{x:180,y:56,w:540,h:960,r:26};
+const H=P.lay==='h'?{x:70,y:170,w:1110,h:730,r:24}:P.lay==='c'?{x:110,y:110,w:860,h:860,r:26}:{x:180,y:56,w:540,h:960,r:26};
 window.HUECO=H;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const tit=esc(P.titulo||'').replace(/&lt;em&gt;/g,'<em>').replace(/&lt;\/em&gt;/g,'</em>');
 // recorte del hueco: rectángulo total menos el rectángulo redondeado del video
 const r=H.r,hueco=`M0 0H1920V1080H0Z M${H.x+r} ${H.y}H${H.x+H.w-r}A${r} ${r} 0 0 1 ${H.x+H.w} ${H.y+r}V${H.y+H.h-r}A${r} ${r} 0 0 1 ${H.x+H.w-r} ${H.y+H.h}H${H.x+r}A${r} ${r} 0 0 1 ${H.x} ${H.y+H.h-r}V${H.y+r}A${r} ${r} 0 0 1 ${H.x+r} ${H.y}Z`;
 const clip=`clip-path:path(evenodd,'${hueco}')`;
-const panel=P.lay==='h'?{l:1250,r:1860,t:120,b:1000}:{l:820,r:1830,t:80,b:1020};
+const panel=P.lay==='h'?{l:1250,r:1860,t:120,b:1000}:P.lay==='c'?{l:1060,r:1850,t:100,b:1000}:{l:820,r:1830,t:80,b:1020};
 const chatSvg=`<svg viewBox="0 0 100 100"><path d="M14 10h72a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H46L24 92V74H14A10 10 0 0 1 4 64V20a10 10 0 0 1 10-10z" fill="#3ff02a"/><circle cx="30" cy="42" r="7" fill="#06140a"/><circle cx="50" cy="42" r="7" fill="#06140a"/><circle cx="70" cy="42" r="7" fill="#06140a"/></svg>`;
 if(P.capa==='nieve'){
   let f='',s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
@@ -63,15 +64,15 @@ if(P.capa==='nieve'){
   for(let k=0;k<25;k++){const x=40+k*76,y=30+Math.sin(k*1.1)*10;c+=`<circle cx="${x}" cy="${y.toFixed(1)}" r="9" fill="${col[k%4]}" style="filter:drop-shadow(0 0 8px ${col[k%4]})"/>`}
   document.body.innerHTML=`<div class="capa niv" style="${clip}">${f}<div class="luces"><svg viewBox="0 0 1920 90"><path d="M0 18 Q 96 52 192 22 T 384 22 T 576 22 T 768 22 T 960 22 T 1152 22 T 1344 22 T 1536 22 T 1728 22 T 1920 22" stroke="#1d3b22" stroke-width="3" fill="none"/>${c}</svg></div></div>`;
 }else{
-  document.body.innerHTML=`<div class="capa dis ${P.lay==='h'?'h':''}" style="${clip}">
+  document.body.innerHTML=`<div class="capa dis ${P.lay==='h'?'h':P.lay==='c'?'c':''}" style="${clip}">
    <div class="marco" style="left:${H.x-8}px;top:${H.y-8}px;width:${H.w+16}px;height:${H.h+16}px"></div>
    <div class="pista" style="left:${H.x}px;top:${H.y+H.h+16}px;width:${H.w}px"></div>
    <div class="panel" style="left:${panel.l}px;top:${panel.t}px;width:${panel.r-panel.l}px;height:${panel.b-panel.t}px">
     <div class="top"><img src="img/mosca-navidad.png" alt=""><div class="lb">Tercer Tiempo<b>Especial de Navidad</b></div></div>
     <div class="tab">ANALIZANDO EL REEL</div>
-    <div class="num">Reel ${P.n}<span>/ ${P.total}</span></div>
-    <div class="tit">${tit}</div>
-    <div class="cred">Video original: <b>${esc(P.credito||'')}</b></div>
+    <div class="num">Reel ${P.n}</div>
+    ${tit?`<div class="tit">${tit}</div>`:''}
+    ${P.credito?`<div class="cred">Video original: <b>${esc(P.credito)}</b></div>`:''}
     <div class="chat">${chatSvg}<div><div class="a">¿Y vos? <em>¡Comentá en el chat!</em></div><div class="b">Reaccionamos en vivo con todo el equipo</div></div></div>
    </div></div>`;
 }

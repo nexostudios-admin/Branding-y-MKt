@@ -36,7 +36,7 @@ GUION = [
         ("21:20", "1'", "Entrada de la columna", "Diego y Juan", "", "Plano de dos", "[[B·Q]] corneta · [[Z·E]] columna deportiva", "", ""),
         ("21:21", "7'", "Partido despedida de Carlos Tevez", "", "Lo que dejó la despedida de Tevez.", "Fotos fijas {{solo con permiso}}", "[[Z·R]] despedida de Tevez", "Fecha, resultado e invitados del partido: {{a cargar por Diego y Juan}}. Sin imágenes de la transmisión oficial.", ""),
         ("21:28", "7'", "Final de la Copa Argentina: River vs Belgrano", "", "Resumen de la final del sábado 19.30 y la posible triple final con Boca.", "Placa con el resultado {{a cargar el sábado}}", "[[Z·T]] final de la Copa Argentina", "Resultado y figura: {{cargar el sábado al terminar}}. Qué sería la triple final con Boca: {{confirmar con Diego y Juan}}.", ""),
-        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel 1 [[B·A]] · Reel 2 [[B·S]] · Reel 3 [[B·D]] · Reel 4 [[B·F]] · Reel 5 [[B·G]] · Reel 6 [[B·H]] · Reel 7 [[B·J]] · Reel 8 [[B·K]] · Reel 9 [[B·L]] · Reel 10 [[B·Z]] · Reel 11 [[B·X]]", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel. Cada reel queda congelado al terminar hasta el siguiente.", ""),
+        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel 1 [[B·A]] · Reel 2 [[B·S]] · Reel 3 [[B·D]] · Reel 4 [[B·F]] · Reel 5 [[B·G]] · Reel 6 [[B·H]] · Reel 7 [[B·J]] · Reel 8 [[B·K]] · Reel 9 [[B·L]]", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel. Cada reel queda congelado al terminar hasta el siguiente.", ""),
     ]),
     ("Bloque 3 · Tema principal e intervalo · Todos", "21:45 a 22:15 · tema 25' e intervalo 5'", "tema", [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
@@ -77,7 +77,7 @@ AVISOS = [
 CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·Z", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·C", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
-    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("Esc", "Corta todo")]),
+    ("Botonera · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–L", "Reel 1 a Reel 9"), ("Esc", "Corta todo")]),
     ("Botonera · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
 ]
 
@@ -91,7 +91,7 @@ ROLES = [
 SEMANA = [
     ("Jue 17/12", "Guion técnico; zócalos del programa en la consola y escaleta en la botonera", "Producción integral"),
     ("Vie 18/12 · 21:00", "Mecánica del juego de Harry Potter y lo que necesita en pantalla", "Guido"),
-    ("Vie 18/12 · 21:00", "Probar los 11 reels en la botonera con audio a vMix", "Mago"),
+    ("Vie 18/12 · 21:00", "Probar los 9 reels en la botonera con audio a vMix", "Mago"),
     ("Sáb 19/12 · 22:00", "Resultado de la final River vs Belgrano y datos de la despedida de Tevez", "Diego y Juan"),
     ("Sáb 19/12", "Disfraz de Papá Noel, gorritos, deco del estudio y regalos del amigo invisible", "Juan y todos"),
     ("Dom 20/12 · 18:00", "Sidra, copas y pedido de comida para las 22:10", "Producción integral"),

@@ -17,7 +17,7 @@ const probe = (f, q) => execFileSync('ffprobe', ['-v', 'error', ...q, '-of', 'cs
     await pg.reload(); await pg.evaluate(() => document.fonts.ready);
     await pg.evaluate(() => Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => i.onload = i.onerror = r)))); };
   // capa de nieve: 120 cuadros (4 s) por diseño
-  for (const lay of ['v', 'h']) {
+  for (const lay of ['v', 'h', 'c']) {
     const dir = path.join(TMP, 'nieve-' + lay); fs.mkdirSync(dir, { recursive: true });
     if (fs.existsSync(path.join(dir, 'n119.png'))) continue;
     await abrir({ lay, capa: 'nieve' });
@@ -32,7 +32,7 @@ const probe = (f, q) => execFileSync('ffprobe', ['-v', 'error', ...q, '-of', 'cs
     const src = path.join(ORIG, r.src);
     const [w, h] = probe(src, ['-select_streams', 'v:0', '-show_entries', 'stream=width,height']).split(',').map(Number);
     const dur = +probe(src, ['-show_entries', 'format=duration']);
-    const lay = w > h ? 'h' : 'v';
+    const lay = w > h * 1.2 ? 'h' : h > w * 1.2 ? 'v' : 'c';
     await abrir({ lay, n: r.n, total: reels.length, titulo: r.titulo, credito: r.credito });
     const H = await pg.evaluate(() => window.HUECO);
     const dis = path.join(TMP, `dis-${r.n}.png`);

@@ -26,6 +26,7 @@ const DATA = {
     { id: 'reel6', tipo: 'video', titulo: 'Reel 6 · La abuela y el pan dulce', sub: '0:14 · @elkenny1tv', src: '../reels-navidad/Reel_06_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'H' },
     { id: 'reel7', tipo: 'video', titulo: 'Reel 7 · Papá Noel de La Matanza', sub: '0:59 · @nahuelsug', src: '../reels-navidad/Reel_07_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'J' },
     { id: 'reel8', tipo: 'video', titulo: 'Reel 8 · Mi tío buscando pelea en Navidad', sub: '0:55 · @nahuelsug', src: '../reels-navidad/Reel_08_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'K' },
+    { id: 'reel9', tipo: 'video', titulo: 'Reel 9', sub: '0:07', src: '../reels-navidad/Reel_09_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'L' },
   ],
   fx: [
     { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },
