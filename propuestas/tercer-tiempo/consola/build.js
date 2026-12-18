@@ -23,7 +23,7 @@ const DATA = {
   grupos: [
     { titulo: 'Programa 20/12 · Especial de Navidad (en orden)', items: [
       { id: 'n-sketch', tab: 'SKETCH DE APERTURA', izq: 'carta', a: 'La cartita a <em>Papá Noel</em>',
-        b: 'Papá Noel: <span>Juan Carnez</span> · El Grinch: <span>Eze Papagol</span> · Juancito: <span>Diego Ojeda</span>', card: { k: 'Apertura · 21:00', n: 'Sketch: la cartita a Papá Noel', s: 'Juan, Papagol y Diego' } },
+        b: 'Papá Noel: <span>Juan Carnez</span> · Jorgito: <span>Diego Ojeda</span>', card: { k: 'Apertura · 21:00', n: 'Sketch: la cartita a Papá Noel', s: 'Juan (Papá Noel) y Diego (Jorgito)' } },
       { id: 'n-bienvenida', tab: '¡BIENVENIDOS!', izq: 'navi', a: 'Tercer Tiempo · <em>Especial de Navidad</em>',
         b: 'Domingo 20/12 · En vivo por YouTube, Kick y Twitch', card: { k: 'Apertura · 21:05', n: 'Bienvenida: Especial de Navidad', s: 'Presentación del programa · Fede' } },
       { id: 'n-columna', tab: 'COLUMNA DEPORTIVA', izq: 'pelota', a: 'Columna <em>deportiva</em>',
