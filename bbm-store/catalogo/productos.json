@@ -3995,7 +3995,7 @@
  },
  {
   "slug": "edredon-corderito-queen-love-home",
-  "nombre": "Edredón triple corderito Queen",
+  "nombre": "Edredón triple corderito Queen violeta acanalado",
   "marca": "Love & Home",
   "categoria": "blanqueria-acolchados",
   "corta": "Edredón de corderito con textura acanalada, medida Queen.",
@@ -4104,7 +4104,7 @@
  },
  {
   "slug": "edredon-corderito-queen-marroco",
-  "nombre": "Edredón triple corderito Queen",
+  "nombre": "Edredón triple corderito Queen verde con reverso de corderito",
   "marca": "Marroco",
   "categoria": "blanqueria-acolchados",
   "corta": "Edredón de piel con textura acanalada y reverso de corderito, medida Queen 2,30 x 2,60 m.",
@@ -9920,6 +9920,54 @@
   "fotos": [
    {
     "url": "/catalogo/bicicleta-olmo-raven-r20-29/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-cosmo-16-bold",
+  "nombre": "Bicicleta infantil Olmo Cosmo 16 Bold",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Bicicleta infantil rodado 16 de acero con estabilizadores (rueditas), placa frontal y frenos V-Brake.",
+  "descripcion": "Bicicleta infantil rodado 16 de acero con estabilizadores (rueditas), placa frontal y frenos V-Brake.\n\nFicha técnica:\n• Código: 1BO1720\n• Rodado: 16\"\n• Cuadro: Acero\n• Horquilla: Rígida\n• Frenos: V-Brake resina\n• Accesorios: Placa frontal y estabilizadores\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Color",
+    "values": [
+     "Negro y verde",
+     "Rojo y negro"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-cosmo-16-bold/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-cosmo-20-xcr",
+  "nombre": "Bicicleta infantil Olmo Cosmo 20 XCR",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Bicicleta infantil rodado 20 estilo BMX, de acero, con placa frontal, cubrecadena y frenos V-Brake.",
+  "descripcion": "Bicicleta infantil rodado 20 estilo BMX, de acero, con placa frontal, cubrecadena y frenos V-Brake.\n\nFicha técnica:\n• Código: 1BO1721\n• Rodado: 20\"\n• Cuadro: Acero\n• Horquilla: Rígida\n• Frenos: V-Brake resina\n• Accesorios: Cubrecadena y placa frontal\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Color",
+    "values": [
+     "Negro y naranja",
+     "Rojo y negro"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-cosmo-20-xcr/01.webp",
     "ancho": 1000,
     "alto": 1250
    }
