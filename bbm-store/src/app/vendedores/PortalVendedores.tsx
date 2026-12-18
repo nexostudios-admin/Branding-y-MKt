@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { salirVendedor } from './ingresar/accion';
 import { useMemo, useState } from 'react';
 
 type Producto = { slug: string; nombre: string; categoria: string; sub: string; foto: string; texto: string };
@@ -222,7 +223,8 @@ export function PortalVendedores({ productos, campanas, plan }: { productos: Pro
       </main>
 
       <footer className="pb-10 text-center text-xs text-suave">
-        BBM STORE · <Link href="/" className="underline">Ir a la tienda</Link>
+        BBM STORE · <Link href="/" className="underline">Ir a la tienda</Link> ·{' '}
+        <form action={salirVendedor} className="inline"><button className="underline">Cerrar sesión</button></form>
       </footer>
       <Aviso texto={aviso} />
     </div>
