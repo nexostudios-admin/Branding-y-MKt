@@ -1,6 +1,6 @@
 import 'server-only';
 import { urlBaseDeDatos } from './url';
-import { drizzle } from 'drizzle-orm/postgres-js';
+import { drizzle, type PostgresJsDatabase } from 'drizzle-orm/postgres-js';
 import postgres from 'postgres';
 import * as schema from './schema';
 
@@ -13,8 +13,25 @@ function crearConexion() {
   return postgres(url, { max: Number(process.env.DATABASE_POOL_MAX) || 5, prepare: false, idle_timeout: 20 });
 }
 
-const sql = globalForDb.sql ?? crearConexion();
-if (process.env.NODE_ENV !== 'production') globalForDb.sql = sql;
+type BaseDeDatos = PostgresJsDatabase<typeof schema>;
+let instancia: BaseDeDatos | undefined;
 
-export const db = drizzle(sql, { schema });
+/* La conexión se abre recién en la primera consulta: así `next build` compila aunque todavía
+   no haya base configurada (por ejemplo, el primer deploy en Vercel). */
+function obtener(): BaseDeDatos {
+  if (!instancia) {
+    const sql = globalForDb.sql ?? crearConexion();
+    if (process.env.NODE_ENV !== 'production') globalForDb.sql = sql;
+    instancia = drizzle(sql, { schema });
+  }
+  return instancia;
+}
+
+export const db = new Proxy({} as BaseDeDatos, {
+  get(_, prop) {
+    const real = obtener();
+    const valor = Reflect.get(real, prop, real);
+    return typeof valor === 'function' ? valor.bind(real) : valor;
+  },
+});
 export { schema };

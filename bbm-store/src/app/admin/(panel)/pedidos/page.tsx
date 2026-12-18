@@ -3,7 +3,7 @@ import { and, desc, eq, ilike, or, sql, type SQL } from 'drizzle-orm';
 import { db, schema } from '@/db';
 import { Encabezado, EstadoPedido, Paginacion, Tarjeta, Vacio, td, th } from '@/components/admin/ui';
 import { ESTADOS } from '@/lib/servidor/pedidos';
-import { fecha, pesos, pesosOCotizar } from '@/lib/formato';
+import { fecha, pesosOCotizar } from '@/lib/formato';
 import type { OrderStatus } from '@/db/schema';
 
 export const metadata = { title: 'Pedidos' };
