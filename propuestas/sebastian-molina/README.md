@@ -23,3 +23,7 @@ Estrategia de comunicación para llevar VIVO ARJONA y Arjona a la carta a CDMX, 
 
 - `web/`: prototipo de la web de Sebastián (Presente · Experiencia Arjona, Futuro · canciones propias, México 2027, agenda, contratación). Se abre con `web/index.html`; no está publicada.
 - `redes/`: documento vertical A4 «Vuelo SM 2027» (estética de vuelo: tarjeta de embarque, tablero de salidas, ruta) con la estrategia de redes, la web, la campaña «Próximo destino: México», el calendario y los 34 guiones disparadores como tarjetas de embarque. Página: https://claude.ai/artifact/Y2uWF6gpwM8UbPEPEVYRa3 · PDF: `redes/Sebastian_Molina_Vuelo_SM2027.pdf` · versión interactiva de los guiones (filtros y copiar): `redes/interactivo.html` · resumen de 5 hojas: `redes/resumen.html` y `redes/Sebastian_Molina_Vuelo_SM2027_resumen.pdf` · generadores: `redes/fuente/build.py` y `redes/fuente/resumen.py`
+
+## Integración con la estrategia de Gerardo Muñoz (Jerry)
+
+Versión 2 de «Vuelo SM 2027» (completo de 35 hojas y resumen de 5). Suma la campaña #UnaVozMilHistorias (4 semanas de misterio y 3 de invitación) como un carril paralelo a la cuenta de Seba, con revelación conjunta el 18 de enero, y el plan de management de Jerry (carpetas de medios y ventas, showcase, tour de medios, training). Los guiones que nombran a Arjona o a los shows pasan a después de la revelación.

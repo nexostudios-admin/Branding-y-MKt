@@ -68,7 +68,7 @@ ul,ol{margin:0;padding-left:20px}li{margin-bottom:6px}
 .board{background:#111;border-radius:10px;padding:18px;border:1px solid #2a2a2a}
 .board table{width:100%;border-collapse:separate;border-spacing:0 6px}
 .board th{font-size:12.5px;color:#8E8D89;text-align:left;font-weight:500;padding:0 10px}
-.board td{background:#1a1a1a;padding:12px 10px;color:var(--bl);font-size:15px;vertical-align:middle}
+.board td{background:#1a1a1a;padding:10px 10px;color:var(--bl);font-size:15px;vertical-align:middle}
 .board td:first-child{border-radius:6px 0 0 6px}.board td:last-child{border-radius:0 6px 6px 0}
 .flap{display:inline-flex;gap:3px}
 .flap span{display:inline-block;width:20px;height:30px;background:#262626;border-radius:3px;color:var(--ch);font:400 21px/30px 'Bebas Neue',sans-serif;text-align:center;position:relative}
@@ -121,6 +121,12 @@ def hd(gate, name, dark=False):
     return f'<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Puerta {gate:02d} · {name}</span></div>'
 
 
+
+def silhouette(w, label, sub):
+    return (f'<div style="width:{w}px;flex:none;text-align:center"><p style="font-size:11px;font-weight:700;color:#F1EFEA;margin-bottom:2px">{label}</p><p style="font-size:9.5px;color:#e0646d;margin-bottom:5px">{sub}</p>'
+            f'<div style="height:{int(w*1.25)}px;background:radial-gradient(circle at 50% 38%,#e0283a 0,#8E1F2B 55%,#2a0508 100%);position:relative;overflow:hidden">'
+            '<svg viewBox="0 0 100 125" width="100%" height="100%" style="position:absolute;inset:0" aria-hidden="true"><path fill="#050505" d="M50 22c-11 0-18 8-18 19 0 7 3 13 8 16l-2 9c-14 3-25 10-29 22L4 125h92l-5-37c-4-12-15-19-29-22l-2-9c5-3 8-9 8-16 0-11-7-19-18-19z"/></svg></div></div>')
+
 pages = []  # (cls, body, footer_name)
 
 # 1 PORTADA ------------------------------------------------------------
@@ -154,14 +160,15 @@ pages.append(('dk', f'''
 <div class="s"><div class="fld"><small>Clase</small><b>Presente y Futuro</b></div><div class="fld"><small>Puerta</small><span class="code" style="font-size:44px">01</span></div><div class="fld"><small>Asiento</small><b>Primera fila</b></div><div class="bars" style="margin-top:auto"></div></div>
 </div>
 <div style="position:absolute;left:60px;right:60px;bottom:54px;display:flex;justify-content:space-between;align-items:flex-end;font-size:14px;color:#B8B8B7">
-<div>Propuesta de Fabricio Ortega · Dirección creativa<br>18 de diciembre de 2026</div><span class="tagx">NEXO PRODUCE</span></div>
+<div>Propuesta de Fabricio Ortega · Dirección creativa<br>Integra la estrategia de management de Gerardo Muñoz (Jerry)<br>18 de diciembre de 2026 · versión 2</div><span class="tagx">NEXO PRODUCE</span></div>
 ''', None))
 
 # 2 TABLERO DE SALIDAS (índice) -----------------------------------------
 idx = [(1, 'Briefing del capitán', 3, 'A tiempo'), (2, 'Dos rutas: Presente y Futuro', 4, 'A tiempo'), (3, 'Carga a bordo: la mezcla', 5, 'A tiempo'),
-       (4, 'Estado de la aeronave: sus redes hoy', 6, 'Revisión'), (5, 'La web', 7, 'Prototipo'), (6, 'Ruta de vuelo: campaña México', 9, 'Embarcando'),
-       (7, 'Tablero de salidas: calendario', 10, 'Embarcando'), (8, 'Tarjetas de embarque: 34 guiones', 11, 'Fase 1 ya'),
-       (9, 'Lista de verificación', None, 'A tiempo'), (10, 'Pendientes antes del despegue', None, 'Confirmar')]
+       (4, 'Estado de la aeronave: sus redes hoy', 6, 'Revisión'), (5, 'La web', 7, 'Prototipo'), (6, 'Dos carriles, un vuelo', None, 'Nuevo'),
+       (7, 'Campaña #UnaVozMilHistorias', None, 'Nuevo'), (8, 'Ruta de vuelo: campaña México', None, 'Embarcando'),
+       (9, 'Tablero de salidas: calendario conjunto', None, 'Embarcando'), (10, 'En tierra: management y prensa', None, 'Nuevo'),
+       (11, 'Tarjetas de embarque: 34 guiones', None, 'Fase 1 ya'), (12, 'Lista de verificación', None, 'A tiempo'), (13, 'Pendientes antes del despegue', None, 'Confirmar')]
 pages.append(('dk', None, 'idx'))  # se completa al final con números reales
 
 # 3 BRIEFING -------------------------------------------------------------
@@ -169,16 +176,19 @@ pages.append(('', f'''{hd(1,'Briefing del capitán')}
 <p class="lab">Briefing del capitán</p>
 <h1>Una cuenta, dos historias, un destino</h1>
 <p class="lead" style="max-width:640px">El presente, la Experiencia Arjona, llena salas. El futuro, sus canciones propias, construye al artista. México es el primer lugar donde las dos viajan juntas.</p>
-<div class="g2" style="margin-top:34px">
+<div class="g2" style="margin-top:24px">
 <div class="box"><p class="lab">Presente</p><h2>Experiencia Arjona</h2><p>Seba sigue cantando a Arjona, mejor que nunca y con su nombre adelante: VIVO ARJONA, Arjona Íntimo y Arjona a la carta. Siempre firmado como «un espectáculo de Sebastián Molina».</p></div>
 <div class="box" style="background:#0A0A0A;color:#F1EFEA;border-color:#0A0A0A"><p class="lab" style="color:#C8A97E">Futuro</p><h2>Canciones propias</h2><p style="color:#D8D6CF">Primero se insinúan con fragmentos, después se cuentan sus historias, se estrena una en vivo en México y se lanza el primer single.</p></div>
 </div>
 <div class="box" style="margin-top:26px;border-left:5px solid #C8A97E">
 <p class="lab">Qué tiene que hacer Seba ahora</p>
-<ol style="font-size:16px"><li>Grabar antes del 10 de enero los <b>10 guiones de la Fase 1</b> (puerta 08).</li><li>Aprobar la bio, la foto de perfil y los destacados nuevos (puerta 04).</li><li>Contarnos su historia real para los guiones marcados «antes de grabar».</li></ol>
+<ol style="font-size:16px"><li>Grabar antes del 10 de enero los <b>10 guiones de la Fase 1</b> (puerta 11).</li><li>Aprobar la bio, la foto de perfil y los destacados nuevos (puerta 04).</li><li>Contarnos su historia real para los guiones marcados «antes de grabar».</li></ol>
 </div>
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px">
-{''.join(f'<div class="box" style="padding:16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{d}</span><p class="mut" style="font-size:13.5px;margin-top:4px">{t}</p></div>' for d,t in [('28 dic','Embarque: empiezan las pistas'),('18 ene','Revelación: tarjeta de embarque'),('Febrero','Escalas: Arjona a la carta'),('Marzo','Vuelo: VIVO ARJONA')])}
+<div class="box" style="margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:16px 20px">
+<div><p class="lab">Tripulación · dirección creativa</p><p style="font-size:14.5px">Fabricio Ortega: identidad, redes, web y guiones.</p></div>
+<div><p class="lab">Tripulación · management en México</p><p style="font-size:14.5px">Gerardo Muñoz (Jerry): estrategia, campaña #UnaVozMilHistorias, medios y empresarios.</p></div></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px">
+{''.join(f'<div class="box" style="padding:16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{d}</span><p class="mut" style="font-size:13.5px;margin-top:4px">{t}</p></div>' for d,t in [('28 dic','Embarque: empiezan las pistas'),('18 ene','Revelación: la voz tiene rostro'),('Febrero','Escalas: Arjona a la carta'),('Marzo','Vuelo: VIVO ARJONA')])}
 </div>
 ''', 'Briefing'))
 
@@ -295,12 +305,61 @@ pages.append(('', f'''{hd(5,'La web')}
 </div>
 ''', 'La web'))
 
+
+# 6 DOS CARRILES (integración con la estrategia de Jerry) ------------------------
+pages.append(('', f"""{hd(6,'Dos carriles')}
+<p class="lab">Dos carriles, un vuelo · integración con la estrategia de Gerardo Muñoz (Jerry)</p>
+<h1>El misterio busca público nuevo; Seba cuida al que ya tiene</h1>
+<p class="lead" style="max-width:650px">Jerry propone esconder la identidad tres semanas y revelarla en la cuarta. Seba ya tiene 160 mil seguidores que lo conocen: por eso el misterio y su cuenta corren en paralelo y se unen el 18 de enero.</p>
+<div class="g3" style="margin-top:26px;gap:16px">
+<div class="box" style="background:#0A0A0A;border-color:#0A0A0A;color:#F1EFEA"><p class="lab" style="color:#e0646d">Carril 1 · el misterio</p><h2 style="font-size:19px;overflow-wrap:anywhere">#UnaVoz<wbr>MilHistorias</h2><p style="font-size:14px;color:#D8D6CF">Idea de Jerry. Una silueta sin nombre, cuatro semanas de acertijos y tres de invitación. Corre en una cuenta de campaña nueva y con pauta en México, para gente que todavía no conoce a Seba.</p></div>
+<div class="box"><p class="lab">Carril 2 · el pasajero</p><h2>La cuenta de Seba</h2><p style="font-size:14px">Seba insinúa el viaje a México sin nombrar los shows ni sumarse al misterio. Sus seguidores siguen la historia del viaje; el público nuevo sigue el acertijo.</p></div>
+<div class="box"><p class="lab">En tierra · management</p><h2>Medios y empresarios</h2><p style="font-size:14px">También de Jerry: carpetas de prensa y de ventas, showcase, tour de medios y reuniones con empresarios. Lo digital acompaña; el negocio se cierra en persona.</p></div>
+</div>
+<div style="margin-top:24px;background:#0A0A0A;border-radius:14px;padding:22px 26px;color:#F1EFEA">
+<p class="lab" style="color:#C8A97E">18 de enero · los carriles se unen</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px;font-size:14px;color:#D8D6CF">
+<div><b style="color:#F1EFEA">1. La voz</b><br>15 segundos a oscuras: la voz de la silueta canta.</div>
+<div><b style="color:#F1EFEA">2. El rostro</b><br>Se prende la luz: es Seba. La cuenta del misterio lo presenta.</div>
+<div><b style="color:#F1EFEA">3. El vuelo</b><br>En su cuenta, la tarjeta de embarque: los dos shows y México.</div>
+</div></div>
+<div class="g2" style="margin-top:20px;gap:20px">
+<div><p class="lab">Lo que toma nuestra propuesta de Jerry</p><ul style="font-size:14px"><li>La revelación con voz a oscuras y el #UnaVozMilHistorias desde el 18 de enero.</li><li>El cover para viralizar con su cápsula (PR04), seguido por la canción inédita (FU01).</li><li>Las semanas 5 a 7 hablan a empresarios: contrataciones abiertas.</li></ul></div>
+<div><p class="lab">Lo que suma nuestra propuesta</p><ul style="font-size:14px"><li>La historia del viaje en la cuenta de Seba: el vuelo, la tarjeta, las ciudades.</li><li>«¿A qué ciudad voy?» para medir dónde lo esperan antes de cerrar salas.</li><li>34 guiones, la web y la identidad visual.</li></ul></div>
+</div>
+""", 'Dos carriles'))
+
+# 7 #UNAVOZMILHISTORIAS -----------------------------------------------------------
+UV = [('1','La pregunta','28 dic','No todas las historias empiezan cuando alguien habla. Algunas comienzan cuando una voz las despierta.','Silueta de perfil, cuerpo entero.'),
+      ('2','Las contradicciones','4 ene','A veces, lo que parece una contradicción es justamente lo que más se parece a nosotros.','Mano en la barbilla, más cerca.'),
+      ('3','Las señales','11 ene','Hay quienes pasan por la vida. Y hay quienes encuentran una historia en cada detalle.','Plano medio, mano cerca del rostro.'),
+      ('4','La revelación','18 ene','El misterio termina. La música comienza.','15 s de voz a oscuras; rostro, nombre y logos.'),
+      ('5','La invitación','25 ene','La voz ya tiene rostro. El escenario está listo. Empresarios y medios: conozcan el show.','De smoking, pasillo rojo.'),
+      ('6','Contrataciones abiertas','1 feb','El misterio terminó. Ahora el show es tuyo.','Sonriendo, ajustándose el saco.'),
+      ('7','Conoce el show','8 feb','Una voz, mil historias, un escenario.','Sillón dorado, reloj y teléfono antiguo.')]
+pages.append(('dk', f"""{hd(7,'#UnaVozMilHistorias')}
+<p class="lab" style="color:#e0646d">Campaña de Gerardo Muñoz (Jerry) · resumen</p>
+<h1>Siete semanas: cuatro de misterio, tres de invitación</h1>
+<div style="display:flex;gap:14px;margin:4px 0 14px"><div style="width:110px;flex:none;text-align:center"><p style="font-size:11px;font-weight:700;color:#F1EFEA;margin-bottom:2px">SEMANA 1 · LA PREGUNTA</p><p style="font-size:9.5px;color:#e0646d;margin-bottom:5px">1 DE 4 · FALTAN 3</p>
+<div style="height:136px;background:radial-gradient(circle at 50% 38%,#e0283a 0,#8E1F2B 55%,#2a0508 100%);position:relative;overflow:hidden">
+<svg viewBox="0 0 100 125" width="100%" height="100%" style="position:absolute;inset:0" aria-hidden="true"><path fill="#050505" d="M50 22c-11 0-18 8-18 19 0 7 3 13 8 16l-2 9c-14 3-25 10-29 22L4 125h92l-5-37c-4-12-15-19-29-22l-2-9c5-3 8-9 8-16 0-11-7-19-18-19z"/></svg></div></div><div style="width:110px;flex:none;text-align:center"><p style="font-size:11px;font-weight:700;color:#F1EFEA;margin-bottom:2px">SEMANA 2 · CONTRADICCIONES</p><p style="font-size:9.5px;color:#e0646d;margin-bottom:5px">2 DE 4 · FALTAN 2</p>
+<div style="height:136px;background:radial-gradient(circle at 50% 38%,#e0283a 0,#8E1F2B 55%,#2a0508 100%);position:relative;overflow:hidden">
+<svg viewBox="0 0 100 125" width="100%" height="100%" style="position:absolute;inset:0" aria-hidden="true"><path fill="#050505" d="M50 22c-11 0-18 8-18 19 0 7 3 13 8 16l-2 9c-14 3-25 10-29 22L4 125h92l-5-37c-4-12-15-19-29-22l-2-9c5-3 8-9 8-16 0-11-7-19-18-19z"/></svg></div></div><div style="width:110px;flex:none;text-align:center"><p style="font-size:11px;font-weight:700;color:#F1EFEA;margin-bottom:2px">SEMANA 3 · LAS SEÑALES</p><p style="font-size:9.5px;color:#e0646d;margin-bottom:5px">3 DE 4 · FALTA 1</p>
+<div style="height:136px;background:radial-gradient(circle at 50% 38%,#e0283a 0,#8E1F2B 55%,#2a0508 100%);position:relative;overflow:hidden">
+<svg viewBox="0 0 100 125" width="100%" height="100%" style="position:absolute;inset:0" aria-hidden="true"><path fill="#050505" d="M50 22c-11 0-18 8-18 19 0 7 3 13 8 16l-2 9c-14 3-25 10-29 22L4 125h92l-5-37c-4-12-15-19-29-22l-2-9c5-3 8-9 8-16 0-11-7-19-18-19z"/></svg></div></div>
+<div style="flex:1;font-size:13.5px;color:#D8D6CF;border-left:1px solid #333;padding-left:16px"><p class="lab" style="color:#e0646d">Reglas de Jerry</p>Semanas 1 a 3 sin el nombre del homenajeado, del show ni títulos de canciones. La silueta se acerca cada semana. Cada pieza cierra con «¿Quién crees que es?». Seba es intérprete, nunca imitador.<p style="font-size:11.5px;color:#8E8D89;margin-top:8px">Bocetos de referencia del estilo de las piezas, no las piezas finales.</p></div></div>
+<div class="board" style="padding:12px 14px"><table style="border-spacing:0 4px"><thead><tr><th>Semana</th><th>Texto para publicar</th><th>Imagen</th></tr></thead><tbody>
+{''.join(f'<tr><td style="width:150px;padding:6px 10px"><span class="bb" style="font-size:22px;color:#e0646d">{n}</span>&nbsp; <b style="font-size:13.5px">{t}</b><br><span style="font-size:12px;color:#8E8D89">{d}</span></td><td style="font-size:13px;padding:6px 10px;font-family:Playfair Display,serif;font-style:italic">«{x}»</td><td style="font-size:12px;color:#B8B8B7;width:150px;padding:6px 10px">{v}</td></tr>' for n,t,d,x,v in UV)}
+</tbody></table></div>
+<p style="font-size:13px;color:#B8B8B7;margin-top:10px">La revelación presenta los dos shows: Arjona a la Carta (restaurantes y bares) y VIVO ARJONA (teatros). Las semanas 5 a 7 llevan el logo del show, #UnaVozMilHistorias y el contacto para contratar.</p>
+""", '#UnaVozMilHistorias'))
+
 # 9 RUTA DE VUELO ---------------------------------------------------------
-wps = [('BUE', 'Insinuar', '28 dic a 10 ene', 'Pistas sin decir el destino: la valija, la hora de allá, la canción que le piden desde México.', 'MX01 · MX02 · MX03 · PR07 · FU01'),
-       ('?', 'Preguntar', '11 a 17 ene', '«¿A qué ciudad voy?» en comentarios e historias. La gente elige y comparte.', 'MX04 · MX05 · MX06 · PR01'),
-       ('✓', 'Revelar', '18 a 24 ene', 'Tarjeta de embarque con ciudades y meses, anuncio oficial y venta abierta. Se prende la pauta.', 'MX07 · MX08 · PR02 · PR04'),
-       ('$', 'Vender', 'desde 25 ene', 'Cuenta regresiva, dedicatorias y pedidos del público.', 'MX09 · MX11 · MX12 · PR06 · PR09'),
-       ('MID GDL', 'Escalas', 'febrero', 'Arjona a la carta en Mérida y Guadalajara: contenido de cada noche para vender el vuelo grande.', 'PR08 · PR10 · RE01'),
+wps = [('BUE', 'Insinuar', '28 dic a 10 ene', 'Pistas sin decir el destino ni el show: la valija, la hora de allá, el cuaderno. Mientras, corre el misterio.', 'MX01 · MX03 · FU02 · MX02 · MX10 · FU03'),
+       ('?', 'Preguntar', '11 a 17 ene', '«¿A qué ciudad voy?» en comentarios e historias. La gente elige y comparte.', 'MX04 · MX05 · MX06'),
+       ('✓', 'Revelar', '18 a 24 ene', 'La voz del misterio tiene rostro: tarjeta de embarque, los dos shows y el anuncio oficial. Se prende la pauta.', 'MX07 · MX08 · PR07 · PR01'),
+       ('$', 'Vender', 'desde 25 ene', 'Invitación a empresarios, contrataciones abiertas, el cover y la primera canción inédita.', 'PR03 · PR04 · FU01 · MX12 · PR09'),
+       ('MID GDL', 'Escalas', 'febrero', 'Arjona a la carta en Mérida y Guadalajara: contenido de cada noche para vender el vuelo grande.', 'PR06 · PR08 · PR10 · RE01'),
        ('MEX', 'El vuelo', 'marzo', 'VIVO ARJONA, cierre en la Ciudad de México y estreno en vivo de la primera canción propia (a confirmar).', 'FU06 · FU07 · FU08')]
 rows = ''
 for i, (code, n, d, t, gs) in enumerate(wps):
@@ -312,32 +371,62 @@ for i, (code, n, d, t, gs) in enumerate(wps):
              f'<span style="position:absolute;left:5px;top:4px;width:20px;height:20px;border-radius:50%;border:2px solid #C8A97E;background:{"#C8A97E" if big else "#0A0A0A"}"></span></div>'
              f'<div class="box" style="padding:11px 18px"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><b style="font-size:18px;color:#F1EFEA">{n}</b><span class="st">{d}</span></div>'
              f'<p style="font-size:14.5px;color:#D8D6CF;margin-top:4px">{t}</p><p style="font-size:13px;color:#C8A97E;margin-top:6px">Guiones: {gs}</p></div></div>')
-pages.append(('dk', f'''{hd(6,'Ruta de vuelo')}
+pages.append(('dk', f'''{hd(8,'Ruta de vuelo')}
 <p class="lab">Ruta de vuelo · campaña en redes</p>
 <h1>Próximo destino: México</h1>
-<p class="lead mut" style="max-width:620px;margin-bottom:20px">Seba no anuncia de golpe: deja pistas, pregunta a qué ciudad ir y recién entonces revela el vuelo. Revelar exige salas confirmadas con Gerardo Sherry.</p>
+<p class="lead mut" style="max-width:620px;margin-bottom:20px">Es el carril de la cuenta de Seba. No anuncia de golpe: deja pistas, pregunta a qué ciudad ir y el 18 de enero se une con el misterio. Revelar exige salas confirmadas con Jerry.</p>
 {rows}
 ''', 'Ruta de vuelo'))
 
 # 10 TABLERO: calendario ------------------------------------------------
-cal = [('28 dic', 'Insinuar', 'MX01 lun · PR07 mié · MX03 sáb · FU01 dom', 'RE01 diario'), ('04 ene', 'Insinuar', 'MX02 lun · PR03 mié · FU02 vie · PR05 dom', 'RE01 · primera encuesta'),
-       ('11 ene', 'Preguntar', 'MX04 lun · PR01 mié · MX06 vie · FU03 dom', 'MX05 encuestas'), ('18 ene', 'Revelar', 'MX07 lun · MX08 mar · PR02 jue · PR04 sáb', 'Vivo de 30 min el martes'),
-       ('25 ene', 'Vender', 'MX12 · PR09 · FU04 · PR06', 'RE02 · MX11'), ('01 feb', 'Vender', 'MX09 · PR10 · FU05 · RE03', 'RE01 · RE02'),
-       ('08 feb', 'Escalas', 'Pieza local y resumen de cada ciudad · PR08 · RE04', 'RE01 · MX11'), ('MAR', 'El vuelo', 'FU07 estreno en vivo · FU06 · FU08', 'Cobertura de cada VIVO ARJONA')]
+cal = [('28 DIC', '1 · La pregunta', 'Silueta de perfil', 'MX01 · MX03 · FU02', 'Sesión de fotos con el look'),
+       ('04 ENE', '2 · Contradicciones', 'Silueta, mano en la barbilla', 'MX02 · MX10 · FU03', 'Reels de carpeta 1 · press kit'),
+       ('11 ENE', '3 · Las señales', 'Silueta en plano medio', 'MX04 · MX06 · MX05 encuestas', 'Carpeta 2 · invitaciones al showcase'),
+       ('18 ENE', '4 · La revelación', '15 s de voz a oscuras y el rostro', 'MX07 · MX08 · PR07 · PR01', 'Boletín de prensa · tour de medios'),
+       ('25 ENE', '5 · La invitación', 'Smoking, pasillo rojo', 'PR03 · PR02 · PR04 cover · MX12', 'Showcase ante medios y VIP'),
+       ('01 FEB', '6 · Contrataciones', 'Sonrisa, ajusta el saco', 'FU01 inédita · PR05 · PR09 · MX09', 'Reuniones con empresarios'),
+       ('08 FEB', '7 · Conoce el show', 'Sillón dorado, reloj y teléfono', 'PR06 · PR10 · FU04 · RE03', 'Escalas: Mérida y Guadalajara'),
+       ('MAR', 'El vuelo', '—', 'FU07 estreno · FU06 · FU08', 'VIVO ARJONA en CDMX')]
 flap = lambda s: '<span class="flap">' + ''.join(f'<span>{c}</span>' for c in s.replace(' ', '\u00a0')) + '</span>'
-pages.append(('dk', f'''{hd(7,'Tablero de salidas')}
+pages.append(('dk', f'''{hd(9,'Tablero de salidas')}
 <p class="lab">Tablero de salidas · calendario</p>
-<h1>Ocho semanas, cuatro reels por semana</h1>
-<div class="board" style="margin-top:10px"><table>
-<thead><tr><th>Semana</th><th>Movimiento</th><th>Reels y TikTok</th><th>Historias y vivos</th></tr></thead>
-<tbody>{''.join(f'<tr><td style="width:150px">{flap(w)}</td><td class="st" style="width:96px">{m}</td><td style="font-size:14px">{r}</td><td style="font-size:13.5px;color:#B8B8B7;width:150px">{h}</td></tr>' for w,m,r,h in cal)}</tbody>
+<h1>Siete semanas, tres carriles, un mismo reloj</h1>
+<div class="board" style="margin-top:10px;padding:14px"><table style="border-spacing:0 5px">
+<thead><tr><th>Semana</th><th>#UnaVozMilHistorias</th><th>Cuenta de Seba</th><th>En tierra</th></tr></thead>
+<tbody>{''.join(f'<tr><td style="width:138px;padding:9px 8px">{flap(w)}</td><td style="padding:9px 8px;width:170px"><span class="st" style="color:#e0646d">{m}</span><br><span style="font-size:12.5px;color:#B8B8B7">{v}</span></td><td style="font-size:13.5px;padding:9px 8px">{r}</td><td style="font-size:12.5px;color:#B8B8B7;width:150px;padding:9px 8px">{h}</td></tr>' for w,m,v,r,h in cal)}</tbody>
 </table></div>
-<p style="font-size:14px;color:#B8B8B7;margin-top:18px">Ritmo base: 4 reels por semana (los mismos en TikTok y Facebook), historias todos los días y un vivo cada dos semanas. La pauta de cada ciudad se prende con «Revelar».</p>
+<p style="font-size:13.5px;color:#B8B8B7;margin-top:14px">Cuenta de Seba: 3 reels por semana hasta la revelación y 4 desde el 18 de enero, los mismos en TikTok y Facebook; historias todos los días (RE01) y la votación «Tú eliges» (RE02) desde la revelación. El misterio corre en su propia cuenta y con pauta en México.</p>
 ''', 'Calendario'))
+
+
+# 10 EN TIERRA: management y prensa (estrategia de Jerry) -------------------------
+pages.append(('', f"""{hd(10,'En tierra')}
+<p class="lab">En tierra · management y prensa · estrategia de Gerardo Muñoz (Jerry)</p>
+<h1>Posicionar, proyectar, desarrollar</h1>
+<p class="lead" style="max-width:640px">Lo que el equipo prepara fuera de las redes para que el vuelo tenga dónde aterrizar: credibilidad ante medios, marcas y empresarios.</p>
+<div class="g3" style="margin:22px 0 18px;gap:12px">
+{''.join(f'<div class="box" style="padding:14px 16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{n}</span><p style="font-size:13.5px" class="mut">{d}</p></div>' for n,d in [('1 · Posicionar','Estructura, estrategia y concepto para los medios: #vivoarjona y #arjonaalacarta.'),('2 · Proyectar','Showcase, tour de medios y boletines: «cacarear el huevo» en cada paso.'),('3 · Desarrollar','Training dos veces por semana para que Seba sepa venderse y vender el proyecto.')])}
+</div>
+<div class="g2" style="gap:18px">
+<div class="box"><p class="lab">Carpeta 1 · artista y medios</p><ul class="chk si" style="font-size:14px">
+<li>Reel personal, muy emotivo, con su voz y una voz en off poderosa.</li>
+<li>Reel en acción: momentos puntuales, edición divertida, una canción suya de fondo.</li>
+<li>Press kit en dos versiones, simple y profesional, con su recorrido y enlaces.</li>
+<li>Sesión de fotos con el look definido.</li>
+<li>Composite para marcas y diseñadores: fotos, datos y tallas.</li></ul></div>
+<div class="box"><p class="lab">Carpeta 2 · ventas</p><ul class="chk si" style="font-size:14px">
+<li>Ficha técnica y requerimientos de VIVO ARJONA y de Arjona a la carta.</li>
+<li>Showcase formal ante medios e invitados VIP que generen negocio (semana 5).</li>
+<li>Tour de medios para hablar del show directo a los empresarios.</li>
+<li>Diez minutos antes de cada show: pantalla con un código QR a sus redes.</li></ul>
+<p class="lab" style="margin-top:12px">Siempre</p><p style="font-size:13.5px">El look y el vestuario dan credibilidad a las historias, en redes, videos y fotos. Cuanto más orgánico y humano, más impacto. Respetar la cronología y el orden de los pasos.</p></div>
+</div>
+<p class="mut" style="font-size:13px;margin-top:14px">Los reels de la carpeta 1 y la sesión de fotos alimentan también las semanas 4 a 7 de #UnaVozMilHistorias y la web.</p>
+""", 'En tierra'))
 
 # 11 PORTAL GUIONES ------------------------------------------------------
 f1 = [g for g in G if g.get('f1')]
-pages.append(('dk', f'''{hd(8,'Tarjetas de embarque')}
+pages.append(('dk', f'''{hd(11,'Tarjetas de embarque')}
 <p class="lab">Tarjetas de embarque · guiones disparadores</p>
 <h1>34 guiones para que Seba grabe con sus palabras</h1>
 <p class="lead mut" style="max-width:640px">No son textos para leer: son disparadores. Cada tarjeta trae el gancho de los primeros segundos, lo que tiene que tocar y el cierre. Si suena leído, se graba otra vez.</p>
@@ -370,17 +459,17 @@ def card(g):
 
 
 # 12 CHECKLIST y 13 PENDIENTES y CONTRAPORTADA se agregan después de los guiones
-check = ('', f'''{hd(9,'Lista de verificación')}
+check = ('', f'''{hd(12,'Lista de verificación')}
 <p class="lab">Lista de verificación previa al vuelo</p>
 <h1>Cómo habla Seba en esta etapa</h1>
 <div class="g2" style="margin-top:10px">
 <div class="box"><h2 style="margin-bottom:14px">Sí</h2><ul class="chk si" style="font-size:14.5px">
 <li>Firmar todo lo del presente: «un espectáculo de Sebastián Molina».</li><li>Nombrar a Arjona con gratitud: «el autor de estas canciones», «Ricardo».</li>
 <li>Hablar como argentino en cámara; escribir textos y captions en «tú» para México.</li><li>Subtítulos siempre: la mayoría mira sin sonido.</li>
-<li>Cara y frase en los primeros dos segundos.</li><li>Usar comentarios y mensajes reales, con permiso si se muestra un nombre.</li></ul></div>
+<li>Cara y frase en los primeros dos segundos.</li><li>Ser honestos con el público y con los medios: es un homenaje, y Seba es el intérprete.</li></ul></div>
 <div class="box"><h2 style="margin-bottom:14px">No</h2><ul class="chk no" style="font-size:14.5px">
 <li>«Soy Arjona», «el doble de Arjona», «el regreso de Arjona».</li><li>Audios, fotos o videos originales de Arjona en las piezas.</li>
-<li>Aprovechar su gira o comparar públicos y entradas.</li><li>Estereotipos de México: sombreros, bigotes, frases de película.</li>
+<li>Antes del 18 de enero: nombrar los shows o sumarse a #UnaVozMilHistorias desde la cuenta de Seba.</li><li>Estereotipos de México o comparar con la gira de Arjona.</li>
 <li>Prometer fechas o ciudades que no estén cerradas.</li><li>Inventar historias: si algo no pasó, ese guion no se graba.</li></ul></div>
 </div>
 <div class="box" style="margin-top:24px"><h2 style="margin-bottom:14px">Equipaje de mano: kit de grabación</h2>
@@ -388,17 +477,18 @@ check = ('', f'''{hd(9,'Lista de verificación')}
 <ul class="chk si" style="font-size:14.5px"><li>Tres tomas de cada guion; la tercera sin mirar el papel.</li><li>Canciones en vivo, fragmentos de 15 a 30 segundos.</li><li>Material crudo el mismo día, con el código del guion en el nombre.</li></ul></div></div>
 ''', 'Verificación')
 
-pend = ('', f'''{hd(10,'Pendientes')}
+pend = ('', f'''{hd(13,'Pendientes')}
 <p class="lab">Pendientes antes del despegue</p>
 <h1>Datos que no podemos inventar</h1>
 <p class="lead" style="max-width:620px;margin-bottom:22px">Sin estos datos, algunas piezas no se graban o no se publican.</p>
-{''.join(f'<div class="box" style="display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:center;margin-bottom:12px;padding:16px 20px"><div><b style="font-size:16px">{t}</b><p class="mut" style="font-size:14px;margin-top:2px">{d}</p></div><div style="text-align:right"><span class="st" style="color:#7A6038">{q}</span></div></div>' for t,d,q in [
-('Ciudades, salas y fechas de México','Con Gerardo Sherry. Sin esto no hay «Revelar».','Antes del 18 ene'),
+{''.join(f'<div class="box" style="display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:center;margin-bottom:10px;padding:13px 20px"><div><b style="font-size:16px">{t}</b><p class="mut" style="font-size:14px;margin-top:2px">{d}</p></div><div style="text-align:right"><span class="st" style="color:#7A6038">{q}</span></div></div>' for t,d,q in [
+('Ciudades, salas y fechas de México','Con Jerry. Sin esto no hay «Revelar».','Antes del 18 ene'),
+('Cuenta y pauta del misterio','Nombre de la cuenta de campaña, presupuesto y ciudades de la pauta. Que nada filtre el nombre: archivos, metadatos, textos.','Antes del 28 dic'),
+('Piezas de la revelación','Foto oficial, audio de 15 s de la voz y contacto para contratar (semanas 5 a 7).','Antes del 18 ene'),
 ('Historia real de Seba','Primera vez que cantó Arjona, si conoció a Ricardo, si participó en «Yo Soy» o «Yo Me Llamo».','Antes de grabar PR05'),
 ('Canciones propias','Cuántas hay, cuál está lista para mostrar y si se estrena en vivo en México.','Antes de grabar FU01'),
-('Arjona Íntimo','Aforo y si convive con Arjona a la carta.','Antes de la web'),
 ('Cifras de VIVO ARJONA','Desde 2013, más de 10 países, más de 100 ciudades: dato del tablero a verificar.','Antes de prensa'),
-('Seguidores de México','Porcentaje y ciudades desde las estadísticas de sus redes, para fijar metas.','Antes de la pauta'),
+('Seguidores de México y canción del cover','Estadísticas de sus redes para fijar metas; elegir con Jerry la canción del cover.','Antes de la pauta'),
 ('Consulta legal','Uso del nombre «Arjona» en los formatos y derechos de las canciones en redes.','Antes de anunciar')])}
 ''', 'Pendientes')
 
@@ -409,7 +499,7 @@ back = ('dk', f'''
 {mono(72)}
 <p class="lead" style="color:#C8A97E;font-style:italic">Canciones. Historias. Verdad.</p>
 </div>
-<div style="position:absolute;left:60px;right:60px;bottom:50px;text-align:center;font-size:14px;color:#B8B8B7">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br><span class="tagx" style="margin-top:10px">NEXO PRODUCE</span></div>
+<div style="position:absolute;left:60px;right:60px;bottom:50px;text-align:center;font-size:14px;color:#B8B8B7">Propuesta de Fabricio Ortega · Dirección creativa · @Fabbenok<br>Estrategia de management y campaña #UnaVozMilHistorias: Gerardo Muñoz (Jerry)<br><span class="tagx" style="margin-top:10px">NEXO PRODUCE</span></div>
 ''', None)
 
 
@@ -454,7 +544,7 @@ gpages.append(cur)
 gp = []
 for grp in gpages:
     k = grp[0]['g']
-    gp.append(('gp', hd(8, f'Guiones · {GN[k]}') + ''.join(card(g) for g in grp), f'Guiones · {GN[k]}'))
+    gp.append(('gp', hd(11, f'Guiones · {GN[k]}') + ''.join(card(g) for g in grp), f'Guiones · {GN[k]}'))
 
 all_pages = pages[:]
 all_pages += gp + [check, pend, back]
@@ -463,12 +553,12 @@ pn = {}
 for i, (cls, body, name) in enumerate(all_pages, 1):
     if name and name not in pn:
         pn[name] = i
-gate_pages = {1: pn['Briefing'], 2: pn['Dos rutas'], 3: pn['Carga a bordo'], 4: pn['Sus redes hoy'], 5: pn['La web'], 6: pn['Ruta de vuelo'], 7: pn['Calendario'], 8: pn['Guiones'], 9: pn['Verificación'], 10: pn['Pendientes']}
+gate_pages = {1: pn['Briefing'], 2: pn['Dos rutas'], 3: pn['Carga a bordo'], 4: pn['Sus redes hoy'], 5: pn['La web'], 6: pn['Dos carriles'], 7: pn['#UnaVozMilHistorias'], 8: pn['Ruta de vuelo'], 9: pn['Calendario'], 10: pn['En tierra'], 11: pn['Guiones'], 12: pn['Verificación'], 13: pn['Pendientes']}
 rows = ''.join(f'<tr><td style="width:96px">{flap(f"{g:02d}")}</td><td style="font-size:16px">{n}</td><td style="width:90px">{flap(f"{gate_pages[g]:02d}")}</td><td class="st" style="width:110px">{s}</td></tr>' for g, n, _, s in idx)
 all_pages[1] = ('dk', f'''<div class="hd"><span><b>SM 2027</b>&nbsp;&nbsp; BUE → MEX · Lanzamiento de carrera</span><span>Salidas</span></div>
 <p class="lab">Tablero de salidas</p>
 <h1>Plan de vuelo</h1>
-<p class="lead mut" style="max-width:600px;margin-bottom:24px">Diez puertas, de la idea a los guiones. Cada una indica la hoja donde empieza.</p>
+<p class="lead mut" style="max-width:600px;margin-bottom:24px">Trece puertas, de la idea a los guiones. Cada una indica la hoja donde empieza. Las marcadas «Nuevo» suman la estrategia de Gerardo Muñoz (Jerry).</p>
 <div class="board"><table><thead><tr><th>Puerta</th><th>Destino</th><th>Hoja</th><th>Estado</th></tr></thead><tbody>{rows}</tbody></table></div>
 ''', 'Plan de vuelo')
 open(OUT + 'index.html', 'w').write(doc(render(all_pages)))
