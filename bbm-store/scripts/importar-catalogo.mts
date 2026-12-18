@@ -5,6 +5,7 @@
    - Es idempotente: si el producto ya existe (mismo slug) actualiza textos, categoría, opciones y fotos,
      pero NO pisa precio, stock, estado activo ni destacados que se hayan cambiado desde el panel.
    Uso: npm run catalogo:importar   (agregar -- --borrar-demo para quitar los productos de demostración) */
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -33,8 +34,17 @@ if (process.argv.includes('--borrar-demo')) {
   console.log(`✓ ${r.length} productos de demostración eliminados`);
 }
 
-let nuevos = 0, actualizados = 0;
+/* Huella de cada producto ya importado: si no cambió en productos.json, no se vuelve a procesar
+   (cada deploy sólo toca los productos nuevos o modificados y termina mucho más rápido). */
+await sql`create table if not exists app_meta (key text primary key, value text not null)`;
+await sql`alter table app_meta enable row level security`;
+const huellas = new Map((await sql<{ key: string; value: string }[]>`select key, value from app_meta where key like 'producto:%'`).map((r) => [r.key.slice(9), r.value]));
+const existentes = new Set((await db.select({ slug: schema.products.slug }).from(schema.products)).map((p) => p.slug));
+
+let nuevos = 0, actualizados = 0, iguales = 0;
 for (const i of items) {
+  const huella = createHash('sha256').update(JSON.stringify(i)).digest('hex');
+  if (existentes.has(i.slug) && huellas.get(i.slug) === huella) { iguales++; continue; }
   const datos = {
     name: i.nombre.slice(0, 200), brand: i.marca?.slice(0, 120) || null, categoryId: idCat.get(i.categoria)!,
     shortDescription: i.corta.slice(0, 300) || null, description: i.descripcion || null, options: i.opciones,
@@ -71,7 +81,8 @@ for (const i of items) {
       productId: id, options: o, title: Object.values(o).join(' / ').slice(0, 200), stock: 0, sortOrder: n,
     })));
   }
+  await sql`insert into app_meta (key, value) values (${'producto:' + i.slug}, ${huella}) on conflict (key) do update set value = excluded.value`;
 }
 
-console.log(`✓ Catálogo importado: ${nuevos} productos nuevos, ${actualizados} actualizados (${items.length} en total)`);
+console.log(`✓ Catálogo importado: ${nuevos} productos nuevos, ${actualizados} actualizados, ${iguales} sin cambios (${items.length} en total)`);
 await sql.end();

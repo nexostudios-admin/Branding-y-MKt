@@ -9734,6 +9734,16 @@
     "url": "/catalogo/bicicleta-olmo-neo-24/02.webp",
     "ancho": 1000,
     "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-olmo-neo-24/03.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-olmo-neo-24/04.webp",
+    "ancho": 1000,
+    "alto": 1250
    }
   ]
  },
@@ -9783,6 +9793,133 @@
   "fotos": [
    {
     "url": "/catalogo/bicicleta-fire-bird-aluminio/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-fire-bird-negra-gris",
+  "nombre": "Bicicleta Fire Bird negra y gris",
+  "marca": "Fire Bird",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Mountain bike Fire Bird negra con detalles grises, horquilla con suspensión y frenos a disco delanteros y traseros.",
+  "descripcion": "Mountain bike Fire Bird negra con detalles grises, horquilla con suspensión y frenos a disco delanteros y traseros.\n\nConsultá modelo, rodado, talle y cantidad de velocidades por WhatsApp.\n\nFicha técnica:\n• Horquilla: Con suspensión\n• Frenos: A disco, delantero y trasero\n• Color: Negro con detalles grises\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-fire-bird-negra-gris/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-amelie-26",
+  "nombre": "Bicicleta de paseo Olmo Amelie rodado 26",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Bicicleta de paseo estilo clásico rodado 26 con canasto, portaequipaje, guardabarros y cambios Shimano de 6 velocidades.",
+  "descripcion": "Bicicleta de paseo estilo clásico rodado 26 con canasto, portaequipaje, guardabarros y cambios Shimano de 6 velocidades.\n\nFicha técnica:\n• Amelie Rapide: Código 1BO1532 · cuadro de acero · frenos V-Brake resina · plato y palanca playero\n• Amelie Plume: Código 1BO1518 · cuadro de aluminio · frenos V-Brake aluminio · plato y palanca de 3 piezas · asiento y puños de ecocuero, stem City de aluminio, llantas doble pared\n• Rodado: 26\"\n• Talle: 18\"\n• Cambio trasero: Shimano 6 velocidades\n• Destacados: Cubrecadena, portaequipaje, guardabarro y canasto\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Modelo",
+    "values": [
+     "Amelie Rapide (acero)",
+     "Amelie Plume (aluminio)"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-amelie-26/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-olmo-amelie-26/02.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-pleggo-20",
+  "nombre": "Bicicleta plegable Olmo Pleggo rodado 20",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Bicicleta plegable rodado 20 de aluminio, liviana (unos 13 kg) y fácil de guardar: plegada mide 80 x 71 x 40 cm.",
+  "descripcion": "Bicicleta plegable rodado 20 de aluminio, liviana (unos 13 kg) y fácil de guardar: plegada mide 80 x 71 x 40 cm.\n\nFicha técnica:\n• Pleggo P10: Código 1BO1605 · Shimano TZ-500, 6 velocidades · peso estimado 13 kg · stem de aluminio plegable telescópico, pedales plegables, llantas con CNC\n• Pleggo P20: Código 1BO1604 · Shimano TY-200, 7 velocidades · peso estimado 13,3 kg · guardabarro, portaequipaje, manijas Shimano Revoshift, stem de aluminio plegable telescópico, pedales plegables, llantas con CNC\n• Rodado: 20\"\n• Cuadro: Aluminio con frente integrado y montaje para portaequipaje\n• Horquilla: Rígida\n• Frenos: V-Brake aluminio\n• Dimensiones plegada: 80 x 71 x 40 cm\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Modelo",
+    "values": [
+     "Pleggo P10 (6 velocidades)",
+     "Pleggo P20 (7 velocidades)"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-pleggo-20/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-olmo-pleggo-20/02.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-reaktor-16-20",
+  "nombre": "Bicicleta infantil Olmo Reaktor rodado 16 y 20",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Bicicleta infantil de aluminio con horquilla rígida y frenos V-Brake, en rodado 16 o 20.",
+  "descripcion": "Bicicleta infantil de aluminio con horquilla rígida y frenos V-Brake, en rodado 16 o 20.\n\nFicha técnica:\n• Modelos: Reaktor 16 (código 1BO1709, rodado 16\") · Reaktor 20 (código 1BO1710, rodado 20\")\n• Cuadro: Aluminio\n• Horquilla: Rígida\n• Frenos: V-Brake\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Modelo",
+    "values": [
+     "Reaktor 16 (rodado 16)",
+     "Reaktor 20 (rodado 20)"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-reaktor-16-20/01.webp",
+    "ancho": 1000,
+    "alto": 1250
+   },
+   {
+    "url": "/catalogo/bicicleta-olmo-reaktor-16-20/02.webp",
+    "ancho": 1000,
+    "alto": 1250
+   }
+  ]
+ },
+ {
+  "slug": "bicicleta-olmo-raven-r20-29",
+  "nombre": "Bicicleta Olmo Raven R20 rodado 29",
+  "marca": "Olmo",
+  "categoria": "aire-libre-y-recreacion-bicicletas",
+  "corta": "Mountain bike rodado 29 de aluminio 6061 con transmisión monoplato Shimano Cues de 11 velocidades y frenos a disco hidráulicos Shimano.",
+  "descripcion": "Mountain bike rodado 29 de aluminio 6061 con transmisión monoplato Shimano Cues de 11 velocidades y frenos a disco hidráulicos Shimano.\n\nFicha técnica:\n• Código: 1BO1219\n• Rodado: 29\"\n• Cuadro: Aluminio 6061 hidroformado, frente integrado conificado y tubo para caño portasilla 30,9 mm\n• Talles: 17\" y 19\"\n• Horquilla: Suspensión con botellas de magnesio y vela de aluminio, con bloqueo hidráulico remoto\n• Cambio trasero: Shimano Cues U6000 (11 velocidades, monoplato)\n• Frenos: A disco hidráulico Shimano MT-410\n• Destacados: Plato y palanca Shimano CUES U6000 2 piezas 32T, piñón cassette Shimano 11-50T, cadena Shimano LG500, puños con trabas\n\nLas especificaciones son las del catálogo del fabricante y pueden variar según la partida. Consultá color, talle y disponibilidad por WhatsApp antes de confirmar.",
+  "opciones": [
+   {
+    "name": "Talle",
+    "values": [
+     "17",
+     "19"
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "url": "/catalogo/bicicleta-olmo-raven-r20-29/01.webp",
     "ancho": 1000,
     "alto": 1250
    }

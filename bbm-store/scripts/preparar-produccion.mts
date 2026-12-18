@@ -7,7 +7,7 @@
    4. Primer usuario del panel (ADMIN_EMAIL + ADMIN_PASSWORD), sólo si todavía no hay ninguno.
    5. WhatsApp inicial (WHATSAPP_NUMERO), sólo si en la configuración todavía está vacío.
    6. Bucket público de fotos en Supabase Storage, si hay credenciales y no existe.
-   Sin DATABASE_URL no hace nada (permite compilar igual). */
+   Sin DATABASE_URL no hace nada (permite compilar igual). En las vistas previas (VERCEL_ENV=preview) tampoco. */
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -15,6 +15,12 @@ import postgres from 'postgres';
 import { claveSupabase, urlBaseDeDatos, urlSupabase } from '../src/db/url.ts';
 
 const url = urlBaseDeDatos();
+if (process.env.VERCEL_ENV === 'preview') {
+  // Las vistas previas de cada rama usan la misma base que producción: sólo el deploy de producción la modifica,
+  // así dos compilaciones simultáneas no cargan el catálogo a la vez.
+  console.log('· Vista previa: la base la prepara sólo el deploy de producción.');
+  process.exit(0);
+}
 if (!url) {
   console.log('· Sin DATABASE_URL ni POSTGRES_URL: se omite la preparación de la base.');
   process.exit(0);

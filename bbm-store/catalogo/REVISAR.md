@@ -411,3 +411,6 @@ Se cargaron **423 productos** sin precio (“a consultar”) y sin control de st
 - Fire Bird Turbo y Fire Bird Aluminio: no hay ficha; falta confirmar rodado, talle y velocidades (en la descripción se pide consultarlo).
 - Los precios que figuraban en las imágenes ($190.000 / $205.000) NO se cargaron, como en el resto del catálogo.
 - Colores de las líneas 26/29 (Safari 290/295, Wish, Flash, All Terra, etc.): el catálogo sólo muestra muestras de color; se pide consultar por WhatsApp.
+- Fire Bird negra y gris: la foto no muestra el modelo (Turbo / Aluminio u otro); se cargó como producto aparte.
+- Pleggo: la foto del catálogo tenía trazos azules a mano; se borraron digitalmente.
+- Segunda tanda: Amelie (Rapide/Plume), Pleggo P10/P20, Reaktor 16/20, Raven R20 y fotos nuevas de Neo.
