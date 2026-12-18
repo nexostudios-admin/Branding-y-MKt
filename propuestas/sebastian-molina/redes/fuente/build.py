@@ -365,7 +365,7 @@ rows = ''
 for i, (code, n, d, t, gs) in enumerate(wps):
     last = i == len(wps) - 1
     big = i in (0, len(wps) - 1)
-    rows += (f'<div style="display:grid;grid-template-columns:86px 30px minmax(0,1fr);gap:16px;position:relative;padding-bottom:{0 if last else 12}px">'
+    rows += (f'<div style="display:grid;grid-template-columns:86px 30px minmax(0,1fr);gap:16px;position:relative;padding-bottom:{0 if last else 9}px">'
              f'<div style="text-align:right"><span class="bb" style="font-size:{30 if big else 22}px;color:{"#C8A97E" if big else "#8E8D89"}">{code}</span></div>'
              f'<div style="position:relative">{"" if last else "<span style=\'position:absolute;left:14px;top:26px;bottom:-18px;border-left:2px dashed #C8A97E\'></span>"}'
              f'<span style="position:absolute;left:5px;top:4px;width:20px;height:20px;border-radius:50%;border:2px solid #C8A97E;background:{"#C8A97E" if big else "#0A0A0A"}"></span></div>'
@@ -374,7 +374,7 @@ for i, (code, n, d, t, gs) in enumerate(wps):
 pages.append(('dk', f'''{hd(8,'Ruta de vuelo')}
 <p class="lab">Ruta de vuelo · campaña en redes</p>
 <h1>Próximo destino: México</h1>
-<p class="lead mut" style="max-width:620px;margin-bottom:20px">Es el carril de la cuenta de Seba. No anuncia de golpe: deja pistas, pregunta a qué ciudad ir y el 18 de enero se une con el misterio. Revelar exige salas confirmadas con Jerry.</p>
+<p class="lead mut" style="max-width:620px;margin-bottom:20px">El carril de la cuenta de Seba: deja pistas, pregunta a qué ciudad ir y el 18 de enero se une con el misterio.</p>
 {rows}
 ''', 'Ruta de vuelo'))
 
