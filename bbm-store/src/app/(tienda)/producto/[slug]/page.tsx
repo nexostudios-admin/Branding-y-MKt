@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: p.seoTitle || p.name, description: desc,
     alternates: { canonical: `/producto/${p.slug}` },
-    openGraph: { title: p.name, description: desc, type: 'website', images: imagenes.slice(0, 1).map((i) => i.url) },
+    openGraph: { title: p.name, description: desc, type: 'website', images: imagenes.length ? imagenes.slice(0, 1).map((i) => i.url) : [{ url: '/marca/compartir.png', width: 1200, height: 630 }] },
     robots: p.isDemo ? { index: false, follow: false } : undefined,
   };
 }

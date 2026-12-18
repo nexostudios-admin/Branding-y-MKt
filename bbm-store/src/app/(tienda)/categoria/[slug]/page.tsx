@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return {
     title: r.categoria.seoTitle || nombre, description: desc,
     alternates: { canonical: `/categoria/${r.categoria.slug}` },
-    openGraph: { title: nombre, description: desc, ...(r.categoria.imageUrl ? { images: [r.categoria.imageUrl] } : {}) },
+    openGraph: { title: nombre, description: desc, images: [r.categoria.imageUrl || { url: '/marca/compartir.png', width: 1200, height: 630, alt: 'BBM STORE' }] },
   };
 }
 
