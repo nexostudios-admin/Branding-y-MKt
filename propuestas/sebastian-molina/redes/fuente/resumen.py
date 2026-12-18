@@ -102,7 +102,7 @@ P.append(('', f'''{hdr('Estrategia')}
 <div><p class="lab">La web · prototipo</p><h2 style="font-size:20px">Dos puertas: Presente y Futuro</h2>
 <p class="t2">Inicio, Presente (los shows con contratación), Futuro (primer single con aviso por correo), México 2027 (elección de ciudad), Agenda y Contratación. La bio de Instagram lleva ahí.</p></div>
 <div><p class="lab">En tierra · estrategia de Gerardo Muñoz (Jerry)</p><h2 style="font-size:20px">Posicionar, proyectar, desarrollar</h2>
-<ul class="t2"><li><b>Carpeta 1, medios:</b> reel personal emotivo, reel en acción, press kit simple y pro, sesión de fotos con el look y composite para marcas.</li><li><b>Carpeta 2, ventas:</b> ficha técnica de los dos shows.</li><li>Showcase ante medios y VIP, tour de medios y training dos veces por semana.</li></ul></div>
+<ul class="t2"><li><b>Carpeta 1, medios:</b> reel personal emotivo, reel en acción, press kit simple y pro, sesión de fotos con el look y composite para marcas.</li><li><b>Carpeta 2, ventas:</b> ficha técnica de los dos shows.</li><li>Showcase ante medios y VIP, tour de medios y entrenamiento dos veces por semana.</li></ul></div>
 </div>
 ''', 'Estrategia'))
 
@@ -123,7 +123,7 @@ P.append(('dk', f'''{hdr('Campaña')}
 <div class="box" style="padding:12px 14px"><p class="lab">Carril 2 · cuenta de Seba</p><p style="font-size:13px;color:#D8D6CF;line-height:1.45">«Próximo destino: México»: insinúa el viaje y pregunta a qué ciudad ir, sin nombrar los shows hasta el 18 de enero.</p></div>
 <div class="box" style="padding:12px 14px"><p class="lab">En tierra · management</p><p style="font-size:13px;color:#D8D6CF;line-height:1.45">Carpetas, showcase, tour de medios y reuniones con empresarios.</p></div>
 </div>
-<div style="margin-top:12px;border:1px solid #8E1F2B;border-radius:10px;padding:10px 14px;font-size:13px;color:#D8D6CF"><b style="color:#F1EFEA">18 de enero, se unen:</b> 15 segundos de voz a oscuras, se prende la luz y es Seba. En su cuenta, la tarjeta de embarque con los dos shows: Arjona a la Carta y VIVO ARJONA.</div>
+<div style="margin-top:12px;border:1px solid #8E1F2B;border-radius:10px;padding:10px 14px;font-size:13px;color:#D8D6CF"><b style="color:#F1EFEA">18 de enero, se unen:</b> 15 segundos de voz a oscuras, se prende la luz y es Seba. En su cuenta, la tarjeta de embarque con los dos shows: Arjona a la carta y VIVO ARJONA.</div>
 <div class="board" style="margin-top:14px;padding:10px 12px"><table style="border-spacing:0 4px">
 <thead><tr><th>Semana</th><th>#UnaVozMilHistorias</th><th>Cuenta de Seba</th><th>En tierra</th></tr></thead>
 <tbody>{''.join(f'<tr><td style="width:138px;padding:6px 8px">{flap(w)}</td><td class="st" style="width:150px;padding:6px 8px;color:#e0646d">{m}</td><td style="font-size:13px;padding:6px 8px">{r}</td><td style="font-size:12px;color:#B8B8B7;width:130px;padding:6px 8px">{h}</td></tr>' for w,m,r,h in cal)}</tbody></table></div>
@@ -132,7 +132,12 @@ P.append(('dk', f'''{hdr('Campaña')}
 
 # 4 · Fase 1: 10 guiones ---------------------------------------------------------------
 G = json.load(open('guiones.json'))
-f1 = [g for g in G if g.get('f1')]
+import re
+MES = {'dic': 0, 'ene': 1, 'feb': 2}
+def fecha(g):
+    m = re.search(r'(\d+) (dic|ene|feb)', g['cu'])
+    return (MES[m.group(2)], int(m.group(1))) if m else (9, 0)
+f1 = sorted([g for g in G if g.get('f1')], key=fecha)
 def mini(g):
     fm = g['fm'].split(' · ')
     return (f'<div class="mini"><div class="m"><p class="meta">{GN[g["g"]]} · {H.escape(g["cu"])}</p><h3>{H.escape(g["t"])}</h3>'
@@ -141,7 +146,7 @@ def mini(g):
 P.append(('', f'''{hdr('Fase 1')}
 <p class="lab">Tarjetas de embarque · Fase 1</p>
 <h1 style="font-size:32px;margin-bottom:6px">Los 10 guiones para grabar antes del 10 de enero</h1>
-<p class="t2 mut" style="margin-bottom:14px">Son disparadores, no textos para leer: el gancho de los primeros segundos y Seba lo cuenta con sus palabras. Cada guion completo (qué dice, cierre, texto en pantalla y cómo grabarlo) está en el documento extendido.</p>
+<p class="t2 mut" style="margin-bottom:14px">Son disparadores, no textos para leer: cada tarjeta trae el gancho de los primeros segundos y Seba lo cuenta con sus palabras. Cada guion completo (qué dice, cierre, texto en pantalla y cómo grabarlo) está en el documento extendido.</p>
 <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px">{''.join(mini(g) for g in f1)}</div>
 ''', 'Fase 1'))
 
@@ -156,7 +161,7 @@ P.append(('dk', f'''{hdr('Guiones y reglas')}
 <div class="g2" style="gap:18px;margin-top:4px">{deptab(rest[:half])}{deptab(rest[half:])}</div>
 <div class="g2" style="gap:16px;margin-top:12px">
 <div class="box" style="padding:14px 16px"><p class="lab">Sí</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>Firmar «un espectáculo de Sebastián Molina» y nombrar a Arjona con gratitud.</li><li>Captions en «tú» para México; subtítulos siempre.</li><li>Honestidad: es un homenaje y Seba es el intérprete.</li></ul></div>
-<div class="box" style="padding:14px 16px"><p class="lab" style="color:#e0646d">No</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>«Soy Arjona», «el doble de Arjona», o material original de Arjona.</li><li>Antes del 18 ene: nombrar los shows o sumarse a #UnaVozMilHistorias desde su cuenta.</li><li>Estereotipos de México; prometer fechas o inventar historias.</li></ul></div>
+<div class="box" style="padding:14px 16px"><p class="lab" style="color:#e0646d">No</p><ul class="t2" style="color:#D8D6CF;font-size:13px"><li>«Soy Arjona», «el doble de Arjona» o material original de Arjona.</li><li>Antes del 18 ene: nombrar los shows o sumarse a #UnaVozMilHistorias desde su cuenta.</li><li>Estereotipos de México; prometer fechas o inventar historias.</li></ul></div>
 </div>
 <div class="box" style="margin-top:12px;padding:14px 16px"><p class="lab">Pendientes antes del despegue</p>
 <p class="t2" style="color:#D8D6CF;font-size:13px">Ciudades, salas y fechas con Jerry (antes del 18 ene) · cuenta y pauta del misterio (antes del 28 dic) · foto oficial, audio de 15 s y contacto para contratar · historia real de Seba · cuántas canciones propias hay y cuál se muestra · cifras de VIVO ARJONA a verificar · canción del cover · consulta legal sobre el uso del nombre «Arjona».</p></div>

@@ -119,7 +119,7 @@
   "c": "MX07",
   "g": "mx",
   "f1": 0,
-  "t": "Tarjeta de embarque",
+  "t": "La revelación",
   "cu": "Revelar · lun 18 ene",
   "fm": "Reel, TikTok y Facebook · 30 s",
   "ob": "La revelación: la voz del misterio tiene rostro, y el vuelo, destino.",
@@ -166,7 +166,7 @@
   "gh": "Videollamada o encuentro: «¿Qué canción de Arjona te marcó la vida?»",
   "di": [
    "Un amigo, músico o creador mexicano cuenta su canción y por qué.",
-   "Seba la canta un fragmento para él o ella.",
+   "Seba le canta un fragmento.",
    "Se invitan mutuamente a la fecha de su ciudad."
   ],
   "pa": "«La canción que me marcó»",
@@ -552,7 +552,7 @@
   "ci": "«Gracias, [ciudad]. Esta ya es de ustedes también.»",
   "cp": "La primera vez que canté una canción mía en México.",
   "gr": "Dos cámaras: escenario y público.",
-  "oj": "Propuesta: estrenar la canción en vivo en la Ciudad de México."
+  "oj": "propuesta a confirmar: estrenarla en vivo en la Ciudad de México."
  },
  {
   "c": "FU08",
@@ -561,14 +561,14 @@
   "t": "Cuenta regresiva del single",
   "cu": "El vuelo · 3 piezas",
   "fm": "Historias y reels cortos · 15 s",
-  "ob": "Empujar el pre-guardado y el día del estreno.",
+  "ob": "Empujar el preguardado y el día del estreno.",
   "gh": "Pantalla negra: «Faltan 3 días.»",
   "di": [
    "Día 3: un verso. Día 2: la portada. Día 1: el estribillo.",
    "Día 0: «Ya salió», con enlace."
   ],
   "pa": "Faltan N días",
-  "ci": "Enlace de pre-guardado.",
+  "ci": "Enlace de preguardado.",
   "cp": "Faltan 3 días para mi primera canción.",
   "gr": "Usar la portada del manual (Bebas Neue sobre foto)."
  },
@@ -602,7 +602,7 @@
   "gh": "«La carta de esta semana la arman ustedes.»",
   "di": [
    "Votaciones de canciones en historias, de a pares.",
-   "El ganador se canta en el próximo show o en un vivo."
+   "La canción ganadora se canta en el próximo show o en un vivo."
   ],
   "pa": "Tú eliges · semana N",
   "ci": "«Ganó [canción]. Se canta el [día].»",

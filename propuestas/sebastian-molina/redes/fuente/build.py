@@ -2,7 +2,7 @@
 # Documento vertical A4 "Vuelo SM 2027 · Presente y Futuro" (estética de vuelo)
 # Uso: python3 build.py measure  -> measure.html (mide alturas de las tarjetas)
 #      python3 build.py           -> index.html (usa heights.json)
-import json, sys, html as H
+import json, sys, re, html as H
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..') + '/'
 G = json.load(open('guiones.json'))
@@ -211,7 +211,7 @@ pages.append(('', f'''{hd(2,'Dos rutas')}
 {vroute([('VIVO ARJONA','Gran formato, 2.000 a 5.000 personas. La puesta en escena contada como un vuelo.'),('Arjona Íntimo','Teatros y salas. La canción con su historia, de cerca.'),('Arjona a la carta','Restaurantes y bares, hasta 500 personas. El público elige del menú.'),('Formatos especiales','Arjona Sinfónico y Arjona Acústico.')],'#333')}
 <p class="mut" style="font-size:13px;margin-top:14px">Un espectáculo de Sebastián Molina en homenaje a la obra de Ricardo Arjona. No es un show oficial.</p></div>
 <div class="box"><p class="lab">Ruta Futuro · canciones propias</p><h2 style="margin-bottom:18px">Despegue del artista</h2>
-{vroute([('Insinuar','«Esta no es de Arjona»: fragmentos de canciones propias (enero).'),('Contar','La historia detrás de cada canción, en El Diván (enero y febrero).'),('Elegir con el público','Estribillos y títulos votados en redes (febrero).'),('Estrenar en vivo','Primera canción propia en VIVO ARJONA, en la Ciudad de México (marzo, a confirmar).'),('Lanzar','Primer single en plataformas, con cuenta regresiva y pre-guardado.')],'#7A6038')}
+{vroute([('Insinuar','«Esta no es de Arjona»: fragmentos de canciones propias (enero).'),('Contar','La historia detrás de cada canción, en El Diván (enero y febrero).'),('Elegir con el público','Estribillos y títulos votados en redes (febrero).'),('Estrenar en vivo','Primera canción propia en VIVO ARJONA, en la Ciudad de México (marzo, a confirmar).'),('Lanzar','Primer single en plataformas, con cuenta regresiva y preguardado.')],'#7A6038')}
 </div>
 </div>
 <div style="margin-top:26px;background:#0A0A0A;color:#F1EFEA;border-radius:14px;padding:26px 30px;display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:26px;align-items:center">
@@ -236,7 +236,7 @@ pages.append(('', f'''{hd(3,'Carga a bordo')}
 </div>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">{''.join(f'<div><b>{n}</b><p class="mut" style="font-size:14px">{d}</p></div>' for n,p,c,t,d in mix)}</div>
 <div class="box" style="margin-top:36px">
-<p class="lab">Plan de transición del deck · homenaje y propio</p>
+<p class="lab">Plan de transición · homenaje y propio</p>
 <h2 style="margin-bottom:16px">El futuro gana altura por etapas, según responda el público</h2>
 {''.join(f'<div style="display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px"><span style="font-size:14px">{n}</span><div style="display:flex;height:30px;border-radius:6px;overflow:hidden;font-size:13px;font-weight:600"><span style="width:{a}%;background:#D8D6CF;padding:6px 10px">Homenaje {a}%</span><span style="width:{100-a}%;background:#7A6038;color:#F1EFEA;padding:6px 10px">Propio {100-a}%</span></div></div>' for n,a in etapas)}
 <p class="mut" style="font-size:13.5px;margin-top:10px">Cada salto de etapa se decide con datos de alcance y retención, no por calendario. México y Vida cuentan dentro del homenaje y de lo propio según la pieza.</p>
@@ -351,7 +351,7 @@ pages.append(('dk', f"""{hd(7,'#UnaVozMilHistorias')}
 <div class="board" style="padding:12px 14px"><table style="border-spacing:0 4px"><thead><tr><th>Semana</th><th>Texto para publicar</th><th>Imagen</th></tr></thead><tbody>
 {''.join(f'<tr><td style="width:150px;padding:6px 10px"><span class="bb" style="font-size:22px;color:#e0646d">{n}</span>&nbsp; <b style="font-size:13.5px">{t}</b><br><span style="font-size:12px;color:#8E8D89">{d}</span></td><td style="font-size:13px;padding:6px 10px;font-family:Playfair Display,serif;font-style:italic">«{x}»</td><td style="font-size:12px;color:#B8B8B7;width:150px;padding:6px 10px">{v}</td></tr>' for n,t,d,x,v in UV)}
 </tbody></table></div>
-<p style="font-size:13px;color:#B8B8B7;margin-top:10px">La revelación presenta los dos shows: Arjona a la Carta (restaurantes y bares) y VIVO ARJONA (teatros). Las semanas 5 a 7 llevan el logo del show, #UnaVozMilHistorias y el contacto para contratar.</p>
+<p style="font-size:13px;color:#B8B8B7;margin-top:10px">La revelación presenta los dos shows: Arjona a la carta (restaurantes y bares) y VIVO ARJONA (teatros). Las semanas 5 a 7 llevan el logo del show, #UnaVozMilHistorias y el contacto para contratar.</p>
 """, '#UnaVozMilHistorias'))
 
 # 9 RUTA DE VUELO ---------------------------------------------------------
@@ -405,7 +405,7 @@ pages.append(('', f"""{hd(10,'En tierra')}
 <h1>Posicionar, proyectar, desarrollar</h1>
 <p class="lead" style="max-width:640px">Lo que el equipo prepara fuera de las redes para que el vuelo tenga dónde aterrizar: credibilidad ante medios, marcas y empresarios.</p>
 <div class="g3" style="margin:22px 0 18px;gap:12px">
-{''.join(f'<div class="box" style="padding:14px 16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{n}</span><p style="font-size:13.5px" class="mut">{d}</p></div>' for n,d in [('1 · Posicionar','Estructura, estrategia y concepto para los medios: #vivoarjona y #arjonaalacarta.'),('2 · Proyectar','Showcase, tour de medios y boletines: «cacarear el huevo» en cada paso.'),('3 · Desarrollar','Training dos veces por semana para que Seba sepa venderse y vender el proyecto.')])}
+{''.join(f'<div class="box" style="padding:14px 16px;text-align:center"><span class="bb" style="font-size:30px;color:#7A6038">{n}</span><p style="font-size:13.5px" class="mut">{d}</p></div>' for n,d in [('1 · Posicionar','Estructura, estrategia y concepto para los medios: #vivoarjona y #arjonaalacarta.'),('2 · Proyectar','Showcase, tour de medios y boletines: «cacarear el huevo» en cada paso.'),('3 · Desarrollar','Entrenamiento dos veces por semana para que Seba sepa venderse y vender el proyecto.')])}
 </div>
 <div class="g2" style="gap:18px">
 <div class="box"><p class="lab">Carpeta 1 · artista y medios</p><ul class="chk si" style="font-size:14px">
@@ -425,7 +425,11 @@ pages.append(('', f"""{hd(10,'En tierra')}
 """, 'En tierra'))
 
 # 11 PORTAL GUIONES ------------------------------------------------------
-f1 = [g for g in G if g.get('f1')]
+MES = {'dic': 0, 'ene': 1, 'feb': 2}
+def fecha(g):
+    m = re.search(r'(\d+) (dic|ene|feb)', g['cu'])
+    return (MES[m.group(2)], int(m.group(1))) if m else (9, 0)
+f1 = sorted([g for g in G if g.get('f1')], key=fecha)
 pages.append(('dk', f'''{hd(11,'Tarjetas de embarque')}
 <p class="lab">Tarjetas de embarque · guiones disparadores</p>
 <h1>34 guiones para que Seba grabe con sus palabras</h1>
@@ -446,7 +450,7 @@ def card(g):
     stub = (f'<span class="code" style="color:{GC[g["g"]] if g["g"]!="mx" else "#7A6038"}">{g["c"]}</span>'
             f'<div class="fld"><small>Formato</small><b>{e(fm[0])}</b></div>' + (f'<div class="fld"><small>Duración</small><b>{e(fm[1])}</b></div>' if len(fm) > 1 else '') +
             (f'<div class="stamp">FASE 1<br>grabar ya</div>' if g.get('f1') else '') + '<div class="bars" style="height:40px;margin-top:auto"></div>')
-    oj = f'<p class="ojo"><b>Antes de grabar:</b> {e(g["oj"])}</p>' if g.get('oj') else ''
+    oj = f'<p class="ojo"><b>Antes de grabar:</b> {e(g["oj"][:1].lower() + g["oj"][1:])}</p>' if g.get('oj') else ''
     return (f'<article class="gu"><div class="tp" style="background:{GC[g["g"]]};color:{tc}"><span>{GN[g["g"]]} · {e(g["cu"])}</span><span>Tarjeta de embarque</span></div>'
             f'<div class="m"><h3>{e(g["t"])}</h3>'
             f'<div class="fld"><small>Objetivo</small>{e(g["ob"])}</div>'
@@ -466,7 +470,7 @@ check = ('', f'''{hd(12,'Lista de verificación')}
 <div class="box"><h2 style="margin-bottom:14px">Sí</h2><ul class="chk si" style="font-size:14.5px">
 <li>Firmar todo lo del presente: «un espectáculo de Sebastián Molina».</li><li>Nombrar a Arjona con gratitud: «el autor de estas canciones», «Ricardo».</li>
 <li>Hablar como argentino en cámara; escribir textos y captions en «tú» para México.</li><li>Subtítulos siempre: la mayoría mira sin sonido.</li>
-<li>Cara y frase en los primeros dos segundos.</li><li>Ser honestos con el público y con los medios: es un homenaje, y Seba es el intérprete.</li></ul></div>
+<li>Cara y frase en los primeros dos segundos.</li><li>Ser honestos con el público y con los medios: es un homenaje y Seba es el intérprete.</li></ul></div>
 <div class="box"><h2 style="margin-bottom:14px">No</h2><ul class="chk no" style="font-size:14.5px">
 <li>«Soy Arjona», «el doble de Arjona», «el regreso de Arjona».</li><li>Audios, fotos o videos originales de Arjona en las piezas.</li>
 <li>Antes del 18 de enero: nombrar los shows o sumarse a #UnaVozMilHistorias desde la cuenta de Seba.</li><li>Estereotipos de México o comparar con la gira de Arjona.</li>
@@ -543,8 +547,9 @@ for g in G:
 gpages.append(cur)
 gp = []
 for grp in gpages:
-    k = grp[0]['g']
-    gp.append(('gp', hd(11, f'Guiones · {GN[k]}') + ''.join(card(g) for g in grp), f'Guiones · {GN[k]}'))
+    ks = list(dict.fromkeys(g['g'] for g in grp))
+    nm = ' y '.join(GN[k] for k in ks)
+    gp.append(('gp', hd(11, f'Guiones · {nm}') + ''.join(card(g) for g in grp), f'Guiones · {nm}'))
 
 all_pages = pages[:]
 all_pages += gp + [check, pend, back]
