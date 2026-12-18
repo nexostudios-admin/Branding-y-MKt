@@ -7,11 +7,10 @@ export async function middleware(req: NextRequest) {
 
   if (pathname === '/vendedores' || pathname.startsWith('/vendedores/')) {
     if (pathname === '/vendedores/ingresar') return NextResponse.next();
-    const ok = (await verificarVendedor(req.cookies.get(COOKIE_VENDEDORES)?.value))
-      || !!(await verificarSesion(req.cookies.get(COOKIE_SESION)?.value));
-    if (ok) {
+    if (await verificarVendedor(req.cookies.get(COOKIE_VENDEDORES)?.value)) {
       const res = NextResponse.next();
-      res.headers.set('Cache-Control', 'private, max-age=3600');
+      const esImagen = /\.(jpe?g|png|webp)$/i.test(pathname);
+      res.headers.set('Cache-Control', esImagen ? 'private, max-age=3600' : 'private, no-store');
       return res;
     }
     const url = req.nextUrl.clone();
