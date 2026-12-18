@@ -1,111 +1,103 @@
-# Publicar BBM STORE online
+# Publicar BBM STORE online (Vercel + Supabase, sin usar la terminal)
 
-Arquitectura recomendada: **Supabase** (base de datos + fotos) y **Vercel** (hosting de la aplicación).
-Ambos tienen planes gratuitos suficientes para empezar. Tiempo estimado: 30–45 minutos.
+Todo se hace desde el navegador y con planes gratuitos. Tiempo estimado: 15–20 minutos.
 
 ```
-Cliente ──► tudominio.com.ar (Vercel · Next.js) ──► Supabase Postgres
-                                                └─► Supabase Storage (fotos)
+Cliente ──► bbm-store.vercel.app (Vercel · Next.js) ──► Supabase Postgres (productos, pedidos, usuarios)
+                                                    └─► Supabase Storage (fotos que subas desde el panel)
             └─► wa.me ─► WhatsApp del comercio
 ```
 
-## 1. Supabase
+Las 423 fotos del catálogo importado ya viajan con el código; Supabase guarda las que subas después desde el panel.
 
-1. Crear una cuenta en <https://supabase.com> y un proyecto nuevo (región **São Paulo** para menor latencia desde Argentina).
-   Guardá la contraseña de la base que te pide.
-2. **Base de datos:** *Project Settings → Database → Connection string* (o botón **Connect**). Copiá dos cadenas:
-   - **Transaction pooler** (puerto **6543**) → será `DATABASE_URL` en Vercel.
-   - **Session pooler** (puerto **5432**) → para correr las migraciones desde tu computadora.
-   Reemplazá `[YOUR-PASSWORD]` por la contraseña del paso 1.
-3. **Fotos:** *Storage → New bucket* → nombre `bbm-store`, marcá **Public bucket**. Límite sugerido: 10 MB, tipos `image/*`.
-4. **Claves:** *Project Settings → API*: copiá **Project URL** (`SUPABASE_URL`) y la clave **service_role**
-   (`SUPABASE_SERVICE_ROLE_KEY`). La service_role es secreta: solo va en Vercel, nunca en el navegador ni en el repositorio.
+## 1. Crear el proyecto en Vercel
 
-## 2. Preparar la base (una sola vez, desde tu computadora)
+1. Entrá a <https://vercel.com> y tocá **Sign Up → Continue with GitHub** (con la cuenta que tiene el repositorio
+   `nexostudios-admin/Branding-y-MKt`).
+2. **Add New… → Project** → elegí `Branding-y-MKt` → **Import**.
+   Si no aparece, tocá *Adjust GitHub App Permissions* y dale acceso a ese repositorio.
+3. En la pantalla de configuración:
+   - **Root Directory:** tocá *Edit* y elegí la carpeta **`bbm-store`**. (Es el único dato obligatorio de esta pantalla.)
+   - Framework: Next.js (se detecta solo). No cambies los comandos.
+   - **Environment Variables**: cargá estas tres (Name → Value):
 
-```bash
-cd bbm-store
-npm install
-# .env.local con la cadena "Session pooler" (puerto 5432)
-echo 'DATABASE_URL=postgresql://postgres.xxxx:TU-CLAVE@aws-0-sa-east-1.pooler.supabase.com:5432/postgres' > .env.local
+     | Name | Value |
+     |---|---|
+     | `AUTH_SECRET` | Una frase larga inventada, de **40 caracteres o más** (letras y números, sin espacios). Ej.: escribí tres palabras al azar con números. No la compartas. |
+     | `ADMIN_EMAIL` | El email con el que vas a entrar al panel. |
+     | `ADMIN_PASSWORD` | La contraseña del panel (10 caracteres o más). Después podés cambiarla desde el panel. |
 
-npm run db:migrar          # tablas, índices, extensiones y bloqueo de la API pública (RLS)
-npm run db:semilla         # categorías y configuración inicial
-ADMIN_PASSWORD="clave-larga-y-segura" npm run admin:crear -- tu@email.com "Tu Nombre" admin
-```
+     Opcional: `WHATSAPP_NUMERO` = tu WhatsApp en formato `549` + área sin 0 + número sin 15 (ej. `5492211234567`).
+     Si no lo tenés todavía, lo cargás después en Panel → Configuración.
+4. Tocá **Deploy**. **El primer deploy va a fallar o quedar sin datos porque todavía no hay base**: es normal, seguí con el paso 2.
 
-> No cargues los productos de demostración en producción (`db:demo`). Si los cargaste, borralos desde el tablero.
+## 2. Crear la base de datos (desde Vercel)
 
-## 3. Vercel
+1. En tu proyecto de Vercel: pestaña **Storage → Create Database → Supabase** (Marketplace) → **Continue**.
+2. Región: **São Paulo (sa-east-1)**. Plan: **Free**. Aceptá y creala.
+3. En la pantalla siguiente, conectala al proyecto `bbm-store` para los entornos **Production** y **Preview**.
+   Vercel carga solo las variables (`POSTGRES_URL`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, etc.).
 
-1. Crear una cuenta en <https://vercel.com> e **importar el repositorio** de GitHub.
-2. En la configuración del proyecto:
-   - **Root Directory:** `bbm-store`
-   - Framework: Next.js (se detecta solo). Comandos por defecto.
-3. **Environment Variables** (Production y Preview):
+## 3. Publicar de nuevo
 
-   | Variable | Valor |
-   |---|---|
-   | `DATABASE_URL` | Cadena **Transaction pooler** (puerto 6543) |
-   | `DATABASE_POOL_MAX` | `2` |
-   | `AUTH_SECRET` | Resultado de `openssl rand -base64 48` (distinto al de desarrollo) |
-   | `NEXT_PUBLIC_SITE_URL` | `https://tudominio.com.ar` (sin barra final) |
-   | `SUPABASE_URL` | Project URL de Supabase |
-   | `SUPABASE_SERVICE_ROLE_KEY` | Clave service_role |
-   | `SUPABASE_STORAGE_BUCKET` | `bbm-store` |
+1. Pestaña **Deployments** → en el último, menú **⋯ → Redeploy** (sin marcar “use existing build cache”).
+2. En el registro del deploy vas a ver:
+   ```
+   ✓ Migraciones aplicadas
+   ✓ Categorías y configuración inicial cargadas
+   ✓ Catálogo importado: 423 productos nuevos …
+   ✓ Usuario tu@email.com (admin) creado
+   ✓ Bucket de fotos "bbm-store" creado
+   ✓ Base lista para producción
+   ```
+3. Listo: la tienda queda en `https://<nombre-del-proyecto>.vercel.app` y el panel en `/admin`.
 
-   `SUPABASE_URL` tiene que estar cargada **antes** de compilar: Next.js la usa para autorizar las fotos.
-   Si la agregás después, hacé **Redeploy**.
-4. **Deploy.** Al terminar, entrá a `https://<proyecto>.vercel.app/admin` con el usuario creado en el paso 2.
-5. **Región de funciones:** *Settings → Functions → Region* → `São Paulo (gru1)`, la misma zona que la base.
+> **Rama.** Vercel publica como *Production* la rama principal del repositorio (`main`). Si el código está en otra
+> rama, en *Settings → Git → Production Branch* poné esa rama, o uní la rama a `main`.
 
-## 4. Dominio
+## 4. Primeros pasos en el panel
 
-### Comprar el dominio
-- `.com.ar`: en <https://nic.ar> (requiere CUIT/CUIL y clave fiscal).
-- `.com` u otros: en cualquier registrador (Namecheap, GoDaddy, Cloudflare, Google/Squarespace, Donweb, etc.).
+1. Entrá a `/admin` con `ADMIN_EMAIL` y `ADMIN_PASSWORD`.
+2. **Configuración → WhatsApp comercial**: cargá el número y tocá **Probar el enlace**.
+3. Revisá **Configuración → Entregas** y **Pagos y mensajes**.
+4. Por seguridad, cambiá la contraseña desde **Usuarios** y borrá `ADMIN_PASSWORD` de Vercel
+   (ya no se usa: el usuario se crea sólo si no hay ninguno).
+5. Hacé un pedido de prueba desde el celular y confirmá que te llega el WhatsApp.
 
-### Conectarlo a Vercel
-1. Vercel → proyecto → *Settings → Domains* → agregar `tudominio.com.ar` y `www.tudominio.com.ar`.
-   Elegí cuál es el principal; el otro redirige automáticamente.
-2. Vercel te muestra los registros a crear. Usá **exactamente** los valores que figuran ahí. Habitualmente son:
+## Qué pasa en cada deploy
 
-   | Tipo | Nombre | Valor |
-   |---|---|---|
-   | A | `@` (raíz) | `76.76.21.21` |
-   | CNAME | `www` | `cname.vercel-dns.com` |
+El script `vercel-build` (`scripts/preparar-produccion.mts`) corre antes de compilar y es seguro repetirlo:
 
-3. Dónde cargarlos:
-   - **Registrador con DNS propio** (.com, Cloudflare, etc.): en el panel DNS del registrador. En Cloudflare, dejá
-     los registros en modo “DNS only” (nube gris).
-   - **NIC Argentina (.com.ar):** NIC no aloja registros; hay que *delegar* el dominio a servidores DNS.
-     Opción simple: en *Mis dominios → Delegar*, cargá `ns1.vercel-dns.com` y `ns2.vercel-dns.com`, y Vercel
-     administra todo. Si el dominio también se usa para email, delegalo a un proveedor DNS (por ejemplo, Cloudflare
-     gratuito) y cargá ahí los registros de la tabla más los de tu correo.
-4. La propagación tarda de minutos a 24–48 h. Vercel emite el certificado HTTPS automáticamente.
-5. Actualizá `NEXT_PUBLIC_SITE_URL` con el dominio final y hacé **Redeploy**.
+- aplica migraciones pendientes y completa categorías nuevas sin pisar lo editado;
+- importa `catalogo/productos.json` **sólo si cambió** desde el último deploy (no pisa precio, stock ni publicación
+  editados en el panel; un producto borrado en el panel no vuelve salvo que cambie el catálogo);
+- crea el primer usuario del panel sólo si no existe ninguno;
+- carga `WHATSAPP_NUMERO` sólo si el número todavía está vacío en la configuración;
+- crea el bucket público de fotos en Supabase si falta.
 
-## 5. Antes de anunciar la tienda (checklist)
+## Dominio propio (opcional)
 
-- [ ] Panel → **Configuración**: número de WhatsApp real y botón “Probar el enlace”.
-- [ ] Teléfono visible, email, horario, redes y dirección (si hay local).
-- [ ] Modalidades de entrega con sus costos (o vacío = “a confirmar”) y medios de pago.
-- [ ] Textos de Envíos, Formas de pago y Cambios y devoluciones.
-- [ ] Productos de demostración **eliminados** (el tablero avisa si quedan).
-- [ ] Productos reales cargados con fotos, precio y stock.
-- [ ] Al menos un banner de campaña (si no hay, se muestra la portada institucional).
-- [ ] Hacer un pedido de prueba desde un celular y verificar que llegue el mensaje; después cancelarlo en el panel.
-- [ ] Opcional: IDs de Google Analytics y Meta Pixel en Configuración → Medición.
-- [ ] Opcional: enviar `https://tudominio.com.ar/sitemap.xml` en Google Search Console.
+*Settings → Domains → Add* `tudominio.com.ar` y seguí las instrucciones de DNS (en NIC.ar o tu proveedor). Después
+agregá la variable `NEXT_PUBLIC_SITE_URL` = `https://tudominio.com.ar` y hacé Redeploy (se usa en Google y en los links).
 
-## 6. Mantenimiento
+## Alternativa: base de Supabase creada a mano
 
-- **Copias de seguridad:** Supabase hace backups diarios en los planes pagos. En el gratuito, exportá periódicamente
-  (*Database → Backups* o `pg_dump` con la cadena Session pooler).
-- **Proyecto pausado:** Supabase pausa los proyectos gratuitos sin actividad por una semana; con una tienda en uso no
-  ocurre, pero si pasa, se reactiva desde el panel de Supabase.
-- **Actualizar el sitio:** cada `push` a la rama de producción en GitHub genera un despliegue nuevo en Vercel.
-- **Cambios en la base:** después de modificar `src/db/schema.ts`, `npm run db:generar` y luego `npm run db:migrar`
-  contra producción (con la cadena Session pooler) **antes** de desplegar el código nuevo.
-- **Olvido de contraseña del panel:** otro administrador la cambia en *Usuarios*, o se restablece con
-  `ADMIN_PASSWORD="nueva" npm run admin:crear -- email@… "Nombre" admin`.
+Si preferís crear el proyecto directamente en <https://supabase.com> (región São Paulo), cargá en Vercel:
+
+| Variable | Valor |
+|---|---|
+| `DATABASE_URL` | *Connect → Transaction pooler* (puerto **6543**), con tu contraseña |
+| `SUPABASE_URL` | *Project Settings → API → Project URL* |
+| `SUPABASE_SERVICE_ROLE_KEY` | Clave **service_role** (secreta) |
+
+Y hacé Redeploy. El resto es igual.
+
+## Problemas frecuentes
+
+| Síntoma | Solución |
+|---|---|
+| El deploy dice “Sin DATABASE_URL ni POSTGRES_URL” | Falta conectar la base (paso 2) o no se hizo Redeploy después. |
+| “AUTH_SECRET debe tener al menos 32 caracteres” | Alargá `AUTH_SECRET` y Redeploy. |
+| No puedo entrar al panel | Revisá `ADMIN_EMAIL`/`ADMIN_PASSWORD`. Si ya existía un usuario, el script no lo reemplaza. |
+| “La tienda todavía no configuró su número de WhatsApp” al confirmar | Cargalo en Panel → Configuración. |
+| Las fotos que subo no se ven | Verificá que `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` estén en Vercel y hacé Redeploy. |

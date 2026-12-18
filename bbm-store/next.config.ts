@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next';
 
-const supabase = process.env.SUPABASE_URL ? new URL(process.env.SUPABASE_URL) : null;
+const urlSupabase = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+const supabase = urlSupabase ? new URL(urlSupabase) : null;
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,

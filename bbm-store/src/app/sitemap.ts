@@ -1,3 +1,4 @@
+import { URL_SITIO } from '@/lib/sitio';
 import type { MetadataRoute } from 'next';
 import { and, eq } from 'drizzle-orm';
 import { db, schema } from '@/db';
@@ -6,7 +7,7 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  const sitio = URL_SITIO;
   const [prods, cats] = await Promise.all([
     db.select({ slug: schema.products.slug, updatedAt: schema.products.updatedAt }).from(schema.products).where(and(eq(schema.products.active, true), eq(schema.products.isDemo, false))),
     db.select({ slug: schema.categories.slug }).from(schema.categories).where(eq(schema.categories.active, true)),

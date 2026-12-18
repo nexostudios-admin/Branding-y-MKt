@@ -1,8 +1,9 @@
+import { URL_SITIO } from '@/lib/sitio';
 import type { Metadata, Viewport } from 'next';
 import { fuenteMarca, fuenteTexto } from './fuentes';
 import './globals.css';
 
-const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+const sitio = URL_SITIO;
 
 export const metadata: Metadata = {
   metadataBase: new URL(sitio),

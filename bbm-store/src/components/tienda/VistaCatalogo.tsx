@@ -1,3 +1,4 @@
+import { URL_SITIO } from '@/lib/sitio';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { Icono } from '@/components/ui/Icono';
@@ -15,7 +16,7 @@ export async function VistaCatalogo({ base, sp, fijos, titulo, descripcion, miga
 }) {
   const f = { ...leerFiltros(sp), ...fijos };
   const [res, fac, ajustes] = await Promise.all([listarProductos(f), facetas(f), leerAjustes()]);
-  const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  const sitio = URL_SITIO;
   const jsonMigas = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [{ nombre: 'Inicio', href: '/' }, ...migas].map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.nombre, ...(m.href ? { item: sitio + m.href } : {}) })),

@@ -1,3 +1,4 @@
+import { URL_SITIO } from '@/lib/sitio';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -32,7 +33,7 @@ export default async function Producto({ params }: P) {
   if (!r) notFound();
   const { producto: p, imagenes, variantes, categoria, padre } = r;
   const [rel, ajustes] = await Promise.all([relacionados(p.id, p.categoryId, padre?.id ?? null), leerAjustes()]);
-  const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  const sitio = URL_SITIO;
   const stockTotal = variantes.length ? variantes.reduce((s, v) => s + Math.max(0, v.stock), 0) : p.stock;
   const disponible = !p.trackStock || stockTotal > 0;
   const precios = variantes.length ? variantes.map((v) => v.price || p.price) : [p.price];

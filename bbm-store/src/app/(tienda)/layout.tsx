@@ -1,3 +1,4 @@
+import { URL_SITIO } from '@/lib/sitio';
 import { leerAjustes } from '@/lib/servidor/ajustes';
 import { leerCategorias } from '@/lib/servidor/catalogo';
 import { Cabecera } from '@/components/tienda/Cabecera';
@@ -12,7 +13,7 @@ export const dynamic = 'force-dynamic';
 
 export default async function LayoutTienda({ children }: { children: React.ReactNode }) {
   const [ajustes, categorias] = await Promise.all([leerAjustes(), leerCategorias()]);
-  const sitio = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  const sitio = URL_SITIO;
   const org = {
     '@context': 'https://schema.org', '@type': 'Store', name: ajustes.nombreTienda, url: sitio, logo: `${sitio}/marca/logo-azul.png`,
     ...(ajustes.telefonoVisible ? { telephone: ajustes.telefonoVisible } : {}),
