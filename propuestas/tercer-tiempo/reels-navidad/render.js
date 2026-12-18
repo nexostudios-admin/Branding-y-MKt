@@ -28,11 +28,12 @@ const probe = (f, q) => execFileSync('ffprobe', ['-v', 'error', ...q, '-of', 'cs
     }
   }
   const salidas = [];
-  for (const r of reels) {
+  const SOLO = (process.env.SOLO || '').split(',').filter(Boolean).map(Number); // ej. SOLO=10,11 rehace solo esos
+  for (const r of reels.filter(r => !SOLO.length || SOLO.includes(r.n))) {
     const src = path.join(ORIG, r.src);
     const [w, h] = probe(src, ['-select_streams', 'v:0', '-show_entries', 'stream=width,height']).split(',').map(Number);
     const dur = +probe(src, ['-show_entries', 'format=duration']);
-    const lay = w > h * 1.2 ? 'h' : h > w * 1.2 ? 'v' : 'c';
+    const lay = r.lay || (w > h * 1.2 ? 'h' : h > w * 1.2 ? 'v' : 'c'); // r.recorte saca franjas negras propias del video
     await abrir({ lay, n: r.n, total: reels.length, titulo: r.titulo, credito: r.credito });
     const H = await pg.evaluate(() => window.HUECO);
     const dis = path.join(TMP, `dis-${r.n}.png`);
@@ -41,7 +42,7 @@ const probe = (f, q) => execFileSync('ffprobe', ['-v', 'error', ...q, '-of', 'cs
     const D = dur.toFixed(3), py = H.y + H.h + 16;
     const fc = [
       `color=c=black:s=1920x1080:r=30:d=${D}[base]`,
-      `[0:v]fps=30,scale=${H.w}:${H.h}:force_original_aspect_ratio=increase,crop=${H.w}:${H.h},setsar=1[v]`,
+      `[0:v]${r.recorte ? 'crop=' + r.recorte + ',' : ''}fps=30,scale=${H.w}:${H.h}:force_original_aspect_ratio=increase,crop=${H.w}:${H.h},setsar=1[v]`,
       `[base][v]overlay=${H.x}:${H.y}[a]`,
       `[a][1:v]overlay=0:0[b]`,
       `[b][2:v]overlay=0:0:shortest=0[c]`,
