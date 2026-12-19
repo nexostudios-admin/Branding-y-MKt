@@ -32,6 +32,7 @@ button{cursor:pointer}
 .z .plate{background:#fff;border-radius:14px;padding:8px 14px;display:flex;align-items:center;box-shadow:inset 0 0 0 3px #e8301c}
 .z .plate img{height:114px}
 .z .plate.mash{box-shadow:inset 0 0 0 3px #4a6fd1;padding:10px 16px}.z .plate.mash img{height:78px}
+.z .plate.rica{box-shadow:inset 0 0 0 3px #86a052;padding:6px 14px}.z .plate.rica img{height:100px}
 .z .ini{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#b8ff3c,#21b33a);color:#06140a;font:400 46px/1 Bungee;box-shadow:0 0 0 5px #06140a,0 0 0 8px var(--lima)}
 .z .sep{width:3px;height:92px;border-radius:2px;flex:none;animation:sep .4s ease-out .75s both}
 .z .t{display:flex;flex-direction:column;gap:8px;color:#fff;min-width:0}
@@ -404,6 +405,7 @@ const SVG={
  nota:'<svg class="ico" viewBox="0 0 100 100" style="height:106px;--rot:-8deg"><circle cx="50" cy="50" r="45" fill="#ff3d7f" stroke="#05070a" stroke-width="4"/><path d="M40 70V26l32-8v42" fill="none" stroke="#fff" stroke-width="6"/><ellipse cx="33" cy="70" rx="10" ry="8" fill="#fff"/><ellipse cx="65" cy="62" rx="10" ry="8" fill="#fff"/></svg>',
  birras:'<div class="ico plate"><img src="img/birras-leon-logo-rojo.png" alt="Birras León"></div>',
  masherr:'<div class="ico plate mash"><img src="img/masherr-logo.png" alt="Masherr"></div>',
+ rica:'<div class="ico plate rica"><img src="img/rica-logo.png" alt="Rica Viandas"></div>',
 };
 // a/b vienen con marcas {pin} {ig}; los textos escritos por el operador ya llegan escapados
 const MINI={yt:'<svg class="mini" viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>',
@@ -698,7 +700,7 @@ function iniciar(D){
   const pesc=$('pesc'),prev=$('prev');
   const fit=()=>{pesc.style.transform=`scale(${prev.clientWidth/1920})`};addEventListener('resize',fit);fit();
   const toast=m=>{const t=$('toast');t.textContent=m;t.style.opacity=1;clearTimeout(t._t);t._t=setTimeout(()=>t.style.opacity=0,2400)};
-  const TECLAS='1234567qwertyuiopasdfghjklzxcvbnm'.split('');
+  const TECLAS=[...'1234567qwertyuiopasdfghjklzxcvbnm',',','.'];
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');

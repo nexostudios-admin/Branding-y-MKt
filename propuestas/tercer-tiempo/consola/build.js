@@ -56,6 +56,10 @@ const DATA = {
         card: { k: 'Sponsor', n: 'Birras León', s: '@birrasleon · Flores, CABA' } },
       { id: 'sp-masherr', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'masherr', sep: '#4a6fd1', sangria: true, a: '{ig}@masherrferreteria', b: 'masherrferreteria.com.ar · Hipólito Yrigoyen 4335, Villa Lynch',
         card: { k: 'Sponsor · nuevo', n: 'Masherr Ferretería', s: '@masherrferreteria · Villa Lynch, San Martín' } },
+      { id: 'sp-rica', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'rica', sep: '#86a052', sangria: true, a: '{ig}@rica_vianda', b: 'Viandas caseras saludables · Pedidos por WhatsApp {wa}<span>11 2846-6595</span>',
+        card: { k: 'Sponsor · nuevo', n: 'Rica Viandas', s: '@rica_vianda · WhatsApp 11 2846-6595' } },
+      { id: 'promo-rica', tab: 'PROMO EXCLUSIVA · RICA VIANDAS', izq: 'rica', sep: '#e8914a', sangria: true, a: 'Pedí con el código <em>TERCER TIEMPO</em>',
+        b: '<span>15% de descuento</span> · {wa}11 2846-6595 · {ig}@rica_vianda', card: { k: 'Promo', n: 'Promo Rica: 15% OFF', s: 'Código TERCER TIEMPO · 15% de descuento' } },
     ] },
     { titulo: 'Redes y participación', items: [
       { id: 'wa', tab: '¡PARTICIPÁ DEL VIVO!', izq: 'wa', a: 'Escribinos por WhatsApp <em>11 7343-4292</em>',
