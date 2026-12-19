@@ -1,6 +1,6 @@
 <title>Nexo Studios · Consola de zócalos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Kanit:ital,wght@1,600;1,800;1,900&family=Permanent+Marker&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Consola de zócalos de Nexo Studios, para los programas que llegan sin estructura de producción.
    Gráfica 16:9 (1920×1080) para vMix: mosca (logo del programa + Nexo), zócalos de equipo e invitados, zócalos de sponsors,
@@ -66,8 +66,8 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 /* ---------- Mosca ---------- */
 .mosca { position: absolute; right: 56px; top: 36px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .mosca.fuera, .zoc.fuera, .rot.fuera { visibility: hidden; }
-.mosca .logo-wrap { position: relative; width: 250px; }
-.mosca .logo-wrap img { width: 250px; max-height: 230px; object-fit: contain; display: block; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
+.mosca .logo-wrap { position: relative; width: var(--mosca-w, 250px); isolation: isolate; }
+.mosca .logo-wrap img { width: 100%; max-height: calc(var(--mosca-w, 250px) * .92); object-fit: contain; display: block; filter: drop-shadow(0 6px 18px rgba(0,0,0,.7)); }
 .mosca .nexo-mini { width: 132px; display: block; margin-top: 2px; filter: drop-shadow(0 3px 8px rgba(0,0,0,.8)); transition: opacity .4s; }
 .mosca .nexo-mini.fuera { opacity: 0; }
 /* Brillo que barre el logo: una banda clara recortada con la forma del logo */
@@ -215,6 +215,101 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 .chips.cuatro .ch-yt { padding: 0 8px; }
 .chips.cuatro .yt-btn { min-width: 186px; font-size: 25px; }
 
+/* ---------- Adornos que usan los temas de programa (apagados en el tema Nexo) ---------- */
+.halo, .aros, .chispa, .eq { display: none; }
+
+/* =====================================================================
+   TEMA · LA PREVIA TROPICAL — neón magenta y cian, cromo, ecualizador, palmeras.
+   Todo lo que se mueve "en loop" va por CSS (no lo cortan las entradas y salidas).
+   ===================================================================== */
+.tema-lpt { --mag: #ff2bd6; --mag2: #b318ff; --cian: #19d3ff; --violeta: #2a0b4d; --noche-lpt: #12051f; --amarillo: #6fe8ff; --rojo-osc: #9c0f8a; }
+.tema-lpt #previa.estudio { background:
+  radial-gradient(ellipse 50% 45% at 30% 35%, rgba(255,43,214,.20), transparent 70%),
+  radial-gradient(ellipse 40% 40% at 75% 60%, rgba(25,211,255,.16), transparent 70%),
+  repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 2px, transparent 2px 120px),
+  linear-gradient(180deg, #1c0833, #07020f 70%); }
+.tema-lpt .cromo { background: linear-gradient(180deg, #ffffff 0%, #f3eefc 40%, #b9b2cc 50%, #8d86a3 53%, #e9e4f5 66%, #ffffff 100%); -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(0 3px 0 #b3109c) drop-shadow(0 0 16px rgba(255,43,214,.55)) drop-shadow(0 7px 10px rgba(0,0,0,.65)); }
+.tema-lpt .cromo em { background: linear-gradient(180deg, #ff9cf0, var(--mag) 50%, #a3088f); -webkit-background-clip: text; background-clip: text; }
+.tema-lpt .tag { font-family: "Permanent Marker", var(--cond); font-style: normal; font-weight: 400; font-size: 27px; letter-spacing: .06em; padding: 2px 24px 0 16px;
+  background: linear-gradient(180deg, #ff6be6, var(--mag) 55%, #b80fa3); box-shadow: 0 0 16px rgba(255,43,214,.75), inset 0 1px 0 rgba(255,255,255,.45); animation: lpt-neon 5s linear infinite; }
+
+/* Mosca: el logo grande, con halo que late, dos aros de neón que giran, ecualizador, destellos y un vaivén suave */
+.tema-lpt .mosca { --mosca-w: 330px; right: 30px; top: 14px; gap: 6px; }
+.tema-lpt .mosca .logo-wrap img, .tema-lpt .mosca .logo-wrap .brillo-logo { animation: lpt-vaiven 6s ease-in-out infinite; transform-origin: 50% 55%; }
+.tema-lpt .mosca .logo-wrap img { filter: drop-shadow(0 0 14px rgba(255,43,214,.55)) drop-shadow(0 8px 18px rgba(0,0,0,.65)); }
+.tema-lpt .halo { display: block; position: absolute; left: 10%; top: 12%; width: 80%; aspect-ratio: 1; border-radius: 50%; z-index: -1;
+  background: radial-gradient(circle, rgba(255,43,214,.55), rgba(179,24,255,.30) 42%, rgba(25,211,255,.14) 60%, transparent 72%); filter: blur(16px);
+  animation: lpt-latido 1.26s ease-in-out infinite; }
+.tema-lpt .aros { display: grid; place-items: center; position: absolute; inset: 0; pointer-events: none;
+  filter: drop-shadow(0 0 4px rgba(255,255,255,.7)) drop-shadow(0 0 12px rgba(255,43,214,.75)); }
+.tema-lpt .aro { grid-area: 1 / 1; width: var(--aro-w, 88%); aspect-ratio: 1; margin-top: var(--aro-dy, 5%); border-radius: 50%;
+  background: conic-gradient(transparent 0 58%, rgba(25,211,255,.0) 58%, #19d3ff 79%, #ffffff 81%, transparent 81.6%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px)); mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px));
+  animation: lpt-gira 3.6s linear infinite; }
+.tema-lpt .aro.a2 { width: calc(var(--aro-w, 88%) + 5%); background: conic-gradient(from 180deg, transparent 0 60%, rgba(255,43,214,0) 60%, #ff2bd6 79%, #ffffff 81%, transparent 81.6%);
+  animation: lpt-gira 5.4s linear infinite reverse; }
+.tema-lpt .chispa { display: block; position: absolute; width: 34px; height: 34px; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle, #fff 0 12%, transparent 13%), conic-gradient(from 45deg, transparent 0 22%, #fff 25%, transparent 28% 47%, #fff 50%, transparent 53% 72%, #fff 75%, transparent 78% 97%, #fff 100%);
+  -webkit-mask: radial-gradient(circle, #000 0 30%, transparent 70%); mask: radial-gradient(circle, #000 0 30%, transparent 70%);
+  filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 10px var(--cian)); animation: lpt-chispa 4.2s ease-in-out infinite; }
+.tema-lpt .chispa.c1 { left: 12%; top: 26%; } .tema-lpt .chispa.c2 { left: 80%; top: 18%; animation-delay: -1.1s; }
+.tema-lpt .chispa.c3 { left: 70%; top: 66%; animation-delay: -2.3s; } .tema-lpt .chispa.c4 { left: 26%; top: 74%; animation-delay: -3.2s; }
+.tema-lpt .eq { display: flex; align-items: flex-end; gap: 4px; }
+.tema-lpt .eq i { width: 9px; height: 30%; border-radius: 2px 2px 0 0; background: linear-gradient(to top, var(--cian), #7a5cff 50%, var(--mag)) bottom / 100% var(--eq-h, 44px) no-repeat;
+  -webkit-mask: repeating-linear-gradient(to top, #000 0 5px, transparent 5px 7px); mask: repeating-linear-gradient(to top, #000 0 5px, transparent 5px 7px);
+  filter: drop-shadow(0 0 5px rgba(255,43,214,.6)); animation: lpt-eq .9s ease-in-out infinite; }
+.tema-lpt .eq i:nth-child(3n) { animation-duration: .72s; animation-delay: -.3s; } .tema-lpt .eq i:nth-child(3n+1) { animation-duration: 1.08s; animation-delay: -.5s; }
+.tema-lpt .eq i:nth-child(4n) { animation-duration: .63s; animation-delay: -.15s; } .tema-lpt .eq i:nth-child(5n+2) { animation-duration: 1.26s; animation-delay: -.8s; }
+.tema-lpt .eq-m { --eq-h: 40px; height: 40px; margin-top: -26px; }
+.tema-lpt .vivo { font-family: "Kanit", var(--cond); font-style: italic; font-weight: 800; font-size: 25px; letter-spacing: .1em; padding: 3px 18px 3px 14px;
+  background: rgba(18,5,31,.88); border: 2px solid var(--mag); box-shadow: 0 0 14px rgba(255,43,214,.8), inset 0 0 12px rgba(255,43,214,.35); animation: lpt-neon 7s linear infinite; }
+.tema-lpt .vivo span { color: #8fefff; font-weight: 600; }
+
+/* Zócalo: barra de vidrio violeta con neón que corre, logo que late rodeado de aros, nombre en cromo, ecualizador al final */
+.tema-lpt .zoc { left: 54px; bottom: 50px; }
+.tema-lpt .zoc .insignia { width: 236px; height: 160px; margin-right: -62px; animation: lpt-latido-logo 1.26s ease-in-out infinite; }
+.tema-lpt .zoc .insignia img { width: 236px; height: 214px; bottom: -28px; filter: drop-shadow(0 0 12px rgba(255,43,214,.6)) drop-shadow(0 8px 16px rgba(0,0,0,.7)); }
+.tema-lpt .zoc .insignia .brillo-logo { width: 236px; height: 214px; bottom: -28px; }
+.tema-lpt .zoc .insignia .aros { inset: auto 0 -28px 0; height: 214px; --aro-w: 86%; --aro-dy: 6%; }
+.tema-lpt .zoc .barra { min-height: 156px; padding: 18px 96px 24px 90px; gap: 8px;
+  background: radial-gradient(ellipse 60% 120% at 10% 0%, rgba(255,43,214,.16), transparent 70%), repeating-linear-gradient(90deg, rgba(255,255,255,.02) 0 1px, transparent 1px 6px),
+    linear-gradient(100deg, rgba(46,10,82,.95), rgba(20,5,40,.95) 55%, rgba(10,16,56,.95)); }
+.tema-lpt .zoc .barra::before { height: 4px; background: linear-gradient(90deg, var(--mag), var(--cian), #ffffff, var(--mag), var(--cian), var(--mag)) 0 0 / 200% 100%; animation: lpt-corre 3s linear infinite; }
+.tema-lpt .zoc .barra::after { height: 7px; background: linear-gradient(90deg, var(--cian), var(--mag), #ffffff, var(--cian), var(--mag), var(--cian)) 0 0 / 200% 100%; animation: lpt-corre 3s linear infinite reverse; }
+.tema-lpt .zoc .nom { font-family: "Kanit", var(--display); font-style: italic; font-weight: 900; font-size: 70px; line-height: 1; letter-spacing: .005em; padding: 0 12px 6px 0; }
+.tema-lpt .zoc .tit { font-family: "Kanit", var(--display); font-style: italic; font-weight: 900; font-size: 60px; line-height: 1; padding: 0 10px 6px 0; }
+.tema-lpt .zoc .sub, .tema-lpt .zoc .wa, .tema-lpt .zoc .promo, .tema-lpt .zoc .sub-libre { font-family: "Kanit", var(--cond); font-style: italic; font-weight: 600; }
+.tema-lpt .zoc .sub { font-size: 32px; letter-spacing: .02em; color: #9ff0ff; text-shadow: 0 0 12px rgba(25,211,255,.5); }
+.tema-lpt .zoc .wa .num { font-family: "Kanit", var(--display); font-weight: 800; color: #8ff2ff; text-shadow: 0 0 16px rgba(25,211,255,.6); }
+.tema-lpt .zoc .cuadros { width: 120px; margin-left: -56px; background: linear-gradient(180deg, #2a0a4d, #12051f); display: flex; align-items: flex-end; justify-content: center; padding: 0 0 18px 10px; box-sizing: border-box; }
+.tema-lpt .zoc .cuadros::after { background: linear-gradient(90deg, rgba(0,0,0,.4), transparent 50%); }
+.tema-lpt .eq-z { --eq-h: 92px; height: 92px; gap: 3px; }
+.tema-lpt .eq-z i { width: 7px; }
+.tema-lpt .chip { border-color: rgba(255,43,214,.45); background: linear-gradient(180deg, rgba(255,43,214,.14), rgba(25,211,255,.05)); }
+.tema-lpt .chip > b, .tema-lpt .chip .t2 b { font-family: "Kanit", var(--display); font-style: italic; font-weight: 800; }
+
+/* Contador y rotador con los colores del programa */
+.tema-lpt .cont .ojo { background: linear-gradient(180deg, #ff6be6, var(--mag) 55%, #a3088f); }
+.tema-lpt .cont .cuerpo { background: linear-gradient(100deg, rgba(46,10,82,.95), rgba(20,5,40,.95)); }
+.tema-lpt .cont .cuerpo::after, .tema-lpt .rot .caja::after { background: linear-gradient(90deg, var(--cian), var(--mag), var(--cian)) 0 0 / 200% 100%; animation: lpt-corre 3s linear infinite; }
+.tema-lpt .cont .cuadros, .tema-lpt .rot .cab b { background: linear-gradient(90deg, #2a0a4d, var(--mag2), var(--cian)); }
+.tema-lpt .cont .num { filter: drop-shadow(0 3px 0 #b3109c) drop-shadow(0 6px 10px rgba(0,0,0,.65)); font-family: "Kanit", var(--display); font-style: italic; font-weight: 900; }
+
+/* Piezas del programa: flotan y titilan como neón */
+.tema-lpt .pieza img { animation: lpt-flota 3.2s ease-in-out infinite; filter: drop-shadow(0 0 18px rgba(255,43,214,.45)) drop-shadow(0 10px 22px rgba(0,0,0,.55)); }
+
+@keyframes lpt-vaiven { 0%, 100% { transform: rotate(-1.8deg) translateY(0); } 50% { transform: rotate(1.8deg) translateY(-5px); } }
+@keyframes lpt-latido { 0%, 100% { opacity: .55; transform: scale(.93); } 16% { opacity: 1; transform: scale(1.07); } 40% { opacity: .75; transform: scale(.98); } }
+@keyframes lpt-latido-logo { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.045); } 34% { transform: scale(.995); } }
+@keyframes lpt-gira { to { transform: rotate(360deg); } }
+@keyframes lpt-eq { 0%, 100% { height: 18%; } 28% { height: 100%; } 52% { height: 42%; } 74% { height: 78%; } }
+@keyframes lpt-chispa { 0%, 62%, 100% { transform: scale(0) rotate(0deg); opacity: 0; } 74% { transform: scale(1.1) rotate(60deg); opacity: 1; } 86% { transform: scale(.35) rotate(110deg); opacity: .5; } }
+@keyframes lpt-corre { to { background-position: -200% 0; } }
+@keyframes lpt-neon { 0%, 90%, 100% { opacity: 1; } 91% { opacity: .45; } 92% { opacity: 1; } 94% { opacity: .6; } 95% { opacity: 1; } }
+@keyframes lpt-flota { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+@media (prefers-reduced-motion: reduce) { .tema-lpt * { animation-duration: 0s !important; } }
+
 /* ---------- Panel ---------- */
 body:not(.modo-control) #panel { display: none !important; }
 body.modo-control #marco { right: 460px; }
@@ -306,9 +401,9 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     <div id="previa"></div>
 
     <div class="zoc fuera" id="zoc" aria-live="polite">
-      <div class="insignia"><img data-logo alt=""><i class="brillo-logo"></i></div>
+      <div class="insignia"><span class="aros"><i class="aro a1"></i><i class="aro a2"></i></span><img data-logo alt=""><i class="brillo-logo"></i></div>
       <div class="barra" id="z-barra"></div>
-      <div class="cuadros"></div>
+      <div class="cuadros"><span class="eq eq-z"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
       <i class="cursor" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 3l19 15-8.6 1.2 5 9.6-4 2-5-9.7L6 27z" fill="#fff" stroke="#111" stroke-width="1.8" stroke-linejoin="round"/></svg></i><b class="onda-click" aria-hidden="true"></b>
     </div>
 
@@ -326,7 +421,9 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     <div class="pieza fuera" id="pieza" aria-live="polite"><div class="marco-pz"><img id="pz-img" alt=""><i class="brillo-logo" id="pz-brillo"></i></div></div>
 
     <div class="mosca" id="mosca">
-      <div class="logo-wrap"><img data-logo alt=""><i class="brillo-logo"></i></div>
+      <div class="logo-wrap"><i class="halo"></i><span class="aros"><i class="aro a1"></i><i class="aro a2"></i></span><img data-logo alt=""><i class="brillo-logo"></i>
+        <b class="chispa c1"></b><b class="chispa c2"></b><b class="chispa c3"></b><b class="chispa c4"></b></div>
+      <span class="eq eq-m"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
       <div class="vivo" id="vivo"><i></i>En vivo <span id="vivo-txt"></span></div>
       <img class="nexo-mini" id="nexo-mini" data-nexo alt="Nexo Studios">
     </div>
@@ -341,13 +438,18 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   <p class="nota">Esta es la ventana de control del mago. vMix carga el <b>link de la salida</b> de acá abajo; todo se sincroniza solo por internet.</p>
 
   <h4>Programa</h4>
+  <label for="g-programa">Programa en el aire (cada uno con su branding y sus textos)</label>
+  <select id="g-programa"></select>
   <div class="dos">
     <div><label for="g-prog">Nombre del programa</label><input id="g-prog" type="text" autocomplete="off"></div>
     <div><label for="g-vivo2">Al lado de “En vivo”</label><input id="g-vivo2" type="text" autocomplete="off"></div>
   </div>
   <label for="g-logo">Logo del programa (va en la mosca y en los zócalos; PNG transparente va mejor, si es JPG con fondo negro se lo saca solo)</label>
   <div class="mini-logo" id="g-logo-vista"></div>
-  <label class="chk"><input id="g-nexo" type="checkbox"> Logo de Nexo Studios debajo de la mosca</label>
+  <div class="dos">
+    <div><label for="g-tam">Tamaño de la mosca (px de ancho)</label><input id="g-tam" type="text" inputmode="numeric" autocomplete="off"></div>
+    <div><label>&nbsp;</label><label class="chk" style="margin-top:4px"><input id="g-nexo" type="checkbox"> Nexo Studios debajo de la mosca</label></div>
+  </div>
   <p class="nota">Sin logo, la consola usa el de Nexo Studios en todos lados.</p>
 
   <h4>Sala para vMix</h4>
@@ -476,6 +578,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   <div class="botones"><button type="button" id="b-copiar">Copiar textos</button><button type="button" id="b-pegar">Cargar textos pegados</button><button type="button" id="b-reset">Volver a los textos de fábrica</button></div>
   <label for="i-json">Textos (incluye los logos cargados)</label><textarea id="i-json" rows="3" spellcheck="false"></textarea>
   <div class="estado" id="estado" role="status"></div>
+  <div class="botones" style="margin-top:18px" id="b-salir-caja" hidden><button type="button" id="b-salir">Cerrar sesión</button></div>
 </aside>
 
 <script>
@@ -486,7 +589,6 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   "use strict";
   var NEXO = "{{IMG:nexo.png}}";
   var TECLAS_SP = "qwertyuiop", TECLAS_CTA = "asdfg", TECLAS_PZ = "hkz";
-  var CLAVE = "nexo-consola-zocalos-v1";
   var ICONO_WA = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><path fill="#fff" d="M20 8.5a11.5 11.5 0 0 0-9.9 17.3L8.6 31.4l5.8-1.5A11.5 11.5 0 1 0 20 8.5Zm0 2.1a9.4 9.4 0 1 1-4.8 17.5l-.4-.2-3.3.9.9-3.2-.2-.4A9.4 9.4 0 0 1 20 10.6Zm-3.8 4.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.3-1.1c-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.6-2.8-1.8-1-.9-1.7-2-1.9-2.4-.2-.4 0-.5.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.6l-1.1-2.6c-.2-.6-.5-.6-.7-.6h-.6Z"/></svg>';
   var PULGAR = "M7 21h7v20H7zM18 40V21l8-13c1.6-2.6 5.6-1.6 5.6 1.6V18h9.2c2.6 0 4.5 2.5 3.8 5l-4 14c-.5 1.8-2.1 3-3.9 3z";
   var ICONO_LIKE = '<svg class="vacio" viewBox="0 0 48 48" aria-hidden="true"><path d="' + PULGAR + '" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>' +
@@ -499,42 +601,75 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   var ICONO_YT_R = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="7" width="38" height="26" rx="8" fill="#ff0000"/><path d="M16 13.5v13l11-6.5z" fill="#fff"/></svg>';
   var ONDA = '<span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>';
 
-  /* Textos de fábrica: el programa que se carga al abrir la consola por primera vez (o con “Volver a los textos de fábrica”).
-     Para otro programa: se cambia desde el panel, o acá y se vuelve a armar con build.py. */
-  var FABRICA = {
-    prog: { nom: "La Previa Tropical", logo: "{{IMG:piezas/la-previa-tropical-logo.png}}", nexo: true },
-    wa: "+54 9 11 7343-4292",
-    vivo: "· Sábado 22 h",
-    ig: "@lapreviatropical2026",
-    yt: "@lapreviatropical",
-    tt: "@lapreviatropical",
-    redesTag: "Sumate a La Previa",
-    rotTag: "Acompañan",
-    rotSeg: 6,
-    cont1: "Personas",
-    cont2: "Viendo ahora",
-    personas: [
-      { nom: "Los Chicos de la Vía", rol: "Banda invitada", extra: "En vivo en La Previa Tropical" },
-      { nom: "La Superkumbiamba de Fabio", rol: "Banda invitada", extra: "LSKF" },
-      { nom: "Dani Torres", rol: "Artista invitado", extra: "@danieltorres_historias" }
-    ],
-    piezas: [
-      { nom: "Dani Torres · En vivo", img: "{{IMG:piezas/dani-torres-en-vivo.png}}", pos: "abajo" },
-      { nom: "Dani Torres · Seguilo en Instagram", img: "{{IMG:piezas/dani-torres-seguilo.png}}", pos: "abajo" },
-      { nom: "La Previa Tropical · Redes", img: "{{IMG:piezas/la-previa-tropical-redes.png}}", pos: "abajo" }
-    ],
-    sponsors: [
-      { vol: "Transmite", nom: "LPT Stream", promo: "Seguí el vivo en YouTube · *@lapreviatropical*", logo: "{{IMG:piezas/lpt-stream.png}}", fondo: "#07040f", rot: true },
-      { vol: "Desde el estudio de", nom: "Nexo Studios", promo: "Hacé tu programa en Nexo · *@nexo.studios.ar*", logo: "{{IMG:nexo.png}}", fondo: "#0a1029", rot: true }
-    ],
-    ctas: [
-      { tag: "Saludos", tit: "Mandá tu *saludo*", txt: "Escribinos por WhatsApp al", red: "wa", dato: "" },
-      { tag: "Seguinos", tit: "Seguí a *La Previa Tropical*", txt: "En Instagram", red: "ig", dato: "" },
-      { tag: "TikTok", tit: "Seguinos en *TikTok*", txt: "Buscanos como", red: "tt", dato: "" },
-      { tag: "Seguilo", tit: "Seguí a *Dani Torres*", txt: "En Instagram", red: "ig", dato: "@danieltorres_historias" }
-    ],
-    libre: { tag: "Especial", tit: "Los Chicos de la Vía *en vivo*", sub: "Sábado 19 de diciembre · *La Previa Tropical*" }
+  /* Programas: la consola es de Nexo, cada programa trae su branding (tema) y sus textos de fábrica.
+     Para sumar un programa: una entrada acá (y su tema en el CSS, ".tema-<id>"), sus imágenes en assets/ y build.py. */
+  var PROGRAMAS = {
+    lpt: { nom: "La Previa Tropical", tema: "lpt", fabrica: {
+      prog: { nom: "La Previa Tropical", logo: "{{IMG:piezas/la-previa-tropical-logo.png}}", nexo: false, tam: 330 },
+      wa: "+54 9 11 7343-4292",
+      vivo: "· Sábado 22 h",
+      ig: "@lapreviatropical2026",
+      yt: "@lapreviatropical",
+      tt: "@lapreviatropical",
+      redesTag: "Sumate a La Previa",
+      rotTag: "Acompañan",
+      rotSeg: 6,
+      cont1: "Personas",
+      cont2: "Viendo ahora",
+      personas: [
+        { nom: "Los Chicos de la Vía", rol: "En vivo", extra: "Banda invitada" },
+        { nom: "La Superkumbiamba de Fabio", rol: "En vivo", extra: "LSKF · Banda invitada" },
+        { nom: "Dani Torres", rol: "En vivo", extra: "@danieltorres_historias" }
+      ],
+      piezas: [
+        { nom: "Dani Torres · En vivo", img: "{{IMG:piezas/dani-torres-en-vivo.png}}", pos: "abajo" },
+        { nom: "Dani Torres · Seguilo en Instagram", img: "{{IMG:piezas/dani-torres-seguilo.png}}", pos: "abajo" },
+        { nom: "La Previa Tropical · Redes", img: "{{IMG:piezas/la-previa-tropical-redes.png}}", pos: "abajo" }
+      ],
+      sponsors: [],
+      ctas: [
+        { tag: "Saludos", tit: "Mandá tu *saludo*", txt: "Escribinos por WhatsApp al", red: "wa", dato: "" },
+        { tag: "Seguinos", tit: "Seguí a *La Previa*", txt: "En Instagram", red: "ig", dato: "" },
+        { tag: "TikTok", tit: "Seguinos en *TikTok*", txt: "Buscanos como", red: "tt", dato: "" },
+        { tag: "Seguilo", tit: "Seguí a *Dani Torres*", txt: "En Instagram", red: "ig", dato: "@danieltorres_historias" }
+      ],
+      libre: { tag: "Esta noche", tit: "Cumbia *en vivo*", sub: "Sábado 19 de diciembre · *La Previa Tropical*" }
+    } },
+    nexo: { nom: "Nexo Studios · genérico", tema: "nexo", fabrica: {
+      prog: { nom: "Nexo Studios", logo: "", nexo: true, tam: 250 },
+      wa: "+54 9 11 7343-4292",
+      vivo: "",
+      ig: "@nexo.studios.ar",
+      yt: "",
+      tt: "",
+      redesTag: "Sumate",
+      rotTag: "Acompañan",
+      rotSeg: 6,
+      cont1: "Personas",
+      cont2: "Viendo ahora",
+      personas: [ { nom: "Nombre Apellido", rol: "Conducción", extra: "" } ],
+      piezas: [],
+      sponsors: [ { vol: "Desde el estudio de", nom: "Nexo Studios", promo: "Hacé tu programa en Nexo · *@nexo.studios.ar*", logo: "{{IMG:nexo.png}}", fondo: "#0a1029", rot: true } ],
+      ctas: [ { tag: "Tu mensaje", tit: "Dejá tu *mensaje*", txt: "Escribinos por WhatsApp al", red: "wa", dato: "" } ],
+      libre: { tag: "Último momento", tit: "Escribí el *título* acá", sub: "Y una bajada si hace falta" }
+    } }
   };
+  var CLAVE_PROG = "nexo-consola-programa";
+  var PROG_ID = (function () {
+    var q = new URLSearchParams(location.search).get("programa"), g = "";
+    try { g = localStorage.getItem(CLAVE_PROG) || ""; } catch (e) {}
+    var id = q || g || "lpt"; return PROGRAMAS[id] ? id : "lpt";
+  })();
+  var TEMA = PROGRAMAS[PROG_ID].tema, FABRICA = PROGRAMAS[PROG_ID].fabrica;
+  var CLAVE = "nexo-consola-v2-" + PROG_ID;
+  function cambiarPrograma(id) {
+    if (!PROGRAMAS[id] || id === PROG_ID) return;
+    try { localStorage.setItem(CLAVE_PROG, id); } catch (e) {}
+    var q = new URLSearchParams(location.search);
+    if (!q.has("programa")) { location.reload(); return; }
+    q.delete("programa");
+    location.replace(location.href.split(/[?#]/)[0] + (q.toString() ? "?" + q.toString() : "") + location.hash);
+  }
 
   function copia(o) { return JSON.parse(JSON.stringify(o)); }
   /* Las imágenes de fábrica son pesadas: en la memoria del navegador se guardan como "@fab:clave" y se recuperan al leer */
@@ -553,6 +688,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     if (!T.prog) T.prog = copia(FABRICA.prog);
     if (!Array.isArray(T.piezas)) T.piezas = copia(FABRICA.piezas);
     if (T.tt == null) T.tt = "";
+    if (!T.prog.tam) T.prog.tam = FABRICA.prog.tam || 250;
     T.ctas.forEach(function (x) { if (!x.red) x.red = "wa"; if (x.dato == null) x.dato = ""; });
     return T;
   }
@@ -581,8 +717,9 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function leerModo() {
     var m = /^#(salida|mosca|png|botonera)(?:=(.*))?$/.exec(location.hash);
     modo = m ? m[1] : "control";
-    document.body.className = "modo-" + modo;
-    if (modo === "salida" && m[2]) paqueteAplicar(m[2]); /* lo que manda la botonera por vMix (BrowserNavigate) */
+    if (window.SOLO_AIRE && modo !== "salida" && modo !== "mosca") modo = "salida"; /* la página de AIRE no abre el panel */
+    document.body.className = "modo-" + modo + " tema-" + TEMA;
+    if (modo === "salida" && m && m[2]) paqueteAplicar(m[2]); /* lo que manda la botonera por vMix (BrowserNavigate) */
     if (modo === "botonera") botArmar();
     escalar(); render();
   }
@@ -883,6 +1020,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     var b = document.body, T = S.textos;
     ponerLogos();
     $("nexo-mini").classList.toggle("fuera", !(T.prog && T.prog.nexo !== false && T.prog.logo));
+    $("mosca").style.setProperty("--mosca-w", (Number(T.prog.tam) || 250) + "px");
     if (modo !== "control") { b.classList.remove("bg-negro", "bg-verde", "bg-transparente"); b.classList.add("bg-" + S.fondo); }
     var soloMosca = modo === "mosca";
     if (modo !== "png") capaRender("mosca", S.mosca || soloMosca, "mosca", moscaEntrada, moscaSalida, moscaBrillo);
@@ -934,6 +1072,8 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     var T = S.textos;
     $("x-tag").value = T.libre.tag || ""; $("x-tit").value = T.libre.tit || ""; $("x-sub").value = T.libre.sub || "";
     $("yt-fuente").value = S.yt.fuente || ""; $("yt-key").value = S.yt.key || "";
+    $("g-programa").innerHTML = Object.keys(PROGRAMAS).map(function (k) { return '<option value="' + k + '"' + (k === PROG_ID ? " selected" : "") + ">" + esc(PROGRAMAS[k].nom) + "</option>"; }).join("");
+    $("g-tam").value = T.prog.tam || "";
     $("g-prog").value = (T.prog && T.prog.nom) || ""; $("g-vivo2").value = T.vivo || ""; $("g-nexo").checked = T.prog.nexo !== false; $("g-tt").value = T.tt || "";
     $("g-logo-vista").innerHTML = (T.prog.logo ? '<img class="oscuro" src="' + T.prog.logo + '" alt="">' : "") + '<input id="g-logo" type="file" accept="image/*">' +
       (T.prog.logo ? '<button type="button" id="b-sin-logo-prog">Usar el de Nexo</button>' : "");
@@ -1095,6 +1235,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     else if (b.dataset.sinLogo) { T.sponsors[Number(b.dataset.sinLogo)].logo = ""; guardar(); armarTextos(); render(); }
     else if (b.id === "b-mas-persona") { T.personas.push({ nom: "Nombre Apellido", rol: "Invitado", extra: "" }); guardar(); armarTextos(); render(); }
     else if (b.id === "b-mas-pieza") { T.piezas.push({ nom: "Pieza " + (T.piezas.length + 1), img: "", pos: "abajo" }); guardar(); armarTextos(); render(); }
+    else if (b.id === "b-salir") { try { localStorage.removeItem("nexo-consola-llave"); } catch (e) {} location.reload(); }
     else if (b.id === "b-sin-logo-prog") { T.prog.logo = ""; guardar(); armarTextos(); render(); }
     else if (b.id === "b-mas-sponsor") { T.sponsors.push({ vol: "Acompaña", nom: "Sponsor", promo: "", logo: "", fondo: "#ffffff", rot: true }); guardar(); armarTextos(); render(); }
     else if (b.id === "b-mas-cta") { T.ctas.push({ tag: "Participá", tit: "Título *resaltado*", txt: "Escribinos al", red: "wa", dato: "" }); guardar(); armarTextos(); render(); }
@@ -1127,6 +1268,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     else if (id === "g-wa") T.wa = el.value;
     else if (id === "g-vivo2") T.vivo = el.value;
     else if (id === "g-prog") T.prog.nom = el.value;
+    else if (id === "g-tam") T.prog.tam = Math.max(120, Math.min(520, Number(el.value.replace(/\D/g, "")) || 0)) || "";
     else if (id === "g-tt") T.tt = el.value;
     else if (id === "g-rot-tag") T.rotTag = el.value;
     else if (id === "g-rot-seg") T.rotSeg = el.value;
@@ -1143,6 +1285,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     var el = ev.target, T = S.textos;
     if (el.id === "g-logo") { leerImagen(el.files && el.files[0], 640, 560, function (u) { T.prog.logo = u; guardar(); armarTextos(); render(); aviso("Logo del programa cargado."); }); return; }
     if (el.id === "g-nexo") { T.prog.nexo = el.checked; guardar(); render(); return; }
+    if (el.id === "g-programa") { cambiarPrograma(el.value); return; }
     var m = /^(s[lor]|z[ip]|cr)-(\d+)$/.exec(el.id); if (!m) return;
     var i = +m[2];
     if (m[1] === "zi") { leerImagen(el.files && el.files[0], 1400, 520, function (u) { T.piezas[i].img = u; vivo.pz = undefined; guardar(); armarTextos(); render(); aviso("Pieza cargada."); }); return; }
@@ -1161,6 +1304,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function paquete() { return b64(JSON.stringify({ e: estadoAlAire(), t: sinLogos(S.textos), l: S.textos.libre, y: S.yt && S.yt.on ? S.yt : null })); }
   function paqueteAplicar(p) {
     var d; try { d = JSON.parse(deb64(decodeURIComponent(p))); } catch (e) { return; }
+    if (d.e && d.e.prog && d.e.prog !== PROG_ID && PROGRAMAS[d.e.prog]) { cambiarPrograma(d.e.prog); return; }
     recibiendo = true;
     try {
       if (d.e) Object.assign(S, d.e);
@@ -1191,8 +1335,8 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       .then(function () { vmPintar(true); return true; }, function () { vmPintar(false); return false; });
   }
   function linkSalida(conEstado) {
-    var c = sala ? sala.codigo() : "", base = location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
-    q.delete("sala"); if (c) q.set("sala", c);
+    var c = sala ? sala.codigo() : "", base = window.BASE_AIRE || location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
+    q.delete("sala"); q.delete("programa"); if (c) q.set("sala", c); q.set("programa", PROG_ID);
     return base + (q.toString() ? "?" + q.toString() : "") + "#salida" + (conEstado ? "=" + paquete() : "");
   }
   var vmReloj = null, vmUlt = 0;
@@ -1341,7 +1485,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     });
     return t;
   }
-  function estadoAlAire() { var e = { capa: S.capa, mosca: S.mosca, vivo: S.vivo, rot: S.rot, cont: S.cont, fondo: S.fondo }; if (!S.yt.on) e.vistas = S.vistas; return e; }
+  function estadoAlAire() { var e = { prog: PROG_ID, capa: S.capa, mosca: S.mosca, vivo: S.vivo, rot: S.rot, cont: S.cont, fondo: S.fondo }; if (!S.yt.on) e.vistas = S.vistas; return e; }
   function salaEnviar() {
     if (!sala || recibiendo || !esMando()) return;
     sala.enviar("estado", estadoAlAire(), 80);
@@ -1352,6 +1496,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function salaRecibir(k, d) {
     recibiendo = true;
     try {
+      if (k === "estado" && d && d.prog && d.prog !== PROG_ID && PROGRAMAS[d.prog] && !esMando()) { cambiarPrograma(d.prog); return; }
       if (k === "estado") Object.assign(S, d);
       else if (k === "textos" && d && Array.isArray(d.sponsors)) { var lib = S.textos.libre; S.textos = completar(Object.assign(copia(FABRICA), conLogos(d))); S.textos.libre = lib || copia(FABRICA.libre); }
       else if (k === "libre" && d) S.textos.libre = d;
@@ -1368,8 +1513,8 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     $("sala-estado").textContent = t; $("sala-punto").classList.toggle("ok", !!ok);
   }
   function salaLinks() {
-    var c = sala ? sala.codigo() : "", base = location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
-    q.delete("sala"); if (c) q.set("sala", c);
+    var c = sala ? sala.codigo() : "", base = window.BASE_AIRE || location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
+    q.delete("sala"); q.delete("programa"); if (c) q.set("sala", c); q.set("programa", PROG_ID);
     var qs = q.toString() ? "?" + q.toString() : "";
     $("sala-link").value = base + qs + "#salida"; if ($("bt-link")) $("bt-link").value = base + qs + "#salida"; $("sala-mosca").value = base + qs + "#mosca"; $("sala-cod").value = c;
   }
@@ -1478,6 +1623,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   window.__t = function (ms) { document.getAnimations().forEach(function (a) { a.currentTime = ms; }); };
   window.__textos = function () { return S.textos; };
 
+  if (window.CON_LOGIN) $("b-salir-caja").hidden = false;
   armarTextos();
   leerModo();
   salaIniciar();

@@ -1,22 +1,25 @@
 # Nexo Studios · Consola de zócalos
 
-La gráfica en vivo de Nexo para los programas que llegan **sin estructura de producción**: mosca, zócalos de equipo e invitados, sponsors, carteles de participación, redes, piezas propias del programa, contador y rotador de sponsors, en 1920×1080 para vMix. Es la misma consola que armamos para Hablemos de Mecánica, pero con **la marca de Nexo** (azul eléctrico, cromo y el rojo de la X, con franjas diagonales) y el **programa como dato**: cada programa pone su nombre y su logo, y todo lo demás es de Nexo.
+La consola de gráfica en vivo de Nexo para los programas que llegan **sin estructura de producción**: mosca, zócalos, piezas, sponsors, carteles, redes, contador y rotador, en 1920×1080 para vMix. La consola es de Nexo, pero **cada programa sale con su propio branding** (tema, logo, textos de fábrica). Se elige el programa en el panel y la salida de vMix cambia sola.
 
 ![Vista previa](vista-previa.jpg)
 
-> **Cargado de fábrica (sáb. 19/12/2026): especial de La Previa Tropical.** Logo del programa y las piezas que mandó su equipo (Drive): Dani Torres en vivo, “Lo pueden seguir en danieltorres_historias” y el banner de redes. Invitados: Los Chicos de la Vía, La Superkumbiamba de Fabio (LSKF) y Dani Torres. Redes: YouTube @lapreviatropical, Instagram @lapreviatropical2026, TikTok @lapreviatropical. Sponsors: LPT Stream (transmite) y Nexo Studios. WhatsApp: el de Nexo, +54 9 11 7343-4292.
+## La web (para el mago)
 
-## Para hoy, en 5 pasos
+- **Panel:** https://nexostudios-admin.github.io/Branding-y-MKt/consola-nexo/ · usuario `Mago`, contraseña `Mago23`. El panel viaja cifrado (AES-GCM, clave PBKDF2 a partir de usuario y contraseña): sin la contraseña no se ve nada. El navegador recuerda la sesión; **Cerrar sesión** está abajo de todo en el panel.
+- **Salida para vMix:** `aire.html?sala=…&programa=…#salida`. No se arma a mano: se copia de “Sala para vMix” en el panel. En vMix: *Add Input → Web Browser*, pegar, 1920×1080, Overlay 1. La salida no pide contraseña, pero sin el código de sala no recibe nada.
+- **Solo la mosca** (opcional, otro input): el segundo link de la misma sección.
+- **Botonera:** el link “Abrir la botonera” en el panel. Habla directo con la API de vMix (Settings → Web Controller → Enable, puerto 8088).
+- **Si algo falla:** en `png/` (o `Nexo_consola_PNG.zip`) están todos los zócalos como PNG transparentes. `Nexo_consola_zocalos.html` es la consola entera en un solo archivo, sin contraseña, para abrir sin internet.
 
-1. En la compu de vMix, abrir **`Nexo_consola_zocalos.html`** con Chrome (es un solo archivo, trae todo adentro). Esa ventana es el **panel**.
-2. Copiar el **link de la salida** (sección “Sala para vMix”) y en vMix: *Add Input → Web Browser*, pegarlo, 1920×1080, título **Grafica**. Ponerlo en el Overlay 1.
-3. Revisar en el panel: nombre del programa, “Al lado de En vivo” (· Sábado 22 h), invitados, carteles.
-4. Para botones grandes, **Abrir la botonera** (`#botonera`): habla directo con vMix por su API (Settings → Web Controller → Enable, puerto 8088). No depende de internet.
-5. Si algo falla: en `png/` (o `Nexo_consola_PNG.zip`) están todos los zócalos como PNG transparentes, para cargarlos en vMix como imagen.
+## Programas
 
-## Para otro programa
+| Programa | Tema | Qué trae de fábrica |
+| --- | --- | --- |
+| **La Previa Tropical** (`lpt`) · especial sáb. 19/12/2026 | Neón magenta y cian, cromo con extrusión, ecualizador | Mosca grande (330 px) con el logo animado: vaivén, halo al pulso, aros de neón que giran, destellos y ecualizador. Zócalos de las bandas en vivo: Los Chicos de la Vía, La Superkumbiamba de Fabio (LSKF) y Dani Torres, con insignia que late, líneas de neón que corren y ecualizador. Piezas del Drive (Dani Torres en vivo, “Seguilo”, banner de redes). Carteles: Saludos (WhatsApp de Nexo), Instagram, TikTok, Dani Torres. Sin sponsors. |
+| **Nexo genérico** (`nexo`) | Marca Nexo (azul eléctrico, cromo, rojo de la X) | Base vacía para un programa nuevo. |
 
-En el panel, sección **Programa**: nombre, logo (si es JPG con fondo negro, el fondo se saca solo al cargarlo) y si va el logo chico de Nexo debajo de la mosca. Sin logo, la consola usa el de Nexo en todos lados. Después: equipo e invitados, piezas, sponsors, carteles y redes. Con **Copiar textos** se guarda todo el programa en un texto, y con **Cargar textos pegados** se vuelve a poner (sirve para tener un texto por programa). Para dejar otro programa “de fábrica”, se cambia `FABRICA` en `fuente.html` y se arma de nuevo.
+**Agregar un programa:** en `fuente.html`, sumar una entrada a `PROGRAMAS` (`nom`, `tema`, `fabrica` con logo, personas, piezas, sponsors, ctas y redes), poner sus imágenes en `assets/` y, si tiene branding propio, un bloque CSS `.tema-<id>` (ver `.tema-lpt` como modelo). Después `python3 build.py` y publicar `web/`. Cada programa guarda lo suyo por separado en el navegador (`nexo-consola-v2-<id>`).
 
 ## Qué hay en pantalla
 
@@ -33,7 +36,7 @@ En el panel, sección **Programa**: nombre, logo (si es JPG con fondo negro, el 
 | Rotador de sponsors | Abajo a la derecha | `J` |
 | Sacar zócalo · sacar zócalo y rotador · fondo de la salida · pantalla completa | | `0` · `L` · `B` · `F` |
 
-Una sola capa abajo a la vez (persona, pieza, sponsor o cartel): la que entra saca a la anterior. En los textos, lo que va entre `*asteriscos*` sale en rojo en los títulos y en celeste en las bajadas y promos.
+Una sola capa abajo a la vez (persona, pieza, sponsor o cartel): la que entra saca a la anterior. En los textos, lo que va entre `*asteriscos*` sale resaltado (rojo en el tema Nexo, magenta en La Previa Tropical).
 
 ## Cómo se sincroniza
 
@@ -41,9 +44,10 @@ Igual que en Hablemos de Mecánica (`sala.js`): el panel manda cada cambio a una
 
 Las imágenes no viajan por la sala: las de fábrica van adentro del archivo y las que se cargan desde el panel quedan en esa compu. Si se carga un logo o una pieza nueva y la salida de vMix está en otra compu, hay que cargarla también ahí (o agregarla en `assets/` y volver a armar).
 
-## Editar y volver a armar
+## Editar, armar y publicar
 
-- `fuente.html` es la consola; `python3 build.py` arma `Nexo_consola_zocalos.html` con las imágenes de `assets/` adentro.
-- `python3 recortar.py` saca el fondo negro de lo que está en `assets/originales/` (las piezas tal como las manda el programa) y deja PNG transparentes en `assets/piezas/`.
-- `node exportar.js` regenera los PNG de `png/` y la vista previa (después: `cd png && zip -r ../Nexo_consola_PNG.zip .`).
-- La base es `hablemos-de-mecanica/fuente.html` (rama `claude/funny-noether-jt7fwo`); los cambios están marcados: paleta Nexo, programa con logo propio, piezas del programa, carteles con red a elección y TikTok en el zócalo de redes.
+- `fuente.html` es la consola. `python3 build.py` arma tres cosas: `Nexo_consola_zocalos.html` (un solo archivo con todo adentro), `web/index.html` (login + consola cifrada) y `web/aire.html` (la salida), con las imágenes en `web/img/`. Usuario y contraseña: `CONSOLA_USUARIO` / `CONSOLA_CLAVE` (por defecto Mago / Mago23).
+- Publicar: copiar el contenido de `web/` a la carpeta `consola-nexo/` de la rama `gh-pages`.
+- `python3 recortar.py` saca el fondo negro de `assets/originales/` y deja PNG transparentes en `assets/piezas/`.
+- `node exportar.js` regenera `png/` y la vista previa (después: `cd png && zip -r ../Nexo_consola_PNG.zip .`).
+- La base es `hablemos-de-mecanica/fuente.html` (rama `claude/funny-noether-jt7fwo`); el login copia el esquema de la consola de Tercer Tiempo.
