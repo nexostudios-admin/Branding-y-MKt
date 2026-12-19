@@ -535,7 +535,7 @@ function montarBotonera(d,root){
     <div class="fila"><span class="tiempo" id="tA">0:00</span><div class="prog" id="progA" title="Tocá para saltar"><i></i></div><span class="tiempo" id="tB">0:00</span></div>
     <div class="fila"><button class="b2" id="fade">Bajar la canción de a poco (3 s)</button><button class="b2" id="rew">⏮ Canción desde el principio</button><label class="b2"><input type="checkbox" id="loopSong"> Repetir canción</label></div></div>
    ${(d.reels||[]).length?`<div class="caja"><h2>Analizando el reel</h2><div class="nota">Reel 1 a Reel ${d.reels.length}, en orden. Al terminar, el reel queda congelado hasta el siguiente.</div><div class="pads" id="breels">${d.reels.map(padHTML).join('')}</div></div>`:''}
-   <div class="caja fx"><h2>Efectos</h2><div class="pads" id="bfx">${d.fx.map(padHTML).join('')}</div></div>
+   ${d.fx.length?`<div class="caja fx"><h2>Efectos</h2><div class="pads" id="bfx">${d.fx.map(padHTML).join('')}</div></div>`:''}
    <div class="caja"><h2>Escaleta · ${esc(d.escaleta.fecha)} · ${esc(d.escaleta.titulo)}</h2>
     <div class="nota">${esc(d.escaleta.nota)} Tocá un bloque para marcarlo como hecho. <b>Zócalo</b> = tecla sola · música y videos = Shift + tecla.</div>
     <ol class="esca" id="esca">${d.escaleta.bloques.map((b,i)=>`<li data-i="${i}" data-h="${esc(b.h)}" data-d="${b.d}"><span class="h">${esc(b.h)}<small>${b.d}'</small></span><span class="c"><b>${esc(b.t)}</b><span class="q">${esc(b.q)}</span><span class="m"><i>Zócalo ${esc(b.z)}</i> ${esc(b.b)}</span></span></li>`).join('')}</ol>
@@ -626,7 +626,7 @@ function iniciar(D){
   const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
   const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
   app.innerHTML=`<div class="wrap">
-   <header><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola del vivo<small>Zócalos · música · videos · reels · efectos — todo en una pantalla</small></h1><span class="sp"></span>
+   <header><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola del vivo<small>Zócalos · música · videos · reels — todo en una pantalla</small></h1><span class="sp"></span>
     <label class="vol">🔊 Volumen <input type="range" id="vol" min="0" max="1" step="0.01" value="0.9"></label><button class="cortar" id="stopAll" title="Shift + Esc">■ CORTAR SONIDO</button><button class="b2" id="abrirAire">↗ Abrir ventana de AIRE</button>
     <button class="sacar" id="sacar" title="Tecla Esc: saca los zócalos">■ SACAR ZÓCALOS</button><button class="b2" id="salir">Salir</button></header>
    <div class="grid">
@@ -672,7 +672,7 @@ function iniciar(D){
       <li>Zócalo, cinta y comentario son capas separadas: pueden estar los tres juntos. <b>SACAR TODO</b> o <kbd>Esc</kbd> saca zócalo, cinta y comentario (la mosca queda).</li>
       <li><b>Mosca</b>: elegí el logo (normal o navideño), posición y tamaño y tocá PONER MOSCA. Si cambiás el logo con la mosca al aire, se actualiza sola. Su <b>🔗 vMix</b> da un link fijo solo con la mosca.</li>
       <li>Atajos de <b>zócalos</b> (tecla sola): <kbd>1</kbd>–<kbd>6</kbd> integrantes · <kbd>7</kbd> Instagram del programa · de <kbd>Q</kbd> a <kbd>D</kbd> los zócalos del programa del 20/12. <kbd>Esc</kbd> saca los zócalos.</li>
-      <li>Atajos de <b>música, videos y efectos</b> (con <kbd>Shift</kbd>): <kbd>⇧1</kbd>–<kbd>⇧9</kbd> música y videos · <kbd>⇧A</kbd>…<kbd>⇧X</kbd> reels · <kbd>⇧Q</kbd>…<kbd>⇧P</kbd> efectos. <kbd>⇧Esc</kbd> o <b>CORTAR SONIDO</b> corta todo el sonido y el video. Cada pad muestra su atajo.</li>
+      <li>Atajos de <b>música y videos</b> (con <kbd>Shift</kbd>): <kbd>⇧1</kbd>–<kbd>⇧9</kbd> música y videos · <kbd>⇧A</kbd>…<kbd>⇧X</kbd> reels. <kbd>⇧Esc</kbd> o <b>CORTAR SONIDO</b> corta todo el sonido y el video. Cada pad muestra su atajo.</li>
       <li><b>Estilo del aire</b>: elegí Navidad, Fin de año o Summer y todo lo que salga al aire toma esos colores, en la PC, el celular y vMix.</li>
       <li><b>Créditos</b>: tocá el de la temporada (Tercer Tiempo, Navidad, Fin de año o Summer). Tapan toda la pantalla; SACAR CRÉDITOS o SACAR TODO los sacan.</li>
       <li><b>☆ Guardar</b> deja el texto en una lista para volver a usarlo (se guarda en cada aparato).</li></ul></div>

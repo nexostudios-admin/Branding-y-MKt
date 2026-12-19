@@ -28,15 +28,15 @@ BARRA = [("Apertura", "21:00 · 20'", 20, ""), ("Columna y reel", "21:20 · 25'"
 GUION = [
     ("Bloque 1 · Apertura", "21:00 a 21:20 · 20 minutos", "apertura", [
         ("20:58", "2'", "Previa", "", "Deco navideña en el estudio y gorritos para todos.", "Consola: estilo Navidad y mosca Navidad puestos · [[B·2]] intro en loop", "[[B·1]] canción oficial", "Transmisión iniciada en YouTube, Kick y Twitch. Aviso de 30 segundos al sketch.", ""),
-        ("21:00", "5'", "Sketch: la cartita a Papá Noel", "Juan y Diego", "Juan es Papá Noel y Diego es Jorgito.", "General del sketch → plano de cada personaje", "[[Z·Q]] sketch · micrófonos {{de mano o de mesa, definir con Larry}}", "Al cierre: [[B·E]] ba-dum-tss y [[B·I]] aplausos. Pie: Fede da la bienvenida.", ""),
+        ("21:00", "5'", "Sketch: la cartita a Papá Noel", "Juan y Diego", "Juan es Papá Noel y Diego es Jorgito.", "General del sketch → plano de cada personaje", "[[Z·Q]] sketch · micrófonos {{de mano o de mesa, definir con Larry}}", "Al cierre: Larry: ba-dum-tss y aplausos. Pie: Fede da la bienvenida.", ""),
         ("21:05", "3'", "Presentación y qué es Tercer Tiempo", "Fede", "Bienvenida al especial de Navidad y el significado de Tercer Tiempo.", "Plano de Fede", "[[Z·W]] bienvenida · bajar la canción de a poco", "Ideas guía, no texto leído. Pie: «A ver cómo llegó cada uno».", ""),
         ("21:08", "12'", "El equipo y la semana de cada uno", "Todos", "Unos 2' por integrante: cómo llega y qué le pasó en la semana.", "Plano del que habla y general de mesa", "[[Z·1]] a [[Z·6]] nombre e Instagram de cada uno", "Aviso a los 10'. Pie de Fede a la columna deportiva.", ""),
     ]),
     ("Bloque 2 · Columna deportiva y reel · Diego, Juan y Nico «Cuervo» Lahargou", "21:20 a 21:45 · 25 minutos", "deportiva", [
-        ("21:20", "1'", "Entrada de la columna", "Diego y Juan", "", "Plano de dos", "[[B·Q]] corneta · [[Z·E]] columna deportiva", "", ""),
+        ("21:20", "1'", "Entrada de la columna", "Diego y Juan", "", "Plano de dos", "Larry: corneta · [[Z·E]] columna deportiva", "", ""),
         ("21:21", "7'", "Partido despedida de Carlos Tevez", "", "Lo que dejó la despedida de Tevez.", "Fotos fijas {{solo con permiso}}", "[[Z·R]] despedida de Tevez", "Fecha, resultado e invitados del partido: {{a cargar por Diego y Juan}}. Sin imágenes de la transmisión oficial.", ""),
         ("21:28", "7'", "Final de la Copa Argentina: River vs Belgrano", "", "Resumen de la final del sábado 19.30 y la posible triple final con Boca.", "Placa con el resultado {{a cargar el sábado}}", "[[Z·T]] final de la Copa Argentina", "Resultado y figura: {{cargar el sábado al terminar}}. Qué sería la triple final con Boca: {{confirmar con Diego y Juan}}.", ""),
-        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel 1 [[B·A]] · Reel 2 [[B·S]] · Reel 3 [[B·D]] · Reel 4 [[B·F]] · Reel 5 [[B·G]] · Reel 6 [[B·H]] · Reel 7 [[B·J]] · Reel 8 [[B·K]] · Reel 9 [[B·L]] · Reel 10 [[B·Z]] · Reel 11 [[B·X]]", "[[Z·Y]] analizando el reel · [[B·O]] grillos o [[B·E]] ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel. Cada reel queda congelado al terminar hasta el siguiente.", ""),
+        ("21:35", "10'", "Analizando el reel: especial navideño", "Nico «Cuervo» Lahargou", "Participan todos.", "Reel 1 [[B·A]] · Reel 2 [[B·S]] · Reel 3 [[B·D]] · Reel 4 [[B·F]] · Reel 5 [[B·G]] · Reel 6 [[B·H]] · Reel 7 [[B·J]] · Reel 8 [[B·K]] · Reel 9 [[B·L]] · Reel 10 [[B·Z]] · Reel 11 [[B·X]]", "[[Z·Y]] analizando el reel · Larry: grillos o ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel. Cada reel queda congelado al terminar hasta el siguiente.", ""),
     ]),
     ("Bloque 3 · Tema principal e intervalo · Todos", "21:45 a 22:15 · tema 25' e intervalo 5'", "tema", [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
@@ -45,11 +45,11 @@ GUION = [
         ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr · [[B·9]] placa del sorteo", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: sorteo de Masherr, un kit de herramientas ({{cómo se participa y cuándo se sortea}}). Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
-        ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · [[B·R]] correcto · [[B·T]] error · [[B·U]] suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
-        ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · [[B·W]] redoble antes de cada regalo · [[B·I]] aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
-        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · [[B·E]] ba-dum-tss · [[B·I]] aplausos", "Micrófono de mano.", ""),
-        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "[[B·P]] cuenta 3-2-1 · [[Z·S]] brindis · [[Z·X]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
-        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "[[B·W]] redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·V]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
+        ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · Larry: correcto · error · suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
+        ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · Larry: redoble antes de cada regalo · aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
+        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · Larry: ba-dum-tss · aplausos", "Micrófono de mano.", ""),
+        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "Larry: cuenta 3-2-1 · [[Z·S]] brindis · [[Z·X]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
+        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "Larry: redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·V]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
         ("22:58", "2'", "Despedida y créditos navideños", "Fede y Guido", "", "Créditos navideños a pantalla completa", "Consola: créditos Navidad, o [[B·6]] video de créditos · [[B·1]] canción oficial", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
     ]),
 ]
@@ -78,13 +78,13 @@ CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)"), ("Z·H", "Sponsor Masherr (nuevo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·X", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·V", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
     ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("B·9", "Placa sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
-    ("Shift + tecla · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
+    ("Efectos de sonido · Larry", [("Larry", "Corneta, redoble, ba-dum-tss, correcto, error, suspenso, aplausos, grillos y cuenta 3-2-1"), ("Botonera", "De Larry, aparte {{a armar}}")]),
 ]
 
 ROLES = [
     ("Producción integral", "Fabricio Ortega y equipo de Tercer Tiempo", "Escaleta, tiempos, avisos a la conducción, piso, comida y sidra.", ""),
-    ("Operación técnica", "Néstor «el Mago»", "vMix, cámaras, consola del vivo (zócalos, música, videos y efectos) y grabación. Participa del amigo invisible.", ""),
-    ("Sonido", "Larry", "Micrófonos de mesa y de mano, retorno, niveles de videos y efectos de la consola.", ""),
+    ("Operación técnica", "Néstor «el Mago»", "vMix, cámaras, consola del vivo (zócalos, música, videos y reels) y grabación. Participa del amigo invisible.", ""),
+    ("Sonido", "Larry", "Micrófonos de mesa y de mano, retorno, niveles de videos y efectos de sonido (botonera propia).", ""),
     ("Cobertura de operación en el amigo invisible", "{{A confirmar}}", "Mientras el Mago abre su regalo.", "pend"),
 ]
 
@@ -282,7 +282,7 @@ td.opc, td .opc { color:var(--gris); }
     cods = "".join(f'<div class="card"><div class="k">{k}</div>' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div>" for k, lst in CODIGOS)
     roles = "".join(f'<tr><td><b>{r}</b></td><td class="{cl}"><b>{fmt(q)}</b></td><td>{fmt(d)}</td></tr>' for r, q, d, cl in ROLES)
     h.append(f"""<section><div class="top"><div><div class="kick">06 · Carga técnica y equipo</div><h2>Consola<br><span class="h">del vivo.</span></h2></div>
-<p>Todo se opera desde una sola página: la consola del vivo. Z· es la tecla sola (zócalos) y B· es Shift + la tecla (música, videos, reels y efectos). Zócalos, mosca y créditos salen por la ventana de aire (input Web Browser en vMix); el sonido y los videos, por la misma consola.</p></div>
+<p>Todo se opera desde una sola página: la consola del vivo. Z· es la tecla sola (zócalos) y B· es Shift + la tecla (música, videos y reels). Los efectos de sonido los tira Larry. Zócalos, mosca y créditos salen por la ventana de aire (input Web Browser en vMix); el sonido y los videos, por la misma consola.</p></div>
 <div class="cods">{cods}</div>
 <h3>El <em>equipo</em> del domingo</h3>
 <table><thead><tr><th style="width:21%">Rol</th><th style="width:24%">Quién</th><th>Qué hace</th></tr></thead><tbody>{roles}</tbody></table></section>""")
@@ -416,7 +416,7 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
     h.append(f"""<section class="flow"><div class="kick">10 · Equipo</div><h2>Quién hace<br><span class="h">qué.</span></h2>{roles}</section>""")
     cods = "".join(f'<div class="card"><div class="k">{k}</div><div class="cod-l">' + "".join(f'<div><span class="cod">{c}</span>{fmt(d)}</div>' for c, d in lst) + "</div></div>" for k, lst in CODIGOS)
     h.append(f"""<section><div class="kick">11 · Carga técnica</div><h2>Consola<br><span class="h">del vivo.</span></h2>
-<p class="lead">Una sola página: Z· tecla sola (zócalos) · B· Shift + tecla (música, videos, reels y efectos).</p>{cods}</section>""")
+<p class="lead">Una sola página: Z· tecla sola (zócalos) · B· Shift + tecla (música, videos y reels) · efectos: Larry.</p>{cods}</section>""")
     sem = "".join(f'<div class="ent"><div class="c">{c}</div><p>{fmt(e)}</p><small>{fmt(r)}</small></div>' for c, e, r in SEMANA)
     rel = "".join(f'<div class="{"aire" if t == "21:00" else ""}"><b>{t}</b>{d}</div>' for t, d in RELOJ)
     h.append(f"""<section><div class="kick">12 · La semana</div><h2>De hoy<br><span class="h">al aire.</span></h2>{sem}
