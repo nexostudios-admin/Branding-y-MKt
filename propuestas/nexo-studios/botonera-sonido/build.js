@@ -20,7 +20,8 @@ const AQUI = __dirname;
   const dir = process.env.SONIDOS_DIR;
   if (!dir) { console.error('Falta SONIDOS_DIR (sin eso los paquetes quedan con otra llave)'); process.exit(1); }
   const COL = { argentos: '#74acdf', virales: '#ff5ec4', culto: '#a0a0ff', streaming: '#ff3d7f', youtubers: '#ff2d2d', tvarg: '#4dd0e1', francella: '#c86bff', simpsons: '#ffd90f', dbz: '#ff8a00',
-    series: '#7c8cff', cine: '#e0c068', futbol: '#2ecc71', futbol2: '#27ae60', cumbia: '#ff7a3d', villera: '#ff4fa3', rockn: '#b0b8c8', urbana: '#9b59ff', politica: '#64b5f6', juegos: '#00e0a4', animales: '#8bc34a', iglesia: '#f5e6a8', varios: '#e74c3c' };
+    series: '#7c8cff', cine: '#e0c068', futbol: '#2ecc71', futbol2: '#27ae60', cumbia: '#ff7a3d', villera: '#ff4fa3', rockn: '#b0b8c8', urbana: '#9b59ff', politica: '#64b5f6', juegos: '#00e0a4', animales: '#8bc34a', iglesia: '#f5e6a8', varios: '#e74c3c',
+    provincias: '#c0a060', streamers: '#ff6fa0', tvshow: '#26c6da', publicidad: '#ffb300', apps: '#00c2a8', chavo: '#e0a050', dibujos: '#ffd54f', clasicos: '#d4af37', mundiales: '#43a5ff', motor: '#ff3b30', mecanica: '#9e9e9e', olimpicos: '#3fa9f5', vuelos: '#90caf9' };
   const SLOTS = ['Digit1','Digit2','Digit3','Digit4','Digit5','Digit6','Digit7','Digit8','KeyQ','KeyW','KeyE','KeyR','KeyT','KeyY','KeyU','KeyI'];
   const PQ = path.join(AQUI, 'paquetes'); fs.rmSync(PQ, { recursive: true, force: true }); fs.mkdirSync(PQ);
   const empaquetar = async (nom, items) => { const man = items.map(x => ({ ...x.m, len: x.b.length })), mj = Buffer.from(JSON.stringify(man)), cab = Buffer.alloc(4); cab.writeUInt32LE(mj.length);

@@ -139,7 +139,7 @@ dialog .bs{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
   <li><b>Loop</b> (🔁): hinchada, bombo, tic-tac y latidos siguen hasta que los volvés a tocar.</li>
   <li><b>Mantener</b> (✋): la censura <i>PIIIP</i> suena mientras tenés apretada la tecla o el botón.</li>
   <li><kbd>Esc</kbd> corta todo al instante · <kbd>←</kbd> Retroceso baja todo en 2 segundos · <kbd>↑</kbd> <kbd>↓</kbd> volumen general.</li>
-  <li><b>Biblioteca</b>: cientos de memes ya cargados en 22 categorías (argentos, virales, de culto, streaming, youtubers, TV argentina, Francella, Los Simpson, Dragon Ball Z, series, cine, fútbol, relatos históricos, cumbia, cumbia villera, rock nacional, urbano y rap, política, videojuegos, animales, iglesia, Navidad), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
+  <li><b>Biblioteca</b>: cientos de memes ya cargados en 35 categorías (memes, provincias, streaming, TV, publicidad, apps, dibujos, Chavo, series, cine, fútbol, mundiales, F1, mecánica, olímpicos, música, política, videojuegos, animales, vuelos, iglesia, Navidad y más), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
   <li><b>Salida</b>: elegí la placa o el canal USB que entra a la consola (Rodecaster o Behringer). Todos los sonidos son grabaciones reales: se bajan al entrar y después funcionan aunque se corte internet.</li>
 </ul></details>
 </div>
@@ -276,10 +276,13 @@ FILAS.forEach((f,i)=>f.items.forEach((d,j)=>{d.modo=d.modo||'una';d.c=f.c;d.vol=
 
 // ================= MIS AUDIOS (IndexedDB) =================
 const SLOTS=[...TECLAS[0],...TECLAS[1]];
-const CATS=[{id:'argentos',t:'Argentos virales'},{id:'virales',t:'Memes virales'},{id:'culto',t:'Memes de culto'},{id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'youtubers',t:'Youtubers'},
-  {id:'tvarg',t:'TV argentina'},{id:'francella',t:'Francella'},{id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'series',t:'Series'},{id:'cine',t:'Cine de culto'},
-  {id:'futbol',t:'Fútbol y relatos'},{id:'futbol2',t:'Relatos históricos'},{id:'cumbia',t:'Cumbia'},{id:'villera',t:'Cumbia villera'},{id:'rockn',t:'Rock nacional'},{id:'urbana',t:'Urbano y rap'},
-  {id:'politica',t:'Política argentina'},{id:'juegos',t:'Videojuegos'},{id:'animales',t:'Animales'},{id:'iglesia',t:'Iglesia'},{id:'varios',t:'Navidad y fiestas'}];
+const CATS=[{id:'argentos',t:'Argentos virales'},{id:'virales',t:'Memes virales'},{id:'culto',t:'Memes de culto'},{id:'provincias',t:'Tonadas de provincias'},
+  {id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'streamers',t:'Streamers famosos'},{id:'youtubers',t:'Youtubers'},
+  {id:'tvarg',t:'TV argentina'},{id:'tvshow',t:'TV show'},{id:'francella',t:'Francella'},{id:'publicidad',t:'Publicidad argentina'},{id:'apps',t:'Apps y delivery'},
+  {id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'chavo',t:'El Chavo del 8'},{id:'dibujos',t:'Dibujos animados'},{id:'series',t:'Series'},{id:'cine',t:'Cine de culto'},{id:'clasicos',t:'Clásicos de cine y TV'},
+  {id:'futbol',t:'Fútbol y relatos'},{id:'futbol2',t:'Relatos históricos'},{id:'mundiales',t:'Mundiales'},{id:'motor',t:'Automovilismo y F1'},{id:'mecanica',t:'Mecánica y taller'},{id:'olimpicos',t:'Deporte olímpico'},
+  {id:'cumbia',t:'Cumbia'},{id:'villera',t:'Cumbia villera'},{id:'rockn',t:'Rock nacional'},{id:'urbana',t:'Urbano y rap'},
+  {id:'politica',t:'Política argentina'},{id:'juegos',t:'Videojuegos'},{id:'animales',t:'Animales'},{id:'vuelos',t:'Aeropuerto y vuelos'},{id:'iglesia',t:'Iglesia'},{id:'varios',t:'Navidad y fiestas'}];
 let CAT=LS('cat');if(!CATS.some(c=>c.id===CAT))CAT=CATS[0].id;
 const K=code=>CAT+'|'+code;
 const DB={db:null,
