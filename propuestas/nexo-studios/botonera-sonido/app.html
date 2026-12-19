@@ -131,15 +131,15 @@ dialog .bs{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
     <div class="caja"><h2>Ahora suena</h2><div class="suena" id="suena"><div class="vacio">Nada sonando.</div></div></div>
   </aside>
 </div>
-<section class="caja mios" id="mios"><h2>Biblioteca de audios <span class="n">Shift + tecla · cargá MP3 o WAV (arrastralos acá) · quedan guardados en esta PC</span>
-  <span class="sp"></span><button class="btn" id="cargar" style="font-size:12px">＋ Cargar audios</button><input type="file" id="archivos" accept="audio/*" multiple hidden></h2>
+<section class="caja mios" id="mios"><h2>Biblioteca de memes <span class="n" id="packEst">Shift + tecla · cargando sonidos…</span>
+  <span class="sp"></span><button class="btn" id="restaurar" style="font-size:12px" title="Vuelve a poner los sonidos originales de esta categoría">↺ Originales</button><button class="btn" id="cargar" style="font-size:12px">＋ Cargar audios</button><input type="file" id="archivos" accept="audio/*" multiple hidden></h2>
   <div class="cats" id="cats"></div><div class="pads" id="misPads"></div></section>
 <details class="ayuda caja"><summary>Cómo se usa</summary><ul>
   <li><b>Tocá un botón</b> o su tecla. Los efectos se pueden superponer. Si tocás de nuevo un efecto que está sonando, arranca de cero.</li>
   <li><b>Loop</b> (🔁): hinchada, bombo, tic-tac y latidos siguen hasta que los volvés a tocar.</li>
   <li><b>Mantener</b> (✋): la censura <i>PIIIP</i> suena mientras tenés apretada la tecla o el botón.</li>
   <li><kbd>Esc</kbd> corta todo al instante · <kbd>←</kbd> Retroceso baja todo en 2 segundos · <kbd>↑</kbd> <kbd>↓</kbd> volumen general.</li>
-  <li><b>Biblioteca</b>: categorías con 16 lugares cada una para tus audios (memes argentos, Los Simpson, Dragon Ball Z, Francella, streaming, fútbol). Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Los que cargás van a la categoría abierta. Con ✎ les cambiás nombre, modo, volumen, color o los borrás. Quedan guardados en el navegador de esta notebook.</li>
+  <li><b>Biblioteca</b>: unos 100 memes ya cargados en categorías (argentos virales, Los Simpson, Dragon Ball Z, Francella, streaming, fútbol y relatos, Navidad y fiestas), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
   <li><b>Salida</b>: elegí la placa o el canal USB que entra a la consola (Rodecaster o Behringer). Los efectos se generan en la página y funcionan sin internet una vez abierta.</li>
 </ul></details>
 </div>
@@ -276,7 +276,7 @@ FILAS.forEach((f,i)=>f.items.forEach((d,j)=>{d.modo=d.modo||'una';d.c=f.c;d.vol=
 
 // ================= MIS AUDIOS (IndexedDB) =================
 const SLOTS=[...TECLAS[0],...TECLAS[1]];
-const CATS=[{id:'argentos',t:'Argentos virales'},{id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'francella',t:'Francella'},{id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'futbol',t:'Fútbol y relatos'},{id:'varios',t:'Varios'}];
+const CATS=[{id:'argentos',t:'Argentos virales'},{id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'francella',t:'Francella'},{id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'futbol',t:'Fútbol y relatos'},{id:'varios',t:'Navidad y fiestas'}];
 let CAT=LS('cat');if(!CATS.some(c=>c.id===CAT))CAT=CATS[0].id;
 const K=code=>CAT+'|'+code;
 const DB={db:null,
@@ -284,7 +284,18 @@ const DB={db:null,
   async op(modo,fn){const db=await this.abrir();return new Promise((ok,mal)=>{const tx=db.transaction('audios',modo),st=tx.objectStore('audios');const r=fn(st);tx.oncomplete=()=>ok(r&&r.result);tx.onerror=()=>mal(tx.error)})},
   todos(){return this.op('readonly',st=>st.getAll())},put(x){return this.op('readwrite',st=>st.put(x))},del(s){return this.op('readwrite',st=>st.delete(s))}};
 let MIOS={};// slot -> registro
-async function cargarMios(){try{for(const r of await DB.todos()){if(!r.slot.includes('|')){const v=r.slot;r.slot='varios|'+v;await DB.put(r);await DB.del(v)}MIOS[r.slot]=r}}catch(e){console.warn(e)}UI.mios()}
+async function cargarMios(){try{for(const r of await DB.todos()){if(!r.slot.includes('|')){const v=r.slot;r.slot='varios|'+v;await DB.put(r);await DB.del(v)}if(r.borrado)BORR.add(r.slot);else MIOS[r.slot]=r}}catch(e){console.warn(e)}UI.mios()}
+const BASE={},BORR=new Set();
+async function cargarPack(){const est=$('packEst');try{const raw=window.NEXO_RAW;if(!raw)throw 0;
+  const res=await fetch('sonidos.bin',{cache:'no-cache'});if(!res.ok)throw 0;const bin=new Uint8Array(await res.arrayBuffer());
+  const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const pl=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},k,bin.slice(12)));
+  const n=new DataView(pl.buffer).getUint32(0,true),man=JSON.parse(new TextDecoder().decode(pl.slice(4,4+n)));let o=4+n;
+  for(const m of man){const data=pl.slice(o,o+m.len).buffer;o+=m.len;BASE[m.slot]={slot:m.slot,nombre:m.nombre,data,modo:'una',vol:1,color:m.color,base:true};if(!MIOS[m.slot]&&!BORR.has(m.slot))MIOS[m.slot]=BASE[m.slot]}
+  est.textContent='Shift + tecla · '+man.length+' memes listos · RePág / AvPág cambia de categoría';UI.mios();
+  for(const r of Object.values(BASE)){try{await bufferDe(r)}catch(_){}}
+}catch(e){est.textContent='Shift + tecla · no se pudieron cargar los memes (revisá internet y recargá)';console.warn(e)}}
+async function restaurar(){const ks=Object.keys(BASE).concat([...BORR],Object.keys(MIOS)).filter(s=>s.startsWith(CAT+'|')&&BASE[s]);
+  for(const s of new Set(ks)){if(MIOS[s]&&!MIOS[s].base)E.stop('mio-'+s,0.03);await DB.del(s).catch(()=>{});BORR.delete(s);MIOS[s]=BASE[s]}UI.mios();aviso('Sonidos originales restaurados')}
 async function bufferDe(r){if(r.buf)return r.buf;const ac=E.init();r.buf=await ac.decodeAudioData(r.data.slice(0));return r.buf}
 function defMio(r){return {id:'mio-'+r.slot,t:r.nombre,c:r.color,modo:r.modo,vol:r.vol,buf:r.buf,code:r.slot}}
 async function tocarMio(slot,arriba){const r=MIOS[slot];if(!r)return;
@@ -366,12 +377,13 @@ zona.addEventListener('drop',e=>agregar([...e.dataTransfer.files]));
 // editor de un audio propio
 let edSlot=null;
 function abrirEditor(s){const r=MIOS[s];if(!r)return;edSlot=s;$('dNom').value=r.nombre;$('dModo').value=r.modo;$('dVol').value=r.vol;$('dCol').value=r.color;$('dlg').showModal()}
-$('dlg').addEventListener('close',async()=>{if($('dlg').returnValue!=='ok'||!edSlot)return;const r=MIOS[edSlot];r.nombre=$('dNom').value.trim()||r.nombre;r.modo=$('dModo').value;r.vol=+$('dVol').value;r.color=$('dCol').value;
-  E.stop('mio-'+edSlot,0.05);const {buf,...g}=r;await DB.put(g).catch(()=>{});UI.mios()});
-$('dBorrar').onclick=async()=>{if(!edSlot)return;E.stop('mio-'+edSlot,0.05);await DB.del(edSlot).catch(()=>{});delete MIOS[edSlot];$('dlg').close('cancel');UI.mios();aviso('Audio borrado')};
+$('dlg').addEventListener('close',async()=>{if($('dlg').returnValue!=='ok'||!edSlot)return;const r0=MIOS[edSlot],r=r0.base?{...r0}:r0;r.nombre=$('dNom').value.trim()||r.nombre;r.modo=$('dModo').value;r.vol=+$('dVol').value;r.color=$('dCol').value;
+  E.stop('mio-'+edSlot,0.05);const {buf,base,...g}=r;await DB.put(g).catch(()=>{});if(base){MIOS[edSlot]={...g,buf}}UI.mios()});
+$('dBorrar').onclick=async()=>{if(!edSlot)return;E.stop('mio-'+edSlot,0.05);if(BASE[edSlot]){BORR.add(edSlot);await DB.put({slot:edSlot,borrado:true}).catch(()=>{})}else await DB.del(edSlot).catch(()=>{});delete MIOS[edSlot];$('dlg').close('cancel');UI.mios();aviso('Audio borrado')};
 $('salir').onclick=()=>{try{localStorage.removeItem('nexo-bot-llave')}catch(_){}location.reload()};
 // arranque
-UI.tablero();cargarMios();listarSalidas();requestAnimationFrame(cuadro);
+$('restaurar').onclick=restaurar;
+UI.tablero();cargarMios().then(cargarPack);listarSalidas();requestAnimationFrame(cuadro);
 </script>
 <!--/APP-->
 </body></html>

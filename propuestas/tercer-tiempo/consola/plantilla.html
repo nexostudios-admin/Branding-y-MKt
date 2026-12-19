@@ -149,6 +149,7 @@ header h1 small{display:block;font:600 13px/1.6 system-ui,sans-serif;color:var(-
 .f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 @media(max-width:600px){.f3{grid-template-columns:1fr}}
 .edit{font-size:13px;color:var(--soft)}
+.sd{max-width:min(980px,94vw);max-height:90vh;overflow:auto;padding:16px 18px;color:inherit}.sd::backdrop{background:rgba(0,0,0,.7)}.sdcab{display:flex;justify-content:space-between;align-items:center;gap:10px}.sdbtn b{font-weight:700;color:var(--soft)}.sdbtn.on{border-color:var(--lima)}.sdbtn.on b{color:var(--lima)}
 .sd .sdon{display:flex;gap:8px;align-items:center;font-weight:700;margin-bottom:8px}.sd .sdon small{font-weight:400;color:var(--soft)}
 .sd .sdtxt{font-size:12.5px;color:var(--soft);margin-bottom:10px}
 .sd h3{font:400 12px/1 Bungee,sans-serif;color:var(--soft);margin:12px 2px 8px;letter-spacing:.05em}
@@ -635,7 +636,13 @@ function iniciar(D){
   app.innerHTML=`<div class="wrap">
    <header><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><h1>Consola del vivo<small>Zócalos · música · videos · reels — todo en una pantalla</small></h1><span class="sp"></span>
     <label class="vol">🔊 Volumen <input type="range" id="vol" min="0" max="1" step="0.01" value="0.9"></label><button class="cortar" id="stopAll" title="Shift + Esc">■ CORTAR SONIDO</button><button class="b2" id="abrirAire">↗ Abrir ventana de AIRE</button>
-    <button class="sacar" id="sacar" title="Tecla Esc: saca los zócalos">■ SACAR ZÓCALOS</button><button class="b2" id="salir">Salir</button></header>
+    <button class="sacar" id="sacar" title="Tecla Esc: saca los zócalos">■ SACAR ZÓCALOS</button><button class="b2 sdbtn" id="sdAbrir" title="Opción para manejar la consola desde el Stream Deck XL">🎛 Stream Deck <b id="sdEst">apagado</b></button><button class="b2" id="salir">Salir</button></header>
+     <dialog class="caja sd" id="sdDlg"><div class="sdcab"><h2>Conectar Stream Deck XL</h2><button class="b2" id="sdCerrar">Cerrar ✕</button></div>
+      <label class="sdon"><input type="checkbox" id="sdOn"> Esta PC recibe las órdenes del Stream Deck <small>(activalo solo en la PC de vMix)</small></label>
+      <div class="sdtxt">Cada botón del Stream Deck usa la acción <b>Website</b> con la opción <b>GET request in background</b> tildada y la URL del botón. Así funciona aunque vMix esté al frente. Tocá un botón de acá para copiar su URL.</div>
+      <div id="sdPags"></div>
+      <div class="opc"><button class="b2" id="sdTodas">Copiar todas las URL (lista)</button></div></dialog>
+
    <div class="grid">
     <div>
      <div class="caja"><h2>Vista previa del aire</h2><div class="prev" id="prev"><div class="esc" id="pesc"></div></div>
@@ -670,11 +677,6 @@ function iniciar(D){
       <div class="qr"><div id="qr"></div><div>Escaneá con el celular para abrir esta consola y mandar textos al aire.<br>Entrás con el mismo usuario y contraseña.<br><a href="${esc(linkCel)}" style="color:var(--lima)">Link de la consola</a></div></div>
       <div style="margin-top:12px;font-size:13px;color:var(--soft)">Link de AIRE para vMix (Web Browser, fondo transparente). Recibe todo lo que se mande desde la PC o el celular:</div>
       <div class="linkaire"><input id="lAire" readonly value="${esc(linkAire('transparente'))}"><button class="b2" id="cpAire">Copiar</button></div></div>
-     <div class="caja sd"><h2>Stream Deck XL</h2>
-      <label class="sdon"><input type="checkbox" id="sdOn"> Esta PC recibe las órdenes del Stream Deck <small>(activalo solo en la PC de vMix)</small></label>
-      <div class="sdtxt">Cada botón del Stream Deck usa la acción <b>Website</b> con la opción <b>GET request in background</b> tildada y la URL del botón. Así funciona aunque vMix esté al frente. Tocá un botón de acá para copiar su URL.</div>
-      <div id="sdPags"></div>
-      <div class="opc"><button class="b2" id="sdTodas">Copiar todas las URL (lista)</button></div></div>
      <details class="caja edit"><summary>Editar nombres, roles e Instagram de los integrantes</summary><div class="form" id="edit"></div>
       <div class="opc"><button class="b2" id="gEd">Guardar cambios</button><button class="b2" id="rEd">Volver a los datos originales</button></div></details>
      <div class="caja ayuda"><h2>Cómo se usa</h2><ul>
@@ -775,9 +777,11 @@ function iniciar(D){
   function sdPaginas(){const zs=todos().map(z=>({t:z.card?.n||'',c:'z:'+z.id,k:'z'}));const vs=D.bot?[...D.bot.media,...D.bot.reels].map(m=>({t:m.titulo,c:'v:'+m.id,k:'v'})):[];
     const p1=[{t:'SACAR ZÓCALOS',c:'sacar',k:'x'},...zs.slice(0,30),{t:'Página 2 →',k:'n'}];
     const p2=[{t:'← Página 1',k:'n'},{t:'CORTAR SONIDO',c:'cortar',k:'x'},...zs.slice(30),...vs];return [p1,p2.slice(0,32)]}
-  function sdPintar(){$('sdOn').checked=sdOn;$('sdPags').innerHTML=sdPaginas().map((p,i)=>`<h3>Página ${i+1}</h3><div class="sdg">${p.map(b=>`<button class="sdb k-${b.k}"${b.c?` data-sd="${esc(b.c)}"`:''} title="${esc(b.c?sdURL(b.c):'Acción “Next Page” / “Previous Page” del Stream Deck')}">${esc(b.t)}</button>`).join('')}${'<span class="sdb vac"></span>'.repeat(Math.max(0,32-p.length))}</div>`).join('')}
+  function sdEstado(){$('sdEst').textContent=sdOn?'conectado':'apagado';$('sdAbrir').classList.toggle('on',sdOn)}
+  $('sdAbrir').onclick=()=>$('sdDlg').showModal();$('sdCerrar').onclick=()=>$('sdDlg').close();
+  function sdPintar(){sdEstado();$('sdOn').checked=sdOn;$('sdPags').innerHTML=sdPaginas().map((p,i)=>`<h3>Página ${i+1}</h3><div class="sdg">${p.map(b=>`<button class="sdb k-${b.k}"${b.c?` data-sd="${esc(b.c)}"`:''} title="${esc(b.c?sdURL(b.c):'Acción “Next Page” / “Previous Page” del Stream Deck')}">${esc(b.t)}</button>`).join('')}${'<span class="sdb vac"></span>'.repeat(Math.max(0,32-p.length))}</div>`).join('')}
   const copiar=(t,ok)=>(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(ok),()=>prompt('Copiá esto:',t));
-  $('sdOn').onchange=()=>{sdOn=$('sdOn').checked;try{localStorage.setItem(SDK,sdOn?'1':'0')}catch(_){}toast(sdOn?'Esta PC recibe el Stream Deck':'Stream Deck desactivado en esta PC')};
+  $('sdOn').onchange=()=>{sdOn=$('sdOn').checked;try{localStorage.setItem(SDK,sdOn?'1':'0')}catch(_){}sdEstado();toast(sdOn?'Esta PC recibe el Stream Deck':'Stream Deck desactivado en esta PC')};
   $('sdPags').addEventListener('click',ev=>{const b=ev.target.closest('[data-sd]');if(b)copiar(sdURL(b.dataset.sd),'URL copiada: '+b.textContent)});
   $('sdTodas').onclick=()=>copiar(sdPaginas().map((p,i)=>p.map((b,j)=>`Página ${i+1} · botón ${j+1} · ${b.t}${b.c?'\n'+sdURL(b.c):' (acción de página del Stream Deck)'}`).join('\n\n')).join('\n\n'),'Lista de URLs copiada');
   sdPintar();
