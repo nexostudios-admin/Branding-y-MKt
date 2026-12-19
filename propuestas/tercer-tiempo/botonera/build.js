@@ -44,7 +44,15 @@ const DATA = {
     { id: 'cuenta', titulo: 'Cuenta 3-2-1', sub: 'Pitidos', ico: '⏱', c: C.verde, key: 'P', dur: 3.7 },
   ],
 };
+if (require.main !== module) { module.exports = DATA; return; }
+// La botonera ahora vive dentro de la consola (../consola/): este index solo redirige.
 (async () => {
+  fs.writeFileSync(path.join(AQUI, 'index.html'), `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Botonera · Tercer Tiempo</title>
+<meta http-equiv="refresh" content="0; url=../consola/"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="background:#0b0f0c;color:#f2f5f0;font:16px system-ui;text-align:center;padding:40px">La botonera ahora está dentro de la consola del vivo. <a style="color:#3ff02a" href="../consola/">Abrir la consola</a></body></html>`);
+  console.log('ok index.html (redirige a ../consola/)');
+  return;
+
   const u = process.env.BOT_USER, p = process.env.BOT_PASS;
   if (!u || !p) { console.error('Faltan BOT_USER / BOT_PASS'); process.exit(1); }
   const salt = c.getRandomValues(new Uint8Array(16)), iv = c.getRandomValues(new Uint8Array(12));

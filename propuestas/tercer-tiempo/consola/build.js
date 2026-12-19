@@ -92,6 +92,12 @@ const DATA = {
     ['Community manager', ['Mica Liporacci']],
   ],
 };
+// Botonera integrada: música, videos, reels, efectos y escaleta (datos en ../botonera/build.js)
+DATA.bot = (() => {
+  const B = require('../botonera/build.js');
+  const fix = p => ({ ...p, src: p.src.startsWith('../') ? p.src : '../botonera/' + p.src });
+  return { escaleta: B.escaleta, media: B.media.map(fix), reels: (B.reels || []).map(fix), fx: B.fx };
+})();
 if (require.main !== module) { module.exports = DATA; return; }
 (async () => {
   const u = process.env.BOT_USER, p = process.env.BOT_PASS;
