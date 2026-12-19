@@ -15,7 +15,7 @@ ESTRUCTURA = [
     ("21:00", "20'", "Apertura", "Juan, Diego, Fede y todos", "Live set y mesa", "Sketch de la cartita a Papá Noel, qué es Tercer Tiempo y la semana de cada uno.", "Mosca navideña las dos horas.", False),
     ("21:20", "25'", "Columna deportiva y reel", "Diego, Juan y Nico (Cuervo)", "Mesa", "Despedida de Carlos Tevez, final de la Copa Argentina y Analizando el reel navideño.", "—", False),
     ("21:45", "25'", "Tema principal: la Navidad", "Todos; modera Fede", "Mesa", "Recuerdos de chicos, Papá Noel y cómo la vivimos de grandes, con hijos.", "—", False),
-    ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Mesa", "Entran la pizza y las empanadas.", "Zócalo sponsor Tostado Café Club.", True),
+    ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Mesa", "Entran la pizza y las empanadas.", "Zócalos sponsor Tostado Café Club y Masherr.", True),
     ("22:15", "30'", "Juegos del día", "Guido · el Mago y todos", "Mesa", "Juego de Harry Potter y amigo invisible.", "—", False),
     ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "Live set", "Sketch de Guido y Nico «Cuervo» Lahargou.", "—", False),
     ("22:52", "8'", "Brindis, anuncio y cierre", "Todos · Fede y Guido", "Mesa", "Brindis con sidra, anuncio de Monami para el 27/12 y créditos navideños.", "—", False),
@@ -42,14 +42,14 @@ GUION = [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
         ("21:47", "21'", "La Navidad", "Todos", "Cómo te preparabas para las fiestas de chico, cómo te enteraste de que Papá Noel no existía, recuerdos y reflexiones, cómo la vemos ahora de grandes, con hijos.", "Orador, reacciones y general", "Micrófonos de mesa · comentarios del chat con el cartel de la consola", "Fede modera y reparte la palabra. Si prende, se estira hasta las 22:08.", ""),
         ("22:08", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z·U]] fuera", "Pie: «Llega la comida, ya volvemos».", ""),
-        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Se vuelve a las 22:15.", "sep"),
+        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo sponsor: Masherr (máquinas y herramientas, Villa Lynch), que ofrece un sorteo: {{premio, mecánica y momento del sorteo a definir}}. Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
         ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · [[B·R]] correcto · [[B·T]] error · [[B·U]] suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
         ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · [[B·W]] redoble antes de cada regalo · [[B·I]] aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
         ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · [[B·E]] ba-dum-tss · [[B·I]] aplausos", "Micrófono de mano.", ""),
-        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "[[B·P]] cuenta 3-2-1 · [[Z·S]] brindis · [[Z·Z]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
-        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "[[B·W]] redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·C]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
+        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "[[B·P]] cuenta 3-2-1 · [[Z·S]] brindis · [[Z·X]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
+        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "[[B·W]] redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·V]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
         ("22:58", "2'", "Despedida y créditos navideños", "Fede y Guido", "", "Créditos navideños a pantalla completa", "Consola: créditos Navidad, o [[B·6]] video de créditos · [[B·1]] canción oficial", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
     ]),
 ]
@@ -75,8 +75,8 @@ AVISOS = [
 ]
 
 CODIGOS = [
-    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)")]),
-    ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·Z", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·C", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
+    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)"), ("Z·H", "Sponsor Masherr (nuevo)")]),
+    ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·X", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·V", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
     ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("⇧Esc", "Corta sonido y video")]),
     ("Shift + tecla · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
 ]
