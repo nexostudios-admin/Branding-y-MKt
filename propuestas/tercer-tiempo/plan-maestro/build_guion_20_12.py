@@ -42,7 +42,7 @@ GUION = [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
         ("21:47", "21'", "La Navidad", "Todos", "Cómo te preparabas para las fiestas de chico, cómo te enteraste de que Papá Noel no existía, recuerdos y reflexiones, cómo la vemos ahora de grandes, con hijos.", "Orador, reacciones y general", "Micrófonos de mesa · comentarios del chat con el cartel de la consola", "Fede modera y reparte la palabra. Si prende, se estira hasta las 22:08.", ""),
         ("22:08", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z·U]] fuera", "Pie: «Llega la comida, ya volvemos».", ""),
-        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo sponsor: Masherr (máquinas y herramientas, Villa Lynch), que ofrece un sorteo: {{premio, mecánica y momento del sorteo a definir}}. Se vuelve a las 22:15.", "sep"),
+        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: Masherr ofrece un sorteo {{premio y mecánica a definir}}. Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
         ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · [[B·R]] correcto · [[B·T]] error · [[B·U]] suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
@@ -96,17 +96,17 @@ SEMANA = [
     ("Sáb 19/12", "Disfraz de Papá Noel, gorritos, deco del estudio y regalos del amigo invisible", "Juan y todos"),
     ("Dom 20/12 · 18:00", "Sidra, copas y pedido de comida para las 22:10", "Producción integral"),
 ]
-RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Deco navideña en el estudio"), ("19:30", "vMix con la consola del vivo y la ventana de aire"),
+RELOJ = [("18:30", "Llegan Néstor y Larry"), ("19:00", "Deco navideña en el estudio"), ("19:30", "vMix con la consola del vivo"),
          ("20:00", "Prueba de micrófonos de mesa y de mano"), ("20:15", "Consola en estilo Navidad, con la mosca"), ("20:30", "Todos en posición, con gorritos y vestuario del sketch"),
          ("20:45", "Repaso de escaleta y pies"), ("20:55", "Transmisión iniciada con la intro en loop"), ("21:00", "Aire")]
-CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input Web Browser. Respaldo: el link fijo 🔗 vMix de cada zócalo.",
+CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar el link 🔗 vMix del zócalo.",
                  "Se atrasa el programa: se recorta el tema principal; el intervalo de las 22:10 no se mueve porque llega la comida.",
-                 "Se demora la comida: el intervalo va igual, con la intro en loop y la canción, y se come durante el juego.",
+                 "Se demora la comida: el intervalo va igual y se come durante el juego.",
                  "Falla el video de créditos: créditos navideños desde la consola."]
 PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).",
               "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
               "Quién cubre la operación mientras el Mago abre su regalo.",
-              "Micrófonos del sketch de apertura."]
+              "Micrófonos del sketch de apertura.", "Sorteo de Masherr: premio y mecánica."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
            "Lunes: clips del sketch de apertura, el amigo invisible y el brindis.",
            "Lunes: anunciar en redes a Monami para el 27/12."]
