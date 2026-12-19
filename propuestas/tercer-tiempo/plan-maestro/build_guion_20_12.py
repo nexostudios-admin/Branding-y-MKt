@@ -42,7 +42,7 @@ GUION = [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
         ("21:47", "21'", "La Navidad", "Todos", "Cómo te preparabas para las fiestas de chico, cómo te enteraste de que Papá Noel no existía, recuerdos y reflexiones, cómo la vemos ahora de grandes, con hijos.", "Orador, reacciones y general", "Micrófonos de mesa · comentarios del chat con el cartel de la consola", "Fede modera y reparte la palabra. Si prende, se estira hasta las 22:08.", ""),
         ("22:08", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z·U]] fuera", "Pie: «Llega la comida, ya volvemos».", ""),
-        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: Masherr ofrece un sorteo {{premio y mecánica a definir}}. Se vuelve a las 22:15.", "sep"),
+        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr · [[B·9]] placa del sorteo", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: sorteo de Masherr, un kit de herramientas ({{cómo se participa y cuándo se sortea}}). Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
         ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · [[B·R]] correcto · [[B·T]] error · [[B·U]] suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
@@ -77,7 +77,7 @@ AVISOS = [
 CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)"), ("Z·H", "Sponsor Masherr (nuevo)")]),
     ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·X", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·V", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
-    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("⇧Esc", "Corta sonido y video")]),
+    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("B·9", "Placa sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
     ("Shift + tecla · efectos", [("B·Q", "Corneta"), ("B·W", "Redoble"), ("B·E", "Ba-dum-tss"), ("B·R", "Correcto"), ("B·T", "Error"), ("B·U", "Suspenso"), ("B·I", "Aplausos"), ("B·O", "Grillos"), ("B·P", "Cuenta 3-2-1")]),
 ]
 
@@ -106,7 +106,7 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar el link �
 PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).",
               "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
               "Quién cubre la operación mientras el Mago abre su regalo.",
-              "Micrófonos del sketch de apertura.", "Sorteo de Masherr: premio y mecánica."]
+              "Micrófonos del sketch de apertura.", "Sorteo de Masherr: cómo se participa y cuándo se sortea."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
            "Lunes: clips del sketch de apertura, el amigo invisible y el brindis.",
            "Lunes: anunciar en redes a Monami para el 27/12."]

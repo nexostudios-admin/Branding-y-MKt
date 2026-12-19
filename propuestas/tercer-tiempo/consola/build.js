@@ -54,7 +54,7 @@ const DATA = {
         card: { k: 'Sponsor', n: 'Tostado Café Club', s: 'Av. Cabildo 2700 · esq. Pedro Rivera' } },
       { id: 'sp-birras', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'birras', sep: '#e8301c', sangria: true, a: '{ig}@birrasleon', b: 'Venta de bebidas · Flores, CABA',
         card: { k: 'Sponsor', n: 'Birras León', s: '@birrasleon · Flores, CABA' } },
-      { id: 'sp-masherr', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'masherr', sep: '#4a6fd1', sangria: true, a: '{ig}@masherrferreteria', b: 'Máquinas y herramientas · Hipólito Yrigoyen 4335, Villa Lynch',
+      { id: 'sp-masherr', tab: 'SPONSOR DE TERCER TIEMPO', izq: 'masherr', sep: '#4a6fd1', sangria: true, a: '{ig}@masherrferreteria', b: 'masherrferreteria.com.ar · Hipólito Yrigoyen 4335, Villa Lynch',
         card: { k: 'Sponsor · nuevo', n: 'Masherr Ferretería', s: '@masherrferreteria · Villa Lynch, San Martín' } },
     ] },
     { titulo: 'Redes y participación', items: [

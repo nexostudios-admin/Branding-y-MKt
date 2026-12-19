@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Sorteo Masherr · placa</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}
+@font-face{font-family:Bungee;src:url(fonts/Bungee.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+.capa{position:absolute;inset:0}
+:root{--az:#4a6fd1;--az2:#8fa8ff;--nav:#16245e;--ve:#3ff02a;--oro:#ffd23f;--rojo:#e8303c}
+.dis{background:radial-gradient(55% 65% at 4% 0%,rgba(74,111,209,.45),transparent 62%),radial-gradient(45% 55% at 100% 100%,rgba(63,240,42,.16),transparent 60%),#06070c;color:#fff;font-family:Anton}
+.dis::after{content:"";position:absolute;inset:0;background:url(img/grano.png);opacity:.3;mix-blend-mode:overlay}
+/* rayas del isologo de Masherr, de fondo a la derecha */
+.rayas{position:absolute;right:0;top:0;width:720px;height:1080px;opacity:.16;background:repeating-linear-gradient(180deg,var(--az) 0 18px,transparent 18px 30px);clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
+.kick{position:absolute;left:70px;top:92px;display:flex;align-items:center;gap:20px}
+.kick .tag{background:linear-gradient(90deg,var(--rojo),#b5121d);font:400 34px/1 Bungee;letter-spacing:.08em;padding:16px 26px 14px;border-radius:14px;box-shadow:0 7px 0 #5a070d}
+.kick .t{font:400 30px/1 Bungee;letter-spacing:.06em;color:var(--oro)}
+.foto{position:absolute;left:62px;top:176px;width:1056px;height:610px;border-radius:30px;padding:8px;background:linear-gradient(120deg,var(--az2),var(--az) 45%,var(--ve));box-shadow:0 0 50px rgba(74,111,209,.5),0 0 110px rgba(63,240,42,.18)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;border-radius:22px;display:block}
+.panel{position:absolute;left:1180px;top:70px;width:680px;display:flex;flex-direction:column;gap:16px}
+.gent{font:400 24px/1 Bungee;letter-spacing:.1em;color:var(--az2)}
+.logo{width:500px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.sublogo{font:400 22px/1 Bungee;letter-spacing:.08em;color:#cfd6ff;margin-top:-6px}
+.tit{font-size:72px;line-height:.95;text-transform:uppercase;margin-top:12px}
+.tit em{font-style:normal;color:var(--ve)}
+.lista{list-style:none;display:grid;gap:11px;margin-top:6px}
+.lista li{display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.06);border:2px solid rgba(143,168,255,.22);border-radius:16px;padding:11px 18px;font-size:36px;line-height:1.05;text-transform:uppercase;letter-spacing:.02em}
+.lista li b{font-weight:400;color:var(--az2)}
+.lista svg{width:38px;height:38px;flex:none}
+.pie{position:absolute;left:70px;width:1050px;top:836px;display:flex;align-items:center;gap:28px}
+.datos{display:grid;gap:14px}
+.pie img{height:140px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.6))}
+.pie .sep{width:3px;height:130px;background:var(--az);border-radius:2px}
+.dato{display:flex;align-items:center;gap:14px;font:400 30px/1 Bungee;letter-spacing:.03em;white-space:nowrap}
+.dato svg{width:42px;height:42px;flex:none}
+.dato.dir{font-size:24px;color:#cfd6ff}
+/* capa animada: chispas y destellos, loop de 4 s */
+.anim{pointer-events:none}
+.anim i{position:absolute;top:-30px;border-radius:2px;animation:cae linear infinite}
+@keyframes cae{from{transform:translate(0,-40px) rotate(0)}50%{transform:translate(var(--dx),540px) rotate(360deg)}to{transform:translate(0,1120px) rotate(720deg)}}
+.brillo{position:absolute;left:62px;top:176px;width:1056px;height:610px;border-radius:30px;overflow:hidden}
+.brillo::after{content:"";position:absolute;top:-20%;left:-40%;width:30%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:rotate(14deg);animation:barre 4s ease-in-out infinite}
+@keyframes barre{0%,55%{left:-40%}100%{left:130%}}
+</style></head><body>
+<script>
+const P=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));
+const ok=`<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#3ff02a"/><path d="M6.5 12.4l3.6 3.6 7.4-7.6" fill="none" stroke="#06140a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ig=`<svg viewBox="0 0 24 24"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#g)"/><rect x="6" y="6" width="12" height="12" rx="6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="#fff"/></svg>`;
+const web=`<svg viewBox="0 0 24 24" fill="none" stroke="#8fa8ff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>`;
+const pin=`<svg viewBox="0 0 24 32"><path d="M12 0C5.4 0 0 5.3 0 11.9 0 20.8 12 32 12 32s12-11.2 12-20.1C24 5.3 18.6 0 12 0zm0 16.5a4.6 4.6 0 1 1 0-9.2 4.6 4.6 0 0 1 0 9.2z" fill="#8fa8ff"/></svg>`;
+const PREMIOS=[['Bolso de herramientas','EMTOP'],['Pinza universal','Wembley'],['Alicate de corte','Wembley'],['Llave ajustable 6"','Metz'],['Cinta métrica 3 m','Evel'],['Destornilladores','Bremen']];
+if(P.capa==='anim'){
+  let f='',s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;const C=['#4a6fd1','#8fa8ff','#3ff02a','#ffd23f','#ffffff'];
+  for(let k=0;k<54;k++){const d=[2,4][k%2];f+=`<i style="left:${(rnd()*1920).toFixed(0)}px;width:${(6+rnd()*8).toFixed(0)}px;height:${(10+rnd()*10).toFixed(0)}px;background:${C[k%5]};opacity:${(.4+rnd()*.45).toFixed(2)};--dx:${(rnd()*80-40).toFixed(0)}px;animation-duration:${d}s;animation-delay:-${(rnd()*d).toFixed(2)}s"></i>`}
+  document.body.innerHTML=`<div class="capa anim">${f}<div class="brillo"></div></div>`;
+}else{
+  document.body.innerHTML=`<div class="capa dis"><div class="rayas"></div>
+   <div class="kick"><span class="tag">¡SORTEO EN VIVO!</span><span class="t">Especial de Navidad</span></div>
+   <div class="foto"><img src="img/premios.jpg" alt=""></div>
+   <div class="panel">
+     <div class="gent">Gentileza de</div>
+     <img class="logo" src="img/masherr-logo-blanco.png" alt="Masherr">
+     <div class="sublogo">Ferretería industrial · Villa Lynch</div>
+     <div class="tit">Se sortea un <em>kit de herramientas</em></div>
+     <ul class="lista">${PREMIOS.map(([a,b])=>`<li>${ok}<span>${a} <b>${b}</b></span></li>`).join('')}</ul>
+   </div>
+   <div class="pie"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><div class="sep"></div>
+     <div class="datos"><div class="dato">${web}masherrferreteria.com.ar</div>
+     <div class="dato">${ig}@masherrferreteria</div>
+     <div class="dato dir">${pin}Hipólito Yrigoyen 4335 · Villa Lynch, San Martín</div></div>
+   </div></div>`;
+}
+</script></body></html>
