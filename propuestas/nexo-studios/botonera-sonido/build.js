@@ -1,6 +1,6 @@
 // Arma index.html de la botonera de sonido cifrando la aplicación con el usuario y la clave del operador.
 // Uso: BOT_USER=... BOT_PASS=... node build.js   (la clave no se guarda en el repo)
-// SONIDOS_DIR: carpeta con los MP3 ya procesados (sonidos/preparar.sh) → arma sonidos.bin cifrado con la misma llave.
+// SONIDOS_DIR: carpeta con los MP3 ya procesados (sonidos/preparar.sh) → arma paquetes/<categoría>.bin cifrados con la misma llave.
 // app.html es la fuente: todo lo que está entre <!--APP--> y <!--/APP--> se cifra.
 const fs = require('fs'), path = require('path'), { webcrypto: c } = require('crypto');
 const AQUI = __dirname;
@@ -18,22 +18,26 @@ const AQUI = __dirname;
   const ct = new Uint8Array(await c.subtle.encrypt({ name: 'AES-GCM', iv }, k, new TextEncoder().encode(payload)));
   const CIF = Buffer.concat([salt, iv, ct]).toString('base64');
   const dir = process.env.SONIDOS_DIR;
-  if (!dir) { console.error('Falta SONIDOS_DIR (sin eso sonidos.bin queda con otra llave)'); process.exit(1); }
-  const COL = { argentos: '#74acdf', simpsons: '#ffd90f', dbz: '#ff8a00', francella: '#c86bff', streaming: '#ff3d7f', futbol: '#2ecc71', varios: '#e74c3c' };
+  if (!dir) { console.error('Falta SONIDOS_DIR (sin eso los paquetes quedan con otra llave)'); process.exit(1); }
+  const COL = { argentos: '#74acdf', virales: '#ff5ec4', culto: '#a0a0ff', streaming: '#ff3d7f', youtubers: '#ff2d2d', tvarg: '#4dd0e1', francella: '#c86bff', simpsons: '#ffd90f', dbz: '#ff8a00',
+    series: '#7c8cff', cine: '#e0c068', futbol: '#2ecc71', futbol2: '#27ae60', cumbia: '#ff7a3d', villera: '#ff4fa3', rockn: '#b0b8c8', urbana: '#9b59ff', politica: '#64b5f6', juegos: '#00e0a4', animales: '#8bc34a', iglesia: '#f5e6a8', varios: '#e74c3c' };
   const SLOTS = ['Digit1','Digit2','Digit3','Digit4','Digit5','Digit6','Digit7','Digit8','KeyQ','KeyW','KeyE','KeyR','KeyT','KeyY','KeyU','KeyI'];
+  const PQ = path.join(AQUI, 'paquetes'); fs.rmSync(PQ, { recursive: true, force: true }); fs.mkdirSync(PQ);
+  const empaquetar = async (nom, items) => { const man = items.map(x => ({ ...x.m, len: x.b.length })), mj = Buffer.from(JSON.stringify(man)), cab = Buffer.alloc(4); cab.writeUInt32LE(mj.length);
+    const iv2 = c.getRandomValues(new Uint8Array(12)); const ct2 = new Uint8Array(await c.subtle.encrypt({ name: 'AES-GCM', iv: iv2 }, k, Buffer.concat([cab, mj, ...items.map(x => x.b)])));
+    fs.writeFileSync(path.join(PQ, nom + '.bin'), Buffer.concat([iv2, ct2])); return ct2.length; };
+  // memes: sonidos/lista.txt (cat|nombre|archivo) → SONIDOS_DIR/NNN.mp3 (número de línea)
   const lista = fs.readFileSync(path.join(AQUI, 'sonidos', 'lista.txt'), 'utf8').trim().split('\n').map(l => l.split('|'));
-  const cuenta = {}, man = [], datos = [];
-  lista.forEach(([cat, nombre], i) => { const j = cuenta[cat] = (cuenta[cat] || 0) + 1; if (j > 16) throw new Error('Más de 16 en ' + cat);
-    const b = fs.readFileSync(path.join(dir, String(i + 1).padStart(3, '0') + '.mp3')); man.push({ slot: cat + '|' + SLOTS[j - 1], nombre, color: COL[cat] || '#1e7bff', len: b.length }); datos.push(b); });
+  const porCat = {};
+  lista.forEach(([cat, nombre], i) => { const L = porCat[cat] = porCat[cat] || []; if (L.length >= 16) throw new Error('Más de 16 en ' + cat);
+    L.push({ m: { slot: cat + '|' + SLOTS[L.length], nombre, color: COL[cat] || '#1e7bff' }, b: fs.readFileSync(path.join(dir, String(i + 1).padStart(3, '0') + '.mp3')) }); });
+  let tot = 0; for (const [cat, L] of Object.entries(porCat)) tot += await empaquetar(cat, L);
   // efectos reales del tablero principal: SONIDOS_DIR/fx/<id>.mp3|wav (sonidos/efectos.py)
-  for (const l of fs.readFileSync(path.join(AQUI, 'sonidos', 'efectos.txt'), 'utf8').trim().split('\n')) { const id = l.split('|')[0];
+  const fx = fs.readFileSync(path.join(AQUI, 'sonidos', 'efectos.txt'), 'utf8').trim().split('\n').map(l => { const id = l.split('|')[0];
     const f = ['mp3', 'wav'].map(e => path.join(dir, 'fx', id + '.' + e)).find(fs.existsSync); if (!f) throw new Error('Falta el efecto ' + id);
-    const b = fs.readFileSync(f); man.push({ slot: 'fx|' + id, nombre: id, len: b.length }); datos.push(b); }
-  const mj = Buffer.from(JSON.stringify(man)), cab = Buffer.alloc(4); cab.writeUInt32LE(mj.length);
-  const iv2 = c.getRandomValues(new Uint8Array(12));
-  const ct2 = new Uint8Array(await c.subtle.encrypt({ name: 'AES-GCM', iv: iv2 }, k, Buffer.concat([cab, mj, ...datos])));
-  fs.writeFileSync(path.join(AQUI, 'sonidos.bin'), Buffer.concat([iv2, ct2]));
-  console.log('ok sonidos.bin', man.length, 'sonidos', ct2.length);
+    return { m: { slot: 'fx|' + id, nombre: id }, b: fs.readFileSync(f) }; });
+  tot += await empaquetar('fx', fx);
+  console.log('ok paquetes', Object.keys(porCat).length, 'categorías,', lista.length, 'memes,', fx.length, 'efectos,', tot, 'bytes');
   const login = `<div class="login" id="login"><form id="lf"><img src="img/nexo-studios.png" alt="Nexo Studios"><b>Botonera de sonido</b>
   <input id="lu" placeholder="Usuario" autocomplete="username" autocapitalize="off"><input id="lp" type="password" placeholder="Contraseña" autocomplete="current-password">
   <button class="btn bajar" id="lgo">Entrar</button><span id="lerr"></span></form></div>

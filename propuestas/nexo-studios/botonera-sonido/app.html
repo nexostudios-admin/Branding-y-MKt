@@ -78,7 +78,7 @@ header h1 small{display:block;font:600 12px/1.3 Inter,sans-serif;letter-spacing:
 .mios .slot .k{position:absolute;top:8px;right:8px;font:400 11px/1 'Russo One',sans-serif;opacity:.6}
 .mios .slot:hover{border-color:var(--azul);color:var(--tx)}
 .cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.cats button{border:1px solid var(--linea);background:rgba(255,255,255,.05);border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:700;font-size:13px;color:var(--tx2)}
+.cats button{border:1px solid var(--linea);background:rgba(255,255,255,.05);border-radius:999px;padding:6px 11px;cursor:pointer;font-weight:700;font-size:12px;color:var(--tx2)}
 .cats button b{font-weight:600;font-size:11px;margin-left:6px;opacity:.7}
 .cats button.sel{background:linear-gradient(180deg,#2a8cff,#1257c9);border-color:#64a9ff;color:#fff}
 .mios.arrastre{outline:3px dashed var(--azul);outline-offset:4px}
@@ -139,7 +139,7 @@ dialog .bs{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
   <li><b>Loop</b> (🔁): hinchada, bombo, tic-tac y latidos siguen hasta que los volvés a tocar.</li>
   <li><b>Mantener</b> (✋): la censura <i>PIIIP</i> suena mientras tenés apretada la tecla o el botón.</li>
   <li><kbd>Esc</kbd> corta todo al instante · <kbd>←</kbd> Retroceso baja todo en 2 segundos · <kbd>↑</kbd> <kbd>↓</kbd> volumen general.</li>
-  <li><b>Biblioteca</b>: unos 100 memes ya cargados en categorías (argentos virales, Los Simpson, Dragon Ball Z, Francella, streaming, fútbol y relatos, Navidad y fiestas), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
+  <li><b>Biblioteca</b>: cientos de memes ya cargados en 22 categorías (argentos, virales, de culto, streaming, youtubers, TV argentina, Francella, Los Simpson, Dragon Ball Z, series, cine, fútbol, relatos históricos, cumbia, cumbia villera, rock nacional, urbano y rap, política, videojuegos, animales, iglesia, Navidad), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
   <li><b>Salida</b>: elegí la placa o el canal USB que entra a la consola (Rodecaster o Behringer). Todos los sonidos son grabaciones reales: se bajan al entrar y después funcionan aunque se corte internet.</li>
 </ul></details>
 </div>
@@ -276,7 +276,10 @@ FILAS.forEach((f,i)=>f.items.forEach((d,j)=>{d.modo=d.modo||'una';d.c=f.c;d.vol=
 
 // ================= MIS AUDIOS (IndexedDB) =================
 const SLOTS=[...TECLAS[0],...TECLAS[1]];
-const CATS=[{id:'argentos',t:'Argentos virales'},{id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'francella',t:'Francella'},{id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'futbol',t:'Fútbol y relatos'},{id:'varios',t:'Navidad y fiestas'}];
+const CATS=[{id:'argentos',t:'Argentos virales'},{id:'virales',t:'Memes virales'},{id:'culto',t:'Memes de culto'},{id:'streaming',t:'Streaming',s:'Luzu · Olga · Gelatina · Blender'},{id:'youtubers',t:'Youtubers'},
+  {id:'tvarg',t:'TV argentina'},{id:'francella',t:'Francella'},{id:'simpsons',t:'Los Simpson'},{id:'dbz',t:'Dragon Ball Z'},{id:'series',t:'Series'},{id:'cine',t:'Cine de culto'},
+  {id:'futbol',t:'Fútbol y relatos'},{id:'futbol2',t:'Relatos históricos'},{id:'cumbia',t:'Cumbia'},{id:'villera',t:'Cumbia villera'},{id:'rockn',t:'Rock nacional'},{id:'urbana',t:'Urbano y rap'},
+  {id:'politica',t:'Política argentina'},{id:'juegos',t:'Videojuegos'},{id:'animales',t:'Animales'},{id:'iglesia',t:'Iglesia'},{id:'varios',t:'Navidad y fiestas'}];
 let CAT=LS('cat');if(!CATS.some(c=>c.id===CAT))CAT=CATS[0].id;
 const K=code=>CAT+'|'+code;
 const DB={db:null,
@@ -286,15 +289,22 @@ const DB={db:null,
 let MIOS={};// slot -> registro
 async function cargarMios(){try{for(const r of await DB.todos()){if(!r.slot.includes('|')){const v=r.slot;r.slot='varios|'+v;await DB.put(r);await DB.del(v)}if(r.borrado)BORR.add(r.slot);else MIOS[r.slot]=r}}catch(e){console.warn(e)}UI.mios()}
 const BASE={},BORR=new Set();
-async function cargarPack(){const est=$('packEst');try{const raw=window.NEXO_RAW;if(!raw)throw 0;
-  const res=await fetch('sonidos.bin',{cache:'no-cache'});if(!res.ok)throw 0;const bin=new Uint8Array(await res.arrayBuffer());
-  const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const pl=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},k,bin.slice(12)));
+const LISTA=new Set();let CLAVE=null;
+async function paquete(nom){const res=await fetch('paquetes/'+nom+'.bin',{cache:'no-cache'});if(!res.ok)throw new Error(nom);const bin=new Uint8Array(await res.arrayBuffer());
+  const pl=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},CLAVE,bin.slice(12)));
   const n=new DataView(pl.buffer).getUint32(0,true),man=JSON.parse(new TextDecoder().decode(pl.slice(4,4+n)));let o=4+n;
-  const fx=[];for(const m of man){const data=pl.slice(o,o+m.len).buffer;o+=m.len;if(m.slot.startsWith('fx|')){fx.push([m.slot.slice(3),data]);continue}BASE[m.slot]={slot:m.slot,nombre:m.nombre,data,modo:'una',vol:1,color:m.color,base:true};if(!MIOS[m.slot]&&!BORR.has(m.slot))MIOS[m.slot]=BASE[m.slot]}
-  const ac=E.init();await Promise.all(fx.map(async([id,data])=>{const d=DEFS.get(id);if(d){d.buf=await ac.decodeAudioData(data);d.vol=1}}));
-  est.textContent='Shift + tecla · '+(man.length-fx.length)+' memes listos · RePág / AvPág cambia de categoría';UI.mios();
-  for(const r of Object.values(BASE)){try{await bufferDe(r)}catch(_){}}
-}catch(e){est.textContent='Shift + tecla · no se pudieron cargar los memes (revisá internet y recargá)';console.warn(e)}}
+  return man.map(m=>{const data=pl.slice(o,o+m.len).buffer;o+=m.len;return {...m,data}})}
+function decodificar(id){for(const [s,r] of Object.entries(MIOS))if(s.startsWith(id+'|')&&!r.buf)bufferDe(r).catch(()=>{})}
+async function cargarCat(id){if(LISTA.has(id))return;LISTA.add(id);
+  try{for(const m of await paquete(id)){BASE[m.slot]={slot:m.slot,nombre:m.nombre,data:m.data,modo:'una',vol:1,color:m.color,base:true};if(!MIOS[m.slot]&&!BORR.has(m.slot))MIOS[m.slot]=BASE[m.slot]}}
+  catch(e){LISTA.delete(id);throw e}UI.mios();if(id===CAT)decodificar(id)}
+async function cargarPack(){const est=$('packEst');try{const raw=window.NEXO_RAW;if(!raw)throw 0;
+  CLAVE=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const fx=await paquete('fx'),ac=E.init();await Promise.all(fx.map(async m=>{const d=DEFS.get(m.slot.slice(3));if(d){d.buf=await ac.decodeAudioData(m.data);d.vol=1}}));
+  est.textContent='Efectos listos · cargando memes…';await cargarCat(CAT).catch(()=>{});
+  for(const c of CATS){await cargarCat(c.id).catch(()=>{});est.textContent='Shift + tecla · cargando memes '+LISTA.size+'/'+CATS.length+' categorías…'}
+  const falta=CATS.length-LISTA.size;est.textContent='Shift + tecla · '+Object.keys(BASE).length+' memes listos'+(falta?' · faltan '+falta+' categorías (recargá con internet)':'')+' · RePág / AvPág cambia de categoría';
+}catch(e){est.textContent='Shift + tecla · no se pudieron cargar los sonidos (revisá internet y recargá)';console.warn(e)}}
 async function restaurar(){const ks=Object.keys(BASE).concat([...BORR],Object.keys(MIOS)).filter(s=>s.startsWith(CAT+'|')&&BASE[s]);
   for(const s of new Set(ks)){if(MIOS[s]&&!MIOS[s].base)E.stop('mio-'+s,0.03);await DB.del(s).catch(()=>{});BORR.delete(s);MIOS[s]=BASE[s]}UI.mios();aviso('Sonidos originales restaurados')}
 async function bufferDe(r){if(r.buf)return r.buf;const ac=E.init();r.buf=await ac.decodeAudioData(r.data.slice(0));return r.buf}
@@ -313,7 +323,7 @@ async function agregar(files){let libres=SLOTS.filter(c=>!MIOS[K(c)]).map(K);let
 const padHTML=d=>`<button class="pad" data-id="${esc(d.id)}" style="--c:${esc(d.c)}"><span class="ico">${d.ico||'🎵'}</span><span class="tt">${esc(d.t)}</span><span class="st">${esc(d.s||'')}</span><span class="k">${esc(d.k||lab(d.code))}</span>${d.modo==='loop'?'<span class="modo">🔁 loop</span>':d.modo==='mantener'?'<span class="modo">✋ mantener</span>':''}<span class="pr"></span></button>`;
 const UI={
   tablero(){$('filas').innerHTML=FILAS.map(f=>`<div class="fila"><div class="cat" style="--c:${f.c}"><b>${f.cat}</b><span>${f.sub}</span></div>${f.items.map(padHTML).join('')}</div>`).join('')},
-  mios(){const cat=CATS.find(c=>c.id===CAT);$('cats').innerHTML=CATS.map(c=>{const n=Object.keys(MIOS).filter(k=>k.startsWith(c.id+'|')).length;return `<button data-cat="${c.id}" class="${c.id===CAT?'sel':''}" title="${esc(c.s||c.t)}">${esc(c.t)}<b>${n}/16</b></button>`}).join('');
+  mios(){const cat=CATS.find(c=>c.id===CAT);$('cats').innerHTML=CATS.map(c=>{const n=Object.keys(MIOS).filter(k=>k.startsWith(c.id+'|')).length;return `<button data-cat="${c.id}" class="${c.id===CAT?'sel':''}" title="${esc(c.s||c.t)}">${esc(c.t)}<b>${LISTA.has(c.id)?n+'/16':'…'}</b></button>`}).join('');
     $('misPads').innerHTML=SLOTS.map(code=>{const s=K(code),r=MIOS[s];if(!r)return `<div class="slot" data-libre="${s}"><span class="k">⇧${lab(code)}</span>＋ Cargar audio</div>`;
     return padHTML({id:'mio-'+s,t:r.nombre,s:cat.t,ico:'🎧',c:r.color,modo:r.modo,k:'⇧'+lab(code)}).replace('<span class="pr"></span>','<span class="pr"></span><span class="ed" data-ed="'+esc(s)+'" title="Editar">✎</span>')}).join('');this.cambio()},
   cambio(){document.querySelectorAll('.pad').forEach(p=>p.classList.toggle('on',E.voces.has(p.dataset.id)));
@@ -354,7 +364,7 @@ document.addEventListener('keydown',ev=>{if(escribiendo())return;E.init();$('ini
   if(ev.code==='ArrowUp'||ev.code==='ArrowDown'){ev.preventDefault();const r=$('vol');r.value=Math.max(0,Math.min(1,+r.value+(ev.code==='ArrowUp'?0.05:-0.05)));r.dispatchEvent(new Event('input'));aviso('Volumen '+Math.round(r.value*100)+'%');return}
   const id=idDeTecla(ev);if(!id)return;ev.preventDefault();if(ev.repeat)return;const p=document.querySelector(`.pad[data-id="${id}"]`);if(p){p.classList.add('golpe');setTimeout(()=>p.classList.remove('golpe'),90)}disparar(id,false)});
 document.addEventListener('keyup',ev=>{if(escribiendo())return;const m=SLOTS.includes(ev.code)&&MIOS[K(ev.code)];const id=m&&m.modo==='mantener'?'mio-'+K(ev.code):PORTECLA[ev.code];if(id)disparar(id,true)});
-function irCat(id){CAT=id;LS('cat',id);UI.mios()}
+function irCat(id){CAT=id;LS('cat',id);UI.mios();if(CLAVE)cargarCat(id).catch(()=>{});decodificar(id)}
 // controles
 $('inicio').onclick=()=>{E.init();$('inicio').hidden=true};
 $('cortar').onclick=()=>E.todo(0.02);
