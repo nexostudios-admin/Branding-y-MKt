@@ -140,7 +140,7 @@ dialog .bs{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
   <li><b>Mantener</b> (✋): la censura <i>PIIIP</i> suena mientras tenés apretada la tecla o el botón.</li>
   <li><kbd>Esc</kbd> corta todo al instante · <kbd>←</kbd> Retroceso baja todo en 2 segundos · <kbd>↑</kbd> <kbd>↓</kbd> volumen general.</li>
   <li><b>Biblioteca</b>: unos 100 memes ya cargados en categorías (argentos virales, Los Simpson, Dragon Ball Z, Francella, streaming, fútbol y relatos, Navidad y fiestas), con 16 lugares cada una. Cambiás de categoría tocando la pestaña o con <kbd>RePág</kbd> <kbd>AvPág</kbd>. Los audios de la categoría abierta se disparan con <kbd>Shift</kbd> + <kbd>1</kbd>…<kbd>8</kbd> y <kbd>Shift</kbd> + <kbd>Q</kbd>…<kbd>I</kbd>. Podés sumar los tuyos (van a la categoría abierta, en los lugares libres) o borrar uno para hacer lugar. Con ✎ les cambiás nombre, modo, volumen, color o los borrás; <b>↺ Originales</b> deshace tus cambios en la categoría. Tus cambios quedan guardados en esta notebook.</li>
-  <li><b>Salida</b>: elegí la placa o el canal USB que entra a la consola (Rodecaster o Behringer). Los efectos se generan en la página y funcionan sin internet una vez abierta.</li>
+  <li><b>Salida</b>: elegí la placa o el canal USB que entra a la consola (Rodecaster o Behringer). Todos los sonidos son grabaciones reales: se bajan al entrar y después funcionan aunque se corte internet.</li>
 </ul></details>
 </div>
 <dialog id="dlg"><form method="dialog" id="dlgF"><h3>Editar audio</h3>
@@ -226,7 +226,7 @@ const S={
 const C={reac:'#1e7bff',show:'#fc1c2c',cancha:'#74c8ff',juego:'#c9d3e2'};
 const FILAS=[
  {cat:'Reacciones',sub:'Risa, aplauso, silencio',c:C.reac,items:[
-  {id:'aplausos',t:'Aplausos',s:'3 s',ico:'👏',dur:3.1,fn:(X,t)=>S.aplausos(X,t)},
+  {id:'aplausos',t:'Aplausos',s:'Aplauso corto',ico:'👏',dur:3.1,fn:(X,t)=>S.aplausos(X,t)},
   {id:'ovacion',t:'Ovación',s:'Aplausos + gritos',ico:'🙌',dur:5,fn:(X,t)=>{S.aplausos(X,t,4.6,260,0.16);S.rugido(X,t,5,0.32);[0.6,1.4,2.3,3.1].forEach(k=>S.chiflido(X,t+k,2500+R()*700))}},
   {id:'badum',t:'Ba-dum-tss',s:'Chiste malo',ico:'🥁',dur:1.9,fn:(X,t)=>{S.golpe(X,t,190,95,0.28,0.6);S.golpe(X,t+0.2,140,70,0.32,0.6);X.ruido(t+0.2,0.12,0.25,{f:1800,q:0.8});S.platillo(X,t+0.45,1.4,0.4)}},
   {id:'grillos',t:'Grillos',s:'Silencio incómodo',ico:'🦗',dur:3.4,fn:(X,t)=>{for(let k=0;k<6;k++)for(let j=0;j<4;j++){const o=X.osc('sine',4400+(k%2)*180,t+k*0.55+j*0.045,0.035,0.12,{att:0.004,rel:0.01})}}},
@@ -241,7 +241,7 @@ const FILAS=[
   {id:'impacto',t:'Impacto',s:'Golpe grave',ico:'💥',dur:1.7,fn:(X,t)=>S.impacto(X,t)},
   {id:'whoosh',t:'Whoosh',s:'Pase rápido',ico:'💨',dur:0.95,fn:(X,t)=>X.ruido(t,0.9,0.7,{q:2.2,fs:(p,t0)=>{p.setValueAtTime(280,t0);p.exponentialRampToValueAtTime(3600,t0+0.42);p.exponentialRampToValueAtTime(500,t0+0.9)},env:(p,t0,g)=>{p.setValueAtTime(0.0001,t0);p.exponentialRampToValueAtTime(g,t0+0.4);p.exponentialRampToValueAtTime(0.0001,t0+0.9)}})},
   {id:'riser',t:'Subida',s:'Riser 3 s',ico:'📈',dur:3.1,fn:(X,t)=>S.riser(X,t,3)},
-  {id:'stinger',t:'Transición',s:'Subida + golpe',ico:'⚡',dur:3,fn:(X,t)=>{S.riser(X,t,0.95);S.impacto(X,t+0.95);S.platillo(X,t+0.95,1.9,0.38)}},
+  {id:'stinger',t:'Transición',s:'Pase corto',ico:'⚡',dur:3,fn:(X,t)=>{S.riser(X,t,0.95);S.impacto(X,t+0.95);S.platillo(X,t+0.95,1.9,0.38)}},
   {id:'fanfarria',t:'Fanfarria',s:'Ganador',ico:'🏆',dur:3.4,fn:(X,t)=>{[0,0.16,0.32].forEach(k=>S.bronce(X,t+k,392,0.14));[523,659,784].forEach(f=>S.bronce(X,t+0.5,f,0.45));[494,587,784].forEach(f=>S.bronce(X,t+1.0,f,0.3));[523,659,784,1047].forEach(f=>S.bronce(X,t+1.35,f,1.9,0.055));S.platillo(X,t+1.35,2,0.3)}},
   {id:'latidos',t:'Latidos',s:'Suspenso',ico:'💓',modo:'loop',periodo:1.1,inicio:(X,t)=>X.osc('sawtooth',55,t,900,0.04,{att:1.5,dest:X.filt('lowpass',260,1)}),fn:(X,t)=>{S.golpe(X,t,62,40,0.16,0.9);S.golpe(X,t+0.22,56,38,0.15,0.7)}},
  ]},
@@ -290,8 +290,9 @@ async function cargarPack(){const est=$('packEst');try{const raw=window.NEXO_RAW
   const res=await fetch('sonidos.bin',{cache:'no-cache'});if(!res.ok)throw 0;const bin=new Uint8Array(await res.arrayBuffer());
   const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);const pl=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bin.slice(0,12)},k,bin.slice(12)));
   const n=new DataView(pl.buffer).getUint32(0,true),man=JSON.parse(new TextDecoder().decode(pl.slice(4,4+n)));let o=4+n;
-  for(const m of man){const data=pl.slice(o,o+m.len).buffer;o+=m.len;BASE[m.slot]={slot:m.slot,nombre:m.nombre,data,modo:'una',vol:1,color:m.color,base:true};if(!MIOS[m.slot]&&!BORR.has(m.slot))MIOS[m.slot]=BASE[m.slot]}
-  est.textContent='Shift + tecla · '+man.length+' memes listos · RePág / AvPág cambia de categoría';UI.mios();
+  const fx=[];for(const m of man){const data=pl.slice(o,o+m.len).buffer;o+=m.len;if(m.slot.startsWith('fx|')){fx.push([m.slot.slice(3),data]);continue}BASE[m.slot]={slot:m.slot,nombre:m.nombre,data,modo:'una',vol:1,color:m.color,base:true};if(!MIOS[m.slot]&&!BORR.has(m.slot))MIOS[m.slot]=BASE[m.slot]}
+  const ac=E.init();await Promise.all(fx.map(async([id,data])=>{const d=DEFS.get(id);if(d){d.buf=await ac.decodeAudioData(data);d.vol=1}}));
+  est.textContent='Shift + tecla · '+(man.length-fx.length)+' memes listos · RePág / AvPág cambia de categoría';UI.mios();
   for(const r of Object.values(BASE)){try{await bufferDe(r)}catch(_){}}
 }catch(e){est.textContent='Shift + tecla · no se pudieron cargar los memes (revisá internet y recargá)';console.warn(e)}}
 async function restaurar(){const ks=Object.keys(BASE).concat([...BORR],Object.keys(MIOS)).filter(s=>s.startsWith(CAT+'|')&&BASE[s]);
@@ -334,7 +335,7 @@ $('cronGo').onclick=()=>{if(cron.on){cron.acum+=Date.now()-cron.t0;cron.on=false
 $('cronRe').onclick=()=>{cron={on:false,t0:0,acum:0};$('cronGo').textContent='▶';$('cron').classList.remove('on')};
 
 // eventos de los pads (pointer para poder "mantener")
-function disparar(id,arriba){if(id.startsWith('mio-'))return tocarMio(id.slice(4),arriba);const d=DEFS.get(id);if(!d)return;
+function disparar(id,arriba){if(id.startsWith('mio-'))return tocarMio(id.slice(4),arriba);const d=DEFS.get(id);if(!d)return;if(!d.buf){if(!arriba)aviso('Cargando sonidos… un segundo');return}
   if(d.modo==='mantener'){if(arriba)E.stop(id,0.02);else if(!E.voces.has(id))E.play(d);return}if(!arriba)E.play(d)}
 document.addEventListener('pointerdown',ev=>{const st=ev.target.closest('[data-stop]');if(st){E.stop(st.dataset.stop,0.15);return}
   const ed=ev.target.closest('[data-ed]');if(ed){abrirEditor(ed.dataset.ed);return}

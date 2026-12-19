@@ -25,6 +25,10 @@ const AQUI = __dirname;
   const cuenta = {}, man = [], datos = [];
   lista.forEach(([cat, nombre], i) => { const j = cuenta[cat] = (cuenta[cat] || 0) + 1; if (j > 16) throw new Error('Más de 16 en ' + cat);
     const b = fs.readFileSync(path.join(dir, String(i + 1).padStart(3, '0') + '.mp3')); man.push({ slot: cat + '|' + SLOTS[j - 1], nombre, color: COL[cat] || '#1e7bff', len: b.length }); datos.push(b); });
+  // efectos reales del tablero principal: SONIDOS_DIR/fx/<id>.mp3|wav (sonidos/efectos.py)
+  for (const l of fs.readFileSync(path.join(AQUI, 'sonidos', 'efectos.txt'), 'utf8').trim().split('\n')) { const id = l.split('|')[0];
+    const f = ['mp3', 'wav'].map(e => path.join(dir, 'fx', id + '.' + e)).find(fs.existsSync); if (!f) throw new Error('Falta el efecto ' + id);
+    const b = fs.readFileSync(f); man.push({ slot: 'fx|' + id, nombre: id, len: b.length }); datos.push(b); }
   const mj = Buffer.from(JSON.stringify(man)), cab = Buffer.alloc(4); cab.writeUInt32LE(mj.length);
   const iv2 = c.getRandomValues(new Uint8Array(12));
   const ct2 = new Uint8Array(await c.subtle.encrypt({ name: 'AES-GCM', iv: iv2 }, k, Buffer.concat([cab, mj, ...datos])));
