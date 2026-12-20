@@ -682,7 +682,15 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function deTexto(t) { return JSON.parse(t, function (k, v) { return typeof v === "string" && v.indexOf("@fab:") === 0 ? (FAB_K[v.slice(5)] || "") : v; }); }
 
   var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "estudio" };
-  try { var g = deTexto(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {}
+  /* ?fijo=…: salida fija para vMix, un input por gráfica (mosca, p1…p9 personas, i1… piezas, c1… carteles, s1… sponsors, r redes, x libre).
+     No guarda, no escucha ni manda nada: cada input de vMix muestra siempre lo suyo y se entra/sale con los Overlays de vMix. */
+  var FIJO = (new URLSearchParams(location.search).get("fijo") || "").toLowerCase();
+  if (!FIJO) { try { var g = deTexto(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {} }
+  else {
+    var mf = /^([picsrx])(\d*)$/.exec(FIJO);
+    S.mosca = FIJO === "mosca"; S.vivo = S.mosca; S.rot = false; S.cont = false; S.fondo = "transparente";
+    S.capa = mf ? { t: mf[1], i: mf[2] ? Math.max(0, Number(mf[2]) - 1) : 0 } : null;
+  }
   function completar(T) {
     if (!T.libre) T.libre = copia(FABRICA.libre);
     if (!T.prog) T.prog = copia(FABRICA.prog);
@@ -696,7 +704,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
   if (!S.yt.fuente) S.yt.fuente = S.textos.yt || "";
   if (S.previa === "taller") S.previa = "estudio";
-  function guardar() { salaEnviar(); vmixEnviar(); try { localStorage.setItem(CLAVE, aTexto(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con imágenes más livianas."); } }
+  function guardar() { if (FIJO) return; salaEnviar(); vmixEnviar(); try { localStorage.setItem(CLAVE, aTexto(S)); } catch (e) { aviso("No entra todo en la memoria del navegador: probá con imágenes más livianas."); } }
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
@@ -1524,7 +1532,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     if (modo === "control") { salaLinks(); sala.olvidar("estado"); sala.olvidar("textos"); sala.olvidar("libre"); if (c) { salaEnviar(); salaYt(); } }
   }
   function salaIniciar() {
-    if (modo === "png" || sala) return;
+    if (modo === "png" || sala || FIJO) return;
     sala = Sala.crear("nexo-consola-zocalos", salaRecibir, salaPintar);
     var c = Sala.limpiar(Sala.param("sala")), guardada = "";
     try { guardada = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
@@ -1586,7 +1594,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
 
   /* Control y salida en la misma compu */
   window.addEventListener("storage", function (ev) {
-    if (ev.key !== CLAVE || !ev.newValue) return;
+    if (FIJO || ev.key !== CLAVE || !ev.newValue) return;
     try {
       S = Object.assign(S, deTexto(ev.newValue));
       var a = document.activeElement;
