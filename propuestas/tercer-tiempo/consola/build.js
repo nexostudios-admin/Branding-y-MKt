@@ -104,7 +104,7 @@ const DATA = {
 const NIV = [['f1', 'Fácil 1'], ['f2', 'Fácil 2'], ['d1', 'Difícil 1'], ['d2', 'Difícil 2']];
 DATA.juego = { titulo: 'El Trofeo de los Tres Vagos', conduce: 'Guido Arellano',
   preguntas: NIV.flatMap(([k, t]) => [1, 2, 3].map(e => ({ id: `e${e}-${k}`, eq: e - 1, t }))),
-  sonidos: [['cortina', '♪ Cortina mágica'], ['revelar', '✨ Varita (revelar)'], ['correcta', '✔ Correcta'], ['incorrecta', '✖ Incorrecta'], ['ganador', '🏆 Ganador']],
+  sonidos: [['cortina', '♪ Cortina mágica'], ['revelar', '✨ Varita (revelar)'], ['correcta', '✔ Correcta'], ['incorrecta', '✖ Incorrecta'], ['ganador', '🏆 Ganador'], ['corneta', '📯 Corneta']],
   equipos: [{ n: 'Equipo 1', j: 'Fede y Mica' }, { n: 'Equipo 2', j: 'Nico y Diego' }, { n: 'Equipo 3', j: 'Juan y Papagol' }] };
 DATA.bot = (() => {
   const B = require('../botonera/build.js');
