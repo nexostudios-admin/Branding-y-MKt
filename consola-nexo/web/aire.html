@@ -658,7 +658,7 @@ var Sala = (function () {
         } else if (tipo === 3) { /* PUBLISH */
           var tl = (c[0] << 8) | c[1], tema = dec.decode(c.subarray(2, 2 + tl)), p = 2 + tl;
           if ((flags >> 1) & 3) p += 2;
-          alMensaje(tema, dec.decode(c.subarray(p)));
+          alMensaje(tema, dec.decode(c.subarray(p)), !!(flags & 1));
         }
       }
     }
@@ -687,13 +687,13 @@ var Sala = (function () {
       if (n) estado("Conectado a la sala " + codigo + (n < conexiones.length ? " (" + n + " de " + conexiones.length + " servidores)" : ""), true);
       else estado("Sin conexión con la sala: reintentando…", false);
     }
-    function recibir(tema, texto) {
+    function recibir(tema, texto, retenido) {
       if (tema.indexOf(raiz()) !== 0) return;
       var x; try { x = JSON.parse(texto); } catch (e) { return; }
       if (!x || !x.k || x.o === ORIGEN) return;
       if (x.t && ultimo[x.k] && x.t <= ultimo[x.k]) return; /* ya llegó este (por el otro servidor) o uno más nuevo */
       ultimo[x.k] = x.t || Date.now();
-      alRecibir(x.k, x.d);
+      alRecibir(x.k, x.d, retenido);
     }
     function conectar(c) {
       codigo = limpiar(c);
@@ -722,7 +722,8 @@ var Sala = (function () {
       }, espera == null ? 120 : espera);
     }
     function olvidar(k) { if (colas[k]) colas[k].ult = ""; }
-    return { conectar: conectar, enviar: enviar, olvidar: olvidar, codigo: function () { return codigo; } };
+    return { conectar: conectar, enviar: enviar, olvidar: olvidar, codigo: function () { return codigo; },
+      conectado: function () { return conexiones.some(function (x) { return x.listo(); }); } };
   }
   return { crear: crear, nuevoCodigo: nuevoCodigo, limpiar: limpiar, param: function (n) { return Q.get(n); } };
 })();
