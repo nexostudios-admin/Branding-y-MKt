@@ -60,6 +60,8 @@ const DATA = {
         card: { k: 'Sponsor · nuevo', n: 'Rica Viandas', s: '@rica_vianda · WhatsApp 11 2846-6595' } },
       { id: 'promo-rica', tab: 'PROMO EXCLUSIVA · RICA VIANDAS', izq: 'rica', sep: '#e8914a', sangria: true, a: 'Pedí con el código <em>TERCER TIEMPO</em>',
         b: '<span>15% de descuento</span> · {wa}11 2846-6595 · {ig}@rica_vianda', card: { k: 'Promo', n: 'Promo Rica: 15% OFF', s: 'Código TERCER TIEMPO · 15% de descuento' } },
+      { id: 'sorteo-nav', tab: '¡SORTEO NAVIDEÑO!', izq: 'masherr', sep: '#e8303c', sangria: true, a: 'Ganate un <em>kit de herramientas</em>',
+        b: 'Seguí a {ig}@tercertiempo.nx @masherrferreteria @nexo.studios.ar · comentá y compartí la publicación', card: { k: 'Sorteo · Masherr', n: 'Sorteo navideño: kit de herramientas', s: 'Seguir 3 cuentas · comentar · compartir' } },
     ] },
     { titulo: 'Redes y participación', items: [
       { id: 'wa', tab: '¡PARTICIPÁ DEL VIVO!', izq: 'wa', a: 'Escribinos por WhatsApp <em>11 7343-4292</em>',

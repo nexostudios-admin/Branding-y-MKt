@@ -13,7 +13,15 @@ body{position:relative;color:#fff;font-family:Anton}
   radial-gradient(50% 40% at 100% 85%,rgba(63,240,42,.16),transparent 70%),
   linear-gradient(180deg,#07130b,#05080a 55%,#0b0606)}
 .fondo::after{content:"";position:absolute;inset:0;background:url(img/grano.png);opacity:.28;mix-blend-mode:overlay}
-.nieve i{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 8px rgba(255,255,255,.8)}
+.nieve i{position:absolute;top:-20px;border-radius:50%;background:#fff;box-shadow:0 0 8px rgba(255,255,255,.8);animation:nv var(--p,8s) linear infinite}
+@keyframes nv{0%{transform:translate(0,0)}25%{transform:translate(var(--dx),calc(var(--h)*.25))}50%{transform:translate(0,calc(var(--h)*.5))}75%{transform:translate(calc(var(--dx)*-1),calc(var(--h)*.75))}100%{transform:translate(0,var(--h))}}
+.foco{animation:tw 2s ease-in-out infinite}.foco::after{animation:tw 2s ease-in-out infinite;animation-delay:inherit}
+@keyframes tw{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.5;filter:brightness(.8)}}
+.foto::after{content:"";position:absolute;inset:9px;border-radius:20px;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.24) 50%,transparent 58%);background-size:300% 100%;background-position:130% 0;animation:sh 8s ease-in-out infinite;pointer-events:none}
+@keyframes sh{0%,40%{background-position:130% 0}75%,100%{background-position:-30% 0}}
+.num{animation:late 2s ease-in-out infinite}.paso:nth-child(2) .num{animation-delay:-.66s}.paso:nth-child(3) .num{animation-delay:-1.33s}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.tag{animation:tg 4s ease-in-out infinite}@keyframes tg{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(-1.5deg) scale(1.03)}}
 /* guirnalda */
 .guir{position:absolute;left:0;right:0;top:0;height:120px}
 .guir svg{position:absolute;inset:0;width:100%;height:100%}
@@ -102,16 +110,16 @@ const ig=`<svg viewBox="0 0 24 24"><defs><linearGradient id="g" x1="0" y1="1" x2
 const W={feed:1080,vivo:1920,hist:1080}[F],H={feed:1350,vivo:1080,hist:1920}[F];
 // nieve (fija, posiciones pseudoaleatorias reproducibles)
 let s=11;const r=()=>(s=(s*9301+49297)%233280)/233280;let nieve='';
-for(let k=0;k<(F==='vivo'?120:110);k++){const z=1.5+r()*5;nieve+=`<i style="left:${(r()*W).toFixed(0)}px;top:${(r()*H).toFixed(0)}px;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${(.25+r()*.6).toFixed(2)}"></i>`}
+for(let k=0;k<(F==='vivo'?120:110);k++){const z=1.5+r()*5,per=z>4.5?4:8;nieve+=`<i style="--p:${per}s;animation-delay:-${(r()*per).toFixed(2)}s;--dx:${(r()*40-20).toFixed(0)}px;left:${(r()*W).toFixed(0)}px;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${(.25+r()*.6).toFixed(2)}"></i>`}
 // guirnalda: cable en ondas y focos de colores
 const ondas=F==='vivo'?5:3,amp=34,paso=W/ondas;let d=`M0 18`;for(let k=0;k<ondas;k++){d+=` Q ${(k+.5)*paso} ${18+amp*2} ${(k+1)*paso} 18`}
 const cols=['#ff3b3b','#3ff02a','#ffd23f','#5ab4ff','#ff7ad1'];let focos='';const nf=F==='vivo'?26:16;
-for(let k=1;k<nf;k++){const x=k*W/nf,kk=Math.floor(x/paso),t=(x-kk*paso)/paso,y=18+2*amp*2*t*(1-t);const c=cols[k%5];focos+=`<i class="foco" style="left:${x.toFixed(0)}px;top:${(y+2).toFixed(0)}px;background:${c};color:${c}"></i>`}
+for(let k=1;k<nf;k++){const x=k*W/nf,kk=Math.floor(x/paso),t=(x-kk*paso)/paso,y=18+2*amp*2*t*(1-t);const c=cols[k%5];focos+=`<i class="foco" style="animation-delay:-${((k*0.37)%2).toFixed(2)}s;left:${x.toFixed(0)}px;top:${(y+2).toFixed(0)}px;background:${c};color:${c}"></i>`}
 const PREMIOS=[['Bolso de herramientas','EMTOP'],['Pinza universal','Wembley'],['Alicate de corte','Wembley'],['Llave ajustable 6"','Metz'],['Cinta métrica 3 m','Evel'],['Destornilladores','Bremen']];
 const moño=`<svg class="mono" viewBox="0 0 120 110"><path d="M60 52C40 20 8 14 10 40c2 22 34 18 50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M60 52c20-32 52-38 50-12-2 22-34 18-50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M54 56L34 104l14-6 8 12 6-50zM66 56l20 48-14-6-8 12-6-50z" fill="#c11d28" stroke="#7a0b12" stroke-width="3"/><circle cx="60" cy="53" r="11" fill="#ff4b55" stroke="#7a0b12" stroke-width="3"/></svg>`;
 const cuentas=['@tercertiempo.nx','@masherrferreteria','@nexo.studios.ar'].map(c=>`<span>${ig}${c}</span>`).join('');
 const vivo=F==='vivo';
-document.body.innerHTML=`<div class="fondo"></div><div class="nieve" style="position:absolute;inset:0">${nieve}</div>
+document.body.innerHTML=`<div class="fondo"></div><div class="nieve" style="position:absolute;inset:0;--h:${H+40}px">${nieve}</div>
 <div class="guir"><svg viewBox="0 0 ${W} 120" preserveAspectRatio="none"><path d="${d}" fill="none" stroke="#1d2a1d" stroke-width="4"/></svg>${focos}</div>
 <img class="logo-tt" src="img/mosca-navidad.png" alt="Tercer Tiempo">
 <div class="cab"><span class="tag">🎄 ¡SORTEO <b>NAVIDEÑO</b>!</span>
