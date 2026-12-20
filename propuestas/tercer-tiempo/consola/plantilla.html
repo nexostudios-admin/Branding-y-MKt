@@ -157,7 +157,7 @@ header h1 small{display:block;font:600 13px/1.6 system-ui,sans-serif;color:var(-
 .juegoc .jeq{display:grid;gap:8px}.juegoc .jfila{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
 .juegoc .jfila.lider{border-color:#e8c25a;box-shadow:0 0 0 1px #e8c25a inset}
 .juegoc .jfila input{background:transparent;border:0;color:#fff;font-weight:700;font-size:14px;padding:2px 0;width:100%}.juegoc .jfila input.j{font-weight:400;color:var(--soft);font-size:13px}
-.juegoc .jfila .pt{font:400 34px/1 Anton,sans-serif;min-width:56px;text-align:center;color:#e8c25a}
+.juegoc .jfila .pt{font:400 34px/1 Anton,sans-serif;width:78px;text-align:center;color:#e8c25a;background:rgba(0,0,0,.35);border:1px dashed rgba(232,194,90,.5);border-radius:8px;padding:4px 2px;-moz-appearance:textfield}.juegoc .jfila .pt::-webkit-inner-spin-button{display:none}.juegoc .jfila .pt:focus{outline:2px solid #e8c25a;border-style:solid}
 .juegoc .jfila .bb{display:flex;gap:4px}.juegoc .jfila .bb button{min-width:40px;padding:8px 6px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:#14181d;color:#fff;font-weight:800;cursor:pointer}
 .juegoc .jfila .bb button.mas{background:#1e5e2a;border-color:#3ff02a}.juegoc .jfila .bb button.menos{background:#4a1418}
 .juegoc .jh{font-size:13px;margin:14px 0 8px}.juegoc .jh small{font-weight:400;color:var(--soft)}
@@ -787,7 +787,7 @@ function iniciar(D){
       <div class="opc" style="margin-top:8px"><button class="aire-btn" id="jResp">👁 MOSTRAR RESPUESTA</button><button class="b2" id="jSig">Siguiente pregunta ▸</button><button class="b2" id="jReset">Poner todo en 0</button></div>
       <h3 class="jh">Sonidos del juego <small>(música original, sin derechos · suenan por esta compu)</small></h3>
       <div class="jsnd" id="jSnd">${D.juego.sonidos.map(([k,t])=>`<button data-js="${k}">${t}</button>`).join('')}<button data-js="parar">■ Parar</button></div>
-      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Los puntos se ven al aire al instante. Si el marcador no está al aire, los puntos se guardan igual. Los nombres se pueden editar tocándolos. El número de cada pregunta es el orden de juego (✓ = ya salió).</div></div>`:''}
+      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Los puntos se ven al aire al instante. Si el marcador no está al aire, los puntos se guardan igual. Los nombres se pueden editar tocándolos. <b>Carga manual:</b> tocá el número de un equipo, escribí el puntaje y apretá Enter. El número de cada pregunta es el orden de juego (✓ = ya salió).</div></div>`:''}
      <div class="caja"><h2>Estilo del aire (temporada)</h2>
       <div class="estilos"><button data-tm="clasico">Clásico</button><button data-tm="navidad">🎄 Navidad</button><button data-tm="findeano">🥂 Fin de año</button><button data-tm="summer">☀️ Summer</button></div>
       <div style="margin-top:8px;font-size:12px;color:var(--soft)">Cambia los colores de zócalos, cinta y comentarios al aire. Domingo 20/12: Navidad · Domingo 27/12: Fin de año · Desde enero: Summer. Al cambiarlo, la mosca y los créditos toman el mismo estilo.</div></div>
@@ -924,8 +924,8 @@ function iniciar(D){
   const jGuardar=()=>{try{localStorage.setItem(JK,JSON.stringify(JG))}catch(_){}};
   const jDato=()=>{const q=D.juego.preguntas[JG.q]||D.juego.preguntas[0],e=JG.eq[q.eq]||{};return {modo:JG.modo,q:JG.q,pid:q.id,r:!!JG.r,reloj:JG.reloj?{fin:JG.reloj.fin,dur:JG.reloj.dur,pausa:JG.reloj.pausa}:null,lbl:`${e.j||e.n} · ${q.t}${JG.r?' · RESPUESTA':''}`,eq:JG.eq.map(e=>({n:e.n,j:e.j,p:e.p}))}};
   function jPintar(){if(!D.juego)return;const ps=JG.eq.map(e=>e.p),mx=Math.max(...ps),lid=mx>0&&ps.filter(p=>p===mx).length===1?ps.indexOf(mx):-1;
-    const f=$('jEq');if(!f.children.length)f.innerHTML=JG.eq.map((e,i)=>`<div class="jfila" data-ji="${i}"><div><input data-jn="${i}" maxlength="24"><input class="j" data-jj="${i}" maxlength="40"></div><span class="pt"></span><div class="bb"><button class="menos" data-jd="${i}:-1">−1</button><button class="mas" data-jd="${i}:1">+1</button><button class="mas" data-jd="${i}:2">+2</button><button class="mas" data-jd="${i}:5">+5</button></div></div>`).join('');
-    JG.eq.forEach((e,i)=>{const r=f.children[i];r.classList.toggle('lider',i===lid);r.querySelector('.pt').textContent=e.p;const n=r.querySelector('[data-jn]'),j=r.querySelector('[data-jj]');if(document.activeElement!==n)n.value=e.n;if(document.activeElement!==j)j.value=e.j});
+    const f=$('jEq');if(!f.children.length)f.innerHTML=JG.eq.map((e,i)=>`<div class="jfila" data-ji="${i}"><div><input data-jn="${i}" maxlength="24"><input class="j" data-jj="${i}" maxlength="40"></div><input class="pt" type="number" inputmode="numeric" min="0" max="999" data-jp2="${i}" title="Escribí el puntaje y apretá Enter"><div class="bb"><button class="menos" data-jd="${i}:-1">−1</button><button class="mas" data-jd="${i}:1">+1</button><button class="mas" data-jd="${i}:2">+2</button><button class="mas" data-jd="${i}:5">+5</button></div></div>`).join('');
+    JG.eq.forEach((e,i)=>{const r=f.children[i];r.classList.toggle('lider',i===lid);{const pt=r.querySelector('.pt');if(document.activeElement!==pt)pt.value=e.p}const n=r.querySelector('[data-jn]'),j=r.querySelector('[data-jj]');if(document.activeElement!==n)n.value=e.n;if(document.activeElement!==j)j.value=e.j});
     document.querySelectorAll('[data-jm]').forEach(b=>b.classList.toggle('sel',!!AIRE.juego&&AIRE.juego.modo===b.dataset.jm));
     document.querySelectorAll('[data-jp]').forEach(b=>{b.classList.toggle('sel',!!AIRE.juego&&AIRE.juego.modo==='pregunta'&&+b.dataset.jp===+AIRE.juego.q);b.classList.toggle('hecha',JG.vistas.includes(+b.dataset.jp))});
     {const rp=$('jRelP'),r=JG.reloj,sg=Math.max(3,Math.min(120,Math.round(+$('jRelSeg').value)||20))*1000;rp.dataset.fin=r?r.fin:0;rp.dataset.dur=r?r.dur:sg;rp.dataset.pausa=r?(r.pausa!=null?r.pausa:''):sg;relojPint(rp);
@@ -948,6 +948,9 @@ function iniciar(D){
   function jSndPintar(){document.querySelectorAll('[data-js]').forEach(b=>{const a=JSN[b.dataset.js];b.classList.toggle('on',!!a&&!a.paused)})}
   if(D.juego){
     $('jEq').addEventListener('click',ev=>{const b=ev.target.closest('[data-jd]');if(!b)return;const [i,v]=b.dataset.jd.split(':').map(Number);jSumar(i,v)});
+    const jManual=el=>{const i=+el.dataset.jp2,v=Math.max(0,Math.min(999,Math.round(+el.value)));if(!JG.eq[i])return;if(el.value===''||isNaN(v)){el.value=JG.eq[i].p;return}if(v!==JG.eq[i].p){JG.eq[i].p=v;jAire();toast(`${JG.eq[i].n}: puntaje puesto a mano → ${v}`)}};
+    $('jEq').addEventListener('change',ev=>{if(ev.target.dataset.jp2!=null)jManual(ev.target)});
+    $('jEq').addEventListener('keydown',ev=>{if(ev.target.dataset.jp2!=null&&ev.key==='Enter'){ev.preventDefault();ev.target.blur()}if(ev.target.dataset.jp2!=null||ev.target.tagName==='INPUT')ev.stopPropagation()});
     $('jEq').addEventListener('input',ev=>{const n=ev.target.dataset.jn,j=ev.target.dataset.jj;if(n!=null)JG.eq[+n].n=ev.target.value;if(j!=null)JG.eq[+j].j=ev.target.value;jGuardar();clearTimeout(jAire.t);jAire.t=setTimeout(()=>{if(AIRE.juego)enviar('juego',jDato());jPintar()},500)});
     document.querySelectorAll('[data-jm]').forEach(b=>b.onclick=()=>jModo(b.dataset.jm));
     $('jPregs').addEventListener('click',ev=>{const b=ev.target.closest('[data-jp]');if(b)jModo('pregunta',+b.dataset.jp)});
