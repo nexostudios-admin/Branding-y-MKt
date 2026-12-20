@@ -151,6 +151,22 @@ header h1 small{display:block;font:600 13px/1.6 system-ui,sans-serif;color:var(-
 @media(max-width:600px){.f3{grid-template-columns:1fr}}
 .edit{font-size:13px;color:var(--soft)}
 .sd{max-width:min(980px,94vw);max-height:90vh;overflow:auto;padding:16px 18px;color:inherit}.sd::backdrop{background:rgba(0,0,0,.7)}.sdcab{display:flex;justify-content:space-between;align-items:center;gap:10px}.sdbtn b{font-weight:700;color:var(--soft)}.sdbtn.on{border-color:var(--lima)}.sdbtn.on b{color:var(--lima)}
+.juegoc .jtit{width:100%;border-radius:10px;margin-bottom:10px;border:1px solid rgba(232,194,90,.5)}
+.juegoc .jeq{display:grid;gap:8px}.juegoc .jfila{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.juegoc .jfila.lider{border-color:#e8c25a;box-shadow:0 0 0 1px #e8c25a inset}
+.juegoc .jfila input{background:transparent;border:0;color:#fff;font-weight:700;font-size:14px;padding:2px 0;width:100%}.juegoc .jfila input.j{font-weight:400;color:var(--soft);font-size:13px}
+.juegoc .jfila .pt{font:400 34px/1 Anton,sans-serif;min-width:56px;text-align:center;color:#e8c25a}
+.juegoc .jfila .bb{display:flex;gap:4px}.juegoc .jfila .bb button{min-width:40px;padding:8px 6px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:#14181d;color:#fff;font-weight:800;cursor:pointer}
+.juegoc .jfila .bb button.mas{background:#1e5e2a;border-color:#3ff02a}.juegoc .jfila .bb button.menos{background:#4a1418}
+.juegoc .jh{font-size:13px;margin:14px 0 8px}.juegoc .jh small{font-weight:400;color:var(--soft)}
+.juegoc .jpregs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.juegoc .jpregs button{position:relative;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:4/3}
+.juegoc .jpregs img{width:100%;height:100%;object-fit:cover;opacity:.85}.juegoc .jpregs b{position:absolute;left:4px;top:3px;background:rgba(0,0,0,.75);color:#e8c25a;border-radius:6px;padding:1px 6px;font-size:13px}
+.juegoc .jgrid{display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:6px;align-items:center}.juegoc .jgrid>span{font-size:12px;font-weight:700;color:#e8c25a;white-space:nowrap}
+.juegoc .jgrid>i{font-style:normal;font-size:11px;color:var(--soft);text-align:center}
+.juegoc .jpregs button.hecha::after{content:'✓';position:absolute;right:4px;top:2px;color:#3ff02a;font-weight:900;text-shadow:0 0 4px #000}
+.juegoc .jsnd{display:flex;flex-wrap:wrap;gap:6px}.juegoc .jsnd button{flex:1 1 auto;padding:9px 10px;border-radius:9px;border:1px solid rgba(232,194,90,.45);background:#10203a;color:#fff;font-weight:700;cursor:pointer}.juegoc .jsnd button.on{background:#e8c25a;color:#10203a}
+.juegoc #jResp.sel{outline:2px solid #3ff02a}
+.juegoc .jpregs button.sel{border-color:#e8c25a}.juegoc .jpregs button.sel img{opacity:1}.juegoc [data-jm].sel{outline:2px solid #e8c25a}
 .sd .sdon{display:flex;gap:8px;align-items:center;font-weight:700;margin-bottom:8px}.sd .sdon small{font-weight:400;color:var(--soft)}
 .sd .sdtxt{font-size:12.5px;color:var(--soft);margin-bottom:10px}
 .sd h3{font:400 12px/1 Bungee,sans-serif;color:var(--soft);margin:12px 2px 8px;letter-spacing:.05em}
@@ -215,6 +231,29 @@ kbd{background:rgba(255,255,255,.12);border-radius:5px;padding:1px 6px;font-weig
 @keyframes salta{0%,20%,100%{transform:none}8%{transform:translateY(-12px) scale(1.08)}}
 
 /* ---------- créditos de cierre (pantalla completa) ---------- */
+.juego{position:absolute;inset:0;pointer-events:none;font-family:Anton;color:#fff;--oro:#e8c25a;--oro2:#a8781e;--az:#0a1830}
+.juego .jbar{position:absolute;left:50%;top:34px;transform:translateX(-50%);display:flex;align-items:stretch;gap:12px;padding:10px 14px;background:linear-gradient(180deg,rgba(10,24,48,.96),rgba(4,10,22,.96));border:2px solid var(--oro);border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,.6),0 0 30px rgba(120,190,255,.25);animation:jIn .6s cubic-bezier(.2,.9,.3,1) both}
+.juego .jl{height:96px;border-radius:10px;border:1px solid rgba(232,194,90,.5)}
+.juego .jq{min-width:300px;white-space:nowrap;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 18px;padding:8px 18px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(232,194,90,.25);transition:background .4s,box-shadow .4s}
+.juego .jq b{font:400 22px/1 Bungee,sans-serif;color:var(--oro);letter-spacing:.03em}.juego .jq s{grid-column:1;text-decoration:none;font:500 22px/1.1 Anton;color:#dfe8ff;letter-spacing:.02em}
+.juego .jq i{grid-column:2;grid-row:1/3;font-style:normal;font:400 64px/1 Anton;color:#fff;text-shadow:0 0 18px rgba(120,190,255,.6);min-width:70px;text-align:right}
+.juego .jq.lider{background:linear-gradient(180deg,rgba(232,194,90,.28),rgba(168,120,30,.18));box-shadow:0 0 0 2px var(--oro),0 0 26px rgba(232,194,90,.55)}.juego .jq.lider b::after{content:' 🏆'}
+.juego .jq i.sube{animation:jSube .7s cubic-bezier(.2,.9,.3,1.4)}.juego .jq i.baja{animation:jBaja .6s ease}
+.juego.jg{background:radial-gradient(70% 60% at 50% 30%,rgba(40,90,170,.35),transparent 70%),#030812;animation:credIn .8s ease-out both}
+.juego.jg .jt{position:absolute;left:50%;top:40px;width:1100px;transform:translateX(-50%);border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.7),0 0 60px rgba(90,170,255,.3);-webkit-mask:radial-gradient(90% 85% at 50% 50%,#000 70%,transparent 100%);mask:radial-gradient(90% 85% at 50% 50%,#000 70%,transparent 100%)}
+.juego.jg .jeqs{position:absolute;left:0;right:0;bottom:70px;display:flex;justify-content:center;gap:34px}
+.juego.jg .jq{min-width:420px;padding:22px 30px;background:linear-gradient(180deg,rgba(10,24,48,.95),rgba(4,10,22,.95));border:2px solid rgba(232,194,90,.55)}
+.juego.jg .jq b{font-size:30px}.juego.jg .jq s{font-size:34px}.juego.jg .jq i{font-size:110px;min-width:120px}
+.juego.jp{background:rgba(2,6,14,.9);animation:credIn .5s ease-out both}
+.juego.jp .jpq{position:absolute;left:50%;top:170px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:14px}
+.juego.jp .jpq span{font:400 30px/1 Bungee,sans-serif;color:var(--oro);letter-spacing:.08em;text-shadow:0 2px 10px #000}
+.juego.jp .jpq img{max-width:1600px;max-height:820px;border-radius:18px;border:3px solid var(--oro);box-shadow:0 20px 60px rgba(0,0,0,.8);animation:jIn .6s cubic-bezier(.2,.9,.3,1) both}
+.juego.jp .jbar{top:22px;padding:6px 10px}.juego.jp .jl{height:64px}.juego.jp .jq{min-width:200px;padding:4px 14px}.juego.jp .jq b{font-size:17px}.juego.jp .jq s{font-size:17px}.juego.jp .jq i{font-size:44px}
+.juego.sale{animation:jOut .45s ease-in both}
+.juego.jp .jpq img.rev{animation:jRev .7s ease-out both}
+@keyframes jRev{0%{filter:brightness(2.4) saturate(.4);transform:scale(.985)}100%{filter:none;transform:none}}
+@keyframes jIn{from{opacity:0;translate:0 -30px}to{opacity:1;translate:0 0}}@keyframes jOut{to{opacity:0}}
+@keyframes jSube{0%{transform:scale(1)}40%{transform:scale(1.55);color:var(--oro)}100%{transform:scale(1)}}@keyframes jBaja{0%,100%{transform:none}30%{transform:translateX(-8px);color:#ff7a7a}60%{transform:translateX(8px)}}
 .cred{position:absolute;inset:0;z-index:4;overflow:hidden;color:#fff;font-family:Anton;background:radial-gradient(60% 70% at 15% 10%,rgba(63,240,42,.18),transparent 60%),radial-gradient(50% 60% at 90% 95%,rgba(33,179,58,.22),transparent 60%),#05070a;animation:credIn .8s ease-out both}
 .cred::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.06) 1.5px,transparent 2px) 0 0/18px 18px}
 .cred .col{position:absolute;z-index:1;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:54px;transform:translateY(1080px);animation:credRoll var(--dur,24s) linear 1s both}
@@ -433,6 +472,19 @@ function moscaHTML(m){const src=MOSCAS[m.logo]||MOSCAS.tt,nav=m.logo==='navidad'
   const ch=nav?[[8,20,0],[86,30,.6],[14,74,1.2],[80,82,1.8],[52,2,.9]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
   const fw=fa?[[10,12,0,'.7'],[88,18,.9,'.55'],[50,-6,1.7,'.8'],[92,70,2.3,'.5']].map(([x,y,d,s])=>`<i class="fw" style="left:${x}%;top:${y}%;animation-delay:${d}s;scale:${s}"></i>`).join('')+[[6,40,.4],[84,46,1.4],[40,86,2]].map(([x,y,d])=>`<i class="chispa" style="left:${x}%;top:${y}%;animation-delay:${d}s">${ESTRELLA}</i>`).join(''):'';
   return `<div class="mosca${nav?' nav':''}${fa?' fa':''}${sum?' sum':''}${m.pos==='ai'?' ai':''}" style="width:${w}px;--mk:url(${src})"><div class="m1"><div class="m2">${sum?'<i class="rayos"></i>':''}<img src="${src}" alt="Tercer Tiempo"><i class="br"></i>${ch}${fw}</div></div></div>`}
+const jEq=d=>{const ps=d.eq.map(q=>+q.p||0),mx=Math.max(...ps),lid=mx>0&&ps.filter(p=>p===mx).length===1?ps.indexOf(mx):-1;
+  return d.eq.map((q,i)=>`<div class="jq${i===lid?' lider':''}" data-i="${i}"><b>${esc(q.n)}</b><s>${esc(q.j||'')}</s><i>${+q.p||0}</i></div>`).join('')};
+function juegoHTML(d){const logo='<img class="jl" src="img/trofeo-tres-vagos.jpg" alt="">';
+  if(d.modo==='grande')return `<div class="juego jg" data-modo="grande"><img class="jt" src="img/trofeo-tres-vagos.jpg" alt=""><div class="jeqs">${jEq(d)}</div></div>`;
+  if(d.modo==='pregunta'){const pid=String(d.pid||'').replace(/[^a-z0-9-]/g,'');return `<div class="juego jp" data-modo="pregunta" data-q="${+d.q}" data-r="${d.r?1:0}"><div class="jbar">${logo}${jEq(d)}</div><div class="jpq"><span>${esc(d.lbl||'')}</span><img src="juego-hp/${pid}${d.r?'-r':''}.jpg" alt=""></div></div>`}
+  return `<div class="juego jb" data-modo="barra"><div class="jbar">${logo}${jEq(d)}</div></div>`}
+// actualiza el marcador sin sacarlo (los puntos saltan); true si pudo
+function juegoAct(n,d){if(!n||n.dataset.modo!==(d.modo||'barra')||(d.modo==='pregunta'&&+n.dataset.q!==+d.q))return false;
+  if(d.modo==='pregunta'&&+n.dataset.r!==(d.r?1:0)){const im=n.querySelector('.jpq img'),pid=String(d.pid||'').replace(/[^a-z0-9-]/g,'');n.dataset.r=d.r?1:0;
+    const nu=new Image();nu.src=`juego-hp/${pid}${d.r?'-r':''}.jpg`;nu.alt='';nu.className=d.r?'rev':'';im.replaceWith(nu);const sp=n.querySelector('.jpq span');if(sp)sp.textContent=d.lbl||''}
+  const t=document.createElement('div');t.innerHTML=jEq(d);[...t.children].forEach((x,i)=>{const v=n.querySelectorAll('.jq')[i];if(!v)return;
+    const iv=v.querySelector('i'),ant=+iv.textContent,nu=+x.querySelector('i').textContent;v.className=x.className;v.querySelector('b').textContent=x.querySelector('b').textContent;v.querySelector('s').textContent=x.querySelector('s').textContent;
+    if(ant!==nu){iv.textContent=nu;iv.classList.remove('sube','baja');void iv.offsetWidth;iv.classList.add(nu>ant?'sube':'baja')}});return true}
 function credHTML(c){const nav=c.tipo==='navidad',fa=c.tipo==='findeano',sum=c.tipo==='summer';
   const items=(Array.isArray(c.cr)?c.cr:[]).map(([r,ns])=>`<div class="c"><div class="r">${esc(r)}</div>${(Array.isArray(ns)?ns:[]).map(n=>`<div class="n">${esc(n)}</div>`).join('')}</div>`).join('');
   let deco='';
@@ -455,13 +507,14 @@ function credHTML(c){const nav=c.tipo==='navidad',fa=c.tipo==='findeano',sum=c.t
 function ajustar(root){root.querySelectorAll('.z .t').forEach(t=>{const max=1630-12-250-26-44-(t.parentElement.querySelector('.ico')?.offsetWidth||0)-60;
   ['.a','.b'].forEach(s=>{const e=t.querySelector(s);if(!e)return;e.style.fontSize='';let fs=parseFloat(getComputedStyle(e).fontSize),n=0;while(e.scrollWidth>max&&n++<40){fs-=2;e.style.fontSize=fs+'px'}})})}
 // pone o saca una capa (z = zócalo, cinta, cartel) con su animación de entrada/salida
-const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca',creditos:'cred',tema:'tema'};
+const CLS={z:'z',cinta:'cinta',cartel:'cartel',mosca:'mosca',creditos:'cred',tema:'tema',juego:'juego'};
 const ponerTema=(cont,t)=>{TEMAS.forEach(k=>cont.classList.remove('t-'+k));if(TEMAS.includes(t)&&t!=='clasico')cont.classList.add('t-'+t)};
 function capa(cont,tipo,dato,anim){
   if(tipo==='tema'){ponerTema(cont,dato&&dato.t);return}
   const K='_p'+tipo;if(cont[K]){cont[K].dato=dato;cont[K].anim=anim;return}
   const vieja=[...cont.children].find(n=>n.classList.contains(CLS[tipo])&&!n.classList.contains('sale'));
-  const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):tipo==='creditos'?credHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
+  if(tipo==='juego'&&dato&&juegoAct(vieja,dato))return;
+  const poner=(dato,anim)=>{if(!dato)return;cont.insertAdjacentHTML('beforeend',tipo==='z'?zHTML(dato):tipo==='cinta'?cintaHTML(dato):tipo==='mosca'?moscaHTML(dato):tipo==='creditos'?credHTML(dato):tipo==='juego'?juegoHTML(dato):cartelHTML(dato));const n=cont.lastElementChild;
     if(tipo==='z')ajustar(cont);
     if(tipo==='cinta'){const r=n.querySelector('.rio div');r.style.animationDuration=Math.max(8,r.scrollWidth/2/130)+'s'}
     if(tipo==='creditos'){const col=n.querySelector('.col');const h=col.scrollHeight;n.style.setProperty('--h',h);n.style.setProperty('--dur',Math.max(18,Math.min(40,(1080+h)/150)).toFixed(1)+'s')}
@@ -474,7 +527,7 @@ const RELAY=(HQ.get('relay')||'https://ntfy.sh').replace(/\/$/,'');
 function escuchar(canal,on,estadoCx){
   try{const b=new BroadcastChannel('tt-consola');b.onmessage=m=>on(m.data)}catch(_){}
   addEventListener('storage',ev=>{if(ev.key&&ev.key.startsWith(EST))try{on(JSON.parse(ev.newValue))}catch(_){}});
-  ['tema','z','cinta','cartel','mosca','creditos'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
+  ['tema','z','cinta','cartel','mosca','creditos','juego'].forEach(k=>{try{const m=JSON.parse(localStorage.getItem(EST+k)||'null');m&&on(m,true)}catch(_){}});
   if(!canal)return;
   const leer=t=>{try{return JSON.parse(t)}catch(_){return /^tt:/.test(t)?{cmd:t.slice(3).trim()}:null}}; // "tt:..." = orden del Stream Deck
   fetch(`${RELAY}/${canal}/json?poll=1&since=12h`).then(r=>r.text()).then(t=>t.trim().split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')on(leer(m.message),true)}catch(_){}})).catch(()=>{});
@@ -631,7 +684,7 @@ function iniciar(D){
     a:esc(p.nombre),b:'{ig}'+esc('@'+String(p.ig||'').replace(/^@/,'')),card:{k:p.rol,n:p.nombre,s:'@'+String(p.ig||'').replace(/^@/,'')}});
   const grupos=()=>[['Integrantes',INT.map(zInt).concat(D.extra)],...D.grupos.map(g=>[g.titulo,g.items])];
   const todos=()=>grupos().flatMap(g=>g[1]);
-  const AIRE={z:null,cinta:null,cartel:null,mosca:null,creditos:null,tema:null},ULT={};let auto=null,tab='zl',mLogoSet=null,tema='clasico';
+  const AIRE={z:null,cinta:null,cartel:null,mosca:null,creditos:null,tema:null,juego:null},ULT={};let auto=null,tab='zl',mLogoSet=null,tema='clasico';
   let GU=[];try{GU=JSON.parse(localStorage.getItem(GUA)||'[]')}catch(_){}
   const linkAire=f=>location.href.split('#')[0]+'#aire?fondo='+f+'&canal='+encodeURIComponent(CANAL)+(HQ.get('relay')?'&relay='+encodeURIComponent(RELAY):'');
   const linkCel=location.href.split('#')[0]+(HQ.get('relay')?'#?relay='+encodeURIComponent(RELAY):'');
@@ -651,6 +704,16 @@ function iniciar(D){
       <div class="estado" id="estado"><span class="punto"></span><span id="estTxt">Nada al aire</span></div>
       <div class="opc"><label>Salida automática del zócalo <select id="auto"><option value="0">No, lo saco yo</option><option value="8">a los 8 s</option><option value="10" selected>a los 10 s</option><option value="15">a los 15 s</option><option value="30">a los 30 s</option></select></label>
        <span class="conex" id="conex"><span class="led"></span><span id="conTxt">Conectando con el celular…</span></span></div></div>
+     ${D.juego?`<div class="caja juegoc"><h2>Juego · ${esc(D.juego.titulo)}</h2>
+      <img class="jtit" src="img/trofeo-tres-vagos.jpg" alt="">
+      <div class="jeq" id="jEq"></div>
+      <div class="botones" style="margin-top:10px"><button class="aire-btn" data-jm="barra">MARCADOR ARRIBA</button><button class="aire-btn" data-jm="grande">MARCADOR GRANDE</button><button class="quitar" data-q="juego">SACAR JUEGO</button></div>
+      <h3 class="jh">Preguntas <small>(tocá una para mostrarla en pantalla · después «Mostrar respuesta»)</small></h3>
+      <div class="jpregs jgrid" id="jPregs"><span></span>${['Fácil 1','Fácil 2','Difícil 1','Difícil 2'].map(t=>`<i>${t}</i>`).join('')}${D.juego.equipos.map((e,ei)=>`<span>${esc(e.j)}</span>`+D.juego.preguntas.map((q,i)=>[q,i]).filter(([q])=>q.eq===ei).map(([q,i])=>`<button data-jp="${i}" title="${esc(e.n+' · '+q.t)}"><img src="juego-hp/${q.id}.jpg" alt="" loading="lazy"><b>${i+1}</b></button>`).join('')).join('')}</div>
+      <div class="opc" style="margin-top:8px"><button class="aire-btn" id="jResp">👁 MOSTRAR RESPUESTA</button><button class="b2" id="jSig">Siguiente pregunta ▸</button><button class="b2" id="jReset">Poner todo en 0</button></div>
+      <h3 class="jh">Sonidos del juego <small>(música original, sin derechos · suenan por esta compu)</small></h3>
+      <div class="jsnd" id="jSnd">${D.juego.sonidos.map(([k,t])=>`<button data-js="${k}">${t}</button>`).join('')}<button data-js="parar">■ Parar</button></div>
+      <div style="margin-top:8px;font-size:12px;color:var(--soft)">Los puntos se ven al aire al instante. Si el marcador no está al aire, los puntos se guardan igual. Los nombres se pueden editar tocándolos. El número de cada pregunta es el orden de juego (✓ = ya salió).</div></div>`:''}
      <div class="caja"><h2>Estilo del aire (temporada)</h2>
       <div class="estilos"><button data-tm="clasico">Clásico</button><button data-tm="navidad">🎄 Navidad</button><button data-tm="findeano">🥂 Fin de año</button><button data-tm="summer">☀️ Summer</button></div>
       <div style="margin-top:8px;font-size:12px;color:var(--soft)">Cambia los colores de zócalos, cinta y comentarios al aire. Domingo 20/12: Navidad · Domingo 27/12: Fin de año · Desde enero: Summer. Al cambiarlo, la mosca y los créditos toman el mismo estilo.</div></div>
@@ -704,8 +767,9 @@ function iniciar(D){
   function pintar(){let i=0;$('secs').innerHTML=grupos().map(([t,items])=>`<div class="caja"><h2>${esc(t)}</h2><div class="cards">${items.map(z=>{const k=TECLAS[i++]||'';const on=AIRE.z&&AIRE.z.id===z.id;
     return `<div class="card${on?' on':''}" data-id="${esc(z.id)}"><span class="k">${esc(z.card.k)}${k?' · tecla '+k.toUpperCase():''}</span><span class="n">${esc(z.card.n)}</span><span class="s">${esc(z.card.s)}</span>
      <div class="acc"><button class="aire-btn" data-go="${esc(z.id)}">${on?'■ SACAR':'AL AIRE'}</button><button class="lnk" data-lnk="${esc(z.id)}" title="Copiar link fijo para vMix">🔗 vMix</button></div></div>`}).join('')}</div></div>`).join('');
-    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca',creditos:AIRE.creditos&&('Créditos '+({navidad:'navideños',findeano:'de fin de año',summer:'summer'}[AIRE.creditos.tipo]||'Tercer Tiempo'))};
+    const nom={z:AIRE.z&&(AIRE.z.card?.n||AIRE.z.a&&AIRE.z.a.replace(/<[^>]+>/g,'')),cinta:AIRE.cinta&&'Cinta',cartel:AIRE.cartel&&'Comentario',mosca:AIRE.mosca&&'Mosca',juego:AIRE.juego&&('Juego: '+({grande:'marcador grande',pregunta:(AIRE.juego.lbl||'pregunta')}[AIRE.juego.modo]||'marcador')),creditos:AIRE.creditos&&('Créditos '+({navidad:'navideños',findeano:'de fin de año',summer:'summer'}[AIRE.creditos.tipo]||'Tercer Tiempo'))};
     const lst=Object.values(nom).filter(Boolean);if(!document.querySelector('[data-tm].sel'))document.querySelectorAll('[data-tm]').forEach(b=>b.classList.toggle('sel',b.dataset.tm===tema));$('estado').classList.toggle('on',lst.length>0);
+    if(typeof jPintar==='function')try{jPintar()}catch(_){}
     $('estTxt').innerHTML=lst.length?'AL AIRE: <b>'+lst.map(esc).join(' · ')+'</b>':'Nada al aire';
     document.querySelectorAll('#tabs button').forEach(b=>{b.classList.toggle('sel',b.dataset.t===tab);b.classList.toggle('vivo',!!AIRE[b.dataset.t==='zl'?'z':b.dataset.t]&&(b.dataset.t!=='zl'||String(AIRE.z?.id).startsWith('libre')))});
     $('guard').innerHTML=GU.filter(g=>g.t===tab).map((g,i)=>`<span class="chip" data-u="${GU.indexOf(g)}" title="Cargar">${esc(g.r)}<b data-x="${GU.indexOf(g)}" title="Borrar">✕</b></span>`).join('')}
@@ -724,7 +788,9 @@ function iniciar(D){
   const SDK='tt-consola-streamdeck';let sdOn=false;try{sdOn=localStorage.getItem(SDK)==='1'}catch(_){}
   function comando(c){c=String(c||'').trim();const lc=c.toLowerCase();
     if(lc==='sacar')return $('sacar').click();
-    if(lc==='cortar')return BOT&&BOT.stop();
+    if(lc==='cortar'){try{jSonar('parar')}catch(_){}return BOT&&BOT.stop()}
+    if(D.juego&&/^j:/.test(lc)){const a=lc.slice(2);if(/^\d:[+-]?\d+$/.test(a)){const [i,v]=a.split(':');return jSumar(+i-1,+v)}
+      if(a==='barra'||a==='grande')return AIRE.juego&&AIRE.juego.modo===a?enviar('juego',null):jModo(a);if(a==='sig')return $('jSig').click();if(a==='resp')return jResp();if(/^s:[a-z]+$/.test(a))return jSonar(a.slice(2));if(a==='sacar')return enviar('juego',null)}
     if(lc.startsWith('z:')){const z=porId(c.slice(2));if(z)zocalo(AIRE.z&&AIRE.z.id===z.id?null:z);else toast('Stream Deck: no existe el zócalo '+c.slice(2));return}
     if(lc.startsWith('v:')){BOT&&BOT.tocar(c.slice(2));return}
     toast('Stream Deck: orden desconocida '+c)}
@@ -776,9 +842,40 @@ function iniciar(D){
   const BOT=D.bot?montarBotonera(D.bot,$('bot')):null;
   // ----- Stream Deck XL: 2 páginas de 8x4 con la URL de cada botón -----
   const sdURL=c=>`${RELAY}/${CANAL}/publish?message=${encodeURIComponent('tt:'+c)}`;
+  // ----- juego del día: marcador por equipos -----
+  const JK='tt-juego-'+(D.juego?D.juego.titulo:'');let JG=null;
+  if(D.juego){try{JG=JSON.parse(localStorage.getItem(JK)||'null')}catch(_){}
+    if(!JG||!Array.isArray(JG.eq)||JG.eq.length!==D.juego.equipos.length)JG={eq:D.juego.equipos.map(e=>({n:e.n,j:e.j,p:0})),modo:'barra',q:0};
+    if(!Array.isArray(JG.vistas))JG.vistas=[];JG.q=Math.min(+JG.q||0,D.juego.preguntas.length-1)}
+  const jGuardar=()=>{try{localStorage.setItem(JK,JSON.stringify(JG))}catch(_){}};
+  const jDato=()=>{const q=D.juego.preguntas[JG.q]||D.juego.preguntas[0],e=JG.eq[q.eq]||{};return {modo:JG.modo,q:JG.q,pid:q.id,r:!!JG.r,lbl:`${e.j||e.n} · ${q.t}${JG.r?' · RESPUESTA':''}`,eq:JG.eq.map(e=>({n:e.n,j:e.j,p:e.p}))}};
+  function jPintar(){if(!D.juego)return;const ps=JG.eq.map(e=>e.p),mx=Math.max(...ps),lid=mx>0&&ps.filter(p=>p===mx).length===1?ps.indexOf(mx):-1;
+    const f=$('jEq');if(!f.children.length)f.innerHTML=JG.eq.map((e,i)=>`<div class="jfila" data-ji="${i}"><div><input data-jn="${i}" maxlength="24"><input class="j" data-jj="${i}" maxlength="40"></div><span class="pt"></span><div class="bb"><button class="menos" data-jd="${i}:-1">−1</button><button class="mas" data-jd="${i}:1">+1</button><button class="mas" data-jd="${i}:2">+2</button><button class="mas" data-jd="${i}:5">+5</button></div></div>`).join('');
+    JG.eq.forEach((e,i)=>{const r=f.children[i];r.classList.toggle('lider',i===lid);r.querySelector('.pt').textContent=e.p;const n=r.querySelector('[data-jn]'),j=r.querySelector('[data-jj]');if(document.activeElement!==n)n.value=e.n;if(document.activeElement!==j)j.value=e.j});
+    document.querySelectorAll('[data-jm]').forEach(b=>b.classList.toggle('sel',!!AIRE.juego&&AIRE.juego.modo===b.dataset.jm));
+    document.querySelectorAll('[data-jp]').forEach(b=>{b.classList.toggle('sel',!!AIRE.juego&&AIRE.juego.modo==='pregunta'&&+b.dataset.jp===+AIRE.juego.q);b.classList.toggle('hecha',JG.vistas.includes(+b.dataset.jp))});
+    $('jResp').classList.toggle('sel',!!AIRE.juego&&AIRE.juego.modo==='pregunta'&&!!AIRE.juego.r)}
+  function jAire(){jGuardar();jPintar();if(AIRE.juego)enviar('juego',jDato())}
+  function jSumar(i,v){if(!JG||!JG.eq[i])return;JG.eq[i].p=Math.max(0,JG.eq[i].p+v);jAire();toast(`${JG.eq[i].n}: ${v>0?'+':''}${v} → ${JG.eq[i].p}`)}
+  function jModo(m,q){JG.modo=m;if(q!=null){if(+q!==+JG.q||m!=='pregunta')JG.r=false;JG.q=q}if(m==='pregunta'&&!JG.vistas.includes(+JG.q))JG.vistas.push(+JG.q);jGuardar();enviar('juego',jDato());jPintar()}
+  function jResp(){if(!AIRE.juego||AIRE.juego.modo!=='pregunta'){JG.modo='pregunta';JG.r=true}else JG.r=!JG.r;if(!JG.vistas.includes(+JG.q))JG.vistas.push(+JG.q);jGuardar();enviar('juego',jDato());jPintar()}
+  const JSN={};function jSonar(k){if(k==='parar'){Object.values(JSN).forEach(a=>{a.pause();a.currentTime=0});jSndPintar();return}
+    if(!D.juego||!D.juego.sonidos.some(s=>s[0]===k))return;const a=JSN[k]||(JSN[k]=Object.assign(new Audio('juego-hp/'+k+'.mp3'),{preload:'auto'}));a.onended=a.onpause=jSndPintar;
+    if(!a.paused&&k==='cortina'){a.pause();a.currentTime=0;return}a.currentTime=0;a.play().then(jSndPintar).catch(()=>toast('No se pudo reproducir el sonido'))}
+  function jSndPintar(){document.querySelectorAll('[data-js]').forEach(b=>{const a=JSN[b.dataset.js];b.classList.toggle('on',!!a&&!a.paused)})}
+  if(D.juego){
+    $('jEq').addEventListener('click',ev=>{const b=ev.target.closest('[data-jd]');if(!b)return;const [i,v]=b.dataset.jd.split(':').map(Number);jSumar(i,v)});
+    $('jEq').addEventListener('input',ev=>{const n=ev.target.dataset.jn,j=ev.target.dataset.jj;if(n!=null)JG.eq[+n].n=ev.target.value;if(j!=null)JG.eq[+j].j=ev.target.value;jGuardar();clearTimeout(jAire.t);jAire.t=setTimeout(()=>{if(AIRE.juego)enviar('juego',jDato());jPintar()},500)});
+    document.querySelectorAll('[data-jm]').forEach(b=>b.onclick=()=>jModo(b.dataset.jm));
+    $('jPregs').addEventListener('click',ev=>{const b=ev.target.closest('[data-jp]');if(b)jModo('pregunta',+b.dataset.jp)});
+    $('jSig').onclick=()=>jModo('pregunta',AIRE.juego&&AIRE.juego.modo==='pregunta'?Math.min(D.juego.preguntas.length-1,+JG.q+1):JG.q);
+    $('jResp').onclick=jResp;$('jSnd').addEventListener('click',ev=>{const b=ev.target.closest('[data-js]');if(b)jSonar(b.dataset.js)});
+    $('jReset').onclick=()=>{if(!confirm('¿Poner los puntos de los 3 equipos en 0?'))return;JG.eq.forEach(e=>e.p=0);JG.vistas=[];JG.r=false;jAire();toast('Marcador en 0')};
+    jPintar()}
   function sdPaginas(){const zs=todos().map(z=>({t:z.card?.n||'',c:'z:'+z.id,k:'z'}));const vs=D.bot?[...D.bot.media,...D.bot.reels].map(m=>({t:m.titulo,c:'v:'+m.id,k:'v'})):[];
     const p1=[{t:'SACAR ZÓCALOS',c:'sacar',k:'x'},...zs.slice(0,30),{t:'Página 2 →',k:'n'}];
-    const p2=[{t:'← Página 1',k:'n'},{t:'CORTAR SONIDO',c:'cortar',k:'x'},...zs.slice(30),...vs];return [p1,p2.slice(0,32)]}
+    const jg=D.juego?[...D.juego.equipos.map((e,i)=>({t:'+1 '+e.j,c:'j:'+(i+1)+':1',k:'z'})),{t:'Marcador on/off',c:'j:barra',k:'z'},{t:'Siguiente pregunta',c:'j:sig',k:'z'},{t:'Mostrar respuesta',c:'j:resp',k:'z'},{t:'♪ Correcta',c:'j:s:correcta',k:'v'},{t:'♪ Incorrecta',c:'j:s:incorrecta',k:'v'},{t:'♪ Cortina juego',c:'j:s:cortina',k:'v'}]:[];
+    const p2=[{t:'← Página 1',k:'n'},{t:'CORTAR SONIDO',c:'cortar',k:'x'},...jg,...zs.slice(30),...vs];return [p1,p2.slice(0,32)]}
   function sdEstado(){$('sdEst').textContent=sdOn?'conectado':'apagado';$('sdAbrir').classList.toggle('on',sdOn)}
   $('sdAbrir').onclick=()=>$('sdDlg').showModal();$('sdCerrar').onclick=()=>$('sdDlg').close();
   function sdPintar(){sdEstado();$('sdOn').checked=sdOn;$('sdPags').innerHTML=sdPaginas().map((p,i)=>`<h3>Página ${i+1}</h3><div class="sdg">${p.map(b=>`<button class="sdb k-${b.k}"${b.c?` data-sd="${esc(b.c)}"`:''} title="${esc(b.c?sdURL(b.c):'Acción “Next Page” / “Previous Page” del Stream Deck')}">${esc(b.t)}</button>`).join('')}${'<span class="sdb vac"></span>'.repeat(Math.max(0,32-p.length))}</div>`).join('')}

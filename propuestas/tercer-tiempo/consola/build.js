@@ -99,6 +99,13 @@ const DATA = {
   ],
 };
 // Botonera integrada: música, videos, reels, efectos y escaleta (datos en ../botonera/build.js)
+// juego del día (Guido): marcador por equipos + preguntas en juego-hp/<id>.jpg (pregunta) y <id>-r.jpg (respuesta)
+// Orden de juego: Fácil 1 de los 3 equipos, después Fácil 2, Difícil 1 y Difícil 2.
+const NIV = [['f1', 'Fácil 1'], ['f2', 'Fácil 2'], ['d1', 'Difícil 1'], ['d2', 'Difícil 2']];
+DATA.juego = { titulo: 'El Trofeo de los Tres Vagos', conduce: 'Guido Arellano',
+  preguntas: NIV.flatMap(([k, t]) => [1, 2, 3].map(e => ({ id: `e${e}-${k}`, eq: e - 1, t }))),
+  sonidos: [['cortina', '♪ Cortina mágica'], ['revelar', '✨ Varita (revelar)'], ['correcta', '✔ Correcta'], ['incorrecta', '✖ Incorrecta'], ['ganador', '🏆 Ganador']],
+  equipos: [{ n: 'Equipo 1', j: 'Fede y Mica' }, { n: 'Equipo 2', j: 'Nico y Diego' }, { n: 'Equipo 3', j: 'Juan y Papagol' }] };
 DATA.bot = (() => {
   const B = require('../botonera/build.js');
   const fix = p => ({ ...p, src: p.src.startsWith('../') ? p.src : '../botonera/' + p.src });
