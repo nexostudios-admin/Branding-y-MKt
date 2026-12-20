@@ -1,6 +1,6 @@
 /* Sala: sincroniza el panel del mago con las salidas de vMix por internet, sin servidor propio.
    Antes usaba ntfy.sh, pero ntfy.sh ahora rechaza (403 "blocked") todo lo que se publica desde un navegador.
-   Ahora usa brokers MQTT públicos por WebSocket seguro (sin cuenta), dos a la vez por si uno falla:
+   Ahora usa brokers MQTT públicos por WebSocket seguro (sin cuenta), varios a la vez por si alguno falla:
    se publica en los dos y se escucha de los dos; cada mensaje lleva la hora y se queda el más nuevo.
    Cada tipo de mensaje queda "retenido" en el broker: una salida que se abre (o que vMix recarga) recibe al instante lo último que está al aire.
    El código de sala es la "llave": quien no lo sabe no ve ni toca nada.
@@ -9,7 +9,7 @@
 var Sala = (function () {
   "use strict";
   var Q = new URLSearchParams(location.search);
-  var BROKERS = (Q.get("mqtt") || "wss://broker.emqx.io:8084/mqtt,wss://broker.hivemq.com:8884/mqtt").split(",").filter(Boolean);
+  var BROKERS = (Q.get("mqtt") || "wss://mqtt.eclipseprojects.io/mqtt,wss://public:public@public.cloud.shiftr.io,wss://broker.emqx.io:8084/mqtt,wss://broker.hivemq.com:8884/mqtt").split(",").filter(Boolean);
   var ORIGEN = Math.random().toString(36).slice(2, 10);
   var LETRAS = "abcdefghjkmnpqrstuvwxyz23456789";
   function nuevoCodigo() { var s = ""; var r = new Uint8Array(10); (window.crypto || window.msCrypto).getRandomValues(r); for (var i = 0; i < r.length; i++) s += LETRAS[r[i] % LETRAS.length]; return s; }
@@ -22,6 +22,8 @@ var Sala = (function () {
   function paquete(tipo, cuerpo) { var h = [tipo].concat(largo(cuerpo.length)); var out = new Uint8Array(h.length + cuerpo.length); out.set(h, 0); out.set(cuerpo, h.length); return out; }
 
   function Conexion(url, alMensaje, alCambio) {
+    var usu = "", cla = "", mu = /^(wss?:\/\/)([^:@\/]+):([^@\/]*)@(.*)$/.exec(url);
+    if (mu) { url = mu[1] + mu[4]; usu = mu[2]; cla = mu[3]; }
     var ws = null, listo = false, buf = new Uint8Array(0), ping = null, reintento = null, filtro = "", pend = {}, cerrado = false, espera = 2000;
     function abrir() {
       if (cerrado) return;
@@ -29,8 +31,9 @@ var Sala = (function () {
       ws.binaryType = "arraybuffer";
       ws.onopen = function () {
         var id = "nexo-" + ORIGEN + "-" + Math.random().toString(36).slice(2, 6);
-        var vh = cadena("MQTT").concat([4, 2, 0, 30]);
-        enviarCrudo(paquete(0x10, vh.concat(cadena(id))));
+        var vh = cadena("MQTT").concat([4, 2 | (usu ? 0xC0 : 0), 0, 30]), pl = cadena(id);
+        if (usu) pl = pl.concat(cadena(usu), cadena(cla));
+        enviarCrudo(paquete(0x10, vh.concat(pl)));
       };
       ws.onmessage = function (ev) { var u = new Uint8Array(ev.data), n = new Uint8Array(buf.length + u.length); n.set(buf, 0); n.set(u, buf.length); buf = n; leer(); };
       ws.onclose = function () { falla(); };
@@ -88,7 +91,7 @@ var Sala = (function () {
     function pintar() {
       if (!codigo) return;
       var n = conexiones.filter(function (c) { return c.listo(); }).length;
-      if (n) estado("Conectado a la sala " + codigo + (n < conexiones.length ? " (1 de 2 servidores)" : ""), true);
+      if (n) estado("Conectado a la sala " + codigo + (n < conexiones.length ? " (" + n + " de " + conexiones.length + " servidores)" : ""), true);
       else estado("Sin conexión con la sala: reintentando…", false);
     }
     function recibir(tema, texto) {
