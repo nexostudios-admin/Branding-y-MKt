@@ -42,14 +42,14 @@ GUION = [
         ("21:45", "2'", "Entrada del tema", "Fede", "La Navidad.", "General de mesa", "[[Z·U]] tema principal", "", ""),
         ("21:47", "21'", "La Navidad", "Todos", "Cómo te preparabas para las fiestas de chico, cómo te enteraste de que Papá Noel no existía, recuerdos y reflexiones, cómo la vemos ahora de grandes, con hijos.", "Orador, reacciones y general", "Micrófonos de mesa · comentarios del chat con el cartel de la consola", "Fede modera y reparte la palabra. Si prende, se estira hasta las 22:08.", ""),
         ("22:08", "2'", "Cierre del tema", "", "", "General de mesa", "[[Z·U]] fuera", "Pie: «Llega la comida, ya volvemos».", ""),
-        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·H]] zócalo sponsor Masherr · [[B·9]] placa del sorteo", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: sorteo de Masherr, un kit de herramientas ({{cómo se participa y cuándo se sortea}}). Se vuelve a las 22:15.", "sep"),
+        ("22:10", "5'", "Intervalo: llega la comida", "Producción", "Entran la pizza y las empanadas.", "[[B·2]] intro en loop o general de la mesa", "[[B·1]] canción oficial · [[Z·I]] zócalo sponsor Tostado · [[Z·O]] zócalo sponsor Masherr · [[Z·P]] zócalo del sorteo · [[B·9]] placa animada del sorteo", "Zócalo sponsor de Tostado Café Club (Av. Cabildo 2700 · esq. Pedro Rivera), el mismo de siempre. Nuevo: sorteo navideño de Masherr, un kit de herramientas. Se participa en Instagram: seguir a @tercertiempo.nx, @masherrferreteria y @nexo.studios.ar, comentar y compartir la publicación. El ganador se anuncia en el vivo ({{qué domingo}}). Se vuelve a las 22:15.", "sep"),
     ]),
     ("Bloque 4 · Juegos, stand up y cierre", "22:15 a 23:00 · 45 minutos", "juego", [
-        ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "Mecánica {{a definir por Guido}}.", "Plano de los participantes", "[[Z·O]] juego · Larry: correcto · error · suspenso", "Guido avisa antes del viernes qué necesita en pantalla.", ""),
-        ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·P]] amigo invisible · Larry: redoble antes de cada regalo · aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
-        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·A]] stand up · Larry: ba-dum-tss · aplausos", "Micrófono de mano.", ""),
-        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "Larry: cuenta 3-2-1 · [[Z·S]] brindis · [[Z·X]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
-        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "Larry: redoble · [[B·8]] video de Monami · [[Z·D]] Monami · [[Z·V]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
+        ("22:15", "15'", "Juego del día: Harry Potter", "Guido", "El Trofeo de los Tres Vagos: 3 equipos (Fede y Mica · Nico y Diego · Juan y Papagol), 12 preguntas, 20 segundos por participante.", "Plano de los participantes · pregunta en pantalla desde el panel del juego", "[[Z·A]] juego · panel del juego: marcador, preguntas, respuesta y reloj con corneta", "Al terminar el reloj suena la corneta desde la consola. Puntaje manual si hace falta.", ""),
+        ("22:30", "15'", "Amigo invisible", "El Mago y todos", "Cada uno abre su regalo y dice quién se lo hizo.", "Plano del que abre y del que regala", "[[Z·S]] amigo invisible · Larry: redoble antes de cada regalo · aplausos", "El Mago participa: {{quién cubre la operación}} mientras abre su regalo.", ""),
+        ("22:45", "7'", "Stand up: sketch Harry", "Guido y Nico (Cuervo)", "", "Live set · plano de dos", "[[Z·D]] stand up · Larry: ba-dum-tss · aplausos", "Micrófono de mano.", ""),
+        ("22:52", "3'", "Brindis con sidra", "Todos", "", "General de mesa", "Larry: cuenta 3-2-1 · [[Z·F]] brindis · [[Z·G]] ¡Feliz Navidad!", "Sidra y copas listas a las 22:45.", ""),
+        ("22:55", "3'", "Anuncio: Monami en el cierre del año", "Fede", "Monami, banda de cumbia, toca en vivo en el estudio en el programa de cierre del año: domingo 27/12 a las 21 h.", "Plano de Fede → video anuncio de Monami (0:50)", "Larry: redoble · [[B·8]] video de Monami · [[Z·H]] Monami · [[Z·J]] próximo programa 27/12", "Fede presenta y tira el video. Confirmado: Monami toca en vivo en el estudio el 27/12.", ""),
         ("22:58", "2'", "Despedida y créditos navideños", "Fede y Guido", "", "Créditos navideños a pantalla completa", "Consola: créditos Navidad, o [[B·6]] video de créditos · [[B·1]] canción oficial", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
     ]),
 ]
@@ -64,7 +64,7 @@ TEMAS = [
 ]
 RONDAS = [
     ("Apertura · 21:00", "Sketch: la cartita", "Juan es Papá Noel y Diego es Jorgito. Vestuario: disfraz de Papá Noel."),
-    ("Juegos · 22:15", "Harry Potter y amigo invisible", "Guido conduce el juego de Harry Potter; mecánica {{a definir}}. Después, amigo invisible con el Mago y todos."),
+    ("Juegos · 22:15", "Harry Potter y amigo invisible", "Guido conduce El Trofeo de los Tres Vagos (temática Harry Potter): 3 equipos, 12 preguntas y 20 segundos por participante. Después, amigo invisible con el Mago y todos."),
     ("Stand up · 22:45", "Sketch Harry", "Guido y Nico «Cuervo» Lahargou en el live set, con micrófono de mano."),
 ]
 AVISOS = [
@@ -75,9 +75,9 @@ AVISOS = [
 ]
 
 CODIGOS = [
-    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)"), ("Z·H", "Sponsor Masherr (nuevo)")]),
-    ("Consola · cierre", [("Z·O", "Juego Harry Potter"), ("Z·P", "Amigo invisible"), ("Z·A", "Stand up: sketch Harry"), ("Z·S", "Brindis con sidra"), ("Z·X", "¡Feliz Navidad!"), ("Z·D", "Monami · 27/12"), ("Z·V", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
-    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("B·9", "Placa sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
+    ("Consola · zócalos", [("Z·Q", "Sketch: la cartita"), ("Z·W", "Bienvenida de Navidad"), ("Z·1–6", "Integrantes"), ("Z·E", "Columna deportiva"), ("Z·R", "Despedida de Tevez"), ("Z·T", "Final Copa Argentina"), ("Z·Y", "Analizando el reel"), ("Z·U", "Tema: la Navidad"), ("Z·I", "Sponsor Tostado (intervalo)"), ("Z·O", "Sponsor Masherr (intervalo)"), ("Z·P", "Sorteo navideño Masherr")]),
+    ("Consola · cierre", [("Z·A", "Juego: El Trofeo de los Tres Vagos"), ("Z·S", "Amigo invisible"), ("Z·D", "Stand up: sketch Harry"), ("Z·F", "Brindis con sidra"), ("Z·G", "¡Feliz Navidad!"), ("Z·H", "Monami · 27/12"), ("Z·J", "Próximo programa 27/12"), ("Estilo", "Navidad · mosca Navidad")]),
+    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·6", "Créditos navideños"), ("B·7", "Créditos fin de año (27/12)"), ("B·A–X", "Reel 1 a Reel 11"), ("B·8", "Video anuncio Monami"), ("B·9", "Placa animada del sorteo navideño"), ("⇧Esc", "Corta sonido y video")]),
     ("Efectos de sonido · Larry", [("Larry", "Corneta, redoble, ba-dum-tss, correcto, error, suspenso, aplausos, grillos y cuenta 3-2-1"), ("Botonera", "De Larry, aparte {{a armar}}")]),
 ]
 
@@ -103,10 +103,9 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar el link �
                  "Se atrasa el programa: se recorta el tema principal; el intervalo de las 22:10 no se mueve porque llega la comida.",
                  "Se demora la comida: el intervalo va igual y se come durante el juego.",
                  "Falla el video de créditos: créditos navideños desde la consola."]
-PENDIENTES = ["Mecánica del juego de Harry Potter (Guido).",
-              "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
+PENDIENTES = [              "Resultado de la final, datos de la despedida de Tevez y qué sería la triple final con Boca (Diego y Juan).",
               "Quién cubre la operación mientras el Mago abre su regalo.",
-              "Micrófonos del sketch de apertura.", "Sorteo de Masherr: cómo se participa y cuándo se sortea."]
+              "Micrófonos del sketch de apertura.", "Sorteo navideño de Masherr: qué domingo se anuncia el ganador."]
 DESPUES = ["Domingo 23:05: anotar pico y promedio de conectados.",
            "Lunes: clips del sketch de apertura, el amigo invisible y el brindis.",
            "Lunes: anunciar en redes a Monami para el 27/12."]
