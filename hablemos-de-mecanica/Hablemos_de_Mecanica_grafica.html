@@ -2957,7 +2957,7 @@ var Sala = (function () {
   var modo = "control";
   function leerModo() {
     var m = /^#(salida|mosca|png|botonera)(?:=(.*))?$/.exec(location.hash);
-    modo = m ? m[1] : "control";
+    modo = m ? m[1] : (location.protocol === "file:" && /consola/i.test(decodeURIComponent(location.pathname)) ? "botonera" : "control"); /* el archivo "Consola…" abre directo en la botonera */
     document.body.className = "modo-" + modo;
     if (typeof trabar === "function") trabar();
     if (modo === "salida" && m[2]) paqueteAplicar(m[2]); /* lo que manda la botonera por vMix (BrowserNavigate) */
@@ -3458,7 +3458,8 @@ var Sala = (function () {
       .then(function () { vmPintar(true); return true; }, function () { vmPintar(false); return false; });
   }
   function linkSalida(conEstado) {
-    var c = sala ? sala.codigo() : "", base = location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
+    /* abierta desde un archivo en la compu: vMix carga la salida desde la web publicada */
+    var c = sala ? sala.codigo() : "", base = location.protocol === "file:" ? "https://nexostudios-admin.github.io/Branding-y-MKt/hablemos-de-mecanica/Hablemos_de_Mecanica_grafica.html" : location.href.split(/[?#]/)[0], q = new URLSearchParams(location.search);
     q.delete("sala"); if (c) q.set("sala", c);
     return base + (q.toString() ? "?" + q.toString() : "") + "#salida" + (conEstado ? "=" + paquete() : "");
   }
