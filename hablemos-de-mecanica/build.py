@@ -14,3 +14,7 @@ open(os.path.join(aqui, "grafica-artifact.html"), "w").write(src)
 head = '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
 e = src.index("</style>") + len("</style>")
 open(os.path.join(aqui, "Hablemos_de_Mecanica_grafica.html"), "w").write(head + src[:e] + "\n</head>\n<body>\n" + src[e:] + "\n</body>\n</html>\n")
+
+# La misma consola como archivo para abrir en la compu de vMix (abre directo en la botonera y le habla a vMix sin trabas del navegador)
+import shutil
+shutil.copy(os.path.join(aqui, "Hablemos_de_Mecanica_grafica.html"), os.path.join(aqui, "Consola_del_Mago_Hablemos_de_Mecanica.html"))
