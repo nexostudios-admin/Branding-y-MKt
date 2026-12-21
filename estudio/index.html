@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexo Studios · Consola madre</title>
+<link rel="icon" href="../img/nexo.png">
+<style>
+:root { --fondo:#070708; --panel:#111114; --linea:#26262c; --texto:#f4f4f6; --gris:#9a9aa3; --acento:#fff; }
+* { box-sizing:border-box; }
+html,body { margin:0; height:100%; background:var(--fondo); color:var(--texto); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+a { color:inherit; }
+/* Barra superior: siempre con el branding de Nexo */
+#barra { position:fixed; inset:0 0 auto 0; height:60px; display:flex; align-items:center; gap:14px; padding:0 16px; background:#000; border-bottom:1px solid var(--linea); z-index:5; }
+#barra .nexo { height:26px; cursor:pointer; }
+#barra .sep { width:1px; height:28px; background:var(--linea); }
+#tabs { display:flex; gap:6px; overflow-x:auto; flex:1; scrollbar-width:none; }
+#tabs::-webkit-scrollbar { display:none; }
+.tab { display:flex; align-items:center; gap:8px; padding:7px 14px 7px 8px; border-radius:999px; border:1px solid var(--linea); background:#0d0d10; color:var(--texto); font:600 14px system-ui,sans-serif; cursor:pointer; white-space:nowrap; text-decoration:none; }
+.tab img { height:26px; width:26px; object-fit:contain; }
+.tab.activo { border-color:var(--c); box-shadow:0 0 0 1px var(--c) inset; background:color-mix(in srgb, var(--c) 18%, #0d0d10); }
+#acciones { display:flex; gap:6px; }
+.btn { padding:8px 12px; border-radius:10px; border:1px solid var(--linea); background:#141418; color:var(--texto); font:600 13px system-ui,sans-serif; cursor:pointer; text-decoration:none; white-space:nowrap; }
+.btn:hover { border-color:#555; }
+/* Portada */
+#portada { padding:96px 24px 40px; max-width:1200px; margin:0 auto; }
+#portada .hero { display:flex; flex-direction:column; align-items:flex-start; gap:10px; margin-bottom:28px; }
+#portada .hero img { height:54px; }
+#portada h1 { margin:8px 0 0; font-size:clamp(28px,4vw,44px); letter-spacing:-.02em; }
+#portada p.sub { margin:0; color:var(--gris); font-size:16px; }
+.grilla { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+.prog { position:relative; overflow:hidden; border-radius:20px; border:1px solid var(--linea); background:linear-gradient(160deg, color-mix(in srgb, var(--c) 35%, #0c0c0f) 0%, #0c0c0f 60%); padding:22px; display:flex; flex-direction:column; gap:14px; min-height:330px; }
+.prog .logo { height:120px; display:flex; align-items:center; justify-content:center; }
+.prog .logo img { max-height:120px; max-width:100%; object-fit:contain; filter:drop-shadow(0 6px 18px rgba(0,0,0,.6)); }
+.prog h2 { margin:0; font-size:22px; }
+.prog .dia { color:var(--gris); font-size:13px; text-transform:uppercase; letter-spacing:.12em; }
+.prog .entrar { margin-top:auto; display:block; text-align:center; padding:13px; border-radius:12px; border:0; background:var(--c); color:var(--tc,#fff); font:800 16px system-ui,sans-serif; cursor:pointer; text-decoration:none; }
+.prog .mas { display:flex; flex-wrap:wrap; gap:6px; }
+.prog .mas a { font-size:12px; color:#cfcfd6; padding:5px 9px; border:1px solid var(--linea); border-radius:999px; text-decoration:none; background:rgba(0,0,0,.35); }
+.prog .mas a:hover { border-color:var(--c); }
+h3.seccion { margin:36px 0 12px; font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--gris); }
+.herr { display:flex; flex-wrap:wrap; gap:10px; }
+.nota { margin-top:30px; padding:16px 18px; border:1px solid var(--linea); border-radius:14px; background:var(--panel); color:#c9c9d0; font-size:14px; line-height:1.55; }
+.nota b { color:#fff; }
+/* Vista de un programa */
+#vista { position:fixed; inset:60px 0 0 0; display:none; }
+#vista iframe { width:100%; height:100%; border:0; background:#000; }
+body.en-programa #vista { display:block; }
+body.en-programa #portada { display:none; }
+body:not(.en-programa) #acciones { display:none; }
+@media (max-width:640px) { #barra .sep, #barra .nexo { display:none; } .tab span { display:none; } .tab { padding:6px; } }
+</style>
+</head>
+<body>
+<header id="barra">
+  <img class="nexo" src="../img/nexo.png" alt="Nexo Studios" title="Volver al inicio" id="ir-inicio">
+  <div class="sep"></div>
+  <nav id="tabs"></nav>
+  <div id="acciones">
+    <button class="btn" id="b-recargar" title="Recargar la consola de este programa">⟳</button>
+    <a class="btn" id="b-pestana" target="_blank" rel="noopener">Abrir aparte ↗</a>
+  </div>
+</header>
+
+<main id="portada">
+  <div class="hero">
+    <img src="../img/nexo.png" alt="Nexo Studios">
+    <h1>Consola madre</h1>
+    <p class="sub">Todos los programas del estudio en un solo lugar. Elegí el programa y entrás a su consola, con su propio diseño.</p>
+  </div>
+  <div class="grilla" id="grilla"></div>
+
+  <h3 class="seccion">Herramientas del estudio</h3>
+  <div class="herr">
+    <a class="btn" href="../sonido/" target="_blank" rel="noopener">🔊 Botonera de sonido</a>
+    <a class="btn" href="../zocalos-vmix/" target="_blank" rel="noopener">🎞 Zócalos para vMix (videos)</a>
+  </div>
+
+  <div class="nota">
+    <b>vMix del estudio:</b> http://192.168.1.34:8088 · Cada consola pide su usuario y contraseña la primera vez.<br>
+    Si una consola dice <b>“vMix no responde”</b>, usá su botón <b>🔌 Conectar vMix (ventana)</b> o “Abrir aparte ↗”.
+  </div>
+</main>
+
+<section id="vista"><iframe id="marco" title="Consola del programa" allow="clipboard-read; clipboard-write; fullscreen"></iframe></section>
+
+<script>
+(function () {
+  "use strict";
+  /* Cada programa: su consola, sus colores y sus accesos extra */
+  var PROGRAMAS = [
+    { id: "tercer-tiempo", nombre: "Tercer Tiempo", dia: "Domingos", color: "#1f8f4e", logo: "../consola/img/tt-logo-limpio.png",
+      consola: "../consola/",
+      mas: [["Botonera", "../botonera/"], ["Zócalos en video", "../zocalos-vmix/"], ["Foro / sitio", "../"]] },
+    { id: "hablemos-de-mecanica", nombre: "Hablemos de Mecánica", dia: "Lunes 20 h", color: "#d4141c", logo: "../hablemos-de-mecanica/assets/logo.png",
+      consola: "../hablemos-de-mecanica/Hablemos_de_Mecanica_grafica.html#botonera",
+      mas: [["Trivia", "../hablemos-de-mecanica/trivia/Hablemos_de_Mecanica_trivia.html"], ["Centro de piezas", "../hablemos-de-mecanica/"], ["Tanda", "../hablemos-de-mecanica/tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4"], ["Consola en archivo", "../hablemos-de-mecanica/Consola_del_Mago_Hablemos_de_Mecanica.html"]] },
+    { id: "crearte", nombre: "Crearte", dia: "Zócalos editables", color: "#7b3fe4", logo: "../crearte/img/logo-blanco.png",
+      consola: "../crearte/",
+      mas: [["Salida al aire", "../crearte/aire.html"]] },
+    { id: "previa-tropical", nombre: "La Previa Tropical", dia: "Sábados", color: "#ff8a00", tc: "#111", logo: "../consola-nexo/img/piezas/la-previa-tropical-logo.png",
+      consola: "../consola-nexo/",
+      mas: [["Salida al aire", "../consola-nexo/aire.html"], ["Botonera de sonido", "../sonido/"]] }
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+
+  $("grilla").innerHTML = PROGRAMAS.map(function (p) {
+    return '<article class="prog" style="--c:' + p.color + ';--tc:' + (p.tc || "#fff") + '">' +
+      '<div class="logo"><img src="' + p.logo + '" alt=""></div>' +
+      '<div><div class="dia">' + esc(p.dia) + '</div><h2>' + esc(p.nombre) + '</h2></div>' +
+      '<div class="mas">' + p.mas.map(function (m) { return '<a href="' + m[1] + '" target="_blank" rel="noopener">' + esc(m[0]) + ' ↗</a>'; }).join("") + '</div>' +
+      '<a class="entrar" href="#' + p.id + '">Entrar a la consola</a></article>';
+  }).join("");
+  $("tabs").innerHTML = PROGRAMAS.map(function (p) {
+    return '<a class="tab" href="#' + p.id + '" data-id="' + p.id + '" style="--c:' + p.color + '"><img src="' + p.logo + '" alt=""><span>' + esc(p.nombre) + '</span></a>';
+  }).join("");
+
+  var cargado = {};
+  function mostrar() {
+    var id = location.hash.slice(1), p = PROGRAMAS.filter(function (x) { return x.id === id; })[0];
+    document.body.classList.toggle("en-programa", !!p);
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (t) { t.classList.toggle("activo", !!p && t.dataset.id === p.id); });
+    document.title = p ? p.nombre + " · Nexo Studios" : "Nexo Studios · Consola madre";
+    if (!p) return;
+    var url = new URL(p.consola, location.href).href;
+    $("b-pestana").href = url;
+    if ($("marco").dataset.url !== url) { $("marco").dataset.url = url; $("marco").src = url; }
+  }
+  window.addEventListener("hashchange", mostrar);
+  $("ir-inicio").addEventListener("click", function () { location.hash = ""; });
+  $("b-recargar").addEventListener("click", function () { var f = $("marco"); f.src = f.dataset.url; });
+  mostrar();
+})();
+</script>
+</body>
+</html>
