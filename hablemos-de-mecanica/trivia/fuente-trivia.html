@@ -261,7 +261,10 @@ body:not(.modo-control) #control { display: none !important; }
     var nuevas = FABRICA.preguntas.filter(function (f) { return !S.d.preguntas.some(function (x) { return x.q === f.q; }); });
     if (nuevas.length) { S.d.preguntas = copia(nuevas).concat(S.d.preguntas); S.i = 0; S.revelada = false; S.reloj = null; }
   })();
-  function guardar() { salaEnviar(); try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
+  /* Link fijo para vMix, sin internet: ?q=1 muestra la pregunta 1 al aire; ?q=1&r=1 la muestra con la respuesta */
+  var FIJA = (function () { var u = new URLSearchParams(location.search), q = parseInt(u.get("q"), 10); return q > 0 ? { i: q - 1, r: u.get("r") === "1" } : null; })();
+  if (FIJA) { S = { d: copia(FABRICA), i: Math.min(FIJA.i, FABRICA.preguntas.length - 1), al_aire: true, revelada: FIJA.r, reloj: null, fondo: "taller" }; if (!location.hash) location.hash = "#salida"; }
+  function guardar() { salaEnviar(); if (FIJA) return; try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
   var $ = function (id) { return document.getElementById(id); };
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }
   function resaltar(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
@@ -542,6 +545,7 @@ body:not(.modo-control) #control { display: none !important; }
   }
   function salaIniciar() {
     if (modo === "png" || sala) return;
+    if (FIJA) return;
     sala = Sala.crear("hablemos-de-mecanica-trivia", salaRecibir, salaPintar);
     var c = Sala.limpiar(Sala.param("sala")), g = "";
     try { g = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
