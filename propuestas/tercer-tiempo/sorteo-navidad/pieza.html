@@ -37,7 +37,14 @@ body{position:relative;color:#fff;font-family:Anton}
 .gent{display:flex;align-items:center;gap:18px;font:400 24px/1 Bungee;letter-spacing:.1em;color:#d9ffd4}
 .gent img{height:62px}
 .foto{position:relative;border-radius:28px;padding:9px;background:linear-gradient(130deg,var(--oro),var(--rojo) 35%,var(--ve) 70%,var(--oro));box-shadow:0 0 60px rgba(255,210,63,.25),0 30px 70px rgba(0,0,0,.7)}
-.foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%;border-radius:20px}
+.vit{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden;background:
+  radial-gradient(55% 70% at 50% -10%,rgba(255,246,224,.38),transparent 70%),
+  radial-gradient(70% 26% at 50% 100%,rgba(63,240,42,.30),transparent 75%),
+  linear-gradient(180deg,#14281a 0%,#0a160d 62%,#050906 100%)}
+.vit::before{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:20%;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(0,0,0,.2));border-top:2px solid rgba(255,255,255,.12)}
+.vit img{position:absolute;transform-origin:50% 100%;filter:drop-shadow(0 14px 14px rgba(0,0,0,.65)) drop-shadow(0 0 1px rgba(0,0,0,.6))}
+.vit .sel{position:absolute;right:14px;top:12px;font:400 15px/1 Bungee;letter-spacing:.06em;color:#fff6e0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 11px 6px}
+.flo{animation:fl 4s ease-in-out infinite}@keyframes fl{0%,100%{translate:0 0}50%{translate:0 -6px}}
 .foto .mono{position:absolute;right:-26px;top:-34px;width:120px;height:110px}
 .premios{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .premios span{background:rgba(255,255,255,.07);border:2px solid rgba(63,240,42,.35);border-radius:999px;padding:9px 18px 8px;font-size:27px;line-height:1;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
@@ -63,7 +70,7 @@ body{position:relative;color:#fff;font-family:Anton}
 .feed .cab{position:absolute;left:262px;right:44px;top:110px}
 .feed .tit{font-size:78px;margin-top:22px}
 .feed .gent{margin-top:12px}.feed .gent img{height:54px}
-.feed .foto{position:absolute;left:44px;top:470px;width:560px;height:470px}.feed .foto img{object-position:38% 55%}
+.feed .foto{position:absolute;left:44px;top:470px;width:560px;height:470px}
 .feed .premios{position:absolute;left:30px;right:30px;top:975px;gap:8px}
 .feed .premios span{font-size:22px;padding:7px 12px 6px}
 .feed .pasos{position:absolute;left:630px;right:44px;top:470px;min-height:470px;align-content:space-evenly;padding:18px 20px;gap:12px}
@@ -115,6 +122,14 @@ for(let k=0;k<(F==='vivo'?120:110);k++){const z=1.5+r()*5,per=z>4.5?4:8;nieve+=`
 const ondas=F==='vivo'?5:3,amp=34,paso=W/ondas;let d=`M0 18`;for(let k=0;k<ondas;k++){d+=` Q ${(k+.5)*paso} ${18+amp*2} ${(k+1)*paso} 18`}
 const cols=['#ff3b3b','#3ff02a','#ffd23f','#5ab4ff','#ff7ad1'];let focos='';const nf=F==='vivo'?26:16;
 for(let k=1;k<nf;k++){const x=k*W/nf,kk=Math.floor(x/paso),t=(x-kk*paso)/paso,y=18+2*amp*2*t*(1-t);const c=cols[k%5];focos+=`<i class="foco" style="animation-delay:-${((k*0.37)%2).toFixed(2)}s;left:${x.toFixed(0)}px;top:${(y+2).toFixed(0)}px;background:${c};color:${c}"></i>`}
+// vitrina: [img, centro x (fracción ancho), base (fracción alto), alto (fracción alto), giro°, capa, flota]
+const LAY={
+ feed:[['bolso',.5,.36,.58,0,1,1],['destor',.08,.05,.62,-8,2],['destor',.145,.05,.57,10,2],['pinza',.31,.04,.45,-6,3],['alicate',.49,.03,.48,2,3],['llave',.68,.05,.45,6,3],['cinta',.905,.03,.22,-6,4]],
+ vivo:[['destor',.07,.06,.68,-8,2],['destor',.12,.05,.63,10,2],['pinza',.22,.05,.70,-5,3],['bolso',.48,.15,.78,0,1,1],['cinta',.36,.03,.30,-6,4],['alicate',.73,.04,.74,3,3],['llave',.88,.05,.68,7,3]],
+ hist:[['destor',.08,.06,.66,-8,2],['destor',.14,.05,.61,10,2],['pinza',.27,.05,.56,-5,3],['bolso',.53,.30,.64,0,1,1],['cinta',.44,.03,.28,-6,4],['alicate',.71,.04,.58,3,3],['llave',.87,.05,.55,7,3]]};
+const AR={bolso:774/637,cinta:774/683,destor:117/694,pinza:300/700,alicate:300/800,llave:509/900};
+const VW={feed:542,vivo:1032,hist:882}[F],VH={feed:452,vivo:412,hist:452}[F];
+const vit=LAY[F].filter(l=>l[1]>=0).map(([n,x,b,h,g,z,fl])=>{const hh=h*VH,ww=hh*AR[n];return `<img class="${fl?'flo':''}" src="img/prod/${n}.png" alt="" style="left:${(x*VW-ww/2).toFixed(0)}px;bottom:${(b*VH).toFixed(0)}px;height:${hh.toFixed(0)}px;transform:rotate(${g}deg);z-index:${z}">`}).join('');
 const PREMIOS=[['Bolso de herramientas','EMTOP'],['Pinza universal','Wembley'],['Alicate de corte','Wembley'],['Llave ajustable 6"','Metz'],['Cinta métrica 3 m','Evel'],['Destornilladores','Bremen']];
 const moño=`<svg class="mono" viewBox="0 0 120 110"><path d="M60 52C40 20 8 14 10 40c2 22 34 18 50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M60 52c20-32 52-38 50-12-2 22-34 18-50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M54 56L34 104l14-6 8 12 6-50zM66 56l20 48-14-6-8 12-6-50z" fill="#c11d28" stroke="#7a0b12" stroke-width="3"/><circle cx="60" cy="53" r="11" fill="#ff4b55" stroke="#7a0b12" stroke-width="3"/></svg>`;
 const cuentas=['@tercertiempo.nx','@masherrferreteria','@nexo.studios.ar'].map(c=>`<span>${ig}${c}</span>`).join('');
@@ -125,7 +140,7 @@ document.body.innerHTML=`<div class="fondo"></div><div class="nieve" style="posi
 <div class="cab"><span class="tag">🎄 ¡SORTEO <b>NAVIDEÑO</b>!</span>
  <div class="tit">Ganate un <span class="k">kit de herramientas</span></div>
  <div class="gent">GENTILEZA DE <img src="img/masherr-logo-blanco.png" alt="Masherr"></div></div>
-<div class="foto"><img src="img/premios.jpg" alt="Premios">${moño}</div>
+<div class="foto"><div class="vit">${vit}</div>${moño}</div>
 <div class="premios">${PREMIOS.map(([a,b])=>`<span>${a} <b>${b}</b></span>`).join('')}</div>
 <div class="pasos">${vivo?'<div class="h">¿CÓMO PARTICIPO?</div>':''}
  <div class="paso"><div class="num">1</div><div><h3>Seguí a las 3 cuentas</h3><div class="cuentas">${cuentas}</div></div></div>
