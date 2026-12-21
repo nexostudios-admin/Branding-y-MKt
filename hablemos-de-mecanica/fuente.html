@@ -459,7 +459,10 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
       { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" },
       { nom: "Luciano Emanuel Garello", rol: "Invitado", extra: "Instituto CEMA" },
-      { nom: "Leonel Hernán González", rol: "Invitado", extra: "Instituto CEMA" }
+      { nom: "Leonel Hernán González", rol: "Invitado", extra: "Instituto CEMA" },
+      { nom: "Florencia", rol: "Invitada", extra: "Nonos Autopartes" },
+      { nom: "Pancho", rol: "Invitado", extra: "Volks-Tootal" },
+      { nom: "Nicolás", rol: "Invitado", extra: "Autodiagnóstico" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -472,7 +475,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       { vol: "Acompaña", nom: "Red Eyes Gamestore", promo: "Seguilos en Instagram · *@red_eyes_gamestore*", logo: "{{IMG:sponsors/red-eyes.jpg}}", fondo: "#010000", rot: true },
       { vol: "Acompaña", nom: "Ricos", promo: "Servicio de lunch · *15-6002-2077*", logo: "{{IMG:sponsors/ricos.jpg}}", fondo: "#fcea13", rot: true },
       { vol: "Acompaña", nom: "AKPOT", promo: "Amortiguadores para *capot*", logo: "{{IMG:sponsors/akpot.png}}", fondo: "#111216", rot: true },
-      { vol: "Acompaña", nom: "Liqui Moly", promo: "Aceites, aditivos y *cuidado del auto*", logo: "{{IMG:sponsors/liqui-moly.jpg}}", fondo: "#ffffff", rot: true }
+      { vol: "Acompaña", nom: "Liqui Moly", promo: "Cupón *HablemosDeMecanica* en Mercado Libre", logo: "{{IMG:sponsors/liqui-moly.jpg}}", fondo: "#ffffff", rot: true }
     ],
     ctas: [
       { tag: "Trivia", tit: "¡Participá de la *trivia*!", txt: "Mandá tu respuesta al" },
@@ -487,6 +490,8 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   if (S.textos && S.textos.ig === "@hablemosdemecanica") S.textos.ig = FABRICA.ig;
   /* Correcciones: Duca (no Duka); MCA Mecánica e Instituto CEMA ya no son sponsors */
   if (S.textos && Array.isArray(S.textos.personas)) S.textos.personas.forEach(function (x) { if (x.nom === "Duka Mariano") x.nom = "Duca Mariano"; });
+  /* Liqui Moly: el cupón de Mercado Libre reemplaza la bajada vieja */
+  if (S.textos && Array.isArray(S.textos.sponsors)) S.textos.sponsors.forEach(function (x) { if (x.nom === "Liqui Moly" && x.promo === "Aceites, aditivos y *cuidado del auto*") x.promo = "Cupón *HablemosDeMecanica* en Mercado Libre"; });
   /* Todo el staff es conductor del programa */
   if (S.textos && Array.isArray(S.textos.personas)) S.textos.personas.forEach(function (x) {
     var f = FABRICA.personas.filter(function (y) { return y.nom === x.nom; })[0];

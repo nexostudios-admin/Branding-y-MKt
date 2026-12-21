@@ -246,6 +246,8 @@ body:not(.modo-control) #control { display: none !important; }
     tag: "Trivia", bajada: "¿Cuánto sabés de *fierros*?",
     watxt: "Mandá tu respuesta al", wa: "+54 9 11 7343-4292", seg: 30,
     preguntas: [
+      { q: "¿Cuál es la función principal de la *biela*?",
+        ops: ["Conectar el pistón con el cigüeñal", "Regular la presión del refrigerante", "", ""], ok: 0 },
       { q: "¿Cuál es la función de la *bieleta* en el *vehículo*?",
         ops: ["Conectar la barra estabilizadora con la suspensión para reducir el balanceo del auto en las curvas.",
               "Transmitir el movimiento de la caja de cambios hacia las ruedas motrices.", "", ""], ok: 0 }
@@ -254,6 +256,11 @@ body:not(.modo-control) #control { display: none !important; }
   function copia(o) { return JSON.parse(JSON.stringify(o)); }
   var S = { d: copia(FABRICA), i: 0, al_aire: false, revelada: false, reloj: null, fondo: "taller" };
   try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.d && Array.isArray(g.d.preguntas)) S = Object.assign(S, g); } catch (e) {}
+  /* Preguntas nuevas de fábrica que todavía no estaban guardadas: van primero y quedan elegidas */
+  (function () {
+    var nuevas = FABRICA.preguntas.filter(function (f) { return !S.d.preguntas.some(function (x) { return x.q === f.q; }); });
+    if (nuevas.length) { S.d.preguntas = copia(nuevas).concat(S.d.preguntas); S.i = 0; S.revelada = false; S.reloj = null; }
+  })();
   function guardar() { salaEnviar(); try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} }
   var $ = function (id) { return document.getElementById(id); };
   function esc(t) { var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML.replace(/"/g, "&quot;"); }

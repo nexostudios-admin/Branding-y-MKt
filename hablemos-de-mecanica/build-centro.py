@@ -60,7 +60,13 @@ if trivia:
     desc = {"entrada": "La pregunta entrando · 4 s", "loop": "La pregunta en pantalla, en movimiento · 14 s · en loop", "respuesta": "Se revela la respuesta correcta · 8 s"}
     partes.append('<section id="trivia"><h2><span class="tag">Trivia del lunes</span> En video</h2><p class="nota">Por si se prefiere el video en vez del HTML: <i>entrada</i>, después <i>loop</i> mientras la gente responde, y <i>respuesta</i> al revelar. Los PNG están en <code>trivia/exportado/</code>.</p><div class="grilla tres">' +
                   "".join(tarjeta_video("trivia/exportado/" + f, nombre(f).capitalize(), next((v for k, v in desc.items() if k in f), ""), "loop" in f) for f in trivia) + "</div></section>")
-tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "3 min 27 s · 1080p · todo en pantalla grande: primero los videos de las marcas, después los 13 sponsors uno por vez"),
+ml = [("liqui-moly/exportado/liqui-moly-verano-con-link.mp4", "Liqui Moly · verano, con link y cupón", "34 s · 1080p · el video vertical con el QR, el link de Mercado Libre y el cupón al costado")]
+if any(hay(r) for r, _, _ in ml):
+    partes.append('<section id="liqui"><h2><span class="tag">Liqui Moly</span> Mercado Libre y cupón HablemosDeMecanica</h2><p class="nota">Para cuando lo mencionan al aire. Link: <b>mercadolibre.com.ar/pagina/dazsa</b> · cupón <b>HablemosDeMecanica</b>. El QR lleva a la tienda. En vMix: la <b>placa</b> como imagen a pantalla completa y el <b>zócalo</b> como imagen en un Overlay (tiene transparencia).</p><div class="grilla">' +
+                  "".join(tarjeta_video(r, t, n, False) for r, t, n in ml if hay(r)) +
+                  "".join(f'<a class="png" href="{r}" download><img src="{r}" alt="" loading="lazy"><span>{t}</span></a>' for r, t in [("liqui-moly/exportado/liqui-moly-mercadolibre-placa.png", "Placa pantalla completa"), ("liqui-moly/exportado/liqui-moly-mercadolibre-zocalo.png", "Zócalo con QR (transparente)")] if hay(r)) +
+                  "</div></section>")
+tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "3 min 27 s · 1080p · todo en pantalla grande: primero los videos de las marcas, después los 11 sponsors uno por vez"),
          ("tanda/exportado/tanda-volks-tootal.mp4", "Volks-Tootal · publicidad", "78 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly.mp4", "Liqui Moly · publicidad", "9 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly-2.mp4", "Liqui Moly · publicidad 2", "15 s · 1080p · video vertical en marco horizontal"),
@@ -146,7 +152,7 @@ footer div {{ display: grid; flex: 1; }} footer b {{ color: var(--blanco); font:
 </style></head>
 <body>
 <header><img src="{logo}" alt="Hablemos de Mecánica"><h1>Hablemos de Mecánica<small>Producción en vivo · Lunes 20 h</small></h1>
-<nav aria-label="Secciones"><a href="#vivo">Al aire</a><a href="#sponsors">Sponsors</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#tanda">Tanda</a><a href="#anim">Animados</a><a href="#png">PNG</a></nav><a class="nexo" href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><small>Una producción de</small><img src="{nexo}" alt="Nexo Studios"></a></header>
+<nav aria-label="Secciones"><a href="#vivo">Al aire</a><a href="#sponsors">Sponsors</a><a href="#loops">Loops</a>{'<a href="#trivia">Trivia</a>' if trivia else ''}<a href="#liqui">Liqui Moly</a><a href="#tanda">Tanda</a><a href="#anim">Animados</a><a href="#png">PNG</a></nav><a class="nexo" href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><small>Una producción de</small><img src="{nexo}" alt="Nexo Studios"></a></header>
 <main>{"".join(partes)}</main>
 <footer><img src="{logo}" alt="" class="f-hdm"><div><b>Hablemos de Mecánica</b><span>Lunes 20 h · En vivo desde Nexo Studios por el canal de Hablemos de Mecánica</span></div><a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener"><img src="{nexo}" alt="Nexo Studios" class="f-nexo"></a></footer>
 </body></html>
