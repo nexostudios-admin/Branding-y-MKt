@@ -1067,9 +1067,27 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   /* Desde el celular (sin vMix al alcance) los botones de vMix viajan por la sala y los ejecuta la consola abierta en la compu de vMix */
   function salaVmix(fn, params) { if (sala && sala.codigo()) sala.enviar("vmix", { f: fn, p: params || {}, id: Math.random().toString(36).slice(2), t: Date.now() }, 0); }
   var vmixVisto = {};
+  /* Modo ventana: si el navegador no deja que la página le hable a vMix, se abre una ventanita en vMix y cada orden viaja como una navegación de esa ventana */
+  var vmVentana = null, vmCola = [], vmColaReloj = null;
+  function vmVentanaViva() { return vmVentana && !vmVentana.closed; }
+  function vmVentanaAbrir() {
+    vmVentana = window.open(vmBase() + "/api/", "vmix-hdm", "width=460,height=320");
+    if (!vmVentanaViva()) { alert("Chrome bloqueó la ventanita: permití las ventanas emergentes para esta página (ícono a la derecha de la barra de direcciones) y tocá de nuevo."); return; }
+    vmPintar(true, "vMix conectado (ventana)"); vmixEnviar(true);
+  }
+  function vmColaSeguir() {
+    if (vmColaReloj || !vmCola.length) return;
+    var u = vmCola.shift(); try { vmVentana.location.href = u; } catch (e) {}
+    vmColaReloj = setTimeout(function () { vmColaReloj = null; vmColaSeguir(); }, 300);
+  }
   function vmix(fn, params) {
     if (!VM.dir) return Promise.resolve(false);
     var q = new URLSearchParams(Object.assign({ Function: fn }, params || {}));
+    if (vmVentanaViva()) {
+      var url = vmBase() + "/api/?" + q.toString();
+      if (fn === "BrowserNavigate") vmCola = vmCola.filter(function (x) { return x.indexOf("Function=BrowserNavigate") < 0; }); /* del estado, solo vale el último */
+      vmCola.push(url); vmColaSeguir(); vmPintar(true, "vMix conectado (ventana)"); return Promise.resolve(true);
+    }
     return fetch(vmBase() + "/api/?" + q.toString(), { mode: "no-cors", cache: "no-store" })
       .then(function () { vmPintar(true); return true; }, function () { vmPintar(false); return false; });
   }
@@ -1097,6 +1115,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     $("botonera").innerHTML =
       '<div class="bt-cab"><img class="logo" src="' + LOGO + '" alt=""><h1><small>Consola del mago · Lunes 20 h</small>Hablemos de Mecánica</h1>' +
       '<div class="bt-estado"><div class="bt-chip" id="bt-vmix"><i></i><span>vMix</span></div><div class="bt-chip" id="bt-sala"><i></i><span>Internet</span></div>' +
+      '<button type="button" class="bt-chip" id="bt-vent" title="Si dice vMix no responde: abre una ventanita en vMix y manda las órdenes por ahí"><span>🔌 Conectar vMix (ventana)</span></button>' +
       '<button type="button" class="bt-chip" id="bt-panel"><span>Editar zócalos ✎</span></button>' +
       '<button type="button" class="bt-chip" id="bt-cel"><span>📱 Usar en el celular</span></button>' +
       '<a class="bt-chip" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank" rel="noopener"><span>Trivia ↗</span></a>' +
@@ -1146,6 +1165,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     $("bt-panel").addEventListener("click", function () { editor(!document.body.classList.contains("editando")); });
     $("bt-salir").addEventListener("click", salir);
     $("bt-cel").addEventListener("click", celular);
+    $("bt-vent").addEventListener("click", vmVentanaAbrir);
     var bo = $("botonera");
     bo.addEventListener("click", function (ev) {
       var b = ev.target.closest("button"); if (!b) return;
@@ -1170,7 +1190,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       else return;
       guardar(); render();
     });
-    function vmPing() { if (VM.dir) fetch(vmBase() + "/api/", { mode: "no-cors", cache: "no-store" }).then(function () { vmPintar(true); }, function () { vmPintar(false); }); }
+    function vmPing() { if (vmVentanaViva()) return; if (VM.dir) fetch(vmBase() + "/api/", { mode: "no-cors", cache: "no-store" }).then(function () { vmPintar(true); }, function () { vmPintar(false); }); }
     vmPing(); setInterval(vmPing, 15000); /* chequeo de conexión: solo lee, no cambia nada en vMix */
   }
   function botRender() {
