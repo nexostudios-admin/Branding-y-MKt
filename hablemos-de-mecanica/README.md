@@ -8,6 +8,8 @@ Mosca, zócalos de panelistas, zócalos de sponsors, carteles de participación 
 
 ## Botonera (lo que usa el mago)
 
+**Consola del mago:** `Hablemos_de_Mecanica_grafica.html#botonera`. Pide usuario y contraseña (traba de la página, no seguridad real: la web es pública). Arriba, **Editar zócalos ✎** abre el editor al costado (equipo, sponsors, carteles, redes, contador de YouTube) sin salir de la botonera; lo editado se guarda solo y, si está al aire, se actualiza en vMix. **Salir** cierra la sesión en esa compu. La salida para vMix (`#salida`) no pide contraseña.
+
 `Hablemos_de_Mecanica_grafica.html#botonera`: botones grandes para todo (equipo 1–9, sponsors, zócalo libre, trivia, redes, mosca, rotador, contador, sacar) y, aparte, botones para cortar en vMix a la previa, “ya volvemos”, la tanda o la cámara.
 Le habla a vMix **directo por su API** (puerto 8088, función `BrowserNavigate`): lleva el Web Browser input de la gráfica al link de la salida con todo el estado adentro (`#salida=…`). No depende de internet ni del código de sala (la sala queda de respaldo).
 

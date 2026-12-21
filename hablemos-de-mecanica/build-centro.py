@@ -36,11 +36,12 @@ nexo = "data:image/png;base64," + base64.b64encode(open(os.path.join(aqui, "asse
 TECLAS = "QWERTYUIOP"
 sponsors = sorted((f for f in pngs if f.startswith("sponsor-")), key=lambda f: int(f.split("-")[1]))
 partes.append(f'''<section id="vivo" class="hero"><div class="hero-txt"><span class="tag">Al aire</span>
-<h2 class="grande">Todo el programa, desde una botonera</h2>
+<h2 class="grande">Todo el programa, desde la consola del mago</h2>
 <p class="nota">El mago abre la <b>botonera</b> en la compu de vMix: cada botón grande pone al aire un zócalo con el branding del programa (equipo, sponsors, zócalo libre, trivia, redes, rotador, contador) y también corta a la previa, la tanda o “ya volvemos”. Le habla a vMix directo, por su API: no depende de internet.</p>
 <div class="grilla dos">
 <article class="card"><h3>Gráfica en vivo</h3><p>Mosca, panelistas, sponsors, zócalo libre, trivia y WhatsApp, redes, rotador de sponsors y contador de personas.</p>
-<div class="acciones"><a class="btn rojo" href="Hablemos_de_Mecanica_grafica.html#botonera" target="_blank">Abrir botonera</a> <a class="btn" href="Hablemos_de_Mecanica_grafica.html" target="_blank">Editar textos</a></div>
+<div class="acciones"><a class="btn rojo" href="Hablemos_de_Mecanica_grafica.html#botonera" target="_blank">Abrir consola del mago</a></div>
+<p class="nota">Se entra con usuario y contraseña. En la consola está todo junto: los botones para poner cada zócalo al aire y <b>Editar zócalos ✎</b> para cambiar nombres, roles, sponsors y textos con el branding del programa.</p>
 <dl class="teclas"><dt>1–9</dt><dd>Panelistas</dd><dt>Q–P</dt><dd>Sponsors</dd><dt>X</dt><dd>Zócalo libre</dd><dt>A · S</dt><dd>Trivia · Mensaje</dd><dt>N</dt><dd>Redes</dd><dt>J</dt><dd>Rotador</dd><dt>C</dt><dd>Contador</dd><dt>0 · L</dt><dd>Sacar zócalo · todo</dd></dl></article>
 <article class="card"><h3>Trivia</h3><p>Pantalla completa con la pregunta, opciones, WhatsApp, cuenta regresiva y la respuesta correcta revelada en dorado.</p>
 <div class="acciones"><a class="btn rojo" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank">Abrir panel de trivia</a></div>
