@@ -201,6 +201,19 @@ body.modo-botonera #panel .solo-consola { display: block; }
 button.bt-chip { cursor: pointer; color: var(--blanco); font: 700 13px var(--texto); }
 button.bt-chip.on { background: #e3161f; border-color: #ff4a50; }
 a.bt-chip { color: inherit; text-decoration: none; }
+/* Celular */
+#cel-dlg { width: min(520px, calc(100vw - 28px)); box-sizing: border-box; border: 1px solid #5a2226; border-radius: 20px; padding: 0; background: #111316; color: var(--blanco); font-family: var(--texto); box-shadow: 0 30px 80px rgba(0,0,0,.8); }
+#cel-dlg::backdrop { background: rgba(0,0,0,.7); }
+#cel-dlg form { padding: 22px 24px 20px; }
+#cel-dlg h2 { margin: 0 0 14px; font: 400 22px var(--display); text-transform: uppercase; }
+#cel-dlg .cel-qr { width: 240px; margin: 0 auto 14px; padding: 12px; background: #fff; border-radius: 14px; box-shadow: 0 0 0 4px var(--amarillo, #ffc21a); }
+#cel-dlg .cel-qr svg { display: block; width: 100%; height: auto; }
+#cel-dlg ol { margin: 0 0 8px; padding-left: 20px; font-size: 14.5px; line-height: 1.5; }
+#cel-dlg .copiar { display: flex; gap: 8px; margin-top: 12px; }
+#cel-dlg input { flex: 1; min-width: 0; font: 500 13px var(--texto); color: var(--blanco); background: #0b0c0e; border: 1px solid #343940; border-radius: 8px; padding: 9px 10px; }
+#cel-dlg button { font: 700 14px var(--texto); color: #fff; background: #1e2023; border: 1px solid var(--linea); border-radius: 8px; padding: 9px 14px; cursor: pointer; }
+#cel-dlg button.cerrar { display: block; width: 100%; margin-top: 14px; background: #e3161f; border-color: #ff4a50; }
+@media (max-width: 560px) { .bt-grilla { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; } body.modo-botonera #botonera { padding: 12px 12px 30px; } .bt-cab img.logo { height: 56px; } .bt-cab h1 { font-size: 22px; } .bt-libre { grid-template-columns: 1fr !important; } }
 /* Ingreso */
 #login { position: fixed; inset: 0; z-index: 100; display: none; place-items: center; font-family: var(--texto);
   background: radial-gradient(900px 500px at 50% -80px, rgba(227,22,31,.35), transparent 70%), repeating-conic-gradient(#0c0d0f 0 25%, #08090a 0 50%) 0 0 / 46px 46px; }
@@ -460,6 +473,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
 </aside>
 
 <script>
+{{JS:qrcode.js}}
 {{JS:sala.js}}
 </script>
 <script>
@@ -1046,8 +1060,13 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function vmPintar(ok, txt) {
     vmOk = ok; var ch = $("bt-vmix"); if (!ch) return;
     ch.className = "bt-chip " + (ok ? "ok" : ok === false ? "mal" : "");
-    ch.lastChild.textContent = txt || (ok ? "vMix conectado" : ok === false ? "vMix no responde" : "vMix");
+    var porSala = ok === false && sala && sala.codigo();
+    if (porSala) ch.className = "bt-chip";
+    ch.lastChild.textContent = txt || (ok ? "vMix conectado" : porSala ? "vMix: a través de la compu" : ok === false ? "vMix no responde" : "vMix");
   }
+  /* Desde el celular (sin vMix al alcance) los botones de vMix viajan por la sala y los ejecuta la consola abierta en la compu de vMix */
+  function salaVmix(fn, params) { if (sala && sala.codigo()) sala.enviar("vmix", { f: fn, p: params || {}, id: Math.random().toString(36).slice(2), t: Date.now() }, 0); }
+  var vmixVisto = {};
   function vmix(fn, params) {
     if (!VM.dir) return Promise.resolve(false);
     var q = new URLSearchParams(Object.assign({ Function: fn }, params || {}));
@@ -1078,6 +1097,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       '<div class="bt-cab"><img class="logo" src="' + LOGO + '" alt=""><h1><small>Consola del mago · Lunes 20 h</small>Hablemos de Mecánica</h1>' +
       '<div class="bt-estado"><div class="bt-chip" id="bt-vmix"><i></i><span>vMix</span></div><div class="bt-chip" id="bt-sala"><i></i><span>Internet</span></div>' +
       '<button type="button" class="bt-chip" id="bt-panel"><span>Editar zócalos ✎</span></button>' +
+      '<button type="button" class="bt-chip" id="bt-cel"><span>📱 Usar en el celular</span></button>' +
       '<a class="bt-chip" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank" rel="noopener"><span>Trivia ↗</span></a>' +
       '<button type="button" class="bt-chip" id="bt-salir"><span>Salir</span></button></div></div>' +
       '<section class="bt-sec"><h2>Equipo</h2><div class="bt-grilla" id="bt-p"></div></section>' +
@@ -1124,6 +1144,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     ["dir", "input", "previa", "volvemos", "tanda", "programa"].forEach(function (k) { $("bt-" + k).value = VM[k] || ""; });
     $("bt-panel").addEventListener("click", function () { editor(!document.body.classList.contains("editando")); });
     $("bt-salir").addEventListener("click", salir);
+    $("bt-cel").addEventListener("click", celular);
     var bo = $("botonera");
     bo.addEventListener("click", function (ev) {
       var b = ev.target.closest("button"); if (!b) return;
@@ -1135,6 +1156,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       else if (b.dataset.t === "sacar") cambiar(function () { S.capa = null; });
       else if (b.dataset.t === "todo") cambiar(function () { S.capa = null; S.rot = false; });
       else if (b.id === "bt-copiar") { $("bt-link").select(); try { navigator.clipboard.writeText($("bt-link").value); } catch (e) { document.execCommand("copy"); } b.firstChild.textContent = "Copiado"; setTimeout(function () { b.firstChild.textContent = "Copiar"; }, 1500); }
+      else if (b.dataset.v && vmOk === false && sala && sala.codigo()) salaVmix("@" + b.dataset.v); /* celular: lo hace la compu de vMix, con sus propios inputs */
       else if (b.dataset.v === "ovin") vmix("OverlayInput1In", { Input: VM.input });
       else if (b.dataset.v === "recargar") vmixEnviar(true);
       else if (b.dataset.v) { var inp = VM[b.dataset.v]; if (!inp) { $("bt-conf").open = true; $("bt-" + b.dataset.v).focus(); return; } vmix("CutDirect", { Input: inp }); }
@@ -1194,6 +1216,18 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   }
   function salaYt() { if (sala && esMando()) sala.enviar("yt", S.yt, 50); }
   function salaRecibir(k, d) {
+    if (k === "vmix") { /* un botón de vMix tocado en el celular: lo ejecuta la consola que tiene vMix al lado */
+      if (modo === "botonera" && vmOk && d && d.f && !vmixVisto[d.id] && Math.abs(Date.now() - (d.t || 0)) < 20000) {
+        vmixVisto[d.id] = 1;
+        var v = d.f.charAt(0) === "@" ? d.f.slice(1) : "";
+        if (!v) vmix(d.f, d.p);
+        else if (v === "ovin") vmix("OverlayInput1In", { Input: VM.input });
+        else if (v === "recargar") vmixEnviar(true);
+        else if (VM[v]) vmix("CutDirect", { Input: VM[v] });
+      }
+      return;
+    }
+    var reenviar = false;
     recibiendo = true;
     try {
       if (k === "estado") Object.assign(S, d);
@@ -1203,8 +1237,11 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
       else return;
       guardar();
       if (modo === "control") { var a = document.activeElement; if (!(a && $("panel").contains(a) && /INPUT|TEXTAREA|SELECT/.test(a.tagName))) armarTextos(); }
+      if (modo === "botonera" && document.body.classList.contains("editando")) { var a2 = document.activeElement; if (!(a2 && $("panel").contains(a2) && /INPUT|TEXTAREA|SELECT/.test(a2.tagName))) armarTextos(); }
       render();
+      reenviar = modo === "botonera" && vmOk === true;
     } finally { recibiendo = false; }
+    if (reenviar) vmixEnviar(); /* lo que tocan desde el celular, la compu de vMix también lo pasa directo a vMix */
   }
   function salaPintar(t, ok) {
     var ch = $("bt-sala"); if (ch) { ch.className = "bt-chip " + (ok ? "ok" : c0(t)); ch.lastChild.textContent = "Internet: " + (ok ? "sala conectada" : "sin sala"); }
@@ -1325,6 +1362,32 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     if (abrir) { armarTextos(); $("panel").scrollTop = 0; }
   }
   $("b-cerrar-editor").addEventListener("click", function () { editor(false); });
+
+  /* ---------- Usar la consola desde el celular: mismo código de sala ---------- */
+  var PUBLICA = "https://nexostudios-admin.github.io/Branding-y-MKt/hablemos-de-mecanica/Hablemos_de_Mecanica_grafica.html";
+  function linkCelular() {
+    var c = sala ? sala.codigo() : "", base = /^https?:$/.test(location.protocol) ? location.href.split(/[?#]/)[0] : PUBLICA;
+    return base + "?sala=" + encodeURIComponent(c) + "#botonera";
+  }
+  function celular() {
+    var d = $("cel-dlg");
+    if (!d) {
+      d = document.createElement("dialog"); d.id = "cel-dlg";
+      d.innerHTML = '<form method="dialog"><h2>📱 Usar la consola en el celular</h2>' +
+        '<div class="cel-qr" id="cel-qr"></div>' +
+        '<ol><li><b>Esta compu queda con la consola abierta</b> (es la que le habla a vMix). No la cierres.</li>' +
+        '<li>Escaneá el QR con el celular (o mandate el link) y entrá con <b>Mago</b> / <b>Mago23</b>.</li>' +
+        '<li>Listo: lo que toques en el celular sale al aire, incluidos los cortes a previa, tanda y “ya volvemos”.</li></ol>' +
+        '<p class="nota">Hace falta internet en las dos puntas. Si el celu dice “Internet: sala conectada”, está andando.</p>' +
+        '<div class="copiar"><input id="cel-link" type="text" readonly><button type="button" id="cel-copiar">Copiar link</button></div>' +
+        '<button class="cerrar" value="ok">Cerrar</button></form>';
+      document.body.appendChild(d);
+      $("cel-copiar").addEventListener("click", function () { $("cel-link").select(); try { navigator.clipboard.writeText($("cel-link").value); } catch (e) { document.execCommand("copy"); } this.textContent = "Copiado"; });
+    }
+    var l = linkCelular(); $("cel-link").value = l; $("cel-copiar").textContent = "Copiar link";
+    var q = qrcode(0, "M"); q.addData(l); q.make(); $("cel-qr").innerHTML = q.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
+    if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+  }
 
   /* ---------- Ingreso del mago (usuario y contraseña) ----------
      Es una traba de la página, no una seguridad real: la web es pública y el archivo se puede leer. */
