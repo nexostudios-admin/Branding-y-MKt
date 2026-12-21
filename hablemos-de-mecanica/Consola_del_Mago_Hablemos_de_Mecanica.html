@@ -3650,6 +3650,10 @@ var Sala = (function () {
   }
   function salaIniciar() {
     if (modo === "png" || sala) return;
+    if (location.protocol === "file:" && modo === "botonera") { /* consola en la compu de vMix: le habla a vMix directo, no usa internet */
+      var ch = $("bt-sala"); if (ch) { ch.className = "bt-chip ok"; ch.lastChild.textContent = "Directo a vMix (sin internet)"; }
+      return;
+    }
     sala = Sala.crear("hablemos-de-mecanica-grafica", salaRecibir, salaPintar);
     var c = Sala.limpiar(Sala.param("sala")), guardada = "";
     try { guardada = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
