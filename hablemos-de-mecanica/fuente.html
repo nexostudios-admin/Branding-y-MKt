@@ -1052,8 +1052,9 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   /* ---------- vMix directo: la botonera (o el panel) le pide a vMix que lleve su Web Browser input al link de la salida
      con todo el estado adentro (función BrowserNavigate de la API de vMix, puerto 8088). No depende de internet. ---------- */
   var CLAVE_VMIX = "hablemos-de-mecanica-vmix";
-  var VM = { on: true, dir: "http://127.0.0.1:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", programa: "" };
+  var VM = { on: true, dir: "http://192.168.1.34:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", programa: "" };
   try { Object.assign(VM, JSON.parse(localStorage.getItem(CLAVE_VMIX) || "{}")); } catch (e) {}
+  if (/^(https?:\/\/)?(127\.0\.0\.1|localhost)(:8088)?\/?$/i.test(String(VM.dir || "").trim())) VM.dir = "http://192.168.1.34:8088"; /* la vMix del estudio está en 192.168.1.34 */
   function vmGuardar() { try { localStorage.setItem(CLAVE_VMIX, JSON.stringify(VM)); } catch (e) {} }
   function vmBase() { return String(VM.dir || "").trim().replace(/\/+$/, "").replace(/^(?!https?:\/\/)/, "http://"); }
   var vmOk = null;
