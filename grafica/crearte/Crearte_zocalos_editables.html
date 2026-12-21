@@ -321,19 +321,20 @@ var Sala = (function () {
   const MENTA = "#b5efce", TINTA = "#050505", VERDE = "#1d5a40", MAG = "#e4135c";
   const TECLAS_T = "qwertyuio";
   const CLAVE = "crearte-zocalos-fijos-v1";
+  const EDICION = "2026-12-21"; /* cambiarla cuando cambian los invitados: descarta textos viejos guardados */
   const FABRICA = {
     z: [
       { nom: "Damián Pagano", usr: "@damianpagano", rol: "Conducción" },
       { nom: "Rober Chiussi", usr: "@robertooscarchiussi", rol: "Co-conducción" },
-      { nom: "Federico Ferrari", usr: "", rol: "Director de Coral Joven" },
-      { nom: "Gonzalo Salaya", usr: "", rol: "Guionista" },
+      { nom: "Diego Di Marco", usr: "", rol: "Ilustrador" },
+      { nom: "Jorge Ortiz", usr: "", rol: "Escritor" },
       { nom: "Música en vivo", usr: "", rol: "Live set" },
       { nom: "CREARTE", usr: "@crearte_san_martin", rol: "" }
     ],
     t: [
       { vol: "En vivo", tit: "Esto es *Crearte*" },
-      { vol: "Entrevista", tit: "Dirigir *un coro joven*" },
-      { vol: "Entrevista", tit: "Escribir *un guion*" },
+      { vol: "Entrevista", tit: "El oficio de *ilustrar*" },
+      { vol: "Entrevista", tit: "El oficio de *escribir*" },
       { vol: "Música en vivo", tit: "Desde el *live set* de Nexo" },
       { vol: "Agenda cultural", tit: "Lo que pasa esta semana en *San Martín*" },
       { vol: "Sumate", tit: "Mostrá tu talento en *crearte.ar*" },
@@ -341,14 +342,14 @@ var Sala = (function () {
     ]
   };
   const copia = o => JSON.parse(JSON.stringify(o));
-  let S = { z: copia(FABRICA.z), t: copia(FABRICA.t), az: -1, at: -1, mosca: true, vivo: true, fondo: "transparente", previa: "estudio" };
-  try { const g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && Array.isArray(g.z) && Array.isArray(g.t)) S = Object.assign(S, g); } catch (e) {}
+  let S = { ed: EDICION, z: copia(FABRICA.z), t: copia(FABRICA.t), az: -1, at: -1, mosca: true, vivo: true, fondo: "transparente", previa: "estudio" };
+  try { const g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && Array.isArray(g.z) && Array.isArray(g.t) && g.ed === EDICION) S = Object.assign(S, g); } catch (e) {}
   let sala = null, recibiendo = false;
   const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} salaEnviar(); };
   function salaEnviar() {
     if (!sala || recibiendo || modo !== "editor") return;
     sala.enviar("estado", { az: S.az, at: S.at, mosca: S.mosca, vivo: S.vivo, fondo: S.fondo }, 80);
-    sala.enviar("textos", { z: S.z, t: S.t }, 600, true);
+    sala.enviar("textos", { ed: EDICION, z: S.z, t: S.t }, 600, true);
   }
   const $ = id => document.getElementById(id);
   const esc = t => String(t == null ? "" : t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -574,7 +575,7 @@ var Sala = (function () {
     recibiendo = true;
     try {
       if (k === "estado" && d) Object.assign(S, d);
-      else if (k === "textos" && d && Array.isArray(d.z) && Array.isArray(d.t)) { S.z = d.z; S.t = d.t; if (modo === "editor") { const a = document.activeElement; if (!(a && a.tagName === "INPUT")) listas(); } }
+      else if (k === "textos" && d && Array.isArray(d.z) && Array.isArray(d.t) && d.ed === EDICION) { S.z = d.z; S.t = d.t; if (modo === "editor") { const a = document.activeElement; if (!(a && a.tagName === "INPUT")) listas(); } }
       else return;
       try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {}
       pintar();
