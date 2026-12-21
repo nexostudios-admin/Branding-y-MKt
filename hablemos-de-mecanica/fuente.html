@@ -1060,7 +1060,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   function vmPintar(ok, txt) {
     vmOk = ok; var ch = $("bt-vmix"); if (!ch) return;
     ch.className = "bt-chip " + (ok ? "ok" : ok === false ? "mal" : "");
-    var porSala = ok === false && sala && sala.codigo();
+    var porSala = ok === false && salaOk;
     if (porSala) ch.className = "bt-chip";
     ch.lastChild.textContent = txt || (ok ? "vMix conectado" : porSala ? "vMix: a través de la compu" : ok === false ? "vMix no responde" : "vMix");
   }
@@ -1243,8 +1243,12 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
     } finally { recibiendo = false; }
     if (reenviar) vmixEnviar(); /* lo que tocan desde el celular, la compu de vMix también lo pasa directo a vMix */
   }
+  var salaOk = false;
   function salaPintar(t, ok) {
-    var ch = $("bt-sala"); if (ch) { ch.className = "bt-chip " + (ok ? "ok" : c0(t)); ch.lastChild.textContent = "Internet: " + (ok ? "sala conectada" : "sin sala"); }
+    var antes = salaOk; salaOk = !!ok;
+    var corto = ok ? "sala conectada" : /demasiados/.test(t) ? "sala saturada, esperá" : /reintentando|Sin conexión/.test(t) ? "no conecta" : /Conectando/.test(t) ? "conectando…" : /No se pudo/.test(t) ? "no se pudo mandar" : "sin sala";
+    var ch = $("bt-sala"); if (ch) { ch.className = "bt-chip " + (ok ? "ok" : c0(t)); ch.lastChild.textContent = "Internet: " + corto; ch.title = t || ""; }
+    if (antes !== salaOk && vmOk === false) vmPintar(false);
     if (modo !== "control") return;
     $("sala-estado").textContent = t; $("sala-punto").classList.toggle("ok", !!ok);
   }
