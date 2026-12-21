@@ -66,6 +66,11 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
 .logos button { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px; min-height: 0; }
 .logos img { width: 100%; height: 80px; object-fit: contain; background: conic-gradient(#d9dedb 25%, #f4f6f5 0 50%, #d9dedb 0 75%, #f4f6f5 0) 0 0 / 14px 14px; border-radius: 6px; }
 .logos span { font-size: 13px; line-height: 1.15; }
+.estado-sala { display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 0 0 4px; }
+.punto { width: 11px; height: 11px; border-radius: 50%; background: #d9534f; flex: none; }
+.punto.ok { background: #2fbf71; box-shadow: 0 0 8px #2fbf71; }
+.copiar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; }
+.copiar input { font-size: 14px !important; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 
@@ -76,7 +81,7 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
     <div class="top">
       <img class="n" src="{{IMG:logo-negro.png}}" alt="Crearte"><img class="b" src="{{IMG:logo-blanco.png}}" alt="Crearte">
       <h1>Zócalos editables</h1>
-      <p>Escribí los textos a la derecha: lo que ves acá es el PNG que se baja. Para usarlo en vivo en vMix, el mismo archivo terminado en <b>#salida</b>.</p>
+      <p>Escribí los textos a la derecha: lo que ves acá es el PNG que se baja. Para vMix, copiá el link de la salida en <b>Sala para vMix</b>.</p>
     </div>
     <div class="pantalla p-estudio" id="pantalla"><canvas id="vista" width="1920" height="1080" aria-label="Vista previa 16:9 de la gráfica"></canvas></div>
     <div class="fila">
@@ -122,6 +127,16 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
     <p class="nota">Los originales que pasó Crearte, en su tamaño completo.</p>
     <div class="logos" id="logos"></div>
 
+    <h2>Sala para vMix</h2>
+    <p class="estado-sala"><span class="punto" id="sala-punto"></span><span id="sala-estado">Sin sala</span></p>
+    <label for="sala-link">Link de la salida (vMix: Add Input → Web Browser, 1920×1080)</label>
+    <div class="copiar"><input type="text" id="sala-link" readonly><button type="button" data-copiar="sala-link">Copiar</button></div>
+    <div class="dos">
+      <div><label for="sala-cod">Código de sala</label><input type="text" id="sala-cod" autocomplete="off" spellcheck="false"></div>
+      <div><label>&nbsp;</label><div class="acc" style="margin-top:0"><button type="button" id="b-sala">Usar</button><button type="button" id="b-sala-nueva">Sala nueva</button></div></div>
+    </div>
+    <p class="nota">Lo que ponés al aire acá aparece en vMix al instante, aunque vMix esté en otra compu. Para manejar desde el celular, abrí este panel con el mismo código. No compartas el código fuera del equipo.</p>
+
     <h2>Teclas</h2>
     <div class="teclas">
       <kbd>1–9</kbd><span>Zócalo (otra vez lo saca)</span>
@@ -131,11 +146,14 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
       <kbd>B</kbd><span>Fondo de #salida</span>
       <kbd>F</kbd><span>Pantalla completa</span>
     </div>
-    <p class="nota">Las teclas andan en el editor y en #salida. Las dos ventanas se sincronizan solas en la misma compu.</p>
-    <div class="acc"><button type="button" id="reset">Volver a los textos de fábrica</button></div>
+    <p class="nota">Las teclas andan en el editor y en la salida.</p>
+    <div class="acc"><button type="button" id="reset">Volver a los textos de fábrica</button><button type="button" id="b-salir" hidden>Cerrar sesión</button></div>
   </aside>
 </div>
 
+<script>
+{{JS:sala.js}}
+</script>
 <script>
 {
   const IMG = { a: "{{IMG:a.png}}", logo: "{{IMG:logo-blanco.png}}" };
@@ -175,7 +193,13 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
   const copia = o => JSON.parse(JSON.stringify(o));
   let S = { z: copia(FABRICA.z), t: copia(FABRICA.t), az: -1, at: -1, mosca: true, vivo: true, fondo: "transparente", previa: "estudio" };
   try { const g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && Array.isArray(g.z) && Array.isArray(g.t)) S = Object.assign(S, g); } catch (e) {}
-  const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} };
+  let sala = null, recibiendo = false;
+  const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} salaEnviar(); };
+  function salaEnviar() {
+    if (!sala || recibiendo || modo !== "editor") return;
+    sala.enviar("estado", { az: S.az, at: S.at, mosca: S.mosca, vivo: S.vivo, fondo: S.fondo }, 80);
+    sala.enviar("textos", { z: S.z, t: S.t }, 600, true);
+  }
   const $ = id => document.getElementById(id);
   const esc = t => String(t == null ? "" : t).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const cargar = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; });
@@ -272,7 +296,7 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
 
   /* ---------- Modo ---------- */
   let modo = "editor";
-  function leerModo() { modo = location.hash === "#salida" ? "salida" : "editor"; pintar(); }
+  function leerModo() { modo = (window.SOLO_AIRE || location.hash === "#salida") ? "salida" : "editor"; pintar(); }
   window.addEventListener("hashchange", leerModo);
 
   function pintar() {
@@ -360,6 +384,10 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
     else if (b.id === "b-limpiar") { S.az = S.at = -1; guardar(); pintar(); }
     else if (b.id === "d-aire") bajar("crearte-al-aire.png", await pngCapas(alAire()));
     else if (b.id === "d-zip") zip();
+    else if (d.copiar) { const i = $(d.copiar); i.select(); try { await navigator.clipboard.writeText(i.value); aviso("Link copiado."); } catch (e) { aviso("Seleccioné el link: copialo con Ctrl+C."); } }
+    else if (b.id === "b-sala") salaUsar(Sala.limpiar($("sala-cod").value));
+    else if (b.id === "b-sala-nueva") salaUsar(Sala.nuevoCodigo());
+    else if (b.id === "b-salir") { try { localStorage.removeItem("crearte-zocalos-llave"); } catch (e) {} location.reload(); }
     else if (b.id === "reset") {
       if (b.dataset.seguro !== "1") { b.dataset.seguro = "1"; b.textContent = "Tocá de nuevo para confirmar"; setTimeout(() => { b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica"; }, 3000); return; }
       b.dataset.seguro = ""; b.textContent = "Volver a los textos de fábrica";
@@ -390,8 +418,41 @@ input[type=text] { width: 100%; font: 16px "Saira Semi Condensed", system-ui, sa
     try { S = Object.assign(S, JSON.parse(ev.newValue)); const a = document.activeElement; if (!(a && a.tagName === "INPUT")) listas(); pintar(); } catch (e) {}
   });
 
+  /* ---------- Sala: editor y salida de vMix sincronizados por internet (sala.js, igual que la consola de Nexo) ---------- */
+  const CLAVE_SALA = "crearte-zocalos-sala";
+  function salaRecibir(k, d) {
+    recibiendo = true;
+    try {
+      if (k === "estado" && d) Object.assign(S, d);
+      else if (k === "textos" && d && Array.isArray(d.z) && Array.isArray(d.t)) { S.z = d.z; S.t = d.t; if (modo === "editor") { const a = document.activeElement; if (!(a && a.tagName === "INPUT")) listas(); } }
+      else return;
+      try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {}
+      pintar();
+    } finally { recibiendo = false; }
+  }
+  function salaPintar(t, ok) { if (modo !== "editor") return; $("sala-estado").textContent = t; $("sala-punto").classList.toggle("ok", !!ok); }
+  function salaLinks() {
+    const c = sala ? sala.codigo() : "", base = window.BASE_AIRE || location.href.split(/[?#]/)[0];
+    $("sala-link").value = base + (c ? "?sala=" + c : "") + (window.BASE_AIRE ? "" : "#salida"); $("sala-cod").value = c;
+  }
+  function salaUsar(c) {
+    try { localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c); salaLinks(); sala.olvidar("estado"); sala.olvidar("textos"); if (c) salaEnviar();
+  }
+  function salaIniciar() {
+    sala = Sala.crear("crearte-zocalos", salaRecibir, salaPintar);
+    let c = Sala.limpiar(Sala.param("sala")), g = "";
+    try { g = localStorage.getItem(CLAVE_SALA) || ""; } catch (e) {}
+    if (!c) c = g;
+    if (!c && modo === "editor") c = Sala.nuevoCodigo();
+    try { if (c) localStorage.setItem(CLAVE_SALA, c); } catch (e) {}
+    sala.conectar(c);
+    if (modo === "editor") { salaLinks(); if (c) salaEnviar(); }
+  }
+  if (window.CON_LOGIN) $("b-salir").hidden = false;
+
   $("logos").innerHTML = ORIG.map((o, i) => `<button type="button" data-orig="${i}"><img src="${o[2]}" alt=""><span>${esc(o[0])}</span></button>`).join("");
-  listas(); leerModo();
+  listas(); leerModo(); salaIniciar();
   Promise.all([cargar(IMG.a), cargar(IMG.logo), document.fonts.load(`400 62px ${F}`), document.fonts.load(`700 62px ${F}`)]).then(r => { A = r[0]; LOGO = r[1]; pintar(); });
   window.__listo = () => !!(A && LOGO);
 }
