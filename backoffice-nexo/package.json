@@ -1,0 +1,12 @@
+{
+  "name": "nexo-oficina",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/armar.mjs",
+    "local": "npm run build && node scripts/local.mjs",
+    "test": "npm run build && node scripts/probar-api.mjs"
+  },
+  "dependencies": { "postgres": "3.4.7" }
+}

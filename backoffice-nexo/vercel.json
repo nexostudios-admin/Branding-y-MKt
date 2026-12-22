@@ -1,0 +1,27 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "regions": ["gru1"],
+  "redirects": [
+    { "source": "/", "destination": "/oficina", "permanent": false },
+    { "source": "/backoffice", "destination": "/oficina", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/oficina/api/:accion", "destination": "/api/oficina?accion=:accion" },
+    { "source": "/oficina", "destination": "/oficina/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "same-origin" },
+        { "key": "Strict-Transport-Security", "value": "max-age=31536000" }
+      ]
+    }
+  ]
+}

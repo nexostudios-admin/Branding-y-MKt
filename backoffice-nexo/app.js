@@ -1,6 +1,7 @@
 (function(){
 "use strict";
 const IMG=/*LOGOS*/{};
+const WEB=window.NEXO_WEB||null; // presente solo en la web propia (web.js)
 
 // ---------- perfiles ----------
 // direccion: ve y edita todo (colección "team", solo legible por Editores del artifact)
@@ -234,6 +235,7 @@ function bindLogin(root){
     const err=root.querySelector(".err"),go=$("goBtn"),u=norm($("u1").value),p=$("p1").value;err.textContent="";
     if(!u||!p){err.textContent="Completá usuario y contraseña.";return}
     go.disabled=true;
+    if(WEB){try{login(await WEB.login($("u1").value,p));WEB.start()}catch(x){err.textContent=x.message||"No se pudo conectar. Probá de nuevo.";go.disabled=false}return}
     try{
       const m=users().find(x=>norm(x.name)===u||(x.alias||[]).some(a=>norm(a)===u));
       if(!m||!m.passHash||await hashPass(p,m.salt||"")!==m.passHash){err.textContent=!m&&S.canEdit===false?"No encontramos ese usuario. Si sos de dirección, pedí que te compartan el link como Editor.":"Usuario o contraseña incorrectos.";go.disabled=false;return}
@@ -241,8 +243,8 @@ function bindLogin(root){
     }catch(x){err.textContent="No se pudo ingresar. Probá de nuevo.";go.disabled=false}
   };
 }
-function login(m){S.me=m;saveSession(m._c+"/"+m.id);S.tab=boss()?"home":"programs";if(boss())subscribeAdmin();render();window.scrollTo(0,0)}
-function logout(){clearSession();$("dlg").close();S.me=null;$("root").innerHTML="";render()}
+function login(m){S.me=m;if(!WEB)saveSession(m._c+"/"+m.id);S.tab=boss()?"home":"programs";if(boss())subscribeAdmin();render();window.scrollTo(0,0)}
+function logout(){if(WEB){WEB.logout().then(()=>location.reload(),()=>toast("No se pudo cerrar la sesión. Probá de nuevo."));return}clearSession();$("dlg").close();S.me=null;$("root").innerHTML="";render()}
 
 // ---------- inicio ----------
 function piso(){
@@ -413,7 +415,7 @@ function openMore(){
 }
 function openUsers(){
   const L=users(),sh=openSheet(`<h2>Usuarios y contraseñas</h2><div class="list">${L.map((m,i)=>`<button class="row" data-m="${i}"><div class="main"><div class="t">${esc(m.name)}</div><div class="s">${m.profile==="direccion"?"Acceso general":"Solo programas al aire y en proyección"}</div></div></button>`).join("")}</div>
-  <p class="ro" style="margin:12px 0 0">Dirección tiene que tener el link compartido como Editor. Los demás, como Lector: así la base no les entrega presupuestos, jornadas ni gastos.</p>
+  <p class="ro" style="margin:12px 0 0">${WEB?"Al cambiar una contraseña se cierran las sesiones abiertas de esa persona.":`Dirección tiene que tener el link compartido como Editor. Los demás, como Lector: así la base no les entrega presupuestos, jornadas ni gastos.`}</p>
   <div class="actions"><button class="btn ghost" id="add">Agregar usuario</button><div class="grow"></div><button class="btn ghost" id="x">Cerrar</button></div>`);
   sh.querySelector("#x").onclick=closeSheet;sh.querySelector("#add").onclick=()=>openUser(null);
   sh.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>openUser(L[+b.dataset.m]));
@@ -427,8 +429,9 @@ function openUser(m){
   sh.querySelector("#x").onclick=openUsers;
   sh.querySelector("#ok").onclick=async e=>{const name=$("un").value.trim(),w=$("uw").value;if(!name)return toast("Falta el nombre");if(!m&&!w||w&&w.length<8)return toast("La contraseña necesita al menos 8 caracteres");
     if(users().some(u=>norm(u.name)===norm(name)&&!(m&&u.id===m.id&&u._c===m._c)))return toast("Ya hay un usuario con ese nombre");
-    e.target.disabled=true;try{const d={name,title:$("ut").value.trim()};if(w){d.salt=newSalt();d.passHash=await hashPass(w,d.salt)}if(m)await S.db.collection(m._c).doc(m.id).update(d);else await S.db.collection($("up").value).add(Object.assign({order:99},d));toast("Usuario guardado");openUsers()}catch(x){e.target.disabled=false;fail(x)}};
-  const del=sh.querySelector("#del");if(del)del.onclick=async()=>{if(!del.dataset.s){del.dataset.s=1;del.textContent="Tocá de nuevo para quitar";return}try{await S.db.collection(m._c).doc(m.id).delete();toast("Usuario quitado");openUsers()}catch(x){fail(x)}};
+    e.target.disabled=true;if(WEB){try{await WEB.saveUser({col:m?m._c:$("up").value,id:m&&m.id,name,title:$("ut").value,clave:w});toast("Usuario guardado");openUsers()}catch(x){e.target.disabled=false;toast(x.message)}return}
+    try{const d={name,title:$("ut").value.trim()};if(w){d.salt=newSalt();d.passHash=await hashPass(w,d.salt)}if(m)await S.db.collection(m._c).doc(m.id).update(d);else await S.db.collection($("up").value).add(Object.assign({order:99},d));toast("Usuario guardado");openUsers()}catch(x){e.target.disabled=false;fail(x)}};
+  const del=sh.querySelector("#del");if(del)del.onclick=async()=>{if(!del.dataset.s){del.dataset.s=1;del.textContent="Tocá de nuevo para quitar";return}try{if(WEB)await WEB.saveUser({borrar:1,col:m._c,id:m.id});else await S.db.collection(m._c).doc(m.id).delete();toast("Usuario quitado");openUsers()}catch(x){fail(x)}};
 }
 
 // ---------- formularios ----------
@@ -502,11 +505,18 @@ function changed(){
 // La base no avisa "sin permiso": lo que la cuenta no puede leer llega vacío. Por eso el nivel se pregunta con canEdit().
 function sub(c,after){S.db.collection(c).onSnapshot(s=>{const soft=s.metadata&&s.metadata.fromCache;if(soft&&!s.docs.length)return;S.data[c]=s.docs.map(d=>Object.assign({},d.data(),{id:d.id}));S.loaded[c]=1;after&&after();changed()},()=>{S.loaded[c]=1;after&&after();changed()})}
 let adminOn=false;
-function subscribeAdmin(){if(adminOn)return;adminOn=true;ADMIN_COLS.forEach(c=>sub(c));S.db.doc("config/rates").onSnapshot(s=>{S.rates=s.exists?s.data():null;changed()},()=>{})}
+function subscribeAdmin(){if(adminOn)return;adminOn=true;if(WEB)["team","guests"].forEach(c=>sub(c));ADMIN_COLS.forEach(c=>sub(c));S.db.doc("config/rates").onSnapshot(s=>{S.rates=s.exists?s.data():null;changed()},()=>{})}
 $("dlg").addEventListener("close",()=>{S.form=null;if(S.me)changed()});
 async function start(state){
   if(state&&state.tab){S.tab=state.tab;S.month=state.month||S.month;S.restore=state.form||null}
   render();
+  if(WEB){
+    S.db=WEB.db;WEB.onExpire(()=>location.reload());
+    let me=null;try{me=await WEB.session()}catch(e){toast(e.message||"No se pudo conectar")}
+    S.dbState="ready";sub("programs");
+    if(me){login(me);WEB.start()}else render();
+    return;
+  }
   let db=null;try{db=window.claude?await claude.use("db"):null}catch(e){}
   if(!db){S.dbState="none";render();return}
   S.db=db;try{const u=await claude.use("user");if(u)S.canEdit=await u.canEdit()}catch(e){}
