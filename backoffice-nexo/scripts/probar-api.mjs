@@ -10,7 +10,9 @@ await sql`drop table if exists oficina_docs, oficina_estado, oficina_intentos`;
 const clave = (c) => ({ salt: 'aa', iter: 600000, passHash: pbkdf2Sync(c, 'aa', 600000, 32, 'sha256').toString('hex') });
 process.env.SEMILLA = gzipSync(JSON.stringify({
   'team/dir': { name: 'Dora Dirección', alias: ['Dora'], ...clave('clave-dir-1') }, 'guests/lec': { name: 'Leo Lectura', ...clave('clave-lec-1') },
-  'programs/a': { name: 'A', status: 'Al aire', createdBy: 'interno' }, 'programs/b': { name: 'B', status: 'Archivado' }, 'budgets/x': { amount: 5 },
+  'programs/a': { name: 'A', status: 'Al aire', crew: [{ id: 'q' }], createdBy: 'interno' }, 'programs/b': { name: 'B', status: 'Archivado' }, 'budgets/x': { amount: 5 },
+  'events/e': { title: 'Cliente Secreto', who: 'Ana', notes: 'n', type: 'alquiler', date: '2026-12-01', start: '10:00', end: '12:00' }, 'events/r': { title: 'Charla', type: 'reunion', date: '2026-12-01', start: '15:00' },
+  'projects/p': { title: 'Proyecto Secreto', client: 'X', date: '2026-12-02', start: '09:00' }, 'programs_rates/a': { list: [{ from: '2026-12', rate: 7 }] },
 })).toString('base64');
 const { default: h } = await import('../api/oficina.mjs');
 const s = http.createServer((q, r) => { const x = new URL(q.url, 'http://x'); x.searchParams.set('accion', x.pathname.slice(1)); q.url = '/' + x.search; q.headers['x-real-ip'] = q.headers['x-ip'] || '1'; h(q, r); }).listen(0);
@@ -25,7 +27,8 @@ try {
   ok(D.d.me.profile === 'direccion' && L.d.me.profile === 'lectura', 'ingresan los dos perfiles');
   const d = await pedir('datos', null, D.ck), l = await pedir('datos', null, L.ck);
   ok(d.d.data.budgets.length === 1 && !/passHash|salt/.test(d.t), 'dirección ve todo, sin claves');
-  ok(JSON.stringify(l.d.data) === '{"programs":[{"name":"A","status":"Al aire","id":"a"}]}', 'lectura recibe solo programas visibles y sin datos internos');
+  ok(JSON.stringify(l.d.data.programs) === '[{"name":"A","status":"Al aire","id":"a"}]' && Object.keys(l.d.data).join() === 'programs,events', 'lectura recibe solo programas visibles y sin datos internos');
+  ok(l.d.data.events.length === 2 && l.d.data.events.every((x) => x.title === 'Ocupado') && !/Secreto|Ana|Charla|client|notes|who|rate/.test(l.t), 'lectura ve horarios tomados, sin saber de quién');
   ok((await pedir('datos?rev=' + d.d.rev, null, D.ck)).e === 204, 'sin cambios: 204');
   ok((await pedir('guardar', { op: 'set', col: 'programs', id: 'z', data: {} }, L.ck)).e === 403 && (await pedir('usuario', { col: 'team', name: 'Yo', clave: '12345678' }, L.ck)).e === 403, 'lectura no puede escribir ni crear usuarios');
   ok((await pedir('guardar', { op: 'set', col: 'team', id: 'z', data: {} }, D.ck)).e === 400, 'usuarios no se pisan por guardar');

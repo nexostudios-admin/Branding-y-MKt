@@ -7,10 +7,10 @@ import postgres from 'postgres';
 const pbkdf2 = promisify(_pbkdf2);
 const VUELTAS = 600_000, DIAS = 7, COOKIE = 'nexo_oficina';
 const VISIBLES = ['Al aire', 'En proyección'];
-const PRIVADAS = ['programs_off', 'programs_notes', 'events', 'shifts', 'budgets', 'projects', 'expenses', 'sponsors', 'ads', 'staff', 'equipment', 'config'];
+const PRIVADAS = ['programs_off', 'programs_notes', 'programs_rates', 'invoices', 'moves', 'events', 'shifts', 'budgets', 'projects', 'expenses', 'sponsors', 'ads', 'staff', 'equipment', 'config'];
 const EDITABLES = ['programs', ...PRIVADAS];
 // Lo único de cada programa que ve el perfil de lectura
-const PUBLICO = ['name', 'order', 'status', 'format', 'bg', 'accent', 'logoKey', 'logo', 'day', 'start', 'end', 'from', 'launch', 'model', 'platform', 'duration', 'crew'];
+const PUBLICO = ['name', 'order', 'status', 'accent', 'day', 'start', 'end', 'from', 'skip', 'launch'];
 
 class Falla extends Error { constructor(estado, mensaje) { super(mensaje); this.estado = estado; } }
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -113,6 +113,10 @@ async function datos(me, rev) {
   } else {
     data.programs = (await sql`select id, data from oficina_docs where col = 'programs' and data->>'status' in ${sql(VISIBLES)}`)
       .map((f) => ({ ...Object.fromEntries(PUBLICO.filter((k) => k in f.data).map((k) => [k, f.data[k]])), id: f.id }));
+    // Del resto de la agenda solo sale qué horario está tomado: sin título, cliente ni responsable
+    data.events = (await sql`select col, data from oficina_docs where col in ('events', 'projects') and data->>'date' <> '' and data->>'start' <> ''`)
+      .filter((f) => f.data.type !== 'reunion')
+      .map(({ col, data: d }, i) => ({ id: 'o' + i, title: 'Ocupado', type: 'ocupado', date: d.date, start: d.start, end: d.end || '', ...(col === 'events' && { repeat: d.repeat, until: d.until }) }));
   }
   return { rev: String(actual), data };
 }

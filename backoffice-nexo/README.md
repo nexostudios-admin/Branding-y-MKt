@@ -15,7 +15,7 @@ Panel administrativo de NEXO Studios. La misma página sale en dos versiones:
 | Perfil | Ve | Colección |
 |---|---|---|
 | Dirección y producción general | Todo | `team` |
-| Lectura | Programas al aire y en proyección | `guests` |
+| Lectura | Grilla del mes y horarios libres (lo demás figura como "Ocupado") | `guests` |
 
 En la web, el servidor decide qué entrega a cada perfil. En el artifact lo deciden las reglas de la base según cómo se compartió el link (dirección como Editor, lectura como Lector).
 
@@ -36,3 +36,12 @@ DATABASE_URL=... SEMILLA=... npm run local       # http://localhost:3777/oficina
 ```
 
 Este repositorio es público: no subir contraseñas, la `SEMILLA`, tarifas ni datos de la base.
+
+## Números, altas y bajas y reportes
+- **Pagos y tarifas**: lo que cobra cada persona (`staff`) y lo que paga cada programa por hora (`programs_rates`, con el mes desde el que rige cada valor).
+- **Facturación** (`invoices`): "Preparar" crea una por programa con las horas de aire del mes por su valor. Es seguimiento interno, no emite comprobantes fiscales.
+- **Altas y bajas** (`moves`): cada movimiento guarda una copia de los datos para volver a emitir su constancia. Un programa dado de baja conserva en `to` su último día, así los meses anteriores no cambian.
+- **Reportes**: diario, semanal o mensual; contable, administrativo o de control general. Se dibujan en el navegador (`drawDoc`) y salen en PDF o imagen, sin servicios externos.
+
+## Publicación actual
+La web está en `oficina.nexostudios.com.ar` (proyecto `nexo-oficina` de Vercel, CNAME en Cloudflare sin proxy). Se sube con `vercel deploy --prod` desde esta carpeta: no se publica sola al hacer push.

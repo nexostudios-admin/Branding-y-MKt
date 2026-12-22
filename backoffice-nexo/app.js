@@ -5,9 +5,9 @@ const WEB=window.NEXO_WEB||null; // presente solo en la web propia (web.js)
 
 // ---------- perfiles ----------
 // direccion: ve y edita todo (colección "team", solo legible por Editores del artifact)
-// lectura:   solo programas al aire y en proyección (colección "guests")
+// lectura:   solo la grilla del mes y los horarios libres (colección "guests")
 // Los permisos reales están en las reglas de la base: ver README.
-const MOD={home:"Inicio",events:"Agenda",programs:"Programas",shifts:"Jornadas y horas",budgets:"Presupuestos",projects:"Clientes",expenses:"Gastos",sponsors:"Sponsors",ads:"Pautas",staff:"Personal",equipment:"Equipamiento"};
+const MOD={home:"Inicio",events:"Agenda",programs:"Programas",shifts:"Jornadas y horas",reports:"Reportes",invoices:"Facturación",fees:"Pagos y tarifas",budgets:"Presupuestos",projects:"Clientes",expenses:"Gastos",sponsors:"Sponsors",ads:"Pautas",staff:"Personal",equipment:"Equipamiento"};
 const BOTTOM=["home","events","programs","shifts"];
 const SHORT={shifts:"Jornadas"};
 const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',programs:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/>',shifts:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',more:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'};
@@ -25,6 +25,7 @@ const BUDGET_ST=["Sin presupuesto","Borrador","Para aprobar","Aprobado","Enviado
 const VERT=["Nexo Studios","Nexo Produce","Nexo Social Media"];
 const AREAS=["Dirección General","Producción General","Finanzas","Marketing y comunicación","Operaciones","Sonido","Social Media","Técnica"];
 const RATE=["Por hora","Por jornada","Sin cargo"];
+const OPEN=[480,1440]; // el estudio abre todos los días de 8 a 00
 
 const SCHEMAS={
   programs:{one:"programa",fields:[
@@ -94,6 +95,14 @@ const SCHEMAS={
     {k:"amount",l:"Monto",t:"number",req:1},{k:"currency",l:"Moneda",t:"select",o:["ARS","USD"]},
     {k:"status",l:"Estado",t:"select",o:["Pendiente","Pagado"]},{k:"paidBy",l:"Pagó / paga",t:"text"},
     {k:"notes",l:"Notas",t:"textarea",full:1}]},
+  invoices:{one:"factura",fields:[
+    {k:"concept",l:"Concepto",t:"text",req:1,full:1},
+    {k:"program",l:"Programa",t:"program"},{k:"client",l:"Cliente (si no es un programa)",t:"text"},
+    {k:"date",l:"Fecha",t:"date",req:1},{k:"number",l:"N.º de factura",t:"text"},
+    {k:"amount",l:"Monto",t:"number",req:1},{k:"currency",l:"Moneda",t:"select",o:["ARS","USD"]},
+    {k:"status",l:"Estado",t:"select",o:["A facturar","Facturada","Cobrada"]},{k:"due",l:"Vence",t:"date"},
+    {k:"paidAt",l:"Fecha de cobro",t:"date"},{k:"method",l:"Cómo pagó",t:"text"},
+    {k:"notes",l:"Notas",t:"textarea",full:1}]},
   sponsors:{one:"sponsor",fields:[
     {k:"brand",l:"Marca",t:"text",req:1,full:1},
     {k:"sector",l:"Rubro",t:"text"},{k:"program",l:"Programa",t:"program"},
@@ -129,12 +138,12 @@ const SCHEMAS={
     {k:"valueUSD",l:"Valor (USD)",t:"number"},{k:"owner",l:"De quién es",t:"text"},
     {k:"notes",l:"Notas",t:"textarea",full:1}]}
 };
-const DEFAULTS={events:()=>({type:"alquiler",repeat:"no",date:iso(new Date()),start:"18:00",end:"20:00"}),shifts:()=>({date:iso(new Date()),start:"18:00",end:"20:00",rateType:"Por hora",status:"Pendiente"}),budgets:()=>({kind:"Costo",month:S.month,repeat:"no",status:"Estimado"}),projects:()=>({vertical:"Nexo Studios",kind:"Podcast",stage:"Dirección General",mode:"tecnica",hours:2,budgetStatus:"Sin presupuesto",checklist:{}}),sponsors:()=>({status:"Primer contacto",currency:"ARS",date:iso(new Date())}),ads:()=>({currency:"ARS",status:"Planificada"}),expenses:()=>({date:iso(new Date()),currency:"ARS",status:"Pendiente"}),programs:()=>({status:"En proyección",bg:"#001A70",accent:"#F01010",crew:[]}),equipment:()=>({status:"Sin revisar",qty:1}),staff:()=>({kind:"Freelance"})};
+const DEFAULTS={invoices:()=>({date:iso(new Date()),currency:"ARS",status:"A facturar"}),events:()=>({type:"alquiler",repeat:"no",date:iso(new Date()),start:"18:00",end:"20:00"}),shifts:()=>({date:iso(new Date()),start:"18:00",end:"20:00",rateType:"Por hora",status:"Pendiente"}),budgets:()=>({kind:"Costo",month:S.month,repeat:"no",status:"Estimado"}),projects:()=>({vertical:"Nexo Studios",kind:"Podcast",stage:"Dirección General",mode:"tecnica",hours:2,budgetStatus:"Sin presupuesto",checklist:{}}),sponsors:()=>({status:"Primer contacto",currency:"ARS",date:iso(new Date())}),ads:()=>({currency:"ARS",status:"Planificada"}),expenses:()=>({date:iso(new Date()),currency:"ARS",status:"Pendiente"}),programs:()=>({status:"En proyección",bg:"#001A70",accent:"#F01010",crew:[]}),equipment:()=>({status:"Sin revisar",qty:1}),staff:()=>({kind:"Freelance"})};
 // programs_off guarda los programas en pausa o archivados, y programs_notes las notas internas: solo dirección los lee
-const ADMIN_COLS=["programs_off","programs_notes","events","shifts","budgets","projects","sponsors","ads","expenses","equipment","staff"];
+const ADMIN_COLS=["programs_off","programs_notes","programs_rates","invoices","moves","events","shifts","budgets","projects","sponsors","ads","expenses","equipment","staff"];
 
 // ---------- estado ----------
-const S={db:null,user:null,dbState:"loading",data:{},loaded:{},canEdit:null,rates:null,me:null,tab:"home",filter:{},q:"",week:mondayOf(new Date()),month:iso(new Date()).slice(0,7),seg:"programas",form:null,restore:null};
+const S={db:null,user:null,dbState:"loading",data:{},loaded:{},canEdit:null,rates:null,me:null,tab:"home",filter:{},q:"",week:mondayOf(new Date()),month:iso(new Date()).slice(0,7),seg:"programas",day:iso(new Date()),rep:{per:"mes",kind:"general",day:iso(new Date())},form:null,restore:null};
 ["programs","guests","team",...ADMIN_COLS].forEach(c=>S.data[c]=[]);
 const $=id=>document.getElementById(id);
 
@@ -157,7 +166,7 @@ function initials(n){return String(n||"?").split(/\s+/).slice(0,2).map(w=>w[0]).
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function sum(a,f){return a.reduce((t,x)=>t+Number(f(x)||0),0)}
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),2600)}
-function stClass(s){return({"Pagado":"st-ok","Pagada":"st-ok","Operativo":"st-ok","Activa":"st-ok","Al aire":"st-ok","Aprobado":"st-ok","Seña cobrada":"st-ok","Cerrado":"st-ok","En proyección":"st-info","Pendiente":"st-warn","En reparación":"st-warn","Pausada":"st-warn","Prestado":"st-warn","Para aprobar":"st-warn","En pausa":"st-warn","Propuesta enviada":"st-warn","Falta":"st-bad","Perdido":"st-bad"})[s]||"st-mute"}
+function stClass(s){return({"Cobrada":"st-ok","Facturada":"st-warn","Pagado":"st-ok","Pagada":"st-ok","Operativo":"st-ok","Activa":"st-ok","Al aire":"st-ok","Aprobado":"st-ok","Seña cobrada":"st-ok","Cerrado":"st-ok","En proyección":"st-info","Pendiente":"st-warn","En reparación":"st-warn","Pausada":"st-warn","Prestado":"st-warn","Para aprobar":"st-warn","En pausa":"st-warn","Propuesta enviada":"st-warn","Falta":"st-bad","Perdido":"st-bad"})[s]||"st-mute"}
 const boss=()=>!!S.me&&S.me.profile==="direccion";
 function rates(){return Object.assign({hourTech:0,hourFull:0,minHours:2,deposit:50,validity:15},S.rates||{})}
 function budget(p){const r=rates(),q=Number(p.hours||0),h=q?Math.max(r.minHours,q):0,rate=p.mode==="completa"?r.hourFull:r.hourTech,base=h*rate,ex=Number(p.extras||0),total=base+ex;return{h,rate,base,ex,total,dep:Math.round(total*r.deposit/100),r}}
@@ -176,9 +185,11 @@ function logoSrc(p){if(/^data:image\/(webp|png|jpeg);base64,[A-Za-z0-9+/=]+$/.te
 function mark(p){const s=logoSrc(p);return`<div class="mark">${s?`<img src="${s}" alt="${esc(p.name)}">`:`<div class="word">${esc(p.name)}</div>`}</div>`}
 function when(p){const d=p.day!==""&&p.day!=null?DAYS[p.day]:"";if(!d)return p.launch?"Desde "+p.launch:"Día a confirmar";return d+(p.start?" "+span(p):", horario a confirmar")}
 
+// Sale ese día: está al aire, o ya se dio de baja pero todavía salía en esa fecha (to = última fecha)
+function airs(p,key,wd){return(p.status==="Al aire"||!!p.to)&&p.day!==""&&p.day!=null&&Number(p.day)===wd&&(!p.from||key>=p.from)&&(!p.to||key<=p.to)}
 function eventsOn(day){
   const key=iso(day),wd=day.getDay();
-  const prog=S.data.programs.filter(p=>p.status==="Al aire"&&p.day!==""&&p.day!=null&&Number(p.day)===wd&&(!p.from||key>=p.from)).map(p=>({_c:"air",id:p.id,title:p.name,type:"programa",start:p.start||"",end:p.end||"",off:(p.skip||[]).includes(key),key}));
+  const prog=[...S.data.programs,...S.data.programs_off].filter(p=>airs(p,key,wd)).map(p=>({_c:"air",id:p.id,title:p.name,type:"programa",start:p.start||"",end:p.end||"",off:(p.skip||[]).includes(key),key}));
   const ev=S.data.events.filter(e=>{if(!e.date)return false;if(e.repeat==="semanal"){if(e.date>key||(e.until&&key>e.until))return false;return parse(e.date).getDay()===wd}return e.date===key}).map(e=>Object.assign({},e,{_c:"events"}));
   const pr=S.data.projects.filter(p=>p.date===key&&p.start).map(p=>({_c:"projects",id:p.id,title:(p.title||"Proyecto")+(p.client?" · "+p.client:""),type:"grabacion",start:p.start,end:p.end||"",who:p.owner}));
   const all=prog.concat(ev,pr).sort((a,b)=>(a.start?mins(a.start):9999)-(b.start?mins(b.start):9999));
@@ -204,7 +215,7 @@ const users=()=>[...S.data.team.map(u=>Object.assign({},u,{profile:"direccion",_
 function render(){
   const root=$("root");
   if(!S.me){if(root.querySelector("#passForm")&&S.dbState==="ready")return;root.innerHTML=viewLogin();bindLogin(root);return}
-  if(!boss())S.tab="programs";
+  if(!boss())S.tab="grid";
   const tabs=boss()?Object.keys(MOD):[];
   root.innerHTML=`<header class="top"><div class="bar"><img class="logo" src="${IMG.nexo}" alt="NEXO Studios"><div class="grow"></div>
     <button class="me" id="meBtn" aria-label="Mi cuenta"><span class="avatar">${esc(initials(S.me.name))}</span><span>${esc(S.me.name.split(" ")[0])}</span></button></div>
@@ -216,7 +227,7 @@ function render(){
 function viewTab(){
   if(boss()&&S.canEdit===false)return `<div class="notice warn">Tu usuario es de dirección, pero la cuenta de Claude con la que abriste el link no tiene permiso de edición. Pedile a quien publicó el back office que te comparta el link como <b>Editor</b>.</div>`;
   if(boss()&&!ADMIN_COLS.every(c=>S.loaded[c]))return `<p class="ro">Cargando…</p>`;
-  switch(S.tab){case"home":return viewHome();case"events":return viewCalendar();case"programs":return viewPrograms();case"shifts":return viewShifts();case"budgets":return viewBudgets();default:return viewList(S.tab)}
+  switch(S.tab){case"home":return viewHome();case"events":return viewCalendar();case"programs":return viewPrograms();case"shifts":return viewShifts();case"fees":return viewFees();case"reports":return viewReports();case"grid":return viewGrid();case"budgets":return viewBudgets();default:return viewList(S.tab)}
 }
 
 // ---------- login ----------
@@ -243,7 +254,7 @@ function bindLogin(root){
     }catch(x){err.textContent="No se pudo ingresar. Probá de nuevo.";go.disabled=false}
   };
 }
-function login(m){S.me=m;if(!WEB)saveSession(m._c+"/"+m.id);S.tab=boss()?"home":"programs";if(boss())subscribeAdmin();render();window.scrollTo(0,0)}
+function login(m){S.me=m;if(!WEB)saveSession(m._c+"/"+m.id);S.tab=boss()?"home":"grid";if(boss())subscribeAdmin();else sub("events");render();window.scrollTo(0,0)}
 function logout(){if(WEB){WEB.logout().then(()=>location.reload(),()=>toast("No se pudo cerrar la sesión. Probá de nuevo."));return}clearSession();$("dlg").close();S.me=null;$("root").innerHTML="";render()}
 
 // ---------- inicio ----------
@@ -266,7 +277,7 @@ function viewHome(){
   const next=[];for(let i=0;i<14&&next.length<6;i++){const d=addDays(now,i);eventsOn(d).forEach(e=>{if(next.length<6&&!e.off&&!(i===0&&e.start&&endMins(e)<now.getHours()*60+now.getMinutes()))next.push([d,e])})}
   const st=[[S.data.programs.filter(p=>p.status==="Al aire").length,"Programas al aire","programs"],[hrs(hs),"Horas trabajadas esta semana","shifts"],[money(due,"ARS"),"Jornadas por pagar","shifts",due>0],[money(gp,"ARS"),"Gastos pendientes","expenses"]];
   const miss=S.data.programs.filter(p=>p.status==="Al aire"&&(!p.start||!(p.crew||[]).length));
-  return `<div class="hello"><h1>Hola, ${esc(S.me.name.split(" ")[0])}</h1><div class="roles"><span class="role">${esc(S.me.title||"Dirección")}</span></div></div>
+  return `<div class="hello"><h1>Hola, ${esc(S.me.name.split(" ")[0])}</h1><div class="roles"><span class="role">${esc(S.me.title||"Dirección")}</span></div><div class="actions" style="margin-top:12px"><button class="btn" data-tab="reports">Reportes</button><button class="btn ghost" data-tab="invoices">Facturación</button></div></div>
   ${piso()}<div class="stats">${st.map(([v,l,t,a])=>`<button class="panel" data-tab="${t}" style="text-align:left;cursor:pointer"><div class="stat ${a?"alert":""}">${esc(v)}<small>${esc(l)}</small></div></button>`).join("")}</div>
   <div class="grid two"><div class="panel"><h3>Lo que viene</h3>${next.length?`<div class="list">${next.map(([d,e])=>`<button class="row" data-ev="${e._c}:${esc(e.id)}:${iso(d)}"><div class="main"><div class="t">${esc(e.title)}</div><div class="s">${DAYS[d.getDay()]} ${d.getDate()} · ${e.start?esc(span(e)):"horario a confirmar"}</div></div></button>`).join("")}</div>`:`<div class="emptybox">Nada en las próximas dos semanas.</div>`}</div>
   <div class="panel"><h3>Para resolver</h3><div class="list">${[...appr.map(p=>`<button class="row" data-open="projects:${esc(p.id)}"><div class="main"><div class="t">${esc(p.title)}</div><div class="s">Presupuesto para aprobar</div></div><div class="r">${money(budget(p).total,"ARS")}</div></button>`),...apprB.map(b=>`<button class="row" data-open="budgets:${esc(b.id)}"><div class="main"><div class="t">${esc(b.concept)}</div><div class="s">${esc(pName(b.program))} · partida para aprobar</div></div><div class="r">${money(b.amount,"ARS")}</div></button>`),...miss.map(p=>`<button class="row" data-open="programs:${esc(p.id)}"><div class="main"><div class="t">${esc(p.name)}</div><div class="s">Falta ${[!p.start&&"el horario",!(p.crew||[]).length&&"asignar equipo"].filter(Boolean).join(" y ")}</div></div></button>`)].join("")||'<div class="emptybox">Todo al día.</div>'}</div></div></div>`;
@@ -290,32 +301,34 @@ function openAir(id,key){
    <div class="panel"><h3>Jornadas del equipo</h3>${crew.length?`<div class="crew">${crew.map(c=>`<span>${esc(staffName(c.id)||c.name)}${done.includes(c)?" ✓":""}</span>`).join("")}</div>${p.start&&p.end?`<p class="ro" style="margin:10px 0 0">${done.length===crew.length?"Ya están cargadas las horas de todos.":"Carga una jornada de "+hrs((endMins(p)-mins(p.start))/60)+" para cada uno, con el valor de su ficha. Después podés ajustar cada una."}</p>`:'<p class="ro" style="margin:10px 0 0">Cargá el horario del programa para poder registrar las horas.</p>'}`:'<p class="ro" style="margin:0">Este programa no tiene equipo asignado.</p>'}</div>
    <div class="actions"><button class="btn ghost" id="skip">${off?"Volver a programarlo":"No sale este día"}</button><button class="btn ghost" id="prog">Ver programa</button><div class="grow"></div>${crew.length>done.length&&p.start&&p.end&&!off?'<button class="btn" id="mk">Cargar horas del equipo</button>':""}</div>`);
   sh.querySelector("#prog").onclick=()=>openProgram(p);
-  sh.querySelector("#skip").onclick=async e=>{e.target.disabled=true;try{await S.db.collection("programs").doc(id).update({skip:off?p.skip.filter(x=>x!==key):[...(p.skip||[]),key]});closeSheet();toast(off?"Programado de nuevo":"Marcado: no sale ese día")}catch(x){e.target.disabled=false;fail(x)}};
+  sh.querySelector("#skip").onclick=async e=>{e.target.disabled=true;try{await S.db.collection(S.data.programs.some(x=>x.id===id)?"programs":"programs_off").doc(id).update({skip:off?p.skip.filter(x=>x!==key):[...(p.skip||[]),key]});closeSheet();toast(off?"Programado de nuevo":"Marcado: no sale ese día")}catch(x){e.target.disabled=false;fail(x)}};
   const mk=sh.querySelector("#mk");if(mk)mk.onclick=async()=>{mk.disabled=true;let n=0;try{for(const c of crew.filter(c=>!done.includes(c))){const s=S.data.staff.find(x=>x.id===c.id)||{};await S.db.collection("shifts").doc(`${id}_${key}_${c.id}`).set({person:c.id,date:key,program:id,task:c.role||s.role||"",start:p.start,end:p.end,rateType:s.rateType||"Por hora",rate:s.rate==null?null:s.rate,status:"Pendiente",paidAt:"",notes:"",createdAt:Date.now(),createdBy:S.me.name});n++}closeSheet();toast(n===1?"1 jornada cargada":n+" jornadas cargadas")}catch(x){mk.disabled=false;fail(x)}};
 }
 
 // ---------- programas (vista) ----------
 function viewPrograms(){
-  const list=boss()?allPrograms():S.data.programs.filter(p=>P_VIS.includes(p.status)).sort((a,b)=>(a.order||99)-(b.order||99));
+  const list=allPrograms();
   const card=p=>`<button class="prog" style="${brand(p)}" data-open="programs:${esc(p.id)}">${mark(p)}<div class="pi"><b>${esc(p.name)}</b><span>${esc(when(p))}</span></div></button>`;
   const sub={"Al aire":"En emisión","En proyección":"En desarrollo, a partir de 2027"};
-  return `<div class="head"><h1>${boss()?"Programas":"Hola, "+esc(S.me.name.split(" ")[0])}</h1>${boss()?`<button class="btn" data-new="programs">Agregar programa</button>`:""}</div>
-  ${(boss()?P_ST:P_VIS).map(st=>{const x=list.filter(p=>p.status===st);return x.length?`<h2 class="sec">${st}<small>${sub[st]||""}</small></h2><div class="progs">${x.map(card).join("")}</div>`:""}).join("")||'<div class="emptybox">Todavía no hay programas cargados.</div>'}`;
+  return `<div class="head"><h1>Programas</h1><button class="btn" data-new="programs">Agregar programa</button></div>
+  ${P_ST.map(st=>{const x=list.filter(p=>p.status===st);return x.length?`<h2 class="sec">${st}<small>${sub[st]||""}</small></h2><div class="progs">${x.map(card).join("")}</div>`:""}).join("")||'<div class="emptybox">Todavía no hay programas cargados.</div>'}`;
 }
 function openProgram(p){
   const f=[["Estado",p.status],["Día y horario",when(p)],["Lanzamiento",p.launch],["Modalidad",p.model],["Dónde sale",p.platform],["Duración",p.duration]].filter(x=>x[1]);
   let extra="";
-  if(boss()){
+  {
     const m=finance(p.id,S.month),n=(S.data.programs_notes.find(x=>x.id===p.id)||{}).text;
     const sp=S.data.sponsors.filter(s=>s.program===p.id&&s.status!=="Perdido");
-    extra=`<div class="panel"><h3>Números de ${monthName(S.month)}</h3><table class="money"><tr><th></th><th>Presupuestado</th><th>Real</th></tr><tr><td>Ingresos</td><td>${money(m.inc,"ARS")}</td><td>—</td></tr><tr><td>Costos</td><td>${money(m.cost,"ARS")}</td><td>${money(m.real,"ARS")}</td></tr></table><p class="ro" style="margin:10px 0 0">${hrs(m.h)} trabajadas. El real suma jornadas y gastos asignados al programa.</p></div>
+    extra=`<div class="panel"><h3>Números de ${monthName(S.month)}</h3><table class="money"><tr><th></th><th>Presupuestado</th><th>Real</th></tr><tr><td>Ingresos</td><td>${money(m.inc,"ARS")}</td><td>—</td></tr><tr><td>Costos</td><td>${money(m.cost,"ARS")}</td><td>${money(m.real,"ARS")}</td></tr></table><p class="ro" style="margin:10px 0 0">${m.rate?`Paga ${money(m.rate,"ARS")} por hora: ${hrs(m.airH)} de aire en el mes son ${money(m.air,"ARS")}. `:"Todavía no tiene valor por hora. "}El equipo lleva ${hrs(m.h)} trabajadas.</p><div class="actions"><button class="btn ghost" id="fee">${m.rate?"Cambiar":"Cargar"} valor por hora</button></div></div>
     ${sp.length?`<div class="panel"><h3>Sponsors</h3><div class="crew">${sp.map(s=>`<span>${esc(s.brand)} · ${esc(s.status)}</span>`).join("")}</div></div>`:""}${n?`<div class="panel"><h3>Notas internas</h3><div style="white-space:pre-line">${esc(n)}</div></div>`:""}`;
   }
   const crew=p.crew||[];
   const sh=openSheet(`<div class="hero" style="${brand(p)}">${mark(p)}</div><h2>${esc(p.name)}</h2>
    <dl class="facts">${p.format?`<div class="full"><dd style="font-weight:400">${esc(p.format)}</dd></div>`:""}${f.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
    ${crew.length?`<div class="panel"><h3>Equipo asignado</h3><div class="crew">${crew.map(c=>`<span>${esc(staffName(c.id)||c.name)}</span>`).join("")}</div></div>`:""}${extra}
-   <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cerrar</button>${boss()?'<button class="btn" id="ed">Editar y asignar equipo</button>':""}</div>`);
+   <div class="actions">${p.status==="Al aire"?'<button class="btn danger" id="baja">Dar de baja</button>':'<button class="btn ghost" id="alta">Dar de alta</button>'}<div class="grow"></div><button class="btn ghost" id="x">Cerrar</button>${boss()?'<button class="btn" id="ed">Editar y asignar equipo</button>':""}</div>`);
+  const fe=sh.querySelector("#fee");if(fe)fe.onclick=()=>openFee(p);
+  const mv=sh.querySelector("#baja,#alta");if(mv)mv.onclick=()=>openMove(p,mv.id==="alta"?"Alta":"Baja");
   sh.querySelector("#x").onclick=closeSheet;const ed=sh.querySelector("#ed");if(ed)ed.onclick=()=>openForm("programs",p);
 }
 
@@ -343,7 +356,8 @@ function copyLiq(){
 // ---------- presupuestos ----------
 function finance(pid,ym){
   const B=S.data.budgets.filter(b=>b.program===pid&&(b.month===ym||(b.repeat==="mensual"&&b.month<=ym))),sh=S.data.shifts.filter(s=>s.program===pid&&(s.date||"").slice(0,7)===ym),ex=S.data.expenses.filter(x=>x.program===pid&&(x.date||"").slice(0,7)===ym&&(x.currency||"ARS")==="ARS");
-  return{B,inc:sum(B.filter(b=>b.kind==="Ingreso"),b=>b.amount),cost:sum(B.filter(b=>b.kind!=="Ingreso"),b=>b.amount),real:sum(sh,s=>shiftCalc(s).amount)+sum(ex,x=>x.amount),h:sum(sh,s=>shiftCalc(s).h)};
+  const rate=feeOf(pid,ym),airH=airHours(pid,ym),air=Math.round(rate*airH);
+  return{B,rate,airH,air,inc:air+sum(B.filter(b=>b.kind==="Ingreso"),b=>b.amount),cost:sum(B.filter(b=>b.kind!=="Ingreso"),b=>b.amount),real:sum(sh,s=>shiftCalc(s).amount)+sum(ex,x=>x.amount),h:sum(sh,s=>shiftCalc(s).h)};
 }
 function viewBudgets(){
   const seg=`<div class="seg">${[["programas","Programas"],["clientes","Clientes"]].map(([k,l])=>`<button class="chip" data-seg="${k}" aria-pressed="${S.seg===k}">${l}</button>`).join("")}</div>`;
@@ -353,7 +367,7 @@ function viewBudgets(){
   }
   const rows=allPrograms().map(p=>[p,finance(p.id,S.month)]).filter(([p,m])=>p.status==="Al aire"||m.B.length||m.real),T=k=>sum(rows,r=>r[1][k]),items=rows.flatMap(([p,m])=>m.B);
   return `<div class="head"><h1>Presupuestos</h1><button class="btn" data-new="budgets">Agregar partida</button></div>${seg}${monthNav()}
-  <div class="panel"><div class="scroll"><table class="money"><tr><th>Programa</th><th>Ingresos</th><th>Costo previsto</th><th>Costo real</th><th>Resultado</th></tr>${rows.map(([p,m])=>`<tr><td>${esc(p.name)}</td><td>${money(m.inc,"ARS")}</td><td>${money(m.cost,"ARS")}</td><td class="${m.cost&&m.real>m.cost?"st-bad":""}">${money(m.real,"ARS")}</td><td>${money(m.inc-m.real,"ARS")}</td></tr>`).join("")}<tr class="tot"><td>Total</td><td>${money(T("inc"),"ARS")}</td><td>${money(T("cost"),"ARS")}</td><td>${money(T("real"),"ARS")}</td><td>${money(T("inc")-T("real"),"ARS")}</td></tr></table></div><p class="ro" style="margin:10px 0 0">El costo real suma las jornadas y los gastos en pesos asignados a cada programa. Resultado: ingresos previstos menos costo real.</p></div>
+  <div class="panel"><div class="scroll"><table class="money"><tr><th>Programa</th><th>Ingresos</th><th>Costo previsto</th><th>Costo real</th><th>Resultado</th></tr>${rows.map(([p,m])=>`<tr><td>${esc(p.name)}</td><td>${money(m.inc,"ARS")}</td><td>${money(m.cost,"ARS")}</td><td class="${m.cost&&m.real>m.cost?"st-bad":""}">${money(m.real,"ARS")}</td><td>${money(m.inc-m.real,"ARS")}</td></tr>`).join("")}<tr class="tot"><td>Total</td><td>${money(T("inc"),"ARS")}</td><td>${money(T("cost"),"ARS")}</td><td>${money(T("real"),"ARS")}</td><td>${money(T("inc")-T("real"),"ARS")}</td></tr></table></div><p class="ro" style="margin:10px 0 0">El costo real suma las jornadas y los gastos en pesos asignados a cada programa. Los ingresos suman las horas de aire del mes al valor de cada programa (Pagos y tarifas) y las partidas de ingreso. Resultado: ingresos previstos menos costo real.</p></div>
   <h2 class="sec">Partidas</h2>${items.length?`<div class="list">${items.map(b=>`<button class="row" data-open="budgets:${esc(b.id)}"><div class="main"><div class="t">${esc(b.concept)}</div><div class="s">${esc(pName(b.program))} · ${esc(b.kind)}${b.repeat==="mensual"?" · todos los meses":""}</div></div><div class="r">${money(b.amount,"ARS")}<small class="${stClass(b.status)}">${esc(b.status)}</small></div></button>`).join("")}</div>`:`<div class="emptybox">Sin partidas en ${monthName(S.month)}.</div>`}`;
 }
 function openRates(){
@@ -363,11 +377,248 @@ function openRates(){
   sh.querySelector("#ok").onclick=async e=>{e.target.disabled=true;const d={};F.forEach(([k])=>d[k]=Number(sh.querySelector("#r_"+k).value||0));try{await S.db.doc("config/rates").set(d);closeSheet();toast("Tarifas guardadas")}catch(x){e.target.disabled=false;fail(x)}};
 }
 
+// ---------- pagos y tarifas ----------
+// programs_rates/{programa} = {list:[{from:"2027-01",rate}],note}. Cada valor rige desde su mes, así un cambio no toca los meses anteriores.
+const feeDoc=id=>S.data.programs_rates.find(x=>x.id===id)||{};
+function feeOf(id,ym){const l=(feeDoc(id).list||[]).filter(x=>x.from<=ym).sort((a,b)=>b.from.localeCompare(a.from));return l.length?Number(l[0].rate||0):0}
+function airing(p,a,b){
+  const o={n:0,h:0,v:0};if(!p.start||!p.end)return o;const h=(endMins(p)-mins(p.start))/60;
+  for(let d=parse(a);iso(d)<=b;d=addDays(d,1)){const k=iso(d);if(airs(p,k,d.getDay())&&!(p.skip||[]).includes(k)){o.n++;o.h+=h;o.v+=h*feeOf(p.id,k.slice(0,7))}}
+  return o;
+}
+function airHours(id,ym){
+  const p=program(id);return p?airing(p,ym+"-01",iso(addDays(parse(shiftMonth(ym,1)+"-01"),-1))).h:0;
+}
+const payText=s=>s.rateType==="Sin cargo"?"Sin cargo":s.rate?money(s.rate,"ARS"):"Sin valor";
+function viewFees(){
+  const crew=new Set(allPrograms().filter(p=>P_VIS.includes(p.status)).flatMap(p=>(p.crew||[]).map(c=>c.id))),team=S.data.staff.filter(s=>s.kind!=="Inversor").sort(LIST.staff.sort);
+  const person=s=>`<button class="row" data-wage="${esc(s.id)}"><div class="main"><div class="t">${esc(s.name)}</div><div class="s">${esc(s.role||"")}</div></div><div class="r">${esc(payText(s))}${s.rate&&s.rateType!=="Sin cargo"?`<small class="st-mute">${esc((s.rateType||"Por hora").toLowerCase())}</small>`:""}</div></button>`;
+  const A=team.filter(s=>crew.has(s.id)),B=team.filter(s=>!crew.has(s.id));
+  return `<div class="head"><h1>Pagos y tarifas</h1></div>
+  <h2 class="sec" style="margin-top:6px">Lo que se le paga a cada técnico</h2><div class="list">${A.map(person).join("")||'<div class="emptybox">Ningún programa tiene equipo asignado.</div>'}</div>
+  ${B.length?`<details class="more"><summary>Resto del equipo (${B.length})</summary><div class="list">${B.map(person).join("")}</div></details>`:""}
+  <h2 class="sec">Lo que paga cada programa por hora</h2>${monthNav()}<div class="list">${allPrograms().filter(p=>P_VIS.includes(p.status)).map(p=>{const r=feeOf(p.id,S.month),h=airHours(p.id,S.month);return `<button class="row" data-fee="${esc(p.id)}"><div class="main"><div class="t">${esc(p.name)}</div><div class="s">${esc(h?hrs(h)+" de aire en el mes"+(r?" · "+money(r*h,"ARS"):""):p.status==="Al aire"?"Sin horas de aire en el mes":p.status)}</div></div><div class="r">${r?money(r,"ARS")+'<small class="st-mute">por hora</small>':"Sin valor"}</div></button>`}).join("")}</div>`;
+}
+function openWage(s){
+  if(!s)return;const due=S.data.shifts.filter(x=>x.person===s.id&&x.status!=="Pagada");
+  const sh=openSheet(`<h2>${esc(s.name)}</h2><form class="form"><label for="wt">Cómo cobra<select id="wt">${RATE.map(r=>`<option ${r===(s.rateType||"Por hora")?"selected":""}>${r}</option>`).join("")}</select></label><label for="wv">Valor ($)<input id="wv" type="number" inputmode="decimal" min="0" step="any" value="${esc(s.rate==null?"":s.rate)}"></label>
+   ${due.length?`<label class="ck full"><input type="checkbox" id="wa" checked>Aplicarlo también a ${due.length===1?"su jornada sin pagar":"sus "+due.length+" jornadas sin pagar"}</label>`:""}</form><p class="ro" style="margin:10px 0 0">Las jornadas nuevas toman este valor. Las que ya se pagaron no cambian.</p>
+   <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cancelar</button><button class="btn" id="ok">Guardar</button></div>`);
+  S.form={collect:()=>null};sh.querySelector("form").onsubmit=e=>e.preventDefault();sh.querySelector("#x").onclick=closeSheet;
+  sh.querySelector("#ok").onclick=async e=>{const rateType=$("wt").value,v=$("wv").value,rate=rateType==="Sin cargo"||v===""?null:Number(v);if(rateType!=="Sin cargo"&&!(rate>0))return toast("Poné el valor");
+    const by={updatedBy:S.me.name,updatedAt:Date.now()},all=$("wa")&&$("wa").checked;e.target.disabled=true;
+    try{await S.db.collection("staff").doc(s.id).update({rateType,rate,...by});if(all)for(const x of due)await S.db.collection("shifts").doc(x.id).update({rateType,rate,...by});closeSheet();toast("Valor guardado")}catch(x){e.target.disabled=false;fail(x)}};
+}
+function openFee(p){
+  if(!p)return;const d=feeDoc(p.id),l=[...(d.list||[])].sort((a,b)=>b.from.localeCompare(a.from));
+  const sh=openSheet(`<h2>${esc(p.name)}</h2><form class="form"><label for="fv">Paga por hora ($)<input id="fv" type="number" inputmode="decimal" min="0" step="any" value="${esc(feeOf(p.id,S.month)||"")}"></label><label for="fm">Desde el mes<input id="fm" type="month" value="${S.month}"></label><label class="full" for="fn">Qué se arregló con el proyecto<textarea id="fn">${esc(d.note||"")}</textarea></label></form>
+   ${l.length?`<div class="panel" style="margin-top:14px"><h3>Valores cargados</h3>${l.map(x=>`<div>${money(x.rate,"ARS")} por hora, desde ${monthName(x.from)}</div>`).join("")}</div>`:""}
+   <p class="ro" style="margin:10px 0 0">Si más adelante cambia el arreglo, cargá el valor nuevo con su mes: los meses anteriores quedan como estaban.</p>
+   <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cancelar</button><button class="btn" id="ok">Guardar</button></div>`);
+  S.form={collect:()=>null};sh.querySelector("form").onsubmit=e=>e.preventDefault();sh.querySelector("#x").onclick=closeSheet;
+  sh.querySelector("#ok").onclick=async e=>{const v=$("fv").value,from=$("fm").value;if(v===""||!(Number(v)>=0))return toast("Poné el valor por hora");if(!/^\d{4}-\d{2}$/.test(from))return toast("Elegí desde qué mes");
+    e.target.disabled=true;try{await S.db.collection("programs_rates").doc(p.id).set({list:[...l.filter(x=>x.from!==from),{from,rate:Number(v)}],note:$("fn").value.trim(),updatedBy:S.me.name,updatedAt:Date.now()});closeSheet();toast("Valor guardado")}catch(x){e.target.disabled=false;fail(x)}};
+}
+
+// ---------- facturación ----------
+const dual=l=>{const u=sum(l.filter(x=>x.currency==="USD"),x=>x.amount),a=sum(l.filter(x=>x.currency!=="USD"),x=>x.amount);return money(a,"ARS")+(u?" + "+money(u,"USD"):"")};
+async function prepareInvoices(b){
+  const ym=S.month,tk=iso(new Date()),last=iso(addDays(parse(shiftMonth(ym,1)+"-01"),-1)),L=allPrograms().map(p=>[p,airing(p,ym+"-01",last)]).filter(([,a])=>a.h);
+  // Lo ya preparado se recalcula solo si nadie lo tocó a mano ni se facturó
+  const todo=L.filter(([p,a])=>{const x=S.data.invoices.find(x=>x.id===p.id+"_"+ym);return a.v&&(!x||x.status==="A facturar"&&!x.updatedBy&&x.amount!==Math.round(a.v))}),none=L.filter(([,a])=>!a.v).map(([p])=>p.name);
+  b.disabled=true;
+  try{for(const [p,a] of todo)await S.db.collection("invoices").doc(p.id+"_"+ym).set({concept:`${hrs(a.h)} de aire de ${monthName(ym)}`,program:p.id,client:"",date:tk.slice(0,7)===ym?tk:last,number:"",amount:Math.round(a.v),currency:"ARS",status:"A facturar",due:"",paidAt:"",method:"",notes:"",createdAt:Date.now(),createdBy:S.me.name});
+    toast(none.length?`Falta el valor por hora de: ${none.join(", ")}`:todo.length?(todo.length===1?"1 factura preparada":todo.length+" facturas preparadas"):L.length?"Lo de este mes ya estaba preparado":"No hay horas de aire en este mes")}catch(x){fail(x)}
+  b.disabled=false;
+}
+
+// ---------- altas y bajas ----------
+async function putProgram(ref,out){
+  const to=P_VIS.includes(out.status)?"programs":"programs_off",other=to==="programs"?"programs_off":"programs";
+  await S.db.collection(to).doc(ref).set(out);if(S.data[other].some(x=>x.id===ref))await S.db.collection(other).doc(ref).delete();
+}
+// Guarda una copia de los datos del momento: la constancia se puede volver a emitir igual aunque el programa cambie
+const moveData=(p,type,date,reason,rate)=>({type,program:p.id,name:p.name,date,reason,day:p.day==null?"":p.day,start:p.start||"",end:p.end||"",model:p.model||"",crew:(p.crew||[]).map(c=>staffName(c.id)||c.name),rate:rate||0,by:S.me.name,createdAt:Date.now()});
+function openMove(p,type){
+  const alta=type==="Alta",tk=iso(new Date()),r=feeOf(p.id,tk.slice(0,7));
+  const sh=openSheet(`<h2>${alta?"Dar de alta":"Dar de baja"}: ${esc(p.name)}</h2><form class="form"><label class="full" for="md">${alta?"Primera emisión":"Fecha de baja (último día que cuenta)"}<input id="md" type="date" value="${tk}" ${alta?"":`max="${tk}"`}></label>
+   ${alta?`<label class="full" for="mw">Día de emisión<select id="mw">${[1,2,3,4,5,6,0].map(d=>`<option value="${d}" ${String(p.day)===String(d)?"selected":""}>${DAYS[d]}</option>`).join("")}</select></label><label for="ms">Desde<input id="ms" type="time" value="${esc(p.start||"")}"></label><label for="me">Hasta<input id="me" type="time" value="${esc(p.end||"")}"></label><label class="full" for="mr">Paga por hora ($)<input id="mr" type="number" inputmode="decimal" min="0" step="any" value="${r||""}"></label>`:""}
+   <label class="full" for="mn">${alta?"Observaciones":"Motivo"}<textarea id="mn"></textarea></label></form>
+   <p class="ro" style="margin:10px 0 0">${alta?"Pasa a “Al aire” y entra solo en la agenda.":"Sale de la agenda y pasa a “Archivado”. No se borra nada: conserva su historia y se puede dar de alta otra vez."} Al guardar se emite la constancia.</p>
+   <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cancelar</button><button class="btn ${alta?"":"danger"}" id="ok">${alta?"Dar de alta":"Dar de baja"}</button></div>`);
+  S.form={collect:()=>null};sh.querySelector("form").onsubmit=e=>e.preventDefault();sh.querySelector("#x").onclick=closeSheet;
+  sh.querySelector("#ok").onclick=async e=>{
+    const date=$("md").value;if(!date)return toast("Falta la fecha");if(!alta&&date>tk)return toast("La baja no puede tener fecha futura");
+    const out=Object.assign({},p,{updatedAt:Date.now(),updatedBy:S.me.name});delete out.id;let rate=r;
+    if(alta){Object.assign(out,{status:"Al aire",from:date,to:"",day:$("mw").value,start:$("ms").value,end:$("me").value});if(!out.start||!out.end||out.start===out.end)return toast("Completá el horario");
+      if(parse(date).getDay()!==Number(out.day))return toast("La primera emisión tiene que caer "+DAYS[out.day].toLowerCase());rate=Number($("mr").value||0)}
+    else Object.assign(out,{status:"Archivado",to:date});
+    e.target.disabled=true;
+    try{
+      await putProgram(p.id,out);
+      const from=date.slice(0,7);if(alta&&rate&&rate!==feeOf(p.id,from)){const d=feeDoc(p.id);await S.db.collection("programs_rates").doc(p.id).set({list:[...(d.list||[]).filter(x=>x.from!==from),{from,rate}],note:d.note||"",updatedBy:S.me.name,updatedAt:Date.now()})}
+      const m=moveData(Object.assign({id:p.id},out),type,date,$("mn").value.trim(),rate);await S.db.collection("moves").add(m);toast(alta?"Programa dado de alta":"Programa dado de baja");openMoveDoc(m);
+    }catch(x){e.target.disabled=false;fail(x)}};
+}
+function moveDoc(m){
+  const alta=m.type==="Alta",p=program(m.program)||{name:m.name};
+  return{file:`NEXO_${m.type.toLowerCase()}_${norm(m.name).replace(/ /g,"-")}_${m.date}`,title:`Constancia de ${m.type.toLowerCase()}`,sub:m.name,blocks:[{hero:Object.assign({},p,{name:m.name})},
+    {text:alta?`NEXO Studios deja constancia del alta del programa “${m.name}” a partir del ${longDate(m.date)}.`:`NEXO Studios deja constancia de la baja del programa “${m.name}” con fecha ${longDate(m.date)}.`},
+    {h:"Datos del programa"},{facts:[["Día",m.day!==""?DAYS[m.day]:"A confirmar"],["Horario",m.start?span(m):"A confirmar"],["Modalidad",m.model],["Valor por hora",m.rate?money(m.rate,"ARS"):""],["Equipo técnico",(m.crew||[]).join(", ")],[alta?"Observaciones":"Motivo",m.reason],["Emitió",m.by]].filter(x=>x[1])},{sign:["Por NEXO Studios","Por el programa"]}]};
+}
+function openMoveDoc(m){
+  const doc=moveDoc(m),sh=openSheet(`<h2>${esc(doc.title)}</h2><div class="actions" style="margin:0"><button class="btn" id="dPdf">PDF</button><button class="btn ghost" id="dImg">Imagen</button><div class="grow"></div><button class="btn ghost" id="x">Cerrar</button></div><div class="paper" id="dPrev"></div>`);
+  sh.querySelector("#x").onclick=closeSheet;bindDoc(sh,doc,"#dPdf","#dImg","#dPrev");
+}
+
+// ---------- reportes ----------
+const longDate=s=>nice(s)+" de "+s.slice(0,4);
+const PER={dia:"Diario",semana:"Semanal",mes:"Mensual"},KIND={general:"Control general",contable:"Contable",admin:"Administrativo"};
+function repRange(){const {per,day}=S.rep;if(per==="dia")return[day,day];if(per==="semana"){const w=mondayOf(parse(day));return[iso(w),iso(addDays(w,6))]}const ym=day.slice(0,7);return[ym+"-01",iso(addDays(parse(shiftMonth(ym,1)+"-01"),-1))]}
+function repLabel(){const {per,day}=S.rep,[a,b]=repRange();return per==="dia"?`${DAYS[parse(day).getDay()]} ${longDate(day)}`:per==="semana"?`${nice(a)} al ${longDate(b)}`:monthName(day.slice(0,7)).replace(/^./,c=>c.toUpperCase())}
+function reportDoc(){
+  const {per,kind}=S.rep,[a,b]=repRange(),tk=iso(new Date()),D=S.data,inR=d=>!!d&&d>=a&&d<=b,ars=x=>x.currency!=="USD",short=d=>d?pad(parse(d).getDate())+"/"+d.slice(5,7):"";
+  const air=allPrograms().map(p=>[p,airing(p,a,b)]).filter(([,x])=>x.n),SH=D.shifts.filter(s=>inR(s.date)),EX=D.expenses.filter(x=>inR(x.date)).sort((x,y)=>x.date.localeCompare(y.date));
+  const billed=D.invoices.filter(x=>x.status!=="A facturar"&&inR(x.date)),got=D.invoices.filter(x=>x.status==="Cobrada"&&inR(x.paidAt)),open=D.invoices.filter(x=>x.status==="Facturada"),draft=D.invoices.filter(x=>x.status==="A facturar");
+  const wage=sum(SH,s=>shiftCalc(s).amount),paidW=sum(D.shifts.filter(s=>s.status==="Pagada"&&inR(s.paidAt||s.date)),s=>shiftCalc(s).amount),exA=sum(EX.filter(ars),x=>x.amount),exP=sum(EX.filter(x=>ars(x)&&x.status==="Pagado"),x=>x.amount);
+  const bA=sum(billed.filter(ars),x=>x.amount),gA=sum(got.filter(ars),x=>x.amount),moves=D.moves.filter(m=>inR(m.date)).sort((x,y)=>x.date.localeCompare(y.date)),hAir=sum(air,x=>x[1].h),vAir=sum(air,x=>x[1].v);
+  const B=[],tone=n=>n<0?"bad":"ok",usd=[...billed,...got,...EX].some(x=>x.currency==="USD"),nameOf=x=>pName(x.program)||x.client||x.concept;
+  const kpiMoney=[["Facturado",dual(billed)],["Cobrado",dual(got),"ok"],["Costos (equipo y gastos)",dual([{amount:wage},...EX])],["Resultado",money(bA-wage-exA,"ARS"),tone(bA-wage-exA)]],kpiOps=[["Emisiones",String(sum(air,x=>x[1].n))],["Horas de aire",hrs(hAir)],["Horas del equipo",hrs(sum(SH,s=>shiftCalc(s).h))],["Altas y bajas",String(moves.length)]];
+  if(kind!=="admin")B.push({kpi:kpiMoney});if(kind!=="contable")B.push({kpi:kpiOps});
+  const T=(h,cols,rows,empty,tot,colors)=>{B.push({h});if(rows.length)B.push({table:{cols,rows,tot,colors}});else B.push({text:empty,mute:1})};
+  if(kind!=="admin"){
+    T("Facturación",[["Fecha",.11],["Programa o cliente",.33],["Concepto",.26],["Estado",.13],["Monto",.17,1]],billed.map(x=>[short(x.date),nameOf(x),x.concept+(x.number?" · N.º "+x.number:""),x.status,money(x.amount,x.currency)]),"No se emitieron facturas en este período.",["Total","","","",dual(billed)]);
+    const pend=[...open,...draft].sort((x,y)=>(x.due||x.date).localeCompare(y.due||y.date));
+    T("Pendiente a la fecha de emisión",[["Programa o cliente",.4],["Estado",.22],["Vence",.18],["Monto",.2,1]],pend.map(x=>[nameOf(x),x.status==="Facturada"&&x.due&&x.due<tk?"Vencida":x.status==="Facturada"?"Sin cobrar":"A facturar",short(x.due)||"—",money(x.amount,x.currency)]),"No hay nada pendiente de facturar ni de cobrar.",["Total","","",dual(pend)]);
+    T("Gastos",[["Fecha",.11],["Concepto",.4],["Categoría",.19],["Estado",.13],["Monto",.17,1]],EX.map(x=>[short(x.date),x.concept+(x.program?" · "+pName(x.program):""),x.category||"",x.status||"",money(x.amount,x.currency)]),"No hay gastos cargados en este período.",["Total","","","",dual(EX)]);
+    B.push({h:"Movimiento de caja"},{table:{cols:[["Concepto",.75],["Monto",.25,1]],rows:[["Cobrado",money(gA,"ARS")],["Jornadas pagadas",money(-paidW,"ARS")],["Gastos pagados",money(-exP,"ARS")]],tot:["Saldo del período",money(gA-paidW-exP,"ARS")]}});
+  }
+  T("Programas al aire",[["Programa",.42],["Emisiones",.16,1],["Horas",.16,1],["Valor de las horas",.26,1]],air.map(([p,x])=>[p.name,String(x.n),hrs(x.h),x.v?money(x.v,"ARS"):"Sin valor"]),"No hubo programas al aire en este período.",["Total",String(sum(air,x=>x[1].n)),hrs(hAir),money(vAir,"ARS")],air.map(([p])=>hex6(p.accent,"#F01010")));
+  const by={};SH.forEach(s=>{const c=shiftCalc(s),o=by[s.person]||(by[s.person]={h:0,due:0,paid:0});o.h+=c.h;o[s.status==="Pagada"?"paid":"due"]+=c.amount});const who=Object.keys(by).sort((x,y)=>staffName(x).localeCompare(staffName(y))),tt=k=>sum(who,i=>by[i][k]);
+  T("Equipo",[["Persona",.4],["Horas",.16,1],["A pagar",.22,1],["Pagado",.22,1]],who.map(i=>[staffName(i)||"Sin nombre",hrs(by[i].h),money(by[i].due,"ARS"),money(by[i].paid,"ARS")]),"No hay jornadas cargadas en este período.",["Total",hrs(tt("h")),money(tt("due"),"ARS"),money(tt("paid"),"ARS")]);
+  if(kind!=="contable"){
+    T("Altas y bajas de programas",[["Fecha",.11],["Programa",.34],["Movimiento",.15],["Detalle",.4]],moves.map(m=>[short(m.date),m.name,m.type,[m.reason,"por "+m.by].filter(Boolean).join(" · ")]),"Sin altas ni bajas en este período.");
+    const PR=D.projects.filter(p=>inR(p.date)).sort((x,y)=>x.date.localeCompare(y.date));
+    T("Grabaciones de clientes",[["Fecha",.11],["Proyecto",.45],["Etapa",.24],["Presupuesto",.2,1]],PR.map(p=>[short(p.date),p.title+(p.client?" · "+p.client:""),p.stage||"",money(budget(p).total,"ARS")]),"Sin grabaciones de clientes en este período.");
+  }
+  if(kind==="general"){
+    const L=[],on=D.programs.filter(p=>p.status==="Al aire"),add=(l,t)=>{if(l.length)L.push([t,l.join(", ")])};
+    add(on.filter(p=>!p.start||!p.end).map(p=>p.name),"Programas sin horario completo");add(on.filter(p=>!feeOf(p.id,b.slice(0,7))).map(p=>p.name),"Programas sin valor por hora");add(on.filter(p=>!(p.crew||[]).length).map(p=>p.name),"Programas sin equipo");
+    const nv=new Set(SH.filter(s=>s.rateType!=="Sin cargo"&&!shiftCalc(s).amount).map(s=>staffName(s.person)));add([...nv],"Jornadas sin valor");add(open.filter(x=>x.due&&x.due<tk).map(nameOf),"Facturas vencidas");
+    add([...D.projects.filter(p=>p.budgetStatus==="Para aprobar").map(p=>p.title),...D.budgets.filter(x=>x.status==="Para aprobar").map(x=>x.concept)],"Presupuestos para aprobar");add(D.equipment.filter(e=>["En reparación","Falta"].includes(e.status)).map(e=>e.name),"Equipos en reparación o faltantes");
+    T("Para resolver",[["Tema",.36],["Detalle",.64]],L,"Todo al día.");
+  }
+  B.push({text:"Resultado: facturado menos jornadas y gastos del período, en pesos."+(usd?" Los montos en dólares se muestran aparte y no entran en el resultado ni en la caja.":"")+" Reporte de gestión interna: no reemplaza facturas ni balances.",mute:1});
+  return{file:`NEXO_reporte-${PER[per].toLowerCase()}_${KIND[kind].toLowerCase().replace(/ /g,"-")}_${per==="mes"?a.slice(0,7):a}`,title:`Reporte ${PER[per].toLowerCase()}`,sub:repLabel(),tag:KIND[kind],blocks:B};
+}
+function viewReports(){
+  const R=S.rep,chips=(o,k)=>`<div class="chips">${Object.entries(o).map(([v,l])=>`<button class="chip" data-rep="${k}:${v}" aria-pressed="${R[k]===v}">${l}</button>`).join("")}</div>`,mv=[...S.data.moves].sort((a,b)=>b.date.localeCompare(a.date)||b.createdAt-a.createdAt);
+  return `<div class="head"><h1>Reportes</h1></div>${chips(PER,"per")}${chips(KIND,"kind")}
+  <div class="weeknav"><button class="iconbtn" data-step="-1" aria-label="Período anterior">‹</button><div class="lbl">${esc(repLabel())}</div><button class="btn ghost" data-step="0">Hoy</button><button class="iconbtn" data-step="1" aria-label="Período siguiente">›</button></div>
+  <div class="actions" style="margin:0"><button class="btn" id="rPdf">Descargar PDF</button><button class="btn ghost" id="rImg">Descargar imagen</button></div><div class="paper" id="rPrev"></div>
+  <h2 class="sec">Altas y bajas</h2><p class="ro" style="margin-top:0">Para emitir una nueva, abrí el programa y tocá “Dar de alta” o “Dar de baja”.</p>${mv.length?`<div class="list">${mv.map(m=>`<button class="row" data-move="${esc(m.id)}"><div class="main"><div class="t">${esc(m.name)}</div><div class="s">${esc([longDate(m.date),m.reason].filter(Boolean).join(" · "))}</div></div><div class="r"><small class="${m.type==="Alta"?"st-ok":"st-bad"}">${esc(m.type)}</small></div></button>`).join("")}</div>`:'<div class="emptybox">Todavía no hay altas ni bajas registradas.</div>'}`;
+}
+function bindReports(root,on){
+  on("[data-rep]",b=>{const [k,v]=b.dataset.rep.split(":");S.rep[k]=v;render()});
+  on("[data-step]",b=>{const n=+b.dataset.step,R=S.rep;R.day=!n?iso(new Date()):R.per==="dia"?iso(addDays(parse(R.day),n)):R.per==="semana"?iso(addDays(parse(R.day),7*n)):shiftMonth(R.day.slice(0,7),n)+"-01";render()});
+  on("[data-move]",b=>openMoveDoc(S.data.moves.find(m=>m.id===b.dataset.move)));
+  if(root.querySelector("#rPdf"))bindDoc(root,reportDoc(),"#rPdf","#rImg","#rPrev");
+}
+
+// ---------- documentos (PDF e imagen) ----------
+// Se dibuja una sola vez en canvas. La imagen es una tira continua; el PDF, hojas A4 con esas mismas partes.
+const DW=1240,DH=1754,DM=80,F=(w,s,d)=>`${w} ${s}px ${d?'"Space Grotesk",':""}Inter,system-ui,sans-serif`;
+const loadImg=s=>new Promise(ok=>{if(!s)return ok(null);const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=s});
+async function drawDoc(doc,paged){
+  await Promise.all(["600 20px Inter","400 20px Inter",'700 40px "Space Grotesk"'].map(f=>document.fonts.load(f).catch(()=>{})));
+  const logo=await loadImg(IMG.nexo),m=document.createElement("canvas").getContext("2d"),IW=DW-2*DM,A=[];
+  const wrap=(t,font,w)=>{m.font=font;const out=[];for(const par of String(t==null?"":t).split("\n")){let l="";for(let x of par.split(/\s+/)){while(m.measureText(x).width>w&&x.length>1){let n=x.length;while(n>1&&m.measureText(x.slice(0,n)).width>w)n--;if(l){out.push(l);l=""}out.push(x.slice(0,n));x=x.slice(n)}const q=l?l+" "+x:x;if(m.measureText(q).width>w&&l){out.push(l);l=x}else l=q}out.push(l)}return out};
+  const put=(c,t,x,y,font,color,right)=>{c.font=font;c.fillStyle=color;c.textAlign=right?"right":"left";c.fillText(t,x,y)};
+  const fit=(t,font,size,w)=>{let s=size;while(s>14){m.font=font(s);if(m.measureText(t).width<=w)break;s--}return font(s)};
+  for(const b of doc.blocks){
+    if(b.h)A.push({h:78,keep:1,d:(c,y)=>{put(c,b.h,DM,y+56,F(700,30,1),"#001A70")}});
+    if(b.text){const f=F(400,b.mute?20:25),L=wrap(b.text,f,IW),lh=b.mute?29:38;A.push({h:L.length*lh+22,d:(c,y)=>L.forEach((t,i)=>put(c,t,DM,y+lh*(i+1),f,b.mute?"#5A6282":"#12172B"))})}
+    if(b.kpi){const n=b.kpi.length,g=16,w=(IW-g*(n-1))/n;A.push({h:148,d:(c,y)=>b.kpi.forEach(([l,v,t],i)=>{const x=DM+i*(w+g);c.fillStyle="#F2F4FA";c.fillRect(x,y+16,w,116);c.fillStyle=t==="bad"?"#F01010":t==="ok"?"#0B7A43":"#0050F0";c.fillRect(x,y+16,w,5);put(c,v,x+18,y+72,fit(v,s=>F(700,s,1),32,w-36),t==="bad"?"#C40C0C":"#001A70");put(c,l,x+18,y+108,fit(l,s=>F(400,s),19,w-36),"#5A6282")})})}
+    if(b.facts)for(const [k,v] of b.facts){const L=wrap(v,F(600,24),IW-320);A.push({h:L.length*34+22,d:(c,y)=>{put(c,k,DM,y+36,F(400,22),"#5A6282");L.forEach((t,i)=>put(c,t,DM+320,y+36+34*i,F(600,24),"#12172B"));c.fillStyle="#D4DAEB";c.fillRect(DM,y+L.length*34+20,IW,1)}})}
+    if(b.sign)A.push({h:230,d:(c,y)=>b.sign.forEach((t,i)=>{const w=(IW-80)/2,x=DM+i*(w+80);c.fillStyle="#12172B";c.fillRect(x,y+170,w,2);put(c,t,x,y+202,F(400,20),"#5A6282")})});
+    if(b.hero){const p=b.hero,bg=hex6(p.bg,"#001A70"),im=await loadImg(logoSrc(p));A.push({h:290,d:(c,y)=>{c.fillStyle=bg;c.fillRect(DM,y+20,IW,240);c.fillStyle=hex6(p.accent,"#F01010");c.fillRect(DM,y+260,IW,6);if(im){const k=Math.min(520/im.width,190/im.height);c.drawImage(im,DW/2-im.width*k/2,y+140-im.height*k/2,im.width*k,im.height*k)}else{const f=fit(p.name,s=>F(700,s,1),56,IW-80);c.font=f;c.fillStyle=ink(bg);c.textAlign="center";c.fillText(p.name,DW/2,y+158)}}})}
+    if(b.table){
+      const {cols,rows,tot,colors}=b.table,xs=[];let x=DM;for(const c of cols){xs.push(x);x+=c[1]*IW}
+      const row=(r,font,size,color,extra)=>{const cells=r.map((t,i)=>wrap(t,font,cols[i][1]*IW-22)),n=Math.max(...cells.map(l=>l.length)),lh=size+9,h=n*lh+20;return{h,d:(c,y)=>{extra&&extra(c,y,h);cells.forEach((l,i)=>l.forEach((t,j)=>put(c,t,cols[i][2]?xs[i]+cols[i][1]*IW-10:xs[i]+10,y+10+lh*(j+1)-7,font,color,cols[i][2])))}}};
+      const head=Object.assign(row(cols.map(c=>c[0]),F(600,19),19,"#FFFFFF",(c,y,h)=>{c.fillStyle="#001A70";c.fillRect(DM,y,IW,h)}),{keep:1});A.push(head);
+      rows.forEach((r,i)=>A.push(Object.assign(row(r,F(400,21),21,"#12172B",(c,y,h)=>{if(i%2){c.fillStyle="#F6F8FD";c.fillRect(DM,y,IW,h)}c.fillStyle="#D4DAEB";c.fillRect(DM,y+h-1,IW,1);if(colors){c.fillStyle=colors[i];c.fillRect(DM,y+6,5,h-12)}}),{head,keep:!!tot&&i===rows.length-1})));
+      if(tot){const t=[...tot],lab=t[0];A.push({h:51,head,d:(c,y)=>{c.fillStyle="#001A70";c.fillRect(DM,y,IW,2);put(c,lab,DM+10,y+35,F(700,22),"#001A70");t.forEach((v,i)=>{if(i&&v)put(c,v,xs[i]+cols[i][1]*IW-10,y+35,F(700,22),"#001A70",1)})}})}
+    }
+  }
+  const H1=236,H2=100,FT=90,pages=[];let cur={a:[],y:H1};
+  A.forEach((a,i)=>{const need=a.h+(a.keep&&A[i+1]?A[i+1].h+(A[i+1].keep&&A[i+2]?A[i+2].h:0):0);if(paged&&cur.y+need>DH-FT&&cur.a.length){pages.push(cur);cur={a:[],y:H2};if(a.head){cur.a.push([a.head,cur.y]);cur.y+=a.head.h}}cur.a.push([a,cur.y]);cur.y+=a.h});
+  pages.push(cur);
+  const who=`Emitido el ${longDate(iso(new Date()))} por ${S.me.name}`;
+  return pages.map((p,n)=>{
+    const h=paged?DH:Math.ceil(p.y+FT+20),k=Math.min(paged?1.5:1.6,Math.sqrt(15e6/(DW*h)),16000/h),cv=document.createElement("canvas");cv.width=Math.round(DW*k);cv.height=Math.round(h*k);const c=cv.getContext("2d");c.scale(k,k);
+    c.fillStyle="#fff";c.fillRect(0,0,DW,h);const hh=n?70:206;c.fillStyle="#000";c.fillRect(0,0,DW,hh);c.fillStyle="#0050F0";c.fillRect(0,hh,DW*.72,8);c.fillStyle="#F01010";c.fillRect(DW*.72,hh,DW*.28,8);
+    if(logo){const lw=n?120:270,lh=lw*logo.height/logo.width;c.drawImage(logo,DM,hh/2-lh/2,lw,lh)}
+    if(n)put(c,doc.title+" · "+doc.sub,DW-DM,44,fit(doc.title+" · "+doc.sub,s=>F(600,s),20,700),"#E9EDFF",1);
+    else{put(c,doc.title,DW-DM,doc.tag?86:100,fit(doc.title,s=>F(700,s,1),46,720),"#FFFFFF",1);put(c,doc.sub,DW-DM,doc.tag?126:142,fit(doc.sub,s=>F(400,s),26,720),"#B5C0EA",1);if(doc.tag)put(c,doc.tag,DW-DM,162,F(600,21),"#6FA0FF",1)}
+    p.a.forEach(([a,y])=>a.d(c,y));
+    c.fillStyle="#D4DAEB";c.fillRect(DM,h-66,IW,1);put(c,"NEXO Studios · "+who,DM,h-32,F(400,18),"#5A6282");if(paged)put(c,`${n+1} de ${pages.length}`,DW-DM,h-32,F(400,18),"#5A6282",1);
+    return cv;
+  });
+}
+const toBlob=(cv,t,q)=>new Promise((ok,no)=>cv.toBlob(b=>b?ok(b):no(new Error("canvas")),t,q));
+async function makePdf(cvs){
+  const enc=new TextEncoder(),parts=[],off=[];let len=0;const w=x=>{const b=typeof x==="string"?enc.encode(x):x;parts.push(b);len+=b.length},obj=(n,f)=>{off[n]=len;w(n+" 0 obj\n");f();w("\nendobj\n")};
+  w("%PDF-1.4\n");obj(1,()=>w("<</Type/Catalog/Pages 2 0 R>>"));obj(2,()=>w(`<</Type/Pages/Count ${cvs.length}/Kids[${cvs.map((_,i)=>3+3*i+" 0 R").join(" ")}]>>`));
+  for(let i=0;i<cvs.length;i++){const n=3+3*i,j=new Uint8Array(await(await toBlob(cvs[i],"image/jpeg",.92)).arrayBuffer()),s="q 595.28 0 0 841.89 0 0 cm /I Do Q";
+    obj(n,()=>w(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Resources<</XObject<</I ${n+2} 0 R>>>>/Contents ${n+1} 0 R>>`));obj(n+1,()=>w(`<</Length ${s.length}>>stream\n${s}\nendstream`));
+    obj(n+2,()=>{w(`<</Type/XObject/Subtype/Image/Width ${cvs[i].width}/Height ${cvs[i].height}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${j.length}>>stream\n`);w(j);w("\nendstream")})}
+  const x=len;w(`xref\n0 ${off.length}\n0000000000 65535 f \n${off.slice(1).map(o=>String(o).padStart(10,"0")+" 00000 n \n").join("")}trailer\n<</Size ${off.length}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);
+  return new Blob(parts,{type:"application/pdf"});
+}
+async function deliver(blob,name){
+  const file=new File([blob],name,{type:blob.type});
+  // En el celular se abre el menú de compartir (WhatsApp, Archivos, Fotos); en la computadora se descarga
+  if(matchMedia("(pointer:coarse)").matches&&navigator.canShare&&navigator.canShare({files:[file]}))try{await navigator.share({files:[file]});return}catch(e){if(e&&e.name==="AbortError")return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);toast("Archivo descargado");
+}
+function bindDoc(root,doc,pdf,img,prev){
+  const box=root.querySelector(prev),go=(id,make)=>{const b=root.querySelector(id);b.onclick=async()=>{b.disabled=true;try{const [bl,n]=await make();await deliver(bl,n)}catch(e){toast("No se pudo generar el archivo")}b.disabled=false}};
+  // Se dibuja al abrir: así, al tocar el botón, el celular ya puede compartir sin esperar
+  const strip=drawDoc(doc,false).then(c=>toBlob(c[0],"image/png")),file=strip.then(()=>drawDoc(doc,true)).then(makePdf);file.catch(()=>{});
+  go(pdf,async()=>[await file,doc.file+".pdf"]);go(img,async()=>[await strip,doc.file+".png"]);
+  strip.then(b=>{if(!box.isConnected)return;const u=URL.createObjectURL(b),i=new Image();i.alt=doc.title+", "+doc.sub;i.onload=()=>URL.revokeObjectURL(u);i.src=u;box.replaceChildren(i)}).catch(()=>{box.textContent="No se pudo mostrar la vista previa."});
+}
+
+// ---------- grilla del mes (perfil lectura) ----------
+const clock=m=>pad(Math.floor(m/60)%24)+":"+pad(m%60);
+function freeSlots(evs){
+  let at=OPEN[0];const out=[];
+  evs.filter(e=>e.start&&!e.off).forEach(e=>{const a=mins(e.start),z=Math.min(endMins(e),OPEN[1]);if(a>at)out.push([at,a]);at=Math.max(at,z)});
+  if(at<OPEN[1])out.push([at,OPEN[1]]);return out;
+}
+function viewGrid(){
+  const tk=iso(new Date()),first=parse(S.month+"-01"),lead=(first.getDay()+6)%7;
+  if(S.day.slice(0,7)!==S.month)S.day=tk.slice(0,7)===S.month?tk:S.month+"-01";
+  const on=d=>eventsOn(d).filter(e=>!e.off),name=e=>e._c==="air"?e.title:"Ocupado",col=e=>e._c==="air"?evColor(e):"#6B7494";
+  let cells="";
+  for(let i=0;i<lead;i++)cells+="<div></div>";
+  for(let d=first;iso(d).slice(0,7)===S.month;d=addDays(d,1)){const k=iso(d),evs=on(d),free=sum(freeSlots(evs),s=>s[1]-s[0])/60;
+    cells+=`<button class="cell ${k===tk?"today":""} ${k<tk?"past":""}" data-day="${k}" aria-pressed="${k===S.day}" aria-label="${DAYS[d.getDay()]} ${d.getDate()}: ${esc(evs.map(name).join(", ")||"sin programas")}, ${hrs(free)} libres"><b>${d.getDate()}</b>${evs.map(e=>`<span class="tag" style="--c:${col(e)}"><i>${esc(e.start)} </i>${esc(name(e))}</span>`).join("")}${k<tk?"":`<small>${hrs(free)}<i> libres</i></small>`}</button>`}
+  const d=parse(S.day),evs=on(d),line=[...evs.filter(e=>e.start).map(e=>[mins(e.start),`<div class="slot" style="--c:${col(e)}"><span class="h">${esc(e.start)} a ${clock(endMins(e))}</span><b>${esc(name(e))}</b></div>`]),...(S.day<tk?[]:freeSlots(evs).map(([a,z])=>[a,`<div class="slot free"><span class="h">${clock(a)} a ${clock(z)}</span><span>Libre · ${hrs((z-a)/60)}</span></div>`]))].sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join("");
+  const tbc=evs.filter(e=>!e.start),soon=S.data.programs.filter(p=>p.status==="En proyección").sort((a,b)=>(a.order||99)-(b.order||99));
+  return `<div class="head"><h1>Grilla de programas</h1></div>${monthNav()}
+  <div class="month"><div class="dow">${["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(x=>`<span>${x}</span>`).join("")}</div><div class="cells">${cells}</div></div>
+  <div class="panel" id="dayBox"><h3>${DAYS[d.getDay()]} ${nice(S.day)}</h3>${line||'<div class="ro" style="margin:0">No hubo programas.</div>'}${tbc.length?`<p class="ro" style="margin:10px 0 0">Sale este día, sin horario confirmado: ${esc(tbc.map(name).join(", "))}.</p>`:""}</div>
+  <p class="ro" style="margin:10px 0 0">Tocá un día para ver sus horarios libres. El estudio abre todos los días de 8 a 00.</p>
+  ${soon.length?`<h2 class="sec">En proyección</h2><div class="crew">${soon.map(p=>`<span>${esc(p.name)} · ${esc(p.day!==""&&p.day!=null?when(p):p.launch||"a confirmar")}</span>`).join("")}</div>`:""}`;
+}
+
 // ---------- listas ----------
 const LIST={
   projects:{fk:"vertical",sort:(a,b)=>(a.date||"9999").localeCompare(b.date||"9999"),row:p=>({t:p.title,s:[p.client,p.vertical,p.date?nice(p.date):""],r:money(budget(p).total,"ARS"),st:p.budgetStatus,circ:1})},
   sponsors:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:x.brand,s:[pName(x.program),x.sector,x.next],r:money(x.value,x.currency),st:x.status})},
   ads:{fk:"status",sort:(a,b)=>(b.start||"").localeCompare(a.start||""),row:x=>({t:x.name,s:[x.platform,x.target,x.start?nice(x.start)+(x.end?" al "+nice(x.end):""):""],r:money(x.budget,x.currency),st:x.status})},
+  invoices:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:pName(x.program)||x.client||x.concept,s:[x.program||x.client?x.concept:"",nice(x.date),x.number?"N.º "+x.number:"",x.status==="Facturada"&&x.due?(x.due<iso(new Date())?"venció el ":"vence el ")+nice(x.due):""],r:money(x.amount,x.currency),st:x.status})},
   expenses:{fk:"category",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:x.concept,s:[nice(x.date),pName(x.program),x.category,x.paidBy],r:money(x.amount,x.currency),st:x.status})},
   equipment:{fk:"category",sort:(a,b)=>(a.category||"").localeCompare(b.category||"")||(a.name||"").localeCompare(b.name||""),row:x=>({t:(x.qty>1?x.qty+" × ":"")+x.name,s:[x.category,x.sector,x.owner],r:x.valueUSD?money(x.valueUSD,"USD"):"",st:x.status})},
   staff:{fk:"kind",sort:(a,b)=>(a.order||99)-(b.order||99)||(a.name||"").localeCompare(b.name||""),row:x=>{const n=allPrograms().filter(p=>(p.crew||[]).some(c=>c.id===x.id)&&P_VIS.includes(p.status)).map(p=>p.name);return{t:x.name,s:[x.role,n.length?"Asignado a "+n.join(", "):"",x.contact],r:x.rate?money(x.rate,"ARS"):"",st:x.kind}}}
@@ -375,11 +626,12 @@ const LIST={
 function circuit(p){const i=STAGES.indexOf(p.stage);return `<div class="circuit" role="img" aria-label="Etapa: ${esc(p.stage||"")}">${STAGES.slice(0,4).map((s,k)=>`<i class="${k<=i?"on":""}"></i>`).join("")}</div>`}
 function viewList(c){
   const sc=SCHEMAS[c],cfg=LIST[c],fv=S.filter[c]||"",field=sc.fields.find(f=>f.k===cfg.fk);
-  let items=[...S.data[c]].sort(cfg.sort);if(fv)items=items.filter(x=>x[cfg.fk]===fv);
+  let items=[...S.data[c]].sort(cfg.sort);if(c==="invoices")items=items.filter(x=>(x.date||"").slice(0,7)===S.month||(x.status!=="Cobrada"&&(x.date||"").slice(0,7)<S.month));if(fv)items=items.filter(x=>x[cfg.fk]===fv);
   if(S.q){const q=norm(S.q);items=items.filter(x=>norm(Object.values(cfg.row(x)).flat().join(" ")+" "+(x.notes||"")).includes(q))}
   const opts=field.o.filter(o=>S.data[c].some(x=>x[cfg.fk]===o));let extra="";
   if(c==="expenses"&&items.length){const t=cur=>sum(items.filter(x=>(x.currency||"ARS")===cur),x=>x.amount);extra=`<div class="notice">Total de lo que ves: <b>${money(t("ARS"),"ARS")}</b>${t("USD")?` y <b>${money(t("USD"),"USD")}</b>`:""}</div>`}
   if(c==="projects")extra=`<div class="notice"><b>Nexo Produce</b> lo lleva Fabricio y <b>Nexo Social Media</b>, Micaela. Cada proyecto pasa de Dirección a Producción, y de ahí a Técnica.</div>`;
+  if(c==="invoices"){const t=st=>dual(items.filter(x=>x.status===st));extra=`${monthNav()}<div class="stats three">${["A facturar","Facturada","Cobrada"].map(st=>`<div class="panel"><div class="stat">${t(st)}<small>${{"A facturar":"A facturar","Facturada":"Facturado, sin cobrar","Cobrada":"Cobrado"}[st]}</small></div></div>`).join("")}</div><div class="actions" style="margin:0 0 14px"><button class="btn ghost" id="genInv">Preparar lo de ${MONTHS[+S.month.slice(5)-1]}</button></div><p class="ro">“Preparar” calcula las horas de aire del mes de cada programa por su valor. También ves lo que quedó sin cobrar de meses anteriores.</p>`}
   return `<div class="head"><h1>${MOD[c]}</h1><button class="btn" data-new="${c}">Agregar ${sc.one}</button></div>${extra}
   <input class="search" type="search" placeholder="Buscar" value="${esc(S.q)}" id="q" aria-label="Buscar">
   ${opts.length>1?`<div class="chips"><button class="chip" data-filter="${c}" data-val="" aria-pressed="${!fv}">Todo</button>${opts.map(o=>`<button class="chip" data-filter="${c}" data-val="${esc(o)}" aria-pressed="${fv===o}">${esc(o)}</button>`).join("")}</div>`:""}
@@ -397,11 +649,13 @@ function bindApp(root){
   on("[data-seg]",b=>{S.seg=b.dataset.seg;render()});
   on("[data-week]",b=>{const n=+b.dataset.week;S.week=n?addDays(S.week,7*n):mondayOf(new Date());render()});
   on("[data-month]",b=>{S.month=shiftMonth(S.month,+b.dataset.month);S.filter.shifts="";render()});
+  on("[data-day]",b=>{S.day=b.dataset.day;render();$("dayBox").scrollIntoView({block:"nearest"})});
+  on("[data-wage]",b=>openWage(S.data.staff.find(x=>x.id===b.dataset.wage)));on("[data-fee]",b=>openFee(program(b.dataset.fee)));
   on("[data-pay]",async b=>{b.disabled=true;try{await S.db.collection("shifts").doc(b.dataset.pay).update({status:"Pagada",paidAt:iso(new Date()),updatedBy:S.me.name,updatedAt:Date.now()});toast("Jornada pagada")}catch(x){b.disabled=false;fail(x)}});
-  on("#copyLiq",copyLiq);on("#ratesBtn",openRates);on("#moreBtn",openMore);on("#meBtn",openMore);
+  on("#copyLiq",copyLiq);on("#genInv",prepareInvoices);if(S.tab==="reports")bindReports(root,on);on("#ratesBtn",openRates);on("#moreBtn",openMore);on("#meBtn",openMore);
   const q=root.querySelector("#q");if(q)q.oninput=()=>{S.q=q.value;const pos=q.selectionStart;render();const n=$("q");n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}};
 }
-function open(c,id){if(c==="programs"){const p=program(id);if(p&&(boss()||P_VIS.includes(p.status)))openProgram(p);return}if(!boss())return;const it=S.data[c].find(x=>x.id===id);if(it)openForm(c,it)}
+function open(c,id){if(!boss())return;if(c==="programs"){const p=program(id);if(p)openProgram(p);return}const it=S.data[c].find(x=>x.id===id);if(it)openForm(c,it)}
 function openSheet(html){const d=$("dlg"),sh=$("sheet");S.form=null;sh.innerHTML=html;if(!d.open)d.showModal();sh.scrollTop=0;d.onclick=e=>{if(e.target===d&&!S.form)d.close()};return sh}
 function closeSheet(){$("dlg").close()}
 function fail(e){const c=e&&e.code;toast(c==="permission_denied"||c==="invalid_argument"?"Tu cuenta de Claude no tiene permiso para guardar":c==="quota_exceeded"?"La base llegó a su límite":"No se pudo guardar. Probá de nuevo.")}
@@ -414,7 +668,7 @@ function openMore(){
   sh.querySelector("#mTheme").onclick=toggleTheme;sh.querySelector("#mOut").onclick=logout;
 }
 function openUsers(){
-  const L=users(),sh=openSheet(`<h2>Usuarios y contraseñas</h2><div class="list">${L.map((m,i)=>`<button class="row" data-m="${i}"><div class="main"><div class="t">${esc(m.name)}</div><div class="s">${m.profile==="direccion"?"Acceso general":"Solo programas al aire y en proyección"}</div></div></button>`).join("")}</div>
+  const L=users(),sh=openSheet(`<h2>Usuarios y contraseñas</h2><div class="list">${L.map((m,i)=>`<button class="row" data-m="${i}"><div class="main"><div class="t">${esc(m.name)}</div><div class="s">${m.profile==="direccion"?"Acceso general":"Solo la grilla del mes y los horarios libres"}</div></div></button>`).join("")}</div>
   <p class="ro" style="margin:12px 0 0">${WEB?"Al cambiar una contraseña se cierran las sesiones abiertas de esa persona.":`Dirección tiene que tener el link compartido como Editor. Los demás, como Lector: así la base no les entrega presupuestos, jornadas ni gastos.`}</p>
   <div class="actions"><button class="btn ghost" id="add">Agregar usuario</button><div class="grow"></div><button class="btn ghost" id="x">Cerrar</button></div>`);
   sh.querySelector("#x").onclick=closeSheet;sh.querySelector("#add").onclick=()=>openUser(null);
@@ -423,7 +677,7 @@ function openUsers(){
 function openUser(m){
   const v=m||{},self=m&&m.id===S.me.id&&m._c===S.me._c;
   const sh=openSheet(`<h2>${m?esc(m.name):"Nuevo usuario"}</h2><form class="form"><label class="full" for="un">Nombre completo (es el usuario)<input id="un" value="${esc(v.name||"")}"></label><label class="full" for="ut">Cargo<input id="ut" value="${esc(v.title||"")}"></label>
-  ${m?"":`<label class="full" for="up">Acceso<select id="up"><option value="guests">Solo programas al aire y en proyección</option><option value="team">General, a todo</option></select></label>`}
+  ${m?"":`<label class="full" for="up">Acceso<select id="up"><option value="guests">Solo la grilla del mes y los horarios libres</option><option value="team">General, a todo</option></select></label>`}
   <label class="full" for="uw">${m?"Contraseña nueva (vacía: no cambia)":"Contraseña"}<input id="uw" type="password" autocomplete="new-password"></label></form>
   <div class="actions">${m&&!self?'<button class="btn danger" id="del">Quitar usuario</button>':""}<div class="grow"></div><button class="btn ghost" id="x">Volver</button><button class="btn" id="ok">Guardar</button></div>`);
   sh.querySelector("#x").onclick=openUsers;
@@ -455,7 +709,7 @@ function openForm(c,item,draft){
     else input=`<input id="${id}" name="${f.k}" type="${f.t}" value="${esc(f.t==="color"?hex6(val,"#001A70"):val)}" ${f.ph?`placeholder="${esc(f.ph)}"`:""} ${f.t==="number"?'inputmode="decimal" step="any" min="0"':""}>`;
     return `<label class="${cl}" for="${id}">${esc(f.l)}${input}</label>`;
   };
-  const sh=openSheet(`<h2>${item?esc(item.title||item.name||item.brand||item.concept||staffName(item.person)||sc.one):(["partida","jornada","pauta","persona"].includes(sc.one)?"Nueva ":"Nuevo ")+sc.one}</h2>
+  const sh=openSheet(`<h2>${item?esc(item.title||item.name||item.brand||item.concept||staffName(item.person)||sc.one):(["partida","jornada","pauta","persona","factura"].includes(sc.one)?"Nueva ":"Nuevo ")+sc.one}</h2>
    ${item&&item.updatedBy?`<p class="ro" style="margin:-6px 0 12px">Última modificación: ${esc(item.updatedBy)}${item.approvedBy?` · Aprobó: ${esc(item.approvedBy)}`:""}</p>`:""}
    <form class="form" id="f" novalidate>${sc.fields.map(field).join("")}</form>
    <div class="actions">${item&&c!=="programs"?'<button class="btn danger" id="del">Borrar</button>':""}<div class="grow"></div><button class="btn ghost" id="cancel">Cancelar</button>${item&&(item.budgetStatus==="Para aprobar"||c==="budgets"&&item.status==="Para aprobar")?'<button class="btn gold" id="approve">Aprobar</button>':""}<button class="btn" id="save">${item?"Guardar cambios":"Guardar"}</button></div>`);
@@ -478,14 +732,15 @@ function openForm(c,item,draft){
     const d=Object.assign(collect(),extra||{}),miss=sc.fields.find(f=>f.req&&(d[f.k]===""||d[f.k]==null));if(miss)return toast("Falta completar: "+miss.l);
     if(d.start&&d.end&&d.start===d.end)return toast("El inicio y el fin no pueden ser iguales");
     if(c==="projects"&&d.budgetStatus==="Aprobado"&&!d.approvedBy&&!(item&&item.budgetStatus==="Aprobado")){d.approvedBy=S.me.name;d.approvedAt=Date.now()}
-    if(c==="shifts"&&d.status==="Pagada"&&!d.paidAt)d.paidAt=iso(new Date());
+    if((c==="shifts"&&d.status==="Pagada"||c==="invoices"&&d.status==="Cobrada")&&!d.paidAt)d.paidAt=iso(new Date());
     const keep=item?Object.assign({},item):{createdAt:Date.now(),createdBy:S.me.name};delete keep.id;
     const out=Object.assign(keep,d,{updatedAt:Date.now(),updatedBy:S.me.name});btn.disabled=true;
     try{
       if(c==="programs"){
-        const notes=out.notes;delete out.notes;const ref=item?item.id:S.db.collection("programs").doc().id,to=P_VIS.includes(out.status)?"programs":"programs_off",other=to==="programs"?"programs_off":"programs";
-        if(!item)out.order=50;
-        await S.db.collection(to).doc(ref).set(out);if(item&&S.data[other].some(x=>x.id===ref))await S.db.collection(other).doc(ref).delete();
+        const notes=out.notes;delete out.notes;const ref=item?item.id:S.db.collection("programs").doc().id,was=!!item&&item.status==="Al aire",now=out.status==="Al aire",tk=iso(new Date());
+        if(!item)out.order=50;if(now)out.to="";else if(was)out.to=tk;
+        await putProgram(ref,out);
+        if(was!==now)await S.db.collection("moves").add(moveData(Object.assign({id:ref},out),now?"Alta":"Baja",now?out.from||tk:tk,"",feeOf(ref,tk.slice(0,7))));
         await S.db.collection("programs_notes").doc(ref).set({text:notes||""});
       }else if(item)await S.db.collection(c).doc(item.id).set(out);else await S.db.collection(c).add(out);
       closeSheet();toast(msg||(item?"Cambios guardados":"Listo, quedó cargado"));
@@ -524,12 +779,12 @@ async function start(state){
   const auth=()=>{
     if(!S.loaded.team||!S.loaded.guests)return;
     if(S.me){const m=users().find(u=>u._c===S.me._c&&u.id===S.me.id);if(m)S.me=m;else{clearSession();S.me=null}}
-    else if(first&&sid){const m=users().find(u=>u._c+"/"+u.id===sid);if(m){S.me=m;if(boss())subscribeAdmin()}}
+    else if(first&&sid){const m=users().find(u=>u._c+"/"+u.id===sid);if(m){S.me=m;if(boss())subscribeAdmin();else sub("events")}}
     first=false;S.dbState="ready";
   };
   ["team","guests"].forEach(c=>sub(c,auth));sub("programs");
 }
 const hot=window.claude&&window.claude.hot;
-if(hot&&hot.snapshot)hot.snapshot(()=>({tab:S.tab,month:S.month,form:S.form?{c:S.form.c,id:S.form.id,data:S.form.collect()}:null}));
+if(hot&&hot.snapshot)hot.snapshot(()=>({tab:S.tab,month:S.month,form:S.form&&S.form.c?{c:S.form.c,id:S.form.id,data:S.form.collect()}:null}));
 if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data);
 })();
