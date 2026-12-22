@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contanos tu proyecto · Nexo Studios</title>
+<meta name="description" content="Podcast, streaming, live sessions, contenido para redes y más. Contanos qué querés hacer y te armamos una propuesta.">
+<meta name="theme-color" content="#05070b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Nexo Studios · cuestionario para potenciales clientes.
+   Marca: negro de estudio, azul eléctrico #3d7bff, rojo de la X #ff3b3b; Sora (títulos), Barlow Condensed (etiquetas), Inter (texto).
+   Pensado primero para el celular: un paso por pantalla, botones grandes. */
+:root{color-scheme:dark;--bg:#05070b;--card:#0e131b;--card2:#121926;--linea:#222a37;--tx:#eef1f6;--tx2:#c3cad6;--mut:#8b95a6;
+  --azul:#3d7bff;--azul2:#6c9bff;--rojo:#ff3b3b;--oro:#e7b24a;--ok:#35d07f;
+  --sora:"Sora","Inter",system-ui,sans-serif;--cond:"Barlow Condensed","Arial Narrow",sans-serif;--inter:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(900px 700px at 0% 0%,rgba(61,123,255,.16),transparent 60%),radial-gradient(800px 600px at 100% 100%,rgba(255,59,59,.09),transparent 60%),var(--bg) fixed;
+  color:var(--tx);font:16px/1.55 var(--inter);min-height:100vh;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left)) 120px max(18px,env(safe-area-inset-right))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0 10px}
+header img{height:34px;width:auto}
+header a{color:var(--mut);font-size:14px;text-decoration:none}
+header a:hover{color:var(--tx)}
+.kick{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--azul2);display:flex;align-items:center;gap:12px;margin:26px 0 12px}
+.kick::before{content:"";width:34px;height:3px;background:var(--rojo)}
+h1{font-family:var(--sora);font-weight:800;font-size:clamp(34px,7vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0 0 16px}
+h1 em{font-style:normal;color:var(--azul2)}
+.lead{font-size:18px;color:var(--tx2);margin:0 0 22px;max-width:36em}
+.sellos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.sellos span{font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--tx2);border:1px solid var(--linea);background:var(--card);border-radius:99px;padding:6px 12px}
+/* progreso */
+.prog{position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 70%,transparent);padding:14px 0 18px;margin-top:18px}
+.prog .barra{height:6px;border-radius:99px;background:var(--linea);overflow:hidden}
+.prog .barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--azul),var(--rojo));transition:width .35s ease}
+.prog .txt{display:flex;justify-content:space-between;font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--mut);margin-top:8px}
+/* pasos */
+.paso{display:none;animation:entra .35s ease}
+.paso.activo{display:block}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h2{font-family:var(--sora);font-weight:800;font-size:clamp(26px,5vw,36px);line-height:1.08;letter-spacing:-.015em;margin:4px 0 8px}
+.paso>.nota{color:var(--mut);margin:0 0 18px}
+.preg{background:var(--card);border:1px solid var(--linea);border-radius:18px;padding:20px 18px 18px;margin:0 0 16px;position:relative}
+.preg.error{border-color:var(--rojo)}
+.preg h3{font-family:var(--sora);font-weight:700;font-size:19px;line-height:1.25;margin:0 0 4px}
+.preg .ayuda{color:var(--mut);font-size:14px;margin:0 0 14px}
+.preg .ayuda b{color:var(--tx2);font-weight:600}
+.req{color:var(--rojo);font-weight:700}
+.opc{display:flex;flex-wrap:wrap;gap:8px}
+.opc.grande{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;align-items:start}
+.chip{appearance:none;font:inherit;font-size:15px;font-weight:500;color:var(--tx);background:var(--card2);border:1.5px solid var(--linea);border-radius:12px;padding:10px 14px;cursor:pointer;text-align:left;
+  transition:border-color .15s,background .15s,transform .1s;display:flex;align-items:flex-start;gap:10px;line-height:1.3}
+.chip:hover{border-color:#3a4558}
+.chip:active{transform:scale(.98)}
+.chip:focus-visible{outline:3px solid var(--azul2);outline-offset:2px}
+.chip .tic{flex:none;width:18px;height:18px;border-radius:5px;border:1.5px solid #4a5568;margin-top:1px;display:grid;place-items:center}
+.chip.uno .tic{border-radius:50%}
+.chip[aria-pressed="true"]{border-color:var(--azul);background:rgba(61,123,255,.14)}
+.chip[aria-pressed="true"] .tic{background:var(--azul);border-color:var(--azul)}
+.chip[aria-pressed="true"] .tic::after{content:"";width:8px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg)}
+.chip .cuerpo{display:flex;flex-direction:column;gap:3px}
+.chip .cuerpo b{font-weight:600}
+.chip .cuerpo small{color:var(--mut);font-size:13px;line-height:1.35}
+.chip .ya{display:none;margin-top:8px;padding:9px 11px;border-radius:9px;background:rgba(231,178,74,.09);border:1px solid rgba(231,178,74,.32);font-size:13px;color:var(--tx2);line-height:1.4}
+.chip[aria-pressed="true"] .ya{display:block}
+.chip .ya i{font-style:normal;font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--oro);font-size:12px;display:block;margin-bottom:3px}
+.chip .ya span{display:block;padding-left:12px;position:relative}
+.chip .ya span::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--oro)}
+.propia{margin-top:12px}
+.propia label{display:block;font-size:14px;color:var(--tx2);font-weight:600;margin:0 0 6px}
+textarea,input[type=text],input[type=email],input[type=tel],input[type=date],select{width:100%;font:16px/1.45 var(--inter);color:var(--tx);background:var(--bg);border:1.5px solid var(--linea);border-radius:12px;padding:12px 14px}
+textarea{min-height:86px;resize:vertical}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--azul)}
+.cuenta{display:block;text-align:right;font-size:12px;color:var(--mut);margin-top:4px;font-variant-numeric:tabular-nums}
+.cuenta.casi{color:var(--oro)}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.campos .full{grid-column:1/-1}
+.campo label{display:block;font-size:14px;font-weight:600;color:var(--tx2);margin:0 0 6px}
+.campo small{display:block;color:var(--mut);font-size:13px;margin-top:5px}
+.err{color:#ff7b7b;font-size:14px;margin:10px 0 0;display:none}
+.preg.error .err{display:block}
+.priv{font-size:13px;color:var(--mut);margin:6px 0 0}
+.oculto{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+/* navegación */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:linear-gradient(transparent,var(--bg) 35%);padding:26px max(18px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-right))}
+.nav .in{max-width:760px;margin:0 auto;display:flex;gap:10px}
+.btn{appearance:none;font:600 17px/1 var(--inter);border-radius:14px;padding:16px 20px;cursor:pointer;border:1.5px solid var(--linea);background:var(--card);color:var(--tx)}
+.btn.prim{flex:1;background:var(--azul);border-color:var(--azul);color:#fff}
+.btn.prim:hover{background:#2f6cf0}
+.btn:disabled{opacity:.55;cursor:default}
+.btn:focus-visible{outline:3px solid var(--azul2);outline-offset:2px}
+/* resumen y gracias */
+.resumen{background:var(--card);border:1px solid var(--linea);border-radius:18px;padding:6px 18px}
+.resumen div{padding:12px 0;border-bottom:1px solid var(--linea)}
+.resumen div:last-child{border-bottom:0}
+.resumen dt{font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--mut)}
+.resumen dd{margin:3px 0 0;color:var(--tx);white-space:pre-wrap;overflow-wrap:anywhere}
+.gracias{text-align:left;padding-top:10px}
+.gracias .ok{width:64px;height:64px;border-radius:50%;background:rgba(53,208,127,.15);border:2px solid var(--ok);display:grid;place-items:center;margin:20px 0}
+.gracias .ok::after{content:"";width:22px;height:12px;border:3px solid var(--ok);border-top:0;border-right:0;transform:translateY(-3px) rotate(-45deg)}
+.contacto{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.contacto a{color:var(--tx);text-decoration:none;border:1px solid var(--linea);background:var(--card);border-radius:12px;padding:12px 16px;font-weight:600}
+.contacto a:hover{border-color:var(--azul)}
+footer{color:var(--mut);font-size:13px;margin-top:40px;border-top:1px solid var(--linea);padding-top:16px}
+@media (max-width:560px){.campos{grid-template-columns:1fr}.opc.grande{grid-template-columns:1fr}.lead{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.paso{animation:none}.prog .barra i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="img/nexo.png" alt="Nexo Studios" width="124" height="34">
+    <a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener">@nexo.studios.ar</a>
+  </header>
+
+  <div id="intro">
+    <p class="kick">Contanos tu proyecto</p>
+    <h1>¿Qué querés <em>hacer</em> con nosotros?</h1>
+    <p class="lead">Podcast, streaming, live sessions, contenido para redes, gráfica, web… Respondé unas preguntas (son 5 minutos) y con eso te armamos una propuesta a medida. En cada pregunta podés elegir una opción o escribir la tuya.</p>
+    <div class="sellos"><span>Estudio propio · San Martín</span><span>Una grabación, cuatro salidas</span><span>Vivo · VOD · Clips · Podcast</span></div>
+  </div>
+
+  <div class="prog" aria-hidden="true"><div class="barra"><i id="barra"></i></div><div class="txt"><span id="pasoTxt"></span><span id="pasoNom"></span></div></div>
+
+  <form id="form" novalidate autocomplete="on">
+    <div id="pasos"></div>
+    <!-- trampa para robots: una persona no ve este campo -->
+    <div class="oculto" aria-hidden="true"><label>No completar <input type="text" name="sitio_web_2" id="trampa" tabindex="-1" autocomplete="off"></label></div>
+  </form>
+
+  <section class="paso gracias" id="gracias" aria-live="polite">
+    <div class="ok" aria-hidden="true"></div>
+    <h2 id="gTit">¡Listo, gracias!</h2>
+    <p class="lead" id="gTxt">Recibimos tu proyecto. Te escribimos en los próximos días hábiles para charlarlo y armarte una propuesta.</p>
+    <div class="contacto">
+      <a id="gWa" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+      <a href="https://www.instagram.com/nexo.studios.ar/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.nexostudios.com.ar" target="_blank" rel="noopener">nexostudios.com.ar</a>
+    </div>
+  </section>
+
+  <footer>Nexo Studios · Hipólito Yrigoyen 4716, San Martín, Buenos Aires · Historias que conectan.</footer>
+</div>
+
+<nav class="nav" id="nav"><div class="in">
+  <button type="button" class="btn" id="atras">Atrás</button>
+  <button type="button" class="btn prim" id="sigue">Empezar</button>
+</div></nav>
+
+<script>
+"use strict";
+/* =====================================================================
+   CONFIGURACIÓN
+   - ENVIO: la URL de la app web de Google Apps Script que guarda cada respuesta en la planilla
+     (ver README.md). Mientras esté vacía, al enviar se ofrece mandar el resumen por WhatsApp.
+   - WHATSAPP: número de Nexo para el botón de contacto, solo dígitos con código de país.
+   ===================================================================== */
+var ENVIO = "";
+var WHATSAPP = "5491173434292";
+
+/* Proyectos que Nexo ya hizo, por tipo. Aparecen debajo de cada opción elegida ("Ya lo hicimos").
+   Revisar antes de difundir: este listado es público. */
+var HICIMOS = {
+  streaming: ["Tercer Tiempo: mesa de seis, fútbol y amigos, en vivo miércoles y domingos", "El Motivo: magazine de entrevistas para Somos Como Somos, con co-conducción en vivo desde Bogotá", "Crearte: cultura de San Martín, los lunes en vivo", "Hablemos de Mecánica: programa de autos con sponsors y trivia en vivo"],
+  entrevistas: ["El Motivo: entrevistas a gente que armó algo desde cero", "Crearte: entrevistas a artistas y gestores culturales"],
+  live: ["La Previa Tropical: especial de cumbia con bandas en vivo", "Una más y nos vamos: rockola en vivo con piano, reversiones y mashups", "Crearte: música en vivo en el estudio"],
+  kids: ["Pequeños Grandes Sabios: streaming con una mesa de chicos"],
+  grafica: ["Tercer Tiempo: consola de zócalos, mosca y temas especiales (Navidad, Summer)", "Hablemos de Mecánica: zócalos de panelistas y sponsors", "Crearte y La Previa Tropical: gráfica animada para vMix"],
+  juegos: ["Tercer Tiempo: trivia «Thor pregunta, Hulk castiga» y botonera de sonido en vivo", "Hablemos de Mecánica: trivia para la audiencia"],
+  redes: ["Tercer Tiempo: reels «Analizando el reel» y piezas de sorteos con sponsors"],
+  sponsors: ["Tercer Tiempo: sorteos y anuncios de marcas del barrio dentro del programa"],
+  marca: ["3T Cooperativa de Trabajo: identidad visual y sitio web", "Una más y nos vamos: logo animado y paquete gráfico"],
+  web: ["3T Cooperativa de Trabajo: sitio institucional", "BBM Store: tienda online con pedidos por WhatsApp"]
+};
+
+/* ---------------------------------------------------------------------
+   Preguntas. tipo: "multi" (varias), "uno" (una sola). Toda pregunta con opciones
+   suma un campo "Escribí la tuya" de hasta 500 caracteres.
+   --------------------------------------------------------------------- */
+var PASOS = [
+  { nom: "Qué querés hacer", tit: "¿Qué tenés en mente?", nota: "Elegí todo lo que te interese. Al marcar una opción te mostramos lo que ya hicimos de ese tipo.",
+    pregs: [
+      { id: "servicios", tipo: "multi", grande: true, req: true, tit: "¿Qué te gustaría hacer?", ayuda: "Podés elegir varias.",
+        ops: [
+          { v: "Podcast", d: "Charla o entrevistas en audio y video, para Spotify y YouTube.", h: "entrevistas" },
+          { v: "Streaming en vivo", d: "Un programa en vivo por YouTube, Twitch, Kick o Instagram.", h: "streaming" },
+          { v: "Live session", d: "Música en vivo en el estudio: banda, acústico o DJ.", h: "live" },
+          { v: "Entrevistas o mesa de debate", d: "Formato de charla con invitados o panelistas.", h: "entrevistas" },
+          { v: "Programa de marca", d: "Un ciclo propio de tu empresa o emprendimiento.", h: "sponsors" },
+          { v: "Contenido para redes", d: "Reels, clips verticales, fotos y gestión de cuentas.", h: "redes" },
+          { v: "Gráfica para transmisiones", d: "Mosca, zócalos, placas y animaciones en vivo.", h: "grafica" },
+          { v: "Trivias y juegos en vivo", d: "Dinámicas con la audiencia durante el programa.", h: "juegos" },
+          { v: "Identidad visual", d: "Logo, paleta, tipografías y manual de marca.", h: "marca" },
+          { v: "Web o tienda online", d: "Sitio institucional o ecommerce.", h: "web" },
+          { v: "Contenido para chicos y familias", d: "Formatos infantiles o familiares.", h: "kids" },
+          { v: "Alquilar el estudio", d: "Horas de estudio con técnica, con o sin producción." }
+        ] }
+    ] },
+  { nom: "Tu proyecto", tit: "Contanos del proyecto", nota: "Así entendemos desde dónde arrancamos.",
+    pregs: [
+      { id: "etapa", tipo: "uno", req: true, tit: "¿En qué etapa está?", ops: [
+        { v: "Es una idea", d: "Todavía no hay nada armado." },
+        { v: "Tengo el formato pensado", d: "Sé qué quiero hacer, falta producirlo." },
+        { v: "Ya lo hago y quiero mejorarlo", d: "Sale en otro lado y busco subir el nivel." },
+        { v: "Necesito todo, de cero", d: "Idea, nombre, imagen y producción." } ] },
+      { id: "tema", tipo: "multi", tit: "¿De qué trata?", ayuda: "Elegí el tema o contalo con tus palabras abajo.", ops: [
+        { v: "Deportes" }, { v: "Música" }, { v: "Cultura y arte" }, { v: "Negocios y emprendimiento" }, { v: "Salud y bienestar" }, { v: "Humor y entretenimiento" },
+        { v: "Actualidad y política" }, { v: "Tecnología y gaming" }, { v: "Autos y mecánica" }, { v: "Gastronomía" }, { v: "Educación" }, { v: "Mi marca o empresa" } ] },
+      { id: "objetivo", tipo: "multi", req: true, tit: "¿Qué querés lograr?", ops: [
+        { v: "Armar comunidad" }, { v: "Vender o dar a conocer mi marca" }, { v: "Sumar sponsors y monetizar" }, { v: "Posicionarme como referente" },
+        { v: "Difundir mi música o mi arte" }, { v: "Comunicación institucional" }, { v: "Probar un piloto para venderlo" } ] },
+      { id: "publico", tipo: "multi", tit: "¿A quién le habla?", ops: [
+        { v: "Jóvenes (18 a 30)" }, { v: "Adultos (30 a 50)" }, { v: "Más de 50" }, { v: "Chicos y familias" }, { v: "Mujeres" }, { v: "Empresas y profesionales" }, { v: "Mi barrio o mi ciudad" }, { v: "Latinoamérica y España" } ] }
+    ] },
+  { nom: "Formato", tit: "¿Cómo te lo imaginás?", nota: "Si no lo sabés todavía, elegí «No sé» y lo vemos juntos.",
+    pregs: [
+      { id: "frecuencia", tipo: "uno", req: true, tit: "¿Cada cuánto?", ops: [
+        { v: "Una sola vez", d: "Un especial, un evento o un lanzamiento." }, { v: "Semanal" }, { v: "Quincenal" }, { v: "Mensual" },
+        { v: "Una temporada", d: "Un ciclo con fecha de cierre." }, { v: "No sé todavía" } ] },
+      { id: "duracion", tipo: "uno", tit: "¿Cuánto dura cada emisión?", ops: [
+        { v: "Menos de 30 minutos" }, { v: "30 a 60 minutos" }, { v: "1 a 2 horas" }, { v: "Más de 2 horas" }, { v: "No sé todavía" } ] },
+      { id: "personas", tipo: "uno", tit: "¿Cuántas personas al aire?", ayuda: "Tenemos escritorio para hasta seis personas, set de entrevistas y set para música.", ops: [
+        { v: "1 persona" }, { v: "2 personas" }, { v: "3 o 4 personas" }, { v: "5 o 6 personas" }, { v: "Una banda o músicos" }, { v: "Varía según el invitado" } ] },
+      { id: "vivo", tipo: "uno", tit: "¿En vivo o grabado?", ops: [
+        { v: "En vivo" }, { v: "Grabado para publicar después" }, { v: "Las dos cosas" }, { v: "No sé todavía" } ] },
+      { id: "plataformas", tipo: "multi", tit: "¿Dónde se va a ver o escuchar?", ops: [
+        { v: "YouTube" }, { v: "Instagram" }, { v: "TikTok" }, { v: "Spotify" }, { v: "Twitch" }, { v: "Kick" }, { v: "Facebook" }, { v: "Canal de TV o radio" }, { v: "Mi web" } ] }
+    ] },
+  { nom: "Qué necesitás", tit: "¿Qué necesitás de nosotros?", nota: "Producimos, grabamos, editamos y publicamos en la misma casa. Elegí lo que te sirva.",
+    pregs: [
+      { id: "necesita", tipo: "multi", req: true, tit: "¿Qué parte querés que hagamos?", ops: [
+        { v: "Estudio y técnica", d: "Cámaras, audio y emisión." }, { v: "Producción", d: "Rutina, tiempos e invitados." }, { v: "Edición del episodio" },
+        { v: "Clips verticales para redes" }, { v: "Versión podcast en audio" }, { v: "Gráfica en vivo" }, { v: "Logo e identidad" },
+        { v: "Manejo de redes y publicación" }, { v: "Publicidad paga (Meta / Google)" }, { v: "Buscar sponsors" }, { v: "Todo, llave en mano" } ] },
+      { id: "inicio", tipo: "uno", req: true, tit: "¿Para cuándo?", ops: [
+        { v: "Lo antes posible" }, { v: "Este mes" }, { v: "En 1 a 3 meses" }, { v: "En más de 3 meses" }, { v: "Tengo una fecha puntual", fecha: true }, { v: "Todavía no sé" } ] },
+      { id: "presupuesto", tipo: "uno", tit: "¿Tenés un presupuesto pensado?", ayuda: "Nos ayuda a proponerte lo que mejor encaje. No es un compromiso.", ops: [
+        { v: "Sí, tengo un monto definido", d: "Contanos cuánto abajo." }, { v: "Quiero que me coticen", d: "Prefiero ver opciones." }, { v: "Busco sponsors para financiarlo" }, { v: "Prefiero hablarlo" } ] },
+      { id: "conocio", tipo: "uno", tit: "¿Cómo nos conociste?", ops: [
+        { v: "Instagram" }, { v: "Vi un programa hecho en Nexo" }, { v: "Me lo recomendaron" }, { v: "Google" }, { v: "Pasé por el estudio" } ] }
+    ] },
+  { nom: "Contacto", tit: "¿Cómo te contactamos?", nota: "Dejanos un mail; si preferís otra forma, completala y listo.", contacto: true, pregs: [] },
+  { nom: "Revisar", tit: "Revisá y enviá", nota: "Esto es lo que nos vas a mandar. Podés volver atrás para cambiar algo.", resumen: true, pregs: [] }
+];
+
+/* ---------- estado y guardado de borrador en este navegador ---------- */
+var CLAVE = "nexo-cuestionario-v1";
+var R = { sel: {}, propia: {}, fecha: "", c: {} };
+try { var g = JSON.parse(localStorage.getItem(CLAVE) || "null"); if (g && g.sel) R = Object.assign(R, g); } catch (e) {}
+function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(R)); } catch (e) {} }
+
+var $ = function (id) { return document.getElementById(id); };
+function el(tag, attrs, hijos) {
+  var n = document.createElement(tag);
+  if (attrs) for (var k in attrs) { if (k === "text") n.textContent = attrs[k]; else if (k === "class") n.className = attrs[k]; else n.setAttribute(k, attrs[k]); }
+  (hijos || []).forEach(function (h) { if (h) n.appendChild(typeof h === "string" ? document.createTextNode(h) : h); });
+  return n;
+}
+var MAX = 500;
+function campoPropio(id, etiqueta, ph) {
+  var ta = el("textarea", { id: "pr-" + id, maxlength: String(MAX), placeholder: ph || "Escribí acá con tus palabras (opcional)", rows: "3" });
+  ta.value = R.propia[id] || "";
+  var cuenta = el("span", { class: "cuenta", "aria-live": "polite" });
+  function pintar() { var n = ta.value.length; cuenta.textContent = n + " / " + MAX; cuenta.classList.toggle("casi", n > MAX - 50); }
+  ta.addEventListener("input", function () { R.propia[id] = ta.value.slice(0, MAX); guardar(); pintar(); limpiarError(id); });
+  pintar();
+  return el("div", { class: "propia" }, [el("label", { for: "pr-" + id, text: etiqueta || "Otra opción o más detalle" }), ta, cuenta]);
+}
+
+/* ---------- armar los pasos ---------- */
+var cont = $("pasos");
+PASOS.forEach(function (P, i) {
+  var sec = el("section", { class: "paso", id: "paso-" + i, "aria-labelledby": "t-" + i });
+  sec.appendChild(el("h2", { id: "t-" + i, text: P.tit }));
+  if (P.nota) sec.appendChild(el("p", { class: "nota", text: P.nota }));
+  P.pregs.forEach(function (Q) { sec.appendChild(armarPregunta(Q)); });
+  if (P.contacto) sec.appendChild(armarContacto());
+  if (P.resumen) sec.appendChild(el("dl", { class: "resumen", id: "resumen" }));
+  cont.appendChild(sec);
+});
+
+function armarPregunta(Q) {
+  var caja = el("fieldset", { class: "preg", id: "q-" + Q.id, style: "border:1px solid var(--linea)" });
+  var tit = el("h3", null, [Q.tit, Q.req ? el("span", { class: "req", text: " *", title: "Obligatoria" }) : null]);
+  caja.appendChild(el("legend", { class: "oculto", text: Q.tit }));
+  caja.appendChild(tit);
+  caja.appendChild(el("p", { class: "ayuda", text: Q.ayuda || (Q.tipo === "multi" ? "Podés elegir varias." : "Elegí una.") }));
+  var lista = el("div", { class: "opc" + (Q.grande ? " grande" : ""), role: "group", "aria-label": Q.tit });
+  var sel = R.sel[Q.id] || (R.sel[Q.id] = []);
+  var fechaCaja = null;
+  Q.ops.forEach(function (o) {
+    var b = el("button", { type: "button", class: "chip" + (Q.tipo === "uno" ? " uno" : ""), "aria-pressed": sel.indexOf(o.v) >= 0 ? "true" : "false" },
+      [el("span", { class: "tic", "aria-hidden": "true" }), el("span", { class: "cuerpo" }, [el("b", { text: o.v }), o.d ? el("small", { text: o.d }) : null, yaHicimos(o.h)])]);
+    b.addEventListener("click", function () {
+      var s = R.sel[Q.id], i = s.indexOf(o.v);
+      if (Q.tipo === "uno") { R.sel[Q.id] = i >= 0 ? [] : [o.v]; lista.querySelectorAll(".chip").forEach(function (x) { x.setAttribute("aria-pressed", "false"); }); if (i < 0) b.setAttribute("aria-pressed", "true"); }
+      else { if (i >= 0) s.splice(i, 1); else s.push(o.v); b.setAttribute("aria-pressed", i >= 0 ? "false" : "true"); }
+      guardar(); limpiarError(Q.id); if (fechaCaja) fechaCaja.style.display = R.sel[Q.id].indexOf(o.v) >= 0 || tieneFecha(Q) ? "block" : "none";
+    });
+    lista.appendChild(b);
+    if (o.fecha) {
+      var inp = el("input", { type: "date", id: "fecha-" + Q.id, "aria-label": "Fecha" }); inp.value = R.fecha || "";
+      inp.addEventListener("input", function () { R.fecha = inp.value; guardar(); });
+      fechaCaja = el("div", { class: "propia", style: "display:none" }, [el("label", { for: "fecha-" + Q.id, text: "¿Qué fecha?" }), inp]);
+    }
+  });
+  caja.appendChild(lista);
+  if (fechaCaja) { caja.appendChild(fechaCaja); if (tieneFecha(Q)) fechaCaja.style.display = "block"; }
+  var ph = Q.id === "presupuesto" ? "Ej.: un monto aproximado por episodio o por mes (opcional)" : Q.id === "servicios" ? "Ej.: un podcast de entrevistas con una live session al final de cada episodio" : null;
+  caja.appendChild(campoPropio(Q.id, Q.id === "servicios" ? "¿Otra idea? Contala con tus palabras" : Q.id === "presupuesto" ? "Detalle del presupuesto" : "Otra opción o más detalle", ph));
+  caja.appendChild(el("p", { class: "err", text: "Elegí una opción o escribí la tuya." }));
+  return caja;
+}
+/* "Ya lo hicimos": los proyectos de Nexo de ese tipo, dentro de la opción; se ven al elegirla */
+function yaHicimos(h) {
+  if (!h || !HICIMOS[h] || !HICIMOS[h].length) return null;
+  return el("span", { class: "ya" }, [el("i", { text: "Ya lo hicimos en Nexo" })].concat(HICIMOS[h].map(function (t) { return el("span", { text: t }); })));
+}
+function fechaAR(f) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(f || ""); return m ? m[3] + "/" + m[2] + "/" + m[1] : f; }
+function tieneFecha(Q) { return Q.ops.some(function (o) { return o.fecha && (R.sel[Q.id] || []).indexOf(o.v) >= 0; }); }
+function armarContacto() {
+  var caja = el("div", { class: "preg", id: "q-contacto" });
+  var c = R.c;
+  function campo(id, etiqueta, tipo, extra, full, ayuda) {
+    var a = { type: tipo, id: "c-" + id, name: id }; for (var k in (extra || {})) a[k] = extra[k];
+    var i = el("input", a); i.value = c[id] || "";
+    i.addEventListener("input", function () { c[id] = i.value; guardar(); limpiarError("contacto"); });
+    return el("div", { class: "campo" + (full ? " full" : "") }, [el("label", { for: "c-" + id, text: etiqueta }), i, ayuda ? el("small", { text: ayuda }) : null]);
+  }
+  var prefSel = el("select", { id: "c-pref", name: "pref" });
+  ["Mail", "WhatsApp", "Llamada", "Instagram"].forEach(function (p) { var o = el("option", { value: p, text: p }); if (c.pref === p) o.selected = true; prefSel.appendChild(o); });
+  prefSel.addEventListener("change", function () { c.pref = prefSel.value; guardar(); });
+  var grilla = el("div", { class: "campos" }, [
+    campo("nombre", "Nombre", "text", { autocomplete: "name", maxlength: "120" }, false),
+    campo("proyecto", "Proyecto, marca o empresa", "text", { autocomplete: "organization", maxlength: "120" }, false),
+    campo("mail", "Mail *", "email", { autocomplete: "email", inputmode: "email", maxlength: "160", placeholder: "tu@mail.com" }, true, "Es la forma principal de contactarte. Si no tenés o no querés dejarlo, completá «Otra forma de contactarte»."),
+    campo("tel", "Teléfono o WhatsApp (opcional)", "tel", { autocomplete: "tel", inputmode: "tel", maxlength: "40", placeholder: "+54 9 11 …" }, false),
+    el("div", { class: "campo" }, [el("label", { for: "c-pref", text: "¿Cómo preferís que te contactemos?" }), prefSel]),
+    campo("otro", "Otra forma de contactarte", "text", { maxlength: "160", placeholder: "Ej.: @tuusuario en Instagram" }, true, "Solo si no dejás mail."),
+    campo("redes", "Tu Instagram, canal o web (opcional)", "text", { maxlength: "200", placeholder: "Para conocer lo que ya hacés" }, true)
+  ]);
+  caja.appendChild(grilla);
+  caja.appendChild(campoPropio("comentarios", "¿Algo más que quieras contarnos?", "Referencias, programas que te gustan, dudas… (opcional)"));
+  caja.appendChild(el("p", { class: "err", id: "errContacto", text: "Dejanos un mail válido o completá otra forma de contactarte." }));
+  caja.appendChild(el("p", { class: "priv", text: "Usamos estos datos solo para responderte sobre tu proyecto. No los compartimos con nadie." }));
+  return caja;
+}
+
+/* ---------- validación ---------- */
+function limpiarError(id) { var q = $("q-" + id); if (q) q.classList.remove("error"); }
+function mailOk(m) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(m || "").trim()); }
+function validar(i) {
+  var P = PASOS[i], primero = null;
+  P.pregs.forEach(function (Q) {
+    if (!Q.req) return;
+    var ok = (R.sel[Q.id] || []).length > 0 || (R.propia[Q.id] || "").trim().length > 0;
+    $("q-" + Q.id).classList.toggle("error", !ok); if (!ok && !primero) primero = $("q-" + Q.id);
+  });
+  if (P.contacto) {
+    var m = (R.c.mail || "").trim(), otro = (R.c.otro || "").trim(), tel = (R.c.tel || "").trim();
+    var ok = m ? mailOk(m) : (otro.length >= 3 || tel.replace(/\D/g, "").length >= 8);
+    $("errContacto").textContent = m && !mailOk(m) ? "Revisá el mail: parece que le falta algo." : "Dejanos un mail o completá otra forma de contactarte (o un teléfono).";
+    $("q-contacto").classList.toggle("error", !ok); if (!ok) primero = $("q-contacto");
+  }
+  if (primero) { primero.scrollIntoView({ behavior: "smooth", block: "center" }); return false; }
+  return true;
+}
+
+/* ---------- resumen ---------- */
+function respuestas() {
+  var out = [];
+  PASOS.forEach(function (P) {
+    P.pregs.forEach(function (Q) {
+      var s = (R.sel[Q.id] || []).slice(); var t = (R.propia[Q.id] || "").trim();
+      if (Q.id === "inicio" && R.fecha && tieneFecha(Q)) s = s.map(function (v) { return Q.ops.some(function (o) { return o.v === v && o.fecha; }) ? v + ": " + fechaAR(R.fecha) : v; });
+      out.push({ id: Q.id, tit: Q.tit, sel: s.join(" · "), propia: t });
+    });
+  });
+  return out;
+}
+function pintarResumen() {
+  var dl = $("resumen"); dl.textContent = "";
+  function fila(t, v) { if (!v) return; dl.appendChild(el("div", null, [el("dt", { text: t }), el("dd", { text: v })])); }
+  respuestas().forEach(function (r) { fila(r.tit, [r.sel, r.propia].filter(Boolean).join("\n")); });
+  var c = R.c;
+  fila("Contacto", [c.nombre, c.proyecto, c.mail, c.tel, c.otro, c.redes, c.pref ? "Prefiere: " + c.pref : ""].filter(function (x) { return x && String(x).trim(); }).join("\n"));
+  fila("Algo más", (R.propia.comentarios || "").trim());
+}
+function textoPlano() {
+  var l = ["Nuevo proyecto desde el cuestionario de Nexo", ""];
+  respuestas().forEach(function (r) { var v = [r.sel, r.propia].filter(Boolean).join(" / "); if (v) l.push("• " + r.tit + " " + v); });
+  var c = R.c; l.push("");
+  [["Nombre", c.nombre], ["Proyecto", c.proyecto], ["Mail", c.mail], ["Teléfono", c.tel], ["Otro contacto", c.otro], ["Redes", c.redes], ["Prefiere", c.pref]].forEach(function (x) { if (x[1] && String(x[1]).trim()) l.push(x[0] + ": " + String(x[1]).trim()); });
+  if ((R.propia.comentarios || "").trim()) l.push("Algo más: " + R.propia.comentarios.trim());
+  return l.join("\n");
+}
+
+/* ---------- navegación ---------- */
+var actual = -1;
+function ir(i) {
+  actual = i;
+  document.querySelectorAll(".paso").forEach(function (s) { s.classList.remove("activo"); });
+  var intro = i < 0;
+  $("intro").style.display = intro ? "" : "none";
+  document.querySelector(".prog").style.display = intro ? "none" : "";
+  if (!intro) {
+    $("paso-" + i).classList.add("activo");
+    $("barra").style.width = Math.round((i + 1) / PASOS.length * 100) + "%";
+    $("pasoTxt").textContent = "Paso " + (i + 1) + " de " + PASOS.length; $("pasoNom").textContent = PASOS[i].nom;
+    if (PASOS[i].resumen) pintarResumen();
+  }
+  $("atras").style.display = intro ? "none" : "";
+  $("sigue").textContent = intro ? (Object.keys(R.sel).some(function (k) { return R.sel[k].length; }) ? "Seguir donde dejé" : "Empezar") : PASOS[i].resumen ? "Enviar" : "Siguiente";
+  window.scrollTo({ top: 0, behavior: intro ? "auto" : "smooth" });
+  if (!intro) { var h = $("t-" + i); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+}
+$("atras").addEventListener("click", function () { ir(actual - 1); });
+$("sigue").addEventListener("click", function () {
+  if (actual < 0) return ir(0);
+  if (!validar(actual)) return;
+  if (PASOS[actual].resumen) return enviar();
+  ir(actual + 1);
+});
+
+/* ---------- envío ---------- */
+function linkWa(txt) { return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(txt); }
+function terminar(guardado) {
+  document.querySelectorAll(".paso").forEach(function (s) { s.classList.remove("activo"); });
+  document.querySelector(".prog").style.display = "none"; $("nav").style.display = "none";
+  $("gracias").classList.add("activo");
+  var txt = textoPlano();
+  if (guardado) {
+    $("gWa").href = linkWa("Hola Nexo, acabo de completar el cuestionario" + (R.c.nombre ? " (soy " + R.c.nombre.trim() + ")" : "") + ".");
+    try { localStorage.removeItem(CLAVE); } catch (e) {}
+  } else {
+    $("gTit").textContent = "Falta un paso: mandanoslo por WhatsApp";
+    $("gTxt").textContent = "No pudimos guardar tu respuesta automáticamente. Tocá el botón y se abre WhatsApp con todo lo que completaste, listo para enviar.";
+    $("gWa").href = linkWa(txt); $("gWa").textContent = "Enviar por WhatsApp";
+  }
+  window.scrollTo({ top: 0 });
+}
+function enviar() {
+  if ($("trampa").value) return terminar(true); /* robot: se descarta sin avisar */
+  var b = $("sigue"); b.disabled = true; b.textContent = "Enviando…";
+  var datos = { fecha: new Date().toISOString(), origen: location.href.split("#")[0], c: R.c, comentarios: (R.propia.comentarios || "").trim(), respuestas: respuestas(), texto: textoPlano() };
+  if (!ENVIO) { b.disabled = false; return terminar(false); }
+  /* Apps Script no responde a CORS: se manda en modo no-cors como texto (no hace falta preflight). */
+  var listo = false, reloj = setTimeout(function () { if (!listo) { listo = true; b.disabled = false; terminar(false); } }, 15000);
+  fetch(ENVIO, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(datos) })
+    .then(function () { if (listo) return; listo = true; clearTimeout(reloj); terminar(true); })
+    .catch(function () { if (listo) return; listo = true; clearTimeout(reloj); b.disabled = false; terminar(false); });
+}
+
+ir(-1);
+</script>
+</body>
+</html>
