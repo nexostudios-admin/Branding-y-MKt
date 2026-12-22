@@ -49,3 +49,7 @@ La web está en `oficina.nexostudios.com.ar` (proyecto `nexo-oficina` de Vercel,
 ## Sponsors y auditoría
 - **Sponsors**: el acuerdo va en `sponsors`; sus pagos son facturas con `sponsor` (entran solos en Facturación y reportes) y los productos van en `deliveries`.
 - **Auditoría**: el servidor anota cada cambio en `oficina_historial` (quién, cuándo, antes y después). La web no puede editarla ni borrarla. Solo la ve dirección.
+
+## Fechas de los programas
+La frecuencia (`freq`: semanal, quincenal, mensual o fechas puntuales) se cuenta desde la primera emisión (`from`). `dates` guarda fechas agregadas o con otro horario y `skip` las que no salen. Todo pasa por `slotOn()` en `app.js`.
+El costo del servicio puede ser por hora, por programa o por mes; un cambio rige desde su mes y no toca los anteriores.

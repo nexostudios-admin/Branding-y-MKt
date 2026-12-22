@@ -10,7 +10,7 @@ const VISIBLES = ['Al aire', 'En proyección'];
 const PRIVADAS = ['programs_off', 'programs_notes', 'programs_rates', 'invoices', 'moves', 'deliveries', 'events', 'shifts', 'budgets', 'projects', 'expenses', 'sponsors', 'ads', 'staff', 'equipment', 'config'];
 const EDITABLES = ['programs', ...PRIVADAS];
 // Lo único de cada programa que ve el perfil de lectura
-const PUBLICO = ['name', 'order', 'status', 'accent', 'day', 'start', 'end', 'from', 'skip', 'launch'];
+const PUBLICO = ['name', 'order', 'status', 'accent', 'day', 'start', 'end', 'from', 'freq', 'dates', 'skip', 'launch'];
 
 class Falla extends Error { constructor(estado, mensaje) { super(mensaje); this.estado = estado; } }
 const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
