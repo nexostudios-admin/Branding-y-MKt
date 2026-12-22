@@ -1,7 +1,7 @@
 """Arma propuesta.html y los SVG de marca. Después: node exportar.js"""
 import pathlib
 A = pathlib.Path(__file__).parent
-AZ, PA, TI, AM = '#2230C4', '#F4F1E8', '#14141C', '#FFD21F'
+AZ, PA, TI, AM = '#2230C4', '#FFFFFF', '#0E1440', '#75AADB'
 L = 'M12 18H40V58a10 10 0 0 0 10 10V96A38 38 0 0 1 12 58Z'
 R = 'M60 4H88V58A38 38 0 0 1 50 96V68a10 10 0 0 0 10-10Z'
 def sim(a, b, cls=''):
@@ -17,7 +17,7 @@ CSS = '''
 @font-face{font-family:Archivo;src:url(fonts/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
 @font-face{font-family:"Chivo Mono";src:url(fonts/chivo-mono.woff2);font-weight:100 900}
 @page{size:794px 1123px;margin:0}
-:root{--az:#2230C4;--pa:#F4F1E8;--ti:#14141C;--am:#FFD21F;--gr:#5B5A63;--li:#CFCABB}
+:root{--az:#2230C4;--pa:#FFFFFF;--ti:#0E1440;--am:#75AADB;--gr:#525B78;--li:#C8D5E4}
 *{box-sizing:border-box}body{margin:0;font:400 15px/1.5 Archivo,Arial,sans-serif;color:var(--ti);-webkit-print-color-adjust:exact}
 .p{width:794px;height:1123px;position:relative;overflow:hidden;break-after:page;padding:64px 64px 84px;background:var(--pa)}
 .p:last-child{break-after:auto}.az{background:var(--az);color:var(--pa)}.am{background:var(--am)}
@@ -31,7 +31,7 @@ p{margin:0 0 12px}.lead{font-size:20px;line-height:1.42;max-width:600px;margin-b
 table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.4}th{text-align:left;font-weight:600;font-size:13px;color:var(--gr);padding:0 14px 7px 0;border-bottom:2px solid var(--ti)}
 td{padding:11px 14px 11px 0;border-bottom:1px solid var(--li);vertical-align:top}td:first-child{font-weight:700}
 .logo{display:flex;align-items:center;gap:.16em;font-size:46px}.logo svg{height:1.62em}.logo b{font-weight:900;font-stretch:62%;line-height:.84;letter-spacing:-.01em}
-.cable{font-family:"Chivo Mono",monospace;font-size:13px;line-height:1.6;background:#fff;color:var(--ti);padding:22px 24px;border-top:7px solid var(--az)}
+.cable{font-family:"Chivo Mono",monospace;font-size:13px;line-height:1.6;background:#E7F0F9;color:var(--ti);padding:22px 24px;border-top:7px solid var(--az)}
 .cable b{font-weight:700}.cable .c{display:flex;justify-content:space-between;border-bottom:1px dashed #999;padding-bottom:8px;margin-bottom:10px}
 ul,ol{margin:0;padding-left:20px}li{margin-bottom:7px}
 .big{word-spacing:.08em;font-weight:900;font-stretch:62%;font-size:46px;line-height:1}
@@ -87,7 +87,7 @@ P.append(pag(f'''
 <p class="lead">El símbolo es una U hecha de dos partes. Una es la concepción y la otra, la acción. Se apoyan en la misma base, y la acción llega más alto.</p>
 <div style="display:grid;grid-template-columns:330px 1fr;gap:50px;align-items:center;margin:34px 0 46px">
 <div>{sim(PA, AM)}</div>
-<div style="font-size:17px"><p><b>Trazo claro: concepción.</b><br>Pensar juntos, con historia, datos y doctrina.</p><p><b>Trazo amarillo: acción.</b><br>Hacer juntos, con responsables y plazos.</p><p><b>La base: la comunidad.</b><br>Sedes, clubes, escuelas y lugares de trabajo.</p></div></div>
+<div style="font-size:17px"><p><b>Trazo blanco: concepción.</b><br>Pensar juntos, con historia, datos y doctrina.</p><p><b>Trazo celeste: acción.</b><br>Hacer juntos, con responsables y plazos.</p><p><b>La base: la comunidad.</b><br>Sedes, clubes, escuelas y lugares de trabajo.</p></div></div>
 <div style="border-top:1px solid #7E88E6;padding-top:26px" class="g2"><div><h3>El nombre ordena todo</h3>
 <p>Unidad de Concepción y Unidad de Acción son los dos bloques centrales. Unidad Móvil son los foros. Unidad Básica es la escuela.</p></div>
 <div><h3>La bajada</h3><p style="font-size:24px;line-height:1.25;font-weight:700">Pensar juntos para hacer juntos.</p></div></div>''', 'az'))
@@ -97,12 +97,12 @@ def sw(c, t, nom, hx, uso, h):
 P.append(pag(f'''
 <h2>Sistema visual</h2>
 <div style="display:grid;grid-template-columns:2.2fr 1.3fr 1.1fr 1fr;margin:0 -64px 14px">
-{sw(AZ, PA, 'Azul birome', AZ, 'Dominante', 190)}{sw(AM, TI, 'Amarillo afiche', AM, 'Acento y acción', 190)}{sw('#fff', TI, 'Papel', PA, 'Fondos de lectura', 190).replace('background:#fff', 'border:solid #CFCABB;border-width:1px 0;background:#F4F1E8')}{sw(TI, PA, 'Tinta', TI, 'Texto', 190)}</div>
-<p style="margin-bottom:28px">El azul es el de la birome de todos los días: con ella se escribe un acta, un volante o una ordenanza. Con papel, tinta y amarillo alcanza para un afiche de imprenta barrial.</p>
+{sw(AZ, PA, 'Azul birome', AZ, 'Dominante', 190)}{sw(AM, TI, 'Celeste bandera', AM, 'Acento y acción', 190)}{sw('#fff', TI, 'Blanco', PA, 'Fondos de lectura', 190).replace('background:#fff', 'border:solid #C8D5E4;border-width:1px 0;background:#fff')}{sw(TI, PA, 'Azul tinta', TI, 'Texto', 190)}</div>
+<p style="margin-bottom:28px">El azul es el de la birome de todos los días: con ella se escribe un acta, un volante o una ordenanza. El celeste y el blanco son los de la bandera: la Argentina de todos.</p>
 <div class="g2" style="border-top:2px solid var(--ti);padding-top:22px;margin-bottom:26px"><div><div class="af" style="font-size:74px;line-height:.9">Archivo<br>Black</div><p style="margin-top:12px">Titulares, tapas y afiches. Condensada, en mayúsculas. De Omnibus-Type, fundición argentina.</p></div>
 <div><div style="font-family:Chivo Mono;font-size:33px;line-height:1.15;font-weight:500;padding-top:8px">Chivo Mono<br>para el cable</div><p style="margin-top:17px">Solo para los cables, como en un teletipo. Los textos corridos van en Archivo Regular.</p></div></div>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:28px;height:150px;font-size:0">
-<div style="background:{AZ};display:grid;place-items:center">{logo(PA, AM, PA)}</div><div style="background:#fff;display:grid;place-items:center">{logo(AZ, AM, TI)}</div><div style="background:{AM};display:grid;place-items:center">{logo(TI, TI, TI)}</div></div>
+<div style="background:{AZ};display:grid;place-items:center">{logo(PA, AM, PA)}</div><div style="background:#fff;border:1px solid var(--li);display:grid;place-items:center">{logo(AZ, AM, TI)}</div><div style="background:{AM};display:grid;place-items:center">{logo(TI, TI, TI)}</div></div>
 <div class="g2"><div><h3>Cómo habla</h3><ul><li>De vos, con frases cortas.</li><li>Con nombre, lugar y fuente.</li><li>La doctrina se explica desde un caso.</li></ul></div>
 <div><h3>Qué evita</h3><ul><li>Agravios personales y consignas vacías.</li><li>Fotos de dirigentes como tapa.</li><li>Deformar, girar o recolorear el símbolo.</li></ul></div></div>'''))
 
@@ -111,7 +111,7 @@ P.append(pag(f'''
 <h2>La marca en la calle y en pantalla</h2>
 <div style="display:grid;grid-template-columns:318px minmax(0,1fr);gap:26px;margin-bottom:26px">
 <div style="background:{AM};height:450px;padding:22px;position:relative;overflow:hidden;color:{TI}">
-<div style="position:absolute;right:20px;bottom:20px;width:122px">{sim(AZ, TI)}</div>
+<div style="position:absolute;right:20px;bottom:20px;width:122px">{sim(PA, AZ)}</div>
 <div class="af" style="font-size:25px">Unidad Móvil</div><div class="af" style="font-size:94px;line-height:.82;margin:8px 0 14px">San<br>Martín</div>
 <b style="font-size:17px;line-height:1.3;display:block">Traé un problema.<br>Llevate una tarea.</b><span style="position:absolute;left:22px;bottom:20px;font-size:13px;line-height:1.35;font-weight:600">Foro abierto<br>Entrada libre</span></div>
 <div style="display:flex;flex-direction:column;gap:20px"><div style="background:{AZ};color:{PA};flex:1;padding:22px;position:relative;overflow:hidden">
@@ -128,7 +128,7 @@ rows = [('20:00', 'Apertura', 'La tapa de la semana, presentada por quien vive e
 P.append(pag('''
 <h2>Un problema por jueves</h2>
 <p class="lead">Dos horas en vivo. Cada emisión toma un solo tema y termina con una propuesta escrita.</p>
-<div style="margin-bottom:26px">''' + ''.join(f'<div style="display:grid;grid-template-columns:72px 1fr 64px;gap:16px;align-items:center;padding:0 18px;height:{44+m*1.35:.0f}px;margin-bottom:3px;{"background:var(--az);color:var(--pa)" if "Concep" in b else "background:var(--am)" if "Acción" in b else "background:#E9E4D4"}"><b style="font-size:18px">{h}</b><span><b style="font-size:17px">{b}</b><br><span style="font-size:14px;line-height:1.35;display:block">{t}</span></span><span style="text-align:right;font-size:13px">{m} min</span></div>' for h, b, t, m in rows) + '''</div>
+<div style="margin-bottom:26px">''' + ''.join(f'<div style="display:grid;grid-template-columns:72px 1fr 64px;gap:16px;align-items:center;padding:0 18px;height:{44+m*1.35:.0f}px;margin-bottom:3px;{"background:var(--az);color:var(--pa)" if "Concep" in b else "background:var(--am)" if "Acción" in b else "background:#E7F0F9"}"><b style="font-size:18px">{h}</b><span><b style="font-size:17px">{b}</b><br><span style="font-size:14px;line-height:1.35;display:block">{t}</span></span><span style="text-align:right;font-size:13px">{m} min</span></div>' for h, b, t, m in rows) + '''</div>
 <div class="g2"><div><h3>La mesa</h3><p>Dos conductores, una persona joven y otra con trayectoria, y una voz fija del territorio. Cada tema lo discuten alguien de menos de 35 y alguien con décadas de militancia o gestión.</p></div>
 <div><h3>Dónde se ve</h3><p>En vivo por YouTube. Después, clips verticales para Instagram y TikTok, podcast y placas para WhatsApp. Una vez por mes sale completo desde un foro.</p></div></div>
 <div style="border-top:2px solid var(--ti);padding-top:14px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;font-size:13.5px;line-height:1.4">''' + ''.join(f'<div><b>{a}</b><br>{b}</div>' for a, b in [('Lunes', 'Cierran los cables'), ('Martes', 'Se elige la tapa'), ('Miércoles', 'Verificación y guion'), ('Jueves', 'Programa en vivo'), ('Viernes', 'Clips y propuesta')]) + '</div>'))
@@ -142,7 +142,7 @@ P.append(pag('<h2>Las primeras seis emisiones</h2><p class="lead">Cada fecha dia
 P.append(pag('''
 <h2>La red en el territorio</h2>
 <p class="lead">Un problema del barrio entra como cable y sale como propuesta con responsables.</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:32px">''' + ''.join(f'<div style="padding:18px 16px;height:158px;{c}"><div class="big" style="font-size:33px;margin-bottom:9px">{a}</div>{b}</div>' for a, b, c in [('Foro', 'El barrio trae un problema concreto.', 'background:#E9E4D4'), ('Programa', 'Se debate en vivo y sale un borrador.', 'background:#E9E4D4'), ('Escuela', 'Un equipo joven lo trabaja y le pone costo.', 'background:var(--az);color:var(--pa)'), ('Propuesta', 'Se publica firmada y vuelve al barrio.', 'background:var(--am)')]) + '''</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:32px">''' + ''.join(f'<div style="padding:18px 16px;height:158px;{c}"><div class="big" style="font-size:33px;margin-bottom:9px">{a}</div>{b}</div>' for a, b, c in [('Foro', 'El barrio trae un problema concreto.', 'background:#E7F0F9'), ('Programa', 'Se debate en vivo y sale un borrador.', 'background:#E7F0F9'), ('Escuela', 'Un equipo joven lo trabaja y le pone costo.', 'background:var(--az);color:var(--pa)'), ('Propuesta', 'Se publica firmada y vuelve al barrio.', 'background:var(--am)')]) + '''</div>
 <div class="g2" style="margin-bottom:28px"><div><h3>Corresponsales</h3><p>Dos por organización fundadora. Pueden ser delegadas, docentes, estudiantes o gente del club.</p><ul><li>Cada cable lleva dos fuentes o un documento.</li><li>Nadie aparece sin su consentimiento.</li><li>Si hay un error, se corrige en público.</li></ul></div>
 <div><h3>Unidad Móvil: los foros</h3><p>Dos por mes, de 90 minutos y con entrada libre, en bares, clubes, universidades y sedes.</p><ol><li>Tres vecinos cuentan un problema.</li><li>Cada mesa escribe una propuesta.</li><li>La sala vota cuál llega al programa.</li><li>Queda un grupo local y fecha de regreso.</li></ol></div></div>
 <div style="border-top:2px solid var(--ti);padding-top:20px"><h3>Primer recorrido sugerido</h3><div class="af" style="font-size:43px;line-height:1.02;color:var(--az);margin:8px 0 12px">San Martín, La Matanza, Quilmes, Moreno, Rosario, Córdoba, Tucumán, Mar del Plata</div><p>Se ajusta según las sedes de cada organización: uno en el conurbano y otro en el interior o en CABA, cada mes.</p></div>'''))
@@ -173,8 +173,8 @@ P.append(pag('''
 <h3 style="font-size:24px;margin-bottom:14px">Formas de participar</h3>
 <div style="background:var(--az);color:var(--pa);padding:24px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px;margin-bottom:4px"><div class="big">Fundadora</div><div><b>Aporta</b><br>Un monto mensual, una sede y dos corresponsales</div><div><b>Recibe</b><br>Lugar en la mesa fundadora, presencia en cada emisión y dos becas</div></div>
 <div style="background:var(--am);padding:20px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px;margin-bottom:4px"><div class="big" style="font-size:38px">Territorial</div><div><b>Aporta</b><br>Sede y convocatoria para foros</div><div><b>Recibe</b><br>Foro propio y presencia en ese contenido</div></div>
-<div style="background:#E9E4D4;padding:18px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px;margin-bottom:4px"><div class="big" style="font-size:32px">Amiga</div><div><b>Aporta</b><br>Difusión, equipos o especialistas</div><div><b>Recibe</b><br>Mención y acceso a la escuela</div></div>
-<div style="background:#E9E4D4;padding:18px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px"><div class="big" style="font-size:32px">Comunidad</div><div><b>Aporta</b><br>Una cuota individual y voluntaria</div><div><b>Recibe</b><br>Encuentros, votación de temas y afiches</div></div>'''))
+<div style="background:#E7F0F9;padding:18px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px;margin-bottom:4px"><div class="big" style="font-size:32px">Amiga</div><div><b>Aporta</b><br>Difusión, equipos o especialistas</div><div><b>Recibe</b><br>Mención y acceso a la escuela</div></div>
+<div style="background:#E7F0F9;padding:18px 26px;display:grid;grid-template-columns:190px 1fr 1fr;gap:24px"><div class="big" style="font-size:32px">Comunidad</div><div><b>Aporta</b><br>Una cuota individual y voluntaria</div><div><b>Recibe</b><br>Encuentros, votación de temas y afiches</div></div>'''))
 
 P.append(pag('''
 <h2>Presupuesto de referencia</h2>
