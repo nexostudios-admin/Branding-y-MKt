@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Sorteo navideño · Tercer Tiempo × Birras León</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}
+@font-face{font-family:Bungee;src:url(fonts/Bungee.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ve:#3ff02a;--ve2:#1fb51a;--rojo:#e8303c;--rojo2:#9e0f19;--oro:#ffd23f;--crema:#fff6e0;--az:#8fa8ff}
+html,body{overflow:hidden;background:#05090a}
+body{position:relative;color:#fff;font-family:Anton}
+.fondo{position:absolute;inset:0;background:
+  radial-gradient(60% 40% at 50% 0%,rgba(63,240,42,.28),transparent 70%),
+  radial-gradient(50% 40% at 0% 100%,rgba(232,48,60,.32),transparent 70%),
+  radial-gradient(50% 40% at 100% 85%,rgba(63,240,42,.16),transparent 70%),
+  linear-gradient(180deg,#07130b,#05080a 55%,#0b0606)}
+.fondo::after{content:"";position:absolute;inset:0;background:url(img/grano.png);opacity:.28;mix-blend-mode:overlay}
+.nieve i{position:absolute;top:-20px;border-radius:50%;background:#fff;box-shadow:0 0 8px rgba(255,255,255,.8);animation:nv var(--p,8s) linear infinite}
+@keyframes nv{0%{transform:translate(0,0)}25%{transform:translate(var(--dx),calc(var(--h)*.25))}50%{transform:translate(0,calc(var(--h)*.5))}75%{transform:translate(calc(var(--dx)*-1),calc(var(--h)*.75))}100%{transform:translate(0,var(--h))}}
+.foco{animation:tw 2s ease-in-out infinite}.foco::after{animation:tw 2s ease-in-out infinite;animation-delay:inherit}
+@keyframes tw{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.5;filter:brightness(.8)}}
+.foto::after{content:"";position:absolute;inset:9px;border-radius:20px;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.24) 50%,transparent 58%);background-size:300% 100%;background-position:130% 0;animation:sh 8s ease-in-out infinite;pointer-events:none}
+@keyframes sh{0%,40%{background-position:130% 0}75%,100%{background-position:-30% 0}}
+.num{animation:late 2s ease-in-out infinite}.paso:nth-child(2) .num{animation-delay:-.66s}.paso:nth-child(3) .num{animation-delay:-1.33s}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.tag{animation:tg 4s ease-in-out infinite}@keyframes tg{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(-1.5deg) scale(1.03)}}
+/* guirnalda */
+.guir{position:absolute;left:0;right:0;top:0;height:120px}
+.guir svg{position:absolute;inset:0;width:100%;height:100%}
+.foco{position:absolute;width:18px;height:28px;border-radius:50% 50% 45% 45%;transform:translate(-50%,0)}
+.foco::before{content:"";position:absolute;left:4px;top:-7px;width:10px;height:9px;border-radius:2px;background:#2a2f2a}
+.foco::after{content:"";position:absolute;inset:-16px;border-radius:50%;background:radial-gradient(circle,currentColor,transparent 65%);opacity:.55}
+/* bloques */
+.logo-tt{filter:drop-shadow(0 10px 30px rgba(63,240,42,.45))}
+.tag{display:inline-block;background:linear-gradient(90deg,var(--rojo),#b5121d);font:400 44px/1 Bungee;letter-spacing:.06em;padding:18px 34px 14px;border-radius:16px;box-shadow:0 8px 0 #5a070d,0 0 40px rgba(232,48,60,.5);transform:rotate(-2.5deg);white-space:nowrap}
+.tag b{font-weight:400;color:var(--oro)}
+.tit{text-transform:uppercase;line-height:.92;text-shadow:0 6px 0 rgba(0,0,0,.45)}
+.tit .k{color:var(--ve);text-shadow:0 0 30px rgba(63,240,42,.55),0 6px 0 #0b3d08}
+.gent{display:flex;align-items:center;gap:18px;font:400 24px/1 Bungee;letter-spacing:.1em;color:#d9ffd4}
+.gent img{height:66px}
+.foto{position:relative;border-radius:28px;padding:9px;background:linear-gradient(130deg,var(--oro),var(--rojo) 35%,var(--ve) 70%,var(--oro));box-shadow:0 0 60px rgba(255,210,63,.25),0 30px 70px rgba(0,0,0,.7)}
+.vit{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden;background:
+  radial-gradient(55% 70% at 50% -10%,rgba(255,246,224,.38),transparent 70%),
+  radial-gradient(70% 26% at 50% 100%,rgba(63,240,42,.30),transparent 75%),
+  linear-gradient(180deg,#14281a 0%,#0a160d 62%,#050906 100%)}
+.vit::before{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:20%;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(0,0,0,.2));border-top:2px solid rgba(255,255,255,.12)}
+.vit img{position:absolute;transform-origin:50% 100%;filter:drop-shadow(0 14px 14px rgba(0,0,0,.65)) drop-shadow(0 0 1px rgba(0,0,0,.6))}
+.vit .card{border:7px solid #fff;border-radius:12px;object-fit:cover}
+.vit .sel{position:absolute;right:14px;top:12px;font:400 15px/1 Bungee;letter-spacing:.06em;color:#fff6e0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 11px 6px}
+.flo{animation:fl 4s ease-in-out infinite}@keyframes fl{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.foto .mono{position:absolute;right:-26px;top:-34px;width:120px;height:110px}
+.premios{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.premios span{background:rgba(255,255,255,.07);border:2px solid rgba(63,240,42,.35);border-radius:999px;padding:9px 18px 8px;font-size:27px;line-height:1;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.premios span b{font-weight:400;color:var(--oro)}
+.pasos{background:rgba(4,10,6,.82);border:3px solid var(--ve);border-radius:28px;box-shadow:0 0 40px rgba(63,240,42,.3),inset 0 0 40px rgba(63,240,42,.08);padding:26px 34px;display:grid;gap:18px}
+.paso{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.num{width:78px;height:78px;border-radius:50%;background:var(--ve);color:#062b05;display:grid;place-items:center;font:400 40px/1 Bungee;box-shadow:0 0 24px rgba(63,240,42,.6)}
+.paso:nth-child(2) .num{background:var(--rojo);color:#fff;box-shadow:0 0 24px rgba(232,48,60,.6)}
+.paso:nth-child(3) .num{background:var(--oro);color:#3a2a00;box-shadow:0 0 24px rgba(255,210,63,.6)}
+.paso h3{font:400 50px/1 Anton;text-transform:uppercase;letter-spacing:.01em}
+.paso p{font:400 22px/1.25 Bungee;letter-spacing:.04em;color:#bff7b5;margin-top:6px}
+.cuentas{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:10px}
+.cuentas span{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border-radius:12px;padding:7px 12px 6px;font:400 22px/1 Bungee;letter-spacing:.02em;white-space:nowrap}
+.cuentas svg{width:26px;height:26px;flex:none}
+.pie{display:flex;align-items:center;justify-content:center;gap:14px;background:#0b0f0c;border:2px solid rgba(63,240,42,.6);border-radius:999px;padding:16px 34px 14px;font:400 34px/1 Anton;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 30px rgba(63,240,42,.25)}
+.pie i{width:16px;height:16px;border-radius:50%;background:var(--rojo);box-shadow:0 0 12px var(--rojo)}
+.marcas{display:flex;align-items:center;justify-content:center;gap:34px}
+.marcas img{filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.marcas .sep{width:3px;height:70px;background:rgba(255,255,255,.25);border-radius:2px}
+/* ---------- FEED 1080x1350 ---------- */
+.feed{width:1080px;height:1350px}
+.feed .logo-tt{position:absolute;left:44px;top:92px;width:200px}
+.feed .cab{position:absolute;left:262px;right:44px;top:110px}
+.feed .tit{font-size:78px;margin-top:22px}
+.feed .gent{margin-top:12px}.feed .gent img{height:80px}
+.feed .foto{position:absolute;left:44px;top:470px;width:560px;height:470px}
+.feed .premios{position:absolute;left:30px;right:30px;top:975px;gap:8px}
+.feed .premios span{font-size:22px;padding:7px 12px 6px}
+.feed .pasos{position:absolute;left:630px;right:44px;top:470px;min-height:470px;align-content:space-evenly;padding:18px 20px;gap:12px}
+.feed .paso{gap:14px;align-items:start}.feed .num{width:58px;height:58px;font-size:30px}
+.feed .paso h3{font-size:35px}.feed .paso p{font-size:16px}
+.feed .cuentas{flex-direction:column;gap:6px}.feed .cuentas span{font-size:17px;padding:6px 9px 5px}.feed .cuentas svg{width:20px;height:20px}
+.feed .marcas{position:absolute;left:44px;right:44px;top:1092px}
+.feed .marcas .tt{height:88px}.feed .marcas .ms{height:96px}.feed .marcas .nx{height:54px}
+.feed .pie{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;font-size:30px}
+/* ---------- VIVO 1920x1080 ---------- */
+.vivo{width:1920px;height:1080px}
+.vivo .logo-tt{position:absolute;left:70px;top:110px;width:210px}
+.vivo .cab{position:absolute;left:310px;top:128px;width:820px}
+.vivo .tit{font-size:92px;margin-top:22px}
+.vivo .gent{margin-top:14px}
+.vivo .foto{position:absolute;left:70px;top:496px;width:1050px;height:430px}
+.vivo .premios{position:absolute;left:70px;width:1050px;top:952px}
+.vivo .premios span{font-size:25px}
+.vivo .pasos{position:absolute;left:1170px;right:70px;top:128px;padding:34px 36px;gap:30px}
+.vivo .pasos .h{font:400 28px/1 Bungee;letter-spacing:.08em;color:var(--oro);text-align:center}
+.vivo .paso h3{font-size:46px}.vivo .paso p{font-size:19px}
+.vivo .cuentas{flex-direction:column;gap:8px}
+.vivo .marcas{position:absolute;left:1170px;right:70px;top:838px}
+.vivo .marcas .tt{height:96px}.vivo .marcas .ms{height:104px}.vivo .marcas .nx{height:58px}
+.vivo .pie{position:absolute;left:1170px;right:70px;top:970px;font-size:28px}
+.hist .gent{margin-top:10px}.hist .gent img{height:62px}.vivo .gent{margin-top:6px}
+/* ---------- HISTORIA 1080x1920 ---------- */
+.hist{width:1080px;height:1920px}
+.hist .logo-tt{position:absolute;left:50%;top:150px;width:300px;transform:translateX(-50%)}
+.hist .cab{position:absolute;left:60px;right:60px;top:480px;text-align:center}
+.hist .tit{font-size:104px;margin-top:30px}
+.hist .gent{justify-content:center;margin-top:18px}
+.hist .foto{position:absolute;left:90px;right:90px;top:870px;height:470px}
+.hist .premios{position:absolute;left:60px;right:60px;top:1366px}
+.hist .premios span{font-size:24px;padding:8px 14px 7px}
+.hist .pasos{position:absolute;left:60px;right:60px;top:1470px;padding:22px 30px;gap:14px}
+.hist .paso h3{font-size:42px}.hist .paso p{font-size:18px}.hist .num{width:64px;height:64px;font-size:32px}
+.hist .cuentas{gap:6px 8px}.hist .cuentas span{font-size:18px;padding:6px 10px 5px}.hist .cuentas svg{width:20px;height:20px}
+.hist .pie{position:absolute;left:50%;transform:translateX(-50%);bottom:56px;font-size:30px}
+</style></head><body>
+<script>
+const F=(location.hash.slice(1)||'feed');
+document.body.className=F;
+const ig=`<svg viewBox="0 0 24 24"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="url(#g)"/><rect x="6.5" y="6.5" width="11" height="11" rx="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="#fff"/></svg>`;
+const W={feed:1080,vivo:1920,hist:1080}[F],H={feed:1350,vivo:1080,hist:1920}[F];
+// nieve (fija, posiciones pseudoaleatorias reproducibles)
+let s=11;const r=()=>(s=(s*9301+49297)%233280)/233280;let nieve='';
+for(let k=0;k<(F==='vivo'?120:110);k++){const z=1.5+r()*5,per=z>4.5?4:8;nieve+=`<i style="--p:${per}s;animation-delay:-${(r()*per).toFixed(2)}s;--dx:${(r()*40-20).toFixed(0)}px;left:${(r()*W).toFixed(0)}px;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;opacity:${(.25+r()*.6).toFixed(2)}"></i>`}
+// guirnalda: cable en ondas y focos de colores
+const ondas=F==='vivo'?5:3,amp=34,paso=W/ondas;let d=`M0 18`;for(let k=0;k<ondas;k++){d+=` Q ${(k+.5)*paso} ${18+amp*2} ${(k+1)*paso} 18`}
+const cols=['#ff3b3b','#3ff02a','#ffd23f','#5ab4ff','#ff7ad1'];let focos='';const nf=F==='vivo'?26:16;
+for(let k=1;k<nf;k++){const x=k*W/nf,kk=Math.floor(x/paso),t=(x-kk*paso)/paso,y=18+2*amp*2*t*(1-t);const c=cols[k%5];focos+=`<i class="foco" style="animation-delay:-${((k*0.37)%2).toFixed(2)}s;left:${x.toFixed(0)}px;top:${(y+2).toFixed(0)}px;background:${c};color:${c}"></i>`}
+// vitrina: [img, centro x (fracción ancho), base (fracción alto), alto (fracción alto), giro°, capa, flota]
+const LAY={
+ feed:[['boca',.26,.42,.56,-5,1,0,1],['river',.74,.44,.48,5,1,0,1],['febra',.17,.03,.50,-4,3],['barba',.50,.02,.56,0,4,1],['branca',.82,.03,.38,4,3]],
+ vivo:[['boca',.16,.13,.74,-5,1,0,1],['river',.85,.16,.64,5,1,0,1],['febra',.355,.04,.80,-4,3],['branca',.66,.04,.60,4,3],['barba',.51,.03,.92,0,4,1]],
+ hist:[['boca',.17,.24,.64,-5,1,0,1],['river',.84,.30,.52,5,1,0,1],['febra',.35,.04,.72,-4,3],['branca',.67,.04,.50,4,3],['barba',.52,.03,.86,0,4,1]]};
+const AR={boca:900/1089,river:900/880,barba:520/1180,febra:330/1000,branca:678/960};
+const EXT={boca:'jpg',river:'jpg'};
+const VW={feed:542,vivo:1032,hist:882}[F],VH={feed:452,vivo:412,hist:452}[F];
+const vit=LAY[F].map(([n,x,b,h,g,z,fl,cd])=>{const hh=h*VH,ww=hh*AR[n];return `<img class="${fl?'flo':''} ${cd?'card':''}" src="img/prod/${n}.${EXT[n]||'png'}" alt="" style="left:${(x*VW-ww/2).toFixed(0)}px;bottom:${(b*VH).toFixed(0)}px;height:${hh.toFixed(0)}px;width:${ww.toFixed(0)}px;transform:rotate(${g}deg);z-index:${z}">`}).join('');
+const PREMIOS=[['Camiseta','Boca'],['Camiseta','River'],['Pack 2 cervezas','BarbaRoja'],['Fernet 75 cl + vaso','Branca'],['Pack FeBra · 2 vasos','Branca']];
+const moño=`<svg class="mono" viewBox="0 0 120 110"><path d="M60 52C40 20 8 14 10 40c2 22 34 18 50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M60 52c20-32 52-38 50-12-2 22-34 18-50 12z" fill="#e8303c" stroke="#7a0b12" stroke-width="3"/><path d="M54 56L34 104l14-6 8 12 6-50zM66 56l20 48-14-6-8 12-6-50z" fill="#c11d28" stroke="#7a0b12" stroke-width="3"/><circle cx="60" cy="53" r="11" fill="#ff4b55" stroke="#7a0b12" stroke-width="3"/></svg>`;
+const cuentas=['@nexo.studios.ar','@birrasleon','@tercertiempo.nx'].map(c=>`<span>${ig}${c}</span>`).join('');
+const vivo=F==='vivo';
+document.body.innerHTML=`<div class="fondo"></div><div class="nieve" style="position:absolute;inset:0;--h:${H+40}px">${nieve}</div>
+<div class="guir"><svg viewBox="0 0 ${W} 120" preserveAspectRatio="none"><path d="${d}" fill="none" stroke="#1d2a1d" stroke-width="4"/></svg>${focos}</div>
+<img class="logo-tt" src="img/mosca-navidad.png" alt="Tercer Tiempo">
+<div class="cab"><span class="tag">🎄 ¡SORTEO <b>NAVIDEÑO</b>!</span>
+ <div class="tit">Camisetas de <span class="k">Boca y River</span> + bebidas</div>
+ <div class="gent">GENTILEZA DE <img src="img/birras-leon-logo-blanco.png" alt="Birras León"></div></div>
+<div class="foto"><div class="vit">${vit}</div>${moño}</div>
+<div class="premios">${PREMIOS.map(([a,b])=>`<span>${a} <b>${b}</b></span>`).join('')}</div>
+<div class="pasos">${vivo?'<div class="h">¿CÓMO PARTICIPO?</div>':''}
+ <div class="paso"><div class="num">1</div><div><h3>Seguí a las 3 cuentas</h3><div class="cuentas">${cuentas}</div></div></div>
+ <div class="paso"><div class="num">2</div><div><h3>Comentá ${vivo||F==='hist'?'la publicación':'esta publicación'}</h3><p>${vivo||F==='hist'?'del sorteo en @tercertiempo.nx':'acá abajo, en los comentarios'}</p></div></div>
+ <div class="paso"><div class="num">3</div><div><h3>Compartila en tus historias</h3><p>y listo, ya estás participando</p></div></div>
+</div>
+${F!=='hist'?`<div class="marcas"><img class="tt" src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><div class="sep"></div><img class="ms" src="img/birras-leon-logo-blanco.png" alt="Birras León"><div class="sep"></div><img class="nx" src="img/nexo-studios.png" alt="Nexo Studios"></div>`:''}
+<div class="pie"><i></i>EL GANADOR SE ANUNCIA EN EL VIVO · DOMINGOS 21 H</div>`;
+</script></body></html>
