@@ -6,7 +6,7 @@ import postgres from 'postgres';
 const u = new URL(process.env.DATABASE_URL);
 if (!/prueba/.test(u.pathname)) throw new Error('Usá una base cuyo nombre contenga "prueba": esto borra las tablas.');
 const sql = postgres(u.toString(), { onnotice() {} });
-await sql`drop table if exists oficina_docs, oficina_estado, oficina_intentos`;
+await sql`drop table if exists oficina_docs, oficina_estado, oficina_intentos, oficina_historial`;
 const clave = (c) => ({ salt: 'aa', iter: 600000, passHash: pbkdf2Sync(c, 'aa', 600000, 32, 'sha256').toString('hex') });
 process.env.SEMILLA = gzipSync(JSON.stringify({
   'team/dir': { name: 'Dora Dirección', alias: ['Dora'], ...clave('clave-dir-1') }, 'guests/lec': { name: 'Leo Lectura', ...clave('clave-lec-1') },
@@ -34,6 +34,9 @@ try {
   ok((await pedir('guardar', { op: 'set', col: 'team', id: 'z', data: {} }, D.ck)).e === 400, 'usuarios no se pisan por guardar');
   ok((await pedir('guardar', { op: 'set', col: 'expenses', id: 'g', data: { amount: 3 } }, D.ck)).e === 200 && (await pedir('guardar', { op: 'update', col: 'expenses', id: 'g', data: { n: 1 } }, D.ck)).e === 200, 'guardar y actualizar');
   ok(JSON.stringify((await pedir('datos', null, D.ck)).d.data.expenses) === '[{"n":1,"amount":3,"id":"g"}]', 'se combinan los campos');
+  const au = await pedir('historial', null, D.ck);
+  ok(au.d.items.length === 2 && au.d.items[0].quien === 'Dora Dirección' && JSON.stringify(au.d.items[0].cambios) === '[["n",null,1]]', 'auditoría: quién, y solo lo que cambió');
+  ok((await pedir('historial', null, L.ck)).e === 403 && (await pedir('historial')).e === 401, 'auditoría solo para dirección');
   ok((await pedir('datos', null, D.ck, { 'x-oficina': '' })).e === 403, 'pedido de otro sitio: 403');
   const falsa = D.ck.replace('nexo_oficina=', ''); const [c, f] = L.ck.replace('nexo_oficina=', '').split('.');
   ok((await pedir('datos', null, 'nexo_oficina=' + falsa.split('.')[0] + '.' + f)).e === 401 && (await pedir('datos', null, 'nexo_oficina=' + c + '.')).e === 401, 'sesión adulterada: 401');
@@ -43,6 +46,7 @@ try {
   ok((await pedir('usuario', { col: 'team', id: 'dir', borrar: 1 }, P.ck)).e === 400, 'no se puede quitar a uno mismo');
   ok((await pedir('usuario', { col: 'guests', name: 'dora', clave: '12345678' }, P.ck)).e === 400, 'nombres repetidos no');
   ok((await pedir('usuario', { col: 'guests', id: 'lec', borrar: 1 }, P.ck)).e === 200 && (await pedir('login', { usuario: 'Leo Lectura', clave: 'otra-clave-2' })).e === 401, 'usuario quitado no entra');
+  const h2 = (await pedir('historial', null, P.ck)).t; ok(/passHash/.test(h2) && !/[0-9a-f]{64}|otra-clave|propia-clave/.test(h2), 'la auditoría anota el cambio de clave sin mostrarla');
   const r = await Promise.all(Array.from({ length: 14 }, () => pedir('login', { usuario: 'Dora', clave: 'mala' }, '', { 'x-ip': '9' }))); ok(r.filter((x) => x.e === 401).length <= 10 && r.some((x) => x.e === 429), 'freno a los intentos en serie');
   ok((await pedir('salir', {}, P.ck)).ck === 'nexo_oficina=', 'salir borra la sesión');
 } finally { s.close(); await sql.end(); }

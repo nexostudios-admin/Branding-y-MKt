@@ -8,6 +8,7 @@ const WEB=window.NEXO_WEB||null; // presente solo en la web propia (web.js)
 // lectura:   solo la grilla del mes y los horarios libres (colección "guests")
 // Los permisos reales están en las reglas de la base: ver README.
 const MOD={home:"Inicio",events:"Agenda",programs:"Programas",shifts:"Jornadas y horas",reports:"Reportes",invoices:"Facturación",fees:"Pagos y tarifas",budgets:"Presupuestos",projects:"Clientes",expenses:"Gastos",sponsors:"Sponsors",ads:"Pautas",staff:"Personal",equipment:"Equipamiento"};
+if(WEB)MOD.audit="Auditoría";
 const BOTTOM=["home","events","programs","shifts"];
 const SHORT={shifts:"Jornadas"};
 const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',programs:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/>',shifts:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',more:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'};
@@ -25,6 +26,7 @@ const BUDGET_ST=["Sin presupuesto","Borrador","Para aprobar","Aprobado","Enviado
 const VERT=["Nexo Studios","Nexo Produce","Nexo Social Media"];
 const AREAS=["Dirección General","Producción General","Finanzas","Marketing y comunicación","Operaciones","Sonido","Social Media","Técnica"];
 const RATE=["Por hora","Por jornada","Sin cargo"];
+const INV_ST=["A facturar","Facturada","Cobrada","No se cobra"];
 const OPEN=[480,1440]; // el estudio abre todos los días de 8 a 00
 
 const SCHEMAS={
@@ -97,20 +99,31 @@ const SCHEMAS={
     {k:"notes",l:"Notas",t:"textarea",full:1}]},
   invoices:{one:"factura",fields:[
     {k:"concept",l:"Concepto",t:"text",req:1,full:1},
-    {k:"program",l:"Programa",t:"program"},{k:"client",l:"Cliente (si no es un programa)",t:"text"},
+    {k:"program",l:"Programa",t:"program"},{k:"sponsor",l:"Sponsor",t:"sponsor"},
+    {k:"client",l:"Otro cliente",t:"text",full:1},
     {k:"date",l:"Fecha",t:"date",req:1},{k:"number",l:"N.º de factura",t:"text"},
     {k:"amount",l:"Monto",t:"number",req:1},{k:"currency",l:"Moneda",t:"select",o:["ARS","USD"]},
-    {k:"status",l:"Estado",t:"select",o:["A facturar","Facturada","Cobrada"]},{k:"due",l:"Vence",t:"date"},
+    {k:"status",l:"Estado",t:"select",o:INV_ST},{k:"due",l:"Vence",t:"date"},
     {k:"paidAt",l:"Fecha de cobro",t:"date"},{k:"method",l:"Cómo pagó",t:"text"},
     {k:"notes",l:"Notas",t:"textarea",full:1}]},
   sponsors:{one:"sponsor",fields:[
     {k:"brand",l:"Marca",t:"text",req:1,full:1},
-    {k:"sector",l:"Rubro",t:"text"},{k:"program",l:"Programa",t:"program"},
-    {k:"level",l:"Nivel o forma de entrar",t:"text"},
-    {k:"status",l:"Estado",t:"select",o:["Primer contacto","En charla","Propuesta enviada","Cerrado","Perdido"]},
-    {k:"value",l:"Valor",t:"number"},{k:"currency",l:"Moneda",t:"select",o:["ARS","USD","Canje"]},
-    {k:"next",l:"Próximo paso",t:"text",full:1},
-    {k:"owner",l:"Responsable",t:"text"},{k:"date",l:"Último contacto",t:"date"},
+    {k:"sector",l:"Rubro",t:"text"},{k:"contact",l:"Contacto",t:"text"},
+    {k:"program",l:"Programa",t:"program"},{k:"status",l:"Estado",t:"select",o:["Primer contacto","En charla","Propuesta enviada","Cerrado","Perdido"]},
+    {k:"gives",l:"Qué aporta",t:"select",o:["Dinero","Productos o servicios","Dinero y productos"],full:1},
+    {k:"value",l:"Monto de cada pago",t:"number"},{k:"currency",l:"Moneda",t:"select",o:["ARS","USD"]},
+    {k:"freq",l:"Cuándo paga",t:"select",o:["Pago único","Todos los meses"]},{k:"method",l:"Cómo paga",t:"text"},
+    {k:"start",l:"Primer pago",t:"date"},{k:"end",l:"Termina el acuerdo",t:"date"},
+    {k:"products",l:"Qué productos o servicios da",t:"textarea",full:1},
+    {k:"counter",l:"Qué recibe a cambio",t:"textarea",full:1},
+    {k:"level",l:"Nivel o forma de entrar",t:"text"},{k:"owner",l:"Responsable",t:"text"},
+    {k:"next",l:"Próximo paso",t:"text"},{k:"date",l:"Último contacto",t:"date"},
+    {k:"notes",l:"Notas",t:"textarea",full:1}]},
+  deliveries:{one:"entrega",fields:[
+    {k:"what",l:"Producto o servicio",t:"text",req:1,full:1},
+    {k:"sponsor",l:"Sponsor",t:"sponsor",req:1},{k:"qty",l:"Cantidad",t:"number"},
+    {k:"date",l:"Fecha de entrega",t:"date",req:1},{k:"status",l:"Estado",t:"select",o:["Pendiente","Recibido"]},
+    {k:"amount",l:"Valor estimado total ($)",t:"number"},{k:"place",l:"Dónde está o quién lo tiene",t:"text"},
     {k:"notes",l:"Notas",t:"textarea",full:1}]},
   ads:{one:"pauta",fields:[
     {k:"name",l:"Campaña",t:"text",req:1,full:1},
@@ -138,9 +151,9 @@ const SCHEMAS={
     {k:"valueUSD",l:"Valor (USD)",t:"number"},{k:"owner",l:"De quién es",t:"text"},
     {k:"notes",l:"Notas",t:"textarea",full:1}]}
 };
-const DEFAULTS={invoices:()=>({date:iso(new Date()),currency:"ARS",status:"A facturar"}),events:()=>({type:"alquiler",repeat:"no",date:iso(new Date()),start:"18:00",end:"20:00"}),shifts:()=>({date:iso(new Date()),start:"18:00",end:"20:00",rateType:"Por hora",status:"Pendiente"}),budgets:()=>({kind:"Costo",month:S.month,repeat:"no",status:"Estimado"}),projects:()=>({vertical:"Nexo Studios",kind:"Podcast",stage:"Dirección General",mode:"tecnica",hours:2,budgetStatus:"Sin presupuesto",checklist:{}}),sponsors:()=>({status:"Primer contacto",currency:"ARS",date:iso(new Date())}),ads:()=>({currency:"ARS",status:"Planificada"}),expenses:()=>({date:iso(new Date()),currency:"ARS",status:"Pendiente"}),programs:()=>({status:"En proyección",bg:"#001A70",accent:"#F01010",crew:[]}),equipment:()=>({status:"Sin revisar",qty:1}),staff:()=>({kind:"Freelance"})};
+const DEFAULTS={invoices:()=>({date:iso(new Date()),currency:"ARS",status:"A facturar"}),events:()=>({type:"alquiler",repeat:"no",date:iso(new Date()),start:"18:00",end:"20:00"}),shifts:()=>({date:iso(new Date()),start:"18:00",end:"20:00",rateType:"Por hora",status:"Pendiente"}),budgets:()=>({kind:"Costo",month:S.month,repeat:"no",status:"Estimado"}),projects:()=>({vertical:"Nexo Studios",kind:"Podcast",stage:"Dirección General",mode:"tecnica",hours:2,budgetStatus:"Sin presupuesto",checklist:{}}),deliveries:()=>({date:iso(new Date()),status:"Pendiente",qty:1}),sponsors:()=>({status:"Primer contacto",currency:"ARS",gives:"Dinero",freq:"Todos los meses",date:iso(new Date())}),ads:()=>({currency:"ARS",status:"Planificada"}),expenses:()=>({date:iso(new Date()),currency:"ARS",status:"Pendiente"}),programs:()=>({status:"En proyección",bg:"#001A70",accent:"#F01010",crew:[]}),equipment:()=>({status:"Sin revisar",qty:1}),staff:()=>({kind:"Freelance"})};
 // programs_off guarda los programas en pausa o archivados, y programs_notes las notas internas: solo dirección los lee
-const ADMIN_COLS=["programs_off","programs_notes","programs_rates","invoices","moves","events","shifts","budgets","projects","sponsors","ads","expenses","equipment","staff"];
+const ADMIN_COLS=["programs_off","programs_notes","programs_rates","invoices","moves","deliveries","events","shifts","budgets","projects","sponsors","ads","expenses","equipment","staff"];
 
 // ---------- estado ----------
 const S={db:null,user:null,dbState:"loading",data:{},loaded:{},canEdit:null,rates:null,me:null,tab:"home",filter:{},q:"",week:mondayOf(new Date()),month:iso(new Date()).slice(0,7),seg:"programas",day:iso(new Date()),rep:{per:"mes",kind:"general",day:iso(new Date())},form:null,restore:null};
@@ -166,7 +179,7 @@ function initials(n){return String(n||"?").split(/\s+/).slice(0,2).map(w=>w[0]).
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function sum(a,f){return a.reduce((t,x)=>t+Number(f(x)||0),0)}
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),2600)}
-function stClass(s){return({"Cobrada":"st-ok","Facturada":"st-warn","Pagado":"st-ok","Pagada":"st-ok","Operativo":"st-ok","Activa":"st-ok","Al aire":"st-ok","Aprobado":"st-ok","Seña cobrada":"st-ok","Cerrado":"st-ok","En proyección":"st-info","Pendiente":"st-warn","En reparación":"st-warn","Pausada":"st-warn","Prestado":"st-warn","Para aprobar":"st-warn","En pausa":"st-warn","Propuesta enviada":"st-warn","Falta":"st-bad","Perdido":"st-bad"})[s]||"st-mute"}
+function stClass(s){return({"Cobrada":"st-ok","Recibido":"st-ok","Facturada":"st-warn","Pagado":"st-ok","Pagada":"st-ok","Operativo":"st-ok","Activa":"st-ok","Al aire":"st-ok","Aprobado":"st-ok","Seña cobrada":"st-ok","Cerrado":"st-ok","En proyección":"st-info","Pendiente":"st-warn","En reparación":"st-warn","Pausada":"st-warn","Prestado":"st-warn","Para aprobar":"st-warn","En pausa":"st-warn","Propuesta enviada":"st-warn","Falta":"st-bad","Perdido":"st-bad"})[s]||"st-mute"}
 const boss=()=>!!S.me&&S.me.profile==="direccion";
 function rates(){return Object.assign({hourTech:0,hourFull:0,minHours:2,deposit:50,validity:15},S.rates||{})}
 function budget(p){const r=rates(),q=Number(p.hours||0),h=q?Math.max(r.minHours,q):0,rate=p.mode==="completa"?r.hourFull:r.hourTech,base=h*rate,ex=Number(p.extras||0),total=base+ex;return{h,rate,base,ex,total,dep:Math.round(total*r.deposit/100),r}}
@@ -177,6 +190,8 @@ function shiftCalc(s){const h=s.start&&s.end?(endMins(s)-mins(s.start))/60:0,r=N
 const allPrograms=()=>[...S.data.programs,...S.data.programs_off].sort((a,b)=>(a.order||99)-(b.order||99)||String(a.name).localeCompare(b.name));
 const program=id=>S.data.programs.find(p=>p.id===id)||S.data.programs_off.find(p=>p.id===id);
 const pName=id=>{const p=id&&program(id);return p?p.name:""};
+const sponsorName=id=>{const x=id&&S.data.sponsors.find(s=>s.id===id);return x?x.brand:""};
+const payer=x=>[pName(x.program),sponsorName(x.sponsor)].filter(Boolean).join(" · ")||x.client||x.concept;
 const staffName=id=>{const p=S.data.staff.find(x=>x.id===id);return p?p.name:""};
 const hex6=(v,d)=>/^#[0-9a-f]{6}$/i.test(v||"")?v:d;
 function ink(bg){const n=parseInt(bg.slice(1),16);return(0.299*(n>>16)+0.587*((n>>8)&255)+0.114*(n&255))>150?"#0F1626":"#FFFFFF"}
@@ -227,7 +242,7 @@ function render(){
 function viewTab(){
   if(boss()&&S.canEdit===false)return `<div class="notice warn">Tu usuario es de dirección, pero la cuenta de Claude con la que abriste el link no tiene permiso de edición. Pedile a quien publicó el back office que te comparta el link como <b>Editor</b>.</div>`;
   if(boss()&&!ADMIN_COLS.every(c=>S.loaded[c]))return `<p class="ro">Cargando…</p>`;
-  switch(S.tab){case"home":return viewHome();case"events":return viewCalendar();case"programs":return viewPrograms();case"shifts":return viewShifts();case"fees":return viewFees();case"reports":return viewReports();case"grid":return viewGrid();case"budgets":return viewBudgets();default:return viewList(S.tab)}
+  switch(S.tab){case"home":return viewHome();case"events":return viewCalendar();case"programs":return viewPrograms();case"shifts":return viewShifts();case"fees":return viewFees();case"audit":return viewAudit();case"reports":return viewReports();case"grid":return viewGrid();case"budgets":return viewBudgets();default:return viewList(S.tab)}
 }
 
 // ---------- login ----------
@@ -319,7 +334,7 @@ function openProgram(p){
   {
     const m=finance(p.id,S.month),n=(S.data.programs_notes.find(x=>x.id===p.id)||{}).text;
     const sp=S.data.sponsors.filter(s=>s.program===p.id&&s.status!=="Perdido");
-    extra=`<div class="panel"><h3>Números de ${monthName(S.month)}</h3><table class="money"><tr><th></th><th>Presupuestado</th><th>Real</th></tr><tr><td>Ingresos</td><td>${money(m.inc,"ARS")}</td><td>—</td></tr><tr><td>Costos</td><td>${money(m.cost,"ARS")}</td><td>${money(m.real,"ARS")}</td></tr></table><p class="ro" style="margin:10px 0 0">${m.rate?`Paga ${money(m.rate,"ARS")} por hora: ${hrs(m.airH)} de aire en el mes son ${money(m.air,"ARS")}. `:"Todavía no tiene valor por hora. "}El equipo lleva ${hrs(m.h)} trabajadas.</p><div class="actions"><button class="btn ghost" id="fee">${m.rate?"Cambiar":"Cargar"} valor por hora</button></div></div>
+    extra=`<div class="panel"><h3>Números de ${monthName(S.month)}</h3><table class="money"><tr><th></th><th>Presupuestado</th><th>Real</th></tr><tr><td>Ingresos</td><td>${money(m.inc,"ARS")}</td><td>—</td></tr><tr><td>Costos</td><td>${money(m.cost,"ARS")}</td><td>${money(m.real,"ARS")}</td></tr></table><p class="ro" style="margin:10px 0 0">${m.rate?`Paga ${money(m.rate,"ARS")} por hora: ${hrs(m.airH)} de aire en el mes son ${money(m.air,"ARS")}. `:isFree(p.id)?"Se acordó no cobrarle las horas. ":"Todavía no tiene valor por hora. "}El equipo lleva ${hrs(m.h)} trabajadas.</p><div class="actions"><button class="btn ghost" id="fee">${m.rate?"Cambiar":"Cargar"} valor por hora</button></div></div>
     ${sp.length?`<div class="panel"><h3>Sponsors</h3><div class="crew">${sp.map(s=>`<span>${esc(s.brand)} · ${esc(s.status)}</span>`).join("")}</div></div>`:""}${n?`<div class="panel"><h3>Notas internas</h3><div style="white-space:pre-line">${esc(n)}</div></div>`:""}`;
   }
   const crew=p.crew||[];
@@ -380,7 +395,7 @@ function openRates(){
 // ---------- pagos y tarifas ----------
 // programs_rates/{programa} = {list:[{from:"2027-01",rate}],note}. Cada valor rige desde su mes, así un cambio no toca los meses anteriores.
 const feeDoc=id=>S.data.programs_rates.find(x=>x.id===id)||{};
-function feeOf(id,ym){const l=(feeDoc(id).list||[]).filter(x=>x.from<=ym).sort((a,b)=>b.from.localeCompare(a.from));return l.length?Number(l[0].rate||0):0}
+function feeOf(id,ym){if(feeDoc(id).free)return 0;const l=(feeDoc(id).list||[]).filter(x=>x.from<=ym).sort((a,b)=>b.from.localeCompare(a.from));return l.length?Number(l[0].rate||0):0}
 function airing(p,a,b){
   const o={n:0,h:0,v:0};if(!p.start||!p.end)return o;const h=(endMins(p)-mins(p.start))/60;
   for(let d=parse(a);iso(d)<=b;d=addDays(d,1)){const k=iso(d);if(airs(p,k,d.getDay())&&!(p.skip||[]).includes(k)){o.n++;o.h+=h;o.v+=h*feeOf(p.id,k.slice(0,7))}}
@@ -389,6 +404,7 @@ function airing(p,a,b){
 function airHours(id,ym){
   const p=program(id);return p?airing(p,ym+"-01",iso(addDays(parse(shiftMonth(ym,1)+"-01"),-1))).h:0;
 }
+const isFree=id=>!!feeDoc(id).free; // se acordó no cobrarle: no es lo mismo que "falta el valor"
 const payText=s=>s.rateType==="Sin cargo"?"Sin cargo":s.rate?money(s.rate,"ARS"):"Sin valor";
 function viewFees(){
   const crew=new Set(allPrograms().filter(p=>P_VIS.includes(p.status)).flatMap(p=>(p.crew||[]).map(c=>c.id))),team=S.data.staff.filter(s=>s.kind!=="Inversor").sort(LIST.staff.sort);
@@ -397,7 +413,7 @@ function viewFees(){
   return `<div class="head"><h1>Pagos y tarifas</h1></div>
   <h2 class="sec" style="margin-top:6px">Lo que se le paga a cada técnico</h2><div class="list">${A.map(person).join("")||'<div class="emptybox">Ningún programa tiene equipo asignado.</div>'}</div>
   ${B.length?`<details class="more"><summary>Resto del equipo (${B.length})</summary><div class="list">${B.map(person).join("")}</div></details>`:""}
-  <h2 class="sec">Lo que paga cada programa por hora</h2>${monthNav()}<div class="list">${allPrograms().filter(p=>P_VIS.includes(p.status)).map(p=>{const r=feeOf(p.id,S.month),h=airHours(p.id,S.month);return `<button class="row" data-fee="${esc(p.id)}"><div class="main"><div class="t">${esc(p.name)}</div><div class="s">${esc(h?hrs(h)+" de aire en el mes"+(r?" · "+money(r*h,"ARS"):""):p.status==="Al aire"?"Sin horas de aire en el mes":p.status)}</div></div><div class="r">${r?money(r,"ARS")+'<small class="st-mute">por hora</small>':"Sin valor"}</div></button>`}).join("")}</div>`;
+  <h2 class="sec">Lo que paga cada programa por hora</h2>${monthNav()}<div class="list">${allPrograms().filter(p=>P_VIS.includes(p.status)).map(p=>{const r=feeOf(p.id,S.month),h=airHours(p.id,S.month);return `<button class="row" data-fee="${esc(p.id)}"><div class="main"><div class="t">${esc(p.name)}</div><div class="s">${esc(h?hrs(h)+" de aire en el mes"+(r?" · "+money(r*h,"ARS"):""):p.status==="Al aire"?"Sin horas de aire en el mes":p.status)}</div></div><div class="r">${r?money(r,"ARS")+'<small class="st-mute">por hora</small>':isFree(p.id)?"No se cobra":"Sin valor"}</div></button>`}).join("")}</div>`;
 }
 function openWage(s){
   if(!s)return;const due=S.data.shifts.filter(x=>x.person===s.id&&x.status!=="Pagada");
@@ -411,13 +427,16 @@ function openWage(s){
 }
 function openFee(p){
   if(!p)return;const d=feeDoc(p.id),l=[...(d.list||[])].sort((a,b)=>b.from.localeCompare(a.from));
-  const sh=openSheet(`<h2>${esc(p.name)}</h2><form class="form"><label for="fv">Paga por hora ($)<input id="fv" type="number" inputmode="decimal" min="0" step="any" value="${esc(feeOf(p.id,S.month)||"")}"></label><label for="fm">Desde el mes<input id="fm" type="month" value="${S.month}"></label><label class="full" for="fn">Qué se arregló con el proyecto<textarea id="fn">${esc(d.note||"")}</textarea></label></form>
-   ${l.length?`<div class="panel" style="margin-top:14px"><h3>Valores cargados</h3>${l.map(x=>`<div>${money(x.rate,"ARS")} por hora, desde ${monthName(x.from)}</div>`).join("")}</div>`:""}
+  const sh=openSheet(`<h2>${esc(p.name)}</h2><form class="form"><label class="full" for="fc">Se le cobra<select id="fc"><option value="">Sí, por hora</option><option value="1" ${d.free?"selected":""}>No se cobra</option></select></label><label for="fv">Paga por hora ($)<input id="fv" type="number" inputmode="decimal" min="0" step="any" value="${esc(d.free?"":feeOf(p.id,S.month)||"")}"></label><label for="fm">Desde el mes<input id="fm" type="month" value="${S.month}"></label><label class="full" for="fn">Qué se arregló con el proyecto<textarea id="fn">${esc(d.note||"")}</textarea></label></form>
+   ${l.length?`<div class="panel" style="margin-top:14px"><h3>Valores cargados</h3>${l.map((x,i)=>`<div class="ln2"><span>${money(x.rate,"ARS")} por hora, desde ${monthName(x.from)}</span><button type="button" class="btn ghost" data-rm="${i}">Quitar</button></div>`).join("")}</div>`:""}
    <p class="ro" style="margin:10px 0 0">Si más adelante cambia el arreglo, cargá el valor nuevo con su mes: los meses anteriores quedan como estaban.</p>
    <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cancelar</button><button class="btn" id="ok">Guardar</button></div>`);
   S.form={collect:()=>null};sh.querySelector("form").onsubmit=e=>e.preventDefault();sh.querySelector("#x").onclick=closeSheet;
-  sh.querySelector("#ok").onclick=async e=>{const v=$("fv").value,from=$("fm").value;if(v===""||!(Number(v)>=0))return toast("Poné el valor por hora");if(!/^\d{4}-\d{2}$/.test(from))return toast("Elegí desde qué mes");
-    e.target.disabled=true;try{await S.db.collection("programs_rates").doc(p.id).set({list:[...l.filter(x=>x.from!==from),{from,rate:Number(v)}],note:$("fn").value.trim(),updatedBy:S.me.name,updatedAt:Date.now()});closeSheet();toast("Valor guardado")}catch(x){e.target.disabled=false;fail(x)}};
+  const put=async(b,data,msg)=>{b.disabled=true;try{await S.db.collection("programs_rates").doc(p.id).set({list:l,note:d.note||"",free:!!d.free,...data,updatedBy:S.me.name,updatedAt:Date.now()});toast(msg);return 1}catch(x){b.disabled=false;fail(x)}};
+  sh.querySelectorAll("[data-rm]").forEach(b=>b.onclick=async()=>{if(!b.dataset.s){b.dataset.s=1;b.textContent="¿Quitar?";return}if(await put(b,{list:l.filter((_,i)=>i!==+b.dataset.rm)},"Valor quitado"))openFee(p)});
+  const sync=()=>{$("fv").disabled=$("fm").disabled=!!$("fc").value};$("fc").onchange=sync;sync();
+  sh.querySelector("#ok").onclick=async e=>{const v=$("fv").value,from=$("fm").value,note=$("fn").value.trim();if($("fc").value){if(await put(e.target,{free:true,note},"Marcado: no se cobra"))closeSheet();return}if(v===""||!(Number(v)>=0))return toast("Poné el valor por hora");if(!/^\d{4}-\d{2}$/.test(from))return toast("Elegí desde qué mes");
+    if(await put(e.target,{list:[...l.filter(x=>x.from!==from),{from,rate:Number(v)}],free:false,note},"Valor guardado"))closeSheet()};
 }
 
 // ---------- facturación ----------
@@ -425,11 +444,62 @@ const dual=l=>{const u=sum(l.filter(x=>x.currency==="USD"),x=>x.amount),a=sum(l.
 async function prepareInvoices(b){
   const ym=S.month,tk=iso(new Date()),last=iso(addDays(parse(shiftMonth(ym,1)+"-01"),-1)),L=allPrograms().map(p=>[p,airing(p,ym+"-01",last)]).filter(([,a])=>a.h);
   // Lo ya preparado se recalcula solo si nadie lo tocó a mano ni se facturó
-  const todo=L.filter(([p,a])=>{const x=S.data.invoices.find(x=>x.id===p.id+"_"+ym);return a.v&&(!x||x.status==="A facturar"&&!x.updatedBy&&x.amount!==Math.round(a.v))}),none=L.filter(([,a])=>!a.v).map(([p])=>p.name);
+  const todo=L.filter(([p,a])=>{const x=S.data.invoices.find(x=>x.id===p.id+"_"+ym);return a.v&&(!x||x.status==="A facturar"&&!x.updatedBy&&x.amount!==Math.round(a.v))}),none=L.filter(([p,a])=>!a.v&&!isFree(p.id)).map(([p])=>p.name);
   b.disabled=true;
   try{for(const [p,a] of todo)await S.db.collection("invoices").doc(p.id+"_"+ym).set({concept:`${hrs(a.h)} de aire de ${monthName(ym)}`,program:p.id,client:"",date:tk.slice(0,7)===ym?tk:last,number:"",amount:Math.round(a.v),currency:"ARS",status:"A facturar",due:"",paidAt:"",method:"",notes:"",createdAt:Date.now(),createdBy:S.me.name});
     toast(none.length?`Falta el valor por hora de: ${none.join(", ")}`:todo.length?(todo.length===1?"1 factura preparada":todo.length+" facturas preparadas"):L.length?"Lo de este mes ya estaba preparado":"No hay horas de aire en este mes")}catch(x){fail(x)}
   b.disabled=false;
+}
+
+// ---------- sponsors ----------
+// Los pagos son facturas (invoices) con sponsor: por eso entran solos en Facturación y en los reportes. Los productos van en deliveries.
+function openSponsor(s){
+  const byDue=(a,b)=>(a.due||a.date).localeCompare(b.due||b.date),I=S.data.invoices.filter(x=>x.sponsor===s.id).sort(byDue),E=S.data.deliveries.filter(x=>x.sponsor===s.id).sort((a,b)=>a.date.localeCompare(b.date)),tk=iso(new Date());
+  const open=I.filter(x=>["A facturar","Facturada"].includes(x.status)),dues=sponsorDues(s),cash=!/^Prod/.test(s.gives||"");
+  const f=[["Estado",s.status],["Programa",pName(s.program)],["Qué aporta",s.gives],["Pago",cash&&s.value?money(s.value,s.currency)+(s.freq==="Todos los meses"?" por mes":""):""],["Primer pago",s.start&&nice(s.start)],["Termina",s.end&&nice(s.end)],["Contacto",s.contact],["Responsable",s.owner]].filter(x=>x[1]),full=[["Productos o servicios",s.products],["Recibe a cambio",s.counter],["Próximo paso",s.next],["Notas",s.notes]].filter(x=>x[1]);
+  const row=(c,x,t,sub,r)=>`<button class="row" data-it="${c}:${esc(x.id)}"><div class="main"><div class="t">${esc(t)}</div><div class="s">${esc(sub)}</div></div><div class="r">${esc(r)}<small class="${stClass(x.status)}">${esc(x.status)}</small></div></button>`;
+  const sh=openSheet(`<h2>${esc(s.brand)}</h2><dl class="facts">${f.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join("")}${full.map(([a,b])=>`<div class="full"><dt>${a}</dt><dd style="font-weight:400;white-space:pre-line">${esc(b)}</dd></div>`).join("")}</dl>
+   <div class="panel"><h3>Pagos</h3><p class="ro" style="margin:0 0 10px">Pagó ${dual(I.filter(x=>x.status==="Cobrada"))} · falta cobrar ${dual(open)}${open[0]?` · ${(open[0].due||open[0].date)<tk?"vencido desde":"próximo:"} ${nice(open[0].due||open[0].date)}`:""}</p><div class="list">${I.map(x=>row("invoices",x,nice(x.due||x.date),x.concept,money(x.amount,x.currency))).join("")||'<div class="emptybox">Sin pagos cargados.</div>'}</div><div class="actions">${dues.length?`<button class="btn" id="dues">${dues.length===1?"Cargar el pago acordado":"Cargar los "+dues.length+" pagos acordados"}</button>`:""}<button class="btn ghost" id="pay">Agregar pago</button></div></div>
+   <div class="panel"><h3>Productos y servicios</h3><div class="list">${E.map(x=>row("deliveries",x,(x.qty>1?x.qty+" × ":"")+x.what,[nice(x.date),x.place].filter(Boolean).join(" · "),money(x.amount,"ARS"))).join("")||'<div class="emptybox">Sin entregas cargadas.</div>'}</div><div class="actions"><button class="btn ghost" id="give">Agregar entrega</button></div></div>
+   <div class="actions"><div class="grow"></div><button class="btn ghost" id="x">Cerrar</button><button class="btn" id="ed">Editar sponsor</button></div>`);
+  sh.querySelector("#x").onclick=closeSheet;sh.querySelector("#ed").onclick=()=>openForm("sponsors",s);
+  sh.querySelector("#pay").onclick=()=>openForm("invoices",null,{sponsor:s.id,program:s.program||"",concept:"Sponsor "+s.brand,amount:s.value,currency:s.currency==="USD"?"USD":"ARS",due:tk,method:s.method||""});
+  sh.querySelector("#give").onclick=()=>openForm("deliveries",null,{sponsor:s.id,what:""});
+  sh.querySelectorAll("[data-it]").forEach(b=>b.onclick=()=>{const [c,id]=b.dataset.it.split(":");openForm(c,S.data[c].find(x=>x.id===id))});
+  const du=sh.querySelector("#dues");if(du)du.onclick=async()=>{du.disabled=true;try{for(const d of dues)await S.db.collection("invoices").doc("sp_"+s.id+"_"+d.slice(0,7)).set({concept:"Sponsor "+s.brand+(s.freq==="Todos los meses"?", "+monthName(d.slice(0,7)):""),program:s.program||"",sponsor:s.id,client:"",date:d,due:d,number:"",amount:Number(s.value),currency:s.currency==="USD"?"USD":"ARS",status:"A facturar",paidAt:"",method:s.method||"",notes:"",createdAt:Date.now(),createdBy:S.me.name});toast("Pagos cargados");openSponsor(s)}catch(x){du.disabled=false;fail(x)}};
+}
+// Fechas acordadas que todavía no tienen pago cargado. Mensual: mismo día de cada mes (o el último, si el mes es más corto)
+function sponsorDues(s){
+  if(!s.start||!(s.value>0)||/^Prod/.test(s.gives||"")||s.status!=="Cerrado")return[];
+  const out=[],day=+s.start.slice(8);
+  if(s.freq!=="Todos los meses")out.push(s.start);
+  else{const end=s.end||s.start.slice(0,4)+"-12-31";for(let ym=s.start.slice(0,7),n=0;n<36;n++,ym=shiftMonth(ym,1)){const last=addDays(parse(shiftMonth(ym,1)+"-01"),-1).getDate(),d=ym+"-"+pad(Math.min(day,last));if(d>end)break;out.push(d)}}
+  return out.filter(d=>!S.data.invoices.some(x=>x.id==="sp_"+s.id+"_"+d.slice(0,7)));
+}
+
+// ---------- auditoría (solo en la web: la escribe el servidor) ----------
+const AUD={programs:"Programas",programs_off:"Programas",programs_notes:"Notas internas",programs_rates:"Valor por hora",invoices:"Facturación",moves:"Altas y bajas",deliveries:"Productos de sponsors",config:"Tarifas de estudio",team:"Usuarios",guests:"Usuarios"};
+const AKEY={passHash:"Contraseña",list:"Valores por hora",free:"No se cobra",note:"Arreglo",text:"Nota",skip:"Días que no sale",to:"Último día",alias:"Otros nombres",approvedBy:"Aprobó",hourTech:"Hora técnica",hourFull:"Hora completa",minHours:"Jornada mínima",deposit:"Seña",validity:"Validez",type:"Tipo",reason:"Motivo",rate:"Valor",name:"Nombre",title:"Título"};
+function audVal(k,v){
+  if(v==null)return"vacío";if(k==="passHash")return"•••";if(k==="logo")return"imagen";if(typeof v==="boolean")return v?"sí":"no";
+  if(k==="program")return pName(v)||v;if(k==="person")return staffName(v)||v;if(k==="sponsor")return sponsorName(v)||v;if(k==="day")return DAYS[v]||v;
+  if(k==="crew")return v.map(x=>x.name||x).join(", ")||"nadie";if(k==="list")return v.map(x=>money(x.rate,"ARS")+" desde "+monthName(x.from)).join("; ")||"ninguno";if(k==="skip")return v.map(nice).join(", ")||"ninguno";
+  if(k==="checklist")return CHECK.filter(([c])=>v[c]).map(x=>x[1]).join(", ")||"nada";
+  if(typeof v==="number")return["amount","rate","value","budget","extras","hourTech","hourFull","valueUSD"].includes(k)?money(v,k==="valueUSD"?"USD":""):String(v);
+  if(/^\d{4}-\d{2}-\d{2}$/.test(v))return longDate(v);return typeof v==="object"?JSON.stringify(v):String(v);
+}
+async function loadAudit(){S.audBusy=1;S.audOld=0;try{S.aud=(await WEB.history()).items}catch(e){toast(e.message||"No se pudo cargar")}S.audBusy=0;if(S.tab==="audit"&&!$("dlg").open)render()}
+function viewAudit(){
+  if(!S.aud)return'<p class="ro">Cargando…</p>';
+  const who=S.filter.audit||"",names=[...new Set(S.aud.map(x=>x.quien))].sort();
+  let L=S.aud.filter(x=>!who||x.quien===who);
+  const lab=(c,k)=>{const f=SCHEMAS[c==="programs_off"?"programs":c],y=f&&f.fields.find(q=>q.k===k);return AKEY[k]&&!y?AKEY[k]:y?y.l.replace(/ \(.*\)/,""):AKEY[k]||k};
+  const nm=x=>{const p=Object.fromEntries(x.cambios.map(c=>[c[0],c[2]==null?c[1]:c[2]]));return x.nombre||pName(x.id)||staffName(p.person||(S.data.shifts.find(s=>s.id===x.id)||{}).person)||""};
+  if(S.q){const q=norm(S.q);L=L.filter(x=>norm([nm(x),x.quien,AUD[x.col]||MOD[x.col],...x.cambios.flatMap(c=>[lab(x.col,c[0]),audVal(c[0],c[1]),audVal(c[0],c[2])])].join(" ")).includes(q))}
+  const verb={alta:"cargó",cambio:"cambió",baja:"borró"};
+  return `<div class="head"><h1>Auditoría</h1></div><p class="ro">Quién cambió qué y cuándo. Se registra solo y nadie lo puede editar. Se ven los últimos 500 movimientos.</p>
+  <input class="search" type="search" placeholder="Buscar" value="${esc(S.q)}" id="q" aria-label="Buscar"><div class="chips"><button class="chip" data-filter="audit" data-val="" aria-pressed="${!who}">Todos</button>${names.map(n=>`<button class="chip" data-filter="audit" data-val="${esc(n)}" aria-pressed="${who===n}">${esc(n.split(" ")[0])}</button>`).join("")}</div>
+  ${L.length?`<div class="list">${L.map(x=>{const d=new Date(x.cuando),C=x.cambios.filter(c=>x.op==="cambio"||c[1]!=null||c[2]!=null);return `<div class="row" style="cursor:default"><div class="main"><div class="t">${esc(x.quien)} ${verb[x.op]} ${esc(nm(x)||"un dato")}</div><div class="s">${esc(AUD[x.col]||MOD[x.col]||x.col)} · ${nice(iso(d))}, ${pad(d.getHours())}:${pad(d.getMinutes())}</div>${x.op==="cambio"?C.map(c=>`<div class="chg"><b>${esc(lab(x.col,c[0]))}:</b> ${esc(audVal(c[0],c[1]))} → ${esc(audVal(c[0],c[2]))}</div>`).join(""):`<details class="more" style="margin-top:4px"><summary>Ver datos</summary>${C.map(c=>`<div class="chg"><b>${esc(lab(x.col,c[0]))}:</b> ${esc(audVal(c[0],c[2]==null?c[1]:c[2]))}</div>`).join("")}</details>`}</div></div>`}).join("")}</div>`:'<div class="emptybox">Todavía no hay cambios registrados.</div>'}`;
 }
 
 // ---------- altas y bajas ----------
@@ -479,23 +549,30 @@ function repLabel(){const {per,day}=S.rep,[a,b]=repRange();return per==="dia"?`$
 function reportDoc(){
   const {per,kind}=S.rep,[a,b]=repRange(),tk=iso(new Date()),D=S.data,inR=d=>!!d&&d>=a&&d<=b,ars=x=>x.currency!=="USD",short=d=>d?pad(parse(d).getDate())+"/"+d.slice(5,7):"";
   const air=allPrograms().map(p=>[p,airing(p,a,b)]).filter(([,x])=>x.n),SH=D.shifts.filter(s=>inR(s.date)),EX=D.expenses.filter(x=>inR(x.date)).sort((x,y)=>x.date.localeCompare(y.date));
-  const billed=D.invoices.filter(x=>x.status!=="A facturar"&&inR(x.date)),got=D.invoices.filter(x=>x.status==="Cobrada"&&inR(x.paidAt)),open=D.invoices.filter(x=>x.status==="Facturada"),draft=D.invoices.filter(x=>x.status==="A facturar");
+  const billed=D.invoices.filter(x=>["Facturada","Cobrada"].includes(x.status)&&inR(x.date)),gift=D.invoices.filter(x=>x.status==="No se cobra"&&inR(x.date)),got=D.invoices.filter(x=>x.status==="Cobrada"&&inR(x.paidAt)),open=D.invoices.filter(x=>x.status==="Facturada"),draft=D.invoices.filter(x=>x.status==="A facturar"&&(x.due||x.date)<=(b>tk?b:tk));
   const wage=sum(SH,s=>shiftCalc(s).amount),paidW=sum(D.shifts.filter(s=>s.status==="Pagada"&&inR(s.paidAt||s.date)),s=>shiftCalc(s).amount),exA=sum(EX.filter(ars),x=>x.amount),exP=sum(EX.filter(x=>ars(x)&&x.status==="Pagado"),x=>x.amount);
   const bA=sum(billed.filter(ars),x=>x.amount),gA=sum(got.filter(ars),x=>x.amount),moves=D.moves.filter(m=>inR(m.date)).sort((x,y)=>x.date.localeCompare(y.date)),hAir=sum(air,x=>x[1].h),vAir=sum(air,x=>x[1].v);
-  const B=[],tone=n=>n<0?"bad":"ok",usd=[...billed,...got,...EX].some(x=>x.currency==="USD"),nameOf=x=>pName(x.program)||x.client||x.concept;
+  const B=[],tone=n=>n<0?"bad":"ok",usd=[...billed,...got,...EX].some(x=>x.currency==="USD"),nameOf=payer;
   const kpiMoney=[["Facturado",dual(billed)],["Cobrado",dual(got),"ok"],["Costos (equipo y gastos)",dual([{amount:wage},...EX])],["Resultado",money(bA-wage-exA,"ARS"),tone(bA-wage-exA)]],kpiOps=[["Emisiones",String(sum(air,x=>x[1].n))],["Horas de aire",hrs(hAir)],["Horas del equipo",hrs(sum(SH,s=>shiftCalc(s).h))],["Altas y bajas",String(moves.length)]];
   if(kind!=="admin")B.push({kpi:kpiMoney});if(kind!=="contable")B.push({kpi:kpiOps});
   const T=(h,cols,rows,empty,tot,colors)=>{B.push({h});if(rows.length)B.push({table:{cols,rows,tot,colors}});else B.push({text:empty,mute:1})};
+  const sponsorTable=()=>{
+    const L=D.sponsors.filter(s=>s.status==="Cerrado"||D.invoices.some(x=>x.sponsor===s.id)||D.deliveries.some(x=>x.sponsor===s.id)).sort((x,y)=>x.brand.localeCompare(y.brand));
+    T("Sponsors",[["Sponsor",.24],["Programa",.24],["Cobrado",.16,1],["Pendiente",.16,1],["Productos recibidos",.2]],L.map(s=>[s.brand,pName(s.program)||"—",dual(got.filter(x=>x.sponsor===s.id)),dual([...open,...draft].filter(x=>x.sponsor===s.id)),D.deliveries.filter(x=>x.sponsor===s.id&&x.status==="Recibido"&&inR(x.date)).map(x=>(x.qty>1?x.qty+" × ":"")+x.what).join(", ")||"—"]),"No hay sponsors cerrados.");
+  };
   if(kind!=="admin"){
     T("Facturación",[["Fecha",.11],["Programa o cliente",.33],["Concepto",.26],["Estado",.13],["Monto",.17,1]],billed.map(x=>[short(x.date),nameOf(x),x.concept+(x.number?" · N.º "+x.number:""),x.status,money(x.amount,x.currency)]),"No se emitieron facturas en este período.",["Total","","","",dual(billed)]);
     const pend=[...open,...draft].sort((x,y)=>(x.due||x.date).localeCompare(y.due||y.date));
     T("Pendiente a la fecha de emisión",[["Programa o cliente",.4],["Estado",.22],["Vence",.18],["Monto",.2,1]],pend.map(x=>[nameOf(x),x.status==="Facturada"&&x.due&&x.due<tk?"Vencida":x.status==="Facturada"?"Sin cobrar":"A facturar",short(x.due)||"—",money(x.amount,x.currency)]),"No hay nada pendiente de facturar ni de cobrar.",["Total","","",dual(pend)]);
+    if(gift.length)T("No se cobra",[["Fecha",.11],["Programa, sponsor o cliente",.37],["Concepto",.32],["Valor",.2,1]],gift.map(x=>[short(x.date),nameOf(x),x.concept,money(x.amount,x.currency)]),"",["Total","","",dual(gift)]);
+    sponsorTable();
     T("Gastos",[["Fecha",.11],["Concepto",.4],["Categoría",.19],["Estado",.13],["Monto",.17,1]],EX.map(x=>[short(x.date),x.concept+(x.program?" · "+pName(x.program):""),x.category||"",x.status||"",money(x.amount,x.currency)]),"No hay gastos cargados en este período.",["Total","","","",dual(EX)]);
     B.push({h:"Movimiento de caja"},{table:{cols:[["Concepto",.75],["Monto",.25,1]],rows:[["Cobrado",money(gA,"ARS")],["Jornadas pagadas",money(-paidW,"ARS")],["Gastos pagados",money(-exP,"ARS")]],tot:["Saldo del período",money(gA-paidW-exP,"ARS")]}});
   }
-  T("Programas al aire",[["Programa",.42],["Emisiones",.16,1],["Horas",.16,1],["Valor de las horas",.26,1]],air.map(([p,x])=>[p.name,String(x.n),hrs(x.h),x.v?money(x.v,"ARS"):"Sin valor"]),"No hubo programas al aire en este período.",["Total",String(sum(air,x=>x[1].n)),hrs(hAir),money(vAir,"ARS")],air.map(([p])=>hex6(p.accent,"#F01010")));
+  T("Programas al aire",[["Programa",.42],["Emisiones",.16,1],["Horas",.16,1],["Valor de las horas",.26,1]],air.map(([p,x])=>[p.name,String(x.n),hrs(x.h),x.v?money(x.v,"ARS"):isFree(p.id)?"No se cobra":"Sin valor"]),"No hubo programas al aire en este período.",["Total",String(sum(air,x=>x[1].n)),hrs(hAir),money(vAir,"ARS")],air.map(([p])=>hex6(p.accent,"#F01010")));
   const by={};SH.forEach(s=>{const c=shiftCalc(s),o=by[s.person]||(by[s.person]={h:0,due:0,paid:0});o.h+=c.h;o[s.status==="Pagada"?"paid":"due"]+=c.amount});const who=Object.keys(by).sort((x,y)=>staffName(x).localeCompare(staffName(y))),tt=k=>sum(who,i=>by[i][k]);
   T("Equipo",[["Persona",.4],["Horas",.16,1],["A pagar",.22,1],["Pagado",.22,1]],who.map(i=>[staffName(i)||"Sin nombre",hrs(by[i].h),money(by[i].due,"ARS"),money(by[i].paid,"ARS")]),"No hay jornadas cargadas en este período.",["Total",hrs(tt("h")),money(tt("due"),"ARS"),money(tt("paid"),"ARS")]);
+  if(kind==="admin")sponsorTable();
   if(kind!=="contable"){
     T("Altas y bajas de programas",[["Fecha",.11],["Programa",.34],["Movimiento",.15],["Detalle",.4]],moves.map(m=>[short(m.date),m.name,m.type,[m.reason,"por "+m.by].filter(Boolean).join(" · ")]),"Sin altas ni bajas en este período.");
     const PR=D.projects.filter(p=>inR(p.date)).sort((x,y)=>x.date.localeCompare(y.date));
@@ -503,8 +580,8 @@ function reportDoc(){
   }
   if(kind==="general"){
     const L=[],on=D.programs.filter(p=>p.status==="Al aire"),add=(l,t)=>{if(l.length)L.push([t,l.join(", ")])};
-    add(on.filter(p=>!p.start||!p.end).map(p=>p.name),"Programas sin horario completo");add(on.filter(p=>!feeOf(p.id,b.slice(0,7))).map(p=>p.name),"Programas sin valor por hora");add(on.filter(p=>!(p.crew||[]).length).map(p=>p.name),"Programas sin equipo");
-    const nv=new Set(SH.filter(s=>s.rateType!=="Sin cargo"&&!shiftCalc(s).amount).map(s=>staffName(s.person)));add([...nv],"Jornadas sin valor");add(open.filter(x=>x.due&&x.due<tk).map(nameOf),"Facturas vencidas");
+    add(on.filter(p=>!p.start||!p.end).map(p=>p.name),"Programas sin horario completo");add(on.filter(p=>!isFree(p.id)&&!feeOf(p.id,b.slice(0,7))).map(p=>p.name),"Programas sin valor por hora");add(on.filter(p=>!(p.crew||[]).length).map(p=>p.name),"Programas sin equipo");
+    const nv=new Set(SH.filter(s=>s.rateType!=="Sin cargo"&&!shiftCalc(s).amount).map(s=>staffName(s.person)));add([...nv],"Jornadas sin valor");add([...new Set([...open,...draft.filter(x=>x.sponsor)].filter(x=>x.due&&x.due<tk).map(nameOf))],"Cobros vencidos");add(D.deliveries.filter(x=>x.status==="Pendiente"&&x.date<tk).map(x=>x.what+" ("+sponsorName(x.sponsor)+")"),"Productos que no llegaron");
     add([...D.projects.filter(p=>p.budgetStatus==="Para aprobar").map(p=>p.title),...D.budgets.filter(x=>x.status==="Para aprobar").map(x=>x.concept)],"Presupuestos para aprobar");add(D.equipment.filter(e=>["En reparación","Falta"].includes(e.status)).map(e=>e.name),"Equipos en reparación o faltantes");
     T("Para resolver",[["Tema",.36],["Detalle",.64]],L,"Todo al día.");
   }
@@ -616,9 +693,9 @@ function viewGrid(){
 // ---------- listas ----------
 const LIST={
   projects:{fk:"vertical",sort:(a,b)=>(a.date||"9999").localeCompare(b.date||"9999"),row:p=>({t:p.title,s:[p.client,p.vertical,p.date?nice(p.date):""],r:money(budget(p).total,"ARS"),st:p.budgetStatus,circ:1})},
-  sponsors:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:x.brand,s:[pName(x.program),x.sector,x.next],r:money(x.value,x.currency),st:x.status})},
+  sponsors:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:x.brand,s:[pName(x.program),x.gives,x.next],r:/^Prod/.test(x.gives||"")?"Productos":money(x.value,x.currency),st:x.status})},
   ads:{fk:"status",sort:(a,b)=>(b.start||"").localeCompare(a.start||""),row:x=>({t:x.name,s:[x.platform,x.target,x.start?nice(x.start)+(x.end?" al "+nice(x.end):""):""],r:money(x.budget,x.currency),st:x.status})},
-  invoices:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:pName(x.program)||x.client||x.concept,s:[x.program||x.client?x.concept:"",nice(x.date),x.number?"N.º "+x.number:"",x.status==="Facturada"&&x.due?(x.due<iso(new Date())?"venció el ":"vence el ")+nice(x.due):""],r:money(x.amount,x.currency),st:x.status})},
+  invoices:{fk:"status",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:payer(x),s:[payer(x)!==x.concept?x.concept:"",nice(x.date),x.number?"N.º "+x.number:"",x.status==="Facturada"&&x.due?(x.due<iso(new Date())?"venció el ":"vence el ")+nice(x.due):""],r:money(x.amount,x.currency),st:x.status})},
   expenses:{fk:"category",sort:(a,b)=>(b.date||"").localeCompare(a.date||""),row:x=>({t:x.concept,s:[nice(x.date),pName(x.program),x.category,x.paidBy],r:money(x.amount,x.currency),st:x.status})},
   equipment:{fk:"category",sort:(a,b)=>(a.category||"").localeCompare(b.category||"")||(a.name||"").localeCompare(b.name||""),row:x=>({t:(x.qty>1?x.qty+" × ":"")+x.name,s:[x.category,x.sector,x.owner],r:x.valueUSD?money(x.valueUSD,"USD"):"",st:x.status})},
   staff:{fk:"kind",sort:(a,b)=>(a.order||99)-(b.order||99)||(a.name||"").localeCompare(b.name||""),row:x=>{const n=allPrograms().filter(p=>(p.crew||[]).some(c=>c.id===x.id)&&P_VIS.includes(p.status)).map(p=>p.name);return{t:x.name,s:[x.role,n.length?"Asignado a "+n.join(", "):"",x.contact],r:x.rate?money(x.rate,"ARS"):"",st:x.kind}}}
@@ -626,12 +703,12 @@ const LIST={
 function circuit(p){const i=STAGES.indexOf(p.stage);return `<div class="circuit" role="img" aria-label="Etapa: ${esc(p.stage||"")}">${STAGES.slice(0,4).map((s,k)=>`<i class="${k<=i?"on":""}"></i>`).join("")}</div>`}
 function viewList(c){
   const sc=SCHEMAS[c],cfg=LIST[c],fv=S.filter[c]||"",field=sc.fields.find(f=>f.k===cfg.fk);
-  let items=[...S.data[c]].sort(cfg.sort);if(c==="invoices")items=items.filter(x=>(x.date||"").slice(0,7)===S.month||(x.status!=="Cobrada"&&(x.date||"").slice(0,7)<S.month));if(fv)items=items.filter(x=>x[cfg.fk]===fv);
+  let items=[...S.data[c]].sort(cfg.sort);if(c==="invoices")items=items.filter(x=>(x.date||"").slice(0,7)===S.month||(["A facturar","Facturada"].includes(x.status)&&(x.date||"").slice(0,7)<S.month));if(fv)items=items.filter(x=>x[cfg.fk]===fv);
   if(S.q){const q=norm(S.q);items=items.filter(x=>norm(Object.values(cfg.row(x)).flat().join(" ")+" "+(x.notes||"")).includes(q))}
   const opts=field.o.filter(o=>S.data[c].some(x=>x[cfg.fk]===o));let extra="";
   if(c==="expenses"&&items.length){const t=cur=>sum(items.filter(x=>(x.currency||"ARS")===cur),x=>x.amount);extra=`<div class="notice">Total de lo que ves: <b>${money(t("ARS"),"ARS")}</b>${t("USD")?` y <b>${money(t("USD"),"USD")}</b>`:""}</div>`}
   if(c==="projects")extra=`<div class="notice"><b>Nexo Produce</b> lo lleva Fabricio y <b>Nexo Social Media</b>, Micaela. Cada proyecto pasa de Dirección a Producción, y de ahí a Técnica.</div>`;
-  if(c==="invoices"){const t=st=>dual(items.filter(x=>x.status===st));extra=`${monthNav()}<div class="stats three">${["A facturar","Facturada","Cobrada"].map(st=>`<div class="panel"><div class="stat">${t(st)}<small>${{"A facturar":"A facturar","Facturada":"Facturado, sin cobrar","Cobrada":"Cobrado"}[st]}</small></div></div>`).join("")}</div><div class="actions" style="margin:0 0 14px"><button class="btn ghost" id="genInv">Preparar lo de ${MONTHS[+S.month.slice(5)-1]}</button></div><p class="ro">“Preparar” calcula las horas de aire del mes de cada programa por su valor. También ves lo que quedó sin cobrar de meses anteriores.</p>`}
+  if(c==="invoices"){const t=st=>dual(items.filter(x=>x.status===st));extra=`${monthNav()}<div class="stats">${INV_ST.map(st=>`<div class="panel"><div class="stat">${t(st)}<small>${{"A facturar":"A facturar","Facturada":"Facturado, sin cobrar","Cobrada":"Cobrado","No se cobra":"No se cobra"}[st]}</small></div></div>`).join("")}</div><div class="actions" style="margin:0 0 14px"><button class="btn ghost" id="genInv">Preparar lo de ${MONTHS[+S.month.slice(5)-1]}</button></div><p class="ro">“Preparar” calcula las horas de aire del mes de cada programa por su valor. También ves lo que quedó sin cobrar de meses anteriores.</p>`}
   return `<div class="head"><h1>${MOD[c]}</h1><button class="btn" data-new="${c}">Agregar ${sc.one}</button></div>${extra}
   <input class="search" type="search" placeholder="Buscar" value="${esc(S.q)}" id="q" aria-label="Buscar">
   ${opts.length>1?`<div class="chips"><button class="chip" data-filter="${c}" data-val="" aria-pressed="${!fv}">Todo</button>${opts.map(o=>`<button class="chip" data-filter="${c}" data-val="${esc(o)}" aria-pressed="${fv===o}">${esc(o)}</button>`).join("")}</div>`:""}
@@ -641,7 +718,7 @@ function viewList(c){
 // ---------- bind ----------
 function bindApp(root){
   const on=(s,f)=>root.querySelectorAll(s).forEach(b=>b.onclick=()=>f(b));
-  on("[data-tab]",b=>{S.tab=b.dataset.tab;S.q="";render();window.scrollTo(0,0)});
+  on("[data-tab]",b=>{S.tab=b.dataset.tab;S.q="";S.audOld=1;render();window.scrollTo(0,0)});
   on("[data-open]",b=>{const [c,id]=b.dataset.open.split(":");open(c,id)});
   on("[data-ev]",b=>{const [c,id,k]=b.dataset.ev.split(":");c==="air"?openAir(id,k):open(c,id)});
   on("[data-new]",b=>openForm(b.dataset.new,null));
@@ -652,10 +729,10 @@ function bindApp(root){
   on("[data-day]",b=>{S.day=b.dataset.day;render();$("dayBox").scrollIntoView({block:"nearest"})});
   on("[data-wage]",b=>openWage(S.data.staff.find(x=>x.id===b.dataset.wage)));on("[data-fee]",b=>openFee(program(b.dataset.fee)));
   on("[data-pay]",async b=>{b.disabled=true;try{await S.db.collection("shifts").doc(b.dataset.pay).update({status:"Pagada",paidAt:iso(new Date()),updatedBy:S.me.name,updatedAt:Date.now()});toast("Jornada pagada")}catch(x){b.disabled=false;fail(x)}});
-  on("#copyLiq",copyLiq);on("#genInv",prepareInvoices);if(S.tab==="reports")bindReports(root,on);on("#ratesBtn",openRates);on("#moreBtn",openMore);on("#meBtn",openMore);
+  on("#copyLiq",copyLiq);if(S.tab==="audit"&&!S.audBusy&&(!S.aud||S.audOld))loadAudit();on("#genInv",prepareInvoices);if(S.tab==="reports")bindReports(root,on);on("#ratesBtn",openRates);on("#moreBtn",openMore);on("#meBtn",openMore);
   const q=root.querySelector("#q");if(q)q.oninput=()=>{S.q=q.value;const pos=q.selectionStart;render();const n=$("q");n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}};
 }
-function open(c,id){if(!boss())return;if(c==="programs"){const p=program(id);if(p)openProgram(p);return}const it=S.data[c].find(x=>x.id===id);if(it)openForm(c,it)}
+function open(c,id){if(!boss())return;if(c==="programs"){const p=program(id);if(p)openProgram(p);return}const it=S.data[c].find(x=>x.id===id);if(it)c==="sponsors"?openSponsor(it):openForm(c,it)}
 function openSheet(html){const d=$("dlg"),sh=$("sheet");S.form=null;sh.innerHTML=html;if(!d.open)d.showModal();sh.scrollTop=0;d.onclick=e=>{if(e.target===d&&!S.form)d.close()};return sh}
 function closeSheet(){$("dlg").close()}
 function fail(e){const c=e&&e.code;toast(c==="permission_denied"||c==="invalid_argument"?"Tu cuenta de Claude no tiene permiso para guardar":c==="quota_exceeded"?"La base llegó a su límite":"No se pudo guardar. Probá de nuevo.")}
@@ -663,7 +740,7 @@ function openMore(){
   const sh=openSheet(`<h2>${esc(S.me.name)}</h2><p class="ro" style="margin:-6px 0 14px">${esc(S.me.title||"")}</p><div class="menu">
    ${boss()?Object.keys(MOD).map(m=>`<button data-go="${m}">${MOD[m]}<span>›</span></button>`).join("")+'<button id="mTeam">Usuarios y contraseñas<span>›</span></button>':""}
    <button id="mTheme">Cambiar tema claro / oscuro<span>◐</span></button><button id="mOut" style="color:var(--red)">Cerrar sesión</button></div>`);
-  sh.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{S.tab=b.dataset.go;S.q="";closeSheet();window.scrollTo(0,0)});
+  sh.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{S.tab=b.dataset.go;S.q="";S.audOld=1;closeSheet();window.scrollTo(0,0)});
   const t=sh.querySelector("#mTeam");if(t)t.onclick=openUsers;
   sh.querySelector("#mTheme").onclick=toggleTheme;sh.querySelector("#mOut").onclick=logout;
 }
@@ -700,16 +777,17 @@ function openForm(c,item,draft){
     if(f.t==="crew"){const on=(val||[]).map(x=>x.id);return `<fieldset class="full"><legend>${esc(f.l)}</legend>${[...S.data.staff].filter(s=>s.kind!=="Inversor").sort(LIST.staff.sort).map(s=>`<label class="ck"><input type="checkbox" name="crew" value="${esc(s.id)}" ${on.includes(s.id)?"checked":""}>${esc(s.name)}${s.role?" · "+esc(s.role):""}</label>`).join("")}</fieldset>`}
     if(f.t==="logo")return `<label class="full" for="${id}">Logo (si no hay, se muestra el nombre)<input type="file" id="${id}" accept="image/*"></label>`;
     let input;
-    if(f.t==="select"||f.t==="program"||f.t==="person"){
+    if(f.t==="select"||f.t==="program"||f.t==="person"||f.t==="sponsor"){
       let o=f.o,ol=f.ol,blank=f.blank;
       if(f.t==="program"){const P=allPrograms().filter(p=>p.status!=="Archivado"||p.id===val);o=P.map(p=>p.id);ol=Object.fromEntries(P.map(p=>[p.id,p.name]));blank=1}
+      if(f.t==="sponsor"){const P=[...S.data.sponsors].sort((a,b)=>a.brand.localeCompare(b.brand));o=P.map(p=>p.id);ol=Object.fromEntries(P.map(p=>[p.id,p.brand]));blank=1}
       if(f.t==="person"){const P=[...S.data.staff].sort(LIST.staff.sort);o=P.map(p=>p.id);ol=Object.fromEntries(P.map(p=>[p.id,p.name]));blank=1}
       input=`<select id="${id}" name="${f.k}">${blank?'<option value="">—</option>':""}${o.map(x=>`<option value="${esc(x)}" ${String(val)===x?"selected":""}>${esc(ol?ol[x]:x)}</option>`).join("")}${val!==""&&!o.includes(String(val))?`<option value="${esc(val)}" selected>${esc(val)}</option>`:""}</select>`}
     else if(f.t==="textarea")input=`<textarea id="${id}" name="${f.k}">${esc(val)}</textarea>`;
     else input=`<input id="${id}" name="${f.k}" type="${f.t}" value="${esc(f.t==="color"?hex6(val,"#001A70"):val)}" ${f.ph?`placeholder="${esc(f.ph)}"`:""} ${f.t==="number"?'inputmode="decimal" step="any" min="0"':""}>`;
     return `<label class="${cl}" for="${id}">${esc(f.l)}${input}</label>`;
   };
-  const sh=openSheet(`<h2>${item?esc(item.title||item.name||item.brand||item.concept||staffName(item.person)||sc.one):(["partida","jornada","pauta","persona","factura"].includes(sc.one)?"Nueva ":"Nuevo ")+sc.one}</h2>
+  const sh=openSheet(`<h2>${item?esc(item.title||item.name||item.brand||item.concept||item.what||staffName(item.person)||sc.one):(["partida","jornada","pauta","persona","factura","entrega"].includes(sc.one)?"Nueva ":"Nuevo ")+sc.one}</h2>
    ${item&&item.updatedBy?`<p class="ro" style="margin:-6px 0 12px">Última modificación: ${esc(item.updatedBy)}${item.approvedBy?` · Aprobó: ${esc(item.approvedBy)}`:""}</p>`:""}
    <form class="form" id="f" novalidate>${sc.fields.map(field).join("")}</form>
    <div class="actions">${item&&c!=="programs"?'<button class="btn danger" id="del">Borrar</button>':""}<div class="grow"></div><button class="btn ghost" id="cancel">Cancelar</button>${item&&(item.budgetStatus==="Para aprobar"||c==="budgets"&&item.status==="Para aprobar")?'<button class="btn gold" id="approve">Aprobar</button>':""}<button class="btn" id="save">${item?"Guardar cambios":"Guardar"}</button></div>`);
@@ -753,7 +831,7 @@ function openForm(c,item,draft){
 
 // ---------- datos ----------
 function changed(){
-  if($("dlg").open)return;
+  S.audOld=1;if($("dlg").open)return;
   render();
   const r=S.restore;if(r&&boss()&&ADMIN_COLS.every(c=>S.loaded[c])){S.restore=null;const it=r.id&&(r.c==="programs"?program(r.id):S.data[r.c].find(x=>x.id===r.id));if(!r.id||it)openForm(r.c,it||null,r.data)}
 }

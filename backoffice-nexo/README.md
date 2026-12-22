@@ -45,3 +45,7 @@ Este repositorio es público: no subir contraseñas, la `SEMILLA`, tarifas ni da
 
 ## Publicación actual
 La web está en `oficina.nexostudios.com.ar` (proyecto `nexo-oficina` de Vercel, CNAME en Cloudflare sin proxy). Se sube con `vercel deploy --prod` desde esta carpeta: no se publica sola al hacer push.
+
+## Sponsors y auditoría
+- **Sponsors**: el acuerdo va en `sponsors`; sus pagos son facturas con `sponsor` (entran solos en Facturación y reportes) y los productos van en `deliveries`.
+- **Auditoría**: el servidor anota cada cambio en `oficina_historial` (quién, cuándo, antes y después). La web no puede editarla ni borrarla. Solo la ve dirección.

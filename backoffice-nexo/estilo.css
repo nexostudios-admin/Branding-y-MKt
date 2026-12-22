@@ -231,3 +231,6 @@ h2.sec small{font:400 13px Inter,sans-serif;color:var(--muted);margin-left:6px}
 .paper{display:grid;gap:12px;margin:12px 0}
 .paper img{width:100%;max-width:760px;display:block;border:1px solid var(--line);border-radius:6px}
 .sheet .paper img{max-width:100%}
+
+.ln2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 0}
+.chg{font-size:13px;margin-top:4px;overflow-wrap:anywhere}.chg b{font-weight:600}

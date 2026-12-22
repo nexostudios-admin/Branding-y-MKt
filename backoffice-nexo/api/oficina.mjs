@@ -7,7 +7,7 @@ import postgres from 'postgres';
 const pbkdf2 = promisify(_pbkdf2);
 const VUELTAS = 600_000, DIAS = 7, COOKIE = 'nexo_oficina';
 const VISIBLES = ['Al aire', 'En proyección'];
-const PRIVADAS = ['programs_off', 'programs_notes', 'programs_rates', 'invoices', 'moves', 'events', 'shifts', 'budgets', 'projects', 'expenses', 'sponsors', 'ads', 'staff', 'equipment', 'config'];
+const PRIVADAS = ['programs_off', 'programs_notes', 'programs_rates', 'invoices', 'moves', 'deliveries', 'events', 'shifts', 'budgets', 'projects', 'expenses', 'sponsors', 'ads', 'staff', 'equipment', 'config'];
 const EDITABLES = ['programs', ...PRIVADAS];
 // Lo único de cada programa que ve el perfil de lectura
 const PUBLICO = ['name', 'order', 'status', 'accent', 'day', 'start', 'end', 'from', 'skip', 'launch'];
@@ -35,8 +35,9 @@ function preparar() {
       await t`create table if not exists oficina_estado (id int primary key check (id = 1), secreto text not null, rev bigint not null)`;
       await t`create table if not exists oficina_intentos (quien text not null, cuando timestamptz not null default now())`;
       await t`create index if not exists oficina_intentos_i on oficina_intentos (quien, cuando)`;
+      await t`create table if not exists oficina_historial (n bigint generated always as identity primary key, cuando timestamptz not null default now(), quien text not null, op text not null, col text not null, id text not null, nombre text not null, cambios jsonb not null)`;
       // En Supabase, sin esto las tablas quedarían a la vista por su API pública
-      for (const n of ['oficina_docs', 'oficina_estado', 'oficina_intentos']) await t`alter table ${t(n)} enable row level security`;
+      for (const n of ['oficina_docs', 'oficina_estado', 'oficina_intentos', 'oficina_historial']) await t`alter table ${t(n)} enable row level security`;
       await t`insert into oficina_estado values (1, ${randomBytes(32).toString('hex')}, 1) on conflict do nothing`;
       const [{ n }] = await t`select count(*)::int n from oficina_docs`;
       if (!n && process.env.SEMILLA) {
@@ -122,16 +123,32 @@ async function datos(me, rev) {
 }
 const objeto = (x) => x && typeof x === 'object' && !Array.isArray(x);
 const idOk = (x) => typeof x === 'string' && /^[\w-]{1,120}$/.test(x);
-async function guardar({ op, col, id, data }) {
+// Auditoría: la escribe el servidor junto con cada cambio, y ninguna acción de la web permite editarla ni borrarla
+const SIN_AUDITAR = new Set(['updatedAt', 'updatedBy', 'createdAt', 'createdBy', 'approvedAt', 'order', 'salt', 'iter']);
+const corto = (k, v) => (v === undefined || v === '' ? null : k === 'logo' || k === 'passHash' ? '•' : typeof v === 'string' ? v.slice(0, 300) : JSON.stringify(v).length > 2000 ? '…' : v);
+async function anotar(t, me, op, col, id, antes, despues) {
+  const a = antes || {}, d = despues || {}, cambios = [];
+  for (const k of new Set([...Object.keys(a), ...Object.keys(d)])) {
+    if (SIN_AUDITAR.has(k) || JSON.stringify(a[k] ?? '') === JSON.stringify(d[k] ?? '')) continue;
+    cambios.push([k, corto(k, a[k]), corto(k, d[k])]);
+  }
+  if (!cambios.length) return;
+  const x = despues || antes, nombre = String(x.name || x.title || x.brand || x.concept || x.what || '').slice(0, 200);
+  await t`insert into oficina_historial (quien, op, col, id, nombre, cambios) values (${me.name}, ${op}, ${col}, ${id}, ${nombre}, ${t.json(cambios)})`;
+}
+const historial = async () => ({ items: await sql`select n::int, cuando, quien, op, col, id, nombre, cambios from oficina_historial order by n desc limit 500` });
+async function guardar(me, { op, col, id, data }) {
   if (!EDITABLES.includes(col) || !idOk(id)) throw new Falla(400, 'Dato inválido.');
   if (op !== 'delete' && (!objeto(data) || JSON.stringify(data).length > 200_000)) throw new Falla(400, 'Dato inválido o demasiado grande.');
   await sql.begin(async (t) => {
+    const antes = (await t`select data from oficina_docs where col = ${col} and id = ${id} for update`)[0]?.data;
     if (op === 'set') await t`insert into oficina_docs values (${col}, ${id}, ${t.json(data)}) on conflict (col, id) do update set data = excluded.data`;
     else if (op === 'update') {
       const r = await t`update oficina_docs set data = data || ${t.json(data)} where col = ${col} and id = ${id} returning id`;
       if (!r.length) throw new Falla(404, 'Ese dato ya no existe.');
     } else if (op === 'delete') await t`delete from oficina_docs where col = ${col} and id = ${id}`;
     else throw new Falla(400, 'Operación inválida.');
+    await anotar(t, me, op === 'delete' ? 'baja' : antes ? 'cambio' : 'alta', col, id, antes, op === 'delete' ? null : op === 'update' ? { ...antes, ...data } : data);
     await t`update oficina_estado set rev = rev + 1`;
   });
 }
@@ -147,13 +164,16 @@ async function usuario(me, { borrar, col, id, name, title, clave }) {
     if (borrar) {
       if (!id || (col === me._c && id === me.id)) throw new Falla(400, 'No podés quitar tu propio usuario.');
       await t`delete from oficina_docs where col = ${col} and id = ${id}`;
+      await anotar(t, me, 'baja', col, id, actual.data, null);
     } else {
       const n = String(name || '').trim().slice(0, 120);
       if (!norm(n)) throw new Falla(400, 'Falta el nombre.');
       if (!id && !clave) throw new Falla(400, 'Falta la contraseña.');
       if (todos.some((x) => x !== actual && [x.data.name, ...(x.data.alias || [])].some((a) => norm(a) === norm(n)))) throw new Falla(400, 'Ya hay un usuario con ese nombre.');
       const data = { order: 99, ...(actual?.data || {}), name: n, title: String(title || '').trim().slice(0, 160), ...nuevo };
-      await t`insert into oficina_docs values (${col}, ${id || randomUUID()}, ${t.json(data)}) on conflict (col, id) do update set data = excluded.data`;
+      const ref = id || randomUUID();
+      await anotar(t, me, actual ? 'cambio' : 'alta', col, ref, actual?.data, data);
+      await t`insert into oficina_docs values (${col}, ${ref}, ${t.json(data)}) on conflict (col, id) do update set data = excluded.data`;
       if (col === me._c && id === me.id) propio = data;
     }
     await t`update oficina_estado set rev = rev + 1`;
@@ -170,7 +190,7 @@ export default async function handler(req, res) {
   try {
     // Un sitio ajeno no puede mandar este encabezado: frena pedidos falsos en nombre del usuario
     if (req.headers['x-oficina'] !== '1') throw new Falla(403, 'Pedido no permitido.');
-    const lectura = ['sesion', 'datos'].includes(accion);
+    const lectura = ['sesion', 'datos', 'historial'].includes(accion);
     if (req.method !== (lectura ? 'GET' : 'POST')) throw new Falla(405, 'Método no permitido.');
     let cuerpo = {};
     if (!lectura) {
@@ -191,7 +211,8 @@ export default async function handler(req, res) {
     if (!me) throw new Falla(401, 'Tu sesión venció. Volvé a entrar.');
     if (accion === 'datos') { const d = await datos(me, url.searchParams.get('rev')); return responder(d ? 200 : 204, d); }
     if (me.profile !== 'direccion') throw new Falla(403, 'Tu usuario es solo de lectura.');
-    if (accion === 'guardar') await guardar(cuerpo);
+    if (accion === 'guardar') await guardar(me, cuerpo);
+    else if (accion === 'historial') return responder(200, await historial());
     else if (accion === 'usuario') { const p = await usuario(me, cuerpo); if (p) res.setHeader('set-cookie', await abrir(me._c, me.id, p)); }
     else throw new Falla(404, 'No existe.');
     return responder(200, { ok: 1 });

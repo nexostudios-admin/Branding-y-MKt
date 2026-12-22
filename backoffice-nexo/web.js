@@ -32,6 +32,7 @@ return{
   session:async()=>{const d=await call("sesion");return d&&d.me},
   login:async(usuario,clave)=>(await call("login",{usuario,clave})).me,
   logout:()=>call("salir",{}),
+  history:()=>call("historial"),
   saveUser:d=>after(call("usuario",d)),
 };
 })();
