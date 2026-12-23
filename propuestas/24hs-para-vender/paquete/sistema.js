@@ -22,7 +22,7 @@ const lead=t=>`<p class="lead">${t}</p>`,note=t=>`<p class="note">${t}</p>`;
 // Páginas: S = escena a pantalla completa, F = página gráfica
 const S=(img,h,body,o={})=>({img,h,body,...o}),F=(h,body,o={})=>({h,body,flat:1,...o});
 const cover=(img,sub,o={})=>({cover:1,img,sub,...o});
-const contact=(img,h,body,o={})=>S(img,h,body+`<div class="ct"><img src="../img/nexo.png"><p><b>@nexo.studios.ar</b><br>www.nexostudios.com.ar<br>Hipólito Yrigoyen 4716, San Martín</p></div>`,{...o,nf:1});
+const contact=(img,h,body,o={})=>S(img,h,body+`<div class="fo"><b>Fabricio Ortega</b><a href="https://wa.me/5491173681188">WhatsApp +54 9 11 7368-1188</a><a href="https://www.instagram.com/fabbenok">@fabbenok</a></div><div class="ct"><img src="../img/nexo.png"><p><b>@nexo.studios.ar</b><br>www.nexostudios.com.ar<br>Hipólito Yrigoyen 4716, San Martín</p></div>`,{...o,nf:1});
 const render=(p,i,name)=>{const n=String(i+1).padStart(2,'0');
  if(p.cover)return `<section class="cover"><img class="bg" src="../img/${p.img}.jpg" style="object-position:${p.fx||'50%'} 50%"><div class="sh"></div><div class="ctop"><img src="../img/nexo.png"><p>Una idea original de<br><b>Fabricio Ortega</b></p></div><div class="ctit"><h1>24 HS PARA VENDER</h1><p>${p.sub}</p></div></section>`;
  const ft=p.nf?'':`<footer><span>24 hs para vender · ${name}</span><span>${n}</span></footer>`;
@@ -33,6 +33,7 @@ const css=`@font-face{font-family:A;src:url(../fonts/archivo.woff2);font-weight:
 section{position:relative;overflow:hidden;background:var(--bg);break-after:page}section:last-child{break-after:auto}img{display:block}
 h1{font-weight:900;font-stretch:125%;font-size:88px;line-height:.99;letter-spacing:-.03em;text-wrap:balance}h1.s{font-size:70px}h1.xl{font-size:118px}h2{font-weight:900;font-stretch:125%;font-size:40px;letter-spacing:-.02em;margin-bottom:12px}
 .lead{font-size:36px;line-height:1.34}.note{font-size:25px;line-height:1.4;color:#c4bedb}a{color:${C}}
+.fo{display:flex;flex-direction:column;gap:4px;font-size:34px;line-height:1.3}.fo b{font-size:42px;font-weight:900;font-stretch:112%}.fo a{color:inherit;text-decoration:none;font-weight:700}
 footer{position:absolute;left:96px;right:96px;bottom:36px;display:flex;justify-content:space-between;font-size:22px;font-weight:600;opacity:.7}
 .in{position:absolute;display:flex;flex-direction:column;gap:30px}.bg{position:absolute;object-fit:cover}.sh{position:absolute;inset:0}
 .rows>div{display:grid;grid-template-columns:210px 1fr;gap:26px;padding:18px 0;border-top:2px solid rgba(255,255,255,.35);font-size:31px;line-height:1.28}.rows b{font-weight:800}.rows.w>div{grid-template-columns:340px 1fr;font-size:33px}
