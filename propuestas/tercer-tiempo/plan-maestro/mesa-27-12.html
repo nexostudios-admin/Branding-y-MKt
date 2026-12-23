@@ -1,0 +1,99 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tercer Tiempo · Resumen para la mesa · 27/12</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--neon:#3ff02a;--verde:#138a09;--negro:#0a0b0a;--tinta:#0b0c0b;--gris:#5f625b;--linea:#dcded6;--amar:#a86d00;--amarbg:#fff4d6;--rojo:#e8303c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.hoja{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;padding:0 12mm 10mm}
+.hoja:last-child{break-after:auto}
+.cab{margin:0 -12mm;background:var(--negro);color:#f3f3ee;padding:7mm 12mm 6mm;display:flex;align-items:center;gap:7mm;position:relative}
+.cab::after{content:"";position:absolute;inset:0;background:url(../img/grano.png);opacity:.4;mix-blend-mode:overlay}
+.cab img{height:17mm}
+.cab h1{font:400 25pt/.9 Anton,Impact,sans-serif;text-transform:uppercase}
+.cab h1 span{color:var(--neon)}
+.cab .s{font:600 8pt/1.5 "Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#b9bcb2;margin-top:2mm}
+.cab .hoj{margin-left:auto;font:400 9pt/1 "Plex Mono",monospace;color:var(--neon);letter-spacing:.12em;text-transform:uppercase;text-align:right}
+h2{font:400 15pt/1 Anton,sans-serif;text-transform:uppercase;margin:5mm 0 2.5mm;display:flex;align-items:center;gap:3mm}
+h2::before{content:"";width:9mm;height:3px;background:var(--neon)}
+.pend{color:var(--amar);background:var(--amarbg);font-weight:600;padding:0 .3em;white-space:nowrap}
+/* escaleta */
+.esc{border-top:2.5px solid var(--tinta)}
+.it{display:grid;grid-template-columns:22mm 1fr 47mm;gap:4mm;padding:2.6mm 0 2.4mm;border-bottom:1px solid var(--linea);align-items:start}
+.it .h{font:400 19pt/1 Anton,sans-serif}
+.it .h small{display:block;font:600 7.5pt/1.3 "Plex Mono",monospace;color:var(--gris);margin-top:1mm;letter-spacing:.06em}
+.it b{display:block;font:700 12.5pt/1.15 "Barlow Condensed",Inter,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.it p{font-size:9.3pt;line-height:1.38;color:#33362f;margin-top:.8mm}
+.it .q{font:600 9.5pt/1.3 Inter,sans-serif;border-left:3px solid var(--neon);padding-left:2.5mm}
+.it .q small{display:block;font:400 8pt/1.35 Inter;color:var(--gris);margin-top:.6mm}
+.it.corte{background:repeating-linear-gradient(135deg,#eafde6 0 6px,#fff 6px 12px)}
+.it.clave .h{background:var(--neon);padding:0 1.2mm;display:inline-block}
+.regla{margin-top:4mm;background:var(--negro);color:#f3f3ee;padding:3.5mm 5mm;font:600 9.6pt/1.45 Inter;border-left:5px solid var(--neon)}
+.pie{position:absolute;left:12mm;right:12mm;bottom:6mm;display:flex;justify-content:space-between;font:400 6.8pt "Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+/* hoja 2 */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.card{border:1.5px solid var(--tinta);padding:3.4mm 4.2mm;break-inside:avoid}
+.card.n{background:var(--negro);color:#f3f3ee;border-color:var(--negro)}
+.card .k{font:600 7.5pt/1 "Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--verde);margin-bottom:2mm}
+.card.n .k{color:var(--neon)}
+.card .t{font:400 16pt/1 Anton,sans-serif;text-transform:uppercase;margin-bottom:2mm}
+.card p,.card li{font-size:9.3pt;line-height:1.4}
+.card ul{list-style:none;display:grid;gap:1.6mm}
+.card li{padding-left:5mm;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.55em;width:2.4mm;height:2.4mm;background:var(--neon)}
+.preg{display:grid;gap:2.2mm;margin-top:1mm}
+.preg div{font:600 11pt/1.25 Inter;padding:2mm 3mm;background:#f4f5f0;border-left:4px solid var(--neon)}
+.card.n .preg div{background:#1a1d19;color:#f3f3ee}
+.premios{display:flex;flex-wrap:wrap;gap:1.6mm;margin:1mm 0 2.5mm}
+.premios span{border:1.5px solid var(--tinta);padding:1.2mm 2.4mm;font:700 10pt/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.premios span b{color:var(--rojo)}
+.pasos{display:grid;gap:1.6mm}
+.pasos div{display:grid;grid-template-columns:7mm 1fr;align-items:center;font-size:9.6pt;line-height:1.35}
+.pasos i{font:400 13pt/1 Anton;background:var(--neon);width:6mm;height:6mm;display:grid;place-items:center;font-style:normal}
+.full{grid-column:1/-1}
+.equipo{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm 5mm;font-size:9.3pt}
+.equipo b{display:block;font:700 11pt/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.equipo span{color:var(--gris);font-size:8.4pt}
+</style></head><body>
+
+<div class="hoja">
+ <div class="cab"><img src="../img/tt-logo.png" alt="Tercer Tiempo"><div><h1>Especial de <span>Fin de Año</span></h1><div class="s">Domingo 27/12 · 21 a 23 h · Resumen para la mesa</div></div><div class="hoj">Hoja 1 de 2<br>La escaleta</div></div>
+ <h2>La escaleta del domingo</h2>
+ <div class="esc">
+  <div class="it"><div class="h">21:00<small>3 min</small></div><div><b>Presentación del programa</b><p>Bienvenida al último programa del año y qué significa Tercer Tiempo.</p></div><div class="q">Fede</div></div>
+  <div class="it"><div class="h">21:03<small>12 min</small></div><div><b>El equipo y la semana de cada uno</b><p>Unos 2 minutos por persona: cómo llegás y qué te pasó en la semana.</p></div><div class="q">Todos<small>Aviso a los 10 minutos</small></div></div>
+  <div class="it"><div class="h">21:15<small>15 min</small></div><div><b>Analizando el reel: los mejores del año</b><p>Repasamos los mejores reels del año y reaccionamos después de cada uno.</p></div><div class="q">Nico «Cuervo» <span class="pend">a confirmar</span><small>Participan todos</small></div></div>
+  <div class="it clave"><div class="h">21:30<small>15 min</small></div><div><b>Invitados: los dueños de Birras León</b><p>Se suman a la mesa. Reaccionamos juntos al reel viral de Wally.</p></div><div class="q">Fede y todos<small>Nombres de los invitados <span class="pend">a confirmar</span></small></div></div>
+  <div class="it"><div class="h">21:45<small>5 min</small></div><div><b>Anticipamos el sorteo de las camisetas</b><p>Contamos los premios y cómo se participa. Pie: «Después del receso, sorteamos».</p></div><div class="q">Fede y Birras León</div></div>
+  <div class="it corte"><div class="h">21:50<small>5 a 10 min</small></div><div><b>Receso</b><p>Se corta el aire. Volvemos a las 22:00 con el sorteo.</p></div><div class="q">Producción</div></div>
+  <div class="it clave"><div class="h">22:00<small>10 min</small></div><div><b>Sorteo de las camisetas y las bebidas</b><p>Sorteo en vivo con Birras León. Redoble antes de cada ganador.</p></div><div class="q">Fede y Birras León<small>Cantidad de ganadores <span class="pend">a confirmar</span></small></div></div>
+  <div class="it clave"><div class="h">22:10<small>25 min</small></div><div><b>Monami en vivo</b><p>Música y entrevista. Después la banda se queda en la mesa y se suma al tema.</p></div><div class="q">Monami y todos</div></div>
+  <div class="it"><div class="h">22:35<small>15 min</small></div><div><b>Cierre del año</b><p>Sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno.</p></div><div class="q">Todos<small>Fede modera y reparte la palabra</small></div></div>
+  <div class="it"><div class="h">22:50<small>3 min</small></div><div><b>Brindis</b><p>Cuenta regresiva 3, 2, 1 y brindamos con el público: ¡Feliz 2027!</p></div><div class="q">Todos</div></div>
+  <div class="it"><div class="h">22:53<small>7 min</small></div><div><b>Cierra Monami y despedida</b><p>Último tema de Monami. Despedida: volvemos el domingo 3/1 con la Temporada Summer 2027.</p></div><div class="q">Monami · Fede</div></div>
+ </div>
+ <div class="regla">El sorteo (22:00) y Monami (22:10) no se mueven. Si vamos atrasados, se acorta el reel del año. Los horarios son estimados: tiempos y speech se cierran con Fabri.</div>
+ <div class="pie"><span>Tercer Tiempo · Especial de Fin de Año · 27.12.2026</span><span>Producción integral · Fabricio Ortega y equipo</span></div>
+</div>
+
+<div class="hoja">
+ <div class="cab"><img src="../img/tt-logo.png" alt="Tercer Tiempo"><div><h1>Especial de <span>Fin de Año</span></h1><div class="s">Domingo 27/12 · 21 a 23 h · Resumen para la mesa</div></div><div class="hoj">Hoja 2 de 2<br>Temas y sorteo</div></div>
+ <h2>Para tener a mano</h2>
+ <div class="g2">
+  <div class="card n full"><div class="k">Tema principal · 22:35 · con Monami en la mesa</div><div class="t">Cierre del año</div>
+   <div class="g2" style="gap:3mm 5mm">
+    <div class="preg"><div>¿Qué sueño cumpliste este año?</div><div>¿Qué proyecto tenés para 2027?</div><div>Tu resumen del año en una frase.</div></div>
+    <div class="preg"><div>¿El mejor momento del programa en el año?</div><div>¿Qué te llevás de 2026?</div><div>¿Qué le pedís a 2027?</div></div>
+   </div></div>
+  <div class="card full"><div class="k">Sorteo · gentileza de Birras León</div><div class="t">Camisetas de Boca y River + bebidas</div>
+   <div class="premios"><span>Camiseta <b>Boca</b></span><span>Camiseta <b>River</b></span><span>Pack 2 cervezas <b>BarbaRoja</b></span><span>Fernet 75 cl + vaso <b>Branca</b></span><span>Pack FeBra · 2 vasos <b>Branca</b></span></div>
+   <div class="g2" style="gap:3mm 5mm"><div class="pasos"><div><i>1</i>Seguir a @nexo.studios.ar, @birrasleon y @tercertiempo.nx</div><div><i>2</i>Comentar la publicación del sorteo</div><div><i>3</i>Compartirla en las historias</div></div>
+   <ul style="list-style:none;display:grid;gap:1.6mm;font-size:9.6pt;line-height:1.4"><li>21:45 lo anticipamos; 22:00 sorteamos en vivo.</li><li>Cuántos ganadores y cómo se reparten los premios: <span class="pend">a confirmar</span></li><li>Los ganadores se publican en redes después del vivo.</li></ul></div></div>
+  <div class="card"><div class="k">Invitados · 21:30</div><div class="t">Birras León</div><ul><li>Los dueños de la tienda de bebidas de Flores, en la mesa.</li><li>Reaccionamos juntos al reel viral de Wally.</li><li>Son los que regalan las camisetas y las bebidas del sorteo.</li><li>Instagram: @birrasleon</li></ul></div>
+  <div class="card"><div class="k">Música en vivo · 22:10 y 22:53</div><div class="t">Monami</div><ul><li>Banda de cumbia, en vivo en el estudio.</li><li>Tocan, charlamos con ellos y se suman al tema del cierre del año.</li><li>Cierran el programa con el último tema.</li><li>Instagram: @monamicumbia</li></ul></div>
+  <div class="card"><div class="k">En la mesa</div><div class="t">Reglas del vivo</div><ul><li>Hablar de a uno: el micrófono capta todo.</li><li>Leer el chat y nombrar a quien escribe.</li><li>Fede marca los pies y reparte la palabra.</li></ul></div>
+  <div class="card"><div class="k">Para mencionar</div><div class="t">Redes y lo que viene</div><ul><li>WhatsApp del vivo: 11 7343-4292.</li><li>YouTube @nexostudiosar · Kick y Twitch tercertiempok · IG @tercertiempo.nx</li><li>Volvemos el domingo 3/1 a las 21 h: arranca la Temporada Summer 2027.</li><li>Sponsors a nombrar: <span class="pend">definir con Fabri</span></li></ul></div>
+ </div>
+ <div class="pie"><span>Tercer Tiempo · Especial de Fin de Año · 27.12.2026</span><span>Producción integral · Fabricio Ortega y equipo</span></div>
+</div>
+</body></html>
