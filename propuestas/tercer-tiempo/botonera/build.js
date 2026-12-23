@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), { webcrypto: c } = require('cr
 const AQUI = __dirname;
 const C = { rosa: ['#ff6aa8', '#e2357f', '#8e1a4c'], sol: ['#ffd23f', '#f0a21a', '#9a6206'], mar: ['#2fd0dc', '#139aa8', '#0a5a63'], nar: ['#ff9e5c', '#f06a2a', '#93360c'],
   azul: ['#4f8cff', '#2a5fd6', '#173477'], verde: ['#5ee07a', '#2fae4c', '#17652a'], lila: ['#b07cff', '#7f49e0', '#43207f'], gris: ['#7d8a96', '#56636f', '#2b343c'], rojo: ['#ff5a63', '#e0303c', '#7c1018'] };
-const ESCALETA = JSON.parse(fs.readFileSync(path.join(AQUI, '..', 'plan-maestro', 'escaleta-20-12.json'), 'utf8'));
+const ESCALETA = JSON.parse(fs.readFileSync(path.join(AQUI, '..', 'plan-maestro', 'escaleta-27-12.json'), 'utf8'));
 const DATA = {
   escaleta: ESCALETA,
   media: [
@@ -16,22 +16,11 @@ const DATA = {
     { id: 'crnav', tipo: 'video', titulo: 'Créditos navideños', sub: '28 s · cierre del 20/12', src: '../zocalos-vmix/Creditos_Navidad_vMix.mp4', ico: '🎄', c: C.rojo, key: '6' },
     { id: 'crfa', tipo: 'video', titulo: 'Créditos fin de año', sub: '28 s · cierre del 27/12', src: '../zocalos-vmix/Creditos_FinDeAno_vMix.mp4', ico: '🥂', c: C.sol, key: '7' },
     { id: 'monami', tipo: 'video', titulo: 'Anuncio Monami 27/12', sub: '0:50 · cierre del 20/12', src: '../monami/Anuncio_Monami_27-12_TercerTiempo.mp4', sonido: true, queda: true, ico: '🎺', c: C.lila, key: '8' },
-    { id: 'sorteo', tipo: 'video', titulo: 'Sorteo navideño Masherr', sub: 'Cómo participar en redes · loop', src: '../sorteo-navidad/Sorteo_Navidad_TercerTiempo.mp4', loop: true, ico: '🎄', c: C.rojo, key: '9' },
+    { id: 'sorteo-bl', tipo: 'video', titulo: 'Sorteo Birras León', sub: 'Camisetas Boca y River + bebidas · loop', src: '../sorteo-birras/Sorteo_BirrasLeon_TercerTiempo.mp4', loop: true, ico: '⚽', c: C.rojo, key: '9' },
+    { id: 'sorteo', tipo: 'video', titulo: 'Sorteo navideño Masherr', sub: 'Para anunciar el ganador · loop', src: '../sorteo-navidad/Sorteo_Navidad_TercerTiempo.mp4', loop: true, ico: '🎄', c: C.verde, key: '0' },
   ],
-  // Analizando el reel · especial navideño (20/12): videos con el marco de Tercer Tiempo (ver ../reels-navidad)
-  reels: [
-    { id: 'reel1', tipo: 'video', titulo: 'Reel 1 · Los tíos de las 5 de la tarde', sub: '0:25 · @emilianocoroniti', src: '../reels-navidad/Reel_01_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'A' },
-    { id: 'reel2', tipo: 'video', titulo: 'Reel 2 · El mismo juguete de hace 5 horas', sub: '0:16 · @elbananero', src: '../reels-navidad/Reel_02_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'S' },
-    { id: 'reel3', tipo: 'video', titulo: 'Reel 3 · Mi viejo, fanático de la Navidad', sub: '0:14 · @carlostoribio_ok', src: '../reels-navidad/Reel_03_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'D' },
-    { id: 'reel4', tipo: 'video', titulo: 'Reel 4 · Un regalo sin conocerte bien', sub: '0:14 · @elcarloh_', src: '../reels-navidad/Reel_04_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'F' },
-    { id: 'reel5', tipo: 'video', titulo: 'Reel 5 · Retos, bromas y adrenalina', sub: '0:51 · @darioramoslocutor', src: '../reels-navidad/Reel_05_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'G' },
-    { id: 'reel6', tipo: 'video', titulo: 'Reel 6 · La abuela y el pan dulce', sub: '0:14 · @elkenny1tv', src: '../reels-navidad/Reel_06_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'H' },
-    { id: 'reel7', tipo: 'video', titulo: 'Reel 7 · Papá Noel de La Matanza', sub: '0:59 · @nahuelsug', src: '../reels-navidad/Reel_07_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'J' },
-    { id: 'reel8', tipo: 'video', titulo: 'Reel 8 · Mi tío buscando pelea en Navidad', sub: '0:55 · @nahuelsug', src: '../reels-navidad/Reel_08_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'K' },
-    { id: 'reel9', tipo: 'video', titulo: 'Reel 9', sub: '0:07', src: '../reels-navidad/Reel_09_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'L' },
-    { id: 'reel10', tipo: 'video', titulo: 'Reel 10', sub: '1:46 · DGO Stream', src: '../reels-navidad/Reel_10_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎁', c: C.verde, key: 'Z' },
-    { id: 'reel11', tipo: 'video', titulo: 'Reel 11', sub: '0:28', src: '../reels-navidad/Reel_11_AnalizandoElReel_Navidad.mp4', sonido: true, queda: true, ico: '🎄', c: C.rojo, key: 'X' },
-  ],
+  // Analizando el reel · los mejores del año (27/12): reels a cargar cuando lleguen los archivos
+  reels: [],
   fx: [
     { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },
     { id: 'redoble', titulo: 'Redoble', sub: '+ platillo', ico: '🥁', c: C.nar, key: 'W', dur: 3.6 },

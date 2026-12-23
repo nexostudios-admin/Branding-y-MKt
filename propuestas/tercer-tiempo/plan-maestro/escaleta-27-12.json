@@ -1,0 +1,18 @@
+{
+  "fecha": "Domingo 27/12/2026",
+  "titulo": "Especial de Fin de Año",
+  "nota": "Horarios estimados: tiempos, sponsors y speech a definir con Fabri.",
+  "bloques": [
+    { "h": "21:00", "d": 3, "t": "Presentación del programa y qué es Tercer Tiempo", "q": "Fede", "z": "Q", "b": "Canción oficial de fondo al entrar (⇧1), bajarla de a poco" },
+    { "h": "21:03", "d": 12, "t": "Presentación del equipo y la semana de cada uno", "q": "Todos", "z": "1 a 6", "b": "—" },
+    { "h": "21:15", "d": 15, "t": "Analizando el reel: los mejores del año", "q": "Nico «Cuervo» Lahargou · participan todos", "z": "W", "b": "Reels del año: a cargar en la consola · Larry: grillos o ba-dum-tss según la reacción" },
+    { "h": "21:30", "d": 15, "t": "Invitados: los dueños de Birras León · reaccionamos al reel viral de Wally", "q": "Fede y todos", "z": "E · R", "b": "Reel de Wally: a cargar en la consola" },
+    { "h": "21:45", "d": 5, "t": "Anticipamos el sorteo de las camisetas", "q": "Fede y Birras León", "z": "T", "b": "Placa animada del sorteo Birras León (⇧9)" },
+    { "h": "21:50", "d": 10, "t": "Receso (5 a 10 minutos) · sponsors", "q": "Producción", "z": "Y · sponsors", "b": "Intro en loop (⇧2) y canción oficial (⇧1)" },
+    { "h": "22:00", "d": 10, "t": "Sorteo de las camisetas de Boca y River y las bebidas", "q": "Fede y Birras León", "z": "U", "b": "Larry: redoble antes de cada ganador y aplausos" },
+    { "h": "22:10", "d": 25, "t": "Monami en vivo: música y entrevista · se suman al tema principal", "q": "Monami y todos", "z": "I", "b": "Larry: sonido de la banda en vivo" },
+    { "h": "22:35", "d": 15, "t": "Cierre de año: sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno", "q": "Todos", "z": "O", "b": "—" },
+    { "h": "22:50", "d": 3, "t": "Brindis de fin de año", "q": "Todos", "z": "P", "b": "Larry: cuenta 3-2-1 antes del brindis" },
+    { "h": "22:53", "d": 7, "t": "Cierra Monami y despedida", "q": "Monami · Fede", "z": "A", "b": "Créditos fin de año (⇧7) al terminar el tema" }
+  ]
+}
