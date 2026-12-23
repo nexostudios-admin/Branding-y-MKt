@@ -1,6 +1,6 @@
 // node build.js [pieza ...]  ->  ../pdf/{horizontal,vertical}
 const fs=require('fs'),path=require('path'),{chromium}=require('playwright'),s=require('./sistema');
-const all=['manual','programa','sponsor','comercial','casting','token'],want=process.argv.slice(2).length?process.argv.slice(2):all,out=path.join(__dirname,'..','pdf');
+const all=['resumen','manual','programa','sponsor','comercial','casting','token'],want=process.argv.slice(2).length?process.argv.slice(2):all,out=path.join(__dirname,'..','pdf');
 (async()=>{const b=await chromium.launch();await Promise.all(want.map(async k=>{const d=require('./'+k);for(const[f,c,w,h,cl]of[['horizontal',s.H,1920,1080,'H'],['vertical',s.VV,1080,1920,'V']]){fs.mkdirSync(path.join(out,f),{recursive:true});
 const file=path.join(__dirname,`_${k}-${f}.html`);fs.writeFileSync(file,`<!doctype html><html lang="es"><meta charset="utf-8"><title>24 hs para vender: ${d.name}</title><style>${s.css}${c}${require('./extra')[cl]}</style><body class="${cl}">${d.pages.map((q,i)=>s.render(q,i,d.pages.length,d.name)).join('\n')}</body></html>`);
 const p=await b.newPage({viewport:{width:w,height:h}});await p.goto('file://'+file);await p.evaluate(()=>document.fonts.ready);await p.evaluate(s.fit);
