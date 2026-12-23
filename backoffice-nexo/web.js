@@ -2,8 +2,19 @@
 window.NEXO_WEB=(function(){
 "use strict";
 const subs=[];let cache=null,rev="",timer=null,onExpire=()=>{};
+// Las lecturas y el ingreso se reintentan una vez si la red o el servidor no contestan. Guardar no: podría duplicar.
+async function send(accion,body){
+  const again=!body||accion==="login";
+  for(let i=0;;i++){
+    let r=null;try{r=await request(accion,body,again?10000:30000)}catch(e){}
+    if(r&&r.status<502)return r;
+    if(!again||i){if(r)return r;throw{code:"unavailable",message:"No se pudo conectar. Probá de nuevo."}}
+    await new Promise(ok=>setTimeout(ok,600));
+  }
+}
+const request=(accion,body,ms)=>fetch("/oficina/api/"+accion,{signal:AbortSignal.timeout?AbortSignal.timeout(ms):undefined,method:body?"POST":"GET",credentials:"same-origin",headers:body?{"content-type":"application/json","x-oficina":"1"}:{"x-oficina":"1"},body:body?JSON.stringify(body):undefined});
 async function call(accion,body){
-  const r=await fetch("/oficina/api/"+accion,{method:body?"POST":"GET",credentials:"same-origin",headers:body?{"content-type":"application/json","x-oficina":"1"}:{"x-oficina":"1"},body:body?JSON.stringify(body):undefined});
+  const r=await send(accion,body);
   if(r.status===204)return null;
   const d=await r.json().catch(()=>({}));
   if(r.status===401&&accion!=="login"&&accion!=="sesion"){stop();onExpire()}

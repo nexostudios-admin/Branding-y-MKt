@@ -486,7 +486,7 @@ function viewFees(){
   const crew=new Set(allPrograms().filter(p=>P_VIS.includes(p.status)).flatMap(p=>(p.crew||[]).map(c=>c.id))),team=S.data.staff.filter(s=>s.kind!=="Inversor").sort(LIST.staff.sort);
   const person=s=>`<button class="row" data-wage="${esc(s.id)}"><div class="main"><div class="t">${esc(s.name)}</div><div class="s">${esc(s.role||"")}</div></div><div class="r">${esc(payText(s))}${s.rate&&s.rateType!=="Sin cargo"?`<small class="st-mute">${esc((s.rateType||"Por hora").toLowerCase())}</small>`:""}</div></button>`;
   const A=team.filter(s=>crew.has(s.id)),B=team.filter(s=>!crew.has(s.id));
-  return `<div class="head"><h1>Pagos y tarifas</h1></div>
+  return `<div class="head"><h1>Pagos y tarifas</h1><button class="btn" data-new="staff">Agregar persona</button></div>
   <p class="ro">Tocá una persona o un programa para cargar sus importes.</p>
   <h2 class="sec" style="margin-top:6px">Lo que se le paga a cada técnico</h2><div class="list">${A.map(person).join("")||'<div class="emptybox">Ningún programa tiene equipo asignado.</div>'}</div>
   ${B.length?`<details class="more"><summary>Resto del equipo (${B.length})</summary><div class="list">${B.map(person).join("")}</div></details>`:""}

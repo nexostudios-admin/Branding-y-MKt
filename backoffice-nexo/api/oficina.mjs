@@ -26,9 +26,26 @@ function conexion() {
   sql = postgres(u.toString(), { max: 3, prepare: false, idle_timeout: 5, max_lifetime: 120, connect_timeout: 10, onnotice() {} });
   return sql;
 }
+// Vercel congela el servidor cuando nadie lo usa y la conexión puede quedar muerta: se prueba y, si no contesta, se abre otra
+let usada = 0;
+async function viva() {
+  for (let i = 0; Date.now() - usada > 3000; i++) {
+    const db = conexion(); let reloj;
+    try {
+      await Promise.race([db`select 1`, new Promise((_, no) => { reloj = setTimeout(() => no(new Error('base sin respuesta')), 3000); })]);
+      usada = Date.now();
+    } catch (e) {
+      if (sql === db) { sql = null; listo = null; }
+      db.end({ timeout: 0 }).catch(() => {});
+      if (i) throw e;
+    } finally { clearTimeout(reloj); }
+  }
+}
 function preparar() {
   return (listo ||= (async () => {
     const db = conexion();
+    // Si ya está todo creado no se toca nada: así un arranque no espera ni frena a otros. Es la última tabla que se crea.
+    if ((await db`select to_regclass('oficina_historial') is not null and exists (select 1 from pg_class where oid = to_regclass('oficina_historial') and relrowsecurity) ok`)[0].ok) return;
     await db.begin(async (t) => {
       await t`select pg_advisory_xact_lock(72027)`;
       await t`create table if not exists oficina_docs (col text not null, id text not null, data jsonb not null, primary key (col, id))`;
@@ -200,7 +217,7 @@ export default async function handler(req, res) {
       if (!objeto(cuerpo)) throw new Falla(400, 'Pedido inválido.');
     }
     if (accion === 'salir') { res.setHeader('set-cookie', cookie('', 0)); return responder(200, { ok: 1 }); }
-    conexion(); await preparar();
+    await viva(); await preparar();
     if (accion === 'login') {
       const u = await login(req, cuerpo);
       res.setHeader('set-cookie', await abrir(u.col, u.id, u.data));
