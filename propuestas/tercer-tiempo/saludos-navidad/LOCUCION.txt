@@ -1,0 +1,20 @@
+TERCER TIEMPO · SALUDOS NAVIDEÑOS (video vertical 1080x1920)
+La voz de los videos es sintética (guía). Para que suene 100 % argentina, conviene grabarla
+con una voz del equipo y reemplazarla: la música baja sola mientras habla (empieza en 0:02).
+
+NOCHEBUENA (24/12 · 17,8 s)
+  0:02  ¡Feliz Nochebuena, familia de Tercer Tiempo!
+  0:05  Esta noche se juega en casa:
+  0:07  mesa larga, los de siempre y el corazón contento.
+  0:10  Que la pasen hermoso.
+  0:12  ¡Salud y feliz Nochebuena!
+
+NAVIDAD (25/12 · 20,9 s)
+  0:02  ¡Feliz Navidad!
+  0:04  De parte de todo el equipo de Tercer Tiempo:
+  0:07  que sea una Navidad de campeones: con abrazos, familia y mucho fútbol por delante.
+  0:12  Gracias por bancarnos todo el año.
+  0:15  ¡Nos vemos el domingo en el especial de fin de año!
+
+Para cambiar la voz: grabar cada pieza en un solo archivo, guardarlo como audio/voz_<pieza>.wav,
+ajustar los tiempos en audio/tiempos.json y correr: python3 -I audio.py <pieza> && node video.js <pieza>

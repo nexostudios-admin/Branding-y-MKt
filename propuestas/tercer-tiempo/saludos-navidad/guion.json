@@ -1,0 +1,16 @@
+{
+ "nochebuena": [
+  {"dice": "¡Feliz Nochebuena, familia de Tercer Tiempo!", "texto": "¡Feliz Nochebuena, familia de Tercer Tiempo!", "pausa": 0.45},
+  {"dice": "Esta noche se juega en casa:", "texto": "Esta noche se juega en casa:", "pausa": 0.15},
+  {"dice": "mesa larga, los de siempre, y el corazón contento.", "texto": "mesa larga, los de siempre y el corazón contento.", "pausa": 0.4},
+  {"dice": "Que la pasen hermoso.", "texto": "Que la pasen hermoso.", "pausa": 0.35},
+  {"dice": "¡Salud, y feliz Nochebuena!", "texto": "¡Salud y feliz Nochebuena!", "pausa": 0.2}
+ ],
+ "navidad": [
+  {"dice": "¡Feliz Navidad!", "texto": "¡Feliz Navidad!", "pausa": 0.4},
+  {"dice": "De parte de todo el equipo de Tercer Tiempo:", "texto": "De parte de todo el equipo de Tercer Tiempo:", "pausa": 0.15},
+  {"dice": "que sea una Navidad de campeones, con abrazos, familia, y mucho fútbol por delante.", "texto": "que sea una Navidad de campeones: con abrazos, familia y mucho fútbol por delante.", "pausa": 0.4},
+  {"dice": "Gracias por bancarnos todo el año.", "texto": "Gracias por bancarnos todo el año.", "pausa": 0.35},
+  {"dice": "¡Nos vemos el domingo, en el especial de fin de año!", "texto": "¡Nos vemos el domingo en el especial de fin de año!", "pausa": 0.2}
+ ]
+}
