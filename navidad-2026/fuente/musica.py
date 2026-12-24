@@ -155,8 +155,12 @@ pres = sosfilt(butter(2, [2500, 5000], "band", fs=SR, output="sos"), V); V = V +
 Vrev = fftconvolve(V, ir(1.2, 0.6, 3))[:N] * 0.10
 V = V / (np.abs(V).max() + 1e-9) * 0.92
 # ducking: la música baja ~9 dB debajo de la voz
-envv = np.convolve(np.abs(V), np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
-duck = 1 - 0.65 * np.clip(envv / (envv.max() * 0.35 + 1e-9), 0, 1)
+from scipy.ndimage import maximum_filter1d
+envv = np.convolve(np.abs(V), np.ones(int(0.1 * SR)) / int(0.1 * SR), mode="same")
+envv = maximum_filter1d(envv, int(0.9 * SR))            # sostiene entre palabras
+envv = np.concatenate([envv[int(0.4 * SR):], np.zeros(int(0.4 * SR))])  # anticipa 0,4 s
+envv = np.maximum(envv, maximum_filter1d(envv, 1))
+duck = 1 - 0.75 * np.clip(envv / (envv.max() * 0.25 + 1e-9), 0, 1)
 duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
 musL = mL * 0.55 * duck; musR = mR * 0.55 * duck
 outL = musL + V + Vrev; outR = musR + V + Vrev
