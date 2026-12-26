@@ -34,7 +34,7 @@ GUION = [
     ]),
     ("Bloque 2 · Invitados: Birras León", "21:30 a 21:50 · 20 minutos", "deportiva", [
         ("21:30", "3'", "Entran los invitados", "Fede", "Los dueños de Birras León se suman a la mesa.", "General de mesa → plano de los invitados", "[[Z·E]] invitados Birras León", "Nombres de los dueños: {{a confirmar}}. Micrófonos para los invitados: {{cuántos, con Larry}}.", ""),
-        ("21:33", "12'", "Reaccionamos al reel viral de Wally", "Todos con Birras León", "", "Reel de Wally {{a cargar en la consola}}", "[[Z·R]] el reel viral de Wally", "Reacción de la mesa y los invitados.", ""),
+        ("21:33", "12'", "Reaccionamos al reel viral de Wally", "Todos con Birras León", "", "[[B·J]] reel viral de Wally (15 s, con sonido)", "[[Z·R]] el reel viral de Wally", "Reacción de la mesa y los invitados. Es una pelea en un recital: Néstor listo para cortarlo con ⇧Esc.", ""),
         ("21:45", "5'", "Anticipamos el sorteo de las camisetas", "Fede y Birras León", "Camisetas de Boca y River y bebidas: BarbaRoja Luxury Pack, Fernet Branca 75 cl + vaso y Branca FeBra con 2 vasos.", "[[B·9]] placa animada del sorteo", "[[Z·T]] sorteo Birras León", "Cómo participar: seguir a @nexo.studios.ar, @birrasleon y @tercertiempo.nx, comentar y compartir la publicación. Pie: «Después del receso, sorteamos».", ""),
     ]),
     ("Bloque 3 · Receso, sorteo y Monami", "21:50 a 22:35 · 45 minutos", "tema", [
@@ -75,7 +75,7 @@ CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Bienvenida de fin de año"), ("Z·1–6", "Integrantes"), ("Z·W", "Analizando el reel: los mejores del año"), ("Z·E", "Invitados Birras León"), ("Z·R", "El reel viral de Wally"), ("Z·T", "Sorteo Birras León"), ("Z·Y", "Receso: ya volvemos")]),
     ("Consola · agregados", [("Z·V", "El Negro Mati: tragos de fin de año"), ("Z·B", "Tragos El Negro: redes y pedidos"), ("Z·N", "Monami cierra el año")]),
     ("Consola · cierre", [("Z·U", "Sorteo en vivo"), ("Z·I", "Monami en vivo"), ("Z·O", "Cierre del año"), ("Z·P", "¡Feliz 2027!"), ("Z·A", "Próximo programa 3/1"), ("Z·S–H", "Sponsors"), ("Z·X", "Sorteo Masherr (ganador)"), ("Estilo", "Fin de año · mosca de fin de año")]),
-    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·7", "Créditos fin de año"), ("B·A–H", "Reels 1 a 6 de Analizando el reel (A S D F G H)"), ("B·9", "Placa animada del sorteo Birras León"), ("B·0", "Placa del sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
+    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·7", "Créditos fin de año"), ("B·A–H", "Reels 1 a 6 de Analizando el reel (A S D F G H)"), ("B·J", "Reel viral de Wally"), ("B·9", "Placa animada del sorteo Birras León"), ("B·0", "Placa del sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
     ("Efectos de sonido · Larry", [("Larry", "Redoble, ba-dum-tss, aplausos, grillos y cuenta 3-2-1 desde su botonera")]),
 ]
 
@@ -91,7 +91,7 @@ ROLES = [
 SEMANA = [
     ("Mié 23/12", "Guion técnico y consola del vivo con el orden del 27/12", "Producción integral"),
     ("Jue 24/12", "Definir con Fabri: sponsors, tiempos y speech", "Fabri y Fede"),
-    ("Vie 25/12", "Reels del año y reel viral de Wally para cargar en la consola", "Nico y producción"),
+    ("Vie 25/12", "Reels del año y reel viral de Wally cargados en la consola", "Listo"),
     ("Sáb 26/12", "Sorteo: mecánica, cantidad de ganadores y reparto de premios", "Producción y Birras León"),
     ("Sáb 26/12", "Monami: temas, horario de llegada y necesidades técnicas", "Producción y Larry"),
     ("Dom 27/12 · 18:00", "Premios del sorteo, bebida y copas para el brindis en el estudio", "Producción integral"),
@@ -104,8 +104,7 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar el link �
                  "Se demoran los invitados: se adelanta el reel del año y el reel de Wally pasa después del receso.",
                  "Falla el video de créditos: créditos desde la consola."]
 PENDIENTES = ["Sponsors, tiempos y speech (definir con Fabri).",
-              "Reel viral de Wally (archivo o link).",
-              "El Negro Mati: horario de llegada, barra y qué tragos prepara.",
+                            "El Negro Mati: horario de llegada, barra y qué tragos prepara.",
               "Nombres de los dueños de Birras León.",
               "Sorteo: cuántos ganadores, cómo se elige y cómo se reparten los premios.",
               "Temas de Monami y necesidades técnicas.",

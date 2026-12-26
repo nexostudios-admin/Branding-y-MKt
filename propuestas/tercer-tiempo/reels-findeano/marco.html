@@ -70,8 +70,8 @@ if(P.capa==='nieve'){
    <div class="pista" style="left:${H.x}px;top:${H.y+H.h+16}px;width:${H.w}px"></div>
    <div class="panel" style="left:${panel.l}px;top:${panel.t}px;width:${panel.r-panel.l}px;height:${panel.b-panel.t}px">
     <div class="top"><img src="img/mosca-findeano.png" alt=""><div class="lb">Tercer Tiempo<b>Especial de Fin de Año</b></div></div>
-    <div class="tab">ANALIZANDO EL REEL</div>
-    <div class="num">Reel ${P.n}</div>
+    <div class="tab">${esc(P.tab||'ANALIZANDO EL REEL')}</div>
+    <div class="num">${esc(P.num||('Reel '+P.n))}</div>
     ${tit?`<div class="tit">${tit}</div>`:''}
     ${P.credito?`<div class="cred">Video original: <b>${esc(P.credito)}</b></div>`:''}
     <div class="chat">${chatSvg}<div><div class="a">${P.chat?esc(P.chat[0])+' <em>'+esc(P.chat[1])+'</em>':'¿Y vos? <em>¡Comentá en el chat!</em>'}</div><div class="b">Reaccionamos en vivo con todo el equipo</div></div></div>

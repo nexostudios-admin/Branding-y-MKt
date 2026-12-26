@@ -34,11 +34,11 @@ const probe = (f, q) => execFileSync('ffprobe', ['-v', 'error', ...q, '-of', 'cs
     const [w, h] = probe(src, ['-select_streams', 'v:0', '-show_entries', 'stream=width,height']).split(',').map(Number);
     const dur = +probe(src, ['-show_entries', 'format=duration']);
     const lay = r.lay || (w > h * 1.2 ? 'h' : h > w * 1.2 ? 'v' : 'c'); // r.recorte saca franjas negras propias del video
-    await abrir({ lay, n: r.n, total: reels.length, titulo: r.titulo, credito: r.credito, chat: r.chat });
+    await abrir({ lay, n: r.n, total: reels.length, titulo: r.titulo, credito: r.credito, chat: r.chat, tab: r.tab, num: r.num });
     const H = await pg.evaluate(() => window.HUECO);
     const dis = path.join(TMP, `dis-${r.n}.png`);
     await pg.screenshot({ path: dis, omitBackground: true });
-    const out = path.join(SAL, `Reel_${String(r.n).padStart(2, '0')}_AnalizandoElReel_FinDeAno.mp4`);
+    const out = path.join(SAL, r.archivo || `Reel_${String(r.n).padStart(2, '0')}_AnalizandoElReel_FinDeAno.mp4`);
     const D = dur.toFixed(3), py = H.y + H.h + 16;
     const fc = [
       `color=c=black:s=1920x1080:r=30:d=${D}[base]`,

@@ -27,6 +27,7 @@ const DATA = {
     { id: 'reel4', tipo: 'video', titulo: 'Reel 4 · El llanto post facto', sub: '0:55 · Franco Casella', src: '../reels-findeano/Reel_04_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🎙', c: C.verde, key: 'F' },
     { id: 'reel5', tipo: 'video', titulo: 'Reel 5 · Antes faltaban sillas', sub: '2:12 · La Alemana Regionales', src: '../reels-findeano/Reel_05_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🪑', c: C.sol, key: 'G' },
     { id: 'reel6', tipo: 'video', titulo: 'Reel 6 · Basta de pirotecnia', sub: '1:00 · pue!', src: '../reels-findeano/Reel_06_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🐕', c: C.verde, key: 'H' },
+    { id: 'reel-wally', tipo: 'video', titulo: 'Reel viral de Wally', sub: '0:15 · Radiofónica 100.7 · con Birras León', src: '../reels-findeano/Reel_Wally_Viral_FinDeAno.mp4', sonido: true, queda: true, ico: '🎤', c: C.sol, key: 'J' },
   ],
   fx: [
     { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },
