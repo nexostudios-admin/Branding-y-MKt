@@ -8,11 +8,12 @@ const q=new URLSearchParams(location.search),V=q.get('f')=='v',w=V?1080:1920,h=V
 const TXT={nombre:{k:'THE INSPIRATION ENGINEER®',t:['CAUVEÉ'],s:'TED speaker · Strategist · Edutainer',z:122},
 tema:{k:'TODAY’S TOPIC',t:V?['BUILD, GROW & SCALE','YOUR PERSONAL BRAND']:['BUILD, GROW & SCALE YOUR PERSONAL BRAND'],z:V?96:88},
 cta:{k:'@CAUVEE',t:['INSPIRATIONENGINEER.COM'],s:'Keynotes, strategy, media and MotivationMusic™',z:V?88:96}};
-const C='#6fdbe4',N='#030a14',S=document.getElementById('s'),K=.5;
+const C='#10cdec',N='#071019',S=document.getElementById('s'),K=.5;
 S.setAttribute('width',w);S.setAttribute('height',h);
 const e=(t,a,b)=>{let x=Math.min(1,Math.max(0,(t-a)/(b-a)));return 1-(1-x)**4};
-function bg(){const b=q.get('bg');if(!b)return'';const d=b=='dark';
+function bg(){const b=q.get('bg');if(!b||b=='foto')return'';const d=b=='dark';
 return `<defs><radialGradient id=a cx=.66 cy=.2 r=.8><stop stop-color="${d?'#1c4f8f':'#ffffff'}"/><stop offset=.55 stop-color="${d?'#0a1c36':'#d9dcdf'}"/><stop offset=1 stop-color="${d?'#050b16':'#a9b0b6'}"/></radialGradient><filter id=bl><feGaussianBlur stdDeviation=26 /></filter></defs><rect width=${w} height=${h} fill="url(#a)"/><g filter="url(#bl)" opacity=.55>${[.08,.17,.8,.91].map((x,i)=>`<rect x=${w*x} y=${h*(.18+.05*i)} width=${22+i*6} height=${h*.5} fill="${d?(i%2?'#d79a5c':'#3f86d8'):'#fff'}"/>`).join('')}</g>`}
+if(q.get('bg')=='foto')document.body.style.background=`url(foto-${V?'v':'h'}.jpg) 0 0 no-repeat`;
 let M;function measure(){const T=TXT[v];if(!T)return;S.innerHTML=`<text class=k>${T.k}</text>`+T.t.map(x=>`<text class=t font-size=${T.z}>${x.replace('&','&amp;')}</text>`).join('')+(T.s?`<text class=s>${T.s}</text>`:'');M=Math.max(...[...S.children].map(n=>n.getComputedTextLength()))}
 function strap(t,dur){const T=TXT[v];if(!T)return'';const o=t>dur-.7?e(t,dur-.7,dur-.05):0;
 const p=38,cap=T.z*.7,gap=T.z*.86;const y1=p+22,y2=y1+(v=="nombre"?44:26)+cap,yl=y2+gap*(T.t.length-1),ys=yl+50,H=(T.s?ys+8:yl)+p-4,W=M+44+34+H*K;
@@ -21,7 +22,7 @@ const L=e(t,0,.55)*(1-e(t,dur-.35,dur-.02)),P=e(t,.15,.85)*(1-o),R=e(t,.35,1.05)
 const reach=P*(W+4),cx=W-H*K*.45,X=(i)=>{const a=e(t,.45+i*.09,1.05+i*.09)*(1-e(t,dur-.8,dur-.4));return`transform="translate(0 ${(1-a)*34})" opacity=${a}`};
 const slant=(d,c,sw,op)=>`<path d="M${reach+d} 0L${reach+d-H*K} ${H}" stroke="${c}" stroke-width=${sw} opacity=${op*Math.min(1,P*3)} />`;
 return `<g transform="translate(${x} ${y})"><defs><clipPath id=c><path d="M0 -3H${reach}L${reach-H*K} ${H}H0Z"/></clipPath></defs>
-<circle cx=${cx} cy=${H*.42} r=${H*.5*R} fill="#2f8796" opacity=.72 />
+<circle cx=${cx} cy=${H*.42} r=${H*.5*R} fill="#009fbd" opacity=.72 />
 <g clip-path="url(#c)"><path d="M0 0H${W}L${W-H*K} ${H}H0Z" fill="${N}" opacity=.95 />
 <g transform="translate(44 0)"><g ${X(0)}><text class=k y=${y1} fill="${C}">${T.k}</text></g>${T.t.map((l,i)=>`<g ${X(1+i)}><text class=t font-size=${T.z} y=${y2+i*gap} fill="#f4f4f1">${l.replace('&','&amp;')}</text></g>`).join('')}${T.s?`<g ${X(2)}><text class=s y=${ys} fill="#c5ced8">${T.s}</text></g>`:''}</g></g>
 ${slant(11,C,3,1)}${slant(23,C,1.5,.55)}
@@ -29,7 +30,7 @@ ${slant(11,C,3,1)}${slant(23,C,1.5,.55)}
 // mosca: bucle de 10 s, el tramo cian recorre la línea una vez
 function mosca(t){if(!q.get('m'))return'';const ink=q.get('tinta'),W=V?250:236,s=W/LW,x=V?64:w-96-W,y=V?270:62,Hh=LH*s;
 let u=((t%10)-4)/2;u=u<0?0:u>1?1:u<.5?4*u**3:1-(-2*u+2)**3/2;const seg=W*.24,a=u*(W+seg);
-const f=ink?N:'#fff',c=ink?'#1b8494':C;
+const f=ink?N:'#fff',c=ink?'#009fbd':C;
 return `<defs><filter id=sh x=-20% y=-60% width=140% height=260%><feDropShadow dx=0 dy=1 stdDeviation=5 flood-color="#000" flood-opacity="${ink?0:.55}"/></filter><clipPath id=mc><rect width=${W} height=60 y=-30 /></clipPath></defs>
 <g transform="translate(${x} ${y})" filter="url(#sh)" opacity=.94><g clip-path="url(#mc)"><path d="M0 0H${W}" stroke="${f}" stroke-width=1.5 opacity=.45 /><path d="M${a} 0h${seg}M${a-W-seg} 0h${seg}" stroke="${c}" stroke-width=4 /></g><g transform="translate(0 15) scale(${s})">${LOGO(f)}</g></g>`}
 window.draw=(t,dur=6)=>{S.innerHTML=bg()+strap(t,dur)+mosca(t)};
