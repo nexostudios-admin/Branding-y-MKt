@@ -1,0 +1,12 @@
+<!DOCTYPE html><meta charset=utf-8><style>@font-face{font-family:Bebas;src:url(bebas.woff2)}@font-face{font-family:Inter;src:url(inter.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{width:1920px;background:#030a14;color:#f4f4f1;font:400 22px/1.45 Inter;padding:80px 96px 84px}
+header{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px}h1{font:400 92px/1 Bebas}h2{font:400 40px/1 Bebas;margin:56px 0 20px}p{color:#c5ced8}
+iframe{border:0;transform-origin:0 0;position:absolute;left:0;top:0}.f{position:relative;overflow:hidden}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:24px}.v{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.c{display:grid;grid-template-columns:repeat(4,1fr) 1.6fr 1.6fr;gap:24px}.c div{height:130px;padding:16px;display:flex;align-items:end;border:1px solid #24364a}
+</style><header><div><h1>Zócalo y mosca para Cauveé</h1><p>Propuesta gráfica para video horizontal y vertical</p></div><svg id=l width=300 height=36 viewBox="0 0 1319 150"></svg></header>
+<main></main><script src=logo.js></script><script>l.innerHTML=LOGO('#fff');
+const F=(q,V,W)=>{const w=V?1080:1920,h=V?1920:1080,s=W/w;return`<div class=f style="width:${W}px;height:${h*s}px"><iframe width=${w} height=${h} style="transform:scale(${s})" src="zocalo.html?${q}${V?'&f=v':''}"></iframe></div>`};
+document.querySelector('main').innerHTML=`${F('v=nombre&m=1&bg=dark',0,1728)}<h2>Tema y cierre</h2><div class=g>${F('v=tema&m=1&tinta=1&bg=light',0,852)}${F('v=cta&m=1&bg=dark',0,852)}</div>
+<h2>Reels, TikTok y Shorts</h2><div class=v>${F('v=nombre&m=1&bg=dark',1,414)}${F('v=tema&m=1&tinta=1&bg=light',1,414)}${F('v=cta&m=1&bg=dark',1,414)}${F('v=ninguno&m=1&bg=dark',1,414)}</div>
+<h2>Paleta y tipografías</h2><div class=c><div style="background:#030a14">#030A14</div><div style="background:#6fdbe4;color:#030a14">#6FDBE4</div><div style="background:#2f8796">#2F8796</div><div style="background:#f4f4f1;color:#030a14">#F4F4F1</div><div style="font:400 64px/1 Bebas">Bebas Neue</div><div style="font:600 42px/1 Inter">Inter</div></div>`</script>
