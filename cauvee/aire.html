@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cauveé · Salida al aire</title>
+<link rel="icon" href="img/icono.png">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:transparent}body.verde{background:#00b140}body.negro{background:#000}svg{display:block;width:100vw;height:100vh}</style>
+</head>
+<body>
+<svg id="out" preserveAspectRatio="xMidYMid meet"></svg>
+<script src="logo.js"></script><script src="sala.js"></script><script src="grafica.js"></script>
+<script>
+// Salida para vMix: ?sala=CODIGO, y &f=v para vertical 1080×1920
+(function () {
+  var g = Grafica(document.getElementById("out"), Sala.param("f") === "v"), textos = null, estado = null;
+  function aplicar() { if (!textos || !estado) return; document.body.className = estado.fondo || ""; g.poner(textos[estado.az] || null, estado.mosca, estado.tinta); }
+  var cod = Sala.limpiar(Sala.param("sala")); if (!cod) { try { cod = localStorage.getItem("cauvee-sala") || ""; } catch (e) {} }
+  /* Misma compu y mismo navegador que la consola: funciona aunque se corte internet */
+  function local(txt) { try { var x = JSON.parse(txt); if (x && Array.isArray(x.z) && localStorage.getItem("cauvee-sala") === cod) { textos = x.z; estado = x; aplicar(); } } catch (e) {} }
+  try { local(localStorage.getItem("cauvee-zocalos-v1")); } catch (e) {}
+  window.addEventListener("storage", function (ev) { if (ev.key === "cauvee-zocalos-v1" && ev.newValue) local(ev.newValue); });
+  Sala.crear("cauvee", function (k, d) { if (k === "textos" && d && Array.isArray(d.z)) textos = d.z; else if (k === "estado" && d) estado = d; else return; aplicar(); }).conectar(cod);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cauveé · Consola de zócalos</title>
+<link rel="icon" href="img/icono.png">
+<style>
+:root{color-scheme:dark;--ink:#071019;--panel:#0b1722;--linea:#1d2f3d;--cian:#10cdec;--txt:#f4f4f1;--gris:#b9c4cb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--txt);font:16px/1.45 "Cauvee Inter",system-ui,sans-serif}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 430px;min-height:100vh}
+.izq{padding:20px 24px 32px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header img{height:24px}
+h1,h2{font-family:"Cauvee Bebas",sans-serif;font-weight:400;line-height:1;margin:0}h1{font-size:34px}h2{font-size:26px;margin:28px 0 10px}h2:first-child{margin-top:0}
+.pantalla{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000 center/cover;width:100%;max-width:calc(68vh*16/9)}
+.pantalla.v{aspect-ratio:9/16;max-width:calc(72vh*9/16)}
+.pantalla.foto{background-image:url(img/foto-h.jpg)}.pantalla.v.foto{background-image:url(img/foto-v.jpg)}
+.pantalla.claro{background:linear-gradient(160deg,#fff,#aeb6bc)}.pantalla.cuadros{background:conic-gradient(#8b959c 25%,#b9c4cb 0 50%,#8b959c 0 75%,#b9c4cb 0) 0 0/28px 28px}
+.pantalla svg{position:absolute;inset:0;width:100%;height:100%}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.lbl{color:var(--gris);font-size:14px;width:92px}
+button,a.bt{font:600 14px "Cauvee Inter",system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--linea);background:var(--panel);color:var(--txt);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button:hover,a.bt:hover{border-color:var(--cian)}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cian);outline-offset:2px}
+button.on{background:var(--cian);border-color:var(--cian);color:var(--ink)}kbd{font:inherit;opacity:.65}
+.aire button{font-size:16px;min-height:52px}
+aside{background:var(--panel);border-left:1px solid var(--linea);padding:22px 20px 40px;overflow-y:auto;max-height:100vh;position:sticky;top:0}
+aside button{background:var(--ink)}aside button.on{background:var(--cian)}
+.item{padding:14px 0;border-top:1px solid var(--linea)}.cab{display:flex;justify-content:space-between;align-items:center}.item.al .cab b{color:var(--cian)}
+label{display:block;font-size:14px;color:var(--gris);margin:8px 0 3px}
+input{width:100%;font:16px "Cauvee Inter",system-ui,sans-serif;color:var(--txt);background:var(--ink);border:1px solid #35505f;border-radius:6px;padding:10px}
+.acc{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.nota{color:var(--gris);font-size:14px;margin:6px 0}
+.copiar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#sala-estado::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff6b6b;margin-right:8px}#sala-estado.ok::before{background:#2fd17c}
+#aviso{min-height:1.4em;color:var(--cian);font-weight:600;margin:0}
+@media(max-width:980px){#app{grid-template-columns:minmax(0,1fr)}.izq{padding:16px}aside{max-height:none;position:static;border-left:0}.lbl{width:100%}}
+</style>
+</head>
+<body>
+<div id="app">
+  <main class="izq">
+    <header><img src="img/logo-blanco.svg" alt="CAUVEE"><h1>Consola de zócalos</h1></header>
+    <div class="pantalla foto" id="pantalla"><svg id="vista" role="img" aria-label="Vista previa de lo que está al aire"></svg></div>
+    <div class="fila aire" id="aire"></div>
+    <div class="fila"><span class="lbl">Mosca</span><button id="b-mosca">Mosca <kbd>M</kbd></button><button id="b-tinta">Versión oscura <kbd>T</kbd></button></div>
+    <div class="fila"><span class="lbl">Vista previa</span><button data-f="h">Horizontal</button><button data-f="v">Vertical</button><button data-p="foto">Foto</button><button data-p="claro">Clara</button><button data-p="cuadros">Transparente</button></div>
+    <div class="fila"><span class="lbl">Fondo en vMix</span><button data-fondo="">Transparente</button><button data-fondo="verde">Verde chroma</button><button data-fondo="negro">Negro</button></div>
+    <p id="aviso" role="status"></p>
+  </main>
+  <aside aria-label="Textos y conexión">
+    <h2>Zócalos</h2>
+    <p class="nota">Los cambios se ven al instante, también al aire. Si el título es largo, se acomoda solo.</p>
+    <div id="lista"></div>
+    <div class="acc"><button id="mas">Agregar zócalo</button><button id="reset">Volver a los textos originales</button></div>
+
+    <h2>Salida para vMix</h2>
+    <p class="nota" id="sala-estado">Sin sala</p>
+    <label for="link-h">Horizontal: Add Input, Web Browser, 1920×1080</label><div class="copiar"><input id="link-h" readonly><button data-copiar="link-h">Copiar</button></div>
+    <label for="link-v">Vertical: 1080×1920</label><div class="copiar"><input id="link-v" readonly><button data-copiar="link-v">Copiar</button></div>
+    <label for="link-c">Manejar desde otro dispositivo (celular o compu)</label><div class="copiar"><input id="link-c" readonly><button data-copiar="link-c">Copiar</button></div>
+    <label for="cod">Código de sala</label><div class="copiar"><input id="cod" autocomplete="off" spellcheck="false"><button id="b-sala">Usar</button></div>
+    <p class="nota">Quien tenga el código puede manejar la salida: compartilo solo con el equipo.</p>
+
+    <h2>Piezas de la propuesta</h2>
+    <div class="acc"><a class="bt" href="piezas/propuesta-cauvee.png" target="_blank" rel="noopener">Lámina</a><a class="bt" href="piezas/demo_horizontal-16x9.mp4" target="_blank" rel="noopener">Demo horizontal</a><a class="bt" href="piezas/demo_vertical-9x16.mp4" target="_blank" rel="noopener">Demo vertical</a></div>
+    <div class="acc"><button data-mosca-png="0">PNG mosca blanca</button><button data-mosca-png="1">PNG mosca oscura</button></div>
+
+    <h2>Teclas</h2>
+    <p class="nota">1 a 9: poner o sacar cada zócalo. L o Escape: sacar el zócalo. M: mosca. T: mosca blanca u oscura.</p>
+  </aside>
+</div>
+<script src="logo.js"></script><script src="sala.js"></script><script src="grafica.js"></script>
+<script>
+(function () {
+  "use strict";
+  var CLAVE = "cauvee-zocalos-v1", FABRICA = [
+    { id: "nombre", k: "The Inspiration Engineer®", t: "Cauveé", s: "TED speaker · Strategist · Edutainer" },
+    { id: "tema", k: "Today’s topic", t: "Build, grow & scale your personal brand", s: "" },
+    { id: "cierre", k: "@cauvee", t: "inspirationengineer.com", s: "Keynotes, strategy, media and MotivationMusic™" }];
+  var $ = function (i) { return document.getElementById(i); }, copia = function (o) { return JSON.parse(JSON.stringify(o)); };
+  var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var S = { z: copia(FABRICA), az: -1, mosca: true, tinta: false, fondo: "", f: "h", p: "foto" }, sala = null;
+  try { var g = JSON.parse(localStorage.getItem(CLAVE)); if (g && Array.isArray(g.z)) S = Object.assign(S, g); } catch (e) {}
+  var G = Grafica($("vista"), S.f === "v");
+  function aviso(t) { $("aviso").textContent = t; clearTimeout(aviso.t); aviso.t = setTimeout(function () { $("aviso").textContent = ""; }, 5000); }
+  function guardar(deSala) {
+    try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {}
+    if (sala && !deSala) { sala.enviar("textos", { z: S.z }, 250, true); sala.enviar("estado", { az: S.az, mosca: S.mosca, tinta: S.tinta, fondo: S.fondo }, 40); }
+    pintar();
+  }
+  function pintar() {
+    G.poner(S.z[S.az] || null, S.mosca, S.tinta);
+    $("pantalla").className = "pantalla " + S.p + (S.f === "v" ? " v" : "");
+    $("aire").innerHTML = S.z.map(function (z, i) { return '<button data-az="' + i + '" class="' + (S.az === i ? "on" : "") + '" aria-pressed="' + (S.az === i) + '">' + esc(z.t || "Sin título") + (i < 9 ? " <kbd>" + (i + 1) + "</kbd>" : "") + "</button>"; }).join("") + '<button id="b-sacar">Sacar zócalo <kbd>L</kbd></button>';
+    $("b-mosca").classList.toggle("on", S.mosca); $("b-tinta").classList.toggle("on", S.tinta);
+    document.querySelectorAll("[data-f]").forEach(function (b) { b.classList.toggle("on", b.dataset.f === S.f); });
+    document.querySelectorAll("[data-p]").forEach(function (b) { b.classList.toggle("on", b.dataset.p === S.p); });
+    document.querySelectorAll("[data-fondo]").forEach(function (b) { b.classList.toggle("on", b.dataset.fondo === S.fondo); });
+    document.querySelectorAll(".item").forEach(function (n, i) { n.classList.toggle("al", i === S.az); });
+  }
+  function lista() {
+    $("lista").innerHTML = S.z.map(function (z, i) {
+      var c = function (k, l) { return '<label for="' + k + "-" + i + '">' + l + '</label><input id="' + k + "-" + i + '" autocomplete="off" value="' + esc(z[k]) + '">'; };
+      return '<div class="item"><div class="cab"><b>Zócalo ' + (i + 1) + '</b><button data-quitar="' + i + '">Quitar</button></div>' + c("k", "Línea de arriba") + c("t", "Título") + c("s", "Bajada (opcional)") + '<div class="acc"><button data-az="' + i + '">Poner o sacar</button><button data-png="' + i + '">Bajar PNG</button></div></div>';
+    }).join("");
+  }
+  function poner(i) { if (i >= S.z.length) return; S.az = S.az === i ? -1 : i; guardar(); }
+  function bajar(z, m, tinta, nombre) {
+    aviso("Armando el PNG…");
+    G.png(z, m, tinta).then(function (b) { var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = nombre + (S.f === "v" ? "_vertical" : "_horizontal") + ".png"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); aviso("PNG listo."); }, function () { aviso("No se pudo armar el PNG."); });
+  }
+  function usarSala(c) {
+    try { localStorage.setItem("cauvee-sala", c); } catch (e) {}
+    var b = location.href.split(/[?#]/)[0].replace(/[^\/]*$/, "");
+    $("cod").value = c; $("link-h").value = b + "aire.html?sala=" + c; $("link-v").value = b + "aire.html?sala=" + c + "&f=v"; $("link-c").value = b + "?sala=" + c;
+    sala.conectar(c); sala.olvidar("textos"); sala.olvidar("estado");
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b) return; var d = b.dataset;
+    if (d.az) poner(+d.az);
+    else if (d.f) { S.f = d.f; G.formato(S.f === "v"); guardar(true); }
+    else if (d.p) { S.p = d.p; guardar(true); }
+    else if ("fondo" in d) { S.fondo = d.fondo; guardar(); }
+    else if (d.png) bajar(S.z[+d.png], false, false, "cauvee_zocalo-" + (+d.png + 1));
+    else if (d.moscaPng) bajar(null, true, d.moscaPng === "1", "cauvee_mosca-" + (d.moscaPng === "1" ? "oscura" : "blanca"));
+    else if (d.quitar) { var q = +d.quitar; S.z.splice(q, 1); if (S.az === q) S.az = -1; else if (S.az > q) S.az--; guardar(); lista(); pintar(); }
+    else if (d.copiar) { var i = $(d.copiar); i.select(); navigator.clipboard ? navigator.clipboard.writeText(i.value).then(function () { aviso("Link copiado."); }, function () { aviso("El link quedó seleccionado: copialo a mano."); }) : aviso("El link quedó seleccionado: copialo a mano."); }
+    else if (b.id === "b-mosca") { S.mosca = !S.mosca; guardar(); }
+    else if (b.id === "b-tinta") { S.tinta = !S.tinta; guardar(); }
+    else if (b.id === "b-sacar") { S.az = -1; guardar(); }
+    else if (b.id === "mas") { S.z.push({ id: "z" + Date.now(), k: "Guest", t: "Nombre", s: "" }); guardar(); lista(); $("t-" + (S.z.length - 1)).select(); }
+    else if (b.id === "b-sala") { var c = Sala.limpiar($("cod").value); if (c.length < 6) aviso("El código tiene que tener al menos 6 letras o números."); else usarSala(c); }
+    else if (b.id === "reset") {
+      if (!b.dataset.si) { b.dataset.si = "1"; b.textContent = "Tocá de nuevo para confirmar"; setTimeout(function () { delete b.dataset.si; b.textContent = "Volver a los textos originales"; }, 3000); return; }
+      S.z = copia(FABRICA); S.az = -1; guardar(); lista(); pintar();
+    }
+  });
+  document.addEventListener("input", function (ev) { var m = /^([kts])-(\d+)$/.exec(ev.target.id); if (m) { S.z[+m[2]][m[1]] = ev.target.value; guardar(); } });
+  document.addEventListener("keydown", function (ev) {
+    if (/INPUT/.test(ev.target.tagName)) { if (ev.key === "Escape") ev.target.blur(); return; }
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return; var k = ev.key.toLowerCase();
+    if (k >= "1" && k <= "9") poner(+k - 1); else if (k === "l" || k === "escape") { S.az = -1; guardar(); } else if (k === "m") { S.mosca = !S.mosca; guardar(); } else if (k === "t") { S.tinta = !S.tinta; guardar(); }
+  });
+  /* Sala: lo retenido manda al entrar (otra consola puede estar al aire); si no hay nada guardado, esta publica lo suyo */
+  var llego = false, publico = false;
+  sala = Sala.crear("cauvee", function (k, d) {
+    llego = true;
+    if (k === "textos" && d && Array.isArray(d.z)) { S.z = d.z; if (!/^[kts]-/.test((document.activeElement || {}).id || "")) lista(); }
+    else if (k === "estado" && d) { S.az = d.az; S.mosca = d.mosca; S.tinta = d.tinta; S.fondo = d.fondo; }
+    guardar(true);
+  }, function (t, ok) { $("sala-estado").textContent = t; $("sala-estado").classList.toggle("ok", !!ok); if (ok && !publico) { publico = true; setTimeout(function () { if (!llego) guardar(); }, 1500); } });
+  var c = Sala.limpiar(Sala.param("sala")); if (!c) { try { c = localStorage.getItem("cauvee-sala") || ""; } catch (e) {} }
+  lista(); pintar(); usarSala(c || Sala.nuevoCodigo());
+})();
+</script>
+</body>
+</html>
