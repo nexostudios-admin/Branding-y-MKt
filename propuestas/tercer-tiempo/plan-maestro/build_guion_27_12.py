@@ -18,7 +18,7 @@ ESTRUCTURA = [
     ("21:50", "10'", "Receso", "Producción", "—", "Receso de 5 a 10 minutos.", "{{Sponsors: definir con Fabri}}", True),
     ("22:00", "10'", "Sorteo de las camisetas", "Fede y Birras León", "Mesa", "Sorteo en vivo de las camisetas de Boca y River y las bebidas.", "Birras León.", False),
     ("22:10", "25'", "Monami en vivo", "Monami y todos", "Live set y mesa", "Música y entrevista; la banda se suma al tema principal.", "—", False),
-    ("22:35", "25'", "Cierre de año, brindis y cierra Monami", "Todos · Monami", "Mesa y live set", "Sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno. Brindis y cierre musical de Monami.", "—", False),
+    ("22:35", "25'", "Cierre de año, brindis y cierra Monami", "Todos · Monami", "Mesa y live set", "Sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno. El Negro Mati prepara los tragos clásicos de fin de año, brindis y cierre musical de Monami.", "Tragos El Negro.", False),
 ]
 
 BARRA = [("Apertura", "21:00 · 15'", 15, ""), ("Reel del año", "21:15 · 15'", 15, ""), ("Birras León", "21:30 · 20'", 20, ""),
@@ -30,7 +30,7 @@ GUION = [
         ("20:58", "2'", "Previa", "", "Estudio listo para el especial de fin de año; Monami armado en el live set.", "Consola: estilo y mosca de fin de año · [[B·2]] intro en loop", "[[B·1]] canción oficial", "Transmisión iniciada en YouTube, Kick y Twitch. Aviso de 30 segundos a Fede.", ""),
         ("21:00", "3'", "Presentación y qué es Tercer Tiempo", "Fede", "Bienvenida al último programa del año y el significado de Tercer Tiempo.", "Plano de Fede", "[[Z·Q]] bienvenida · bajar la canción de a poco", "{{Speech: definir con Fabri}}. Pie: «A ver cómo llegó cada uno».", ""),
         ("21:03", "12'", "El equipo y la semana de cada uno", "Todos", "Unos 2' por integrante: cómo llega y qué le pasó en la semana.", "Plano del que habla y general de mesa", "[[Z·1]] a [[Z·6]] nombre e Instagram de cada uno", "Aviso a los 10'. Pie al reel del año.", ""),
-        ("21:15", "15'", "Analizando el reel: los mejores del año", "Nico «Cuervo» Lahargou {{confirmar}}", "Participan todos.", "Reels del año {{a cargar en la consola: pasar archivos o links}}", "[[Z·W]] analizando el reel · Larry: grillos o ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel.", ""),
+        ("21:15", "15'", "Analizando el reel: los mejores del año", "Nico «Cuervo» Lahargou {{confirmar}}", "Participan todos.", "Reels 1 a 6 en orden: [[B·A]] [[B·S]] [[B·D]] [[B·F]] [[B·G]] [[B·H]] (con sonido)", "[[Z·W]] analizando el reel · Larry: grillos o ba-dum-tss", "Reacciones de la mesa y del chat después de cada reel. El reel 6 (pirotecnia) es fuerte: Néstor listo para cortarlo con ⇧Esc.", ""),
     ]),
     ("Bloque 2 · Invitados: Birras León", "21:30 a 21:50 · 20 minutos", "deportiva", [
         ("21:30", "3'", "Entran los invitados", "Fede", "Los dueños de Birras León se suman a la mesa.", "General de mesa → plano de los invitados", "[[Z·E]] invitados Birras León", "Nombres de los dueños: {{a confirmar}}. Micrófonos para los invitados: {{cuántos, con Larry}}.", ""),
@@ -43,9 +43,10 @@ GUION = [
         ("22:10", "25'", "Monami en vivo", "Monami y todos", "Música y entrevista; la banda se suma al tema principal.", "Live set → mesa", "[[Z·I]] Monami en vivo", "Temas que tocan y orden: {{confirmar con Monami}}. Larry: mezcla de la banda en vivo.", ""),
     ]),
     ("Bloque 4 · Cierre de año y brindis", "22:35 a 23:00 · 25 minutos", "juego", [
-        ("22:35", "15'", "Cierre de año", "Todos", "Sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno.", "Orador, reacciones y general", "[[Z·O]] cierre del año", "Fede modera y reparte la palabra.", ""),
-        ("22:50", "3'", "Brindis", "Todos", "", "General de mesa", "Larry: cuenta 3-2-1 · [[Z·P]] ¡Feliz 2027!", "Bebida y copas listas a las 22:45 {{qué se brinda}}.", ""),
-        ("22:53", "7'", "Cierra Monami y despedida", "Monami · Fede", "Último tema de Monami y despedida del año.", "Live set → créditos fin de año a pantalla completa", "[[Z·A]] próximo programa 3/1 · [[B·7]] créditos fin de año", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
+        ("22:35", "10'", "Cierre de año", "Todos", "Sueños cumplidos, proyectos para 2027 y el resumen del año de cada uno.", "Orador, reacciones y general", "[[Z·O]] cierre del año", "Fede modera y reparte la palabra.", ""),
+        ("22:45", "5'", "El Negro Mati y los tragos de fin de año", "Negro Mati · Fede", "Despide el año con Tercer Tiempo preparando los tragos clásicos de fin de año para el brindis.", "Plano de la barra → general", "[[Z·V]] El Negro Mati · [[Z·B]] Tragos El Negro: redes y pedidos", "Horario y lugar de la barra: {{confirmar con Fabri}}. Qué tragos prepara: {{confirmar con Mati}}.", ""),
+        ("22:50", "3'", "Brindis", "Todos", "", "General de mesa", "Larry: cuenta 3-2-1 · [[Z·P]] ¡Feliz 2027!", "Se brinda con los tragos del Negro Mati. Copas listas a las 22:40.", ""),
+        ("22:53", "7'", "Cierra Monami y despedida", "Monami · Fede", "Último tema de Monami y despedida del año.", "Live set → créditos fin de año a pantalla completa", "[[Z·N]] Monami cierra el año · [[Z·A]] próximo programa 3/1 · [[B·7]] créditos fin de año", "Finalizar la transmisión y verificar la grabación a las 23:00.", ""),
     ]),
 ]
 
@@ -60,7 +61,8 @@ TEMAS = [
 RONDAS = [
     ("Invitados · 21:30", "Birras León", "Los dueños de la tienda en la mesa: reacción al reel viral de Wally y anticipo del sorteo."),
     ("Sorteo · 22:00", "Camisetas y bebidas", "Camisetas de Boca y River, BarbaRoja Luxury Pack, Fernet Branca 75 cl + vaso y Branca FeBra con 2 vasos de colección."),
-    ("Música · 22:10 y 22:53", "Monami en vivo", "Música y entrevista; se suman al tema principal y cierran el programa."),
+    ("Música · 22:10 y 22:53", "Monami en vivo", "Música y entrevista; se suman al tema principal y cierran el año en vivo."),
+    ("Brindis · 22:45", "Tragos El Negro", "El Negro Mati prepara los tragos clásicos de fin de año · @tragoselnegro · pedidos 11 3554-0347."),
 ]
 AVISOS = [
     ("Definir con Fabri", "Sponsors, tiempos y speech del programa.", True),
@@ -71,8 +73,9 @@ AVISOS = [
 
 CODIGOS = [
     ("Consola · zócalos", [("Z·Q", "Bienvenida de fin de año"), ("Z·1–6", "Integrantes"), ("Z·W", "Analizando el reel: los mejores del año"), ("Z·E", "Invitados Birras León"), ("Z·R", "El reel viral de Wally"), ("Z·T", "Sorteo Birras León"), ("Z·Y", "Receso: ya volvemos")]),
+    ("Consola · agregados", [("Z·V", "El Negro Mati: tragos de fin de año"), ("Z·B", "Tragos El Negro: redes y pedidos"), ("Z·N", "Monami cierra el año")]),
     ("Consola · cierre", [("Z·U", "Sorteo en vivo"), ("Z·I", "Monami en vivo"), ("Z·O", "Cierre del año"), ("Z·P", "¡Feliz 2027!"), ("Z·A", "Próximo programa 3/1"), ("Z·S–H", "Sponsors"), ("Z·X", "Sorteo Masherr (ganador)"), ("Estilo", "Fin de año · mosca de fin de año")]),
-    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·7", "Créditos fin de año"), ("B·9", "Placa animada del sorteo Birras León"), ("B·0", "Placa del sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
+    ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("B·7", "Créditos fin de año"), ("B·A–H", "Reels 1 a 6 de Analizando el reel (A S D F G H)"), ("B·9", "Placa animada del sorteo Birras León"), ("B·0", "Placa del sorteo Masherr"), ("⇧Esc", "Corta sonido y video")]),
     ("Efectos de sonido · Larry", [("Larry", "Redoble, ba-dum-tss, aplausos, grillos y cuenta 3-2-1 desde su botonera")]),
 ]
 
@@ -81,7 +84,8 @@ ROLES = [
     ("Operación técnica", "Néstor «el Mago»", "vMix, cámaras, consola del vivo (zócalos, música, videos y reels) y grabación.", ""),
     ("Sonido", "Larry", "Micrófonos de mesa, de invitados y de la banda, retorno, niveles y efectos de sonido.", ""),
     ("Invitados", "Dueños de Birras León {{nombres a confirmar}}", "Reacción al reel de Wally y sorteo de las camisetas.", "pend"),
-    ("Banda en vivo", "Monami", "Música, entrevista y cierre del programa.", ""),
+    ("Banda en vivo", "Monami", "Música, entrevista y cierre del año en vivo.", ""),
+    ("Invitado", "El Negro Mati · Tragos El Negro", "Tragos clásicos de fin de año para el brindis.", ""),
 ]
 
 SEMANA = [
@@ -93,14 +97,15 @@ SEMANA = [
     ("Dom 27/12 · 18:00", "Premios del sorteo, bebida y copas para el brindis en el estudio", "Producción integral"),
 ]
 RELOJ = [("18:00", "Llega Monami: armado del live set {{confirmar}}"), ("18:30", "Llegan Néstor y Larry"), ("19:30", "vMix con la consola del vivo"),
-         ("20:00", "Prueba de sonido de Monami y micrófonos"), ("20:15", "Consola en estilo fin de año, con la mosca"), ("20:30", "Llegan los invitados de Birras León"),
+         ("20:00", "Prueba de sonido de Monami y micrófonos"), ("20:15", "Consola en estilo fin de año, con la mosca"), ("20:30", "Llegan los invitados de Birras León y el Negro Mati {{confirmar}}"),
          ("20:45", "Repaso de escaleta y pies"), ("20:55", "Transmisión iniciada con la intro en loop"), ("21:00", "Aire")]
 CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar el link 🔗 vMix del zócalo.",
                  "Se atrasa el programa: se acorta el reel del año; el sorteo y Monami no se mueven.",
                  "Se demoran los invitados: se adelanta el reel del año y el reel de Wally pasa después del receso.",
                  "Falla el video de créditos: créditos desde la consola."]
 PENDIENTES = ["Sponsors, tiempos y speech (definir con Fabri).",
-              "Reels del año y reel viral de Wally (archivos o links).",
+              "Reel viral de Wally (archivo o link).",
+              "El Negro Mati: horario de llegada, barra y qué tragos prepara.",
               "Nombres de los dueños de Birras León.",
               "Sorteo: cuántos ganadores, cómo se elige y cómo se reparten los premios.",
               "Temas de Monami y necesidades técnicas.",

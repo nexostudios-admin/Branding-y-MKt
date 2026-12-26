@@ -19,8 +19,15 @@ const DATA = {
     { id: 'sorteo-bl', tipo: 'video', titulo: 'Sorteo Birras León', sub: 'Camisetas Boca y River + bebidas · loop', src: '../sorteo-birras/Sorteo_BirrasLeon_TercerTiempo.mp4', loop: true, ico: '⚽', c: C.rojo, key: '9' },
     { id: 'sorteo', tipo: 'video', titulo: 'Sorteo navideño Masherr', sub: 'Para anunciar el ganador · loop', src: '../sorteo-navidad/Sorteo_Navidad_TercerTiempo.mp4', loop: true, ico: '🎄', c: C.verde, key: '0' },
   ],
-  // Analizando el reel · los mejores del año (27/12): reels a cargar cuando lleguen los archivos
-  reels: [],
+  // Analizando el reel con Nico · Especial de Fin de Año (27/12): videos con el marco de Tercer Tiempo (ver ../reels-findeano)
+  reels: [
+    { id: 'reel1', tipo: 'video', titulo: 'Reel 1 · Desbloqueó un baile nuevo', sub: '0:43 · @back_to_comedy', src: '../reels-findeano/Reel_01_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🕺', c: C.sol, key: 'A' },
+    { id: 'reel2', tipo: 'video', titulo: 'Reel 2 · Abuela, ¿qué tomaste?', sub: '1:20 · @clubdelasrisass', src: '../reels-findeano/Reel_02_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '👵', c: C.verde, key: 'S' },
+    { id: 'reel3', tipo: 'video', titulo: 'Reel 3 · Una vuelta por el súper', sub: '1:35 · @busti_oficial1', src: '../reels-findeano/Reel_03_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🛒', c: C.sol, key: 'D' },
+    { id: 'reel4', tipo: 'video', titulo: 'Reel 4 · El llanto post facto', sub: '0:55 · Franco Casella', src: '../reels-findeano/Reel_04_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🎙', c: C.verde, key: 'F' },
+    { id: 'reel5', tipo: 'video', titulo: 'Reel 5 · Antes faltaban sillas', sub: '2:12 · La Alemana Regionales', src: '../reels-findeano/Reel_05_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🪑', c: C.sol, key: 'G' },
+    { id: 'reel6', tipo: 'video', titulo: 'Reel 6 · Basta de pirotecnia', sub: '1:00 · pue!', src: '../reels-findeano/Reel_06_AnalizandoElReel_FinDeAno.mp4', sonido: true, queda: true, ico: '🐕', c: C.verde, key: 'H' },
+  ],
   fx: [
     { id: 'corneta', titulo: 'Corneta', sub: 'Fin de tiempo', ico: '📯', c: C.rojo, key: 'Q', dur: 1.4 },
     { id: 'redoble', titulo: 'Redoble', sub: '+ platillo', ico: '🥁', c: C.nar, key: 'W', dur: 3.6 },

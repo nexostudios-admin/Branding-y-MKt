@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Analizando el reel · Fin de Año · marco</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}
+@font-face{font-family:Bungee;src:url(fonts/Bungee.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+.capa{position:absolute;inset:0}
+/* diseño fijo (con el hueco del video recortado) */
+.dis{background:radial-gradient(55% 60% at 8% 6%,rgba(255,200,60,.30),transparent 60%),radial-gradient(55% 60% at 96% 96%,rgba(63,240,42,.30),transparent 60%),radial-gradient(40% 40% at 60% 45%,rgba(255,210,63,.07),transparent 70%),#05070a;color:#fff;font-family:Anton}
+.dis::after{content:"";position:absolute;inset:0;background:url(img/grano.png);opacity:.35;mix-blend-mode:overlay}
+.marco{position:absolute;border-radius:34px;padding:8px;background:linear-gradient(160deg,#ffe08a,#ffc23f 45%,#3ff02a);box-shadow:0 0 60px rgba(255,194,63,.35),0 0 120px rgba(63,240,42,.25)}
+.pista{position:absolute;height:10px;border-radius:5px;background:rgba(255,255,255,.14)}
+.panel{position:absolute;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.top{display:flex;align-items:center;gap:26px}
+.top img{height:190px;filter:drop-shadow(0 8px 24px rgba(0,0,0,.5))}
+.top .lb{font:400 30px/1.25 Bungee;letter-spacing:.06em;color:#ffd23f}
+.top .lb b{display:block;font-weight:400;color:#fff}
+.tab{align-self:flex-start;background:linear-gradient(90deg,#3ff02a,#1fae13);color:#06140a;font:400 34px/1 Bungee;letter-spacing:.08em;padding:16px 26px 14px;border-radius:14px;box-shadow:0 8px 0 #0d5a07}
+.num{font-size:150px;line-height:.9;text-transform:uppercase;letter-spacing:.01em}
+.num span{color:#ffd23f;font-size:.55em;margin-left:14px}
+.tit{font-size:88px;line-height:1.02;text-transform:uppercase}
+.tit em{font-style:normal;color:#3ff02a}
+.cred{font:400 30px/1.3 Bungee;color:#cfd6dc;letter-spacing:.04em}
+.cred b{font-weight:400;color:#3ff02a}
+.chat{display:flex;align-items:center;gap:24px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.16);border-radius:24px;padding:22px 28px}
+.chat svg{width:84px;height:84px;flex:none}
+.chat .a{font-size:52px;line-height:1;text-transform:uppercase}
+.chat .a em{font-style:normal;color:#ffd23f}
+.chat .b{font:400 22px/1.4 Bungee;color:#3ff02a;letter-spacing:.05em;margin-top:8px}
+/* versión horizontal: panel más angosto */
+.h .top img{height:150px}.h .top .lb{font-size:24px}
+.h .tab{font-size:27px}
+.h .num{font-size:118px}
+.h .tit{font-size:64px}
+.h .cred{font-size:24px}
+.c .tit{font-size:76px}.c .chat .a{font-size:46px}.c .num{font-size:170px}
+.h .chat{padding:18px 22px;gap:18px}.h .chat svg{width:64px;height:64px}.h .chat .a{font-size:40px}.h .chat .b{font-size:18px}
+/* capa animada: nieve y luces (se renderiza aparte, en loop de 4 s) */
+.niv{pointer-events:none}
+.niv i{position:absolute;top:-20px;border-radius:50%;background:#fff;animation:cae linear infinite}
+@keyframes cae{from{transform:translate(0,-30px) rotate(0)}50%{transform:translate(var(--dx),540px) rotate(calc(var(--rz)/2))}to{transform:translate(0,1110px) rotate(var(--rz))}}
+.luces{position:absolute;left:0;right:0;top:0;height:90px}
+.luces svg{width:100%;height:100%;display:block}
+.luces circle{animation:foco 1s ease-in-out infinite alternate}
+.luces circle:nth-of-type(2n){animation-delay:-1s}
+@keyframes foco{from{opacity:.3}to{opacity:1}}
+</style></head><body>
+<script>
+const P=JSON.parse(decodeURIComponent(location.hash.slice(1)||'{}'));
+const H=P.lay==='h'?{x:70,y:170,w:1110,h:730,r:24}:P.lay==='c'?{x:110,y:110,w:860,h:860,r:26}:{x:180,y:56,w:540,h:960,r:26};
+window.HUECO=H;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tit=esc(P.titulo||'').replace(/&lt;em&gt;/g,'<em>').replace(/&lt;\/em&gt;/g,'</em>');
+// recorte del hueco: rectángulo total menos el rectángulo redondeado del video
+const r=H.r,hueco=`M0 0H1920V1080H0Z M${H.x+r} ${H.y}H${H.x+H.w-r}A${r} ${r} 0 0 1 ${H.x+H.w} ${H.y+r}V${H.y+H.h-r}A${r} ${r} 0 0 1 ${H.x+H.w-r} ${H.y+H.h}H${H.x+r}A${r} ${r} 0 0 1 ${H.x} ${H.y+H.h-r}V${H.y+r}A${r} ${r} 0 0 1 ${H.x+r} ${H.y}Z`;
+const clip=`clip-path:path(evenodd,'${hueco}')`;
+const panel=P.lay==='h'?{l:1250,r:1860,t:120,b:1000}:P.lay==='c'?{l:1060,r:1850,t:100,b:1000}:{l:820,r:1830,t:80,b:1020};
+const chatSvg=`<svg viewBox="0 0 100 100"><path d="M14 10h72a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H46L24 92V74H14A10 10 0 0 1 4 64V20a10 10 0 0 1 10-10z" fill="#3ff02a"/><circle cx="30" cy="42" r="7" fill="#06140a"/><circle cx="50" cy="42" r="7" fill="#06140a"/><circle cx="70" cy="42" r="7" fill="#06140a"/></svg>`;
+if(P.capa==='nieve'){
+  let f='',s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+  const cc=['#ffd23f','#3ff02a','#ffffff','#ffb02e','#9dff8a'];
+  for(let k=0;k<70;k++){const d=[2,4][k%2],w=6+rnd()*8,h=w*(.4+rnd()*.5);f+=`<i style="left:${(rnd()*1920).toFixed(0)}px;width:${w.toFixed(1)}px;height:${h.toFixed(1)}px;border-radius:2px;background:${cc[k%5]};opacity:${(.5+rnd()*.45).toFixed(2)};--dx:${(rnd()*80-40).toFixed(0)}px;--rz:${(rnd()>.5?1:-1)*(360+Math.round(rnd()*360))}deg;animation-duration:${d}s;animation-delay:-${(rnd()*d).toFixed(2)}s"></i>`}
+  const col=['#ffd23f','#3ff02a','#ffffff','#ffb02e'];let c='';
+  for(let k=0;k<25;k++){const x=40+k*76,y=30+Math.sin(k*1.1)*10;c+=`<circle cx="${x}" cy="${y.toFixed(1)}" r="9" fill="${col[k%4]}" style="filter:drop-shadow(0 0 8px ${col[k%4]})"/>`}
+  document.body.innerHTML=`<div class="capa niv" style="${clip}">${f}<div class="luces"><svg viewBox="0 0 1920 90"><path d="M0 18 Q 96 52 192 22 T 384 22 T 576 22 T 768 22 T 960 22 T 1152 22 T 1344 22 T 1536 22 T 1728 22 T 1920 22" stroke="#1d3b22" stroke-width="3" fill="none"/>${c}</svg></div></div>`;
+}else{
+  document.body.innerHTML=`<div class="capa dis ${P.lay==='h'?'h':P.lay==='c'?'c':''}" style="${clip}">
+   <div class="marco" style="left:${H.x-8}px;top:${H.y-8}px;width:${H.w+16}px;height:${H.h+16}px"></div>
+   <div class="pista" style="left:${H.x}px;top:${H.y+H.h+16}px;width:${H.w}px"></div>
+   <div class="panel" style="left:${panel.l}px;top:${panel.t}px;width:${panel.r-panel.l}px;height:${panel.b-panel.t}px">
+    <div class="top"><img src="img/mosca-findeano.png" alt=""><div class="lb">Tercer Tiempo<b>Especial de Fin de Año</b></div></div>
+    <div class="tab">ANALIZANDO EL REEL</div>
+    <div class="num">Reel ${P.n}</div>
+    ${tit?`<div class="tit">${tit}</div>`:''}
+    ${P.credito?`<div class="cred">Video original: <b>${esc(P.credito)}</b></div>`:''}
+    <div class="chat">${chatSvg}<div><div class="a">${P.chat?esc(P.chat[0])+' <em>'+esc(P.chat[1])+'</em>':'¿Y vos? <em>¡Comentá en el chat!</em>'}</div><div class="b">Reaccionamos en vivo con todo el equipo</div></div></div>
+   </div></div>`;
+}
+</script></body></html>

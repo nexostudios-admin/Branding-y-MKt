@@ -75,6 +75,14 @@ const DATA = {
       { id: 'desp-summer', tab: '¡GRACIAS POR ACOMPAÑARNOS!', izq: 'sol', a: 'Los esperamos <em>el domingo que viene</em>',
         b: '<span>Domingos 21 a 23 h</span> · Temporada Summer 2027 · YouTube · Kick · Twitch', card: { k: 'Cierre de enero', n: 'Todos los domingos', s: 'Temporada Summer 2027 · 21 h' } },
     ] },
+    { titulo: 'Agregados 27/12 · Tragos El Negro y cierre de Monami', items: [
+      { id: 'f-negro', tab: 'DESPEDIMOS EL AÑO CON', izq: 'negro', sep: '#f7a21b', sangria: true, a: 'El Negro Mati prepara <em>los tragos de fin de año</em>',
+        b: '<span>Tragos El Negro</span> · {ig}@tragoselnegro @cisneros_maty', card: { k: 'Invitado · brindis', n: 'El Negro Mati: tragos de fin de año', s: 'Tragos El Negro · @tragoselnegro' } },
+      { id: 'sp-negro', tab: 'TRAGOS EL NEGRO', izq: 'negro', sep: '#f7a21b', sangria: true, a: '{ig}@tragoselnegro',
+        b: 'Pedidos {wa}<span>11 3554-0347</span> · Jueves a domingos desde las 21 h · Envíos a domicilio', card: { k: 'Emprendimiento', n: 'Tragos El Negro: redes y pedidos', s: '@tragoselnegro · 11 3554-0347' } },
+      { id: 'f-monami-cierre', tab: 'CIERRA EL AÑO EN VIVO', izq: 'nota', a: '<em>Monami</em> cierra el año en vivo',
+        b: 'Banda de cumbia · {ig}@monamicumbia · <span>¡Feliz 2027!</span>', card: { k: 'Cierre · 22:53', n: 'Monami cierra el año', s: 'Último tema en vivo' } },
+    ] },
   ],
   creditos: [
     ['Conducción', ['Fede Aguirre']],
