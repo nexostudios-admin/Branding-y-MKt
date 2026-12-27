@@ -136,7 +136,7 @@ function cambiar(k){if(girando)return;DB.act=k;S=DB.s[k];document.body.classList
  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===k));$('nom').textContent='';$('cartel').classList.remove('on');guardar();pintar()}
 // ---------- importar y separar comentarios ----------
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const ES_BOCA=/\bboca\b|xeneize|bostero|azul y oro|💙💛|💛💙/, ES_RIVER=/\briver\b|millo|millonari|gallina|banda roja|❤️🤍|🤍❤️|❤🤍|🤍❤/;
+const ES_BOCA=/\bboca\b|\bboqui|xeneize|xeneise|bostero|azul y oro|💙💛|💛💙/, ES_RIVER=/\briver\b|\bmilo\b|milonari|galina|banda roja|❤️🤍|🤍❤️|❤🤍|🤍❤/;
 const RUIDO=/^(responder|reply|ver traduccion|see translation|\d+ me gusta|\d+ likes?|me gusta|editado|autor|fijado|ver respuestas.*|ocultar respuestas|view replies.*|\d+\s*(sem|min|h|d|s|w|a)|hace .*)$/;
 const esUser=l=>/^@?[a-z0-9._]{2,30}$/i.test(l)&&!/^(boca|river|quiero|yo|dale|vamos|participo|aca|sii*|bocaa*|riverr*)$/i.test(l)&&!/^\d+$/.test(l);
 function csv(t,sep){const filas=[];let f=[''],q=false;for(let i=0;i<t.length;i++){const c=t[i];
@@ -158,7 +158,7 @@ function leer(t){const out=[];const l0=t.split(/\r?\n/)[0]||'';
  return out}
 function separar(){const C=leer($('txtI').value);const por={};let org=0;
  C.forEach(({u,t})=>{u=u.toLowerCase().replace(/\.+$/,'');if(ORG.includes(u)){org++;return}if(NO.has(u))return;
-  const n=norm(t.replace(/@[a-z0-9._]+/gi,' '));const o=por[u]||(por[u]={b:false,r:false,t:[]});o.t.push(t.trim());if(ES_BOCA.test(n))o.b=true;if(ES_RIVER.test(n))o.r=true});
+  const n=norm(t.replace(/@[a-z0-9._]+/gi,' ')).replace(/([a-z])\1+/g,'$1');const o=por[u]||(por[u]={b:false,r:false,t:[]});o.t.push(t.trim());if(ES_BOCA.test(n))o.b=true;if(ES_RIVER.test(n))o.r=true});
  let nb=0,nr=0,nv=0;Object.entries(por).forEach(([u,o])=>{
   if(o.b&&!o.r){if(!DB.s.boca.part.includes(u)){DB.s.boca.part.push(u);nb++}}
   else if(o.r&&!o.b){if(!DB.s.river.part.includes(u)){DB.s.river.part.push(u);nr++}}
