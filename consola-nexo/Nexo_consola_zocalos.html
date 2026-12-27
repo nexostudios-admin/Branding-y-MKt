@@ -532,6 +532,8 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
   <div class="botones" style="margin-top:6px"><button type="button" id="b-yt">Conectar contador al vivo</button><button type="button" id="b-yt-off">Pasar a manual</button></div>
   <div class="sala"><span class="punto" id="yt-punto"></span><span id="yt-estado">Contador manual</span></div>
 
+  <div id="g-guion"><h4>Guion de hoy (en orden)</h4>
+  <div class="botones" id="b-guion"></div></div>
   <h4>Equipo e invitados</h4>
   <div class="botones" id="b-personas"></div>
   <h4>Piezas del programa</h4>
@@ -866,6 +868,20 @@ var Sala = (function () {
       yt: "@nexostudiosar",
       tt: "",
       redesTag: "Seguinos en redes",
+      guion: [{"h": "21:00", "nom": "Presentación", "tag": "¡BIENVENIDOS!", "tit": "Tercer Tiempo · *Especial de Fin de Año*", "sub": "Domingo 27/12 · En vivo por YouTube, Kick y Twitch"},
+        {"h": "21:15", "nom": "Analizando el reel", "tag": "ANALIZANDO EL REEL", "tit": "Analizando el reel: *los mejores del año*", "sub": "Con *Nico «Cuervo» Lahargou* · participan todos"},
+        {"h": "21:30", "nom": "Invitados Birras León", "tag": "INVITADOS", "tit": "Nos visitan los dueños de *Birras León*", "sub": "IG @birrasleon · Venta de bebidas · Flores, CABA"},
+        {"h": "21:35", "nom": "Reel viral de Wally", "tag": "ANALIZANDO EL REEL", "tit": "Reaccionamos al reel viral de *Wally*", "sub": "Con los dueños de *Birras León*"},
+        {"h": "21:45", "nom": "Anticipo del sorteo", "tag": "¡SORTEO NAVIDEÑO!", "tit": "Camisetas de *Boca y River* + bebidas", "sub": "Seguí a IG @nexo.studios.ar @birrasleon @tercertiempo.nx · comentá y compartí la publicación"},
+        {"h": "21:50", "nom": "Receso", "tag": "YA VOLVEMOS", "tit": "Receso: *volvemos en 5 minutos*", "sub": "A la vuelta, *sorteamos las camisetas de Boca y River*"},
+        {"h": "22:00", "nom": "Sorteo en vivo", "tag": "¡SORTEO EN VIVO!", "tit": "Sorteamos las camisetas de *Boca y River*", "sub": "Y las bebidas · gentileza de *Birras León* IG @birrasleon"},
+        {"h": "22:10", "nom": "Monami en vivo", "tag": "EN VIVO EN EL ESTUDIO", "tit": "Música en vivo: *Monami*", "sub": "Banda de cumbia · IG @monamicumbia"},
+        {"h": "22:35", "nom": "Cierre del año", "tag": "CIERRE DEL AÑO", "tit": "Sueños cumplidos y *proyectos para 2027*", "sub": "El resumen del año de cada uno · Participan todos"},
+        {"h": "22:45", "nom": "Tragos El Negro · brindis", "tag": "DESPEDIMOS EL AÑO CON", "tit": "El Negro Mati prepara *los tragos de fin de año*", "sub": "*Tragos El Negro* · IG @tragoselnegro @cisneros_maty"},
+        {"h": "", "nom": "Tragos El Negro · pedidos", "tag": "TRAGOS EL NEGRO", "tit": "IG @tragoselnegro", "sub": "Pedidos WhatsApp *11 3554-0347* · Jueves a domingos desde las 21 h · Envíos a domicilio"},
+        {"h": "22:50", "nom": "Brindis ¡Feliz 2027!", "tag": "¡FELIZ AÑO NUEVO!", "tit": "Brindamos con ustedes: *¡Feliz 2027!*", "sub": "Gracias por acompañarnos este año · *Se viene la Temporada Summer 2027*"},
+        {"h": "22:53", "nom": "Monami cierra el año", "tag": "CIERRA EL AÑO EN VIVO", "tit": "*Monami* cierra el año en vivo", "sub": "Banda de cumbia · IG @monamicumbia · *¡Feliz 2027!*"},
+        {"h": "22:57", "nom": "Despedida · 3/1", "tag": "¡GRACIAS POR ACOMPAÑARNOS!", "tit": "Los esperamos *el domingo que viene*", "sub": "*Domingo 3/1 · 21 h* · Arranca la Temporada Summer 2027"}],
       rotTag: "Sponsors de Tercer Tiempo",
       rotSeg: 6,
       cont1: "Personas",
@@ -1016,12 +1032,12 @@ var Sala = (function () {
   function deTexto(t) { return JSON.parse(t, function (k, v) { return typeof v === "string" && v.indexOf("@fab:") === 0 ? (FAB_K[v.slice(5)] || "") : v; }); }
 
   var S = { textos: copia(FABRICA), mosca: true, vivo: true, rot: false, cont: false, vistas: 0, capa: null, fondo: "transparente", previa: "estudio" };
-  /* ?fijo=…: salida fija para vMix, un input por gráfica (mosca, p1…p9 personas, i1… piezas, c1… carteles, s1… sponsors, r redes, x libre).
+  /* ?fijo=…: salida fija para vMix, un input por gráfica (mosca, g1… guion de hoy, p1…p9 personas, i1… piezas, c1… carteles, s1… sponsors, r redes, x libre).
      No guarda, no escucha ni manda nada: cada input de vMix muestra siempre lo suyo y se entra/sale con los Overlays de vMix. */
   var FIJO = (new URLSearchParams(location.search).get("fijo") || "").toLowerCase();
   if (!FIJO) { try { var g = deTexto(localStorage.getItem(CLAVE) || "null"); if (g && g.textos && Array.isArray(g.textos.personas)) S = Object.assign(S, g); } catch (e) {} }
   else {
-    var mf = /^([picsrx])(\d*)$/.exec(FIJO);
+    var mf = /^([picsrxg])(\d*)$/.exec(FIJO);
     S.mosca = FIJO === "mosca"; S.vivo = S.mosca; S.rot = false; S.cont = false; S.fondo = "transparente";
     S.capa = mf ? { t: mf[1], i: mf[2] ? Math.max(0, Number(mf[2]) - 1) : 0 } : null;
   }
@@ -1029,6 +1045,7 @@ var Sala = (function () {
     if (!T.libre) T.libre = copia(FABRICA.libre);
     if (!T.prog) T.prog = copia(FABRICA.prog);
     if (!Array.isArray(T.piezas)) T.piezas = copia(FABRICA.piezas);
+    if (!Array.isArray(T.guion)) T.guion = copia(FABRICA.guion || []);
     if (T.tt == null) T.tt = "";
     if (!T.prog.tam) T.prog.tam = FABRICA.prog.tam || 250;
     T.ctas.forEach(function (x) { if (!x.red) x.red = "wa"; if (x.dato == null) x.dato = ""; });
@@ -1094,6 +1111,10 @@ var Sala = (function () {
       return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
         '<div class="tit cromo">' + resaltar(x.tit) + "</div>" +
         '<div class="wa">' + ico + (x.txt ? "<span>" + esc(x.txt) + "</span>" : "") + '<span class="num">' + esc(dato) + "</span>" + ONDA + "</div>";
+    }
+    if (c.t === "g" && (x = T.guion[c.i])) {
+      return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
+        '<div class="tit cromo">' + resaltar(x.tit || " ") + "</div>" + (x.sub ? '<div class="sub-libre">' + resaltar(x.sub) + "</div>" : "");
     }
     if (c.t === "x" && (x = T.libre)) {
       return (x.tag ? '<div class="fila"><span class="tag">' + esc(x.tag) + "</span></div>" : "") +
@@ -1398,6 +1419,10 @@ var Sala = (function () {
     $("b-sponsors").innerHTML = T.sponsors.map(function (x, i) {
       return '<button type="button" data-capa="s" data-i="' + i + '" class="' + es("s", i) + '">' + esc(x.nom || "Sponsor") + (i < TECLAS_SP.length ? " <kbd>" + TECLAS_SP[i].toUpperCase() + "</kbd>" : "") + "</button>";
     }).join("");
+    $("b-guion").innerHTML = T.guion.map(function (x, i) {
+      return '<button type="button" data-capa="g" data-i="' + i + '" class="' + es("g", i) + '">' + (x.h ? "<kbd>" + esc(x.h) + "</kbd> " : "") + esc(x.nom || sinAst(x.tit) || "Zócalo") + "</button>";
+    }).join("");
+    $("g-guion").hidden = !T.guion.length;
     $("b-piezas").innerHTML = T.piezas.map(function (x, i) {
       return '<button type="button" data-capa="i" data-i="' + i + '" class="' + es("i", i) + '">' + esc(x.nom || "Pieza") + (i < TECLAS_PZ.length ? " <kbd>" + TECLAS_PZ[i].toUpperCase() + "</kbd>" : "") + "</button>";
     }).join("") || '<span class="nota">Todavía no hay piezas cargadas.</span>';
@@ -1523,7 +1548,7 @@ var Sala = (function () {
 
   /* ---------- Acciones ---------- */
   function capa(t, i) {
-    var lista = { p: "personas", s: "sponsors", c: "ctas", i: "piezas" }[t];
+    var lista = { p: "personas", s: "sponsors", c: "ctas", i: "piezas", g: "guion" }[t];
     if (lista && i >= S.textos[lista].length) return;
     S.capa = S.capa && S.capa.t === t && S.capa.i === i ? null : { t: t, i: i };
     guardar(); render();
@@ -1700,6 +1725,7 @@ var Sala = (function () {
       '<div class="bt-cab"><img class="logo" data-logo alt=""><h1><small>Botonera · Consola de zócalos de Nexo</small><span id="bt-prog"></span></h1>' +
       '<div class="bt-estado"><div class="bt-chip" id="bt-vmix"><i></i><span>vMix</span></div><div class="bt-chip" id="bt-sala"><i></i><span>Internet</span></div>' +
       '<a class="bt-chip" href="#" id="bt-panel" style="color:inherit;text-decoration:none"><span>Editar textos ✎</span></a></div></div>' +
+      '<section class="bt-sec"><h2>Guion de hoy · en orden</h2><div class="bt-grilla" id="bt-g"></div></section>' +
       '<section class="bt-sec"><h2>Equipo e invitados</h2><div class="bt-grilla" id="bt-p"></div></section>' +
       '<section class="bt-sec"><h2>Piezas del programa</h2><div class="bt-grilla" id="bt-z"></div></section>' +
       '<section class="bt-sec"><h2>Zócalo libre</h2><div class="bt-libre">' +
@@ -1785,6 +1811,12 @@ var Sala = (function () {
       return '<button type="button" class="bt' + es("i", i) + '" data-capa="i" data-i="' + i + '">' + (i < TECLAS_PZ.length ? "<kbd>" + TECLAS_PZ[i].toUpperCase() + "</kbd>" : "") +
         (x.img ? '<div class="pz"><img src="' + x.img + '" alt=""></div>' : "") + "<b>" + esc(x.nom || "Pieza") + "</b></button>";
     }).join("");
+    var g = T.guion.map(function (x, i) {
+      return '<button type="button" class="bt' + es("g", i) + '" data-capa="g" data-i="' + i + '">' + (x.h ? "<kbd>" + esc(x.h) + "</kbd>" : "") +
+        "<b>" + esc(x.nom || sinAst(x.tit) || "Zócalo") + "</b><span>" + esc(x.tag || "") + "</span></button>";
+    }).join("");
+    if ($("bt-g").dataset.f !== g) { $("bt-g").innerHTML = g; $("bt-g").dataset.f = g; }
+    $("bt-g").parentNode.hidden = !T.guion.length;
     if ($("bt-z").dataset.f !== z) { $("bt-z").innerHTML = z; $("bt-z").dataset.f = z; }
     $("bt-z").parentNode.hidden = !T.piezas.length;
     $("bt-prog").textContent = (T.prog && T.prog.nom) || "Nexo Studios";
