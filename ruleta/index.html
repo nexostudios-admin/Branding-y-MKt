@@ -61,6 +61,20 @@ textarea{height:170px;resize:vertical}
 .carta .pz{font-size:clamp(16px,2.2vw,40px);font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#ffd9b0}
 .carta .acc{margin-top:1.2em;display:flex;gap:12px;justify-content:center}
 body.aire .carta .acc{display:none}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tabs button{border-radius:12px;padding:12px 8px;font-family:Anton;font-size:24px;letter-spacing:.5px;background:#1c232c;color:#9aa4ad;border:3px solid transparent}
+.tabs button small{display:block;font-family:'Barlow Condensed';font-size:15px;font-weight:600}
+.tabs .tb.on{background:#0b3d91;color:#ffd23f;border-color:#ffd23f}.tabs .tr.on{background:#fff;color:#e8303c;border-color:#e8303c}
+details{background:#07090c;border:2px solid #2a3440;border-radius:12px;padding:10px}details summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--oro)}
+details[open]{display:flex;flex-direction:column;gap:10px}
+.res{font-size:16px;line-height:1.4}.res b{font-family:Anton;font-size:20px}
+.rev{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto}
+.rev div{background:#1c232c;border-radius:8px;padding:6px 8px;font-size:15px}.rev div i{display:block;color:#9aa4ad;font-style:normal;font-size:14px;margin:2px 0 4px;word-break:break-word}
+.rev button{font-size:14px;padding:4px 9px;border-radius:7px;margin-right:4px;font-weight:700}
+.rev .bb{background:#0b3d91;color:#ffd23f}.rev .br{background:#fff;color:#e8303c}.rev .ba{background:#2a3440;color:#fff}.rev .bx{background:#33404d;color:#fff}
+body.boca .esc{background:radial-gradient(70% 70% at 50% 45%,#0d2a66 0%,#08142e 45%,#07090c 100%)}
+body.boca .tit .tab{background:#0b3d91;color:#ffd23f}body.boca .tit h2 em{color:#ffd23f}
+body.river .tit .tab{background:#fff;color:#e8303c}body.river .tit h2 em{color:#ff4652}
 .conf{position:absolute;inset:0;pointer-events:none;z-index:6}
 .modo{position:absolute;right:12px;top:10px;z-index:7;display:flex;gap:6px}
 body.aire .modo{opacity:0}body.aire .modo:hover{opacity:1}
@@ -69,7 +83,14 @@ body.aire .modo{opacity:0}body.aire .modo:hover{opacity:1}
 <div class="app">
  <aside class="panel">
   <h1>Ruleta del sorteo<small>Tercer Tiempo × Birras León · 27/12</small></h1>
-  <div><h2>1 · Participantes</h2>
+  <div class="tabs"><button class="tb" data-s="boca">Sorteo Boca<small id="nB">0 participantes</small></button><button class="tr" data-s="river">Sorteo River<small id="nR">0 participantes</small></button></div>
+  <details id="imp" open><summary>Importar comentarios y separar Boca / River</summary>
+   <p class="ayuda">Pegá acá el Excel/CSV de ExportComments (abrilo, seleccioná todo y copiá) o los comentarios copiados de Instagram. Se lee el texto de cada comentario: si dice Boca va al sorteo de Boca, si dice River al de River. Los que dicen las dos cosas o ninguna quedan abajo para que decidas vos.</p>
+   <textarea id="txtI" placeholder="usuario1   Quiero Boca!!&#10;usuario2   River 🤍❤️"></textarea>
+   <div class="fila"><button class="b p" id="separar">Separar y cargar</button></div>
+   <div class="res" id="res"></div><div class="rev" id="rev"></div>
+  </details>
+  <div><h2>1 · Participantes de este sorteo</h2>
    <p class="ayuda">Pegá las cuentas, una por renglón (con o sin @). También sirve pegar la lista copiada de los comentarios o un CSV: se toma la primera palabra de cada renglón y se sacan repetidos y palabras como «Responder».</p></div>
   <textarea id="txt" placeholder="@usuario1&#10;@usuario2&#10;usuario3"></textarea>
   <div class="fila"><button class="b p" id="cargar">Cargar en la ruleta</button><button class="b" id="mezclar">Mezclar</button><button class="b r" id="vaciar">Vaciar</button><span class="n" id="cant">0</span><span class="ayuda">en la ruleta</span></div>
@@ -87,7 +108,7 @@ body.aire .modo{opacity:0}body.aire .modo:hover{opacity:1}
  <main class="esc" id="esc">
   <div class="modo"><button class="b" id="aire">Modo aire</button><button class="b" id="full">Pantalla completa</button></div>
   <div class="marco">
-   <div class="tit"><span class="tab">¡SORTEO EN VIVO!</span><h2>Camisetas de <em>Boca y River</em> + bebidas</h2><p>Gentileza de Birras León</p></div>
+   <div class="tit"><span class="tab" id="tTab">¡SORTEO EN VIVO!</span><h2 id="tH">Camisetas de <em>Boca y River</em></h2><p>Gentileza de Birras León</p></div>
    <div class="cuenta"><b id="cant2">0</b> participantes</div>
    <div class="nombre" id="nom"></div>
    <div class="logos"><img class="bl" src="img/birras-leon-logo-rojo.png" alt="Birras León"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><img class="nx" src="img/nexo.png" alt="Nexo Studios"></div>
@@ -103,22 +124,64 @@ body.aire .modo{opacity:0}body.aire .modo:hover{opacity:1}
 const $=id=>document.getElementById(id);const K='tt-ruleta-2712';
 const ORG=['nexo.studios.ar','birrasleon','tercertiempo.nx'];// cuentas organizadoras: no participan
 const NO=new Set(['responder','reply','ver','me','gusta','traducción','traduccion','likes','like','editado','autor','fijado','sem','min','h','d','ocultar','respuestas','view','replies','see','translation','username','usuario','comentario','comment']);
-let S={part:[],fuera:[],gan:[],premios:['Camiseta de Boca','Camiseta de River','Bebidas'],rot:0};
-try{Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch(_){}
-const guardar=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}};
+const nuevo=p=>({part:[],fuera:[],gan:[],premios:[p],rot:0});
+let DB={act:'boca',rev:[],s:{boca:nuevo('Camiseta de Boca'),river:nuevo('Camiseta de River')}};
+try{const g=JSON.parse(localStorage.getItem(K+'-v2')||'null');if(g&&g.s)DB=g}catch(_){}
+let S=DB.s[DB.act];
+const guardar=()=>{try{localStorage.setItem(K+'-v2',JSON.stringify(DB))}catch(_){}};
+const PAL={boca:['#0b3d91','#ffd23f','#1452c4','#f5b800'],river:['#ffffff','#e8303c','#e9e9e9','#b81e2a']};
+const CLARO=['#ffd23f','#f5b800','#ffffff','#e9e9e9'];
+function cambiar(k){if(girando)return;DB.act=k;S=DB.s[k];document.body.classList.remove('boca','river');document.body.classList.add(k);COL=PAL[k];
+ $('tH').innerHTML=k==='boca'?'Camiseta de <em>Boca</em>':'Camiseta de <em>River</em>';$('tTab').textContent=k==='boca'?'¡SORTEO BOCA!':'¡SORTEO RIVER!';
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===k));$('nom').textContent='';$('cartel').classList.remove('on');guardar();pintar()}
+// ---------- importar y separar comentarios ----------
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const ES_BOCA=/\bboca\b|xeneize|bostero|azul y oro|💙💛|💛💙/, ES_RIVER=/\briver\b|millo|millonari|gallina|banda roja|❤️🤍|🤍❤️|❤🤍|🤍❤/;
+const RUIDO=/^(responder|reply|ver traduccion|see translation|\d+ me gusta|\d+ likes?|me gusta|editado|autor|fijado|ver respuestas.*|ocultar respuestas|view replies.*|\d+\s*(sem|min|h|d|s|w|a)|hace .*)$/;
+const esUser=l=>/^@?[a-z0-9._]{2,30}$/i.test(l)&&!/^(boca|river|quiero|yo|dale|vamos|participo|aca|sii*|bocaa*|riverr*)$/i.test(l)&&!/^\d+$/.test(l);
+function csv(t,sep){const filas=[];let f=[''],q=false;for(let i=0;i<t.length;i++){const c=t[i];
+  if(q){if(c==='"'){if(t[i+1]==='"'){f[f.length-1]+='"';i++}else q=false}else f[f.length-1]+=c}
+  else if(c==='"')q=true;else if(c===sep)f.push('');else if(c==='\n'){filas.push(f);f=['']}else if(c!=='\r')f[f.length-1]+=c}
+ filas.push(f);return filas.filter(r=>r.some(x=>x.trim()))}
+function leer(t){const out=[];const l0=t.split(/\r?\n/)[0]||'';
+ const sep=l0.includes('\t')?'\t':(l0.split(';').length>l0.split(',').length?';':',');
+ if(/user|usuario|name|nombre/i.test(l0)&&l0.split(sep).length>1){const F=csv(t,sep),H=F[0].map(h=>h.toLowerCase());
+  let iu=H.findIndex(h=>/user ?name|usuario/.test(h));if(iu<0)iu=H.findIndex(h=>/user|name|nombre/.test(h));
+  let it=H.findIndex(h=>/coment|comment|texto|text|mensaje/.test(h));
+  F.slice(1).forEach(r=>{const u=(r[iu]||'').trim().replace(/^@/,'');if(u)out.push({u,t:it>=0?(r[it]||''):r.filter((_,i)=>i!==iu).join(' ')})});return out}
+ const ls=t.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+ if(ls.filter(x=>x.includes('\t')).length>ls.length/2){ls.forEach(x=>{const p=x.split('\t');const u=p[0].trim().replace(/^@/,'');if(esUser(u))out.push({u,t:p.slice(1).join(' ')})});return out}
+ let cur=null;for(const x of ls){const n=norm(x);if(RUIDO.test(n))continue;
+  if(esUser(x)){cur={u:x.replace(/^@/,''),t:''};out.push(cur);continue}
+  if(!cur){const m=/^@?([a-z0-9._]{2,30})[\s,;:-]+(.*)$/i.exec(x);if(m){cur={u:m[1],t:m[2]};out.push(cur)}continue}
+  cur.t+=' '+x}
+ return out}
+function separar(){const C=leer($('txtI').value);const por={};let org=0;
+ C.forEach(({u,t})=>{u=u.toLowerCase().replace(/\.+$/,'');if(ORG.includes(u)){org++;return}if(NO.has(u))return;
+  const n=norm(t.replace(/@[a-z0-9._]+/gi,' '));const o=por[u]||(por[u]={b:false,r:false,t:[]});o.t.push(t.trim());if(ES_BOCA.test(n))o.b=true;if(ES_RIVER.test(n))o.r=true});
+ let nb=0,nr=0,nv=0;Object.entries(por).forEach(([u,o])=>{
+  if(o.b&&!o.r){if(!DB.s.boca.part.includes(u)){DB.s.boca.part.push(u);nb++}}
+  else if(o.r&&!o.b){if(!DB.s.river.part.includes(u)){DB.s.river.part.push(u);nr++}}
+  else if(!DB.s.boca.part.includes(u)&&!DB.s.river.part.includes(u)&&!DB.rev.some(x=>x.u===u)){DB.rev.push({u,t:o.t.join(' / ').slice(0,140)});nv++}});
+ $('res').innerHTML=`Leídos <b>${C.length}</b> comentarios de <b>${Object.keys(por).length}</b> cuentas${org?` (se excluyeron ${org} de las organizadoras)`:''}.<br>Nuevos en Boca: <b>${nb}</b> · en River: <b>${nr}</b> · para revisar: <b>${nv}</b>`;
+ $('txtI').value='';guardar();pintar()}
+function pintarRev(){const r=$('rev');r.innerHTML='';if(DB.rev.length){const h=document.createElement('p');h.className='ayuda';h.textContent=`Para revisar (${DB.rev.length}): dicen las dos cosas o ninguna`;r.append(h)}
+ DB.rev.forEach(x=>{const d=document.createElement('div');const b=document.createElement('b');b.textContent='@'+x.u;const i=document.createElement('i');i.textContent=x.t||'(sin texto)';d.append(b,i);
+  [['Boca','bb',['boca']],['River','br',['river']],['Ambos','ba',['boca','river']],['Descartar','bx',[]]].forEach(([l,c,ds])=>{const bt=document.createElement('button');bt.textContent=l;bt.className=c;
+   bt.onclick=()=>{ds.forEach(k=>{if(!DB.s[k].part.includes(x.u))DB.s[k].part.push(x.u)});DB.rev=DB.rev.filter(y=>y.u!==x.u);guardar();pintar()};d.append(bt)});r.append(d)})}
 const enRueda=()=>S.part.filter(u=>!S.fuera.includes(u)&&!S.gan.some(g=>g.u===u));
 function parse(t){const out=[];for(let l of t.split(/\r?\n/)){l=l.trim().replace(/^["'\s]+/,'');if(!l)continue;
   const m=/^@?([A-Za-z0-9._]{2,30})\b/.exec(l.split(/[,;\t ]/)[0]);if(!m)continue;const u=m[1].toLowerCase().replace(/\.+$/,'');
   if(NO.has(u)||/^\d+$/.test(u)||/^\d+(sem|min|h|d|s|w)$/.test(u)||ORG.includes(u))continue;if(!out.includes(u))out.push(u)}return out}
 // ---------- rueda ----------
-const cv=$('cv'),cx=cv.getContext('2d');const COL=['#e8303c','#ffd23f','#1f8f3a','#ffffff','#b81e2a','#f0a21a','#3ff02a','#1d2630'];
+const cv=$('cv'),cx=cv.getContext('2d');let COL=PAL[DB.act];
 function dibujar(){const L=enRueda(),n=Math.max(L.length,1),W=1200,R=580,s=2*Math.PI/n;cx.clearRect(0,0,W,W);cx.save();cx.translate(600,600);
  cx.beginPath();cx.arc(0,0,R+14,0,7);cx.fillStyle='#07090c';cx.fill();
  for(let i=0;i<n;i++){const a=S.rot+i*s-Math.PI/2;cx.beginPath();cx.moveTo(0,0);cx.arc(0,0,R,a,a+s);cx.closePath();
-  const c=L.length?COL[i%COL.length]:'#1d2630';cx.fillStyle=(n%COL.length===1&&i===n-1)?COL[3]:c;cx.fill();
+  const c=L.length?COL[i%COL.length]:'#1d2630';const cc2=(n%COL.length===1&&i===n-1&&n>1)?COL[2]:c;cx.fillStyle=cc2;cx.fill();
   if(n<=120){cx.strokeStyle='rgba(0,0,0,.35)';cx.lineWidth=n>60?1:2;cx.stroke()}
   if(L.length&&n<=90){cx.save();cx.rotate(a+s/2);cx.textAlign='right';cx.textBaseline='middle';const fs=Math.max(12,Math.min(44,s*R*.62));
-   cx.font=`${fs}px Anton`;const fc=cx.fillStyle;cx.fillStyle=['#ffd23f','#ffffff','#3ff02a','#f0a21a'].includes(c)?'#07090c':'#fff';
+   cx.font=`${fs}px Anton`;const fc=cx.fillStyle;cx.fillStyle=CLARO.includes(cc2)?'#07090c':'#fff';
    let t='@'+L[i];while(cx.measureText(t).width>R*.66&&t.length>4)t=t.slice(0,-2)+'…';cx.fillText(t,R-24,0);cx.restore()}}
  for(let i=0;i<48;i++){const a=i/48*2*Math.PI;cx.beginPath();cx.arc(Math.cos(a)*(R+7),Math.sin(a)*(R+7),5,0,7);cx.fillStyle=i%2?'#ffd23f':'#fff';cx.fill()}
  cx.restore();$('cant').textContent=L.length;$('cant2').textContent=L.length}
@@ -144,7 +207,7 @@ $('ok').onclick=()=>{if(!actual)return;S.gan.push({u:actual,p:S.premios[S.gan.le
 $('no').onclick=()=>{if(!actual)return;S.fuera.push(actual);actual=null;$('cartel').classList.remove('on');guardar();pintar();setTimeout(girar,400)};
 // ---------- confeti ----------
 const cf=$('conf'),cc=cf.getContext('2d');let piezas=[];
-function confeti(){cf.width=cf.offsetWidth;cf.height=cf.offsetHeight;piezas=Array.from({length:220},()=>({x:cf.width/2+(Math.random()-.5)*200,y:cf.height*.45,vx:(Math.random()-.5)*22,vy:-Math.random()*20-6,r:Math.random()*6,c:COL[Math.floor(Math.random()*7)],w:8+Math.random()*8}));
+function confeti(){cf.width=cf.offsetWidth;cf.height=cf.offsetHeight;piezas=Array.from({length:220},()=>({x:cf.width/2+(Math.random()-.5)*200,y:cf.height*.45,vx:(Math.random()-.5)*22,vy:-Math.random()*20-6,r:Math.random()*6,c:COL[Math.floor(Math.random()*COL.length)],w:8+Math.random()*8}));
  const t0=performance.now();(function f(t){cc.clearRect(0,0,cf.width,cf.height);piezas.forEach(p=>{p.vy+=.5;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.r+=.2;cc.save();cc.translate(p.x,p.y);cc.rotate(p.r);cc.fillStyle=p.c;cc.fillRect(-p.w/2,-p.w/4,p.w,p.w/2);cc.restore()});
   if(t-t0<4500)requestAnimationFrame(f);else cc.clearRect(0,0,cf.width,cf.height)})(t0)}
 // ---------- panel ----------
@@ -152,17 +215,20 @@ function pintar(){const ch=$('chips');ch.innerHTML='';S.part.forEach(u=>{const s
   sp.append('@'+u);const b=document.createElement('button');b.textContent='×';b.title='Sacar de la ruleta';b.onclick=()=>{S.part=S.part.filter(x=>x!==u);guardar();pintar()};sp.append(b);ch.append(sp)});
  const pr=$('premios');pr.innerHTML='';S.premios.forEach((p,i)=>{const b=document.createElement('b');b.textContent=i+1;const inp=document.createElement('input');inp.value=p;inp.oninput=()=>{S.premios[i]=inp.value;guardar()};pr.append(b,inp)});
  const gd=$('gan');gd.innerHTML='';S.gan.forEach((g,i)=>{const d=document.createElement('div');const b=document.createElement('b');b.textContent=`${i+1}. @${g.u}`;d.append(b,' · '+g.p);gd.append(d)});
- if(!S.gan.length)gd.textContent='Todavía no hay ganadores.';dibujar()}
+ if(!S.gan.length)gd.textContent='Todavía no hay ganadores.';
+ const cnt=k=>DB.s[k].part.filter(u=>!DB.s[k].fuera.includes(u)&&!DB.s[k].gan.some(g=>g.u===u)).length;
+ $('nB').textContent=cnt('boca')+' en la ruleta';$('nR').textContent=cnt('river')+' en la ruleta';pintarRev();dibujar()}
 $('cargar').onclick=()=>{const nuevos=parse($('txt').value);let add=0;nuevos.forEach(u=>{if(!S.part.includes(u)){S.part.push(u);add++}});$('txt').value='';guardar();pintar();alert(`Se cargaron ${add} cuentas nuevas. Total: ${S.part.length}.`)};
 $('mezclar').onclick=()=>{for(let i=S.part.length-1;i>0;i--){const j=azar(i+1);[S.part[i],S.part[j]]=[S.part[j],S.part[i]]}guardar();pintar()};
 $('vaciar').onclick=()=>{if(confirm('¿Vaciar la lista de participantes?')){S.part=[];S.fuera=[];guardar();pintar()}};
 $('reiniciar').onclick=()=>{if(confirm('¿Borrar ganadores y descartados? La lista de participantes queda.')){S.gan=[];S.fuera=[];guardar();pintar()}};
 $('masP').onclick=()=>{S.premios.push('Premio '+(S.premios.length+1));guardar();pintar()};$('menosP').onclick=()=>{if(S.premios.length>1){S.premios.pop();guardar();pintar()}};
-$('copiar').onclick=()=>{const t='Ganadores del sorteo de Tercer Tiempo × Birras León:\n'+S.gan.map((g,i)=>`${i+1}. @${g.u} · ${g.p}`).join('\n');navigator.clipboard.writeText(t).then(()=>alert('Copiado'),()=>prompt('Copiá:',t))};
+$('copiar').onclick=()=>{const t='Ganadores del sorteo de Tercer Tiempo × Birras León:\n'+[...DB.s.boca.gan,...DB.s.river.gan].map((g,i)=>`${i+1}. @${g.u} · ${g.p}`).join('\n');navigator.clipboard.writeText(t).then(()=>alert('Copiado'),()=>prompt('Copiá:',t))};
 $('girar').onclick=girar;$('centro').onclick=girar;
 document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target.tagName!=='TEXTAREA'&&e.target.tagName!=='INPUT'){e.preventDefault();girar()}
  if(e.key==='Escape')document.body.classList.remove('aire')});
 $('aire').onclick=()=>document.body.classList.toggle('aire');$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
-document.fonts.ready.then(pintar);pintar();
+$('separar').onclick=separar;document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>cambiar(b.dataset.s));
+cambiar(DB.act);document.fonts.ready.then(pintar);
 </script>
 </body></html>
