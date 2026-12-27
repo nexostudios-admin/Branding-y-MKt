@@ -1,0 +1,84 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tragos El Negro × Tercer Tiempo · Despedimos el año</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@font-face{font-family:Bungee;src:url(img/Bungee.ttf)}
+:root{--nar:#f7871f;--nar2:#ff9f2e;--osc:#c95f0c;--ama:#ffc21a;--neg:#141210;--H:1350px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:var(--H);overflow:hidden;background:#000}
+#st{position:relative;width:1080px;height:var(--H);overflow:hidden;font-family:'Barlow Condensed',Inter,sans-serif;color:#fff;
+ background:radial-gradient(85% 60% at 50% 30%,var(--nar2) 0%,var(--nar) 45%,var(--osc) 100%)}
+/* rayos de sol del desierto */
+.rayos{position:absolute;left:50%;top:276px;width:2600px;height:2600px;margin:-1300px 0 0 -1300px;
+ background:repeating-conic-gradient(rgba(255,220,120,.16) 0 7deg,transparent 7deg 15deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 62%)}
+/* papel picado */
+.pp{position:absolute;width:16px;height:30px;border-radius:3px;opacity:.9}
+/* logo */
+.logo{position:absolute;left:50%;top:56px;width:440px;height:440px;margin-left:-220px;border-radius:50%;background:#fff;padding:14px;
+ box-shadow:0 0 0 10px var(--neg),0 26px 50px rgba(0,0,0,.45);transform:rotate(-4deg)}
+.logo img{width:100%;height:100%;display:block;border-radius:50%}
+.hoy{position:absolute;right:110px;top:70px;transform:rotate(10deg);background:var(--ama);color:var(--neg);font-family:Bungee;font-size:62px;line-height:1;
+ padding:18px 26px 14px;border:6px solid var(--neg);border-radius:18px;box-shadow:8px 8px 0 var(--neg)}
+/* textos */
+.tx{position:absolute;left:60px;right:60px;top:530px;text-align:center}
+.t1{font-family:Anton;font-size:80px;line-height:1.02;text-transform:uppercase;color:#fff;
+ -webkit-text-stroke:3px var(--neg);paint-order:stroke fill;text-shadow:0 6px 0 var(--neg)}
+.t1 b{color:var(--ama);font-weight:400}
+.t2{margin-top:18px;font-family:Anton;font-size:58px;line-height:1.25;text-transform:uppercase;color:var(--neg)}
+.t2 em{font-style:normal;display:inline-block;line-height:1.08;background:var(--neg);color:var(--ama);padding:2px 14px 0;border-radius:8px;margin-bottom:10px}
+.vivo{display:inline-flex;align-items:center;gap:18px;margin-top:26px;background:#fff;color:var(--neg);border:5px solid var(--neg);border-radius:60px;
+ padding:12px 30px 10px 14px;font-family:Anton;font-size:46px;letter-spacing:.5px;box-shadow:0 8px 0 var(--neg)}
+.vivo .h{background:#e4252f;color:#fff;border-radius:40px;padding:2px 20px 0;display:flex;align-items:center;gap:10px}
+.vivo .h i{width:16px;height:16px;border-radius:50%;background:#fff;display:block}
+.vivo svg{height:44px;width:auto;display:block}
+/* banda negra */
+.banda{position:absolute;left:0;right:0;bottom:0;background:var(--neg);padding:30px 50px 34px;border-top:8px solid var(--ama)}
+.banda:before{content:"";position:absolute;left:0;right:0;top:-60px;height:60px;background:var(--neg);clip-path:ellipse(70% 100% at 50% 100%)}
+.datos{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 34px;font-size:40px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.datos span{display:flex;align-items:center;gap:12px}.datos b{color:var(--ama);font-weight:700}
+.datos svg{height:38px;width:38px}
+.sub{text-align:center;margin-top:10px;font-size:30px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#ffd98a}
+.marcas{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:24px}
+.marcas small{font-size:26px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#bbb}
+.marcas .chip{background:#fff;border-radius:18px;height:96px;display:flex;align-items:center;padding:0 24px}
+.marcas .chip img{display:block}
+.marcas .tt img{height:80px}.marcas .nx img{height:46px}
+/* historia */
+body.hist{--H:1920px}
+body.hist .logo{top:170px;width:600px;height:600px;margin-left:-300px}
+body.hist .hoy{top:190px;right:70px;font-size:72px}
+body.hist .tx{top:850px}
+body.hist .t1{font-size:96px}
+body.hist .t2{font-size:68px;margin-top:26px}
+body.hist .vivo{margin-top:46px;font-size:50px}
+body.hist .banda{padding:40px 50px 130px}
+body.hist .rayos{top:470px}
+</style></head><body>
+<div id="st">
+ <div class="rayos"></div>
+ <div id="pp"></div>
+ <div class="logo"><img src="img/tragos-negro-logo.png" alt="Tragos El Negro"></div>
+ <div class="hoy">¡HOY!</div>
+ <div class="tx">
+  <div class="t1">Despedimos el año en<br><b>Tercer Tiempo</b></div>
+  <div class="t2">con los <em>tragos clásicos</em><br>de fin de año</div>
+  <div class="vivo"><span class="h"><i></i>21 H</span>EN VIVO POR
+   <svg viewBox="0 0 28 20"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>YOUTUBE Y
+   <svg viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#53fc18"/><path d="M6 5h4v5h2V8h2V6h4v5h-2v2h2v5h-4v-2h-2v-2h-2v4H6z" fill="#000"/></svg>KICK</div>
+ </div>
+ <div class="banda">
+  <div class="datos">
+   <span><svg viewBox="0 0 100 100"><path d="M50 6a43 43 0 0 0-37 65L7 93l23-6A43 43 0 1 0 50 6z" fill="#25d366"/><path d="M36 27c-2 0-5 1-6 4-2 5-1 10 3 16 5 8 12 14 20 17 5 2 9 1 12-2 2-2 2-5 1-6l-8-4c-2-1-3 0-4 1l-2 3c-4-1-10-7-12-11l2-2c1-1 2-3 1-4l-4-9c0-1-2-3-3-3z" fill="#fff"/></svg>Pedidos <b>11 3554-0347</b></span>
+   <span><svg viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".5" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#ig)"/><rect x="6" y="6" width="12" height="12" rx="6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="#fff"/></svg><b>@tragoselnegro</b></span>
+  </div>
+  <div class="sub">Jueves a domingos desde las 21 h · Envíos a domicilio</div>
+  <div class="marcas"><small>Lo ves en</small><span class="chip tt"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"></span><span class="chip nx"><img src="img/nexo.png" alt="Nexo Studios"></span></div>
+ </div>
+</div>
+<script>
+if(new URLSearchParams(location.search).get('f')==='hist')document.body.classList.add('hist');
+const C=['#ffc21a','#141210','#fff','#e4252f','#3ff02a'];let s=7;const R=()=>(s=(s*9301+49297)%233280)/233280;
+const H=document.body.classList.contains('hist')?1920:1350;let h='';
+for(let i=0;i<46;i++){const x=R()*1080,y=R()*(H*0.62);if(x>200&&x<880)continue;h+=`<i class="pp" style="left:${x}px;top:${y}px;background:${C[i%5]};transform:rotate(${R()*360}deg) scale(${.6+R()*.7})"></i>`}
+document.getElementById('pp').innerHTML=h;
+</script>
+</body></html>
