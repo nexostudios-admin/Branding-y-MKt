@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Marco sorteo desde el celular · Tercer Tiempo × Birras León</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@font-face{font-family:Bungee;src:url(img/Bungee.ttf)}
+:root{--v:#3ff02a;--ama:#ffd23f;--rojo:#e8303c;--acc:#3ff02a;--acc2:#0b3a10;--wx:1180px;--wy:40px;--ww:460px;--wh:1000px}
+body.boca{--acc:#ffd23f;--acc2:#0b3d91}body.river{--acc:#ff3b47;--acc2:#7c0f17}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#m{position:relative;width:1920px;height:1080px;font-family:'Barlow Condensed',sans-serif;color:#fff}
+#m>*{position:absolute}
+/* fondo con hueco para la pantalla del celular */
+.fondo{inset:0;background:radial-gradient(70% 90% at 30% 50%,#14421a 0%,#071a0a 50%,#020503 100%);
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Cpath fill-rule='evenodd' d='M0 0H1920V1080H0Z M1222 40H1598A42 42 0 0 1 1640 82V998A42 42 0 0 1 1598 1040H1222A42 42 0 0 1 1180 998V82A42 42 0 0 1 1222 40Z'/%3E%3C/svg%3E");}
+body.boca .fondo{background:radial-gradient(70% 90% at 30% 50%,#0d2a66 0%,#08142e 50%,#020409 100%)}
+body.river .fondo{background:radial-gradient(70% 90% at 30% 50%,#4a0d12 0%,#1c0608 50%,#060203 100%)}
+.rayos{left:-300px;top:-400px;width:1500px;height:1500px;border-radius:50%;opacity:.16;
+ background:repeating-conic-gradient(from 0deg,var(--acc) 0 4deg,transparent 4deg 16deg);-webkit-mask:radial-gradient(circle,#000 10%,transparent 62%)}
+.grano{inset:0;background:url(img/grano.png);opacity:.14;mix-blend-mode:overlay;
+ -webkit-mask:inherit}
+/* marco del celular */
+.cel{left:calc(var(--wx) - 16px);top:calc(var(--wy) - 16px);width:calc(var(--ww) + 32px);height:calc(var(--wh) + 32px);border-radius:56px;border:16px solid #0a0a0a;
+ box-shadow:0 0 0 4px var(--acc),0 0 40px var(--acc),0 30px 60px rgba(0,0,0,.7)}
+.flecha{left:1010px;top:470px;font-family:Bungee;font-size:120px;color:var(--acc);text-shadow:0 0 30px var(--acc);animation:none}
+/* textos */
+.logo{left:90px;top:60px;height:150px;filter:drop-shadow(0 0 16px rgba(63,240,42,.5))}
+.tab{left:90px;top:270px;transform:rotate(-2.5deg);background:var(--rojo);color:#fff;font-family:Bungee;font-size:44px;padding:10px 28px 6px;border-radius:14px;box-shadow:0 10px 0 #7c0f17}
+.tit{left:90px;top:370px;font-family:Anton;text-transform:uppercase;line-height:.92}
+.tit .a{display:block;font-size:110px}
+.tit .b{display:block;font-size:210px;color:var(--acc);text-shadow:0 8px 0 var(--acc2),0 0 50px var(--acc)}
+.reglas{left:90px;top:720px;display:flex;flex-direction:column;gap:14px}
+.reglas div{display:flex;align-items:center;gap:18px;font-family:Anton;font-size:40px;letter-spacing:.5px;text-transform:uppercase}
+.reglas b{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--acc);color:#111;font-family:Bungee;font-size:28px;flex:none}
+.reglas em{font-style:normal;color:var(--ama)}
+.marcas{left:90px;top:930px;display:flex;align-items:center;gap:34px}
+.marcas .bl{height:110px;background:#fff;border-radius:14px;padding:8px 12px}
+.marcas .tt{height:96px}.marcas .nx{height:46px}
+.gent{left:90px;top:890px;font-size:28px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#cfd8cf}
+</style></head><body>
+<div id="m">
+ <div class="fondo"></div>
+ <div class="cel"></div>
+ <img class="logo" src="img/tt-logo-limpio.png" alt="Tercer Tiempo">
+ <div class="tab">¡SORTEO EN VIVO!</div>
+ <div class="tit" id="tit"><span class="a">Camisetas de</span><span class="b">Boca y River</span></div>
+ <div class="reglas">
+  <div><b>1</b>Sorteamos 1 ganador y 2 suplentes</div>
+  <div><b>2</b>Tenés que estar en el vivo y escribir <em>«ACÁ ESTOY»</em></div>
+ </div>
+ <div class="gent">Gentileza de</div>
+ <div class="marcas"><img class="bl" src="img/birras-leon-logo-rojo.png" alt="Birras León"><img class="nx" src="img/nexo.png" alt="Nexo Studios"></div>
+</div>
+<script>
+const c=new URLSearchParams(location.search).get('c')||'gen';document.body.classList.add(c);
+if(c==='boca')document.getElementById('tit').innerHTML='<span class="a">Camiseta de</span><span class="b">Boca</span>';
+if(c==='river')document.getElementById('tit').innerHTML='<span class="a">Camiseta de</span><span class="b">River</span>';
+</script>
+</body></html>
