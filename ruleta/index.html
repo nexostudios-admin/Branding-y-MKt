@@ -85,7 +85,7 @@ body.aire .modo{opacity:0}body.aire .modo:hover{opacity:1}
   <h1>Ruleta del sorteo<small>Tercer Tiempo × Birras León · 27/12</small></h1>
   <div class="tabs"><button class="tb" data-s="boca">Sorteo Boca<small id="nB">0 participantes</small></button><button class="tr" data-s="river">Sorteo River<small id="nR">0 participantes</small></button></div>
   <details id="imp" open><summary>Importar comentarios y separar Boca / River</summary>
-   <p class="ayuda">Pegá acá el Excel/CSV de ExportComments (abrilo, seleccioná todo y copiá) o los comentarios copiados de Instagram. Se lee el texto de cada comentario: si dice Boca va al sorteo de Boca, si dice River al de River. Los que dicen las dos cosas o ninguna quedan abajo para que decidas vos.</p>
+   <p class="ayuda">Pegá acá el Excel/CSV de ExportComments (abrilo, seleccioná todo y copiá) o los comentarios copiados de Instagram. Se lee el texto de cada comentario: si dice Boca (o Boquita, Bostero, Xeneize) va al sorteo de Boca; si dice River (o Millo, Gallina) al de River. Etiquetas y emojis solos no cuentan. Los que dicen las dos cosas o ninguna quedan abajo para que decidas vos.</p>
    <textarea id="txtI" placeholder="usuario1   Quiero Boca!!&#10;usuario2   River 🤍❤️"></textarea>
    <div class="fila"><button class="b p" id="separar">Separar y cargar</button></div>
    <div class="res" id="res"></div><div class="rev" id="rev"></div>
@@ -136,7 +136,7 @@ function cambiar(k){if(girando)return;DB.act=k;S=DB.s[k];document.body.classList
  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===k));$('nom').textContent='';$('cartel').classList.remove('on');guardar();pintar()}
 // ---------- importar y separar comentarios ----------
 const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const ES_BOCA=/\bboca\b|\bboqui|xeneize|xeneise|bostero|azul y oro|💙💛|💛💙/, ES_RIVER=/\briver\b|\bmilo\b|milonari|galina|banda roja|❤️🤍|🤍❤️|❤🤍|🤍❤/;
+const ES_BOCA=/\bboca\b|\bboqui|xeneize|xeneise|bostero|azul y oro/, ES_RIVER=/\briver\b|\bmilo\b|milonari|galina|banda roja/;
 const RUIDO=/^(responder|reply|ver traduccion|see translation|\d+ me gusta|\d+ likes?|me gusta|editado|autor|fijado|ver respuestas.*|ocultar respuestas|view replies.*|\d+\s*(sem|min|h|d|s|w|a)|hace .*)$/;
 const esUser=l=>/^@?[a-z0-9._]{2,30}$/i.test(l)&&!/^(boca|river|quiero|yo|dale|vamos|participo|aca|sii*|bocaa*|riverr*)$/i.test(l)&&!/^\d+$/.test(l);
 function csv(t,sep){const filas=[];let f=[''],q=false;for(let i=0;i<t.length;i++){const c=t[i];
