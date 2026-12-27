@@ -6,7 +6,7 @@
 <script>window.SOLO_AIRE = true;</script>
 <title>Nexo Studios · Consola de zócalos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Kanit:ital,wght@1,600;1,800;1,900&family=Permanent+Marker&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Kanit:ital,wght@1,600;1,800;1,900&family=Permanent+Marker&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&family=Anton&family=Bebas+Neue&family=Saira:ital,wght@0,700;0,800;1,800&family=Saira+Condensed:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet">
 <style>
 /* Consola de zócalos de Nexo Studios, para los programas que llegan sin estructura de producción.
    Gráfica 16:9 (1920×1080) para vMix: mosca (logo del programa + Nexo), zócalos de equipo e invitados, zócalos de sponsors,
@@ -41,6 +41,35 @@
   --texto: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fondo: transparent;
 }
+
+/* ============================================================
+   TEMAS DE LOS PROGRAMAS DEL ESTUDIO (colores de cada marca sobre la gráfica de Nexo)
+   ============================================================ */
+.tema-hdm { --rojo: #e3161f; --azul: #e3161f; --azul-claro: #ff6a00; --azul-osc: #6d070c; --amarillo: #ffc21a; --naranja: #ff6a00;
+  --cuadros: repeating-conic-gradient(#f4f6f7 0 25%, #0c0c0c 0 50%) 0 0 / 22px 22px;
+  --linea-marca: linear-gradient(90deg, #6d070c, #e3161f 40%, #ff6a00 70%, #ffc21a); }
+.tema-hdm .tag, .tema-hdm .cont .ojo { background: linear-gradient(180deg, #ff4a4f, #e3161f 55%, #8f0a10); }
+.tema-hdm .cromo em { background: linear-gradient(180deg, #fff07a, #ffc21a 50%, #c98a00); -webkit-background-clip: text; background-clip: text; }
+
+.tema-tt { --rojo: #3ff02a; --azul: #1fae2c; --azul-claro: #7dff4f; --azul-osc: #0b4a12; --amarillo: #b8ff3c; --naranja: #3ff02a;
+  --cuadros: repeating-linear-gradient(118deg, #3ff02a 0 9px, transparent 9px 15px, #ffffff 15px 19px, transparent 19px 26px), linear-gradient(90deg, #04210a, #0a3512);
+  --linea-marca: linear-gradient(90deg, #0b4a12, #1fae2c 35%, #3ff02a 65%, #d8ff7a); --display: "Anton", "Russo One", Impact, sans-serif; }
+.tema-tt .tag, .tema-tt .cont .ojo { background: linear-gradient(180deg, #6dff57, #1fae2c 55%, #0b5a14); }
+.tema-tt .cromo em { background: linear-gradient(180deg, #eaffb0, #7dff4f 50%, #1fae2c); -webkit-background-clip: text; background-clip: text; }
+.tema-tt .tag { color: #04210a; }
+
+.tema-crearte { --rojo: #ff3d7f; --azul: #7b3fe4; --azul-claro: #29c6ff; --azul-osc: #2a0f63; --amarillo: #ffd23f; --naranja: #ff8a00;
+  --cuadros: repeating-linear-gradient(118deg, #ff3d7f 0 9px, transparent 9px 15px, #29c6ff 15px 19px, transparent 19px 26px), linear-gradient(90deg, #160733, #2a0f63);
+  --linea-marca: linear-gradient(90deg, #29c6ff, #7b3fe4 30%, #ff3d7f 60%, #ff8a00 80%, #ffd23f); --display: "Saira", "Russo One", sans-serif; --cond: "Saira Condensed", "Barlow Condensed", sans-serif; }
+.tema-crearte .tag, .tema-crearte .cont .ojo { background: linear-gradient(180deg, #a679ff, #7b3fe4 55%, #3d1696); }
+.tema-crearte .cromo em { background: linear-gradient(180deg, #ffe07a, #ff3d7f 50%, #c2185b); -webkit-background-clip: text; background-clip: text; }
+
+.tema-cauvee { --rojo: #10cdec; --azul: #10cdec; --azul-claro: #7be9fb; --azul-osc: #00586a; --amarillo: #10cdec; --naranja: #10cdec;
+  --cuadros: linear-gradient(90deg, #071019, #0b1722);
+  --linea-marca: linear-gradient(90deg, #009fbd, #10cdec 50%, #ffffff); --display: "Bebas Neue", "Russo One", sans-serif; --cond: "Bebas Neue", "Barlow Condensed", sans-serif; }
+.tema-cauvee .tag, .tema-cauvee .cont .ojo { background: linear-gradient(180deg, #7be9fb, #10cdec 55%, #008aa6); }
+.tema-cauvee .cromo em { background: linear-gradient(180deg, #ffffff, #10cdec 50%, #008aa6); -webkit-background-clip: text; background-clip: text; }
+.tema-cauvee .tag { color: #071019; }
 [hidden] { display: none !important; }
 html, body { height: 100%; margin: 0; }
 body { background: var(--fondo); color: var(--blanco); font-family: var(--texto); overflow: hidden; }
@@ -205,11 +234,11 @@ body.modo-control #escenario { box-shadow: 0 0 0 2px var(--linea); }
 .zoc .onda-click { position: absolute; left: 10px; top: 6px; z-index: 4; pointer-events: none; width: 50px; height: 50px; margin: -25px; border-radius: 50%; border: 3px solid rgba(255,255,255,.9); opacity: 0; }
 
 /* ---------- Pieza del programa (imagen que trae el programa, ya diseñada) ---------- */
-.pieza { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); width: 1300px; height: 330px; display: grid; place-items: end center; pointer-events: none; }
+.pieza { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); width: 1820px; height: 330px; display: grid; place-items: end center; pointer-events: none; }
 .pieza.arriba { bottom: auto; top: 40px; place-items: start center; }
 .pieza.fuera { visibility: hidden; }
 .pieza .marco-pz { position: relative; display: inline-block; }
-.pieza img { display: block; max-width: 1300px; max-height: 330px; object-fit: contain; filter: drop-shadow(0 10px 26px rgba(0,0,0,.6)); }
+.pieza img { display: block; max-width: 1820px; max-height: 330px; object-fit: contain; filter: drop-shadow(0 10px 26px rgba(0,0,0,.6)); }
 .pieza .brillo-logo { inset: 0; }
 
 /* TikTok en el zócalo de redes: con cuatro redes, todo un poco más compacto */
@@ -779,6 +808,167 @@ var Sala = (function () {
         { tag: "Seguilo", tit: "Seguí a *Dani Torres*", txt: "En Instagram", red: "ig", dato: "@danieltorres_historias" }
       ],
       libre: { tag: "Esta noche", tit: "Cumbia *en vivo*", sub: "Sábado 19 de diciembre · *La Previa Tropical*" }
+    } },
+    hdm: { nom: "Hablemos de Mecánica", tema: "hdm", fabrica: {
+      prog: { nom: "Hablemos de Mecánica", logo: "img/hdm/logo.png", nexo: true, tam: 270 },
+      wa: "+54 9 11 7343-4292",
+      vivo: "· Lunes 20 h",
+      ig: "@hablemosdemecanica06",
+      yt: "@HablemosDeMecanica06",
+      tt: "",
+      redesTag: "Sumate a la comunidad",
+      rotTag: "Acompañan",
+      rotSeg: 6,
+      cont1: "Personas",
+      cont2: "Viendo ahora",
+      personas: [
+        { nom: "Alejandro Moyano", rol: "Conductor", extra: "" },
+        { nom: "Cristian Adrián Sendra", rol: "Conductor", extra: "" },
+        { nom: "Duca Mariano", rol: "Conductor", extra: "" },
+        { nom: "Jorge Cejas", rol: "Conductor", extra: "" },
+        { nom: "Yesica Miranda", rol: "Conductora", extra: "" },
+        { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
+        { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" },
+        { nom: "Luciano Emanuel Garello", rol: "Invitado", extra: "Instituto CEMA" },
+        { nom: "Leonel Hernán González", rol: "Invitado", extra: "Instituto CEMA" },
+        { nom: "Florencia", rol: "Invitada", extra: "Nonos Autopartes" },
+        { nom: "Pancho", rol: "Invitado", extra: "Volks-Tootal" },
+        { nom: "Nicolás", rol: "Invitado", extra: "Autodiagnóstico" }
+      ],
+      piezas: [
+        { nom: "Liqui Moly · Cupón y QR de Mercado Libre", img: "img/hdm/piezas/liqui-moly-qr.png", pos: "abajo" }
+      ],
+      sponsors: [
+        { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "img/hdm/sponsors/volks-total.jpg", fondo: "#ffffff", rot: true },
+        { vol: "Acompaña", nom: "Mariano Climatización Automotriz", promo: "Aire acondicionado y calefacción · *11 3158-2068*", logo: "img/hdm/sponsors/mariano.jpg", fondo: "#03060d", rot: true },
+        { vol: "Acompaña", nom: "TurboGama", promo: "", logo: "img/hdm/sponsors/turbogama.jpg", fondo: "#ffffff", rot: true },
+        { vol: "Acompaña", nom: "EPROM", promo: "Seguilos en Instagram · *@epromchiptuning*", logo: "img/hdm/sponsors/eprom.jpg", fondo: "#ffffff", rot: true },
+        { vol: "Acompaña", nom: "Condistelec", promo: "Seguilos en Instagram · *@condistelec*", logo: "img/hdm/sponsors/condistelec.jpg", fondo: "#0360b0", rot: true },
+        { vol: "Acompaña", nom: "Autodiagnóstico", promo: "", logo: "img/hdm/sponsors/autodiagnostico.jpg", fondo: "#000000", rot: true },
+        { vol: "Acompaña", nom: "Car Detailing", promo: "", logo: "img/hdm/sponsors/sird.jpg", fondo: "#000000", rot: true },
+        { vol: "Acompaña", nom: "Red Eyes Gamestore", promo: "Seguilos en Instagram · *@red_eyes_gamestore*", logo: "img/hdm/sponsors/red-eyes.jpg", fondo: "#010000", rot: true },
+        { vol: "Acompaña", nom: "Ricos", promo: "Servicio de lunch · *15-6002-2077*", logo: "img/hdm/sponsors/ricos.jpg", fondo: "#fcea13", rot: true },
+        { vol: "Acompaña", nom: "AKPOT", promo: "Amortiguadores para *capot*", logo: "img/hdm/sponsors/akpot.png", fondo: "#111216", rot: true },
+        { vol: "Acompaña", nom: "Liqui Moly", promo: "Cupón *HablemosDeMecanica* en Mercado Libre", logo: "img/hdm/sponsors/liqui-moly.jpg", fondo: "#ffffff", rot: true }
+      ],
+      ctas: [
+        { tag: "Trivia", tit: "¡Participá de la *trivia*!", txt: "Mandá tu respuesta al", red: "wa", dato: "" },
+        { tag: "Tu mensaje", tit: "Dejá tu *mensaje*", txt: "Escribinos por WhatsApp al", red: "wa", dato: "" },
+        { tag: "Seguinos", tit: "Seguinos en *Instagram*", txt: "Buscanos como", red: "ig", dato: "" },
+        { tag: "Suscribite", tit: "Suscribite al *canal*", txt: "En YouTube", red: "yt", dato: "" }
+      ],
+      libre: { tag: "Último momento", tit: "Escribí el *título* acá", sub: "Y una bajada si hace falta" }
+    } },
+    tt: { nom: "Tercer Tiempo", tema: "tt", fabrica: {
+      prog: { nom: "Tercer Tiempo", logo: "img/tt/logo.png", nexo: true, tam: 280 },
+      wa: "+54 9 11 7343-4292",
+      vivo: "· Domingos 21 h",
+      ig: "@tercertiempo.nx",
+      yt: "@nexostudiosar",
+      tt: "",
+      redesTag: "Seguinos en redes",
+      rotTag: "Sponsors de Tercer Tiempo",
+      rotSeg: 6,
+      cont1: "Personas",
+      cont2: "Viendo ahora",
+      personas: [
+        { nom: "Fede Aguirre", rol: "Conducción", extra: "@fedeaguirreshow" },
+        { nom: "Guido Arellano", rol: "Co-conducción", extra: "@garellano99_" },
+        { nom: "Nico Lahargou", rol: "Panelista", extra: "@nico.lahargou" },
+        { nom: "Diego Ojeda", rol: "Panelista", extra: "@die.ojeda_" },
+        { nom: "Juan Carnez", rol: "Panelista", extra: "@juancarnez" },
+        { nom: "Eze Papagol", rol: "Panelista", extra: "@ezemaximiliano" },
+        { nom: "El Negro Mati", rol: "Invitado", extra: "Tragos El Negro · @tragoselnegro" },
+        { nom: "Monami", rol: "En vivo", extra: "Banda de cumbia · @monamicumbia" },
+        { nom: "Birras León", rol: "Invitados", extra: "@birrasleon · Flores, CABA" }
+      ],
+      piezas: [
+        { nom: "Fede Aguirre · Summer", img: "img/tt/piezas/fedeaguirre.png", pos: "abajo" },
+        { nom: "Guido Arellano · Summer", img: "img/tt/piezas/guidoarellano.png", pos: "abajo" },
+        { nom: "Nico Lahargou · Summer", img: "img/tt/piezas/nicolahargou.png", pos: "abajo" },
+        { nom: "Diego Ojeda · Summer", img: "img/tt/piezas/diegoojeda.png", pos: "abajo" },
+        { nom: "Juan Carnez · Summer", img: "img/tt/piezas/juancarnez.png", pos: "abajo" },
+        { nom: "Eze Papagol · Summer", img: "img/tt/piezas/ezepapagol.png", pos: "abajo" },
+        { nom: "Instagram de Tercer Tiempo", img: "img/tt/piezas/instagram_tercertiempo.png", pos: "abajo" },
+        { nom: "Redes", img: "img/tt/piezas/redes.png", pos: "abajo" },
+        { nom: "Suscribite", img: "img/tt/piezas/suscribite.png", pos: "abajo" },
+        { nom: "WhatsApp", img: "img/tt/piezas/whatsapp.png", pos: "abajo" },
+        { nom: "WhatsApp con QR", img: "img/tt/piezas/whatsapp_qr.png", pos: "abajo" },
+        { nom: "Sponsor Birras León", img: "img/tt/piezas/sponsor_birrasleon.png", pos: "abajo" },
+        { nom: "Sponsor Tostado", img: "img/tt/piezas/sponsor_tostado.png", pos: "abajo" },
+        { nom: "Despedida Summer", img: "img/tt/piezas/despedida_summer.png", pos: "abajo" }
+      ],
+      sponsors: [
+        { vol: "Sponsor de Tercer Tiempo", nom: "Tostado Café Club", promo: "Av. Cabildo 2700 · *esq. Pedro Rivera*", logo: "img/tt/sponsors/tostado-logo-blanco.png", fondo: "#111111", rot: true },
+        { vol: "Sponsor de Tercer Tiempo", nom: "Birras León", promo: "Venta de bebidas · *@birrasleon* · Flores", logo: "img/tt/sponsors/birras-leon-logo-rojo.png", fondo: "#ffffff", rot: true },
+        { vol: "Sponsor de Tercer Tiempo", nom: "Masherr Ferretería", promo: "*@masherrferreteria* · Villa Lynch", logo: "img/tt/sponsors/masherr-logo.png", fondo: "#ffffff", rot: true },
+        { vol: "Sponsor de Tercer Tiempo", nom: "Rica Viandas", promo: "Código *TERCER TIEMPO*: 15% OFF · 11 2846-6595", logo: "img/tt/sponsors/rica-logo.png", fondo: "#ffffff", rot: true },
+        { vol: "Despedimos el año con", nom: "Tragos El Negro", promo: "Pedidos *11 3554-0347* · @tragoselnegro", logo: "img/tt/sponsors/tragos-negro-logo.png", fondo: "#111111", rot: true }
+      ],
+      ctas: [
+        { tag: "¡Participá del vivo!", tit: "Escribinos por *WhatsApp*", txt: "Mandanos tu mensaje al", red: "wa", dato: "" },
+        { tag: "Seguinos", tit: "Seguí a *Tercer Tiempo*", txt: "En Instagram", red: "ig", dato: "" },
+        { tag: "Suscribite", tit: "Suscribite y *comentá*", txt: "youtube.com", red: "yt", dato: "" },
+        { tag: "Kick y Twitch", tit: "También en *Kick* y *Twitch*", txt: "Buscanos como", red: "ig", dato: "tercertiempok" }
+      ],
+      libre: { tag: "Tercer Tiempo", tit: "Temporada *Summer 2027*", sub: "Domingos 21 a 23 h · *YouTube · Kick · Twitch*" }
+    } },
+    crearte: { nom: "Crearte", tema: "crearte", fabrica: {
+      prog: { nom: "Crearte", logo: "img/crearte/logo.png", nexo: true, tam: 260 },
+      wa: "+54 9 11 7343-4292",
+      vivo: "· Lunes 18 h",
+      ig: "@crearte_san_martin",
+      yt: "",
+      tt: "",
+      redesTag: "Sumate a Crearte",
+      rotTag: "Acompañan",
+      rotSeg: 6,
+      cont1: "Personas",
+      cont2: "Viendo ahora",
+      personas: [
+        { nom: "Damián Pagano", rol: "Conducción", extra: "@damianpagano" },
+        { nom: "Rober Chiussi", rol: "Co-conducción", extra: "@robertooscarchiussi" },
+        { nom: "Diego Di Marco", rol: "Ilustrador", extra: "" },
+        { nom: "Jorge Ortiz", rol: "Escritor", extra: "" },
+        { nom: "Música en vivo", rol: "Live set", extra: "" }
+      ],
+      piezas: [
+        { nom: "Placa Crearte", img: "img/crearte/piezas/placa-crearte.png", pos: "abajo" },
+        { nom: "Placa Damián Pagano", img: "img/crearte/piezas/placa-damian-pagano.png", pos: "abajo" },
+        { nom: "Placa Rober Chiussi", img: "img/crearte/piezas/placa-rober-chiussi.png", pos: "abajo" }
+      ],
+      sponsors: [],
+      ctas: [
+        { tag: "Sumate", tit: "Mostrá tu talento en *crearte.ar*", txt: "Escribinos al", red: "wa", dato: "" },
+        { tag: "Seguinos", tit: "Seguí a *Crearte*", txt: "En Instagram", red: "ig", dato: "" }
+      ],
+      libre: { tag: "Agenda cultural", tit: "Lo que pasa esta semana en *San Martín*", sub: "Crearte · todos los lunes *18 h*" }
+    } },
+    cauvee: { nom: "Cauveé", tema: "cauvee", fabrica: {
+      prog: { nom: "Cauveé", logo: "img/cauvee/icono.png", nexo: true, tam: 200 },
+      wa: "",
+      vivo: "· The Inspiration Engineer®",
+      ig: "@cauvee",
+      yt: "",
+      tt: "",
+      redesTag: "Follow",
+      rotTag: "Partners",
+      rotSeg: 6,
+      cont1: "People",
+      cont2: "Watching now",
+      personas: [
+        { nom: "Cauveé", rol: "The Inspiration Engineer®", extra: "TED speaker · Strategist · Edutainer" }
+      ],
+      piezas: [
+        { nom: "Zócalo nombre", img: "img/cauvee/piezas/zocalo-nombre.png", pos: "abajo" },
+        { nom: "Zócalo tema", img: "img/cauvee/piezas/zocalo-tema.png", pos: "abajo" },
+        { nom: "Zócalo cierre", img: "img/cauvee/piezas/zocalo-cta.png", pos: "abajo" }
+      ],
+      sponsors: [],
+      ctas: [
+        { tag: "@cauvee", tit: "*inspirationengineer.com*", txt: "Keynotes, strategy, media and MotivationMusic™", red: "ig", dato: "" }
+      ],
+      libre: { tag: "Today’s topic", tit: "Build, grow & scale your *personal brand*", sub: "" }
     } },
     nexo: { nom: "Nexo Studios · genérico", tema: "nexo", fabrica: {
       prog: { nom: "Nexo Studios", logo: "", nexo: true, tam: 250 },
