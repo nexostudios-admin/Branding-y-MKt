@@ -1,6 +1,6 @@
-# La Unidad · Propuesta institucional
+# La Unidad Stream · Propuesta
 
-- `La_Unidad_propuesta.pdf`: propuesta formal, A4, 14 páginas.
+- `La_Unidad_Stream_propuesta.pdf`: propuesta formal, A4, 16 páginas.
 - `marca/`: símbolo y avatar en SVG.
 - `build.py`: textos, estilos y símbolo. Genera `propuesta.html` y los SVG.
 
