@@ -1,0 +1,166 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruleta del sorteo · Tercer Tiempo × Birras León</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@font-face{font-family:Bungee;src:url(img/Bungee.ttf)}
+:root{--rojo:#e8303c;--oro:#ffd23f;--verde:#3ff02a;--neg:#07090c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--neg);color:#fff;font-family:'Barlow Condensed',Inter,sans-serif}
+button{font:inherit;cursor:pointer;border:0}
+.app{display:grid;grid-template-columns:420px 1fr;height:100vh}
+body.aire .app{grid-template-columns:0 1fr}body.aire .panel{display:none}
+/* panel del operador */
+.panel{background:#10141a;border-right:2px solid #222b36;padding:18px;overflow:auto;display:flex;flex-direction:column;gap:14px}
+.panel h1{font-family:Anton;font-size:30px;letter-spacing:.5px;line-height:1}.panel h1 small{display:block;font-family:'Barlow Condensed';font-size:16px;color:#9aa4ad;letter-spacing:1px;margin-top:4px}
+.panel h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--oro)}
+textarea,input{width:100%;background:#07090c;color:#fff;border:2px solid #2a3440;border-radius:10px;padding:10px;font:16px 'Plex Mono',monospace}
+textarea{height:170px;resize:vertical}
+.fila{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.b{background:#2a3440;color:#fff;border-radius:10px;padding:9px 14px;font-size:17px;font-weight:700;letter-spacing:.5px}
+.b.p{background:var(--verde);color:#06140a}.b.r{background:var(--rojo)}.b.o{background:var(--oro);color:#1a1300}
+.n{font-family:Anton;font-size:26px;color:var(--verde)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;max-height:220px;overflow:auto;padding:4px;background:#07090c;border-radius:10px;border:2px solid #2a3440}
+.chips span{background:#1c232c;border-radius:20px;padding:3px 6px 3px 10px;font-size:15px;display:flex;gap:6px;align-items:center}
+.chips span.fuera{opacity:.4;text-decoration:line-through}
+.chips button{background:#33404d;color:#fff;border-radius:50%;width:20px;height:20px;font-size:13px;line-height:20px}
+.pre{display:grid;grid-template-columns:28px 1fr;gap:6px;align-items:center}.pre b{font-family:Anton;color:var(--oro);font-size:20px}
+.ayuda{font-size:14px;color:#9aa4ad;line-height:1.35}
+.gan{display:flex;flex-direction:column;gap:6px}.gan div{background:#1c232c;border-left:5px solid var(--oro);border-radius:8px;padding:6px 10px;font-size:18px}
+.gan div b{color:var(--oro)}
+/* escenario */
+.esc{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(70% 70% at 50% 45%,#3a1012 0%,#1a0809 45%,#07090c 100%)}
+.esc .marco{position:relative;width:min(96vh,100%);aspect-ratio:16/9;max-height:100vh}
+.esc .marco>*{position:absolute}
+.tit{left:3%;top:6%;width:40%}
+.tit .tab{display:inline-block;background:var(--rojo);color:#fff;font-family:Bungee;font-size:clamp(12px,1.6vw,26px);padding:.3em .7em;border-radius:8px;transform:rotate(-2deg)}
+.tit h2{font-family:Anton;font-size:clamp(28px,5vw,86px);line-height:.95;text-transform:uppercase;margin-top:.25em}
+.tit h2 em{font-style:normal;color:var(--oro)}
+.tit p{font-size:clamp(14px,1.7vw,30px);font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#ffd9b0;margin-top:.4em}
+.logos{left:3%;bottom:6%;display:flex;gap:2%;align-items:center;width:40%}
+.logos img{height:clamp(40px,8vw,130px);width:auto}.logos .bl{background:#fff;border-radius:14px;padding:6px 10px;height:clamp(46px,8.5vw,140px)}
+.logos .nx{height:clamp(22px,3vw,54px)}
+.cuenta{left:3%;top:60%;font-size:clamp(14px,1.6vw,28px);letter-spacing:2px;text-transform:uppercase;color:#9aa4ad}
+.cuenta b{font-family:Anton;color:#fff;font-size:1.6em;letter-spacing:0}
+.rueda{right:2%;top:50%;transform:translateY(-50%);width:54%;aspect-ratio:1}
+.rueda canvas{width:100%;height:100%;display:block;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.flecha{position:absolute;left:50%;top:-3%;width:9%;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}
+.centro{position:absolute;left:50%;top:50%;width:20%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:6px solid var(--oro);
+ display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(255,210,63,.6);cursor:pointer}
+.centro img{width:80%}
+.nombre{left:3%;top:68%;width:42%;font-family:Anton;font-size:clamp(22px,3.6vw,64px);line-height:1.05;color:var(--oro);text-shadow:0 0 20px rgba(255,210,63,.4);min-height:1.1em;word-break:break-all}
+/* cartel de ganador */
+.cartel{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.6);z-index:5}
+.cartel.on{display:flex}
+.carta{text-align:center;background:linear-gradient(160deg,#2a0c0e,#120607);border:6px solid var(--oro);border-radius:28px;padding:3% 5%;min-width:55%;
+ box-shadow:0 0 0 10px var(--rojo),0 30px 80px rgba(0,0,0,.7);animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+.carta .k{font-family:Bungee;color:var(--oro);font-size:clamp(18px,2.6vw,48px)}
+.carta .u{font-family:Anton;font-size:clamp(36px,6.4vw,120px);line-height:1.05;margin:.15em 0;word-break:break-all}
+.carta .pz{font-size:clamp(16px,2.2vw,40px);font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#ffd9b0}
+.carta .acc{margin-top:1.2em;display:flex;gap:12px;justify-content:center}
+body.aire .carta .acc{display:none}
+.conf{position:absolute;inset:0;pointer-events:none;z-index:6}
+.modo{position:absolute;right:12px;top:10px;z-index:7;display:flex;gap:6px}
+.modo .b{opacity:.55;font-size:14px;padding:6px 10px}.modo .b:hover{opacity:1}
+</style></head><body>
+<div class="app">
+ <aside class="panel">
+  <h1>Ruleta del sorteo<small>Tercer Tiempo × Birras León · 27/12</small></h1>
+  <div><h2>1 · Participantes</h2>
+   <p class="ayuda">Pegá las cuentas, una por renglón (con o sin @). También sirve pegar la lista copiada de los comentarios o un CSV: se toma la primera palabra de cada renglón y se sacan repetidos y palabras como «Responder».</p></div>
+  <textarea id="txt" placeholder="@usuario1&#10;@usuario2&#10;usuario3"></textarea>
+  <div class="fila"><button class="b p" id="cargar">Cargar en la ruleta</button><button class="b" id="mezclar">Mezclar</button><button class="b r" id="vaciar">Vaciar</button><span class="n" id="cant">0</span><span class="ayuda">en la ruleta</span></div>
+  <div class="chips" id="chips"></div>
+  <div><h2>2 · Premios (uno por giro)</h2></div>
+  <div class="pre" id="premios"></div>
+  <div class="fila"><button class="b" id="masP">+ premio</button><button class="b" id="menosP">− premio</button></div>
+  <div><h2>3 · Girar</h2><p class="ayuda">Barra espaciadora o clic en el centro. El ganador se elige al azar con el generador seguro del navegador antes de girar; la ruleta solo lo muestra. Si no cumple las bases (seguir las 3 cuentas, comentar y compartir), tocá «No cumple» y se vuelve a girar.</p></div>
+  <div class="fila"><button class="b o" id="girar">GIRAR</button><label class="ayuda"><input type="checkbox" id="son" checked style="width:auto"> sonido de la ruleta</label></div>
+  <div><h2>Ganadores</h2></div>
+  <div class="gan" id="gan"></div>
+  <div class="fila"><button class="b" id="copiar">Copiar ganadores</button><button class="b r" id="reiniciar">Reiniciar sorteo</button></div>
+  <p class="ayuda">Para vMix: tocá «Modo aire» (arriba a la derecha) y capturá esta ventana. Todo queda guardado en este navegador aunque se recargue la página.</p>
+ </aside>
+ <main class="esc" id="esc">
+  <div class="modo"><button class="b" id="aire">Modo aire</button><button class="b" id="full">Pantalla completa</button></div>
+  <div class="marco">
+   <div class="tit"><span class="tab">¡SORTEO EN VIVO!</span><h2>Camisetas de <em>Boca y River</em> + bebidas</h2><p>Gentileza de Birras León</p></div>
+   <div class="cuenta"><b id="cant2">0</b> participantes</div>
+   <div class="nombre" id="nom"></div>
+   <div class="logos"><img class="bl" src="img/birras-leon-logo-rojo.png" alt="Birras León"><img src="img/tt-logo-limpio.png" alt="Tercer Tiempo"><img class="nx" src="img/nexo.png" alt="Nexo Studios"></div>
+   <div class="rueda"><svg class="flecha" viewBox="0 0 60 70"><path d="M30 68L4 10Q2 2 10 2h40q8 0 6 8z" fill="#ffd23f" stroke="#07090c" stroke-width="4"/></svg>
+    <canvas id="cv" width="1200" height="1200"></canvas><div class="centro" id="centro"><img src="img/mosca-findeano.png" alt="Tercer Tiempo"></div></div>
+  </div>
+  <div class="cartel" id="cartel"><div class="carta"><div class="k" id="cK">¡GANADOR!</div><div class="u" id="cU"></div><div class="pz" id="cP"></div>
+   <div class="acc"><button class="b p" id="ok">Confirmar ganador</button><button class="b r" id="no">No cumple · volver a girar</button></div></div></div>
+  <canvas class="conf" id="conf"></canvas>
+ </main>
+</div>
+<script>
+const $=id=>document.getElementById(id);const K='tt-ruleta-2712';
+const ORG=['nexo.studios.ar','birrasleon','tercertiempo.nx'];// cuentas organizadoras: no participan
+const NO=new Set(['responder','reply','ver','me','gusta','traducción','traduccion','likes','like','editado','autor','fijado','sem','min','h','d','ocultar','respuestas','view','replies','see','translation','username','usuario','comentario','comment']);
+let S={part:[],fuera:[],gan:[],premios:['Camiseta de Boca','Camiseta de River','Bebidas'],rot:0};
+try{Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch(_){}
+const guardar=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(_){}};
+const enRueda=()=>S.part.filter(u=>!S.fuera.includes(u)&&!S.gan.some(g=>g.u===u));
+function parse(t){const out=[];for(let l of t.split(/\r?\n/)){l=l.trim().replace(/^["'\s]+/,'');if(!l)continue;
+  const m=/^@?([A-Za-z0-9._]{2,30})\b/.exec(l.split(/[,;\t ]/)[0]);if(!m)continue;const u=m[1].toLowerCase().replace(/\.+$/,'');
+  if(NO.has(u)||/^\d+$/.test(u)||/^\d+(sem|min|h|d|s|w)$/.test(u)||ORG.includes(u))continue;if(!out.includes(u))out.push(u)}return out}
+// ---------- rueda ----------
+const cv=$('cv'),cx=cv.getContext('2d');const COL=['#e8303c','#ffd23f','#1f8f3a','#ffffff','#b81e2a','#f0a21a','#3ff02a','#1d2630'];
+function dibujar(){const L=enRueda(),n=Math.max(L.length,1),W=1200,R=580,s=2*Math.PI/n;cx.clearRect(0,0,W,W);cx.save();cx.translate(600,600);
+ cx.beginPath();cx.arc(0,0,R+14,0,7);cx.fillStyle='#07090c';cx.fill();
+ for(let i=0;i<n;i++){const a=S.rot+i*s-Math.PI/2;cx.beginPath();cx.moveTo(0,0);cx.arc(0,0,R,a,a+s);cx.closePath();
+  const c=L.length?COL[i%COL.length]:'#1d2630';cx.fillStyle=(n%COL.length===1&&i===n-1)?COL[3]:c;cx.fill();
+  if(n<=120){cx.strokeStyle='rgba(0,0,0,.35)';cx.lineWidth=n>60?1:2;cx.stroke()}
+  if(L.length&&n<=90){cx.save();cx.rotate(a+s/2);cx.textAlign='right';cx.textBaseline='middle';const fs=Math.max(12,Math.min(44,s*R*.62));
+   cx.font=`${fs}px Anton`;const fc=cx.fillStyle;cx.fillStyle=['#ffd23f','#ffffff','#3ff02a','#f0a21a'].includes(c)?'#07090c':'#fff';
+   let t='@'+L[i];while(cx.measureText(t).width>R*.66&&t.length>4)t=t.slice(0,-2)+'…';cx.fillText(t,R-24,0);cx.restore()}}
+ for(let i=0;i<48;i++){const a=i/48*2*Math.PI;cx.beginPath();cx.arc(Math.cos(a)*(R+7),Math.sin(a)*(R+7),5,0,7);cx.fillStyle=i%2?'#ffd23f':'#fff';cx.fill()}
+ cx.restore();$('cant').textContent=L.length;$('cant2').textContent=L.length}
+const indice=()=>{const L=enRueda();if(!L.length)return -1;const s=2*Math.PI/L.length;const a=((-S.rot)%(2*Math.PI)+2*Math.PI)%(2*Math.PI);return Math.min(L.length-1,Math.floor(a/s))};
+// ---------- sonido ----------
+let AC=null;const ac=()=>AC||(AC=new (window.AudioContext||window.webkitAudioContext)());
+function tic(){if(!$('son').checked)return;const a=ac(),o=a.createOscillator(),g=a.createGain();o.type='square';o.frequency.value=1800;g.gain.setValueAtTime(.08,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.03);o.connect(g).connect(a.destination);o.start();o.stop(a.currentTime+.04)}
+function fanfarria(){if(!$('son').checked)return;const a=ac();[[523,0],[659,.12],[784,.24],[1047,.36],[784,.52],[1047,.64]].forEach(([f,t])=>{const o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;
+ g.gain.setValueAtTime(0,a.currentTime+t);g.gain.linearRampToValueAtTime(.18,a.currentTime+t+.02);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+t+(t>.6?1.2:.3));o.connect(g).connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+1.3)})}
+// ---------- giro ----------
+let girando=false,actual=null;
+function azar(n){const b=new Uint32Array(1),lim=Math.floor(4294967296/n)*n;let x;do{crypto.getRandomValues(b);x=b[0]}while(x>=lim);return x%n}
+function girar(){const L=enRueda();if(girando)return;if(L.length<2){alert('Cargá al menos 2 participantes.');return}
+ if(S.gan.length>=S.premios.length){alert('Ya salieron todos los premios. Sumá un premio o reiniciá el sorteo.');return}
+ girando=true;$('cartel').classList.remove('on');const n=L.length,s=2*Math.PI/n,w=azar(n);const j=(azar(1000)/1000-.5)*.7;
+ const base=((2*Math.PI-(w+.5+j)*s)%(2*Math.PI)+2*Math.PI)%(2*Math.PI);const ahora=((S.rot%(2*Math.PI))+2*Math.PI)%(2*Math.PI);
+ const extra=((base-ahora)+2*Math.PI)%(2*Math.PI)+2*Math.PI*(7+azar(3));const r0=S.rot,D=7500+azar(1500),t0=performance.now();let ult=indice();
+ (function paso(t){const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,4);S.rot=r0+extra*e;dibujar();const i=indice();if(i!==ult){ult=i;tic()}$('nom').textContent='@'+L[i];
+  if(k<1)requestAnimationFrame(paso);else{girando=false;guardar();actual=L[w];mostrar(L[w])}})(t0)}
+function mostrar(u){const p=S.premios[S.gan.length]||'';$('cK').textContent=S.premios.length>1?`¡GANADOR ${S.gan.length+1} DE ${S.premios.length}!`:'¡GANADOR!';$('cU').textContent='@'+u;$('cP').textContent=p;
+ $('cartel').classList.add('on');fanfarria();confeti()}
+$('ok').onclick=()=>{if(!actual)return;S.gan.push({u:actual,p:S.premios[S.gan.length]||''});actual=null;$('cartel').classList.remove('on');guardar();pintar()};
+$('no').onclick=()=>{if(!actual)return;S.fuera.push(actual);actual=null;$('cartel').classList.remove('on');guardar();pintar();setTimeout(girar,400)};
+// ---------- confeti ----------
+const cf=$('conf'),cc=cf.getContext('2d');let piezas=[];
+function confeti(){cf.width=cf.offsetWidth;cf.height=cf.offsetHeight;piezas=Array.from({length:220},()=>({x:cf.width/2+(Math.random()-.5)*200,y:cf.height*.45,vx:(Math.random()-.5)*22,vy:-Math.random()*20-6,r:Math.random()*6,c:COL[Math.floor(Math.random()*7)],w:8+Math.random()*8}));
+ const t0=performance.now();(function f(t){cc.clearRect(0,0,cf.width,cf.height);piezas.forEach(p=>{p.vy+=.5;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.r+=.2;cc.save();cc.translate(p.x,p.y);cc.rotate(p.r);cc.fillStyle=p.c;cc.fillRect(-p.w/2,-p.w/4,p.w,p.w/2);cc.restore()});
+  if(t-t0<4500)requestAnimationFrame(f);else cc.clearRect(0,0,cf.width,cf.height)})(t0)}
+// ---------- panel ----------
+function pintar(){const ch=$('chips');ch.innerHTML='';S.part.forEach(u=>{const sp=document.createElement('span');const g=S.gan.find(x=>x.u===u);if(S.fuera.includes(u)||g)sp.className='fuera';
+  sp.append('@'+u);const b=document.createElement('button');b.textContent='×';b.title='Sacar de la ruleta';b.onclick=()=>{S.part=S.part.filter(x=>x!==u);guardar();pintar()};sp.append(b);ch.append(sp)});
+ const pr=$('premios');pr.innerHTML='';S.premios.forEach((p,i)=>{const b=document.createElement('b');b.textContent=i+1;const inp=document.createElement('input');inp.value=p;inp.oninput=()=>{S.premios[i]=inp.value;guardar()};pr.append(b,inp)});
+ const gd=$('gan');gd.innerHTML='';S.gan.forEach((g,i)=>{const d=document.createElement('div');const b=document.createElement('b');b.textContent=`${i+1}. @${g.u}`;d.append(b,' · '+g.p);gd.append(d)});
+ if(!S.gan.length)gd.textContent='Todavía no hay ganadores.';dibujar()}
+$('cargar').onclick=()=>{const nuevos=parse($('txt').value);let add=0;nuevos.forEach(u=>{if(!S.part.includes(u)){S.part.push(u);add++}});$('txt').value='';guardar();pintar();alert(`Se cargaron ${add} cuentas nuevas. Total: ${S.part.length}.`)};
+$('mezclar').onclick=()=>{for(let i=S.part.length-1;i>0;i--){const j=azar(i+1);[S.part[i],S.part[j]]=[S.part[j],S.part[i]]}guardar();pintar()};
+$('vaciar').onclick=()=>{if(confirm('¿Vaciar la lista de participantes?')){S.part=[];S.fuera=[];guardar();pintar()}};
+$('reiniciar').onclick=()=>{if(confirm('¿Borrar ganadores y descartados? La lista de participantes queda.')){S.gan=[];S.fuera=[];guardar();pintar()}};
+$('masP').onclick=()=>{S.premios.push('Premio '+(S.premios.length+1));guardar();pintar()};$('menosP').onclick=()=>{if(S.premios.length>1){S.premios.pop();guardar();pintar()}};
+$('copiar').onclick=()=>{const t='Ganadores del sorteo de Tercer Tiempo × Birras León:\n'+S.gan.map((g,i)=>`${i+1}. @${g.u} · ${g.p}`).join('\n');navigator.clipboard.writeText(t).then(()=>alert('Copiado'),()=>prompt('Copiá:',t))};
+$('girar').onclick=girar;$('centro').onclick=girar;
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target.tagName!=='TEXTAREA'&&e.target.tagName!=='INPUT'){e.preventDefault();girar()}
+ if(e.key==='Escape')document.body.classList.remove('aire')});
+$('aire').onclick=()=>document.body.classList.toggle('aire');$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+document.fonts.ready.then(pintar);pintar();
+</script>
+</body></html>
