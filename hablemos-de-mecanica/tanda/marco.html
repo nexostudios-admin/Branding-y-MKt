@@ -18,7 +18,7 @@ html, body { margin: 0; width: 1920px; height: 1080px; background: transparent; 
 .txt em { font-style: normal; color: var(--amarillo); }
 .grande { font-family: "Russo One", sans-serif; font-size: 66px; line-height: 1.02; text-transform: uppercase; text-align: center;
   background: var(--cromo); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 4px 0 rgba(0,0,0,.6)); }
-.caja { width: 440px; height: 320px; border-radius: 16px; display: grid; place-items: center; box-sizing: border-box; padding: 22px;
+.caja { width: 440px; height: 320px; border-radius: 16px; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; box-sizing: border-box; padding: 22px;
   box-shadow: 0 0 0 4px rgba(255,255,255,.3), 0 20px 40px rgba(0,0,0,.6); }
 .caja img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .marco { position: absolute; left: 674px; top: 36px; width: 572px; height: 1008px; box-sizing: border-box; border: 6px solid transparent; border-radius: 10px;
@@ -27,14 +27,16 @@ html, body { margin: 0; width: 1920px; height: 1080px; background: transparent; 
 </style></head><body>
 <div class="lado izq">
   <img class="logo" src="../assets/logo-loop.png" alt="Hablemos de Mecánica">
-  <span class="tag">Espacio publicitario</span>
+  <span class="tag" id="izq-tag">Espacio publicitario</span>
 </div>
 <div class="lado der" id="der"></div>
 <div class="marco"></div><div class="barra" style="top:1038px"></div>
 <script>
   var q = new URLSearchParams(location.search), d = document.getElementById("der");
+  if (q.get("izq")) document.getElementById("izq-tag").textContent = q.get("izq");
   if (q.get("logo")) d.innerHTML = '<span class="tag">' + (q.get("vol") || "Acompaña") + '</span><div class="caja" style="background:' + (q.get("fondo") || "#fff") + '"><img src="' + q.get("logo") + '" alt=""></div>' +
     (q.get("txt") ? '<div class="txt">' + q.get("txt").replace(/\*([^*]+)\*/g, "<em>$1</em>") + "</div>" : "");
+  else if (q.get("tit")) d.innerHTML = '<span class="tag">' + (q.get("vol") || "Acompaña") + '</span><div class="grande">' + q.get("tit") + "</div>" + (q.get("txt") ? '<div class="txt">' + q.get("txt").replace(/\*([^*]+)\*/g, "<em>$1</em>") + "</div>" : "");
   else d.innerHTML = '<span class="tag">Ya volvemos</span><div class="grande">No te<br>desconectes</div><div class="txt">Seguimos con más <em>Hablemos de Mecánica</em></div>';
 </script>
 </body></html>

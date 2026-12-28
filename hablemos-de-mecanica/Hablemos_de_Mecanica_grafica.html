@@ -310,6 +310,7 @@ body.modo-botonera #botonera { display: block; min-height: 100%; box-sizing: bor
 .bt-guion .g-n { font: 400 20px var(--display); color: var(--gris); text-align: center; }
 #botonera .bt-guion label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .bt-guion .bt { min-height: 46px; padding: 8px 10px; justify-content: center; align-items: center; text-align: center; }
+.bt-guion .bt.activo::before { display: none; } /* acá el botón ya dice Sacar */
 .bt-guion .g-mas { display: flex; gap: 6px; } .bt-guion .g-mas .bt { min-width: 44px; }
 @media (max-width: 900px) {
   .bt-guion { grid-template-columns: 28px 1fr auto; background: #0f1113; border-color: var(--linea); padding: 10px; margin-top: 8px; }
@@ -2992,6 +2993,7 @@ var Sala = (function () {
       { tag: "Balance", tit: "El *balance* de la mesa", sub: "Qué se lleva cada uno del 2026" },
       { tag: "Participá", tit: "¿Cuál fue tu *momento* del año?", sub: "Contanos por WhatsApp · *+54 9 11 7343-4292*" },
       { tag: "Gracias", tit: "A las *marcas* que nos acompañaron", sub: "Gracias por bancar el programa todo el año" },
+      { tag: "Fin de año", tit: "El saludo de las *marcas*", sub: "Los sponsors de *Hablemos de Mecánica* les desean feliz 2027" },
       { tag: "Lo que viene", tit: "Lo que se viene en *2027*", sub: "Proyectos, ideas y ganas de más mecánica" },
       { tag: "Gracias", tit: "¡Gracias por *acompañarnos*!", sub: "A toda la comunidad de *Hablemos de Mecánica*" },
       { tag: "¡Salud!", tit: "¡Feliz *año nuevo*!", sub: "Les desea todo el equipo de *Hablemos de Mecánica*" }
@@ -3028,6 +3030,16 @@ var Sala = (function () {
   });
   if (!S.textos.libre) S.textos.libre = copia(FABRICA.libre);
   if (!Array.isArray(S.textos.guion)) { S.textos.guion = copia(FABRICA.guion); if (S.textos.vivo === "· Lunes 20 h") S.textos.vivo = FABRICA.vivo; } /* consola ya usada: entra el guion de hoy sin tocar lo editado */
+  /* 28/12: el zócalo de los saludos de sponsors entra una sola vez en las consolas que ya tenían el guion, sin tocar lo editado */
+  if (!S.conSaludos) {
+    var FS = FABRICA.guion.filter(function (x) { return x.tit === "El saludo de las *marcas*"; })[0], GS = S.textos.guion;
+    if (FS && !GS.some(function (x) { return x.tit === FS.tit; })) {
+      var donde = GS.map(function (x) { return x.tit; }).indexOf("A las *marcas* que nos acompañaron") + 1 || GS.length;
+      GS.splice(donde, 0, copia(FS));
+      if (S.capa && S.capa.t === "g" && S.capa.i >= donde) S.capa.i++; /* lo que está al aire sigue siendo lo mismo */
+    }
+    S.conSaludos = true;
+  }
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
   if (!S.yt.fuente) S.yt.fuente = "@HablemosDeMecanica06"; // el canal del programa: con la clave de la API alcanza
   if (S.textos && S.textos.yt === "Hablemos de Mecánica") S.textos.yt = FABRICA.yt;
@@ -3526,7 +3538,7 @@ var Sala = (function () {
   /* ---------- vMix directo: la botonera (o el panel) le pide a vMix que lleve su Web Browser input al link de la salida
      con todo el estado adentro (función BrowserNavigate de la API de vMix, puerto 8088). No depende de internet. ---------- */
   var CLAVE_VMIX = "hablemos-de-mecanica-vmix";
-  var VM = { on: true, dir: "http://192.168.1.34:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", resumen: "", programa: "" };
+  var VM = { on: true, dir: "http://192.168.1.34:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", resumen: "", saludos: "", programa: "" };
   try { Object.assign(VM, JSON.parse(localStorage.getItem(CLAVE_VMIX) || "{}")); } catch (e) {}
   if (/^(https?:\/\/)?(127\.0\.0\.1|localhost)(:8088)?\/?$/i.test(String(VM.dir || "").trim())) VM.dir = "http://192.168.1.34:8088"; /* la vMix del estudio está en 192.168.1.34 */
   function vmGuardar() { try { localStorage.setItem(CLAVE_VMIX, JSON.stringify(VM)); } catch (e) {} }
@@ -3566,8 +3578,8 @@ var Sala = (function () {
     return fetch(vmBase() + "/api/?" + q.toString(), { mode: "no-cors", cache: "no-store" })
       .then(function () { vmPintar(true); return true; }, function () { vmPintar(false); return false; });
   }
-  function vmCortar(que, input) { /* el resumen del año va siempre desde el principio */
-    if (que !== "resumen") return vmix("CutDirect", { Input: input });
+  function vmCortar(que, input) { /* el resumen del año y los saludos van siempre desde el principio */
+    if (que !== "resumen" && que !== "saludos") return vmix("CutDirect", { Input: input });
     vmix("Restart", { Input: input }).then(function () { vmix("CutDirect", { Input: input }); vmix("Play", { Input: input }); });
   }
   function linkSalida(conEstado) {
@@ -3625,6 +3637,7 @@ var Sala = (function () {
         '<button type="button" class="bt vmix" data-v="volvemos"><b>Ya volvemos</b><span>Corta a ese input</span></button>' +
         '<button type="button" class="bt vmix" data-v="tanda"><b>Tanda</b><span>Corta a ese input</span></button>' +
         '<button type="button" class="bt vmix" data-v="resumen"><b>Resumen del año</b><span>Video de cierre de temporada</span></button>' +
+        '<button type="button" class="bt vmix" data-v="saludos"><b>Saludos de sponsors</b><span>Fin de año de las marcas</span></button>' +
         '<button type="button" class="bt vmix" data-v="programa"><b>Volver al programa</b><span>Corta a la cámara</span></button>' +
         '<button type="button" class="bt vmix" data-v="ovin"><b>Gráfica al Overlay 1</b><span>Una vez, al empezar</span></button>' +
         '<button type="button" class="bt vmix" data-v="recargar"><b>Mandar todo de nuevo</b><span>Si vMix se desfasó</span></button>' +
@@ -3641,12 +3654,13 @@ var Sala = (function () {
           '<div><label for="bt-volvemos">Input de “Ya volvemos”</label><input id="bt-volvemos" type="text" autocomplete="off" placeholder="ej. Volvemos o 4"></div>' +
           '<div><label for="bt-tanda">Input de la tanda</label><input id="bt-tanda" type="text" autocomplete="off" placeholder="ej. Tanda o 5"></div>' +
           '<div><label for="bt-resumen">Input del resumen del año</label><input id="bt-resumen" type="text" autocomplete="off" placeholder="ej. Resumen o 6"></div>' +
+          '<div><label for="bt-saludos">Input de los saludos de sponsors</label><input id="bt-saludos" type="text" autocomplete="off" placeholder="ej. Saludos o 7"></div>' +
           '<div><label for="bt-programa">Input de la cámara / programa</label><input id="bt-programa" type="text" autocomplete="off" placeholder="ej. 1"></div>' +
         '</div>' +
         '<p class="nota">Si vMix está en otra compu, poné su IP (ej. http://192.168.0.20:8088) y abrí la botonera desde el archivo descargado (<a href="' + location.href.split(/[?#]/)[0] + '" download="Hablemos_de_Mecanica_botonera.html" style="color:#ff6a70">bajar</a>): desde la web segura el navegador no deja hablar con otra compu. Igual queda la sala por internet como respaldo.</p>' +
       '</details>' +
       '<div class="bt-pie"><span>Una producción de</span><img src="' + nexo + '" alt="Nexo Studios"></div>';
-    ["dir", "input", "previa", "volvemos", "tanda", "resumen", "programa"].forEach(function (k) { $("bt-" + k).value = VM[k] || ""; });
+    ["dir", "input", "previa", "volvemos", "tanda", "resumen", "saludos", "programa"].forEach(function (k) { $("bt-" + k).value = VM[k] || ""; });
     $("bt-panel").addEventListener("click", function () { editor(!document.body.classList.contains("editando")); });
     $("bt-salir").addEventListener("click", salir);
     $("bt-cel").addEventListener("click", celular);
@@ -3673,7 +3687,7 @@ var Sala = (function () {
       if (el.dataset.gc) { var fila = S.textos.guion[+el.dataset.i]; if (!fila) return; fila[el.dataset.gc] = el.value; guardar(); render(); return; }
       if (id === "bx-tag") L.tag = el.value; else if (id === "bx-tit") L.tit = el.value; else if (id === "bx-sub") L.sub = el.value;
       else if (id === "bt-vistas") S.vistas = Math.max(0, Number(el.value) || 0);
-      else if (/^bt-(dir|input|previa|volvemos|tanda|resumen|programa)$/.test(id)) { VM[id.slice(3)] = el.value.trim(); vmGuardar(); if (id === "bt-dir") vmPintar(null); return; }
+      else if (/^bt-(dir|input|previa|volvemos|tanda|resumen|saludos|programa)$/.test(id)) { VM[id.slice(3)] = el.value.trim(); vmGuardar(); if (id === "bt-dir") vmPintar(null); return; }
       else return;
       guardar(); render();
     });
