@@ -521,14 +521,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       { nom: "Cristian Adrián Sendra", rol: "Conductor", extra: "" },
       { nom: "Duca Mariano", rol: "Conductor", extra: "" },
       { nom: "Jorge Cejas", rol: "Conductor", extra: "" },
-      { nom: "Yesica Miranda", rol: "Conductora", extra: "" },
-      { nom: "Cristian Gobernatore", rol: "Invitado", extra: "EPROM" },
-      { nom: "Alejandro Garay", rol: "Invitado", extra: "Condistelec" },
-      { nom: "Luciano Emanuel Garello", rol: "Invitado", extra: "Instituto CEMA" },
-      { nom: "Leonel Hernán González", rol: "Invitado", extra: "Instituto CEMA" },
-      { nom: "Florencia", rol: "Invitada", extra: "Nonos Autopartes" },
-      { nom: "Pancho", rol: "Invitado", extra: "Volks-Tootal" },
-      { nom: "Nicolás", rol: "Invitado", extra: "Autodiagnóstico" }
+      { nom: "Yesica Miranda", rol: "Conductora", extra: "" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -549,7 +542,8 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     ],
     guion: [ /* guion del programa, en orden: se edita en la botonera, en vivo */
       { tag: "Especial fin de año", tit: "Cierre de *año* 2026", sub: "El resumen de todo lo que pasó en *Hablemos de Mecánica*" },
-      { tag: "Resumen 2026", tit: "Lo mejor del *año*", sub: "Los momentos que nos dejó el *2026*" },
+      { tag: "Popurrí 2026", tit: "El *popurrí* del año", sub: "Un poco de todo lo que nos dejó el *2026*" },
+      { tag: "Popurrí 2026", tit: "Lo mejor del *año*", sub: "Los momentos que más disfrutamos" },
       { tag: "Resumen 2026", tit: "Los *invitados* del año", sub: "Gracias a todos los que pasaron por la mesa" },
       { tag: "Resumen 2026", tit: "Las *consultas* del año", sub: "Lo que más nos preguntaron" },
       { tag: "Resumen 2026", tit: "Anécdotas del *taller*", sub: "Las que no nos vamos a olvidar" },
@@ -578,6 +572,12 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     if (f && /^(Conductor|Conductora)$/.test(f.rol) && (x.rol === "Panelista" || x.rol === "Co-conductor")) x.rol = f.rol;
   });
   if (S.textos && Array.isArray(S.textos.sponsors)) S.textos.sponsors = S.textos.sponsors.filter(function (x) { return x.nom !== "MCA Mecánica" && x.nom !== "Instituto CEMA"; });
+  /* 28/12: cierre de año sin invitados. Se sacan una sola vez los de programas anteriores; los que se carguen después quedan */
+  if (S.textos && Array.isArray(S.textos.personas) && S.edicion !== VERSION) {
+    var ANTERIORES = ["Cristian Gobernatore", "Alejandro Garay", "Luciano Emanuel Garello", "Leonel Hernán González", "Florencia", "Pancho", "Nicolás"];
+    S.textos.personas = S.textos.personas.filter(function (x) { return !(/^Invitad[oa]$/.test(x.rol) && ANTERIORES.indexOf(x.nom) >= 0); });
+    S.edicion = VERSION; S.capa = null;
+  }
   /* Lo que se sumó de fábrica después de que el panel ya se usó: el equipo (si seguían los nombres de ejemplo) y los sponsors nuevos */
   /* el equipo: si seguían los nombres de ejemplo, o si solo tiene gente de la lista de fábrica, se completa con la lista de fábrica */
   if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido" || FABRICA.personas.some(function (f) { return f.nom === x.nom; }); }) &&
