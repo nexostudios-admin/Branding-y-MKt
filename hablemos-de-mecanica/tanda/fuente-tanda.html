@@ -101,7 +101,7 @@ em { font-style: normal; color: var(--amarillo); }
 <script>
 (function () {
   "use strict";
-  var S = window.SPONSORS, q = new URLSearchParams(location.search), e = q.get("e") || "apertura", i = Number(q.get("i") || 0);
+  var S = window.SPONSORS.filter(function (x) { return !x.soloVideo; }), q = new URLSearchParams(location.search), e = q.get("e") || "apertura", i = Number(q.get("i") || 0);
   var DUR = { apertura: 4500, sponsor: 5500, cierre: 6000, rotativa: Number(q.get("dur") || 87600) }[e];
   var c = document.getElementById("cont"), anims = [];
   var IG = '<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="13" fill="url(#ig)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3.4"/><circle cx="24" cy="24" r="6.4" fill="none" stroke="#fff" stroke-width="3.4"/><circle cx="32.6" cy="15.4" r="2.2" fill="#fff"/></svg>';

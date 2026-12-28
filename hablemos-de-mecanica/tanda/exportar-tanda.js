@@ -5,6 +5,7 @@ const { chromium } = require('playwright');
 const aqui = __dirname, orig = path.join(aqui, 'originales'), sal = path.join(aqui, 'exportado');
 const VIDEOS = [
   { src: 'volks-tootal.mp4', nombre: 'tanda-volks-tootal', q: { logo: '../assets/sponsors/hd/volks-total.jpg', fondo: '#ffffff', txt: 'Repuestos para tu *Volkswagen* · Ituzaingó' } },
+  { src: 'condistelec.mp4', nombre: 'tanda-condistelec', q: { logo: '../assets/sponsors/hd/condistelec.jpg', fondo: '#0360b0', txt: 'Red *GPSTaller.com* · De\u00a0La\u00a0Quiaca a\u00a0Ushuaia' } },
   { src: 'liqui-moly.mov', nombre: 'tanda-liqui-moly', q: {} },
   { src: 'liqui-moly-2.mov', nombre: 'tanda-liqui-moly-2', q: {} },
   { src: 'liqui-moly-horizontal.mov', nombre: 'tanda-liqui-moly-horizontal', horizontal: true }

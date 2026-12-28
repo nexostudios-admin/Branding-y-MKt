@@ -7,7 +7,7 @@
 const path = require('path'), fs = require('fs'), { spawn, execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const aqui = __dirname, sal = path.join(aqui, 'exportado'), tmp = path.join(aqui, '_partes'), FPS = 30;
-const VIDEOS = ['tanda-volks-tootal.mp4', 'tanda-liqui-moly.mp4', 'tanda-liqui-moly-2.mp4', 'tanda-liqui-moly-horizontal.mp4'].map(f => path.join(sal, f));
+const VIDEOS = ['tanda-volks-tootal.mp4', 'tanda-condistelec.mp4', 'tanda-liqui-moly.mp4', 'tanda-liqui-moly-2.mp4', 'tanda-liqui-moly-horizontal.mp4'].map(f => path.join(sal, f));
 const BOXES = path.join(aqui, 'audio', 'boxes.wav');
 const dura = f => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -26,9 +26,11 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
   console.log('Logos en grande:', D, 's,', N, 'cuadros; videos:', VIDEOS.map(f => dura(f).toFixed(1) + ' s').join(' + '));
 
   // 2) Placas de los sponsors en grande, cuadro por cuadro, en 3 partes a la vez
-  const b = await chromium.launch(), PARTES = 3, tramos = [];
+  const PARTES = 4, tramos = []; // con --reusar no se vuelven a hacer las placas (si solo cambió un video)
+  const reusar = process.argv.includes('--reusar') && [0, 1, 2, 3].every(k => fs.existsSync(path.join(tmp, `placas-${k}.mp4`)));
+  const b = await chromium.launch();
   for (let k = 0; k < PARTES; k++) tramos.push([Math.round(N * k / PARTES), Math.round(N * (k + 1) / PARTES)]);
-  await Promise.all(tramos.map(async ([desde, hasta], k) => {
+  if (!reusar) await Promise.all(tramos.map(async ([desde, hasta], k) => {
     const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
     await p.goto('file://' + path.join(aqui, 'fuente-tanda.html') + '?exportar&e=rotativa&grande&dur=' + Math.round(D * 1000));
     await p.evaluate(() => window.__listo); await p.waitForTimeout(300);
@@ -45,6 +47,8 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
   await b.close();
   fs.writeFileSync(path.join(tmp, 'lista.txt'), tramos.map((_, k) => `file 'placas-${k}.mp4'`).join('\n'));
 
+  if (process.argv.includes('--solo-placas')) return console.log('placas listas');
+
   // 3) Todo junto: videos (con su sonido) y después los logos con el ambiente de boxes, con fundidos en cada corte
   const n = VIDEOS.length;
   const vids = VIDEOS.map((_, k) => `[${k}:v]fps=${FPS},scale=1920:1080,setsar=1,format=yuv420p[v${k}];[${k}:a]aresample=48000,aformat=channel_layouts=stereo[a${k}]`).join(';');
@@ -58,6 +62,5 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
     '-filter_complex', filtro, '-map', '[v]', '-map', '[a]',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '4M', '-bufsize', '8M', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', final]);
-  fs.rmSync(tmp, { recursive: true, force: true });
   console.log('listo', final, dura(final).toFixed(1) + ' s');
 })();

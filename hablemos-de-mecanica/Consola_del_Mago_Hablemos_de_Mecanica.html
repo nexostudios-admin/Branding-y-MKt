@@ -3526,7 +3526,7 @@ var Sala = (function () {
   /* ---------- vMix directo: la botonera (o el panel) le pide a vMix que lleve su Web Browser input al link de la salida
      con todo el estado adentro (función BrowserNavigate de la API de vMix, puerto 8088). No depende de internet. ---------- */
   var CLAVE_VMIX = "hablemos-de-mecanica-vmix";
-  var VM = { on: true, dir: "http://192.168.1.34:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", programa: "" };
+  var VM = { on: true, dir: "http://192.168.1.34:8088", input: "Grafica", previa: "", volvemos: "", tanda: "", resumen: "", programa: "" };
   try { Object.assign(VM, JSON.parse(localStorage.getItem(CLAVE_VMIX) || "{}")); } catch (e) {}
   if (/^(https?:\/\/)?(127\.0\.0\.1|localhost)(:8088)?\/?$/i.test(String(VM.dir || "").trim())) VM.dir = "http://192.168.1.34:8088"; /* la vMix del estudio está en 192.168.1.34 */
   function vmGuardar() { try { localStorage.setItem(CLAVE_VMIX, JSON.stringify(VM)); } catch (e) {} }
@@ -3565,6 +3565,10 @@ var Sala = (function () {
     }
     return fetch(vmBase() + "/api/?" + q.toString(), { mode: "no-cors", cache: "no-store" })
       .then(function () { vmPintar(true); return true; }, function () { vmPintar(false); return false; });
+  }
+  function vmCortar(que, input) { /* el resumen del año va siempre desde el principio */
+    if (que !== "resumen") return vmix("CutDirect", { Input: input });
+    vmix("Restart", { Input: input }).then(function () { vmix("CutDirect", { Input: input }); vmix("Play", { Input: input }); });
   }
   function linkSalida(conEstado) {
     /* abierta desde un archivo en la compu: vMix carga la salida desde la web publicada */
@@ -3620,6 +3624,7 @@ var Sala = (function () {
         '<button type="button" class="bt vmix" data-v="previa"><b>Loop de previa</b><span>Corta a ese input</span></button>' +
         '<button type="button" class="bt vmix" data-v="volvemos"><b>Ya volvemos</b><span>Corta a ese input</span></button>' +
         '<button type="button" class="bt vmix" data-v="tanda"><b>Tanda</b><span>Corta a ese input</span></button>' +
+        '<button type="button" class="bt vmix" data-v="resumen"><b>Resumen del año</b><span>Video de cierre de temporada</span></button>' +
         '<button type="button" class="bt vmix" data-v="programa"><b>Volver al programa</b><span>Corta a la cámara</span></button>' +
         '<button type="button" class="bt vmix" data-v="ovin"><b>Gráfica al Overlay 1</b><span>Una vez, al empezar</span></button>' +
         '<button type="button" class="bt vmix" data-v="recargar"><b>Mandar todo de nuevo</b><span>Si vMix se desfasó</span></button>' +
@@ -3635,12 +3640,13 @@ var Sala = (function () {
           '<div><label for="bt-previa">Input del loop de previa</label><input id="bt-previa" type="text" autocomplete="off" placeholder="ej. Previa o 3"></div>' +
           '<div><label for="bt-volvemos">Input de “Ya volvemos”</label><input id="bt-volvemos" type="text" autocomplete="off" placeholder="ej. Volvemos o 4"></div>' +
           '<div><label for="bt-tanda">Input de la tanda</label><input id="bt-tanda" type="text" autocomplete="off" placeholder="ej. Tanda o 5"></div>' +
+          '<div><label for="bt-resumen">Input del resumen del año</label><input id="bt-resumen" type="text" autocomplete="off" placeholder="ej. Resumen o 6"></div>' +
           '<div><label for="bt-programa">Input de la cámara / programa</label><input id="bt-programa" type="text" autocomplete="off" placeholder="ej. 1"></div>' +
         '</div>' +
         '<p class="nota">Si vMix está en otra compu, poné su IP (ej. http://192.168.0.20:8088) y abrí la botonera desde el archivo descargado (<a href="' + location.href.split(/[?#]/)[0] + '" download="Hablemos_de_Mecanica_botonera.html" style="color:#ff6a70">bajar</a>): desde la web segura el navegador no deja hablar con otra compu. Igual queda la sala por internet como respaldo.</p>' +
       '</details>' +
       '<div class="bt-pie"><span>Una producción de</span><img src="' + nexo + '" alt="Nexo Studios"></div>';
-    ["dir", "input", "previa", "volvemos", "tanda", "programa"].forEach(function (k) { $("bt-" + k).value = VM[k] || ""; });
+    ["dir", "input", "previa", "volvemos", "tanda", "resumen", "programa"].forEach(function (k) { $("bt-" + k).value = VM[k] || ""; });
     $("bt-panel").addEventListener("click", function () { editor(!document.body.classList.contains("editando")); });
     $("bt-salir").addEventListener("click", salir);
     $("bt-cel").addEventListener("click", celular);
@@ -3660,14 +3666,14 @@ var Sala = (function () {
       else if (b.dataset.v && vmOk === false && sala && sala.codigo()) salaVmix("@" + b.dataset.v); /* celular: lo hace la compu de vMix, con sus propios inputs */
       else if (b.dataset.v === "ovin") vmix("OverlayInput1In", { Input: VM.input });
       else if (b.dataset.v === "recargar") vmixEnviar(true);
-      else if (b.dataset.v) { var inp = VM[b.dataset.v]; if (!inp) { $("bt-conf").open = true; $("bt-" + b.dataset.v).focus(); return; } vmix("CutDirect", { Input: inp }); }
+      else if (b.dataset.v) { var inp = VM[b.dataset.v]; if (!inp) { $("bt-conf").open = true; $("bt-" + b.dataset.v).focus(); return; } vmCortar(b.dataset.v, inp); }
     });
     bo.addEventListener("input", function (ev) {
       var el = ev.target, id = el.id, L = S.textos.libre;
       if (el.dataset.gc) { var fila = S.textos.guion[+el.dataset.i]; if (!fila) return; fila[el.dataset.gc] = el.value; guardar(); render(); return; }
       if (id === "bx-tag") L.tag = el.value; else if (id === "bx-tit") L.tit = el.value; else if (id === "bx-sub") L.sub = el.value;
       else if (id === "bt-vistas") S.vistas = Math.max(0, Number(el.value) || 0);
-      else if (/^bt-(dir|input|previa|volvemos|tanda|programa)$/.test(id)) { VM[id.slice(3)] = el.value.trim(); vmGuardar(); if (id === "bt-dir") vmPintar(null); return; }
+      else if (/^bt-(dir|input|previa|volvemos|tanda|resumen|programa)$/.test(id)) { VM[id.slice(3)] = el.value.trim(); vmGuardar(); if (id === "bt-dir") vmPintar(null); return; }
       else return;
       guardar(); render();
     });
@@ -3755,7 +3761,7 @@ var Sala = (function () {
         if (!v) vmix(d.f, d.p);
         else if (v === "ovin") vmix("OverlayInput1In", { Input: VM.input });
         else if (v === "recargar") vmixEnviar(true);
-        else if (VM[v]) vmix("CutDirect", { Input: VM[v] });
+        else if (VM[v]) vmCortar(v, VM[v]);
       }
       return;
     }

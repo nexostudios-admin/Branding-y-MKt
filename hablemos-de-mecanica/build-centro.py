@@ -25,6 +25,7 @@ def tarjeta_video(r, titulo, nota, loop=True):
     return f'''<figure class="vid"><video src="{r}" poster="{portada(r)}" controls preload="none" {"loop" if loop else ""} playsinline></video>
 <figcaption><b>{html.escape(titulo)}</b><span>{html.escape(nota)}</span><a href="{r}" download>Descargar · {mb(r)}</a></figcaption></figure>'''
 
+RES = "cierre/exportado/Hablemos_de_Mecanica_resumen_primera_temporada.mp4"
 loops = [("loops/Hablemos_de_Mecanica_loop_previa.mp4", "Previa · antes de salir al aire", "30 s · 1080p60 · con sonido de motor · en loop"),
          ("loops/Hablemos_de_Mecanica_loop_ya_volvemos.mp4", "Ya volvemos · tanda", "20 s · 1080p60 · con sonido de motor · en loop")]
 trivia = [f for f in lista("trivia/exportado", ".mp4")]
@@ -55,6 +56,9 @@ partes.append(f'''<section id="vivo" class="hero"><div class="hero-txt"><span cl
 if sponsors:
     partes.append('<section id="sponsors"><h2><span class="tag">Sponsors</span> Zócalos para pasar durante el programa</h2><p class="nota">Cada sponsor tiene su zócalo con la marca del programa. En el panel de gráfica salen con su tecla (o con su botón) y el <b>rotador</b> (tecla J) los va pasando solo abajo a la derecha. Tocá uno para bajar el PNG.</p><div class="grilla tres">' +
         "".join(f'<a class="png" href="png/{f}" download><img class="zp" src="png/{f}" alt="" loading="lazy"><span>{html.escape(nombre(f)[len(f.split("-")[1]) + 9:].title())}<kbd>{TECLAS[int(f.split("-")[1]) - 1] if int(f.split("-")[1]) <= 10 else "Panel"}</kbd></span></a>' for f in sponsors) + "</div></section>")
+if hay(RES):
+    partes.append('<section id="cierre"><h2><span class="tag">Hoy</span> Cierre de la primera temporada</h2><p class="nota">El resumen del año a pantalla completa. En vMix: <i>Add Input → Video</i>, <b>sin</b> Loop. En la consola, poné ese input en <i>Conectar con vMix → Input del resumen del año</i> y largalo con el botón <b>Resumen del año</b>: arranca siempre desde el principio. Antes, sacá la mosca y el zócalo.</p><div class="grilla dos">' +
+                  tarjeta_video(RES, "Resumen · primera temporada 2026", "1 min 12 s · 1080p · con música", False) + "</div></section>")
 partes.append('<section id="loops"><h2><span class="tag">Loops</span> Pantalla completa con sonido</h2><p class="nota">En vMix: <i>Add Input → Video</i> y tildar <b>Loop</b>. Empalman sin corte.</p><div class="grilla dos">' +
               "".join(tarjeta_video(r, t, n) for r, t, n in loops if hay(r)) + "</div></section>")
 if trivia:
@@ -67,8 +71,9 @@ if any(hay(r) for r, _, _ in ml):
                   "".join(tarjeta_video(r, t, n, False) for r, t, n in ml if hay(r)) +
                   "".join(f'<a class="png" href="{r}" download><img src="{r}" alt="" loading="lazy"><span>{t}</span></a>' for r, t in [("liqui-moly/exportado/liqui-moly-mercadolibre-placa.png", "Placa pantalla completa"), ("liqui-moly/exportado/liqui-moly-mercadolibre-zocalo.png", "Zócalo con QR (transparente)")] if hay(r)) +
                   "</div></section>")
-tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "3 min 27 s · 1080p · todo en pantalla grande: primero los videos de las marcas, después los 11 sponsors uno por vez"),
+tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "3 min 52 s · 1080p · todo en pantalla grande: primero los videos de las marcas (con el nuevo de Condistelec), después los demás sponsors uno por vez"),
          ("tanda/exportado/tanda-volks-tootal.mp4", "Volks-Tootal · publicidad", "78 s · 1080p · video vertical en marco horizontal"),
+         ("tanda/exportado/tanda-condistelec.mp4", "Condistelec · GPS Taller", "25 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly.mp4", "Liqui Moly · publicidad", "9 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly-2.mp4", "Liqui Moly · publicidad 2", "15 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly-horizontal.mp4", "Liqui Moly · publicidad 3", "17 s · 1080p · pantalla completa")]

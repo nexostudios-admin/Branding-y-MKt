@@ -1,0 +1,82 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Hablemos de Mecánica · Cierre de temporada</title>
+<!-- Resumen del año a pantalla completa (1920×1080). Las fotos y sus tiempos salen de fotos.py. Todo depende de __t(ms): se exporta con exportar-cierre.js -->
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root { --rojo:#e3161f; --rojo-osc:#8f0a10; --amarillo:#ffc21a; --display:"Russo One",sans-serif; --cond:"Barlow Condensed",sans-serif;
+  --cromo:linear-gradient(180deg,#fff 0%,#eef1f3 38%,#a9b1b8 49%,#7f878e 52%,#dfe4e7 64%,#fff 100%);
+  --cuadros:conic-gradient(#f4f6f7 25%,#0c0c0c 0 50%,#f4f6f7 0 75%,#0c0c0c 0); }
+html,body { margin:0; width:1920px; height:1080px; overflow:hidden; background:#000; color:#fff; }
+.c { position:absolute; inset:0; }
+#fondo img { position:absolute; inset:-40px; width:2000px; height:1160px; object-fit:cover; }
+#velo { background:linear-gradient(90deg,rgba(6,6,8,.96) 0,rgba(6,6,8,.9) 560px,rgba(6,6,8,.45) 900px,rgba(6,6,8,.5)); }
+#luz { background:radial-gradient(ellipse 40% 55% at 15% 40%,rgba(227,22,31,.5),transparent 75%); }
+.brasa { position:absolute; width:5px; height:5px; border-radius:50%; background:#ff8a3a; box-shadow:0 0 8px 3px rgba(255,90,20,.6); }
+#lado { position:absolute; left:0; top:0; width:600px; height:1080px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; box-sizing:border-box; padding:0 40px 20px 50px; }
+#lado .logo { width:430px; filter:drop-shadow(0 16px 28px rgba(0,0,0,.8)); margin-bottom:34px; }
+.tag { display:inline-block; font:italic 800 36px var(--cond); letter-spacing:.13em; text-transform:uppercase; padding:6px 34px 5px; background:linear-gradient(180deg,#ff2a32,var(--rojo) 55%,#b30f16); clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%); white-space:nowrap; }
+.cromo { font-family:var(--display); text-transform:uppercase; line-height:1; background:var(--cromo); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 4px 0 var(--rojo-osc)) drop-shadow(0 10px 18px rgba(0,0,0,.7)); }
+.cromo em { font-style:normal; background:linear-gradient(180deg,#ff6b6b,var(--rojo) 50%,#a80c12); -webkit-background-clip:text; background-clip:text; }
+#lado .tit { font-size:74px; margin:26px 0 10px; }
+.ano { font:400 128px/1 var(--display); color:var(--amarillo); text-shadow:0 5px 0 #7a4b00,0 0 44px rgba(255,150,20,.5); }
+#cinta { position:absolute; left:600px; top:0; width:20px; height:1080px; background:var(--cuadros) 0 0/20px 20px; }
+.foto { position:absolute; left:1270px; top:532px; border-radius:12px; overflow:hidden; background:#000; box-shadow:0 0 0 5px #dfe4e7,0 0 0 8px #3a3f45,0 0 70px rgba(227,22,31,.55),0 30px 60px rgba(0,0,0,.7); }
+.foto img { width:100%; height:100%; display:block; object-fit:cover; }
+#avance { position:absolute; left:0; bottom:0; height:12px; width:1920px; background:rgba(0,0,0,.6); }
+#avance i { display:block; height:100%; width:100%; transform-origin:left; background:linear-gradient(90deg,var(--rojo-osc),var(--rojo) 40%,#ff3a40); }
+.placa { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.placa .tapa { position:absolute; inset:0; background:radial-gradient(ellipse 75% 75% at 50% 45%,rgba(12,8,10,.72),rgba(4,4,6,.95)); }
+.placa .logo { width:560px; position:relative; filter:drop-shadow(0 18px 34px rgba(0,0,0,.8)); }
+.placa > * { position:relative; } .placa .tapa { position:absolute; }
+.placa .tag { font-size:46px; margin:26px 0 24px; } .placa .cromo { font-size:132px; }
+.placa .sub { font:700 48px var(--cond); margin-top:26px; letter-spacing:.03em; } .placa .sub em { font-style:normal; color:var(--amarillo); }
+.band { position:absolute !important; width:2200px; height:66px; left:-140px; background:var(--cuadros) 0 0/33px 33px; }
+#flash { background:#fff; }
+</style></head><body>
+<div class="c" id="fondo"></div><div class="c" id="velo"></div><div class="c" id="luz"></div><div class="c" id="brasas"></div>
+<div id="fotos"></div>
+<div id="lado"><img class="logo" src="../assets/logo-loop.png"><span class="tag">Cierre de temporada</span><div class="tit cromo">Primera<br><em>temporada</em></div><div class="ano">2026</div></div>
+<div id="cinta"></div><div id="avance"><i></i></div>
+<div class="c placa" id="abre"><div class="tapa"></div><div class="band" style="top:0"></div><div class="band" style="bottom:0"></div><img class="logo" src="../assets/logo-loop.png"><span class="tag">Así fue nuestro 2026</span><div class="cromo">Cierre de la<br><em>primera temporada</em></div></div>
+<div class="c placa" id="cierra"><div class="tapa"></div><div class="band" style="top:0"></div><div class="band" style="bottom:0"></div><img class="logo" src="../assets/logo-loop.png"><span class="tag">Primera temporada · 2026</span><div class="cromo">¡Gracias por<br><em>acompañarnos!</em></div><div class="sub">Instagram <em>@hablemosdemecanica06</em> &nbsp;·&nbsp; YouTube <em>@HablemosDeMecanica06</em></div></div>
+<div class="c" id="flash"></div>
+<script src="fotos/fotos.js"></script>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); }, F = window.FOTOS, FIN = window.FIN, ABRE = 3.7, OUT = 6.5, TOTAL = FIN + OUT;
+  var n2 = function (n) { return ("0" + n).slice(-2); }, lim = function (x) { return Math.max(0, Math.min(1, x)); };
+  var sal = function (x) { x = lim(x); return 1 - Math.pow(1 - x, 3); }, ida = function (x) { x = lim(x); return x * x * x; };
+  $("fondo").innerHTML = F.map(function (f, i) { return '<img src="fotos/' + n2(i) + '-fondo.jpg">'; }).join("");
+  $("fotos").innerHTML = F.map(function (f, i) { var w = Math.min(1180, 930 * f.p), h = w / f.p; return '<div class="foto" style="width:' + w + 'px;height:' + h + 'px;margin:' + -h / 2 + 'px 0 0 ' + -w / 2 + 'px"><img src="fotos/' + n2(i) + '.jpg"></div>'; }).join("");
+  var fo = $("fondo").children, fs = $("fotos").children, sem = 7; function az() { sem = sem * 16807 % 2147483647; return sem / 2147483647; }
+  var B = []; for (var k = 0; k < 44; k++) { var b = document.createElement("i"); b.className = "brasa"; $("brasas").appendChild(b); B.push({ el: b, x: az() * 1920, f: az(), v: 60 + az() * 120, a: 15 + az() * 40, o: .3 + az() * .6 }); }
+  function entra(el, t, seg, desde) { var e = sal((t - desde) / seg); return e; }
+  function placa(p, t, dSal) { /* t: segundos desde que entra; dSal: cuándo sale (o Infinity) */
+    var on = t >= 0 && t < dSal + .45; p.style.display = on ? "flex" : "none"; if (!on) return;
+    p.style.opacity = lim(t / .35) * (1 - ida((t - dSal) / .45));
+    var L = p.querySelector(".logo"), T = p.querySelector(".tag"), C = p.querySelector(".cromo"), S = p.querySelector(".sub"), e = sal((t - .1) / .6);
+    L.style.opacity = e; L.style.transform = "scale(" + (1.7 - .7 * e + t * .006) + ") rotate(" + (-8 * (1 - e)) + "deg)";
+    e = sal((t - .55) / .45); T.style.opacity = e; T.style.transform = "translateX(" + -90 * (1 - e) + "px)";
+    e = sal((t - .8) / .5); C.style.opacity = e; C.style.transform = "translateY(" + 60 * (1 - e) + "px) scale(" + (1 + t * .008) + ")";
+    if (S) { e = sal((t - 1.3) / .5); S.style.opacity = e; }
+    p.querySelectorAll(".band").forEach(function (b, k) { b.style.transform = "translateX(" + (k ? -1 : 1) * (t * 33 % 66) + "px)"; });
+  }
+  window.__dur = TOTAL * 1000; window.__abre = ABRE;
+  window.__t = function (ms) {
+    var t = ms / 1000, i = 0; while (i + 1 < F.length && F[i + 1].t <= t) i++;
+    var ini = i ? F[i].t : ABRE - .1, fin = i + 1 < F.length ? F[i + 1].t : FIN, u = t - ini, e = sal(u / .28);
+    for (var k = 0; k < F.length; k++) { var on = k === i; fo[k].style.display = fs[k].style.display = on ? "" : "none"; }
+    fo[i].style.transform = "scale(" + (1.03 + .012 * Math.max(0, u)) + ")";
+    fs[i].style.opacity = sal((u + .06) / .16);
+    fs[i].style.transform = "scale(" + (.93 + .07 * e) + ") rotate(" + (i % 2 ? 1 : -1) * 1.6 * (1 - e) + "deg)";
+    fs[i].firstChild.style.transform = "scale(" + (1.0 + .05 * lim(u / Math.max(1.2, fin - ini))) + ")";
+    var pl = 1 - lim((t - FIN + .3) / .3); $("lado").style.opacity = sal((t - ABRE) / .6) * pl; $("cinta").style.opacity = lim((t - ABRE + .1) / .3) * pl; $("lado").style.transform = "translateX(" + -80 * (1 - sal((t - ABRE) / .6)) + "px)";
+    $("cinta").style.backgroundPosition = "0 " + (t * 40 % 40) + "px"; $("avance").firstChild.style.transform = "scaleX(" + lim(t / FIN) + ")";
+    $("luz").style.opacity = .75 + .25 * Math.sin(t * 2.4);
+    B.forEach(function (b) { var y = 1100 - ((b.f * 1160 + t * b.v) % 1160); b.el.style.transform = "translate(" + (b.x + Math.sin(t * 1.3 + b.f * 9) * b.a) + "px," + y + "px)"; b.el.style.opacity = b.o * Math.min(1, y / 500); });
+    placa($("abre"), t + .001, ABRE); placa($("cierra"), t - FIN + .3, Infinity);
+    var fl = i ? .3 * (1 - lim(u / .18)) : 0; if (t > FIN) fl = 0; $("flash").style.opacity = fl;
+    document.body.style.opacity = lim(t / .3) * (1 - lim((t - TOTAL + .7) / .6));
+  };
+  window.__listo = Promise.all([document.fonts.ready].concat(Array.prototype.map.call(document.images, function (m) { return m.decode(); }))); window.__t(0);
+})();
+</script></body></html>

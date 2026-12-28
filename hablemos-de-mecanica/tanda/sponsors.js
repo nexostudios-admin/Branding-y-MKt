@@ -1,11 +1,12 @@
 /* Sponsors de la tanda (mismo orden que la gráfica). logo: archivo en assets/sponsors/ (vacío = va el nombre en cromo).
-   fondo: color de la caja del logo. ig: usuario de Instagram sin @. wa: WhatsApp. dato: una línea (entre asteriscos va en amarillo). */
+   fondo: color de la caja del logo. ig: usuario de Instagram sin @. wa: WhatsApp. dato: una línea (entre asteriscos va en amarillo).
+   soloVideo: sale con su video en la tanda y no con la placa del logo. */
 window.SPONSORS = [
   { nom: "Volks-Tootal", logo: "volks-total.jpg", fondo: "#ffffff", dato: "Repuestos para tu *Volkswagen* · Ituzaingó" },
   { nom: "Mariano", logo: "mariano.jpg", fondo: "#03060d", dato: "Climatización automotriz · *aire acondicionado y calefacción*", wa: "11 3158-2068" },
   { nom: "TurboGama", logo: "turbogama.jpg", fondo: "#ffffff" },
   { nom: "EPROM", logo: "eprom.jpg", fondo: "#ffffff", ig: "epromchiptuning" },
-  { nom: "Condistelec", logo: "condistelec.jpg", fondo: "#0360b0", ig: "condistelec" },
+  { nom: "Condistelec", logo: "condistelec.jpg", fondo: "#0360b0", ig: "condistelec", soloVideo: true },
   { nom: "Autodiagnóstico", logo: "autodiagnostico.jpg", fondo: "#000000" },
   { nom: "Car Detailing", logo: "sird.jpg", fondo: "#000000" },
   { nom: "Red Eyes Gamestore", logo: "red-eyes.jpg", fondo: "#010000", ig: "red_eyes_gamestore" },
