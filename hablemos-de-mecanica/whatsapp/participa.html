@@ -1,0 +1,16 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Russo+One&display=swap" rel="stylesheet">
+<!-- QR del WhatsApp de Nexo para que la gente participe. #placa: pantalla completa. #chico: abajo a la derecha, transparente. Exportar: node whatsapp/exportar-participa.js -->
+<style>body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:#fff;font-family:"Barlow Condensed"}
+.tag{display:inline-block;font:italic 800 42px "Barlow Condensed";letter-spacing:.12em;text-transform:uppercase;padding:7px 40px 6px;background:linear-gradient(180deg,#ff2a32,#e3161f 55%,#b30f16);clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.qr{background:#fff;border-radius:22px;display:block}
+#placa{position:absolute;inset:0;background:radial-gradient(circle at 74% 50%,#7a0b12,#1a0507 48%,#0b0b0d 80%)}
+.b{position:absolute;left:0;right:0;height:40px;background:conic-gradient(#f4f6f7 25%,#0c0c0c 0 50%,#f4f6f7 0 75%,#0c0c0c 0) 0 0/40px 40px}
+.i{position:absolute;left:70px;top:40px;width:900px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center}
+h1{margin:0;font:400 92px/1.04 "Russo One";text-transform:uppercase}h1 em{font-style:normal;color:#ffc21a}
+.p{font:700 50px/1.12 "Barlow Condensed"}.n{font:800 76px/1 "Barlow Condensed";background:#25d366;color:#06240f;border-radius:18px;padding:14px 38px;white-space:nowrap}
+#placa .qr{position:absolute;right:90px;top:130px;width:820px;height:820px;box-shadow:0 0 0 8px #e3161f,0 0 90px rgba(227,22,31,.7)}
+#chico{position:absolute;right:50px;bottom:60px;width:340px;padding:16px;box-sizing:border-box;background:#111216;border:4px solid #e3161f;border-radius:20px;text-align:center}
+#chico .qr{width:300px;height:300px;border-radius:12px}#chico b{display:block;font:400 32px/1.1 "Russo One";margin:12px 0 4px;text-transform:uppercase}#chico span{font:800 34px "Barlow Condensed";color:#ffc21a}</style>
+<div id="placa"><div class="b" style="top:0"></div><div class="b" style="bottom:0"></div><div class="i"><img src="../assets/logo-loop.png" width="400"><span class="tag">En vivo</span><h1>¡Participá<br><em>en vivo!</em></h1><div class="p">Escaneá el QR con la cámara del celu<br>y mandanos tu mensaje por WhatsApp</div><div class="n">+54 9 11 7343-4292</div></div><img class="qr" src="qr-participa.svg"></div>
+<div id="chico"><img class="qr" src="qr-participa.svg"><b>Participá</b><span>11 7343-4292</span></div>
+<script>document.getElementById(location.hash=="#chico"?"placa":"chico").remove()</script></html>
