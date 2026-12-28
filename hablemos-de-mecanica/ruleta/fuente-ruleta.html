@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ruleta · Hablemos de Mecánica</title>
+<!-- Ruleta para sorteos en vivo. Sin # es el panel del mago (lista editable, premio, Girar); #salida es la pantalla 1920×1080 para vMix.
+     Se arma con: python3 ruleta/build-ruleta.py -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Russo+One&display=swap" rel="stylesheet">
+<style>
+:root { --rojo:#e3161f; --amarillo:#ffc21a; --display:"Russo One",Arial,sans-serif; --cond:"Barlow Condensed",Arial,sans-serif; --cuadros:conic-gradient(#f4f6f7 25%,#0c0c0c 0 50%,#f4f6f7 0 75%,#0c0c0c 0); }
+* { box-sizing:border-box; } body { margin:0; background:#08090b; color:#fff; font:600 18px/1.3 var(--cond); } [hidden] { display:none !important; }
+/* ---- pantalla ---- */
+#marco { position:relative; aspect-ratio:16/9; overflow:hidden; background:#0b0b0d; }
+#esc { position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; overflow:hidden; background:radial-gradient(circle at 29% 50%,#7a0b12,#1d0508 45%,#0b0b0d 78%); }
+.banda { position:absolute; left:0; right:0; top:0; height:30px; background:var(--cuadros) 0 0/30px 30px; } .banda.ab { top:auto; bottom:0; }
+#rueda { position:absolute; left:85px; top:70px; width:940px; height:940px; border-radius:50%; box-shadow:0 0 0 14px #15171b,0 0 0 20px #cfd5da,0 0 110px rgba(227,22,31,.65); }
+#rueda canvas { width:100%; height:100%; display:block; border-radius:50%; will-change:transform; }
+#eje { position:absolute; left:455px; top:440px; width:200px; height:200px; border-radius:50%; background:#0d0e11; border:8px solid #cfd5da; display:grid; place-items:center; box-shadow:0 10px 40px rgba(0,0,0,.7); } #eje img { width:172px; }
+#flecha { position:absolute; left:985px; top:490px; width:105px; height:100px; background:linear-gradient(180deg,#ffe08a,var(--amarillo) 45%,#b97800); clip-path:polygon(0 50%,100% 0,78% 50%,100% 100%); filter:drop-shadow(0 6px 10px #000); transform-origin:90% 50%; }
+#der { position:absolute; left:1110px; top:50px; width:760px; height:980px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; text-align:center; }
+.tag { font:italic 800 38px/1 var(--cond); letter-spacing:.12em; text-transform:uppercase; padding:10px 38px 9px; background:linear-gradient(180deg,#ff2a32,var(--rojo) 55%,#b30f16); clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%); }
+#tit { font:400 66px/1.05 var(--display); text-transform:uppercase; max-width:760px; overflow-wrap:anywhere; } #tit em, #premio em { font-style:normal; color:var(--amarillo); }
+#premio { font:700 42px/1.1 var(--cond); max-width:740px; overflow-wrap:anywhere; }
+#qr { width:380px; height:380px; background:#fff; border-radius:18px; padding:14px; box-shadow:0 0 0 7px var(--rojo); } #qr svg { width:100%; height:100%; display:block; }
+#cta { font:700 38px/1.1 var(--cond); } #tel { font:800 62px/1 var(--cond); background:#25d366; color:#06240f; border-radius:16px; padding:12px 30px; white-space:nowrap; }
+#cant { font:700 32px/1 var(--cond); color:#c9ced3; }
+#pasa { position:absolute; left:1110px; top:440px; width:760px; height:200px; display:grid; place-items:center; background:#0d0e11; border:6px solid var(--amarillo); border-radius:20px; font:400 70px/1.05 var(--display); text-align:center; padding:0 24px; overflow:hidden; }
+#esc.gira #der > :not(.tag):not(#tit) { visibility:hidden; }
+#esc.gira #der { justify-content:flex-start; padding-top:90px; }
+#gano { position:absolute; inset:0; background:radial-gradient(circle,#8f0a10ee,#0b0b0df5 75%); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:34px; text-align:center; animation:ap .4s both; }
+#gano img { width:360px; } #gano .n { font:400 150px/1.02 var(--display); color:var(--amarillo); max-width:1700px; overflow-wrap:anywhere; text-shadow:0 6px 0 #7a4b00; animation:late 1.4s ease-in-out infinite; } #gano .p { font:700 58px/1.1 var(--cond); max-width:1600px; }
+#gano .tag { font-size:64px; padding:16px 60px 14px; } #papel { position:absolute; inset:0; width:1920px; height:1080px; pointer-events:none; }
+@keyframes ap { from { opacity:0; } } @keyframes late { 50% { transform:scale(1.04); } }
+/* ---- salida ---- */
+body.salida { overflow:hidden; } body.salida #panel, body.salida #cab { display:none; } body.salida #todo { display:block; padding:0; max-width:none; } body.salida #marco { width:100vw; height:100vh; aspect-ratio:auto; border:0; border-radius:0; }
+/* ---- panel ---- */
+#cab { display:flex; align-items:center; gap:14px; padding:12px 20px; border-bottom:2px solid var(--rojo); flex-wrap:wrap; } #cab img { width:80px; } #cab h1 { font:400 26px/1 var(--display); margin:0; text-transform:uppercase; flex:1; }
+#vm { padding:8px 14px; border-radius:99px; background:#17191d; } #vm.ok { color:#5fe08f; } #vm.mal { color:#ff8d8d; }
+#todo { display:grid; grid-template-columns:minmax(330px,430px) 1fr; gap:20px; padding:18px 20px; align-items:start; } #vista { position:sticky; top:12px; } #marco { border:1px solid #30343a; border-radius:10px; }
+label { display:block; margin:12px 0 4px; color:#b9bec4; } input[type=text], textarea { width:100%; background:#121418; color:#fff; border:1px solid #363b42; border-radius:9px; padding:10px 12px; font:600 19px/1.35 var(--cond); } textarea { min-height:230px; resize:vertical; }
+button { font:700 19px/1 var(--cond); color:#fff; background:#22262c; border:1px solid #40464e; border-radius:10px; padding:13px 16px; cursor:pointer; } button:hover { background:#2d323a; } button:disabled { opacity:.4; cursor:default; }
+:focus-visible { outline:3px solid var(--amarillo); outline-offset:2px; }
+.fila { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; } .fila > button { flex:1; } .fila input { flex:3; width:auto; min-width:0; }
+#b-girar { width:100%; font:400 40px/1 var(--display); padding:22px; margin-top:14px; background:linear-gradient(180deg,#ff2a32,var(--rojo) 55%,#a70d14); border:0; } #b-cerrar { width:100%; margin-top:8px; background:var(--amarillo); color:#221600; border:0; }
+.chk { display:flex; gap:9px; align-items:center; margin-top:12px; color:#fff; } .chk input { width:20px; height:20px; } .nota { color:#a4aab1; font-size:17px; margin:8px 0; } #aviso { color:#ffd76a; min-height:24px; margin:8px 0 0; } details { margin-top:16px; border-top:1px solid #2a2e34; padding-top:12px; } summary { cursor:pointer; } #hist { margin:6px 0; padding-left:22px; }
+@media (max-width:900px) { #todo { grid-template-columns:1fr; } #vista { position:static; order:-1; } }
+</style></head><body>
+<header id="cab"><img src="{{IMG:logo.png}}" alt=""><h1>Ruleta del sorteo</h1><span id="vm">vMix</span></header>
+<div id="todo">
+<section id="panel">
+  <button type="button" id="b-girar">¡Girar!</button>
+  <button type="button" id="b-cerrar" hidden>Cerrar ganador y seguir</button>
+  <div class="fila"><button type="button" id="b-aire">Poner ruleta al aire</button><button type="button" id="b-prog">Volver al programa</button></div>
+  <p id="aviso" role="status"></p>
+  <label for="i-nuevo">Sumar una persona</label>
+  <form class="fila" id="f-nuevo"><input type="text" id="i-nuevo" autocomplete="off" placeholder="Nombre y apellido"><button type="submit">Sumar</button></form>
+  <label for="i-lista">Participantes (<b id="n">0</b>) · uno por renglón, también podés pegar una lista</label>
+  <textarea id="i-lista" spellcheck="false" placeholder="Juan Pérez&#10;María Gómez"></textarea>
+  <div class="fila"><button type="button" id="b-mezclar">Mezclar</button><button type="button" id="b-rep">Quitar repetidos</button><button type="button" id="b-vaciar">Vaciar</button></div>
+  <label class="chk"><input type="checkbox" id="i-quitar"> Al cerrar, sacar al ganador de la ruleta</label>
+  <label for="i-tit">Título (*así* va en amarillo)</label><input type="text" id="i-tit">
+  <label for="i-premio">Premio</label><input type="text" id="i-premio" placeholder="Ej. Un juego de *aceite y filtros*">
+  <label for="i-wa">WhatsApp (el QR se arma solo con este número)</label><input type="text" id="i-wa" inputmode="tel">
+  <label for="i-msj">Mensaje que ya les aparece escrito</label><input type="text" id="i-msj">
+  <details open><summary>Ganadores</summary><ol id="hist"></ol><button type="button" id="b-hist">Borrar ganadores</button></details>
+  <details id="conf"><summary>Conectar con vMix (una sola vez)</summary>
+    <p class="nota">En vMix: Add Input → <b>Web Browser</b>, pegá este link, 1920×1080, y ponele de nombre <b>Ruleta</b>.</p>
+    <div class="fila"><input type="text" id="i-link" readonly aria-label="Link para vMix"><button type="button" id="b-copiar">Copiar</button></div>
+    <label for="i-dir">Dirección de vMix</label><input type="text" id="i-dir"><label for="i-inp">Nombre del input de la ruleta</label><input type="text" id="i-inp"><label for="i-prog">Input de la cámara / programa</label><input type="text" id="i-prog">
+    <div class="fila"><button type="button" id="b-todo">Mandar todo de nuevo</button><button type="button" id="b-vent">Abrir pantalla en otra ventana</button></div>
+  </details>
+</section>
+<section id="vista"><div id="marco"><div id="esc">
+  <div id="rueda"><canvas id="cv" width="1400" height="1400"></canvas></div><div id="eje"><img src="{{IMG:logo.png}}" alt=""></div><div id="flecha"></div>
+  <div id="der"><span class="tag">Sorteo en vivo</span><div id="tit"></div><div id="premio"></div><div id="qr"></div><div id="cta">Escaneá y participá por WhatsApp</div><div id="tel"></div><div id="cant"></div></div>
+  <div id="pasa" hidden></div>
+  <div id="gano" hidden><img src="{{IMG:logo.png}}" alt=""><span class="tag">¡Ganador del sorteo!</span><div class="n" id="g-n"></div><div class="p" id="g-p"></div></div><canvas id="papel" width="1920" height="1080" hidden></canvas>
+  <div class="banda"></div><div class="banda ab"></div>
+</div></div></section></div>
+<script>{{JS:qrcode.js}}</script>
+<script>
+(function () {
+  "use strict";
+  var CLAVE = "hdm-ruleta-v1", CLAVE_VM = "hdm-ruleta-vmix", DURA = 9000, VUELTAS = 7;
+  var WEB = "https://nexostudios-admin.github.io/Branding-y-MKt/hablemos-de-mecanica/ruleta/Hablemos_de_Mecanica_ruleta.html";
+  var $ = function (i) { return document.getElementById(i); }, salida = /^#salida/.test(location.hash);
+  var S = { lista: [], tit: "¡Participá del *sorteo*!", premio: "", wa: "+54 9 11 7343-4292", msj: "Hola, quiero participar del sorteo. Mi nombre es ", quitar: true, giro: null, hist: [] };
+  try { S = Object.assign(S, JSON.parse(localStorage.getItem(CLAVE) || "{}")); } catch (e) {}
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function em(t) { return esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  function b64(t) { var u = new TextEncoder().encode(t), s = ""; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function deb64(t) { var s = atob(t.replace(/-/g, "+").replace(/_/g, "/")), u = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new TextDecoder().decode(u); }
+
+  /* ---------- Dibujo: el puntero está a la derecha (0°) ---------- */
+  var ang = 0, firma = "", COL = ["#e3161f", "#f1f3f4", "#17191d", "#ffc21a"], TXT = ["#fff", "#111", "#fff", "#111"];
+  function rueda() {
+    var L = S.lista, f = L.join("\n"); if (f === firma && firma) return; firma = f;
+    var c = $("cv").getContext("2d"), n = Math.max(L.length, 1), vacia = !L.length, R = 700, paso = Math.PI * 2 / (vacia ? 12 : n); if (vacia) n = 12;
+    c.setTransform(1, 0, 0, 1, 700, 700); c.clearRect(-700, -700, 1400, 1400);
+    for (var i = 0; i < n; i++) {
+      var k = i % 4; if (i === n - 1 && n > 1 && k === 0) k = 1 + (n > 2 && (n - 2) % 4 === 1 ? 1 : 0); /* el último nunca igual al primero */
+      c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, R, i * paso, (i + 1) * paso); c.closePath(); c.fillStyle = COL[k]; c.fill();
+      if (n < 150) { c.lineWidth = n > 60 ? 1.5 : 4; c.strokeStyle = "#0b0b0d"; c.stroke(); }
+      if (vacia) continue;
+      c.save(); c.rotate((i + .5) * paso); c.textAlign = "right"; c.textBaseline = "middle"; c.fillStyle = TXT[k];
+      var px = Math.min(64, Math.max(7, paso * 520 * .72)); c.font = "800 " + px + "px 'Barlow Condensed',Arial"; var t = L[i], an = c.measureText(t).width;
+      if (an > 490) { px = Math.max(px * 490 / an, Math.min(px, 24)); c.font = "800 " + px + "px 'Barlow Condensed',Arial"; while (t.length > 3 && c.measureText(t + "…").width > 490) t = t.slice(0, -1); if (t !== L[i]) t += "…"; }
+      c.fillText(t, 670, 0); c.restore();
+    }
+  }
+  function poner(a) { ang = a; $("cv").style.transform = "rotate(" + a + "deg)"; }
+  function enPuntero(a) { var n = S.lista.length; return n ? Math.floor((((-a % 360) + 360) % 360) / 360 * n) % n : -1; }
+
+  var qrDe = "";
+  function pintar() {
+    $("tit").innerHTML = em(S.tit); $("premio").innerHTML = S.premio ? "Premio: " + em(S.premio) : ""; $("premio").hidden = !S.premio;
+    $("tel").textContent = S.wa; $("cant").textContent = S.lista.length === 1 ? "1 participante" : S.lista.length ? S.lista.length + " participantes" : "";
+    var u = "https://wa.me/" + S.wa.replace(/\D/g, "") + (S.msj ? "?text=" + encodeURIComponent(S.msj) : "");
+    if (u !== qrDe) { qrDe = u; try { var q = qrcode(0, "M"); q.addData(u); q.make(); $("qr").innerHTML = q.createSvgTag({ cellSize: 4, margin: 8, scalable: true }); } catch (e) { $("qr").innerHTML = ""; } }
+    var t = $("tit"), fs = 66; t.style.fontSize = ""; while (t.scrollHeight > 215 && fs > 34) { fs -= 4; t.style.fontSize = fs + "px"; }
+    rueda();
+  }
+
+  /* ---------- Giro ---------- */
+  var girando = false, puesto = null, cuadro = 0, audio = null;
+  function tono(f, d, v, cuando) { if (!salida) return; try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + (cuando || 0); o.type = "triangle"; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d); o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + d); } catch (e) {} }
+  function quieto() { cancelAnimationFrame(cuadro); girando = false; $("esc").classList.remove("gira"); $("pasa").hidden = true; $("flecha").style.transform = ""; }
+  function ganador(g, fiesta) {
+    quieto(); poner(g.ang); $("g-n").textContent = g.nombre; $("g-p").innerHTML = S.premio ? "Se lleva: " + em(S.premio) : ""; $("gano").hidden = false;
+    var e = $("g-n"), fs = 150; e.style.fontSize = ""; while (e.scrollHeight > 330 && fs > 60) { fs -= 6; e.style.fontSize = fs + "px"; }
+    if (fiesta) { papelitos(); [523, 659, 784, 1047].forEach(function (f, i) { tono(f, .5, .25, i * .13); }); }
+    controles();
+  }
+  function aplicarGiro() {
+    var g = S.giro;
+    if (!g) { if (puesto) { puesto = null; quieto(); $("gano").hidden = true; $("papel").hidden = true; } controles(); return; }
+    if (puesto === g.id) return; puesto = g.id; $("gano").hidden = true; $("papel").hidden = true;
+    if (Date.now() - g.t > DURA + 3000) { ganador(g, false); return; } /* página recargada después del giro */
+    var a0 = ((ang % 360) + 360) % 360, a1 = a0 + ((((g.ang - a0) % 360) + 360) % 360) + 360 * VUELTAS, t0 = performance.now(), ult = -1, uTono = 0;
+    girando = true; $("esc").classList.add("gira"); $("pasa").hidden = false; controles();
+    (function paso(t) {
+      var x = Math.min(1, Math.max(0, (t - t0) / DURA)), e = 1 - Math.pow(1 - x, 4); poner(a0 + (a1 - a0) * e);
+      var i = enPuntero(ang); if (i !== ult) { ult = i; var p = $("pasa"), nom = S.lista[i] || ""; p.textContent = nom; p.style.fontSize = Math.max(30, Math.min(70, 1080 / Math.max(nom.length, 1) * 1.15)) + "px"; $("flecha").style.transform = "rotate(-9deg)"; if (t - uTono > 45) { uTono = t; tono(900, .04, .12); } } else $("flecha").style.transform = "";
+      if (x < 1) cuadro = requestAnimationFrame(paso); else { girando = false; cuadro = setTimeout(function () { if (puesto === g.id) ganador(g, true); }, 900); }
+    })(t0);
+  }
+  function papelitos() {
+    var cv = $("papel"), c = cv.getContext("2d"), t0 = performance.now(), P = []; cv.hidden = false;
+    for (var i = 0; i < 170; i++) P.push([Math.random() * 1920, -Math.random() * 900, 10 + Math.random() * 16, 260 + Math.random() * 330, Math.random() * 6, COL[i % 4]]);
+    (function p(t) { var s = (t - t0) / 1000; c.clearRect(0, 0, 1920, 1080); P.forEach(function (q) { c.save(); c.translate(q[0] + Math.sin(s * 2 + q[4]) * 40, q[1] + q[3] * s); c.rotate(s * 3 + q[4]); c.fillStyle = q[5]; c.fillRect(-q[2] / 2, -q[2] / 4, q[2], q[2] / 2); c.restore(); }); if (s < 7 && !cv.hidden) requestAnimationFrame(p); else cv.hidden = true; })(t0);
+  }
+  /* azar parejo: todos los participantes con la misma chance */
+  function azar(n) { var u = new Uint32Array(1), tope = Math.floor(4294967296 / n) * n; do { crypto.getRandomValues(u); } while (u[0] >= tope); return u[0] % n; }
+
+  /* ---------- vMix ---------- */
+  var VM = { dir: "http://192.168.1.34:8088", inp: "Ruleta", prog: "" };
+  try { var V0 = JSON.parse(localStorage.getItem("hablemos-de-mecanica-vmix") || "{}"); if (V0.dir) VM.dir = V0.dir; if (V0.programa) VM.prog = V0.programa; Object.assign(VM, JSON.parse(localStorage.getItem(CLAVE_VM) || "{}")); } catch (e) {}
+  function base() { return location.protocol === "file:" ? WEB : location.href.split(/[?#]/)[0]; }
+  function link(estado) { return base() + "#salida" + (estado ? "=" + b64(JSON.stringify({ lista: S.lista, tit: S.tit, premio: S.premio, wa: S.wa, msj: S.msj, giro: S.giro })) : ""); }
+  function vmix(fn, p) {
+    var d = String(VM.dir || "").trim().replace(/\/+$/, ""); if (!d) return Promise.resolve(false); if (!/^https?:/.test(d)) d = "http://" + d;
+    return fetch(d + "/api/?" + new URLSearchParams(Object.assign(fn ? { Function: fn } : {}, p)), { mode: "no-cors", cache: "no-store" }).then(function () { $("vm").className = "ok"; $("vm").textContent = "vMix conectado"; return true; }, function () { $("vm").className = "mal"; $("vm").textContent = "vMix no responde"; return false; });
+  }
+  var reloj = 0;
+  function mandar(ya) { clearTimeout(reloj); reloj = setTimeout(function () { var l = link(true); if (l.length > 14000) { aviso("La lista es muy larga para mandarla a vMix: usá “Abrir pantalla en otra ventana” y capturá esa ventana."); return; } vmix("BrowserNavigate", { Input: VM.inp, Value: l }); }, ya ? 0 : 350); }
+
+  /* ---------- Panel ---------- */
+  function aviso(t) { $("aviso").textContent = t || ""; }
+  function guardar(ya) { try { localStorage.setItem(CLAVE, JSON.stringify(S)); } catch (e) {} mandar(ya); }
+  function controles() {
+    if (salida) return; var hay = !!S.giro;
+    $("b-girar").disabled = hay || S.lista.length < 2; $("b-girar").textContent = girando ? "Girando…" : "¡Girar!"; $("b-cerrar").hidden = !hay || $("gano").hidden;
+    ["i-lista", "i-nuevo", "b-mezclar", "b-rep", "b-vaciar"].forEach(function (i) { $(i).disabled = hay; });
+    $("n").textContent = S.lista.length;
+    $("hist").innerHTML = S.hist.map(function (h) { return "<li>" + esc(h.n) + (h.p ? " · " + esc(h.p.replace(/\*/g, "")) : "") + "</li>"; }).join("");
+  }
+  function listaNueva(L, escribir) { S.lista = L; if (escribir) $("i-lista").value = L.join("\n"); pintar(); controles(); guardar(); }
+  function partir(t) { return t.split(/[\n\r;,\t]+/).map(function (x) { return x.trim().replace(/\s+/g, " ").slice(0, 60); }).filter(Boolean); }
+  function girar() {
+    if (S.giro || S.lista.length < 2) return;
+    var n = S.lista.length, i = azar(n), paso = 360 / n, corr = (azar(1000) / 1000 - .5) * .7 * paso;
+    S.giro = { id: Date.now() + "-" + azar(1e6), i: i, nombre: S.lista[i], ang: ((-(i + .5) * paso + corr) % 360 + 360) % 360, t: Date.now() };
+    aviso(""); guardar(true); aplicarGiro();
+  }
+  function cerrar() {
+    var g = S.giro; if (!g || $("gano").hidden) return;
+    S.hist.push({ n: g.nombre, p: S.premio }); if (S.quitar && S.lista[g.i] === g.nombre) S.lista.splice(g.i, 1);
+    S.giro = null; aplicarGiro(); $("i-lista").value = S.lista.join("\n"); pintar(); controles(); guardar(true);
+  }
+  function recibir() { var m = /^#salida=(.+)/.exec(location.hash); if (m) try { Object.assign(S, JSON.parse(deb64(m[1]))); } catch (e) {} pintar(); aplicarGiro(); }
+  function escala() { var m = $("marco"), k = Math.min(m.clientWidth / 1920, m.clientHeight / 1080); $("esc").style.transform = "translate(" + (m.clientWidth - 1920 * k) / 2 + "px," + (m.clientHeight - 1080 * k) / 2 + "px) scale(" + k + ")"; }
+
+  if (salida) {
+    document.body.classList.add("salida"); addEventListener("hashchange", recibir);
+    addEventListener("storage", function (e) { if (e.key === CLAVE && e.newValue) { try { Object.assign(S, JSON.parse(e.newValue)); } catch (x) {} pintar(); aplicarGiro(); } }); /* otra ventana del mismo navegador */
+  } else {
+    $("i-lista").value = S.lista.join("\n"); $("i-quitar").checked = S.quitar; $("i-tit").value = S.tit; $("i-premio").value = S.premio; $("i-wa").value = S.wa; $("i-msj").value = S.msj; $("i-dir").value = VM.dir; $("i-inp").value = VM.inp; $("i-prog").value = VM.prog; $("i-link").value = link(false);
+    $("i-lista").oninput = function () { listaNueva(partir(this.value)); };
+    $("f-nuevo").onsubmit = function (e) { e.preventDefault(); if (S.giro) return; var x = partir($("i-nuevo").value); if (!x.length) return; listaNueva(S.lista.concat(x), true); $("i-nuevo").value = ""; aviso("Sumado: " + x.join(", ")); };
+    [["i-tit", "tit"], ["i-premio", "premio"], ["i-wa", "wa"], ["i-msj", "msj"]].forEach(function (c) { $(c[0]).oninput = function () { S[c[1]] = this.value; pintar(); guardar(); }; });
+    [["i-dir", "dir"], ["i-inp", "inp"], ["i-prog", "prog"]].forEach(function (c) { $(c[0]).oninput = function () { VM[c[1]] = this.value.trim(); try { localStorage.setItem(CLAVE_VM, JSON.stringify(VM)); } catch (e) {} }; });
+    $("i-quitar").onchange = function () { S.quitar = this.checked; guardar(); };
+    $("b-girar").onclick = girar; $("b-cerrar").onclick = cerrar;
+    $("b-mezclar").onclick = function () { var L = S.lista.slice(); for (var i = L.length - 1; i > 0; i--) { var j = azar(i + 1), t = L[i]; L[i] = L[j]; L[j] = t; } listaNueva(L, true); };
+    $("b-rep").onclick = function () { var v = {}, a = S.lista.length, L = S.lista.filter(function (x) { var k = x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); return v[k] ? false : (v[k] = 1); }); listaNueva(L, true); aviso(a - L.length ? "Repetidos quitados: " + (a - L.length) : "No había repetidos."); };
+    $("b-vaciar").onclick = function () { if (S.lista.length && confirm("¿Borrar los " + S.lista.length + " participantes?")) listaNueva([], true); };
+    $("b-hist").onclick = function () { if (S.hist.length && confirm("¿Borrar la lista de ganadores?")) { S.hist = []; controles(); guardar(); } };
+    $("b-aire").onclick = function () { mandar(true); vmix("CutDirect", { Input: VM.inp }); };
+    $("b-prog").onclick = function () { if (!VM.prog) { $("conf").open = true; $("i-prog").focus(); aviso("Escribí el input de tu cámara para poder volver."); return; } vmix("CutDirect", { Input: VM.prog }); };
+    $("b-todo").onclick = function () { mandar(true); }; $("b-vent").onclick = function () { open(location.href.split("#")[0] + "#salida", "ruleta", "width=1280,height=720"); };
+    $("b-copiar").onclick = function () { $("i-link").select(); try { navigator.clipboard.writeText($("i-link").value).catch(function () {}); } catch (e) {} aviso("Link copiado."); };
+    vmix("", {}); setInterval(function () { vmix("", {}); }, 15000);
+  }
+  addEventListener("resize", escala); escala(); recibir(); controles();
+  document.fonts && document.fonts.load("800 40px 'Barlow Condensed'").then(function () { firma = ""; rueda(); }, function () {});
+})();
+</script></body></html>
