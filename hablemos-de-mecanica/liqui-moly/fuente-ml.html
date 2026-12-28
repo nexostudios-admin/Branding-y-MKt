@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Liqui Moly · Mercado Libre · Hablemos de Mecánica</title>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Gráficas de Liqui Moly para el vivo: ?m=placa (pantalla completa), ?m=zocalo (overlay transparente), ?m=lateral (panel al lado del video vertical) -->
+<style>
+:root { --rojo: #e3161f; --amarillo: #ffc21a; --display: "Russo One", sans-serif; --cond: "Barlow Condensed", sans-serif; --texto: "Inter", sans-serif; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: transparent; color: #fff; font-family: var(--texto); }
+em { font-style: normal; color: var(--amarillo); }
+.tag { display: inline-block; font: 800 italic 30px var(--cond); letter-spacing: .2em; text-transform: uppercase; background: var(--rojo); color: #fff; padding: 7px 34px 6px 22px; clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
+.lm { box-sizing: border-box; background: #fff; border-radius: 18px; display: grid; place-items: center; box-shadow: 0 0 0 4px rgba(255,255,255,.2), 0 18px 40px rgba(0,0,0,.6); }
+.lm img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.qr { background: #fff; border-radius: 22px; padding: 18px; box-shadow: 0 0 0 5px var(--amarillo), 0 24px 50px rgba(0,0,0,.65); }
+.qr img { display: block; width: 100%; image-rendering: pixelated; }
+.qr-cap { margin-top: 22px; text-align: center; font: 800 30px var(--cond); letter-spacing: .18em; text-transform: uppercase; color: var(--amarillo); }
+.cupon { display: inline-flex; flex-direction: column; border: 4px dashed var(--amarillo); border-radius: 18px; padding: 16px 30px 18px; background: rgba(255,194,26,.08); }
+.cupon small { font: 800 26px var(--cond); letter-spacing: .3em; text-transform: uppercase; color: var(--amarillo); }
+.cupon b { font: 400 58px/1.05 var(--display); letter-spacing: .01em; }
+.link { display: inline-flex; align-items: center; gap: 16px; font: 700 40px var(--cond); letter-spacing: .02em; color: #fff; }
+.link i { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--amarillo); color: #111; font: 400 30px var(--display); font-style: normal; }
+.cuadros { position: absolute; left: 0; right: 0; height: 18px; background: conic-gradient(#fff 25%, #111 0 50%, #fff 0 75%, #111 0) 0 0 / 18px 18px; opacity: .9; }
+
+/* ---------- Placa a pantalla completa ---------- */
+.placa { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 40%, #3d0b0f 0%, #140709 45%, #050506 80%); }
+.placa .cuadros.ar { top: 0; } .placa .cuadros.ab { bottom: 0; }
+.placa .izq { position: absolute; left: 120px; top: 120px; width: 1020px; }
+.placa .lm { width: 300px; height: 150px; padding: 16px 24px; margin: 34px 0 54px; }
+.placa h1 { margin: 0; font: 400 72px/1.04 var(--display); text-transform: uppercase; }
+.placa p { margin: 22px 0 34px; font: 600 34px/1.35 var(--texto); color: #d5dade; }
+.placa .link { margin-top: 30px; }
+.placa .der { position: absolute; right: 150px; top: 190px; width: 520px; }
+.placa .pie { position: absolute; right: 150px; bottom: 70px; display: flex; align-items: center; gap: 18px; font: 700 28px var(--cond); letter-spacing: .14em; text-transform: uppercase; color: #9aa2aa; }
+.placa .pie img { height: 110px; }
+
+/* ---------- Zócalo transparente (overlay) ---------- */
+.zoc { position: absolute; left: 70px; bottom: 60px; width: 1780px; height: 300px; }
+.zoc .barra { position: absolute; left: 0; right: 330px; bottom: 0; height: 210px; border-radius: 6px 6px 6px 6px; background: linear-gradient(180deg, #24272b, #0d0e10 70%); box-shadow: 0 20px 50px rgba(0,0,0,.6), inset 0 3px 0 rgba(255,255,255,.18); overflow: hidden; }
+.zoc .barra::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 9px; background: linear-gradient(90deg, var(--rojo), #ff4a50 60%, var(--amarillo)); }
+.zoc .tag { position: absolute; left: 290px; top: 52px; font-size: 26px; z-index: 2; }
+.zoc .lm { position: absolute; left: 30px; bottom: 30px; width: 220px; height: 140px; padding: 14px 20px; box-sizing: border-box; }
+.zoc .txt { position: absolute; left: 290px; bottom: 36px; right: 30px; }
+.zoc .txt b { display: block; font: 400 56px/1.05 var(--display); white-space: nowrap; }
+.zoc .txt span { display: block; margin-top: 10px; font: 700 34px var(--cond); color: #d0d5da; white-space: nowrap; }
+.zoc .qr { position: absolute; right: 30px; bottom: 0; width: 250px; padding: 14px; }
+.zoc .qr-cap { position: absolute; right: 0; width: 340px; bottom: 300px; margin: 0; font-size: 24px; text-shadow: 0 2px 8px rgba(0,0,0,.9); }
+
+/* ---------- Panel al lado del video vertical (spot) ---------- */
+.lat .marco { position: absolute; left: 200px; top: 42px; width: 560px; height: 996px; border-radius: 26px; box-shadow: 0 0 0 6px rgba(255,255,255,.9), 0 0 0 10px var(--rojo), 0 30px 70px rgba(0,0,0,.7); }
+.lat .panel { position: absolute; left: 860px; top: 70px; width: 900px; height: 940px; box-sizing: border-box; padding: 56px 60px; border-radius: 30px; background: linear-gradient(180deg, rgba(20,22,25,.93), rgba(8,9,10,.95)); box-shadow: inset 0 3px 0 rgba(255,255,255,.12), 0 30px 70px rgba(0,0,0,.6); }
+.lat .cab { display: flex; align-items: center; justify-content: space-between; }
+.lat .lm { width: 230px; height: 115px; padding: 14px 22px; }
+.lat h1 { margin: 30px 0 0; font: 400 52px/1.06 var(--display); text-transform: uppercase; }
+.lat p { margin: 18px 0 30px; font: 600 28px/1.35 var(--texto); color: #d5dade; }
+.lat .cupon b { font-size: 50px; }
+.lat .abajo { position: absolute; left: 60px; right: 60px; bottom: 56px; display: flex; align-items: center; gap: 40px; }
+.lat .qr { width: 250px; flex: none; padding: 14px; }
+.lat .abajo .link { font-size: 33px; gap: 12px; } .lat .abajo .link i { width: 44px; height: 44px; font-size: 24px; }
+.lat .abajo small { display: block; margin-bottom: 14px; font: 800 26px var(--cond); letter-spacing: .18em; text-transform: uppercase; color: var(--amarillo); }
+.lat .mosca { position: absolute; left: 36px; top: 30px; width: 150px; filter: drop-shadow(0 8px 16px rgba(0,0,0,.7)); }
+</style></head>
+<body>
+<script>
+  var m = new URLSearchParams(location.search).get("m") || "placa";
+  var LM = '<div class="lm"><img src="../assets/sponsors/hd/liqui-moly.jpg" alt="Liqui Moly"></div>';
+  var QR = '<div class="qr"><img src="qr-mercadolibre-dazsa.png" alt=""></div>';
+  var CUPON = '<div class="cupon"><small>Cupón</small><b>HablemosDeMecanica</b></div>';
+  var LINK = '<div class="link"><i>→</i>mercadolibre.com.ar/pagina/dazsa</div>';
+  var h = "";
+  if (m === "placa") h =
+    '<div class="placa"><div class="cuadros ar"></div><div class="cuadros ab"></div>' +
+    '<div class="izq"><span class="tag">Beneficio para la comunidad</span>' + LM +
+    '<h1>Seguí la tienda oficial de <em>Liqui Moly</em> en Mercado Libre</h1>' +
+    '<p>Descuento exclusivo para nuevos seguidores. Y con el cupón te llevás el beneficio que armaron para la comunidad.</p>' +
+    CUPON + LINK + '</div>' +
+    '<div class="der">' + QR + '<div class="qr-cap">Escaneá y entrá</div></div>' +
+    '<div class="pie"><img src="../assets/logo.png" alt=""></div></div>';
+  else if (m === "zocalo") h =
+    '<div class="zoc"><div class="barra"></div>' + LM + '<span class="tag">Liqui Moly · Mercado Libre</span>' +
+    '<div class="txt"><b>CUPÓN <em>HablemosDeMecanica</em></b><span>Tienda oficial: mercadolibre.com.ar/pagina/dazsa · descuento para nuevos seguidores</span></div>' +
+    QR + '<div class="qr-cap">Escaneá y entrá</div></div>';
+  else h =
+    '<div class="lat"><img class="mosca" src="../assets/logo.png" alt=""><div class="marco"></div><div class="panel">' +
+    '<div class="cab"><span class="tag">Beneficio para la comunidad</span>' + LM + '</div>' +
+    '<h1>Tienda oficial de <em>Liqui Moly</em> en Mercado Libre</h1>' +
+    '<p>Descuento exclusivo para nuevos seguidores, y con el cupón te llevás el beneficio de la comunidad.</p>' + CUPON +
+    '<div class="abajo">' + QR + '<div><small>Escaneá o entrá a</small>' + LINK + '</div></div></div></div>';
+  document.body.innerHTML += h;
+</script>
+</body></html>
