@@ -19,6 +19,10 @@ Le habla a vMix **directo por su API** (puerto 8088, función `BrowserNavigate`)
 4. Arriba tiene que decir **vMix conectado** en verde. Si Chrome pregunta por dispositivos de la red local, Permitir.
 Si vMix está en otra compu: poner su IP en la botonera y abrir el archivo descargado (desde la web https el navegador no deja hablar con otra compu de la red).
 
+### Guion de hoy (editable en vivo)
+
+Primera sección de la botonera: los zócalos del programa en orden, cada uno con etiqueta, título y bajada para escribir ahí mismo. Se guarda solo y, si está al aire, cambia en vMix mientras se tipea. **Al aire / Sacar**, **↑** (subir un lugar), **✕** (quitar, pide confirmar) y **+ Agregar zócalo**. Los textos de fábrica están en `FABRICA.guion` (`fuente.html`); hoy, el especial de cierre de año del 28/12/2026. Si se cambia la salida, subir `VERSION` para que vMix cargue la nueva.
+
 ## Web de producción (para el mago)
 
 **`index.html`** es la web de producción del programa, con la marca de Hablemos de Mecánica y Nexo Studios: los dos paneles (gráfica y trivia), cómo conectar vMix, los zócalos de los sponsors, la tanda, los loops y todas las descargas. Está pensada para publicarse (GitHub Pages) y abrirse desde cualquier compu. Después de exportar algo nuevo se actualiza con `python3 build-centro.py`.
