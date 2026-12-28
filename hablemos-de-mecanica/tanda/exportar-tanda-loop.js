@@ -51,12 +51,14 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
 
   // 3) Todo junto: videos (con su sonido) y después los logos con el ambiente de boxes, con fundidos en cada corte
   const n = VIDEOS.length;
-  const vids = VIDEOS.map((_, k) => `[${k}:v]fps=${FPS},scale=1920:1080,setsar=1,format=yuv420p[v${k}];[${k}:a]aresample=48000,aformat=channel_layouts=stereo[a${k}]`).join(';');
+  // un video que vino mudo lleva de fondo el ambiente de boxes, bajito, para que no quede silencio al aire
+  const mudo = VIDEOS.map(f => /max_volume: (-inf|-[6-9]\d|-1\d\d)/.test(require('child_process').spawnSync('ffmpeg', ['-hide_banner', '-i', f, '-vn', '-af', 'volumedetect', '-f', 'null', '-']).stderr.toString()));
+  const vids = VIDEOS.map((f, k) => mudo[k] ? `[${k}:v]fps=${FPS},scale=1920:1080,setsar=1,format=yuv420p[v${k}];amovie='${BOXES}',atrim=0:${dura(f)},loudnorm=I=-22:TP=-3:LRA=9,aresample=48000,aformat=channel_layouts=stereo,afade=in:d=0.5,afade=out:st=${(dura(f) - 0.6).toFixed(2)}:d=0.6[a${k}]` : `[${k}:v]fps=${FPS},scale=1920:1080,setsar=1,format=yuv420p[v${k}];[${k}:a]aresample=48000,aformat=channel_layouts=stereo[a${k}]`).join(';');
   const fo = (D - 0.5).toFixed(2);
   const filtro = `${vids};` +
     `[${n}:v]fps=${FPS},setsar=1,format=yuv420p,trim=0:${D},setpts=PTS-STARTPTS,fade=in:d=0.4,fade=out:st=${fo}:d=0.5[vl];` +
-    `[${n + 1}:a]loudnorm=I=-18:TP=-2:LRA=9,alimiter=limit=0.75,aresample=48000,aformat=channel_layouts=stereo,atrim=0:${D},afade=in:d=0.6,afade=out:st=${fo}:d=0.5[al];` +
-    VIDEOS.map((_, k) => `[v${k}][a${k}]`).join('') + `[vl][al]concat=n=${n + 1}:v=1:a=1[v][a]`;
+    `[${n + 1}:a]loudnorm=I=-18:TP=-2:LRA=9,alimiter=limit=0.75:level=false,aresample=48000,aformat=channel_layouts=stereo,atrim=0:${D},afade=in:d=0.6,afade=out:st=${fo}:d=0.5[al];` +
+    VIDEOS.map((_, k) => `[v${k}][a${k}]`).join('') + `[vl][al]concat=n=${n + 1}:v=1:a=1[v][am];[am]alimiter=limit=0.8:level=false[a]`;
   const final = path.join(sal, 'Hablemos_de_Mecanica_tanda_publicitaria.mp4');
   run('ffmpeg', ['-v', 'error', '-y', ...VIDEOS.flatMap(f => ['-i', f]), '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'lista.txt'), '-i', BOXES,
     '-filter_complex', filtro, '-map', '[v]', '-map', '[a]',
