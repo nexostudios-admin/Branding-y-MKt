@@ -523,7 +523,9 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       { nom: "Cristian Adrián Sendra", rol: "Conductor", extra: "" },
       { nom: "Duca Mariano", rol: "Conductor", extra: "" },
       { nom: "Jorge Cejas", rol: "Conductor", extra: "" },
-      { nom: "Yesica Miranda", rol: "Conductora", extra: "" }
+      { nom: "Yesica Miranda", rol: "Conductora", extra: "" },
+      { nom: "Nicolás Indurain", rol: "Invitado", extra: "Autodiagnóstico" },
+      { nom: "Gustavo Di Sabato", rol: "Invitado", extra: "Mecánico Vieja Escuela" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -591,6 +593,14 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
   });
   if (!S.textos.libre) S.textos.libre = copia(FABRICA.libre);
   if (!Array.isArray(S.textos.guion)) { S.textos.guion = copia(FABRICA.guion); if (S.textos.vivo === "· Lunes 20 h") S.textos.vivo = FABRICA.vivo; } /* consola ya usada: entra el guion de hoy sin tocar lo editado */
+  /* 28/12: los dos invitados de hoy entran una sola vez en las consolas ya usadas (si no los cargaron a mano) */
+  if (!S.conInvitados2812 && S.textos && Array.isArray(S.textos.personas)) {
+    FABRICA.personas.filter(function (x) { return x.rol === "Invitado"; }).forEach(function (f) {
+      var ape = f.nom.split(" ").slice(1).join(" ").toLowerCase();
+      if (!S.textos.personas.some(function (x) { return String(x.nom || "").toLowerCase().indexOf(ape) >= 0; })) S.textos.personas.push(copia(f));
+    });
+    S.conInvitados2812 = true;
+  }
   /* 28/12: el zócalo de los saludos de sponsors entra una sola vez en las consolas que ya tenían el guion, sin tocar lo editado */
   if (!S.conSaludos) {
     var FS = FABRICA.guion.filter(function (x) { return x.tit === "El saludo de las *marcas*"; })[0], GS = S.textos.guion;
