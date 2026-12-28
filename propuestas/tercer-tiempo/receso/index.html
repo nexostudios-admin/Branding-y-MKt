@@ -1,0 +1,80 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Receso · Tercer Tiempo 27/12</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@font-face{font-family:Bungee;src:url(img/Bungee.ttf)}
+:root{--v:#3ff02a;--ama:#ffd23f;--rojo:#e8303c;--acc:#3ff02a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+#m{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:'Barlow Condensed',sans-serif;color:#fff;
+ background:radial-gradient(70% 90% at 50% 45%,#123d18 0%,#061608 50%,#010402 100%)}
+#m>*{position:absolute}
+.rayos{left:50%;top:50%;width:2600px;height:2600px;margin:-1300px;border-radius:50%;opacity:.13;
+ background:repeating-conic-gradient(from 0deg,var(--acc) 0 3deg,transparent 3deg 12deg);-webkit-mask:radial-gradient(circle,#000 8%,transparent 60%)}
+.grano{inset:0;background:url(img/grano.png);opacity:.15;mix-blend-mode:overlay}
+.conf i{position:absolute;border-radius:2px}
+.top{left:70px;top:50px;display:flex;align-items:center;gap:28px}
+.top img{height:110px;filter:drop-shadow(0 0 14px rgba(63,240,42,.5))}
+.top b{font-family:Bungee;font-size:30px;letter-spacing:2px;color:var(--v);background:rgba(0,0,0,.6);border:3px solid var(--v);border-radius:40px;padding:8px 24px 4px}
+.vuelve{right:70px;top:70px;font-family:Bungee;font-size:28px;color:#111;background:var(--ama);border-radius:40px;padding:10px 26px 6px;box-shadow:0 0 24px rgba(255,210,63,.6)}
+.pie{left:0;right:0;bottom:40px;text-align:center;font-family:Anton;font-size:34px;letter-spacing:3px;color:#cfe8cf;text-transform:uppercase}
+.pie em{font-style:normal;color:var(--v)}
+.c{left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.tab{font-family:Bungee;font-size:40px;background:var(--rojo);padding:12px 34px 6px;border-radius:14px;transform:rotate(-2deg);box-shadow:0 10px 0 #7c0f17;margin-bottom:34px}
+.h{font-family:Anton;text-transform:uppercase;line-height:.95;font-size:140px;text-shadow:0 8px 0 #0b3a10,0 16px 40px rgba(0,0,0,.6)}
+.h em{font-style:normal;color:var(--v);text-shadow:0 8px 0 #0b3a10,0 0 50px rgba(63,240,42,.5)}
+.s{margin-top:30px;font-size:52px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#e6f5e6}
+.s span{color:var(--ama)}
+/* agenda */
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;margin-top:40px;text-align:left}
+.ag div{display:flex;align-items:center;gap:22px;background:rgba(0,0,0,.55);border:3px solid rgba(63,240,42,.6);border-radius:20px;padding:18px 28px;font-family:Anton;font-size:46px;text-transform:uppercase;width:760px}
+.ag b{font-size:54px}
+/* fotos */
+.fotos{display:flex;gap:60px;margin-top:40px}
+.pol{background:#fff;padding:14px 14px 60px;border-radius:10px;box-shadow:0 24px 50px rgba(0,0,0,.7);position:relative}
+.pol img{display:block;width:380px;height:400px;object-fit:cover}
+.pol p{position:absolute;left:0;right:0;bottom:10px;font-family:Anton;font-size:38px;color:#111;text-transform:uppercase}
+.logo-c{width:340px;height:340px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 10px #fff,0 0 60px rgba(255,255,255,.35);margin-bottom:40px}
+/* sponsors */
+.sp{display:grid;grid-template-columns:repeat(4,380px);gap:30px;margin-top:50px}
+.sp div{height:250px;border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;box-shadow:0 20px 40px rgba(0,0,0,.5);padding:20px}
+.sp img{max-width:300px;max-height:130px}
+.sp .osc{background:#1b1b1b;border:3px solid #444}
+.sp p{font-family:Anton;font-size:28px;color:#222;text-transform:uppercase;letter-spacing:.5px}.sp .osc p{color:#eee}
+.uno{display:flex;align-items:center;gap:80px;text-align:left}
+.uno .card{width:620px;height:420px;border-radius:30px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.uno .card.osc{background:#161616;border:4px solid #444}
+.uno .card img{max-width:520px;max-height:300px}
+.uno .tx{max-width:900px}.uno .tx .k{font-family:Bungee;font-size:34px;color:var(--v)}
+.uno .tx h3{font-family:Anton;font-size:110px;line-height:1;text-transform:uppercase;margin:10px 0 24px}
+.uno .tx p{font-size:48px;font-weight:700;line-height:1.25;color:#e6f5e6}.uno .tx p span{color:var(--ama)}
+</style></head><body>
+<div id="m"><div class="rayos"></div><div class="conf" id="cf"></div><div id="slot"></div><div class="grano"></div></div>
+<script>
+const TOP='<div class="top"><img src="img/tt-logo-limpio.png" alt=""><b>ESPECIAL DE FIN DE AÑO</b></div><div class="vuelve">⏱ YA VOLVEMOS</div>';
+const PIE='<div class="pie">En vivo por <em>YouTube</em> y <em>Kick</em> · @tercertiempo.nx</div>';
+const IG='@';
+const S=[
+`<div class="c"><img src="img/tt-logo-limpio.png" style="height:230px;filter:drop-shadow(0 0 30px rgba(63,240,42,.6));margin-bottom:30px" alt=""><div class="h">Ya <em>volvemos</em></div><div class="s">Hacemos un break · <span>volvemos en unos minutos</span></div></div>`,
+`${TOP}<div class="c"><div class="tab">HOY EN TERCER TIEMPO</div><div class="ag">
+<div><b>🎬</b>Analizando el reel con Nico</div><div><b>🎤</b>El reel viral de Wally</div>
+<div><b>🍺</b>Sorteo Boca y River</div><div><b>🍹</b>Los tragos del Negro Mati</div>
+<div><b>🎶</b>Monami en vivo</div><div><b>🥂</b>Brindis: ¡Feliz 2027!</div></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="tab">ANALIZANDO EL REEL</div><div class="h">Los mejores<br><em>reels del año</em></div><div class="s">Con <span>Nico «Cuervo» Lahargou</span> · participan todos</div></div>${PIE}`,
+`${TOP}<div class="c"><div class="tab">EL REEL VIRAL</div><div class="h">Reaccionamos<br>al viral de <em>Wally</em></div><div class="s">Con los dueños de <span>Birras León</span></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="tab">¡SORTEO EN VIVO!</div><div class="h" style="font-size:110px">Camisetas de <em>Boca</em> y <em style="color:#ff4652">River</em></div><div class="fotos"><div class="pol"><img src="img/boca.jpg" alt=""><p>Boca</p></div><div class="pol"><img src="img/river.jpg" alt=""><p>River</p></div></div><div class="s" style="font-size:42px;margin-top:26px">Gentileza de <span>Birras León</span> · tenés que estar en el vivo</div></div>`,
+`${TOP}<div class="c"><img class="logo-c" src="img/tragos-negro-logo-video.png" alt=""><div class="h" style="font-size:120px">Los tragos de <em>fin de año</em></div><div class="s">Los prepara <span>El Negro Mati</span> · ${IG}tragoselnegro</div></div>${PIE}`,
+`${TOP}<div class="c"><img class="logo-c" src="img/monami-logo.png" alt=""><div class="h" style="font-size:120px"><em>Monami</em> en vivo</div><div class="s">Cumbia en el estudio · <span>cierra el año con nosotros</span></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="tab">CIERRE DEL AÑO</div><div class="h">Brindamos juntos:<br><em>¡Feliz 2027!</em></div><div class="s">Sueños cumplidos y <span>proyectos para 2027</span></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="tab" style="background:var(--v);color:#06140a;box-shadow:0 10px 0 #0b3a10">GRACIAS A NUESTROS SPONSORS</div><div class="sp">
+<div><img src="img/birras-leon-logo-rojo.png" alt=""><p>Birras León</p></div><div class="osc"><img src="img/tostado-logo-blanco.png" alt=""><p>Tostado</p></div>
+<div><img src="img/masherr-logo.png" alt=""><p>Masherr Ferretería</p></div><div><img src="img/rica-logo.png" alt=""><p>Rica Viandas</p></div></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="uno"><div class="card"><img src="img/birras-leon-logo-rojo.png" alt=""></div><div class="tx"><div class="k">SPONSOR DE TERCER TIEMPO</div><h3>Birras León</h3><p>Venta de bebidas · Flores, CABA<br><span>${IG}birrasleon</span></p></div></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="uno"><div class="card osc"><img src="img/tostado-logo-blanco.png" alt=""></div><div class="tx"><div class="k">SPONSOR DE TERCER TIEMPO</div><h3>Tostado</h3><p>Av. Cabildo 2700<br><span>Esquina Pedro Rivera</span></p></div></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="uno"><div class="card"><img src="img/masherr-logo.png" alt=""></div><div class="tx"><div class="k">SPONSOR DE TERCER TIEMPO</div><h3>Masherr Ferretería</h3><p>Hipólito Yrigoyen 4335, Villa Lynch<br><span>${IG}masherrferreteria</span></p></div></div></div>${PIE}`,
+`${TOP}<div class="c"><div class="uno"><div class="card"><img src="img/rica-logo.png" alt=""></div><div class="tx"><div class="k">PROMO EXCLUSIVA</div><h3>Rica Viandas</h3><p>Viandas caseras saludables<br>Código <span>TERCER TIEMPO</span>: 15% off<br>WhatsApp <span>11 2846-6595</span> · ${IG}rica_vianda</p></div></div></div>${PIE}`,
+`<div class="c"><img src="img/tt-logo-limpio.png" style="height:230px;filter:drop-shadow(0 0 30px rgba(63,240,42,.6));margin-bottom:30px" alt=""><div class="h">Ya <em>volvemos</em></div><div class="s">No te vayas · <span>seguimos en un ratito</span></div></div>`];
+const n=+(new URLSearchParams(location.search).get('s')||0);document.getElementById('slot').outerHTML=S[n]||'';window.NS=S.length;
+let sd=3+n*7;const R=()=>(sd=(sd*9301+49297)%233280)/233280;const C=['#3ff02a','#ffd23f','#ffffff','#e8303c'];let h='';
+for(let i=0;i<34;i++){const x=R()*1920,y=R()*1080;if(x>260&&x<1660&&y>200&&y<940)continue;h+=`<i style="left:${x}px;top:${y}px;width:${8+R()*8}px;height:${16+R()*16}px;background:${C[i%4]};transform:rotate(${R()*180}deg)"></i>`}
+document.getElementById('cf').innerHTML=h;
+</script></body></html>
