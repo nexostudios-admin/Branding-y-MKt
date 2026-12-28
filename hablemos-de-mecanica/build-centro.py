@@ -61,7 +61,7 @@ if hay(RES):
                   tarjeta_video(RES, "Resumen · primera temporada 2026", "1 min 12 s · 1080p · con música", False) + "</div></section>")
 SAL = [("saludos/exportado/Hablemos_de_Mecanica_saludos_sponsors.mp4", "Todos los saludos seguidos", "2 min 40 s · 1080p"),
        ("saludos/exportado/saludo-liqui-moly.mp4", "Liqui Moly", "44 s"), ("saludos/exportado/saludo-akpot.mp4", "AKPOT", "30 s"),
-       ("saludos/exportado/saludo-taller.mp4", "Saludo desde el taller", "34 s"), ("saludos/exportado/saludo-volks-tootal.mp4", "Volks-Tootal", "51 s")]
+       ("saludos/exportado/saludo-mariano.mp4", "Mariano Climatización", "34 s"), ("saludos/exportado/saludo-volks-tootal.mp4", "Volks-Tootal", "51 s")]
 if any(hay(r) for r, _, _ in SAL):
     partes.append('<section id="saludos"><h2><span class="tag">Fin de año</span> Saludos de los sponsors</h2><p class="nota">En vMix: <i>Add Input → Video</i>, <b>sin</b> Loop. Poné ese input en <i>Conectar con vMix → Input de los saludos de sponsors</i> y largalos con el botón <b>Saludos de sponsors</b>. También están de a uno.</p><div class="grilla">' +
                   "".join(tarjeta_video(r, t, n, False) for r, t, n in SAL if hay(r)) + "</div></section>")

@@ -9,7 +9,7 @@ const TXT = '¡Feliz *2027*!';
 const SALUDOS = [
   { src: 'liqui-moly.mp4', nombre: 'saludo-liqui-moly', q: { logo: HD + 'liqui-moly.jpg', fondo: '#ffffff', txt: TXT } },
   { src: 'akpot.mp4', nombre: 'saludo-akpot', q: { logo: HD + 'akpot.png', fondo: '#111216', txt: TXT } },
-  { src: 'taller-texa.mov', nombre: 'saludo-taller', espejo: true, q: { tit: '¡Feliz<br>2027!', txt: 'Gracias por acompañar a *Hablemos de Mecánica*' } }, // falta confirmar qué sponsor es
+  { src: 'mariano.mov', nombre: 'saludo-mariano', espejo: true, q: { logo: HD + 'mariano.jpg', fondo: '#03060d', txt: TXT } },
   { src: 'volks-tootal.mp4', nombre: 'saludo-volks-tootal', espejo: true, q: { logo: HD + 'volks-total.jpg', fondo: '#ffffff', txt: TXT } }
 ];
 const FINAL = path.join(sal, 'Hablemos_de_Mecanica_saludos_sponsors.mp4');
