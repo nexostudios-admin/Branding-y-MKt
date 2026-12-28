@@ -321,6 +321,18 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
 .bt-conf { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
 .bt-pie { margin-top: 26px; display: flex; align-items: center; gap: 12px; color: var(--gris); font-size: 12.5px; }
 .bt-pie img { height: 30px; }
+/* QR de WhatsApp: pantalla completa (qrp) y en la esquina (qrc) */
+.qrp { position: absolute; inset: 0; z-index: 30; color: #fff; background: radial-gradient(circle at 74% 50%, #7a0b12, #1a0507 48%, #0b0b0d 80%); }
+.qrp.fuera, .qrc.fuera { display: none; }
+.qrb { position: absolute; left: 0; right: 0; top: 0; height: 40px; background: conic-gradient(#f4f6f7 25%, #0c0c0c 0 50%, #f4f6f7 0 75%, #0c0c0c 0) 0 0/40px 40px; } .qrb.abajo { top: auto; bottom: 0; }
+.qri { position: absolute; left: 70px; top: 40px; width: 900px; height: 1000px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; text-align: center; } .qri img { width: 400px; }
+.qri .tag { font-size: 42px; }
+.qrt { font: 400 92px/1.04 var(--display); text-transform: uppercase; } .qrt em { font-style: normal; color: #ffc21a; }
+.qrx { font: 700 50px/1.12 var(--cond); } .qrn { font: 800 76px/1 var(--cond); background: #25d366; color: #06240f; border-radius: 18px; padding: 14px 38px; white-space: nowrap; }
+.qr { display: block; background: #fff; border-radius: 22px; }
+.qrp .qr { position: absolute; right: 90px; top: 130px; width: 820px; height: 820px; box-shadow: 0 0 0 8px #e3161f, 0 0 90px rgba(227,22,31,.7); }
+.qrc { position: absolute; right: 50px; bottom: 60px; z-index: 20; width: 340px; padding: 16px; box-sizing: border-box; background: #111216; border: 4px solid #e3161f; border-radius: 20px; text-align: center; color: #fff; }
+.qrc .qr { width: 300px; height: 300px; border-radius: 12px; } .qrc b { display: block; font: 400 32px/1.1 var(--display); margin: 12px 0 4px; text-transform: uppercase; } .qrc span { font: 800 34px/1.1 var(--cond); color: #ffc21a; }
 </style>
 
 <div id="marco">
@@ -333,6 +345,11 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       <div class="cuadros"></div>
       <i class="cursor" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 3l19 15-8.6 1.2 5 9.6-4 2-5-9.7L6 27z" fill="#fff" stroke="#111" stroke-width="1.8" stroke-linejoin="round"/></svg></i><b class="onda-click" aria-hidden="true"></b>
     </div>
+
+    <div class="qrp fuera" id="qrp"><i class="qrb"></i><i class="qrb abajo"></i>
+      <div class="qri"><img data-logo alt=""><span class="tag">En vivo</span><div class="qrt">¡Participá<br><em>en vivo!</em></div><div class="qrx">Escaneá el QR con la cámara del celu<br>y mandanos tu mensaje por WhatsApp</div><div class="qrn">+54 9 11 7343-4292</div></div>
+      <img class="qr" src="{{IMG:qr-participa.png}}" alt="QR de WhatsApp"></div>
+    <div class="qrc fuera" id="qrc"><img class="qr" src="{{IMG:qr-participa.png}}" alt="QR de WhatsApp"><b>Participá</b><span>11 7343-4292</span></div>
 
     <div class="rot fuera" id="rot" aria-live="off">
       <div class="cab"><span class="tag" id="rot-tag">Acompañan</span><b></b></div>
@@ -497,7 +514,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
   "use strict";
   var LOGO = "{{IMG:logo.png}}";
   var TECLAS_SP = "qwertyuiop", TECLAS_CTA = "asdfg";
-  var CLAVE = "hablemos-de-mecanica-grafica-v2", VERSION = "20261228b", EDICION = "20261228"; /* VERSION: subirla cuando cambia la gráfica. EDICION: solo para la limpieza de invitados */
+  var CLAVE = "hablemos-de-mecanica-grafica-v2", VERSION = "20261228c", EDICION = "20261228"; /* VERSION: subirla cuando cambia la gráfica. EDICION: solo para la limpieza de invitados */
  
   var ICONO_WA = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><path fill="#fff" d="M20 8.5a11.5 11.5 0 0 0-9.9 17.3L8.6 31.4l5.8-1.5A11.5 11.5 0 1 0 20 8.5Zm0 2.1a9.4 9.4 0 1 1-4.8 17.5l-.4-.2-3.3.9.9-3.2-.2-.4A9.4 9.4 0 0 1 20 10.6Zm-3.8 4.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.3-1.1c-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.6-2.8-1.8-1-.9-1.7-2-1.9-2.4-.2-.4 0-.5.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.6l-1.1-2.6c-.2-.6-.5-.6-.7-.6h-.6Z"/></svg>';
   var PULGAR = "M7 21h7v20H7zM18 40V21l8-13c1.6-2.6 5.6-1.6 5.6 1.6V18h9.2c2.6 0 4.5 2.5 3.8 5l-4 14c-.5 1.8-2.1 3-3.9 3z";
@@ -547,6 +564,8 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     ],
     guion: [ /* guion del programa, en orden: se edita en la botonera, en vivo */
       { tag: "Especial fin de año", tit: "Cierre de *año* 2026", sub: "El resumen de todo lo que pasó en *Hablemos de Mecánica*" },
+      { tag: "Invitado", tit: "Nicolás *Indurain*", sub: "*Autodiagnóstico*" },
+      { tag: "Invitado", tit: "Gustavo *Di Sabato*", sub: "Mecánico *Vieja Escuela*" },
       { tag: "Popurrí 2026", tit: "El *popurrí* del año", sub: "Un poco de todo lo que nos dejó el *2026*" },
       { tag: "Popurrí 2026", tit: "Lo mejor del *año*", sub: "Los momentos que más disfrutamos" },
       { tag: "Resumen 2026", tit: "Los *invitados* del año", sub: "Gracias a todos los que pasaron por la mesa" },
@@ -610,6 +629,16 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       if (S.capa && S.capa.t === "g" && S.capa.i >= donde) S.capa.i++; /* lo que está al aire sigue siendo lo mismo */
     }
     S.conSaludos = true;
+  }
+  /* 28/12: los invitados de hoy, también en el guion (una sola vez) */
+  if (!S.guionInvitados2812) {
+    var GI = S.textos.guion, nuevos = FABRICA.guion.filter(function (x) { return x.tag === "Invitado"; }).filter(function (f) { return !GI.some(function (x) { return x.tit === f.tit; }); });
+    if (nuevos.length) {
+      var en = Math.min(1, GI.length);
+      Array.prototype.splice.apply(GI, [en, 0].concat(copia(nuevos)));
+      if (S.capa && S.capa.t === "g" && S.capa.i >= en) S.capa.i += nuevos.length;
+    }
+    S.guionInvitados2812 = true;
   }
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
   if (!S.yt.fuente) S.yt.fuente = "@HablemosDeMecanica06"; // el canal del programa: con la clave de la API alcanza
@@ -868,7 +897,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
   }
 
   /* ---------- Mostrar y sacar capas en vivo (sale la anterior, entra la nueva) ---------- */
-  var vivo = { zoc: null, zTok: 0, mosca: null, rot: null, cont: null, redesRepite: true };
+  var vivo = { zoc: null, zTok: 0, mosca: null, rot: null, cont: null, qrp: false, qrc: false, redesRepite: true };
   function zocRender(clave, h) {
     var z = $("zoc"), bar = $("z-barra");
     vivo.zH = h; /* si el texto cambia mientras sale el zócalo anterior, entra el último */
@@ -901,11 +930,15 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     $("vivo-txt").textContent = T.vivo || "";
 
     if (modo === "png") return;
-    var h = soloMosca ? null : htmlCapa(S.capa);
+    var h = soloMosca ? null : htmlCapa(S.capa), qr = !soloMosca && !!S.capa && S.capa.t === "q"; /* con el QR puesto, el rotador espera */
+    [["qrp", 0], ["qrc", 1]].forEach(function (x) {
+      var el = $(x[0]);
+      capaRender(x[0], qr && S.capa.i === x[1], x[0], function () { anima(el, [{ opacity: 0 }, { opacity: 1 }], { duration: 350, easing: "ease-out" }); }, function () { return anima(el, [{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: "ease-in", fill: "forwards" }); });
+    });
     zocRender(h ? S.capa.t + S.capa.i : null, h ? '<i class="brillo"></i>' + h : null);
     rotArmar();
     $("rot-tag").textContent = T.rotTag || ""; $("rot-tag").hidden = !T.rotTag;
-    capaRender("rot", !soloMosca && S.rot && $("rot-caja").children.length > 0, "rot", rotEntrada, rotSalida);
+    capaRender("rot", !soloMosca && S.rot && !qr && $("rot-caja").children.length > 0, "rot", rotEntrada, rotSalida);
     $("c-l1").textContent = T.cont1 || ""; $("c-l2").textContent = T.cont2 || "";
     contNumero(S.vistas);
     capaRender("cont", !soloMosca && S.cont, "cont", contEntrada, contSalida);
@@ -1186,7 +1219,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       '<section class="bt-sec"><h2>Guion de hoy · Cierre de año</h2>' +
         '<p class="nota" style="margin:0 0 10px">Escribí directo en cada renglón: se guarda solo y, si está al aire, cambia en pantalla mientras tipeás. En el título *así* va en rojo; en la bajada, en amarillo.</p>' +
         '<div id="bt-g"></div><button type="button" class="bt" data-g="mas" style="min-height:0;padding:12px 18px;margin-top:10px"><b>+ Agregar zócalo</b></button></section>' +
-      '<section class="bt-sec"><h2>Equipo</h2><div class="bt-grilla" id="bt-p"></div></section>' +
+      '<section class="bt-sec"><h2>Equipo e invitados</h2><div class="bt-grilla" id="bt-p"></div></section>' +
       '<section class="bt-sec"><h2>Zócalo libre</h2><div class="bt-libre">' +
         '<div><label for="bx-tag">Etiqueta roja</label><input id="bx-tag" type="text" autocomplete="off"></div>' +
         '<div><label for="bx-tit">Título (*así* va en rojo)</label><input id="bx-tit" type="text" autocomplete="off"></div>' +
@@ -1307,7 +1340,9 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     }).join("");
     var c = T.ctas.map(function (x, i) {
       return '<button type="button" class="bt' + es("c", i) + '" data-capa="c" data-i="' + i + '">' + (i < TECLAS_CTA.length ? "<kbd>" + TECLAS_CTA[i].toUpperCase() + "</kbd>" : "") + "<b>" + esc(x.tag || "Cartel") + "</b><span>" + esc(sinAst(x.tit)) + "</span></button>";
-    }).join("") + '<button type="button" class="bt' + es("r", 0) + '" data-capa="r" data-i="0"><kbd>N</kbd><b>Redes</b><span>Me gusta · Seguinos · Suscribite</span></button>';
+    }).join("") + '<button type="button" class="bt' + es("r", 0) + '" data-capa="r" data-i="0"><kbd>N</kbd><b>Redes</b><span>Me gusta · Seguinos · Suscribite</span></button>' +
+      '<button type="button" class="bt' + es("q", 0) + '" data-capa="q" data-i="0"><b>QR grande</b><span>WhatsApp · pantalla completa</span></button>' +
+      '<button type="button" class="bt' + es("q", 1) + '" data-capa="q" data-i="1"><b>QR en la esquina</b><span>WhatsApp · mientras hablan</span></button>';
     if ($("bt-p").dataset.f !== p) { $("bt-p").innerHTML = p; $("bt-p").dataset.f = p; }
     if ($("bt-s").dataset.f !== sp) { $("bt-s").innerHTML = sp; $("bt-s").dataset.f = sp; }
     if ($("bt-c").dataset.f !== c) { $("bt-c").innerHTML = c; $("bt-c").dataset.f = c; }
