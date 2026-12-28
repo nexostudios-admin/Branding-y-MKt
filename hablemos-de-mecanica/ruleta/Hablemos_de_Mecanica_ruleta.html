@@ -30,6 +30,7 @@
 @keyframes ap { from { opacity:0; } } @keyframes late { 50% { transform:scale(1.04); } }
 /* ---- salida ---- */
 body.salida { overflow:hidden; } body.salida #panel, body.salida #cab { display:none; } body.salida #todo { display:block; padding:0; max-width:none; } body.salida #marco { width:100vw; height:100vh; aspect-ratio:auto; border:0; border-radius:0; }
+#marco:fullscreen { width:100vw; height:100vh; aspect-ratio:auto; border:0; border-radius:0; } body:not(.salida) #rueda, body:not(.salida) #eje, body:not(.salida) #gano { cursor:pointer; }
 /* ---- panel ---- */
 #cab { display:flex; align-items:center; gap:14px; padding:12px 20px; border-bottom:2px solid var(--rojo); flex-wrap:wrap; } #cab img { width:80px; } #cab h1 { font:400 26px/1 var(--display); margin:0; text-transform:uppercase; flex:1; }
 #vm { padding:8px 14px; border-radius:99px; background:#17191d; } #vm.ok { color:#5fe08f; } #vm.mal { color:#ff8d8d; }
@@ -48,6 +49,7 @@ button { font:700 19px/1 var(--cond); color:#fff; background:#22262c; border:1px
   <button type="button" id="b-girar">¡Girar!</button>
   <button type="button" id="b-cerrar" hidden>Cerrar ganador y seguir</button>
   <div class="fila"><button type="button" id="b-aire">Poner ruleta al aire</button><button type="button" id="b-prog">Volver al programa</button></div>
+  <div class="fila"><button type="button" id="b-full">Pantalla completa (tocá la rueda para girar)</button></div>
   <p id="aviso" role="status"></p>
   <label for="i-nuevo">Sumar una persona</label>
   <form class="fila" id="f-nuevo"><input type="text" id="i-nuevo" autocomplete="off" placeholder="Nombre y apellido"><button type="submit">Sumar</button></form>
@@ -2417,7 +2419,7 @@ var qrcode = function() {
 
   /* ---------- Giro ---------- */
   var girando = false, puesto = null, cuadro = 0, audio = null;
-  function tono(f, d, v, cuando) { if (!salida) return; try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + (cuando || 0); o.type = "triangle"; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d); o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + d); } catch (e) {} }
+  function tono(f, d, v, cuando) { if (!salida && !document.fullscreenElement) return; try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); var o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime + (cuando || 0); o.type = "triangle"; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d); o.connect(g); g.connect(audio.destination); o.start(t); o.stop(t + d); } catch (e) {} }
   function quieto() { cancelAnimationFrame(cuadro); girando = false; $("esc").classList.remove("gira"); $("pasa").hidden = true; $("flecha").style.transform = ""; }
   function ganador(g, fiesta) {
     quieto(); poner(g.ang); $("g-n").textContent = g.nombre; $("g-p").innerHTML = S.premio ? "Se lleva: " + em(S.premio) : ""; $("gano").hidden = false;
@@ -2495,6 +2497,9 @@ var qrcode = function() {
     [["i-dir", "dir"], ["i-inp", "inp"], ["i-prog", "prog"]].forEach(function (c) { $(c[0]).oninput = function () { VM[c[1]] = this.value.trim(); try { localStorage.setItem(CLAVE_VM, JSON.stringify(VM)); } catch (e) {} }; });
     $("i-quitar").onchange = function () { S.quitar = this.checked; guardar(); };
     $("b-girar").onclick = girar; $("b-cerrar").onclick = cerrar;
+    $("rueda").onclick = $("eje").onclick = girar; $("gano").onclick = cerrar; /* en la pantalla: tocar la rueda gira, tocar el cartel lo cierra */
+    $("b-full").onclick = function () { $("marco").requestFullscreen().catch(function () { aviso("El navegador no dejó abrir la pantalla completa."); }); };
+    document.addEventListener("fullscreenchange", function () { setTimeout(escala, 60); });
     $("b-mezclar").onclick = function () { var L = S.lista.slice(); for (var i = L.length - 1; i > 0; i--) { var j = azar(i + 1), t = L[i]; L[i] = L[j]; L[j] = t; } listaNueva(L, true); };
     $("b-rep").onclick = function () { var v = {}, a = S.lista.length, L = S.lista.filter(function (x) { var k = x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); return v[k] ? false : (v[k] = 1); }); listaNueva(L, true); aviso(a - L.length ? "Repetidos quitados: " + (a - L.length) : "No había repetidos."); };
     $("b-vaciar").onclick = function () { if (S.lista.length && confirm("¿Borrar los " + S.lista.length + " participantes?")) listaNueva([], true); };
