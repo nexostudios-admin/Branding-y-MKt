@@ -70,22 +70,22 @@ const pasos=[
  ['tema',A,'¿De qué se trata?',0,0,'Tema','En una o dos frases. Es opcional.']]],
 ['Horas de estudio',[
  ['frec',R,'¿Cada cuánto querés grabar o transmitir?',['Una sola vez','1 vez por mes','Cada 15 días','1 vez por semana','2 veces por semana','3 o más por semana'],1,'Frecuencia'],
- ['hs',R,'¿Cuántas horas de estudio cada vez?',['1 hora','2 horas','3 horas','4 horas o más'],1,'Horas por vez','Contá el armado y las pruebas, además de lo que dura el programa.'],
- ['plazo',R,'¿Por cuánto tiempo lo pensás sostener?',['Es una prueba','1 a 3 meses','4 a 6 meses','Más de 6 meses'],1,'Continuidad']]],
+ ['hs',R,'¿Cuántas horas de estudio cada vez?',['2 horas','3 horas','4 horas','5 horas o más'],1,'Horas por vez','La jornada mínima es de dos horas.'],
+ ['plazo',R,'¿Por cuánto tiempo lo pensás sostener?',['Es una prueba','1 mes','2 meses','3 meses o más'],1,'Continuidad','Contratando 2 o 3 meses seguidos hay descuento.']]],
 ['Producción',[
  ['gente',R,'¿Cuántas personas salen en cámara?',['1','2','3 o 4','5 o 6','Más de 6'],1,'En cámara'],
  ['prod',C,'¿Qué necesitás además del estudio y los operadores?',['Nada más, tengo mi equipo','Idea, guion y pauta','Productor en el piso','Buscar invitados','Recortes para redes','Edición posterior','Gráfica y cortina','No sé, necesito orientación'],1,'Producción','Podés marcar varias. Estos servicios se cotizan aparte.']]],
 ['Fechas y presupuesto',[
  ['inicio',R,'¿Cuándo querés empezar?',['Este mes','En 1 o 2 meses','Más adelante','Solo estoy averiguando'],1,'Inicio'],
  ['dias',C,'¿Qué horarios te sirven?',['Semana a la mañana','Semana a la tarde','Semana a la noche','Fin de semana'],1,'Horarios','Podés marcar varios.'],
- ['pres',R,'¿Qué presupuesto mensual tenés pensado?',['Hasta $200.000','$200.000 a $500.000','$500.000 a $1.000.000','Más de $1.000.000','Todavía no lo definí'],1,'Presupuesto por mes','En pesos. Si es una sola vez, el total.'],
+ ['pres',R,'¿Qué presupuesto mensual tenés pensado?',['Hasta $300.000','$300.000 a $800.000','$800.000 a $1.500.000','Más de $1.500.000','Todavía no lo definí'],1,'Presupuesto por mes','En pesos. Si es una sola vez, el total.'],
  ['decide',R,'¿Quién toma la decisión?',['Yo','Yo con otra persona','Otra persona'],1,'Decide']]],
 ['Tus datos',[
  ['nombre',T,'Nombre',0,1,'Nombre'],['marca',T,'Programa, marca o empresa',0,0,'Marca','Opcional.'],
  ['redes',T,'Instagram, YouTube o web',0,0,'Redes','Opcional.'],
  ['nota',A,'¿Algo más que tengamos que saber?',0,0,'Comentario','Opcional.']]]];
 const $=i=>document.getElementById(i),f=$('f'),todas=pasos.flatMap(p=>p[1]);
-const KEY='nexo-encuesta-1';let n=0;
+const KEY='nexo-encuesta-2';let n=0;
 f.innerHTML=pasos.map(([t,qs],i)=>`<section id="p${i}" ${i?'hidden':''}><h2 tabindex="-1">${t}</h2>`+qs.map(([id,tp,q,ops,ob,,ay])=>{
  const h=ay?`<small id="${id}-a">${ay}</small>`:'';
  if(ops)return `<fieldset id="${id}"><legend>${q}${h}</legend><div class="ops ${ops.some(o=>o.length>19)?'largo':''}">${ops.map((o,k)=>`<label><input type="${tp}" name="${id}" id="${id}-${k}" value="${o}">${o}</label>`).join('')}</div></fieldset>`;
@@ -98,7 +98,7 @@ const num=x=>x.toLocaleString('es-AR',{maximumFractionDigits:1});
 function horas(){
  const fr=val('frec')[0],h=parseInt(val('hs')[0]);if(!fr||!h)return null;
  const [sem,mes]={'Una sola vez':[0,1],'1 vez por mes':[.25,1],'Cada 15 días':[.5,2],'1 vez por semana':[1,4],'2 veces por semana':[2,8],'3 o más por semana':[3,12]}[fr];
- return{una:!sem,sem:num(sem*h),mes:num(mes*h),mas:h===4||sem===3?' o más':''}}
+ return{una:!sem,sem:num(sem*h),mes:num(mes*h),mas:h===5||sem===3?' o más':''}}
 function total(){const t=horas(),e=$('tot');e.hidden=!t;if(!t)return;
  e.innerHTML=t.una?`<div><b>${t.mes} h</b>en total${t.mas}</div>`:`<div><b>${t.sem} h</b>por semana${t.mas}</div><div><b>${t.mes} h</b>por mes${t.mas}</div><p>Promedio, contando cuatro semanas por mes.</p>`}
 function texto(){const t=horas();return '¡Hola NEXO! Completé la encuesta para mi programa:\n\n'+todas.map(([id,,,,,et])=>{
