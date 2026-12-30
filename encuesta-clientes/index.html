@@ -41,7 +41,7 @@ nav{display:flex;gap:10px}
 button,.wa{min-height:54px;padding:12px 22px;border-radius:12px;border:0;font:600 17px/1.2 Inter,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
 button:focus-visible,.wa:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #sig,.wa{background:#d90d0d;color:#fff;flex:1}
-.sec{background:#1b2040;color:#fff}
+.sec,.wa.sec{background:#1b2040;color:#fff}
 #err{color:#ff9c9c;font-weight:600;margin:0 0 14px}
 #err:empty{display:none}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#141933;border-radius:14px;padding:18px;font:15px/1.6 Inter,sans-serif;margin:0 0 20px}
@@ -56,10 +56,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#141933;border-radius
 <form id="f" novalidate></form>
 <section id="fin" hidden><h2 tabindex="-1">Falta un toque: mandanos tus respuestas</h2>
 <pre id="res"></pre><div class="acc"><a class="wa" id="wa" target="_blank" rel="noopener" href="https://wa.me/5491173434292">Abrir WhatsApp y enviar</a>
+<a class="wa sec" id="mail" href="mailto:nexostudios.adm@gmail.com">Enviar por mail</a>
 <button type="button" class="sec" id="cop">Copiar respuestas</button><button type="button" class="sec" id="edi">Corregir algo</button></div>
-<p>Se abre un chat con NEXO y el mensaje ya escrito. Nos llega recién cuando tocás enviar. También podés copiarlo y mandarlo al +54 9 11 7343-4292.</p></section>
+<p id="est" role="status">Se abre WhatsApp o tu correo con el mensaje ya escrito. Nos llega recién cuando tocás enviar.</p><p>También podés copiarlo y mandarlo al +54 9 11 7343-4292 o a nexostudios.adm@gmail.com.</p><p><small>Usamos estos datos solo para responderte sobre tu programa.</small></p></section>
 </main>
 <script>{
+// ENVIO: URL de la app web de Google Apps Script (apps-script.gs). Con la URL cargada, cada respuesta llega sola al mail y a la planilla.
+const ENVIO='',MAIL='nexostudios.adm@gmail.com';
 const R='radio',C='checkbox',T='text',A='area';
 // Cada pregunta: id, tipo, texto, opciones, obligatoria, etiqueta del resumen, ayuda
 const pasos=[
@@ -81,11 +84,11 @@ const pasos=[
  ['pres',R,'¿Qué presupuesto mensual tenés pensado?',['Hasta $300.000','$300.000 a $800.000','$800.000 a $1.500.000','Más de $1.500.000','Todavía no lo definí'],1,'Presupuesto por mes','En pesos. Si es una sola vez, el total.'],
  ['decide',R,'¿Quién toma la decisión?',['Yo','Yo con otra persona','Otra persona'],1,'Decide']]],
 ['Tus datos',[
- ['nombre',T,'Nombre',0,1,'Nombre'],['marca',T,'Programa, marca o empresa',0,0,'Marca','Opcional.'],
+ ['nombre',T,'Nombre',0,1,'Nombre'],['contacto',T,'Tu WhatsApp o mail',0,1,'Contacto','Para mandarte la propuesta.'],['marca',T,'Programa, marca o empresa',0,0,'Marca','Opcional.'],
  ['redes',T,'Instagram, YouTube o web',0,0,'Redes','Opcional.'],
  ['nota',A,'¿Algo más que tengamos que saber?',0,0,'Comentario','Opcional.']]]];
 const $=i=>document.getElementById(i),f=$('f'),todas=pasos.flatMap(p=>p[1]);
-const KEY='nexo-encuesta-2';let n=0;
+const KEY='nexo-encuesta-3';let n=0;
 f.innerHTML=pasos.map(([t,qs],i)=>`<section id="p${i}" ${i?'hidden':''}><h2 tabindex="-1">${t}</h2>`+qs.map(([id,tp,q,ops,ob,,ay])=>{
  const h=ay?`<small id="${id}-a">${ay}</small>`:'';
  if(ops)return `<fieldset id="${id}"><legend>${q}${h}</legend><div class="ops ${ops.some(o=>o.length>19)?'largo':''}">${ops.map((o,k)=>`<label><input type="${tp}" name="${id}" id="${id}-${k}" value="${o}">${o}</label>`).join('')}</div></fieldset>`;
@@ -109,10 +112,21 @@ function guardar(){try{sessionStorage.setItem(KEY,JSON.stringify(estado()))}catc
 function ver(foco){const fin=n===5;f.hidden=fin;$('fin').hidden=!fin;
  pasos.forEach((_,i)=>$('p'+i).hidden=i!==n);$('ant').hidden=!n;$('sig').textContent=n===4?'Ver resumen':'Siguiente';$('err').textContent='';
  $('bar').style.width=Math.min(n+1,5)*20+'%';$('paso').textContent=fin?'Respuestas listas para enviar':`Paso ${n+1} de 5`;
- if(fin){const t=texto();$('res').textContent=t.replaceAll('*','');$('wa').href='https://wa.me/5491173434292?text='+encodeURIComponent(t)}
+ if(fin){const t=texto();$('res').textContent=t.replaceAll('*','');$('wa').href='https://wa.me/5491173434292?text='+encodeURIComponent(t);
+  $('mail').href=`mailto:${MAIL}?subject=${encodeURIComponent('Encuesta NEXO: '+val('nombre')[0])}&body=${encodeURIComponent(t.replaceAll('*','').replaceAll('\n','\r\n'))}`}
  if(foco){(fin?$('fin'):$('p'+n)).querySelector('h2').focus({preventScroll:true});$('paso').scrollIntoView()}guardar()}
 f.addEventListener('submit',e=>{e.preventDefault();const q=pasos[n][1].find(q=>q[4]&&!val(q[0]).length);
  if(q){$('err').textContent='Falta responder: '+q[2];const el=$(q[0]);el.scrollIntoView({block:'center'});(q[3]?el.querySelector('input'):el).focus({preventScroll:true});return}n++;ver(1)});
+// Mismo formato que /cuestionario/, para que las dos páginas usen el mismo script y la misma planilla.
+let enviado='';
+async function mandar(){const t=texto().replaceAll('*','');if(t===enviado)return;
+ const v=id=>val(id).join(' · '),c=v('contacto'),mail=c.includes('@')&&!c.startsWith('@');
+ const mapa={servicios:'formato',etapa:'etapa',tema:'tema',frecuencia:'frec',duracion:'hs',personas:'gente',necesita:'prod',inicio:'inicio',presupuesto:'pres'};
+ const datos={origen:location.href.split('#')[0],c:{nombre:v('nombre'),proyecto:v('marca'),mail:mail?c:'',tel:mail?'':c,redes:v('redes')},comentarios:v('nota'),texto:t,respuestas:Object.entries(mapa).map(([id,q])=>({id,sel:v(q),propia:''}))};
+ await fetch(ENVIO,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(datos)});enviado=t}
+$('wa').addEventListener('click',()=>{if(ENVIO)mandar().catch(()=>{})});
+$('mail').addEventListener('click',async e=>{if(!ENVIO)return;e.preventDefault();$('est').textContent='Enviando…';
+ try{await mandar();$('est').textContent='Listo, enviamos tus respuestas a NEXO.'}catch(x){$('est').textContent='No se pudo enviar. Probá por WhatsApp o copiá las respuestas.'}});
 $('ant').onclick=()=>{n--;ver(1)};$('edi').onclick=()=>{n=0;ver(1)};
 $('cop').onclick=async()=>{try{await navigator.clipboard.writeText(texto());$('cop').textContent='Copiado'}catch(e){getSelection().selectAllChildren($('res'));$('cop').textContent='Mantené apretado el texto para copiarlo'}};
 f.addEventListener('input',e=>{ // "Nada más" y las demás opciones de producción se excluyen
