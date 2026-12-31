@@ -1,0 +1,73 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Tercer Tiempo · Resumen para la mesa · 03/01</title>
+<link href="../fonts/local.css" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--neon:#3ff02a;--verde:#138a09;--negro:#0a0b0a;--tinta:#0b0c0b;--gris:#5f625b;--linea:#dcded6;--amar:#a86d00;--amarbg:#fff4d6;--rojo:#e8303c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.hoja{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;padding:0 12mm 10mm}
+.hoja:last-child{break-after:auto}
+.cab{margin:0 -12mm;background:var(--negro);color:#f3f3ee;padding:7mm 12mm 6mm;display:flex;align-items:center;gap:7mm;position:relative}
+.cab::after{content:"";position:absolute;inset:0;background:url(../img/grano.png);opacity:.4;mix-blend-mode:overlay}
+.cab img{height:17mm}
+.cab h1{font:400 25pt/.9 Anton,Impact,sans-serif;text-transform:uppercase}
+.cab h1 span{color:var(--neon)}
+.cab .s{font:600 8pt/1.5 "Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#b9bcb2;margin-top:2mm}
+.cab .hoj{margin-left:auto;font:400 9pt/1 "Plex Mono",monospace;color:var(--neon);letter-spacing:.12em;text-transform:uppercase;text-align:right}
+h2{font:400 15pt/1 Anton,sans-serif;text-transform:uppercase;margin:5mm 0 2.5mm;display:flex;align-items:center;gap:3mm}
+h2::before{content:"";width:9mm;height:3px;background:var(--neon)}
+.pend{color:var(--amar);background:var(--amarbg);font-weight:600;padding:0 .3em;white-space:nowrap}
+/* escaleta */
+.esc{border-top:2.5px solid var(--tinta)}
+.it{display:grid;grid-template-columns:22mm 1fr 47mm;gap:4mm;padding:2.6mm 0 2.4mm;border-bottom:1px solid var(--linea);align-items:start}
+.it .h{font:400 19pt/1 Anton,sans-serif}
+.it .h small{display:block;font:600 7.5pt/1.3 "Plex Mono",monospace;color:var(--gris);margin-top:1mm;letter-spacing:.06em}
+.it b{display:block;font:700 12.5pt/1.15 "Barlow Condensed",Inter,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.it p{font-size:9.3pt;line-height:1.38;color:#33362f;margin-top:.8mm}
+.it .q{font:600 9.5pt/1.3 Inter,sans-serif;border-left:3px solid var(--neon);padding-left:2.5mm}
+.it .q small{display:block;font:400 8pt/1.35 Inter;color:var(--gris);margin-top:.6mm}
+.it.corte{background:repeating-linear-gradient(135deg,#eafde6 0 6px,#fff 6px 12px)}
+.it.clave .h{background:var(--neon);padding:0 1.2mm;display:inline-block}
+.regla{margin-top:4mm;background:var(--negro);color:#f3f3ee;padding:3.5mm 5mm;font:600 9.6pt/1.45 Inter;border-left:5px solid var(--neon)}
+.pie{position:absolute;left:12mm;right:12mm;bottom:6mm;display:flex;justify-content:space-between;font:400 6.8pt "Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gris)}
+/* hoja 2 */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.card{border:1.5px solid var(--tinta);padding:3.4mm 4.2mm;break-inside:avoid}
+.card.n{background:var(--negro);color:#f3f3ee;border-color:var(--negro)}
+.card .k{font:600 7.5pt/1 "Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--verde);margin-bottom:2mm}
+.card.n .k{color:var(--neon)}
+.card .t{font:400 16pt/1 Anton,sans-serif;text-transform:uppercase;margin-bottom:2mm}
+.card p,.card li{font-size:9.3pt;line-height:1.4}
+.card ul{list-style:none;display:grid;gap:1.6mm}
+.card li{padding-left:5mm;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.55em;width:2.4mm;height:2.4mm;background:var(--neon)}
+.preg{display:grid;gap:2.2mm;margin-top:1mm}
+.preg div{font:600 11pt/1.25 Inter;padding:2mm 3mm;background:#f4f5f0;border-left:4px solid var(--neon)}
+.card.n .preg div{background:#1a1d19;color:#f3f3ee}
+.premios{display:flex;flex-wrap:wrap;gap:1.6mm;margin:1mm 0 2.5mm}
+.premios span{border:1.5px solid var(--tinta);padding:1.2mm 2.4mm;font:700 10pt/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.premios span b{color:var(--rojo)}
+.pasos{display:grid;gap:1.6mm}
+.pasos div{display:grid;grid-template-columns:7mm 1fr;align-items:center;font-size:9.6pt;line-height:1.35}
+.pasos i{font:400 13pt/1 Anton;background:var(--neon);width:6mm;height:6mm;display:grid;place-items:center;font-style:normal}
+.full{grid-column:1/-1}
+.equipo{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm 5mm;font-size:9.3pt}
+.equipo b{display:block;font:700 11pt/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.equipo span{color:var(--gris);font-size:8.4pt}
+</style></head><body>
+<div class="hoja"><div class="cab"><img src="../img/tt-logo.png" alt="Tercer Tiempo"><div><h1>Arranca la <span>Temporada Summer</span></h1><div class="s">Domingo 03/01 · Todos en posición 20:50 · Aire 21:00 en punto</div></div><div class="hoj">Hoja 1 de 2<br>La escaleta</div></div><h2>La escaleta del domingo</h2><div class="esc"><div class="it "><div class="h">20:50<small>10 min</small></div><div><b>Todos en posición</b><p>Micrófonos puestos y repaso rápido. A las 20:59 se prende la transmisión.</p></div><div class="q">Todos</div></div><div class="it clave"><div class="h">21:00<small>5 min</small></div><div><b>Apertura: Tito Pollera</b><p>Sketch de apertura, en punto.</p></div><div class="q">Guido y Diego</div></div><div class="it "><div class="h">21:05<small>5 min</small></div><div><b>Bienvenida y presentación del staff</b><p>Arranca la Temporada Summer 2027.</p></div><div class="q">Fede</div></div><div class="it "><div class="h">21:10<small>15 min</small></div><div><b>La semana de cada uno</b><p>Unos 2 minutos por persona: tu resumen de la semana.</p></div><div class="q">Todos<small>Aviso a los 12 minutos</small></div></div><div class="it "><div class="h">21:25<small>15 min</small></div><div><b>Analizando el reel: edición verano</b><p>Los reels virales de la semana. Reaccionamos después de cada uno.</p></div><div class="q">Nico «Cuervo» <span class="pend">a confirmar</span><small>Participan todos</small></div></div><div class="it clave"><div class="h">21:40<small>20 min</small></div><div><b>Tema principal 1: Fin de fiesta</b><p>Cómo la pasaron, qué regalos recibieron y el resumen de las fiestas.</p></div><div class="q">Todos<small>Fede modera · cierra con sponsor</small></div></div><div class="it corte"><div class="h">22:00<small>5 min</small></div><div><b>Receso: la magia del Mago y Guido</b><p>Número de magia en vivo.</p></div><div class="q">Néstor y Guido</div></div><div class="it "><div class="h">22:05<small>20 min</small></div><div><b>Invitado</b><p>Thiago Medina o Barbería Tupac <span class="pend">a confirmar</span>.</p></div><div class="q">Fede y todos<small>Cierra con sponsor</small></div></div><div class="it clave"><div class="h">22:25<small>20 min</small></div><div><b>Tema principal 2: Vacaciones</b><p>Destinos turísticos, anécdotas con amigos y vacaciones en familia.</p></div><div class="q">Todos<small>Fede modera · cierra con sponsor</small></div></div><div class="it "><div class="h">22:45<small>10 min</small></div><div><b>Juego Tuti Summer</b><p>Hits de verano y cosas que llevar en la mochila.</p></div><div class="q"><span class="pend">quién conduce</span><small>Si hay atraso, una sola ronda</small></div></div><div class="it "><div class="h">22:55<small>5 min</small></div><div><b>Cierre</b><p>Saludo, adelanto del próximo domingo y redes.</p></div><div class="q">Fede<small>Menciona a todos los sponsors</small></div></div></div><div class="regla">No buscamos la perfección: llegamos al debate. Los dos temas principales no se recortan; si vamos atrasados, se acorta el Tuti Summer. Cada tema cierra con un sponsor.</div><div class="pie"><span>Tercer Tiempo · Temporada Summer · 03.01.2027</span><span>Producción integral · Fabricio Ortega y equipo</span></div></div>
+<div class="hoja"><div class="cab"><img src="../img/tt-logo.png" alt="Tercer Tiempo"><div><h1>Arranca la <span>Temporada Summer</span></h1><div class="s">Domingo 03/01 · Todos en posición 20:50 · Aire 21:00 en punto</div></div><div class="hoj">Hoja 2 de 2<br>Temas y equipo</div></div><h2>Para tener a mano</h2><div class="g2">
+<div class="card n full"><div class="k">Temas principales · todos al debate</div><div class="t">Fin de fiesta (21:40) · Vacaciones (22:25)</div>
+ <div class="g2" style="gap:3mm 5mm">
+  <div class="preg"><div>¿Cómo la pasaste en las fiestas?</div><div>¿El mejor y el peor regalo que recibiste?</div><div>Tu resumen de las fiestas en una frase.</div></div>
+  <div class="preg"><div>¿Adónde te vas de vacaciones?</div><div>¿La peor anécdota de unas vacaciones con amigos?</div><div>¿Vacaciones en familia: sí o no?</div></div>
+ </div></div>
+<div class="card"><div class="k">Apertura · 21:00</div><div class="t">Tito Pollera</div><ul><li>Sketch de Guido y Diego, en punto a las 21:00.</li><li>Después Fede da la bienvenida y presenta al staff.</li></ul></div>
+<div class="card"><div class="k">Receso · 22:00</div><div class="t">La magia del Mago y Guido</div><ul><li>Número de magia de 5 minutos.</li><li>La mesa acompaña y reacciona.</li></ul></div>
+<div class="card"><div class="k">Invitado · 22:05</div><div class="t">Thiago Medina o Barbería Tupac</div><ul><li>Quién viene: <span class="pend">a confirmar</span></li><li>Si no viene, se estira Vacaciones.</li></ul></div>
+<div class="card"><div class="k">Juego · 22:45</div><div class="t">Tuti Summer</div><ul><li>Hits de verano y cosas que llevar en la mochila.</li><li>Mecánica y premio: <span class="pend">a confirmar</span></li></ul></div>
+<div class="card"><div class="k">Lo que pidió Eli</div><div class="t">Para este domingo</div><ul><li>No buscar la perfección: que fluya.</li><li>Llegar al debate.</li><li>Cerrar cada tema con un sponsor.</li><li>Sonido más bajo.</li></ul></div>
+<div class="card"><div class="k">Para mencionar</div><div class="t">Redes y sponsors</div><ul><li>WhatsApp del vivo: 11 7343-4292.</li><li>YouTube @nexostudiosar · Kick tercertiempok · IG @tercertiempo.nx</li><li>Sponsors de cada bloque: <span class="pend">definir con Fabri</span></li></ul></div>
+<div class="card full"><div class="k">En la mesa</div><div class="t">Reglas del vivo</div><ul><li>Hablar de a uno: el micrófono capta todo.</li><li>Leer el chat y nombrar a quien escribe.</li><li>Fede marca los pies y reparte la palabra.</li></ul></div>
+</div><div class="pie"><span>Tercer Tiempo · Temporada Summer · 03.01.2027</span><span>Producción integral · Fabricio Ortega y equipo</span></div></div>
+</body></html>
