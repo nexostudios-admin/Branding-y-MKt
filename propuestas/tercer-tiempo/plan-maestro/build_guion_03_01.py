@@ -18,14 +18,14 @@ ESTRUCTURA = [
     ("21:25", "15'", "Analizando el reel: edición verano", "Nico «Cuervo» Lahargou {{confirmar}} · todos", "Mesa", "Los reels virales de la semana.", "Birras León.", False),
     ("21:40", "20'", "Tema principal 1: Fin de fiesta", "Todos", "Mesa", "Cómo la pasaron, qué regalos recibieron y el resumen de las fiestas.", "Masherr Ferretería.", False),
     ("22:00", "5'", "Receso: la magia del Mago y Guido", "Néstor y Guido", "Mesa", "Número de magia en vivo.", "Auspicia Masherr Ferretería.", True),
-    ("22:05", "20'", "Invitado: Barbería Tupac", "Fede y todos", "Mesa", "Barbería Tupac en la mesa {{confirmar horario e Instagram}}.", "Rica Viandas.", False),
+    ("22:05", "20'", "Invitado {{a confirmar}}", "Fede y todos", "Mesa", "Posible: Barbería Tupac {{no confirmado}}. Si no hay invitado: sketch de Flavio o impro.", "Rica Viandas.", False),
     ("22:25", "20'", "Tema principal 2: Vacaciones", "Todos", "Mesa", "Destinos turísticos, anécdotas con amigos y vacaciones en familia.", "Birras León.", False),
     ("22:45", "10'", "Juego Tuti Summer", "{{Quién conduce}} · todos", "Mesa", "Hits de verano y cosas que llevar en la mochila.", "Auspicia Tostado.", False),
     ("22:55", "5'", "Cierre", "Fede", "Mesa", "Saludo, adelanto del próximo domingo y redes.", "Todos los sponsors.", False),
 ]
 
 BARRA = [("Tito Pollera", "21:00", 5, ""), ("Staff", "21:05", 5, ""), ("La semana", "21:10 · 15'", 15, ""), ("Reel verano", "21:25 · 15'", 15, ""),
-         ("Fin de fiesta", "21:40 · 20'", 20, "c"), ("Magia", "22:00", 5, "s"), ("Barbería Tupac", "22:05 · 20'", 20, ""), ("Vacaciones", "22:25 · 20'", 20, "c"),
+         ("Fin de fiesta", "21:40 · 20'", 20, "c"), ("Magia", "22:00", 5, "s"), ("Invitado o reserva", "22:05 · 20'", 20, ""), ("Vacaciones", "22:25 · 20'", 20, "c"),
          ("Tuti Summer", "22:45", 10, ""), ("Cierre", "22:55", 5, "")]
 
 # Marcas: [[Z·X]] = tecla de la consola de zócalos, [[B·X]] = Shift + tecla en la consola del vivo, {{texto}} = pendiente
@@ -41,9 +41,9 @@ GUION = [
         ("21:25", "15'", "Analizando el reel: edición verano", "Nico «Cuervo» Lahargou {{confirmar}}", "Los reels virales de la semana. Participan todos.", "Reels {{cuántos y cuáles}} con plantilla summer", "Zócalo Analizando el reel verano con Birras León {{a cargar}} · Larry: efectos", "Reacción de la mesa y del chat después de cada reel. Bloque auspiciado por Birras León: mención al abrir y al cerrar.", ""),
         ("21:40", "20'", "Tema principal 1: Fin de fiesta", "Todos · Fede modera", "Cómo la pasaron, qué regalos recibieron y el resumen de las fiestas.", "Orador, reacciones y general", "Zócalo Fin de fiesta {{a cargar}} · cartel «Desde el chat»", "Llegar al debate: no cortar el tema por perfección, que fluya. Cerrar con mención de Masherr Ferretería. Pie al receso de magia.", ""),
     ]),
-    ("Bloque 3 · Receso de magia y Barbería Tupac", "22:00 a 22:25 · 25 minutos", "tema", [
+    ("Bloque 3 · Receso de magia e invitado", "22:00 a 22:25 · 25 minutos", "tema", [
         ("22:00", "5'", "Receso: la magia del Mago y Guido", "Néstor y Guido", "Número de magia en vivo.", "Plano del número · {{o video de receso si el Mago está en el truco}}", "Zócalo «La magia del Mago» auspiciada por Masherr {{a cargar}} · Larry: redoble y aplausos", "Mientras Néstor hace magia, {{quién opera la consola: Ciro con el Stream Deck}}.", "sep"),
-        ("22:05", "20'", "Invitado: Barbería Tupac", "Fede y todos", "Barbería Tupac en la mesa {{confirmar horario e Instagram}}.", "General de mesa → plano del invitado", "Zócalo Barbería Tupac con su Instagram {{a cargar}}", "Micrófono para el invitado: {{con Larry}}. Si no viene, se estira Vacaciones o entra el sketch de Flavio. Cerrar con mención de Rica Viandas.", ""),
+        ("22:05", "20'", "Invitado {{a confirmar}}", "Fede y todos", "Posible: Barbería Tupac {{no confirmado}}.", "General de mesa → plano del invitado", "Zócalo del invitado con su Instagram {{solo si se confirma}}", "Micrófono para el invitado: {{con Larry}}. Si no hay invitado, entra el sketch de Flavio o impro, o se estira Vacaciones. Cerrar con mención de Rica Viandas.", ""),
     ]),
     ("Bloque 4 · Vacaciones, Tuti Summer y cierre", "22:25 a 23:00 · 35 minutos", "juego", [
         ("22:25", "20'", "Tema principal 2: Vacaciones", "Todos · Fede modera", "Destinos turísticos, anécdotas con amigos y vacaciones en familia.", "Orador, reacciones y general", "Zócalo Vacaciones {{a cargar}} · cartel «Desde el chat»", "El chat cuenta adónde se va de vacaciones. Cerrar con mención de Birras León.", ""),
@@ -63,7 +63,7 @@ TEMAS = [
 RONDAS = [
     ("Apertura · 21:00", "Tito Pollera", "Sketch de Guido y Diego para arrancar la Temporada Summer."),
     ("Receso · 22:00 · auspicia Masherr", "La magia del Mago y Guido", "Número de magia en vivo de 5 minutos."),
-    ("Invitado · 22:05", "Barbería Tupac", "{{Confirmar horario de llegada e Instagram para el zócalo}}."),
+    ("Invitado · 22:05", "Invitado a confirmar", "Posible: Barbería Tupac {{no confirmado}}. Si no hay invitado: sketch de Flavio o impro."),
     ("Juego · 22:45 · auspicia Tostado", "Tuti Summer", "Hits de verano y cosas que llevar en la mochila. {{Mecánica y premio}}."),
 ]
 AVISOS = [
@@ -75,7 +75,7 @@ AVISOS = [
 
 CODIGOS = [
     ("Consola · zócalos que ya están", [("Z·1–6", "Integrantes"), ("Z·S–H", "Sponsors"), ("Chat", "Cartel «Desde el chat»")]),
-    ("Consola · zócalos a cargar", [("Nuevo", "Tito Pollera"), ("Nuevo", "Bienvenida Temporada Summer"), ("Nuevo", "Analizando el reel verano"), ("Nuevo", "Fin de fiesta · Vacaciones"), ("Nuevo", "La magia del Mago"), ("Nuevo", "Barbería Tupac {{Instagram}}"), ("Nuevo", "Tuti Summer · Próximo programa")]),
+    ("Consola · zócalos a cargar", [("Nuevo", "Tito Pollera"), ("Nuevo", "Bienvenida Temporada Summer"), ("Nuevo", "Analizando el reel verano"), ("Nuevo", "Fin de fiesta · Vacaciones"), ("Nuevo", "La magia del Mago"), ("Nuevo", "Invitado {{solo si se confirma}}"), ("Nuevo", "Tuti Summer · Próximo programa")]),
     ("Shift + tecla · música y video", [("B·1", "Canción oficial"), ("B·2", "Intro en loop"), ("Reels", "{{Teclas cuando estén cargados}}"), ("⇧Esc", "Corta sonido y video")]),
     ("Efectos de sonido · Larry", [("Larry", "Redoble, aplausos, reloj, bocina y efectos desde su botonera, a menor volumen")]),
 ]
@@ -86,12 +86,12 @@ ROLES = [
     ("Stream Deck", "Ciro", "Disparos de video y cubre la consola durante el número de magia {{confirmar}}.", "pend"),
     ("Sonido", "Larry", "Micrófonos de mesa e invitados, retorno, niveles (más bajos) y efectos.", ""),
     ("Apertura", "Guido y Diego", "Sketch Tito Pollera. Guido también en el número de magia.", ""),
-    ("Invitado", "Barbería Tupac", "Charla en la mesa a las 22:05 {{confirmar horario}}.", "pend"),
+    ("Invitado", "{{A confirmar}}", "Posible: Barbería Tupac, no confirmado. Reserva: sketch de Flavio o impro.", "pend"),
 ]
 
 SEMANA = [
     ("Mié 30/12", "Escaleta, guion técnico y resumen de mesa del 03/01", "Producción integral"),
-    ("Jue 31/12", "Confirmar horario e Instagram de Barbería Tupac", "Fabri"),
+    ("Jue 31/12", "Confirmar si viene Barbería Tupac u otro invitado", "Fabri"),
     ("Vie 1/1", "Sponsors por bloque definidos: avisar a cada sponsor", "Fabri"),
     ("Sáb 2/1", "Reels virales de la semana cargados en la consola", "Nico y Néstor"),
     ("Sáb 2/1", "Zócalos nuevos en la consola y mecánica del Tuti Summer", "Producción y Néstor"),
@@ -104,7 +104,7 @@ CONTINGENCIAS = ["Se cae la consola en vMix: recargar el input o usar los zócal
                  "No viene el invitado: se estira Vacaciones o entra el sketch de Flavio.",
                  "Falla el número de magia: pasa el video de receso."]
 PENDIENTES = ["Hora de cierre (escaleta armada para las 23:00).",
-              "Barbería Tupac: horario de llegada e Instagram.",
+              "Invitado: ¿viene Barbería Tupac? Si no, sketch de Flavio o impro.",
               "Reels virales de la semana: cuántos y cuáles.",
               "Tuti Summer: quién conduce, mecánica y premio.",
               "Quién opera la consola durante la magia.",
