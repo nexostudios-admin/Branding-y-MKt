@@ -173,6 +173,46 @@ def pagina_margenes(nombre, size, margin, logo_h, nexo_h, fs):
 """
 
 
+
+# ---------------------------------------------------------------- branding Temporada Summer
+SUMMER_CSS = """
+:root { --tinta:#0b2233; --gris:#5b6f78; --suave:#2e4651; --linea:#e6dccb; --papel:#fff5e3;
+        --neon:#ffb03b; --verde:#0b7390; --negro:#05263e; --amar:#b04a00; --amarbg:#ffe9d1; }
+.cod { background:#05263e; }
+h2 .h { -webkit-text-stroke-color:#0b7390; }
+h2 .m, h3 em { background:linear-gradient(90deg,#ffc44d,#ff9a2f); }
+.kick::before { background:linear-gradient(90deg,#2fd4e0,#ffb03b); }
+tr.sep td { background:#e3f8fa; }
+tr.blq td { border-bottom:2px solid transparent; border-image:linear-gradient(90deg,#2fd4e0,#ffb03b,#ff3d7f) 1; }
+td.t i { background:linear-gradient(90deg,#ff9a2f,#ff3d7f); color:#fff; }
+.barra div { background:#05263e; } .barra div small { color:#ffc44d; }
+.barra .c { background:#0b7390; }
+.barra .s { background:repeating-linear-gradient(135deg,#ffb03b 0 3px,#ffe7bf 3px 6px); color:#05263e; }
+.card { border-top-color:#0b7390; } .card.n { border-top-color:#ff9a2f; }
+.lista li::before { background:#ffb03b; outline-color:#05263e; border-radius:50%; }
+.tl .it::before { background:#ffb03b; }
+thead th { border-bottom-color:#05263e; }
+.portada { background:linear-gradient(175deg,#041c2e 0%,#05263e 38%,#07506a 66%,#0b7390 82%,#f4b860 100%); color:#fff8ec; }
+.portada .serie { color:#ffc44d; }
+.portada h1 .h { -webkit-text-stroke-color:#7fe9f2; }
+.portada h1 .v { color:#ffc44d; text-shadow:.04em .04em 0 #ff3d7f; }
+.portada .big { -webkit-text-stroke-color:rgba(255,196,77,.5); }
+.portada .ficha { border-top-color:rgba(127,233,242,.35); }
+.portada .ficha div { color:#a9dbe3; } .portada .ficha b { color:#fff8ec; }
+.portada .playa { position:absolute; left:0; right:0; bottom:0; width:100%; height:auto; }
+.portada .sol { position:absolute; border-radius:50%; background:radial-gradient(circle,#ffd66b 0 55%,#ff9a2f 56% 70%,rgba(255,154,47,0) 71%); }
+.portada .chip { position:absolute; font:600 6.4pt/1 var(--mono); letter-spacing:.16em; text-transform:uppercase; color:#fff; background:linear-gradient(90deg,#ff9a2f,#ff3d7f); padding:1.6mm 3mm; }
+"""
+PLAYA_SVG = ('<svg class="playa" viewBox="0 0 1000 170" preserveAspectRatio="none"><path d="M0 70 Q60 40 120 70 T240 70 T360 70 T480 70 T600 70 T720 70 T840 70 T960 70 T1080 70 V170 H0Z" fill="#2fd4e0" opacity=".55"/>'
+  '<path d="M0 100 Q80 75 160 100 T320 100 T480 100 T640 100 T800 100 T960 100 T1120 100 V170 H0Z" fill="#ffffff" opacity=".35"/>'
+  '<path d="M0 125 Q250 105 500 122 T1000 118 V170 H0Z" fill="#f4b860"/><path d="M0 140 Q300 128 600 140 T1000 136 V170 H0Z" fill="#ffd98a"/></svg>')
+def summer(html, sol_css):
+    html = html.replace("#0a0b0a url(../img/tt-logo.png)", "#05263e url(../img/tt-summer-logo.png)").replace("background: #0a0b0a;", "background: #05263e;")
+    html = html.replace('src="../img/tt-logo.png"', 'src="../img/tt-summer-logo.png"')
+    html = html.replace("</style>", SUMMER_CSS + sol_css + "</style>", 1)
+    html = html.replace('<div class="portada">', '<div class="portada"><div class="sol"></div>' + PLAYA_SVG + '<div class="chip">Temporada Summer 2027</div>', 1)
+    return html
+
 # ================================================================ HORIZONTAL
 def horizontal():
     css = BASE_CSS + PORTADA_CSS + pagina_margenes("Guion técnico · Domingo 03.01.2027 · Temporada Summer · 21 a 23 h", "A4 landscape", "17mm 13mm 14mm", "6mm", "4mm", "6.2pt") + """
@@ -432,6 +472,6 @@ h3 { font-size:12pt; margin:4.5mm 0 2.5mm; }
 
 
 if __name__ == "__main__":
-    (AQUI / "guion-03-01-horizontal.html").write_text(horizontal(), encoding="utf-8")
-    (AQUI / "guion-03-01-celular.html").write_text(celular(), encoding="utf-8")
+    (AQUI / "guion-03-01-horizontal.html").write_text(summer(horizontal(), ".portada .sol{right:40mm;top:36mm;width:70mm;height:70mm}.portada .chip{right:16mm;top:32mm}.portada .tt{width:62mm;top:10mm}.portada .big{z-index:1}"), encoding="utf-8")
+    (AQUI / "guion-03-01-celular.html").write_text(summer(celular(), ".portada .sol{right:6mm;top:96mm;width:44mm;height:44mm}.portada .chip{right:8mm;top:24mm;font-size:5pt}.portada .tt{width:46mm;top:6mm}.portada .serie{top:46mm}"), encoding="utf-8")
     print("ok")
