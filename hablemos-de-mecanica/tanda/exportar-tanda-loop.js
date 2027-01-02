@@ -7,7 +7,7 @@
 const path = require('path'), fs = require('fs'), { spawn, execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const aqui = __dirname, sal = path.join(aqui, 'exportado'), tmp = path.join(aqui, '_partes'), FPS = 30;
-const VIDEOS = ['tanda-volks-tootal.mp4', 'tanda-condistelec.mp4', 'tanda-liqui-moly.mp4', 'tanda-liqui-moly-2.mp4', 'tanda-liqui-moly-horizontal.mp4'].map(f => path.join(sal, f));
+const VIDEOS = ['tanda-volks-tootal.mp4', 'tanda-condistelec.mp4', 'tanda-liqui-moly.mp4', 'tanda-nonno-autopartes.mp4', 'tanda-liqui-moly-2.mp4', 'tanda-liqui-moly-horizontal.mp4', 'tanda-el-desborde.mp4'].map(f => path.join(sal, f));
 const BOXES = path.join(aqui, 'audio', 'boxes.wav');
 const dura = f => parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -62,7 +62,7 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'inherit'
   const final = path.join(sal, 'Hablemos_de_Mecanica_tanda_publicitaria.mp4');
   run('ffmpeg', ['-v', 'error', '-y', ...VIDEOS.flatMap(f => ['-i', f]), '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'lista.txt'), '-i', BOXES,
     '-filter_complex', filtro, '-map', '[v]', '-map', '[a]',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '4M', '-bufsize', '8M', '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '3200k', '-bufsize', '6400k' /* menos de 100 MB: tope de GitHub */, '-profile:v', 'high', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', final]);
   console.log('listo', final, dura(final).toFixed(1) + ' s');
 })();

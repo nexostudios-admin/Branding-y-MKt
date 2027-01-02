@@ -514,7 +514,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
   "use strict";
   var LOGO = "{{IMG:logo.png}}";
   var TECLAS_SP = "qwertyuiop", TECLAS_CTA = "asdfg";
-  var CLAVE = "hablemos-de-mecanica-grafica-v2", VERSION = "20261228c", EDICION = "20261228"; /* VERSION: subirla cuando cambia la gráfica. EDICION: solo para la limpieza de invitados */
+  var CLAVE = "hablemos-de-mecanica-grafica-v2", VERSION = "20270102a", EDICION = "20261228"; /* VERSION: subirla cuando cambia la gráfica. EDICION: solo para la limpieza de invitados */
  
   var ICONO_WA = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><path fill="#fff" d="M20 8.5a11.5 11.5 0 0 0-9.9 17.3L8.6 31.4l5.8-1.5A11.5 11.5 0 1 0 20 8.5Zm0 2.1a9.4 9.4 0 1 1-4.8 17.5l-.4-.2-3.3.9.9-3.2-.2-.4A9.4 9.4 0 0 1 20 10.6Zm-3.8 4.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4.1 6.4 5.6 3.2 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.3-1.1c-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.5-.6-2.8-1.8-1-.9-1.7-2-1.9-2.4-.2-.4 0-.5.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.6l-1.1-2.6c-.2-.6-.5-.6-.7-.6h-.6Z"/></svg>';
   var PULGAR = "M7 21h7v20H7zM18 40V21l8-13c1.6-2.6 5.6-1.6 5.6 1.6V18h9.2c2.6 0 4.5 2.5 3.8 5l-4 14c-.5 1.8-2.1 3-3.9 3z";
@@ -542,7 +542,8 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       { nom: "Jorge Cejas", rol: "Conductor", extra: "" },
       { nom: "Yesica Miranda", rol: "Conductora", extra: "" },
       { nom: "Nicolás Indurain", rol: "Invitado", extra: "Autodiagnóstico" },
-      { nom: "Gustavo Di Sabato", rol: "Invitado", extra: "Mecánico Vieja Escuela" }
+      { nom: "Gustavo Di Sabato", rol: "Invitado", extra: "Mecánico Vieja Escuela" },
+      { nom: "Maxi Caruso", rol: "Invitado", extra: "MC Racing" }
     ],
     sponsors: [
       { vol: "Acompaña", nom: "Volks-Tootal", promo: "Repuestos para tu *Volkswagen* · Ituzaingó", logo: "{{IMG:sponsors/volks-total.jpg}}", fondo: "#ffffff", rot: true },
@@ -556,13 +557,15 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       { vol: "Acompaña", nom: "Ricos", promo: "Servicio de lunch · *15-6002-2077*", logo: "{{IMG:sponsors/ricos.jpg}}", fondo: "#fcea13", rot: true },
       { vol: "Acompaña", nom: "AKPOT", promo: "Amortiguadores para *capot*", logo: "{{IMG:sponsors/akpot.png}}", fondo: "#111216", rot: true },
       { vol: "Acompaña", nom: "Liqui Moly", promo: "Cupón *HablemosDeMecanica* en Mercado Libre", logo: "{{IMG:sponsors/liqui-moly.jpg}}", fondo: "#ffffff", rot: true },
-      { vol: "Acompaña", nom: "El Desborde", promo: "Alfajores · Seguilos en *@eldesbordealfajor*", logo: "{{IMG:sponsors/el-desborde.jpg}}", fondo: "#000000", rot: true }
+      { vol: "Acompaña", nom: "El Desborde", promo: "Alfajores directo de fábrica · *11 5175-9672*", logo: "{{IMG:sponsors/el-desborde.jpg}}", fondo: "#000000", rot: true },
+      { vol: "Acompaña", nom: "Nonno Autopartes", promo: "Av. Beiró 5438 · WhatsApp *11 2228-9900*", logo: "{{IMG:sponsors/nonno.jpg}}", fondo: "#00246d", rot: true }
     ],
     ctas: [
       { tag: "Trivia", tit: "¡Participá de la *trivia*!", txt: "Mandá tu respuesta al" },
       { tag: "Tu mensaje", tit: "Dejá tu *mensaje*", txt: "Escribinos por WhatsApp al" }
     ],
     guion: [ /* guion del programa, en orden: se edita en la botonera, en vivo */
+      { tag: "Invitado especial", tit: "Maxi *Caruso*", sub: "*MC Racing* · 26 años de historia" },
       { tag: "Especial fin de año", tit: "Cierre de *año* 2026", sub: "El resumen de todo lo que pasó en *Hablemos de Mecánica*" },
       { tag: "Invitado", tit: "Nicolás *Indurain*", sub: "*Autodiagnóstico*" },
       { tag: "Invitado", tit: "Gustavo *Di Sabato*", sub: "Mecánico *Vieja Escuela*" },
@@ -591,6 +594,8 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
   if (S.textos && Array.isArray(S.textos.personas)) S.textos.personas.forEach(function (x) { if (x.nom === "Duka Mariano") x.nom = "Duca Mariano"; });
   /* Liqui Moly: el cupón de Mercado Libre reemplaza la bajada vieja */
   if (S.textos && Array.isArray(S.textos.sponsors)) S.textos.sponsors.forEach(function (x) { if (x.nom === "Liqui Moly" && x.promo === "Aceites, aditivos y *cuidado del auto*") x.promo = "Cupón *HablemosDeMecanica* en Mercado Libre"; });
+  /* El Desborde: la venta a kioscos y almacenes reemplaza la bajada de Instagram, si nadie la cambió a mano */
+  if (S.textos && Array.isArray(S.textos.sponsors)) S.textos.sponsors.forEach(function (x) { if (x.nom === "El Desborde" && x.promo === "Alfajores · Seguilos en *@eldesbordealfajor*") x.promo = "Alfajores directo de fábrica · *11 5175-9672*"; });
   /* Todo el staff es conductor del programa */
   if (S.textos && Array.isArray(S.textos.personas)) S.textos.personas.forEach(function (x) {
     var f = FABRICA.personas.filter(function (y) { return y.nom === x.nom; })[0];
@@ -604,8 +609,8 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
     S.edicion = EDICION; S.capa = null;
   }
   /* Lo que se sumó de fábrica después de que el panel ya se usó: el equipo (si seguían los nombres de ejemplo) y los sponsors nuevos */
-  /* el equipo: si seguían los nombres de ejemplo, o si solo tiene gente de la lista de fábrica, se completa con la lista de fábrica */
-  if (S.textos && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido" || FABRICA.personas.some(function (f) { return f.nom === x.nom; }); }) &&
+  /* el equipo: solo si seguían los nombres de ejemplo se completa con la lista de fábrica (así no vuelve quien se quitó a mano) */
+  if (S.textos && S.textos.personas.some(function (x) { return x.nom === "Nombre Apellido"; }) && S.textos.personas.every(function (x) { return x.nom === "Nombre Apellido" || FABRICA.personas.some(function (f) { return f.nom === x.nom; }); }) &&
       S.textos.personas.length < FABRICA.personas.length) S.textos.personas = copia(FABRICA.personas);
   if (S.textos && Array.isArray(S.textos.sponsors)) FABRICA.sponsors.forEach(function (f) {
     if (!S.textos.sponsors.some(function (x) { return x.nom === f.nom; })) S.textos.sponsors.push(copia(f));
@@ -639,6 +644,13 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       if (S.capa && S.capa.t === "g" && S.capa.i >= en) S.capa.i += nuevos.length;
     }
     S.guionInvitados2812 = true;
+  }
+  /* 4/1: Maxi Caruso (MC Racing) entra una sola vez en las consolas ya usadas: primero en el guion y último en el equipo */
+  if (!S.conMaxiCaruso) {
+    var tiene = function (x, k) { return String(x[k] || "").replace(/\*/g, "").toLowerCase().indexOf("caruso") >= 0; }, esMaxi = function (k) { return function (x) { return tiene(x, k); }; };
+    if (!S.textos.personas.some(esMaxi("nom"))) S.textos.personas.push(copia(FABRICA.personas.filter(esMaxi("nom"))[0]));
+    if (!S.textos.guion.some(esMaxi("tit"))) { S.textos.guion.unshift(copia(FABRICA.guion.filter(esMaxi("tit"))[0])); if (S.capa && S.capa.t === "g") S.capa.i++; }
+    S.conMaxiCaruso = true;
   }
   if (!S.yt) S.yt = { key: "", fuente: "", vid: "", on: false };
   if (!S.yt.fuente) S.yt.fuente = "@HablemosDeMecanica06"; // el canal del programa: con la clave de la API alcanza
@@ -1216,7 +1228,7 @@ body.editando .bt-guion { grid-template-columns: 28px 1fr 2fr 110px auto; } body
       '<button type="button" class="bt-chip" id="bt-cel"><span>📱 Usar en el celular</span></button>' +
       '<a class="bt-chip" href="trivia/Hablemos_de_Mecanica_trivia.html" target="_blank" rel="noopener"><span>Trivia ↗</span></a>' +
       '<button type="button" class="bt-chip" id="bt-salir"><span>Salir</span></button></div></div>' +
-      '<section class="bt-sec"><h2>Guion de hoy · Cierre de año</h2>' +
+      '<section class="bt-sec"><h2>Guion de hoy</h2>' +
         '<p class="nota" style="margin:0 0 10px">Escribí directo en cada renglón: se guarda solo y, si está al aire, cambia en pantalla mientras tipeás. En el título *así* va en rojo; en la bajada, en amarillo.</p>' +
         '<div id="bt-g"></div><button type="button" class="bt" data-g="mas" style="min-height:0;padding:12px 18px;margin-top:10px"><b>+ Agregar zócalo</b></button></section>' +
       '<section class="bt-sec"><h2>Equipo e invitados</h2><div class="bt-grilla" id="bt-p"></div></section>' +

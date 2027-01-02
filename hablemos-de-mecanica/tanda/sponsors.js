@@ -13,5 +13,6 @@ window.SPONSORS = [
   { nom: "Ricos", logo: "ricos.jpg", fondo: "#fcea13", dato: "Servicio de *lunch*", wa: "15-6002-2077" },
   { nom: "AKPOT", logo: "akpot.png", fondo: "#111216", dato: "Amortiguadores para *capot*" },
   { nom: "Liqui Moly", logo: "liqui-moly.jpg", fondo: "#ffffff", dato: "Aceites, aditivos y *cuidado del auto*" },
-  { nom: "El Desborde", logo: "el-desborde.jpg", fondo: "#000000", dato: "Fábrica de *alfajores* · Venta mayorista", ig: "eldesbordealfajor" }
+  { nom: "El Desborde", logo: "el-desborde.jpg", fondo: "#000000", dato: "Fábrica de *alfajores* · Venta mayorista", ig: "eldesbordealfajor" },
+  { nom: "Nonno Autopartes", logo: "nonno.jpg", fondo: "#00246d", dato: "Av. Beiró 5438 · *nonnoautopartes.com*", wa: "11 2228-9900", soloVideo: true }
 ];
