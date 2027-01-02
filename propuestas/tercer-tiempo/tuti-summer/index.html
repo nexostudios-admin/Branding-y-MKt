@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuti Summer · control del zócalo</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}
+@font-face{font-family:Bungee;src:url(fonts/Bungee.ttf)}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.4 system-ui,sans-serif;color:#eaf8fb;background:linear-gradient(160deg,#05263e,#07506a 60%,#0b7390);min-height:100vh}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+h1{font:34px/1 Bungee;color:#ffc44d;text-shadow:3px 3px 0 #ff3d7f;margin:6px 0 4px}
+.sub{color:#7fe9f2;margin:0 0 16px;font-size:14px}
+.card{background:rgba(0,0,0,.25);border:1px solid rgba(127,233,242,.25);border-radius:14px;padding:14px;margin-bottom:14px}
+label{display:block;font:13px/1 Bungee;letter-spacing:1px;color:#ffc44d;margin-bottom:8px}
+input[type=text]{width:100%;font:28px/1.2 Anton;letter-spacing:1px;text-transform:uppercase;padding:10px 12px;border-radius:10px;border:2px solid #2fd4e0;background:#031a2b;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips button{font:15px/1 system-ui;font-weight:600;padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
+.chips button.sel{background:#ffc44d;color:#2a0d00;border-color:#ffc44d}
+.botones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.botones button{font:24px/1 Bungee;padding:20px 10px;border-radius:14px;border:0;cursor:pointer}
+#aire{background:linear-gradient(90deg,#ff9a2f,#ff3d7f);color:#fff}
+#sacar{background:#031a2b;color:#7fe9f2;border:2px solid #2fd4e0}
+.estado{margin-top:10px;font-size:14px;display:flex;align-items:center;gap:8px}
+.estado i{width:12px;height:12px;border-radius:50%;background:#777;display:inline-block}
+.estado.ok i{background:#3ee07a}.estado.al i{background:#ff3d7f;box-shadow:0 0 10px #ff3d7f}
+.prev{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:linear-gradient(#5a6b78,#2c3a44)}
+.prev iframe{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;transform-origin:0 0}
+code{display:block;word-break:break-all;background:#031a2b;padding:10px;border-radius:8px;font-size:14px;color:#ffd98a}
+.fila{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.fila button{padding:9px 12px;border-radius:8px;border:1px solid #2fd4e0;background:transparent;color:#7fe9f2;cursor:pointer;font-weight:600}
+ol{margin:6px 0 0;padding-left:20px;font-size:14px}
+</style></head>
+<body><main>
+<h1>TUTI SUMMER</h1>
+<p class="sub">Control del zócalo del juego · Auspicia Tostado · Temporada Summer 2027</p>
+
+<div class="card">
+ <label for="quien">¿Quién conduce el juego?</label>
+ <input type="text" id="quien" maxlength="40" placeholder="Escribí el nombre" autocomplete="off">
+ <div class="chips" id="gente"></div>
+</div>
+
+<div class="card">
+ <label for="ronda">Ronda (opcional)</label>
+ <input type="text" id="ronda" maxlength="50" placeholder="Ej: Hits de verano" autocomplete="off" style="font-size:22px">
+ <div class="chips" id="rondas"></div>
+</div>
+
+<div class="card">
+ <div class="botones"><button id="aire">AL AIRE</button><button id="sacar">SACAR</button></div>
+ <div class="estado" id="estado"><i></i><span>Sin sala</span></div>
+ <p style="font-size:13px;color:#a9dbe3;margin:8px 0 0">Si ya está al aire y cambiás el nombre o la ronda, se actualiza solo en pantalla.</p>
+</div>
+
+<div class="card">
+ <label>Vista previa</label>
+ <div class="prev" id="prev"><iframe id="pv" title="Vista previa del zócalo"></iframe></div>
+</div>
+
+<div class="card">
+ <label>Para vMix (entrada Web Browser, 1920×1080)</label>
+ <code id="url"></code>
+ <div class="fila"><button id="copiar">Copiar link</button><button id="abrir">Abrir salida</button><button id="panel">Copiar link del panel (para el celu)</button><button id="nueva">Sala nueva</button></div>
+ <ol>
+  <li>En vMix: <b>Add Input → Web Browser</b>, pegá este link y poné 1920×1080.</li>
+  <li>El fondo es transparente: ponelo como overlay arriba de la cámara.</li>
+  <li>Para manejarlo desde el celular: tocá <b>Copiar link del panel</b> y abrilo en el celu. Tiene que ser la misma sala que la salida de vMix.</li>
+ </ol>
+</div>
+</main>
+<script src="sala.js"></script>
+<script>
+const GENTE=['Fede','Guido','Diego','Nico','Juan','Eze','Flavio','Eli','Néstor'];
+const RONDAS=['Hits de verano','Cosas que llevar en la mochila','Ronda final'];
+const $=id=>document.getElementById(id);
+const Q=new URLSearchParams(location.search);
+let sala=Sala.limpiar(Q.get('sala')||localStorage.getItem('tt-tuti-sala'));
+if(!sala){sala=Sala.nuevoCodigo()}
+localStorage.setItem('tt-tuti-sala',sala);
+if(Q.get('sala')!==sala){history.replaceState(null,'','?sala='+sala)}
+const base=location.href.replace(/[^/]*(\?.*)?$/,'');
+const urlAire=base+'aire.html?sala='+sala;
+$('url').textContent=urlAire;
+let est={on:false,quien:'',ronda:''};
+try{const g=JSON.parse(localStorage.getItem('tt-tuti-estado')||'null');if(g)est=g}catch(_){}
+$('quien').value=est.quien;$('ronda').value=est.ronda;
+const s=Sala.crear('tt-tuti',(k,d)=>{if(k==='tuti'&&d){est=d;$('quien').value=d.quien||'';$('ronda').value=d.ronda||'';pintar()}},(t,ok)=>{conectado=ok;pintar()});
+let conectado=false;s.conectar(sala);
+let bc=null;try{bc=new BroadcastChannel('tt-tuti')}catch(_){}
+function mandar(){est.t=Date.now();localStorage.setItem('tt-tuti-estado',JSON.stringify(est));try{bc&&bc.postMessage(est)}catch(_){}s.enviar('tuti',est,0,true);pv(est);pintar()}
+function pintar(){const e=$('estado');e.className='estado'+(est.on?' al':conectado?' ok':'');e.querySelector('span').textContent=(est.on?'AL AIRE · ':'Fuera del aire · ')+(conectado?'conectado a la sala '+sala:'conectando a la sala…');
+ document.querySelectorAll('#gente button').forEach(b=>b.classList.toggle('sel',b.textContent.toLowerCase()===est.quien.toLowerCase()));
+ document.querySelectorAll('#rondas button').forEach(b=>b.classList.toggle('sel',b.textContent.toLowerCase()===est.ronda.toLowerCase()))}
+$('gente').innerHTML=GENTE.map(n=>`<button type="button">${n}</button>`).join('');
+$('rondas').innerHTML=RONDAS.map(n=>`<button type="button">${n}</button>`).join('');
+$('gente').onclick=e=>{if(e.target.tagName==='BUTTON'){$('quien').value=e.target.textContent;est.quien=e.target.textContent;mandar()}};
+$('rondas').onclick=e=>{if(e.target.tagName==='BUTTON'){const v=est.ronda===e.target.textContent?'':e.target.textContent;$('ronda').value=v;est.ronda=v;mandar()}};
+$('quien').oninput=()=>{est.quien=$('quien').value.trim();mandar()};
+$('ronda').oninput=()=>{est.ronda=$('ronda').value.trim();mandar()};
+$('aire').onclick=()=>{est.on=true;mandar()};
+$('sacar').onclick=()=>{est.on=false;mandar()};
+$('copiar').onclick=async()=>{try{await navigator.clipboard.writeText(urlAire);$('copiar').textContent='¡Copiado!'}catch(_){$('copiar').textContent='Copialo a mano'}setTimeout(()=>$('copiar').textContent='Copiar link',1800)};
+$('panel').onclick=async()=>{const u=base+'?sala='+sala;try{await navigator.clipboard.writeText(u);$('panel').textContent='¡Copiado!'}catch(_){prompt('Copiá este link',u)}setTimeout(()=>$('panel').textContent='Copiar link del panel (para el celu)',1800)};
+$('abrir').onclick=()=>open(urlAire,'_blank');
+$('nueva').onclick=()=>{if(confirm('¿Crear una sala nueva? vMix va a necesitar el link nuevo.')){localStorage.removeItem('tt-tuti-sala');location.href=location.pathname}};
+// vista previa: la misma salida, sin sala, con los datos de acá
+let pvT=null;function pv(d){clearTimeout(pvT);pvT=setTimeout(()=>{$('pv').src='aire.html?fondo=demo&on=1&quien='+encodeURIComponent(d.quien||'')+'&ronda='+encodeURIComponent(d.ronda||'')},250)}
+function escPrev(){const k=$('prev').clientWidth/1920;$('pv').style.transform=`scale(${k})`}
+addEventListener('resize',escPrev);escPrev();pv(est);pintar();
+</script>
+</body></html>
