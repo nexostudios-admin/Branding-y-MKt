@@ -77,12 +77,14 @@ if any(hay(r) for r, _, _ in ml):
                   "".join(tarjeta_video(r, t, n, False) for r, t, n in ml if hay(r)) +
                   "".join(f'<a class="png" href="{r}" download><img src="{r}" alt="" loading="lazy"><span>{t}</span></a>' for r, t in [("liqui-moly/exportado/liqui-moly-mercadolibre-placa.png", "Placa pantalla completa"), ("liqui-moly/exportado/liqui-moly-mercadolibre-zocalo.png", "Zócalo con QR (transparente)")] if hay(r)) +
                   "</div></section>")
-tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "3 min 52 s · 1080p · todo en pantalla grande: primero los videos de las marcas (con el nuevo de Condistelec), después los demás sponsors uno por vez"),
+tanda = [("tanda/exportado/Hablemos_de_Mecanica_tanda_publicitaria.mp4", "Tanda publicitaria · en loop", "4 min 44 s · 1080p · todo en pantalla grande: primero los videos de las marcas (con Nonno Autopartes y El Desborde mayorista), después los demás sponsors uno por vez"),
          ("tanda/exportado/tanda-volks-tootal.mp4", "Volks-Tootal · publicidad", "78 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-condistelec.mp4", "Condistelec · GPS Taller", "25 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly.mp4", "Liqui Moly · publicidad", "9 s · 1080p · video vertical en marco horizontal"),
          ("tanda/exportado/tanda-liqui-moly-2.mp4", "Liqui Moly · publicidad 2", "15 s · 1080p · video vertical en marco horizontal"),
-         ("tanda/exportado/tanda-liqui-moly-horizontal.mp4", "Liqui Moly · publicidad 3", "17 s · 1080p · pantalla completa")]
+         ("tanda/exportado/tanda-liqui-moly-horizontal.mp4", "Liqui Moly · publicidad 3", "17 s · 1080p · pantalla completa"),
+         ("tanda/exportado/tanda-nonno-autopartes.mp4", "Nonno Autopartes", "40 s · 1080p · pantalla completa · vino sin sonido: lleva ambiente de boxes"),
+         ("tanda/exportado/tanda-el-desborde.mp4", "El Desborde · mayorista", "12 s · 1080p · flyer animado, con ambiente de boxes")]
 if any(hay(r) for r, _, _ in tanda):
     partes.append('<section id="tanda"><h2><span class="tag">Tanda</span> Publicidad de sponsors</h2><p class="nota">La tanda va en pantalla completa y <b>en loop</b> (en vMix: Add Input → Video, tildar Loop). Todo en grande: primero pasan los videos de las marcas, con su sonido, y después los sponsors uno por vez, con el logo en alta, su dato y su Instagram o WhatsApp, sobre un ambiente de boxes (autos en ralentí, pistola neumática, criquet, herramientas) hecho para el programa y libre de derechos. Abajo, los videos de las marcas sueltos.</p><div class="grilla dos">' +
                   "".join(tarjeta_video(r, t, n, False) for r, t, n in tanda if hay(r)) + "</div></section>")
